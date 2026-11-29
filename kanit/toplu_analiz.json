@@ -1,0 +1,2241 @@
+{
+ "ORJ": {
+  "test641.MovePlayer_Mutation.vmp.exe": {
+   "dosya": "test641.MovePlayer_Mutation.vmp.exe",
+   "boyut": 14336,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.86
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.93
+    },
+    {
+     "ad": ".$K-",
+     "vsz": 1316,
+     "va": "0x6000",
+     "rsz": 1536,
+     "ra": 12288,
+     "entropi": 5.97
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 72,
+     "va": "0x7000",
+     "rsz": 512,
+     "ra": 13824,
+     "entropi": 0.97
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "E9",
+    "detay": "(5368734443, 'e9264e0000166cf9')"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.MovePlayer_ULTRA.vmp.exe": {
+   "dosya": "test641.MovePlayer_ULTRA.vmp.exe",
+   "boyut": 2531840,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.84
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.82
+    },
+    {
+     "ad": ".spI",
+     "vsz": 2518908,
+     "va": "0x6000",
+     "rsz": 2519040,
+     "ra": 12288,
+     "entropi": 6.85
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 288,
+     "va": "0x26d000",
+     "rsz": 512,
+     "ra": 2531328,
+     "entropi": 2.66
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "e86d000000bdcc19"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.MovePlayer_ULTRA_COMPLEXITY1.vmp.exe": {
+   "dosya": "test641.MovePlayer_ULTRA_COMPLEXITY1.vmp.exe",
+   "boyut": 2612224,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.84
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.72
+    },
+    {
+     "ad": ".i|N",
+     "vsz": 2599404,
+     "va": "0x6000",
+     "rsz": 2599424,
+     "ra": 12288,
+     "entropi": 6.81
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 300,
+     "va": "0x281000",
+     "rsz": 512,
+     "ra": 2611712,
+     "entropi": 2.83
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "E9",
+    "detay": "(5368714443, 'e9060000001acc07')"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.MovePlayer_ULTRA_COMPLEXITY100.vmp.exe": {
+   "dosya": "test641.MovePlayer_ULTRA_COMPLEXITY100.vmp.exe",
+   "boyut": 2883584,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.83
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.87
+    },
+    {
+     "ad": ".\"iZ",
+     "vsz": 2870716,
+     "va": "0x6000",
+     "rsz": 2870784,
+     "ra": 12288,
+     "entropi": 6.7
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 312,
+     "va": "0x2c3000",
+     "rsz": 512,
+     "ra": 2883072,
+     "entropi": 2.85
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "e88b0000000bcc54"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.MovePlayer_Virtualization.vmp.exe": {
+   "dosya": "test641.MovePlayer_Virtualization.vmp.exe",
+   "boyut": 2530816,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.85
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.94
+    },
+    {
+     "ad": ".JuH",
+     "vsz": 2517948,
+     "va": "0x6000",
+     "rsz": 2518016,
+     "ra": 12288,
+     "entropi": 6.83
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 276,
+     "va": "0x26d000",
+     "rsz": 512,
+     "ra": 2530304,
+     "entropi": 2.59
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "e80e7a070083cce7"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.debugger_usermode.vmp.exe": {
+   "dosya": "test641.debugger_usermode.vmp.exe",
+   "boyut": 10516992,
+   "makine": "x64",
+   "ep_rva": "0x6392a9",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 5.66
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.96
+    },
+    {
+     "ad": ".sWF",
+     "vsz": 5454068,
+     "va": "0x6000",
+     "rsz": 5454336,
+     "ra": 12288,
+     "entropi": 7.03
+    },
+    {
+     "ad": ".n#*",
+     "vsz": 408,
+     "va": "0x53a000",
+     "rsz": 512,
+     "ra": 5466624,
+     "entropi": 2.0
+    },
+    {
+     "ad": ".k+D",
+     "vsz": 5048180,
+     "va": "0x53b000",
+     "rsz": 5048320,
+     "ra": 5467136,
+     "entropi": 6.81
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 1096,
+     "va": "0xa0c000",
+     "rsz": 1536,
+     "ra": 10515456,
+     "entropi": 4.02
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.debugger_usermode_kernelmode.vmp.exe": {
+   "dosya": "test641.debugger_usermode_kernelmode.vmp.exe",
+   "boyut": 10496000,
+   "makine": "x64",
+   "ep_rva": "0x671cb3",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 5.68
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.92
+    },
+    {
+     "ad": ".!Jb",
+     "vsz": 5444168,
+     "va": "0x6000",
+     "rsz": 5444608,
+     "ra": 12288,
+     "entropi": 7.47
+    },
+    {
+     "ad": ".68.",
+     "vsz": 408,
+     "va": "0x538000",
+     "rsz": 512,
+     "ra": 5456896,
+     "entropi": 2.0
+    },
+    {
+     "ad": ".,>>",
+     "vsz": 5036980,
+     "va": "0x539000",
+     "rsz": 5037056,
+     "ra": 5457408,
+     "entropi": 6.82
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 1120,
+     "va": "0xa07000",
+     "rsz": 1536,
+     "ra": 10494464,
+     "entropi": 4.04
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.improtprotection.vmp.exe": {
+   "dosya": "test641.improtprotection.vmp.exe",
+   "boyut": 8960000,
+   "makine": "x64",
+   "ep_rva": "0x4ded45",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.84
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 6.01
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.97
+    },
+    {
+     "ad": ".(+2",
+     "vsz": 4070093,
+     "va": "0x6000",
+     "rsz": 4070400,
+     "ra": 12288,
+     "entropi": 7.02
+    },
+    {
+     "ad": ".eW>",
+     "vsz": 192,
+     "va": "0x3e8000",
+     "rsz": 512,
+     "ra": 4082688,
+     "entropi": 0.53
+    },
+    {
+     "ad": ".f+!",
+     "vsz": 4875724,
+     "va": "0x3e9000",
+     "rsz": 4875776,
+     "ra": 4083200,
+     "entropi": 6.85
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 540,
+     "va": "0x890000",
+     "rsz": 1024,
+     "ra": 8958976,
+     "entropi": 2.58
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.memoryprotection.vmp.exe": {
+   "dosya": "test641.memoryprotection.vmp.exe",
+   "boyut": 12601344,
+   "makine": "x64",
+   "ep_rva": "0x8b3be3",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 5.66
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.98
+    },
+    {
+     "ad": ".FPa",
+     "vsz": 6558505,
+     "va": "0x6000",
+     "rsz": 6558720,
+     "ra": 12288,
+     "entropi": 7.89
+    },
+    {
+     "ad": ".ffp",
+     "vsz": 408,
+     "va": "0x648000",
+     "rsz": 512,
+     "ra": 6571008,
+     "entropi": 2.03
+    },
+    {
+     "ad": ".y}n",
+     "vsz": 6027956,
+     "va": "0x649000",
+     "rsz": 6028288,
+     "ra": 6571520,
+     "entropi": 8.0
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 1120,
+     "va": "0xc09000",
+     "rsz": 1536,
+     "ra": 12599808,
+     "entropi": 3.98
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.packtheoutputfile.vmp.exe": {
+   "dosya": "test641.packtheoutputfile.vmp.exe",
+   "boyut": 7904768,
+   "makine": "x64",
+   "ep_rva": "0x7740d4",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".DI<",
+     "vsz": 4077056,
+     "va": "0x6000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".7|>",
+     "vsz": 408,
+     "va": "0x3ea000",
+     "rsz": 512,
+     "ra": 1024,
+     "entropi": 2.02
+    },
+    {
+     "ad": ".?&+",
+     "vsz": 7902444,
+     "va": "0x3eb000",
+     "rsz": 7902720,
+     "ra": 1536,
+     "entropi": 7.99
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 252,
+     "va": "0xb75000",
+     "rsz": 512,
+     "ra": 7904256,
+     "entropi": 2.17
+    }
+   ],
+   "sanal_bolum_sayisi": 5,
+   "hedef_ilk_bayt": {
+    "tip": null,
+    "detay": "None"
+   },
+   "lzma_props_aday": [
+    "0x4b6648"
+   ],
+   "packer_info": [
+    {
+     "dosya_ofset": "0x3aa20",
+     "giris": [
+      [
+       "0x8a1048",
+       "0x5"
+      ],
+      [
+       "0x414493",
+       "0x1000"
+      ],
+      [
+       "0x42269d",
+       "0x3000"
+      ],
+      [
+       "0x76cc5e",
+       "0x4000"
+      ],
+      [
+       "0x885894",
+       "0x5000"
+      ],
+      [
+       "0x45a870",
+       "0x6000"
+      ],
+      [
+       "0x797b713",
+       "0x17c6c5d7"
+      ],
+      [
+       "0x4c6834f3",
+       "0x28524ec1"
+      ],
+      [
+       "0xadee726c",
+       "0xaccec1f9"
+      ],
+      [
+       "0xb2be1060",
+       "0xf90214a8"
+      ],
+      [
+       "0xa2ce7da5",
+       "0xfe2e757c"
+      ],
+      [
+       "0x1467f25d",
+       "0x6e98cc95"
+      ]
+     ]
+    }
+   ],
+   "orijinal_text_vs": {
+    "orijinal_boyut": 5766,
+    "sanal_mi": true
+   }
+  },
+  "test641.resourceprotection.vmp.exe": {
+   "dosya": "test641.resourceprotection.vmp.exe",
+   "boyut": 14336,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.95
+    },
+    {
+     "ad": ".5.a",
+     "vsz": 1048,
+     "va": "0x6000",
+     "rsz": 1536,
+     "ra": 12288,
+     "entropi": 4.81
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 72,
+     "va": "0x7000",
+     "rsz": 512,
+     "ra": 13824,
+     "entropi": 0.97
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.virtualization_tools.vmp.exe": {
+   "dosya": "test641.virtualization_tools.vmp.exe",
+   "boyut": 10056192,
+   "makine": "x64",
+   "ep_rva": "0x512317",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 5.69
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.88
+    },
+    {
+     "ad": ".0o3",
+     "vsz": 5170694,
+     "va": "0x6000",
+     "rsz": 5171200,
+     "ra": 12288,
+     "entropi": 6.74
+    },
+    {
+     "ad": ".&ou",
+     "vsz": 408,
+     "va": "0x4f5000",
+     "rsz": 512,
+     "ra": 5183488,
+     "entropi": 2.0
+    },
+    {
+     "ad": ".[l#",
+     "vsz": 4870548,
+     "va": "0x4f6000",
+     "rsz": 4870656,
+     "ra": 5184000,
+     "entropi": 7.74
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 1084,
+     "va": "0x99c000",
+     "rsz": 1536,
+     "ra": 10054656,
+     "entropi": 3.96
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.vmp_bos.exe": {
+   "dosya": "test641.vmp_bos.exe",
+   "boyut": 14336,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.92
+    },
+    {
+     "ad": ".9$u",
+     "vsz": 1048,
+     "va": "0x6000",
+     "rsz": 1536,
+     "ra": 12288,
+     "entropi": 4.8
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 72,
+     "va": "0x7000",
+     "rsz": 512,
+     "ra": 13824,
+     "entropi": 0.97
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641_fileALLTRUE.vmp.exe": {
+   "dosya": "test641_fileALLTRUE.vmp.exe",
+   "boyut": 11542016,
+   "makine": "x64",
+   "ep_rva": "0xdcecde",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".sS_",
+     "vsz": 6662348,
+     "va": "0x6000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".kN0",
+     "vsz": 200,
+     "va": "0x661000",
+     "rsz": 512,
+     "ra": 1024,
+     "entropi": 0.58
+    },
+    {
+     "ad": ".W`L",
+     "vsz": 11539828,
+     "va": "0x662000",
+     "rsz": 11539968,
+     "ra": 1536,
+     "entropi": 8.0
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 264,
+     "va": "0x1164000",
+     "rsz": 512,
+     "ra": 11541504,
+     "entropi": 2.24
+    }
+   ],
+   "sanal_bolum_sayisi": 5,
+   "hedef_ilk_bayt": {
+    "tip": null,
+    "detay": "None"
+   },
+   "lzma_props_aday": [
+    "0x5dd161"
+   ],
+   "packer_info": [
+    {
+     "dosya_ofset": "0x5be709",
+     "giris": [
+      [
+       "0xc3eb61",
+       "0x5"
+      ],
+      [
+       "0xe346d2",
+       "0x1000"
+      ],
+      [
+       "0xdf5746",
+       "0x3000"
+      ],
+      [
+       "0xe7aff8",
+       "0x4000"
+      ],
+      [
+       "0xd7f893",
+       "0x5000"
+      ],
+      [
+       "0x6776e5",
+       "0x6000"
+      ],
+      [
+       "0x348429bd",
+       "0x5d4722ae"
+      ],
+      [
+       "0x74a39893",
+       "0xc3766f32"
+      ],
+      [
+       "0x1723c653",
+       "0x89a40cd7"
+      ],
+      [
+       "0xc32acd7c",
+       "0x53db6bf6"
+      ],
+      [
+       "0x3c70568a",
+       "0xcc999108"
+      ],
+      [
+       "0x9643dd8a",
+       "0xb966cc26"
+      ]
+     ]
+    }
+   ],
+   "orijinal_text_vs": {
+    "orijinal_boyut": 5766,
+    "sanal_mi": true
+   }
+  }
+ },
+ "V341": {
+  "test641.MovePlayer_Mutation.vmp.exe": {
+   "dosya": "test641.MovePlayer_Mutation.vmp.exe",
+   "boyut": 13824,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.87
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.97
+    },
+    {
+     "ad": ".,wJ0",
+     "vsz": 676,
+     "va": "0x6000",
+     "rsz": 1024,
+     "ra": 12288,
+     "entropi": 4.21
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 72,
+     "va": "0x7000",
+     "rsz": 512,
+     "ra": 13312,
+     "entropi": 0.97
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "E9",
+    "detay": "(5368733708, 'e9474b00003cf193')"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.MovePlayer_ULTRA.vmp.exe": {
+   "dosya": "test641.MovePlayer_ULTRA.vmp.exe",
+   "boyut": 1060352,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.87
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.84
+    },
+    {
+     "ad": ".@qZ0",
+     "vsz": 1047480,
+     "va": "0x6000",
+     "rsz": 1047552,
+     "ra": 12288,
+     "entropi": 6.85
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 220,
+     "va": "0x106000",
+     "rsz": 512,
+     "ra": 1059840,
+     "entropi": 2.33
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "E9",
+    "detay": "(5369780864, 'e9bb45100080fd9d')"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.MovePlayer_ULTRA_COMPLEXITY1.vmp.exe": {
+   "dosya": "test641.MovePlayer_ULTRA_COMPLEXITY1.vmp.exe",
+   "boyut": 1060352,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.87
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.75
+    },
+    {
+     "ad": "..c~0",
+     "vsz": 1047448,
+     "va": "0x6000",
+     "rsz": 1047552,
+     "ra": 12288,
+     "entropi": 6.85
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 264,
+     "va": "0x106000",
+     "rsz": 512,
+     "ra": 1059840,
+     "entropi": 2.57
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "E9",
+    "detay": "(5369780841, 'e9a445100091f7a2')"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.MovePlayer_ULTRA_COMPLEXITY100.vmp.exe": {
+   "dosya": "test641.MovePlayer_ULTRA_COMPLEXITY100.vmp.exe",
+   "boyut": 1091072,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.87
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.82
+    },
+    {
+     "ad": ".`-K0",
+     "vsz": 1078072,
+     "va": "0x6000",
+     "rsz": 1078272,
+     "ra": 12288,
+     "entropi": 6.88
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 240,
+     "va": "0x10e000",
+     "rsz": 512,
+     "ra": 1090560,
+     "entropi": 2.47
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "E9",
+    "detay": "(5369811461, 'e940bd1000d891b8')"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.MovePlayer_Virtualization.vmp.exe": {
+   "dosya": "test641.MovePlayer_Virtualization.vmp.exe",
+   "boyut": 1052672,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.86
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.85
+    },
+    {
+     "ad": ".uZR0",
+     "vsz": 1039864,
+     "va": "0x6000",
+     "rsz": 1039872,
+     "ra": 12288,
+     "entropi": 6.86
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 220,
+     "va": "0x104000",
+     "rsz": 512,
+     "ra": 1052160,
+     "entropi": 2.35
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "E9",
+    "detay": "(5369773258, 'e905281000433e86')"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.debugger_usermode.vmp.exe": {
+   "dosya": "test641.debugger_usermode.vmp.exe",
+   "boyut": 5011968,
+   "makine": "x64",
+   "ep_rva": "0x2a8d6e",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 5.91
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.92
+    },
+    {
+     "ad": ".nov0",
+     "vsz": 2652514,
+     "va": "0x6000",
+     "rsz": 2652672,
+     "ra": 12288,
+     "entropi": 7.83
+    },
+    {
+     "ad": ".nov1",
+     "vsz": 2088,
+     "va": "0x28e000",
+     "rsz": 2560,
+     "ra": 2664960,
+     "entropi": 1.96
+    },
+    {
+     "ad": ".nov2",
+     "vsz": 2343232,
+     "va": "0x28f000",
+     "rsz": 2343424,
+     "ra": 2667520,
+     "entropi": 7.94
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 944,
+     "va": "0x4cc000",
+     "rsz": 1024,
+     "ra": 5010944,
+     "entropi": 5.04
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": [
+    "0x107014",
+    "0x2d04f9"
+   ]
+  },
+  "test641.debugger_usermode_kernelmode.vmp.exe": {
+   "dosya": "test641.debugger_usermode_kernelmode.vmp.exe",
+   "boyut": 4996608,
+   "makine": "x64",
+   "ep_rva": "0x32eb47",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 5.91
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.86
+    },
+    {
+     "ad": ".uj7",
+     "vsz": 2645234,
+     "va": "0x6000",
+     "rsz": 2645504,
+     "ra": 12288,
+     "entropi": 7.84
+    },
+    {
+     "ad": ".uj8",
+     "vsz": 2088,
+     "va": "0x28c000",
+     "rsz": 2560,
+     "ra": 2657792,
+     "entropi": 1.94
+    },
+    {
+     "ad": ".uj9",
+     "vsz": 2335216,
+     "va": "0x28d000",
+     "rsz": 2335232,
+     "ra": 2660352,
+     "entropi": 7.95
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 1008,
+     "va": "0x4c8000",
+     "rsz": 1024,
+     "ra": 4995584,
+     "entropi": 5.13
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.improtprotection.vmp.exe": {
+   "dosya": "test641.improtprotection.vmp.exe",
+   "boyut": 3749888,
+   "makine": "x64",
+   "ep_rva": "0x21a19c",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.83
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 6.05
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.75
+    },
+    {
+     "ad": ".zl9",
+     "vsz": 1472259,
+     "va": "0x6000",
+     "rsz": 1472512,
+     "ra": 12288,
+     "entropi": 7.23
+    },
+    {
+     "ad": ".zl10",
+     "vsz": 1192,
+     "va": "0x16e000",
+     "rsz": 1536,
+     "ra": 1484800,
+     "entropi": 0.44
+    },
+    {
+     "ad": ".zl11",
+     "vsz": 2262772,
+     "va": "0x16f000",
+     "rsz": 2263040,
+     "ra": 1486336,
+     "entropi": 7.94
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 396,
+     "va": "0x398000",
+     "rsz": 512,
+     "ra": 3749376,
+     "entropi": 3.6
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.memoryprotection.vmp.exe": {
+   "dosya": "test641.memoryprotection.vmp.exe",
+   "boyut": 6373888,
+   "makine": "x64",
+   "ep_rva": "0x415a38",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 5.66
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.97
+    },
+    {
+     "ad": ".YIB0",
+     "vsz": 3381254,
+     "va": "0x6000",
+     "rsz": 3381760,
+     "ra": 12288,
+     "entropi": 7.89
+    },
+    {
+     "ad": ".YIB1",
+     "vsz": 2088,
+     "va": "0x340000",
+     "rsz": 2560,
+     "ra": 3394048,
+     "entropi": 1.99
+    },
+    {
+     "ad": ".YIB2",
+     "vsz": 2975904,
+     "va": "0x341000",
+     "rsz": 2976256,
+     "ra": 3396608,
+     "entropi": 8.0
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 968,
+     "va": "0x618000",
+     "rsz": 1024,
+     "ra": 6372864,
+     "entropi": 5.05
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.packtheoutputfile.vmp.exe": {
+   "dosya": "test641.packtheoutputfile.vmp.exe",
+   "boyut": 3342848,
+   "makine": "x64",
+   "ep_rva": "0x200e98",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".39W0",
+     "vsz": 1481013,
+     "va": "0x6000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".39W1",
+     "vsz": 1192,
+     "va": "0x170000",
+     "rsz": 1536,
+     "ra": 1024,
+     "entropi": 1.0
+    },
+    {
+     "ad": ".39W2",
+     "vsz": 3339428,
+     "va": "0x171000",
+     "rsz": 3339776,
+     "ra": 2560,
+     "entropi": 7.94
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 168,
+     "va": "0x4a1000",
+     "rsz": 512,
+     "ra": 3342336,
+     "entropi": 1.64
+    }
+   ],
+   "sanal_bolum_sayisi": 5,
+   "hedef_ilk_bayt": {
+    "tip": null,
+    "detay": "None"
+   },
+   "lzma_props_aday": [
+    "0xc7c3"
+   ],
+   "packer_info": [
+    {
+     "dosya_ofset": "0xf3b4",
+     "giris": [
+      [
+       "0x17cdc3",
+       "0x5"
+      ],
+      [
+       "0x1af6a6",
+       "0x1000"
+      ],
+      [
+       "0x1824a3",
+       "0x3000"
+      ],
+      [
+       "0x215761",
+       "0x4000"
+      ],
+      [
+       "0x242368",
+       "0x5000"
+      ],
+      [
+       "0x257a6b",
+       "0x6000"
+      ],
+      [
+       "0xc05a7a8a",
+       "0x5683894c"
+      ],
+      [
+       "0xf0a40a0f",
+       "0x9dc1b6ad"
+      ],
+      [
+       "0xc0fe5ba5",
+       "0x80505b7b"
+      ],
+      [
+       "0xaf8a5e44",
+       "0xfbef94c4"
+      ],
+      [
+       "0xbf21255a",
+       "0x3a69a532"
+      ],
+      [
+       "0xdc5a0f9b",
+       "0x51310db2"
+      ]
+     ]
+    }
+   ],
+   "orijinal_text_vs": {
+    "orijinal_boyut": 5766,
+    "sanal_mi": true
+   }
+  },
+  "test641.resourceprotection.vmp.exe": {
+   "dosya": "test641.resourceprotection.vmp.exe",
+   "boyut": 13312,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.97
+    },
+    {
+     "ad": ".wWc0",
+     "vsz": 216,
+     "va": "0x6000",
+     "rsz": 512,
+     "ra": 12288,
+     "entropi": 1.8
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 72,
+     "va": "0x7000",
+     "rsz": 512,
+     "ra": 12800,
+     "entropi": 0.97
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.virtualization_tools.vmp.exe": {
+   "dosya": "test641.virtualization_tools.vmp.exe",
+   "boyut": 4822016,
+   "makine": "x64",
+   "ep_rva": "0x2d7f82",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 5.69
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.81
+    },
+    {
+     "ad": ".a#@0",
+     "vsz": 2516615,
+     "va": "0x6000",
+     "rsz": 2516992,
+     "ra": 12288,
+     "entropi": 7.84
+    },
+    {
+     "ad": ".a#@1",
+     "vsz": 2088,
+     "va": "0x26d000",
+     "rsz": 2560,
+     "ra": 2529280,
+     "entropi": 1.96
+    },
+    {
+     "ad": ".a#@2",
+     "vsz": 2289104,
+     "va": "0x26e000",
+     "rsz": 2289152,
+     "ra": 2531840,
+     "entropi": 7.93
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 1004,
+     "va": "0x49d000",
+     "rsz": 1024,
+     "ra": 4820992,
+     "entropi": 5.12
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641.vmp_bos.exe": {
+   "dosya": "test641.vmp_bos.exe",
+   "boyut": 13312,
+   "makine": "x64",
+   "ep_rva": "0x13b0",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 6144,
+     "ra": 1024,
+     "entropi": 5.79
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 4096,
+     "ra": 7168,
+     "entropi": 4.19
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 512,
+     "ra": 11264,
+     "entropi": 1.82
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 512,
+     "ra": 11776,
+     "entropi": 3.94
+    },
+    {
+     "ad": ".N~m0",
+     "vsz": 216,
+     "va": "0x6000",
+     "rsz": 512,
+     "ra": 12288,
+     "entropi": 1.8
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 72,
+     "va": "0x7000",
+     "rsz": 512,
+     "ra": 12800,
+     "entropi": 0.97
+    }
+   ],
+   "sanal_bolum_sayisi": 0,
+   "hedef_ilk_bayt": {
+    "tip": "NATIV",
+    "detay": "56574883ec2889c8"
+   },
+   "lzma_props_aday": []
+  },
+  "test641_fileALLTRUE.vmp.exe": {
+   "dosya": "test641_fileALLTRUE.vmp.exe",
+   "boyut": 5869056,
+   "makine": "x64",
+   "ep_rva": "0x725a77",
+   "image_base": "0x140000000",
+   "bolumler": [
+    {
+     "ad": ".text",
+     "vsz": 5766,
+     "va": "0x1000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".rdata",
+     "vsz": 3724,
+     "va": "0x3000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".data",
+     "vsz": 464,
+     "va": "0x4000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": ".pdata",
+     "vsz": 216,
+     "va": "0x5000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": "..{&0",
+     "vsz": 3397943,
+     "va": "0x6000",
+     "rsz": 0,
+     "ra": 0,
+     "entropi": null
+    },
+    {
+     "ad": "..{&1",
+     "vsz": 2088,
+     "va": "0x344000",
+     "rsz": 2560,
+     "ra": 1024,
+     "entropi": 0.31
+    },
+    {
+     "ad": "..{&2",
+     "vsz": 5864480,
+     "va": "0x345000",
+     "rsz": 5864960,
+     "ra": 3584,
+     "entropi": 8.0
+    },
+    {
+     "ad": ".reloc",
+     "vsz": 180,
+     "va": "0x8dd000",
+     "rsz": 512,
+     "ra": 5868544,
+     "entropi": 1.74
+    }
+   ],
+   "sanal_bolum_sayisi": 5,
+   "hedef_ilk_bayt": {
+    "tip": null,
+    "detay": "None"
+   },
+   "lzma_props_aday": [
+    "0x419cca"
+   ],
+   "packer_info": [
+    {
+     "dosya_ofset": "0x3a58c",
+     "giris": [
+      [
+       "0x75deca",
+       "0x5"
+      ],
+      [
+       "0x714d9f",
+       "0x1000"
+      ],
+      [
+       "0x67869a",
+       "0x3000"
+      ],
+      [
+       "0x353ca8",
+       "0x4000"
+      ],
+      [
+       "0x687119",
+       "0x5000"
+      ],
+      [
+       "0x3810a9",
+       "0x6000"
+      ],
+      [
+       "0x9a49a055",
+       "0x597ad2ca"
+      ],
+      [
+       "0xa63da698",
+       "0x7b6067ad"
+      ],
+      [
+       "0x6f9a5400",
+       "0x9a515931"
+      ],
+      [
+       "0x53f0d34d",
+       "0x11b90798"
+      ],
+      [
+       "0xea3265aa",
+       "0xbe65a3f0"
+      ],
+      [
+       "0x67a03b60",
+       "0x55ca310a"
+      ]
+     ]
+    }
+   ],
+   "orijinal_text_vs": {
+    "orijinal_boyut": 5766,
+    "sanal_mi": true
+   }
+  }
+ }
+}

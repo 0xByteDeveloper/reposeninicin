@@ -1,0 +1,173 @@
+[
+ {
+  "ad": "test641.improtprotection.vmp.exe",
+  "boyut": 8960000,
+  "bolum": [
+   ".text",
+   ".rdata",
+   ".data",
+   ".pdata",
+   ".(+2",
+   ".eW>",
+   ".f+!",
+   ".reloc"
+  ],
+  "ep": "0x4ded45",
+  "text": [
+   5945,
+   6144
+  ],
+  "pdata": [
+   296,
+   512
+  ],
+  "key": "0xe3aead25",
+  "key_off": "0x3fc679"
+ },
+ {
+  "ad": "test641.memoryprotection.vmp.exe",
+  "boyut": 12601344,
+  "bolum": [
+   ".text",
+   ".rdata",
+   ".data",
+   ".pdata",
+   ".FPa",
+   ".ffp",
+   ".y}n",
+   ".reloc"
+  ],
+  "ep": "0x8b3be3",
+  "text": [
+   6144,
+   6144
+  ],
+  "pdata": [
+   297,
+   512
+  ],
+  "key": "-",
+  "key_off": null
+ },
+ {
+  "ad": "test641.debugger_usermode.vmp.exe",
+  "boyut": 10516992,
+  "bolum": [
+   ".text",
+   ".rdata",
+   ".data",
+   ".pdata",
+   ".sWF",
+   ".n#*",
+   ".k+D",
+   ".reloc"
+  ],
+  "ep": "0x6392a9",
+  "text": [
+   6144,
+   6144
+  ],
+  "pdata": [
+   297,
+   512
+  ],
+  "key": "-",
+  "key_off": null
+ },
+ {
+  "ad": "test641.debugger_usermode_kernelmode.vmp.exe",
+  "boyut": 10496000,
+  "bolum": [
+   ".text",
+   ".rdata",
+   ".data",
+   ".pdata",
+   ".!Jb",
+   ".68.",
+   ".,>>",
+   ".reloc"
+  ],
+  "ep": "0x671cb3",
+  "text": [
+   6144,
+   6144
+  ],
+  "pdata": [
+   298,
+   512
+  ],
+  "key": "-",
+  "key_off": null
+ },
+ {
+  "ad": "test641.virtualization_tools.vmp.exe",
+  "boyut": 10056192,
+  "bolum": [
+   ".text",
+   ".rdata",
+   ".data",
+   ".pdata",
+   ".0o3",
+   ".&ou",
+   ".[l#",
+   ".reloc"
+  ],
+  "ep": "0x512317",
+  "text": [
+   6144,
+   6144
+  ],
+  "pdata": [
+   296,
+   512
+  ],
+  "key": "-",
+  "key_off": null
+ },
+ {
+  "ad": "test641.resourceprotection.vmp.exe",
+  "boyut": 14336,
+  "bolum": [
+   ".text",
+   ".rdata",
+   ".data",
+   ".pdata",
+   ".5.a",
+   ".reloc"
+  ],
+  "ep": "0x13b0",
+  "text": [
+   6144,
+   6144
+  ],
+  "pdata": [
+   299,
+   512
+  ],
+  "key": "-",
+  "key_off": null
+ },
+ {
+  "ad": "test641.vmp_bos.exe",
+  "boyut": 14336,
+  "bolum": [
+   ".text",
+   ".rdata",
+   ".data",
+   ".pdata",
+   ".9$u",
+   ".reloc"
+  ],
+  "ep": "0x13b0",
+  "text": [
+   6144,
+   6144
+  ],
+  "pdata": [
+   298,
+   512
+  ],
+  "key": "-",
+  "key_off": null
+ }
+]

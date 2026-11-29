@@ -323,3 +323,46 @@ BOYUT/HIZ PARİTESİ → Y28 instrumentasyon + Y29 ORJ diferansiyel + kalibrasyo
 6. **ULTRA derinlemesine birebir üretim** (859 komut dağılımının motor tarafında üretilmesi)
 7. **GitHub >25MB indirme sorunu** — V345 ULTIMATE zip inmiyor; parçalı zip veya Release gerekli
 8. **GUI derlemede QtWinExtras atlaması** ve unicode tip bağlamaları — V344-V345 geçiş yamaları
+
+---
+
+# BÖLÜM 6 — test641 KORPUSU DOĞRULAMA TURU (2026-11-29, MAXWORK DEEPSCAN — bu raporla eklendi)
+
+Yukarıdaki 38 yöntem, kullanıcının DerlenenSonuclar.rar arşivindeki **test641 korpusu** üzerinde
+baştan sona uygulandı ve doğrulandı. Sonuçlar Analiz_Raporu.md'de. Buradaki YENİ bulgular:
+
+### Y39 — E8-CALL STUB GİRİŞ DESENİ (ORJ 3.9.4 Virtualization/ULTRA)
+ORJ 3.9.4'te korunan fonksiyon girişi **E8-CALL** ile stub'a gider (V341'in E9-JMP'si değil):
+`push rdx; pushfq; add qword[rsp+0x10],-K (dönüş adresi manipülasyonu); movabs rdx,<anahtar>;
+call .text-decryptor; lea rsp,[rsp+0x10]; call <uzak VM>`. Decryptor .text içinde, VM .JuH gibi
+rastgele adlı bölümde. Emülasyon 0x14C0'dan başlatılırsa kaskad kendiliğinden geçilir.
+
+### Y40 — VIP İLERİ-YÖN + 2 BAYT XOR PCODE (canlı gözlem)
+Bu korpusun VM'inde VIP=**r11 İLERİ yönde** yürür (Test_64 3.9.4'te RSI geriye-yürürdü):
+`movzx ebp,word[r11]; add r11,2; xor bp,r8w` — pcode 2 baytlık parçalar halinde XOR rolling-key
+ile çözülür. "Her kopya kendi pcode/stack/jmp yazmaçlarını seçer" (111. nokta) canlı kanıtlandı.
+
+### Y41 — SIRA-DUYARSIZ EŞLEŞME KURALI (ölçüldü)
+Oracle karşılaştırmasında VIRT/ULTRA/ULTRA-C1'de 12/14 sıralı eşleşme — 2 olaylık fark TÜMÜYLE
+g_px/g_py OKUMA SIRASI transpozudan (füzyon yeniden sıralar). ULTRA-C100'de 14/14 sıralı.
+Kural: emülasyon doğrulamasında (a) sıralı eşleşme raporlanır, (b) sıra-duyarsız (multiset)
+eşleşme de raporlanır — ikisi de %100se semantik birebir.
+
+### Y42 — DOSYA-BAŞINA ANAHTAR ÇOĞULLUĞU KANITI
+Aynı motor, aynı ayarlar: fileALLTRUE key=0x8083A827, improtprotection key=0xE3AEAD25
+(Test_64: 0x7114E936 / 3.5.1: 0xADF33A3C) → rand32() dosya-başına kesinleşti.
+
+### Y43 — ERKEN-THUNK K5 AİLESİ (42 blok, dosyada görünür)
+fileALLTRUE decoded .text'te 62 fark bloğunun 42'si `48 8b 3d <IAT>` → `5f e8 <thunk>`
+dönüşümü (mov rdi,[IAT] → push rdi; call) + hizalama dolgusu — V337 nokta-114'ün birebir teyidi.
+Kalan 20 blok klasik import-thunk (ff25/ff15→e8).
+
+### Y44 — PACKER_INFO ÇÖP GİRDİLERİ
+PACKER_INFO tablosu gerçek akışlarla bitmez: hemen ardından rastgele görünümlü VM verisi
+aynı [Src][Dst] formatında okunur (16 girişin 11'i çöp). Tablo sınırı: Dst==0 veya Src
+dosya-boyunu aşan ilk kayıt. Props adayı dosyada TEKtir (yanlış pozitif riski yok).
+
+### Y45 — 40MB V341 ALL ÇIKTISI DA STATİK ÇÖZÜLÜR
+Kullanıcının şikâyet ettiği 20dk/39MB üretim (test641.vmp.exe): 4 sanal bölüm + 3 VM bölümü
+(.i7)0/1/2) + props @0x11880EE → PACKER_INFO @0x12A97B → 6 gerçek akış → .text %93,8 + OEP 32/32
++ 24.038.400 bayt VM decode. Yani V341'in pack formatı bizim unpacker'la tam uyumlu.
