@@ -191,4 +191,7 @@ Bu turda da 3 hata yapıldı; üçü de aynı turda yakalanıp düzeltildi — d
 2. **v365c_rebuild.py çift döngü hatası:** ilk döngü `s[3]` (RSZ) değerini güncelleyince ikinci döngünün `if rsz == 0` koşulu düşmüş → bölüm tablosu hiç güncellenmeden "REBUILD tamam" yazıldı. Dış doğrulama (pefile ile yeniden açma) sayesinde yakalandı. Ders: ürettiğin dosyayı AYNI ARAÇLA yeniden açıp iddiayı kontrol etmeden "tamam" yazma (M4 kuralının bu turdaki somut örneği).
 3. **`| head -80` pipe kesmesi:** unpack scripti pipe'a yazdırılınca SIGPIPE ile rapor dosyası hiç yazılmadı. Ders: rapor üreten scriptler her zaman dosyaya yazar, terminal ayrı.
 
+
+4. **Yontemler.md üzerine-yazma hatası (V365, bu turun en öğretici hatası):** Yeni yazılan 219 satırlık A-K taslağı, repodaki 590 satırlık Y1-Y27 TAM kumbaresinin yerine push edilmiş (boyut 59050→17587 düşüşü remote doğrulamasında yakalandı — I2 protokolü kurtardı). Düzeltme: eski sürüm kurtarılıp V365 ekiyle birleştirildi (637 satır). Ders: mevcut bir belgeyi "güncelliyorum" derken önce HEAD'deki sürümü oku ve farkı BİRLEŞTİR; taslağı İKAME etme. (D7 sürüm-zinciri hatasının bu projedeki 3. tekrarı — tablonuz: V343 zip, V345 GUI, V365 Yontemler.)
+
 **Yandex Disk notu:** download API'si (7 varyant) auth duvarına takıldı; V312 kuralına uyarak captcha aşılmadı, **public sayfanın "İndir" düğmesi agent-browser (headless Chrome) ile normal şekilde tıklandı** → 477MB sorunsuz indi. Engel karşısında "yol değiştir" kuralının (C5) çalışan örneği.
