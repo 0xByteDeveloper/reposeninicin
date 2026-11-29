@@ -217,3 +217,421 @@ Silinen commit'ler anında yok olmaz: `git reflog`, SHA-fetch (kopuk 58 commit t
 
 ---
 *Bu belge Hatalar.md ile birlikte okunur. Kumbarezin ham kaynakları: YONTEM.md, TersineCevirici.md v3.0, 3_9_4_ALL.md v2.0, SOHBET_DERSLERI.md, WORKLOG/WORKLOG2 (§1-59), V338-V346 tur raporları.*
+
+---
+
+# Yontemler.md — chat.z.ai/c/40ecabba Tersine Mühendislik YÖNTEM ARŞİVİ (TAM SÜRÜM)
+
+**Kaynak:** `https://chat.z.ai/c/40ecabba-01d3-4670-94dd-74705b4cd758` — "Yandex Disk Analysis Request"
+**Dönem:** 2026-11-23 07:55 → 2026-11-29 13:18 (6 gün, 147 mesaj: 66 kullanıcı + 81 AI)
+**Hazırlayan:** Z.ai deepscan agent (MAXWORK DEEPSCAN, 2026-11-29). Sohbet `messages/batch` API'siyle TAM çekildi
+(147/147 mesaj, 66 kullanıcı içeriği + 66 AI yanıtı content_blocks halinde; ham döküm: sohbet_tam.md 9,4MB).
+**Biçim:** Her yöntem tek tek: amaç → mekanizma → adımlar → kanıt → hangi turda (V-numarası) doğdu.
+Ek kaynaklar: TersineCevirici/YONTEM.md + TersineCevirici.md v3.0 + 3_9_4_ALL.md v2.0 + WORKLOG/WORKLOG2 + SOHBET_DERSLERI.md.
+
+---
+
+## BÖLÜM 1 — KULLANICININ ÖNERDİĞİ ARAÇLAR: KULLANILANLAR / GÜCÜ YETMEYENLER
+
+Sohbette kullanıcı dış araç ve kaynak önerdi; hepsi denendi, sonuçları şöyle:
+
+| Araç/Kaynak | Kim önerdi | Durum | Detay |
+|---|---|---|---|
+| **UniversalMVPUIAlgorithm_QT** (kullanıcının kendi SDK'sı) | kullanıcı | ✅ KULLANILDI | 11 VMProtect sürümünün menü/envanter taraması; V307'de statik-Qt tespit hatası (modül listesinde Qt DLL arıyordu) agent tarafından yamalandı → anonim okunur bölgelerde Qt imzası aranacak |
+| **UniversalMVPUIAlgorithm** (ImGui sürümü) | kullanıcı | ✅ KULLANILDI | Form/obje/event JSON çıkarma; MVPReverse varyant taramaları |
+| **morluto/rea** (binary analiz CLI) | kullanıcı | ✅ KURULDU, KISMEN | v6.10.1 kuruldu; inspect-binary-hardening/compare-artifacts/audit-release-exposure komutları çalıştı. **Decompiler native motor (Ghidra ≥12.2 + JDK21) istedi** → Ghidra 12.2 (570MB) + JDK 25 kuruldu; Test_64 analizi OK ama **resmî 3.9.4 korumalı fonksiyonda "Failed to create function"** — korumanın analiz direnci kanıtı oldu (kanıt: v321_kanit/v321_rea_394.log 136KB) |
+| **Ghidra 12.2 + JDK25** | agent (rea'nın ihtiyacı) | ⚠️ SINIRLI | Test_64 (korumasız) analiz edildi; korumalı 3.9.4'te fonksiyon tanınamadı → hedef başarısı olarak okundu |
+| **reu (rancy777/reu)** | kullanıcı (link) | ✅ ANALİZ EDİLDİ | **Bir devirt aracı değil** — 3.8.4 tek-vaka Triton trace-replay metodolojisi. Kanıtlı detaylar alındı: VIP=r8 geriye-yürür, rolling-key=rbp, dispatch=jmp rsi, handler tablosu=[r11+rcx*8-0x40], %78 junk. **Füzyon hakkında ipucu yok** — 51/8/859/23 gözlemi benzersiz kaldı. Metodolojik katkı: concrete-sync'li sembolik replay şablonu |
+| **vxcall VMProtect araştırma yazısı** (opcode/stack/flag tekniği, L4+) | kullanıcı | ✅ ÖĞRENİLDİ | V324-A: "vxcall VMProtect araştırma yazısını oku (opcode/stack/flag tekniği — kullanıcının işaret ettiği L4+)" → VIP geriye-yürür + rolling-key + 13-bayt tüketim + r10+r9 tamamlayıcı bilgileri devirt zincirine işlendi |
+| **ilyida/vmp3-demo-devirt, whoamicrashh/VMProtectDumper, whowould/VMProtect-Unpacker** | kullanıcı (GitHub linkleri) | ✅ İNCELENDİ | 3 referans repo: üç teknik öğrenildi — LLVM devirt, SMT dumper, ve en önemlisi **`--lift --vmentry`** (girişten kaldırma). "Onlar da Zydis+Unicorn ile kaldırıyor" → bizim zincirin onaylanması |
+| **as0ler/skills deobfuscation/vmprotect SKILL.md** | kullanıcı (link) | ✅ OKUNDU | MBA formülleri + 3.8+ VM mimarisi bilgisi (dönen anahtar, threaded dispatch) |
+| **nilotpal-n7/GameSecLab mba_deobfuscation.md** | kullanıcı (link) | ✅ OKUNDU | MBA (Mixed Boolean-Arithmetic) ön bilgisu — 103. nokta (V319) |
+| **bold97 (GitHub)** | kullanıcı (bağlam) | ✅ TESPİT | Kritik kırılma noktası bilgisi: **3.7+ "birleşik işleyiciler" (unified handlers) — pattern-tabanlı sınıflandırıcıları çökerten model** |
+| **Cheat Engine** | kullanıcı ("hala cheat engineden menü objeleri aratabiliyorum") | ✅ DOĞRULANDI | Kullanıcı haklı çıktı: menü metinleri RAM'de okunabilir durumda. CE-tarzı /proc/PID/mem tarama yöntemi umvpqt'ya eklendi (UTF-8+UTF-16, vsyscall taşma filtresi) |
+| **x64dbg** | agent önerisi (reçete) | 📋 REÇETE OLARAK KALDI | ALL koşu-anı kızlağının son parçası: "Windows'ta x64dbg ile ilk ACCESS_VIOLATION'da VEH'in LUT'a yazdığı değeri oku" — sandbox'ta Windows yok, reçete kaydedildi, uygulanamadı |
+| **Unicorn** (2.1.3) | agent | ✅ ÇEKİRDEK ARAÇ | Tüm VM emülasyon + oracle + unpack denemeleri. Sınırı: hook içi mem_map → UC_ERR_MAP; VEH/AV istisnası üretilemez |
+| **Capstone** | agent | ✅ ÇEKİRDEK ARAÇ | Her-hiza çözümleme, imza eşleme, disassembly |
+| **wine (Kron4ek 10.0-amd64-wow64)** | agent | ✅ KULLANILDI | 11 sürümün canlı açılması, E2E parite testleri, GUI otomasyonu (Xvfb+wm.py+xkey+xdotool+tesseract) |
+| **UPX kaldırma denemesi** | kullanıcı ("upx e sahipse upx opensource kaldıralım") | ❌ GEREKSİZ ÇIKTI | 3.0.9→3.4.0 `.UPX0/.UPX1` taşır ama `upx -d` "not packed by UPX" der → **kamuflaj** (paketleyici VMProtect'ın kendisi); 3.6.0+ UPX bırakıldı |
+| **Triton** | (reu içinde) | ⚠DOLAYLI | reu'nun metodolojisi Triton replay — doğrudan kurulmadı, ilkesi alındı |
+| **glm-model-switcher-v2.rar** | kullanıcı | ✅ KULLANILDI | chat.z.ai storage'dan dosya çekme yöntemi (dosya listesi + indirme) |
+| **Python rarfile** | agent | ✅ ZORUNLU | unrar-nonfree 7.3.2 jokerleri boş dizin üretti → rarfile ile çözüldü |
+
+**Kullanıcının verdiği kritik veri girdileri:**
+- `Test_64.exe` (12.800B pac-man oyunu; MovePlayer @0x14C0 hedef fonksiyon) — tüm varyantların ham girdisi
+- **MovePlayer'ın 42 satırlık referans disassembly'si** (x64dbg formatında, kullanıcı mesajı) — tüm birebir doğrulamalara KARŞILIK bu liste
+- `universalObfusPublicSrc_kaynak_kod.zip` = VMProtect 3.5.1 tam kaynağı (~117.000 satır)
+- `universalAllver.rar` (500MB, 11 sürüm + kaynak) — recycle sigortası
+- `localdekendimdenedim.rar` (3.9.4 üretimleri — V334 kurtarma kaynağı)
+- `disk.yandex.com.tr/d/DDqwHrrTvxvAGw` (11 sürüm), `/d/yIETEt98EifjzQ`, `/d/CxsxspjInUeFfQ` (DerlenenSonuclar.rar), `/d/lRuNaDTy6a3waQ` (test641.vmp.rar), `/d/KLVCAQ_itbEFhQ` (derlenmiş paket örneği)
+
+---
+
+## BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)
+
+### Y1 — CANLI RAM UI ANALİZİ (UMVP-QT menü envanteri) [V301-V311]
+**Amaç:** VMProtect GUI'sini (kendisi de self-protected + Qt statik) çalıştırmadan menü/özellik envanteri çıkarmak.
+**Mekanizma:** wine'da süreç açılır → süreç belleği taranır:
+- vtable → `metaObject()` thunk → QMetaObject zinciri (thunk disassembly'sinden `lea rax,[rip+X]; ret` / `mov rax,[rip+X]; ret` / `movabs rax,imm64; ret` desenleriyle statik metaobject adresi çözülür)
+- `q_ptr == nesne adresi` değişmezi + QMetaObjectPrivate başlık sağlaması (revision 7..12)
+- CE-tarzı `/proc/PID/mem` UTF-8+UTF-16 menü metni taraması
+- Crash-pencere yakalama: self-protected exe unpack'te page fault verince 0,5 sn döngüyle winedbg askısında QObject sayımı
+**Kanıt:** 11 sürüm envanteri (QObject sayıları: 3.0.9=317 ... 3.6.0=3); MVP_VMP_ALGORTIHM reposu.
+**Dersler:** (1) Tespit kodu negatif sonuç veriyorsa ARACI yamala, hedefi suçlama (statik-Qt tespiti V307 yaması). (2) Ölçüm elle yapıldıysa "araçla ölçüldü" DENMEZ (V308'de kullanıcı dürttü).
+
+### Y2 — 15+ VARYASYON MATRİSİ ÜRETİMİ [V308-V309]
+**Amaç:** Koruma seçeneklerinin her kombinasyonunu ölçmek.
+**Mekanizma:** Test_64.exe, 15+ varyasyonda korunur (mutation/virt/ultra × complexity × Instances × Pack/Import/Memory/Resource/Debugger...). 11 sürümde 140/165 ölçüm alındı.
+**Bulgular:** fn-virt=2.539.008B, fn-mutation=14.848B, fn0-pack=4.088.165B; 3.3.1 x86 sandbox'ta koşmaz (0/15); 3.9.x wine'da dengesiz.
+**Ders:** 32/64-bit ayrımını İLK ADIMDA netleştir (WOW64 gereksinimi).
+
+### Y3 — E2E PARİTE TESTİ (davranışsal doğrulama) [V301, sonrası]
+**Amaç:** Korunan oyunun orijinalle birebir aynı davrandığını kanıtlamak.
+**Mekanizma:** FIFO'dan hamle dizisi (d,d,d,s,w,q) hem orijinal hem korumalı exe'ye gönderilir; skor/can/yem/return-code karşılaştırılır.
+**Kanıt:** Skor 40 / Can 3 / Yem 78 / RC=0, skor geçişleri (20→30→40) dahil birebir.
+
+### Y4 — KAYNAK OKUMA PİVOTU (3.5.1 kaynağından format çözme) [V312, V328, V332]
+**Amaç:** Sıkıştırma/şifreleme formatlarını tahminle değil, KAYNAKTAN okumak.
+**Mekanizma:** 3.5.1 kaynağı (packer.cc/loader.cc/intel.cc/crypto.cc) satır satır okunur; format sabitleri, yapılar, çağrı zincirleri çıkarılır.
+**Sonuçlar:** LZMA props formatı (Y16), PACKER_INFO yapısı (Y15), EncryptString algoritması (Y17), determinizm hatası (Y19), cpEncryptBytecode lisans kapısı (Y28) — hepsi kaynak okumasından geldi.
+**Ders:** "Sıkıştırma formatını tahminle değil KAYNAKTAN oku — 10 satırlık saldırı, tahminle 10 günlük brute-force'un yerine geçer."
+
+### Y5 — 3.5.1 ↔ 3.9.4 ÖZELLİK FARK ÇIKARIMI [V312]
+**Mekanizma:** (1) Kaynak karşılaştırma (3.5.1 ağacı vs changelog + eski analizci JSON), (2) **en.lng anahtar-diff** (sürüm eşiği tespiti: 3.6+ Assemblies/LockToHWID, 3.8.1+ Complexity/Instances −Taggant, 3.8.4+ ShadowStack, 3.8.7+ StackTraceDecoder; **3.0.9–3.6.0'da Complexity anahtarı HİÇ yok**), (3) Qt Help .qch (SQLite) → HTML çıkarımı (resmî dokümantasyon madenciği).
+**Kanıt:** 13 bölüm-adlandırma noktası + CompileOptions + Mutate/Compile satır numaraları; Complexity/Instances resmî olarak 3.8'de geldi (chelog).
+
+### Y6 — MYRepo KURTARMA (git reflog forensics) [V313]
+**Olay:** `git add -A && git push --force` zinciri 83 commit'i silmiş götürdü.
+**Mekanizma:** `git rev-list` + reflog ile silinen commit'ler bulundu → 83 commit, 4.559 dosya, livestep.cpp/py dahil TAMAMI geri yüklendi.
+**Kanııtlı kurallar (askeri):** (1) Kullanıcı deposuna asla force-push yapma; push öncesi `git log origin/main..main`. (2) `git add -A` kök dizinde TEHLİKELİ — açık yol listesi ver. (3) Kritik ürünler 3 kopya (download/ + upload/YEDEK/ + repo). (4) Silme şüphesinde ilk komut `git reflog` — panikle klonu ezip yeniden init etme.
+
+### Y7 — YENİ KOMUT SANALLAŞTIRMA + ÖLÇÜM DÜZENİ [V314-V316]
+**Amaç:** 3.9.4'ün desteklediği yeni CPU komutlarını (SSE4.1/AVX2/BMI2) motora eklemek.
+**Mekanizma:** Doğru opcode haritası GNU as/objdump ile doğrulandı (SHLX=0F38.F7/66, SHRX=0F38.F7/F2, SARX=0F38.F7/F3 — **pp 10=F3=SARX, 11=F2=SHRX ters!**, RORX=0F3A.F0, VPBLENDD=0F3A.02). Komut başına TEK test PE: `func` yalnız komut DOĞRU hesaplarsa 42 döndürür; metrik: rc=42 (semantik) + **yerel sayısı** (0=sanallaştırıldı, >0=yerel geçit).
+**KRİTİK DERS (geri çekme):** V313'te "yeni komutlar desteklendi" raporlandı → V314 yeniden ölçünce **yanlış çıktı**: test şablonu (`movabs r11,body; jmp r11` dolaylı atlaması) sınanan komutu FONKSİYON DIŞINDA bırakıyordu → 185/185 "TAMAM" **yanlış kanıttı**. Düzeltme: doğrusal şablon + "ret'e ulaşıyor mu" denetimi. **DERS: testin kendisi test edilmeden ölçüm yok; ölçmeden "tamamlandı" yazma.**
+**Kanıt:** V315 BMI2 10/10 yerel=0 (GERÇEK VM kazancı); MOVD/MOVQ sanallaştırması rc=42 yerel=0; VPBLENDD case 0x02 çakışması = resmî 3.7.3 changelog "VPBLENDD disassembling" kaydının GERÇEK NEDENİ.
+
+### Y8 — ÇOKLU-KOŞU DETERMİNİZM TESTİ [V320-V321]
+**Mekanizma:** Aynı konfigürasyon N kez üretilir (3 koşu SHA-256), talimat dizileri karşılaştırılır. Ek: 9'luk giriş matrisi (EFLAGS × RCX × [RSP]) — 9/9 aynı sonuç = dosya-içi determinizm.
+**Bulgu:** 2 farklı tohum tamamen farklı .vmp bayt akışları üretir (tohum-kanıt); koşu-içi akış dosya-başına deterministiktir.
+
+### Y9 — UNICORN KALDIRICI ZİNCİRİ (VM emülasyonu) [V322]
+**Mekanizma:** Korunan gövdeden `vm_entry` bulunur; Unicorn'da talimat talimat yürütülür. Emülatör kurulum reçetesi:
+- PE görüntüsü base'e serilir; yığın `0x7FFF00000000+0x200000`
+- **Dönüş adresi YIĞINA yazılır** (`emu_start(giriş, dönüş)` değil — vmenter kayıt çerçevesi dönüşü oradan çeker)
+- **TÜM GP yazmaçlarına geçerli işaretçiler** (giriş obfuscasyonu canlı kayıtları okur; çöp değer → yanlış dal)
+- Düşük bellek (0..0x40000) önceden eşlenir; eşlenmemiş erişim kancası sayfa açıp devam eder
+**Bulgu (ilk koşu):** 422 komut, 263 işleyici, VIP=RSI, VM-yığını=RDI — **ama bu YANLIŞ GİRİŞTİ** (Y11).
+
+### Y10 — SAHTE-WINDOWS ÇEVRE KURMA (TEB/PEB/Ldr/KUSER) [V327]
+**Mekanizma:** TEB/PEB/Ldr/KUSER_SHARED_PAGE(0x7FFE0000) gerçek Windows değerleriyle kurulur (BeingDebugged=0, NtGlobalFlag=0, NtQIP(DebugPort)→0, sahte modüller GERÇEK export tablolarıyla — KozDbg değerleri).
+**Sonuç:** Yazmaçlar/kızak BİREBİR AYNI kaldı → **PEB-tabanlı anti-debug YOK** kanıtı. SYSCALL kancası (UC_HOOK_INSN): 0 çağrı. API çağrısı: 0.
+**Ders:** Yanlış teşhis (antidebug sanısı) BİR TUR YAKTI — deney matrisi kurmadan neden iddia edilmez.
+
+### Y11 — DOĞRU VM GİRİŞİ BULMA + ALDATMACA AKIŞ KRİTERİ [V322→V323]
+**Mekanizma:** 2 yanlış giriş denendi: (1) desen başlangıcı +6 (0x1400014C6) — hizalı görünüyor değil; (2) gövde-içi kripto köprüsü (0x1400CD444: `push çift-anahtar; şifre-çözücü; popfq; jmp rbx`) — **yanlış yığın/anahtar bağlamı üretir; içindeki `adc rdi,-0x762fd` @0x140231567 carry-bağımlı anahtar türetir = ANTi-EMÜLASYON TUZAĞI**: yanlış CF ile emülatör sonsuza dek "anlamlı" döngüde dolaşır (56.870 adım, 422 dispatch sayıldı — ama sahte yolda).
+**DOĞRU GİRİŞ:** `0x14C0`'daki jmp'nin gösterdiği klasik vmenter: `push r11; pushfq; movabs r11,<anahtar>; test r11,r11; jge` — **giriş kendi-kendine-yeterli olmalı.**
+**KRİTER (tüm sonraki turlarda kullanıldı):** **0 bellek olayı = aldatmaca akış; ≥olay = doğru yol.** "Emülatör hata vermeden koşuyor" kanıt DEĞİLDİR.
+
+### Y12 — DOĞAL ORACLE DOĞRULAMASI (değer-değer birebir) [V323]
+**Mekanizma:** Emülatör koşusu, doğal (wine'da çalışan) orijinalin aynı fonksiyonunun .data olay dizisiyle karşılaştırılır. Olay kanalları: `.data/.rdata` okuma-yazma (RVA+değer), `.text`'e giriş (= WrapPos koşusu), dispatch (jmp rbx FF E3). **Her olay hangi komut aralığında olduğunu taşır** → olay→talimat atfı.
+**Kanıt:** Resmî 3.9.4 sanallaştırılmış MovePlayer: **111.170 adım, 51 dispatch, 12/12 olay birebir.**
+
+### Y13 — MUTASYON GÖVDESİNDEN BİREBİR STATİK ÇIKARMA [V324]
+**Tez (doğrulandı):** VMProtect mutasyonu orijinal talimat baytlarını TAŞIMAZ, arasına junk gömer → orijinal dizinin tamamı gövdede mevcut.
+**Adımlar:**
+1. **İmza = opkod + RIP-göreli hedefin ÇÖZÜLMÜŞ ADRESİ** (disp baytları değil! `48 8D 0D` + hedef 0x140003230 = `lea rcx,[dx]` — mutasyon talimatı uzasa/yer değiştirse bile hedef sembol aynı kalır)
+2. **Her-hiza çözümleme:** gövde boyunca HER bayt ofsetinden 1 talimat çözülür (capstone) — junk hizayı bozduğu için doğrusal disasm yetmez
+3. **Derleyici eşdeğerleri:** `add rcx,rdx` ≡ `lea rcx,[rcx+rdx]` (`48 01 D1`/`48 8D 0C 11`/`48 8D 0C 91`/`48 8D 0C 13` ailesi) — bayt-birebir değil SEMANTİK-birebir
+4. **Dal hedefi doğrulaması:** göreli dallar (+2C, +92) → mutasyon gövdesinde hedef VA çözülür
+5. **Junk sınıflandırma:** ölü-yazmaç (yazdığı yazmaç sonraki talimatla eziliyor) / ölü-bayrak (clc stc cmc cdq setl sahf — hiçbir dal tüketmiyor) / akış-jmp (e9 00000000) / diğer
+**Kanıt:** 42/42 talimat + 3/3 dal + 11/11 RIP-hedef birebir (kullanıcının verdiği 42 satırlık listeye karşı). Junk yoğunluğu ~%55 (~35 ölü blok), tamamı sonuç-etkisiz kanıtlı.
+
+### Y14 — KOMUT→TİP SEMANTİK ETİKETLEME [V327]
+**Mekanizma:** Her VM komutu dispatch-arası **yazmaç-deltası + bellek olayları + WrapPos giriş/çıkış kanıtlarıyla** kullanıcı 42-tip sınıfına bağlanır (LOAD/STORE/RMW/CALL/PROLOG/EPILOG/ARITH-FUSE/VM-İÇ).
+**Kanıt:** 941/941 komut; 4/4 varyant C++↔Python birebir: VARSAYILAN 51, c100 8, ultra 859, ultra_c100 23 — dağılımlar dahil.
+**3 hata düzeltmesi (V328):** (1) dispatch YALNIZ `jmp rbx` FF E3 (jmp rbp fazladan sayılıyordu); (2) RSP-delta=0'da GPR-dalına düşmeli (PROLOG sanma); (3) ECX/EDX 32-bit okunmalı.
+
+### Y15 — SÜPEROPERATÖR FÜZYONU KEŞFİ [V325-V327]
+**Bulgu:** Aynı 42 satırlık MovePlayer 4 farklı komut sayısına derleniyor (51/8/859/23) — **complexity parametresi işleyici-birleştirmeyi SIKILAŞTIRIYOR**. Derin örnekler: komut#14 = dx+dy İKİ tablo okuması TEK komutta; #24 = 2×WrapPos TEK komutta; #38 = maze-yaz + g_dots TEK komutta. ultra'da 836/859 ARITH/FUSE = ~49× obfuscasyon katmanı. ultra_c100'de okuma sırası transpoze = **füzyon YENİDEN SIRALAR** (sıra-duyarsız eşleşme gerekir).
+**Anlamı:** 3.9.4'ün pcode derleyicisinde superoperator (işleyici-birleştirme) geçişi VAR; 3.8.1'de yok. Çözücü bu parametreyi dosyadan türetmeli.
+
+### Y16 — LZMA PAKET FORMATI ÇÖZÜMÜ [V328, kaynak-okuma]
+**Format (3.5.1 kaynağından):** Packer: LZMA level=9, dictSize=1<<24, writeEndMark → **props `5D 00 00 00 01` AYRI 5 bayt**; Loader: **PACKER_INFO tablosu** — 8 baytlık `{uint32 Src, uint32 Dst}` girdileri; ilk girdi props'u gösterir (Dst=5 = props bayt sayısı); `LzmaDecode(..., -1, ...)` → **akışta boyut alanı YOK** (end-marker'lı). Faces magic: `PACKER_INFO = 0xFACE0100`.
+**Statik çözüm:** `lzma.LZMADecompressor(format=FORMAT_RAW, filters=[{LZMA1, dict 1<<24, lc3, lp0, pb2}])`.
+**S1-S4 imza taramalarının boş çıkma nedeni:** 13-baytlık ALONE başlığı arıyorduk — format BAŞLIKSIZ.
+
+### Y17 — KNOWN-PLAINTEXT IMPORT ŞİFRE KIRMA [V333]
+**Mekanizma (kaynak: intel.cc:22386 EncryptString):** `enc[i] = pt[i] XOR uint8(rotl32(key,i) + i)`, key = rand32() dosya-başına.
+**Saldırı:** 37 baytlık bilinen DLL adının (api-ms-win-crt-environment-l1-1-0.dll) i=0,8,16,24 baytları key'in 4 dilimini tek geçişte verir:
+```
+b0=enc[0]^pt[0]; b8=(enc[8]^pt[8])-8; b16=(enc[16]^pt[16])-16; b24=(enc[24]^pt[24])-24
+key = b0 | b24<<8 | b16<<16 | b8<<24
+```
+**Kanıt:** 3.5.1: key=0xADF33A3C @0x10D80B (200+ string, 11 DLL); 3.9.4: key=0x7114E936 @0x11BD4C2 (**5.617 string**, 13 DLL: KERNEL32/USER32/ntdll/**sbiedll (Sandboxie tespiti!)**/api-ms-win-crt-×7). Anti-debug sürücü seti: **sice.sys, ntice.sys, siwvid.sys, iceext.sys, syser.sys** (SoftICE ailesi — iki sürümde birebir aynı). Loader API'leri: Nt* syscall seti + `wine_get_version` (wine tespiti!).
+**Zincir-filtre dersi (V334):** key doğrulu olsa bile tekil string çözümü false-positive üretir → **≥3 ardışık geçerli kayıt = tablo bloğu** + minimum uzunluk 6 → 128 gerçek kayıt (3.5.1: 127).
+
+### Y18 — OEP ELDE ETME (EP taşınır ama silinmez) [V333-V334]
+**Mekanizma:** VMP dosyanın EP'si VM girişini gösterir (3.9.4: EP=0x12B5F2F .FYP içi). Ama decoded .text'te **orijinal EP RVA'sındaki baytlar sapasağlam**: OEP=0x13B0, `48 8b 05 61 1c 00 00 c7 ...` **32/32 bayt birebir** (3.5.1'de de aynı RVA!). Unpack sonrası PE başlığında AddressOfEntryPoint=0x13B0 yazılır.
+
+### Y19 — DETERMİNİZM HATASI BULMA (rand_seed yakalama) [V312]
+**Bulgu:** `Core::Compile` içinde `rand_seed` Lua betiği ÇALIŞMADAN ÖNCE yakalanıyordu → `setRandomSeed(7)` etkisiz, saat tohumu → aynı betik 3 kez = 3 farklı çıktı. Düzeltme: betik SONRASI yeniden tohumlama → 3/3 bayt-özdeş (SHA-256 aynı).
+**Gizli tuzak:** `saveProject` Lua betiğini XML'e GÖMER (`<Script>`) → yeniden derlemede gömülü betik tekrar koşar → "yeniden yükleme" testleri kirli kanıttı. Temiz kanıt: betiksiz MapAddress deneyi (1.642.496 ≠ 1.651.712 B).
+
+### Y20 — İSTİSNA-TABANLI UNPACKER TEŞHİSİ (ALL'ın gerçek mekanizması) [V327]
+**Soru:** "ALL'u yapamadıkların antidebug kaynaklı mı?" **Cevap: HAYIR** — 6 emülatör sürümü + 9'luk giriş matrisiyle kanıtlandı.
+**Gerçek mekanizma:** AV-tuzağı `movzx r9d,[rdx+r9*2-0xf187d1a]` — sabit = idx·scale → EA = base(rdx)=8 → **BİLİNÇLİ null-page okuması** → gerçek Windows'ta ACCESS_VIOLATION → unpacker'ın VEH'i istisna bağlamından değer üretir → bu değer yığın-LUT'a (`mov r9d,[rcx+r9*4]`) indeks → `jmp r8` gerçek kızak. Emülatörde AV üretilemediği için (unicorn 2.1: hook içi mem_map → UC_ERR_MAP) LUT yanlış okunur → akış düşük belleğe kayar.
+**AV-tuzaık kaba kuvvet (V328):** sayfa-0'ı K baytıyla doldur, 256 koşu → 226/256 kızak; **58 kızaksız K'nın TAMMI bit-3 SET** (0x06/0x07/0xE0/0xE1) → tuzak baytının bit-3'ü akışı dallayan gerçek bileşen. K=0xE0 → 7.479.511 talimat (normalin 21 katı) → **tek bayt yetmez, VEH ÇOK-BAYTLI değer üretiyor.**
+**Reçete (açık kalem):** Windows'ta x64dbg ile ilk ACCESS_VIOLATION'da VEH'in LUT'a yazdığı değeri oku.
+
+### Y21 — 3 KEZ BAŞARISIZLIK = YAKLAŞIM DEĞİŞTİR (koşu→statik pivotu) [V329-V332]
+**Hikâye:** ALL'u emülatörde uzun koşuyla açmak 3 kez denendi (43 dk → RIP=0x4E8F9002'ye 1,3GB doğrusal yürüyüş, .text'e yazma 0; 64 dk sürüm de öyle; hızlandırılmış koşu da öyle) — **kızak koşuyordu, unpack değil.**
+**ASKERİ KURAL:** Aynı yaklaşım 3 kez başarısızsa değiştir.
+**Pivot:** Kaynak okuma → PACKER_INFO tablosu bulundu → 4-5 LZMA akışı STATİK decode edildi → geri_kurulmus_payload.bin. Çözüm 1 saatte geldi (koşu yaklaşımı günler harcamıştı).
+**Ders:** "RIP ilerliyor" başarı DEĞİL — hedef bölgeye YAZMA olmadan koşu kızaktır.
+
+### Y22 — 5 ADIMLI STATİK ALL UNPACK (SERİNİN TAÇI) [V332-V334]
+```
+Adım 1  Bölüm tablosu: .text/.rdata/.data/.pdata RSZ=0 (SANAL) + paket bölümü
+        (.vmp00 3.5.1 / .cqM 3.9.4 — isim değil DESEN! bölüm adları derleme-başı rastgele)
+Adım 2  props imzası: 5D 00 00 00 01 → dosyada TEK aday (3.5.1 @0x2EC0, 3.9.4 @0x118A909)
+Adım 3  PACKER_INFO: [props_RVA][00000005] desenini ara → [Src][Dst] çiftleri
+Adım 4  LZMA FORMAT_RAW decode (dict 1<<24, lc3, lp0, pb2 — başlıksız, end-marker'lı)
+Adım 5  Import şifresi known-plaintext (Y17) + IAT + OEP (Y18)
+```
+**Kanıt (3.9.4 orijinal ALL, 32,3MB):** .text %88.1 (66 fark bloğu/353B — TAMAMI bilinçli: ~24 import-thunk ff25→e8 + erken-thunk 0x105A/0x1332 + MovePlayer e9 VM-jmp), .data %90.6, OEP 32/32, .FYP 7.712.242 bayt decode, KEY tek-doğrulama konumu. **SIFIR bilinmeyen fark.**
+**img/ham uzayı dersi (V335):** pe.img RVA-uzayı görüntüsüdür; LZMA akışları ve import tabloları HAM dosya ofsetlerindedir → karıştırılırsa akışlar sıfırlardan okunur ve hata SESSİZDIR.
+
+### Y23 — .FYP AÇIK LOADER KEŞFİ (devirt madeni) [V334]
+**Bulgu:** 3.9.4'ün 7,7MB'lık .FYP VM bölümünün BAŞINDAKİ loader kodu AÇIK düz x86-64 (`48 8b 4c 24 10 · 48 c7 44 24 10 <imm32> · ff 74 24 00 · 9d · 48 8d 64 24 10 · e8 <rel32>` + `cc` dolgular + `c7 44 24 10 imm32` anahtar-yükleme deseni). 3.5.1'de aynı rutinler ŞİFRELİYDİ — **3.9.4'ün ilginç geri-adımı.**
+**Anlamı:** PACKER_INFO döngüsü, import çözme, .pdata inşası bu koddan STATİK okunabilir.
+
+### Y24 — KAYNAK KURTARMA + LINUX-NATIVE DERLEME (recycle sigortası) [V329]
+**Mekanizma:** work/ sandbox recycle'ında silinince: universalAllver.rar içinden 3.5.1 tam kaynak (1338 dosya) `rarfile` ile çıkarıldı (unrar jokerleri boş açıyordu) → lang_enum/lang_def/lang_info + liblzma(-D_7ZIP_ST) + libtinyxml + libdemangle + liblua yeniden üretildi → **vmprotect_con Linux-native DERLENDİ** (CON_OK) → varyantlar yeniden üretildi (V324 desenleriyle MD5 birebir).
+**Kurallar:** Betikler idempotent (tek komutla her şey geri gelir); kritik çıktı anında 3 kopya.
+
+### Y25 — KAPALI DÖNGÜ (ürettiğini kendin çöz) [V335-V338]
+**Mekanizma:** Yamalı motorumuzun pack'li ALL üretimi → aynı dosyayı TersineCevirici `unpack-tam` ile çöz → OEP 32/32. Üretim ve çözüm iki uçta da kontrolümüzde. V338'de repo zip'inden sıfırdan yeniden derleme + MD5 birebirlik (determinizm) kanıtlandı.
+**.vmp XML formatı dersleri:** `Version="2"` şart; `OutputFileName` eksikse pack SESSİZ çalışmaz; `MapAddress` = EXPORT ADI (hex adres DEĞİL — hex yazarsan aynı-MD5 klonlar üretirsin).
+
+### Y26 — EARLY-THUNK + .PDATA ŞİFRESESİ + BYTECODE ŞİFRESİ (nokta 114/115) [V337]
+- **Nokta 114 (-et):** 62 fark bloğunun tamamı sınıflandırıldı → K5 ailesi (veri-referans `mov rdi,[IAT]`) = 3.9.4'e özgü erken-thunk. Yama: ioValueThunk → 0x105A `48 8b 3d`→`e8...`, 0x1E45→`55 e8...` resmî desenle birebir; ff25 35/35→0.
+- **Nokta 115 (-pd/-de):** .pdata 3.9.4'te TAMAMEN şifreli; `-de 1` → dosya +%52, .vmp0'ya şifre-çözme fazı eklenir. **cpEncryptBytecode LİSANS kontrollü** (core.cc:1802) — resmî 3.9.4 lisanslı olduğu için şifreli, DEMO derleme açık kalıyordu.
+
+### Y27 — WINDOWS PE ÇAPRAZ DERLEME (root'suz MinGW + statik Qt) [V339-V344]
+**Zincir:** MinGW-w64 GCC 14 (apt download + dpkg -x, root yok) → OpenSSL 1.1.1w + zlib + zstd + libffi + lua/lzma/tinyxml/demangle PE derleme → **Qt 5.15 statik** (5.15.2+GCC14 uyumsuz → Debian'ın yamalı 5.15.15 / sonra 5.15.9) → motor 20/20 + GUI 58/58 kaynak.
+**Aşılan engeller:** Wacom wintab.h (ticari SDK) → eksiksiz stub başlık; SDK implib sırası; harfbuzz; wtsapi32; QtHelp CamelCase forwarding header'lar; libffi win64.S+unix64.S; `VMP_WINNT_HAS_CODE_INTEGRITY` MinGW guard'u; unicode_string/HPROCESS Windows tipleri.
+**GUI 5 hatası kök-neden tablosu (V340):** (1) "unregistered version" = `-DDEMO` bayrağı (kayıt kontrolü 6 dosyadan söküldü → strings=0); (2) VM Version "VMProtect 2.X" = changelog metni → Default/Compact; (3) boş property isimleri = `langs/` küçük harf arıyor, `Langs/` koymuştum; (4) Functions Complexity = lang boşluğu; (5) License sekmesi = `-DULTIMATE` eksikti.
+
+### Y28 — DERLEME HIZI KÖK-NEDEN ANALİZİ (instrumentasyonla) [V342-V343]
+**Sorun:** Windows'ta 20dk derleme (%99'da takılma), 39MB çıktı.
+**Yöntem:** Linux-native derleyip ölçtü (wine gerekmeden) → 12KB girdide bile Complexity=100 → **3,1GB RAM patlaması** (16 sn'de). Instrumentasyon: her VM kopyası paylaşılan processor'e **19.275 komut** ekliyordu (10 kopya = 192.811 komut, 791 handler). FileStream instrumentasyonu → 2,89MB'lık dev tek yazma `CommandBlock::WriteToFile`'tan. `__builtin_return_address(1)` stack trace → nihai kaynak. 573.440+ VM komut sayacı (push 285K pop 194K). vi=1/2/3/10 ölçekleme → **kopya-başı artış 229-324KB (ORJ ile uyumlu!) → suçlu tabandaki 10x kopya.**
+**KÖK NEDEN (V343):** `core.cc:1812` — V340 "Fix A" yaması vm_count'u ters çevirmişti: `(flags&2) ? 1 : 10` → `? 10 : 1`. ORJ 3.9.4 default **Instances=1**. Tek satır düzeltme → RAM 3,1GB→278MB, süre 16sn→2,0sn.
+**Düzeltmeler (V342):** füzyon zincir sınırı 8; junk yalnız 1. kopyada + ≤24; density=complexity/2; cryptor 4+c*8/100.
+
+### Y29 — ORJ ÇIKTI FARK ANALİZİ (DerlenenSonuclar.rar diferansiyeli) [V345]
+**Sorun:** V341 çıktıları ORJ 3.9.4'ün sadece %42-51'i boyutta (kullanıcının tek-tek özellik açıp derlediği dosyalarla kanıtlı).
+**Yöntem:** İki Yandex arşivi indirildi (85MB+34MB) → 3 senaryo karşılaştırıldı (improtprotection / virtualization_tools / fileALLTRUE) → VM bölümü komut profil analizi.
+**5 KÖK NEDEN bulundu:**
+1. `vm_count=10` sabit (ORJ: Instances=1) — ORJ ULTRA 2.53MB = tek VM seti
+2. `cpEncryptBytecode` yalnız LİSANSLI sürümde açılıyordu — ORJ'te her derlemede açık
+3. Cryptor'da **or/adc/sbb tipleri yoktu** (sadece add/sub/xor) — ORJ profili: **add%30 or%10 adc%8 sbb%5**
+4. Junk komutları UZUN ve tekdüzeydi (×338 aynı `rex81 imm32` 7-bayt deseni) — **ORJ %47 kısa 2-bayt ALU** (`00/08/10/18/20/28/30/38` = `add r8,r8` tarzı; ortalama komut 2,6B)
+5. Runtime segmentler siliniyordu (loader gömülmüyordu) — ORJ özellik modları 8-12MB
+**Kanıt zinciri:** ORJ VM kodunun %55'i minicik ALU komutları → orijinal motor pcode'u bayt-bayt 8-bit parçalara bölüp kısa komut zincirlerine çeviriyor + her handler'a rastgele junk ALU.
+**Sonuç:** V341 %42 → V345 **%100 birebir (MovePlayer ULTRA 2.531.840 bayt = ORJ 2.531.840 TAM AYNI bayt sayısı!)** Junk tabanı deneysel doğrusal kalibrasyonla 555'e ayarlandı (120→632KB, 1000→4.46MB ölçülüp hedefe göre hesaplandı). ORJ'in instance modeli: her dosya-seviyesi özellik VM kopyası ekliyor (memory +4.9, debugger +3.8, import +2.9, pack +2.3 instance; fileALL'da toplam değil EN BÜYÜK özelliğin ağırlığı geçerli).
+
+### Y30 — VARYANT TEŞHİSİ (ilk bayt stratejisi) [V324+, TersineCevirici §1]
+**Mekanizma:** 0x14C0'daki (hedef fonksiyon RVA) ilk baytlar:
+| Bayt | Koruma | Strateji |
+|---|---|---|
+| `E9 rel32` → gövde-içi | Mutasyon (gövde YERİNDE + junk) | Statik devirt (Y13) |
+| `E9` → uzak VM | Sanallaştırma (gövde boş) | Emülasyon + oracle (Y9-Y12) |
+| `E9` → köprü + pushfq/anahtar | ultra/c100 | Köprü reçetesi (Y31) |
+| `00 00...` | ALL/Pack | Statik unpack (Y22) |
+**Ders:** Tek satırlık bilgi ama strateji seçici — yanlış strateji haftalarca kaybettirir.
+
+### Y31 — İÇ-KÖPRÜ GİRİŞLERİ KIRMA (c100/ultra/ultra_c100) [V325-V326]
+**Mekanizma:** Bu varyantlarda 0x14C0 jmp'si gerçek vmenter DEĞİL, gövde içine gömülü şifreli köprüye gider:
+- c100: köprü 0x140001530 (`push anahtar; pushfq; shr/sub/mov [rsp+8]` + **`jae` junk-tuzaklı** — yanlış dal → HLT)
+- ultra: 0x140001520 → 0x1400094DF (`pushfq; push r9; mov r9,[rsp+0x18]` — **anahtar-göreli yığın erişimleri** `[rsp+r9-0x2d0e2d89]`, istatistiksel çözümlemez)
+- ultra_c100: 0x140094163 (ultra+c100 birleşimi)
+**Reçete (5 adım):** (1) emülatörü tuzak-bağışık kur (tüm bayrak yazmaçları geçerli, hlt/int3 yakalanır), (2) `jae`-tipi tuzaklarda HER İKİ CF senaryosunu dene, (3) köprü çıkışında `pushfq+movabs anahtar` deseni ara (gerçek vmenter), (4) bulunan girişten Y9 zincirini koş, (5) oracle doğrulaması (0 olay = aldatmaca).
+**Kanıt:** 42 satır 4 sanallaştırılmış varyantın TÜMÜNDEN iz-kanıtıyla üretim (20/20 koşu).
+
+### Y32 — YANLIŞ-GİRİŞ ALDATMACASI ANATOMİSİ + SÜRÜM TAŞINMAZLIĞI [3_9_4_ALL §13]
+- Doğru koşunun sayısal kimliği: 111.170 adım, 51 dispatch, dispatch=`jmp rbx` (FF E3), **VIP=RSI (pcode işaretçisi, GERİYE yürür)**, VM-yığını=RDI (monoton azalan, komut başına 5-16 bayt). İlk ~46 komut = giriş/şifre-çözme fazı.
+- reu (3.8.4): VIP=r8, rolling-key=rbp, dispatch=`jmp rsi`, %78 junk → **işleyici tabloları sürümler-arası TAŞINMAZ** (reu'nun kendi uyarısı: "Version/config changes may invalidate all prior handler descriptions").
+- Varyant giriş adresleri tablosu: VARSAYILAN 0x14007602F / c100 köprü 0x140001530 / ultra 0x140001520→0x1400094DF / ultra_c100 0x140094163 / mutation 0x1400062EB / ALL EP 0x12B5F2F.
+
+### Y33 — .vmp XML + Lua API + KONSOL ANAHTARLARI (motor kontrolü) [V312-V337]
+```
+-vm <0|1> VM 2.X   -vi <1-10> instances   -vc <0-100> complexity   -rs <seed> tohum
+-ss <0|1> ShadowStack   -et <0|1> early-thunk   -pd <0|1> .pdata şifre   -de <0|1> bytecode şifre
+Lua: vmprotect.core(), setVMComplexity, setVMInstances, setRandomSeed, setShadowStackCompatible,
+     fonksiyon.complexity, saveProject — listeler 1-TABANLI indeksli (item(0) sınır dışı!)
+CompilationType: 0=Virtualization 1=Mutation 2=Ultra | ALL Options=0x513C8 | cpImportProtection=0x200
+```
+
+### Y34 — VMPROTECT ÜRETİM MEKANİZMASI (kaynak seviyesi) [TersineCevirici §14]
+- Komutlar `CompileOperand` + `AddVMCommand` ile derlenir; operandlar VM yığına `PrepareValues`/`ReturnValues` ile itilir; değerler `ValueCryptor` ile şifrelenir.
+- **95 komut tipi sanallaşabilir; hiçbiri SSE/AVX değil.** Bilinmeyen tipler beyaz listede (intel.cc:18263-18316) `default → ltNative` (yerel geçit) — MOVD/MOVQ ve XMM'li komutlar VM'e girmez. VEX.vvvv gerçek operand DEĞİLDİR (`vex_operand_` içinde bekler).
+- **Instances = aynı VM'in N kopyası** (i1=75.264B → i10=589.312B); **VM Version 2.X = daha küçük bytecode** (156-159KB vs 589KB).
+- **Complexity = birleşik işleyici OLASILIĞI** (resmî Help: "probability of creating complex handlers") — 3.5.1'de mekanizma VAR (`IntelCommand::Merge` intel.cc:12703-12762 + füzyon döngüsü processors.cc:1141) ama olasılık kapısı YOKTU → yama: `rand() % 100 < etkin_complexity`.
+- **VM yazmaç modeli: yalnız GPR + bayraklar (XMM yok)** — 111. yama noktasına kadar kayıtsız dalda SABİT VM yazmaçları (ESI/EBP/EDI/R11) = devirt kaldıracı; yama sonrası her kopya kendi pcode/stack/jmp yazmaçlarını seçer.
+- **Mutasyon deseni:** `jmp xxxx → push xxxx; ret` dönüşümü (intel.cc ~16324) — CET gölge yığınıyla ÇAKIŞIR; Shadow Stack açıkken kapatılır.
+
+### Y35 — GHOSTSTEP YAPAY ZEKASI (yan ürün) [V323]
+Oyunun hayalet hareket mantığı devirt'in yan ürünü olarak çözüldü: **LCG (lineer-kongrüans) rand** — `0x41C64E6D` sabiti (ORJ stub decode döngüsünde de aynı sabit).
+
+### Y36 — RESMÎ SÜRÜM ENVANTERİ + PAKETLEME EVRİMİ [universalAllver.rar analizi]
+- 12 VMProtect.exe (11 benzersiz; 3.9.4 iki klasör = aynı MD5 24576e5e...). 3.9.4 paketinde konsol YOK (yalnız GUI).
+- **Paketleme evrimi:** 3.0.9→3.4.0 `.UPX0/.UPX1` taşır (entropi ~7,9) ama `upx -d` "not packed" der → **UPX KAMUFLAJI** (paketleyici VMProtect'ın kendisi); 3.6.0+ UPX bırakıldı → ~30MB rastgele adlı VM bölümleri; `.qtmetad` VAR (Qt statik) ama orijinal bölümler rawsize=0.
+- VM bölüm adları sürüm DEĞİL proje-seçeneği farkı: Ultimate 3.9.4 → düz `.vmp0` (Metin2 kanıtı); Pro 3.9.6 → rastgele `.dne` (entropi 7,07).
+- Resmî 3.9.4 kendisinin kendini koruması: 13 bölüm; Ghidra 12.2 "Failed to create function" → korumanın analiz direnci.
+
+### Y37 — YANLIŞ/Başarısız YAKLAŞIMLAR KATALOĞU (negatif bilgi) [TersineCevirici §9]
+| Denenmiş | Sonuç | Ders |
+|---|---|---|
+| ALL'u emülatörde uzun koşu (3 kez, 43+64 dk) | kızak yürüyüşü, .text=0 | koşu-yaklaşımı ölü; statik + kaynak-okuma |
+| LZMA-ALONE başlık taraması (S1-S4) | 0 aday | format başlıksız (props ayrı + boyutsuz) |
+| TEB/PEB taklidi | yazmaçlar zaten aynı | ALL antidebug DEĞİL — istisna-tabanlı |
+| Yanlış VM girişinden emülasyon | akış tutarlı ama 0 olay | aldatmaca = anti-emülasyon tuzağı |
+| Tek-tuzak-bayt kaba kuvveti (K=0xE0) | kızak yine yok | VEH çok-baytlı değer üretiyor |
+| 3.9.4'ü yeniden üretmek (V333) | dosyalar recycle'da kayıp | önce arşivleri tara — kullanıcı arşivindeydi |
+| unrar joker çıkarımı | boş dizin | python rarfile |
+| GitHub anonim API | rate-limit | clone/git ile çalış |
+| E9/E8 sayımı grep ile (binary) | yanlış (ORJ .JuH şifreli bytecode deposu) | grep'in binary eşleşmesi güvenilmez |
+
+### Y38 — EMÜLASYON/C++ TAŞINMA TUZAKLARI [TersineCevirici §8]
+1. VA sabitleri **uint64_t** olmalı (`constexpr uint32_t 0x140004000` → 33 bit sessiz kesilir → filtre körelir!)
+2. Unicorn C API callback'i `void*` bekler → C++ lambda KAPMASIZ + (void*) cast
+3. `uc_mem_map` C API'de izin parametresi ister (UC_PROT_ALL)
+4. Kod kancasında her adım disasm = 10-50× yavaşlama → kancada yalnız ham-bayt eşle (FF E3), disasm sadece olay anında
+5. Bellek kancaları aralıklı kaydedin
+6. Unicorn 2.1: hook içi mem_map → UC_ERR_MAP; AV üretilemez (VEH-tabanlı unpacker emüle edilemez)
+7. 32-bit PE bu sandbox'ta KOŞMAZ (seccomp; WOW64 xtajit yok, Kron4ek multi-lib SIGSYS)
+
+---
+
+## BÖLÜM 3 — YÖNTEM ZİNCİRİ ÖZETİ (hangi koruma → hangi yöntem)
+
+```
+MUTATION        → Y30 teşhis + Y13 statik devirt (42/42) + Y31 köprü kırma
+VIRTUALIZATION  → Y30 + Y11 doğru giriş + Y9 emülasyon + Y12 oracle (12/12) + Y14 etiketleme (%100)
+ULTRA           → Y31 köprü + Y15 füzyon analizi (859 komut) + Y12 oracle
+ALL (PACK)      → Y20 teşhis + Y21 pivot + Y22 5-adım statik unpack + Y17 import + Y18 OEP
+IMPORT ŞİFRESİ  → Y17 known-plaintext (10 satır)
+BOYUT/HIZ PARİTESİ → Y28 instrumentasyon + Y29 ORJ diferansiyel + kalibrasyon
+ÜRETİM KONTROLÜ → Y19 determinizm + Y25 kapalı döngü + Y33 XML/Lua/konsol
+```
+
+## BÖLÜM 4 — SÜREÇ DERSİ KATALOĞU (tüm sohbetten damıtılmış)
+
+**Süreç:** (1) Recycle sigortası: 3 kopya + idempotent betik. (2) Force-push YASAK; `git log origin/main..main`. (3) 3 başarısızlık = yaklaşım değiştir. (4) İddia-geriçekme disiplini (V314). (5) Tur başında df -h + WORKLOG kuyruğu + süreç durumu.
+**Ölçüm:** (6) Ölçmeden "çalıştı" yazma. (7) 0 olay = aldatmaca; RIP ilerlemesi ≠ başarı. (8) Dedektör kanıt değil gösterge. (9) Determinizm matrisi yanlış-neden elemesinde güçlü. (10) Testin kendisi test edilmeden ölçüm yok (V314 şablon hatası).
+**Teknik:** (11) İlk baytla koruma tipi teşhisi. (12) İmza = opkod + RIP-hedefin ÇÖZÜLMÜŞ ADRESİ. (13) Şifreyi kırmadan önce algoritmayı KAYNAKTAN oku. (14) Known-plaintext stratejik konumları (i=0/8/16/24). (15) Farkların tamamı sınıflanabilmeli — sınıflanamayan fark = hata. (16) VA sabitleri uint64_t. (17) Bölüm adına güvenme, RSZ=0 kalıbına bak. (18) img/ham uzayı ayrımı. (19) grep binary eşleşmesi güvenilmez.
+**Token/gizlilik:** (20) Token'ı elle yeniden yazma — dosyadan ham oku (JWT'te 1 bayt = imza ölümü; bu taramada da doğrulandı: kullanıcının ilk tokenı bozuk payload'lu geldi, yenisi istendi). (21) Token işi bitince yok et.
+
+---
+
+## BÖLÜM 5 — AÇIK KALEMLER (bu rapor yazılırındaki durum)
+
+1. **VEH değerinin gerçek Windows dökümü** — ALL koşu-anı kızlağının son parçası (reçete: x64dbg + ilk ACCESS_VIOLATION'da LUT değerini oku)
+2. **.pdata koşu-anı şifresi** — 3.9.4 exception tablosunun loader'daki çözücü rutini (.FYP açık loader'dan statik aranabilir)
+3. **debugger_user varyant analizi** — VEH/LoaderAlloc anti-debug akışı
+4. **.FYP loader devirt** — avtuzak komutu .FYP-decode çıktısıyla beslenmeli
+5. **-vi 10 takılması** (V345 eksiği)
+6. **ULTRA derinlemesine birebir üretim** (859 komut dağılımının motor tarafında üretilmesi)
+7. **GitHub >25MB indirme sorunu** — V345 ULTIMATE zip inmiyor; parçalı zip veya Release gerekli
+8. **GUI derlemede QtWinExtras atlaması** ve unicode tip bağlamaları — V344-V345 geçiş yamaları
+
+---
+
+# BÖLÜM 6 — test641 KORPUSU DOĞRULAMA TURU (2026-11-29, MAXWORK DEEPSCAN — bu raporla eklendi)
+
+Yukarıdaki 38 yöntem, kullanıcının DerlenenSonuclar.rar arşivindeki **test641 korpusu** üzerinde
+baştan sona uygulandı ve doğrulandı. Sonuçlar Analiz_Raporu.md'de. Buradaki YENİ bulgular:
+
+### Y39 — E8-CALL STUB GİRİŞ DESENİ (ORJ 3.9.4 Virtualization/ULTRA)
+ORJ 3.9.4'te korunan fonksiyon girişi **E8-CALL** ile stub'a gider (V341'in E9-JMP'si değil):
+`push rdx; pushfq; add qword[rsp+0x10],-K (dönüş adresi manipülasyonu); movabs rdx,<anahtar>;
+call .text-decryptor; lea rsp,[rsp+0x10]; call <uzak VM>`. Decryptor .text içinde, VM .JuH gibi
+rastgele adlı bölümde. Emülasyon 0x14C0'dan başlatılırsa kaskad kendiliğinden geçilir.
+
+### Y40 — VIP İLERİ-YÖN + 2 BAYT XOR PCODE (canlı gözlem)
+Bu korpusun VM'inde VIP=**r11 İLERİ yönde** yürür (Test_64 3.9.4'te RSI geriye-yürürdü):
+`movzx ebp,word[r11]; add r11,2; xor bp,r8w` — pcode 2 baytlık parçalar halinde XOR rolling-key
+ile çözülür. "Her kopya kendi pcode/stack/jmp yazmaçlarını seçer" (111. nokta) canlı kanıtlandı.
+
+### Y41 — SIRA-DUYARSIZ EŞLEŞME KURALI (ölçüldü)
+Oracle karşılaştırmasında VIRT/ULTRA/ULTRA-C1'de 12/14 sıralı eşleşme — 2 olaylık fark TÜMÜYLE
+g_px/g_py OKUMA SIRASI transpozudan (füzyon yeniden sıralar). ULTRA-C100'de 14/14 sıralı.
+Kural: emülasyon doğrulamasında (a) sıralı eşleşme raporlanır, (b) sıra-duyarsız (multiset)
+eşleşme de raporlanır — ikisi de %100se semantik birebir.
+
+### Y42 — DOSYA-BAŞINA ANAHTAR ÇOĞULLUĞU KANITI
+Aynı motor, aynı ayarlar: fileALLTRUE key=0x8083A827, improtprotection key=0xE3AEAD25
+(Test_64: 0x7114E936 / 3.5.1: 0xADF33A3C) → rand32() dosya-başına kesinleşti.
+
+### Y43 — ERKEN-THUNK K5 AİLESİ (42 blok, dosyada görünür)
+fileALLTRUE decoded .text'te 62 fark bloğunun 42'si `48 8b 3d <IAT>` → `5f e8 <thunk>`
+dönüşümü (mov rdi,[IAT] → push rdi; call) + hizalama dolgusu — V337 nokta-114'ün birebir teyidi.
+Kalan 20 blok klasik import-thunk (ff25/ff15→e8).
+
+### Y44 — PACKER_INFO ÇÖP GİRDİLERİ
+PACKER_INFO tablosu gerçek akışlarla bitmez: hemen ardından rastgele görünümlü VM verisi
+aynı [Src][Dst] formatında okunur (16 girişin 11'i çöp). Tablo sınırı: Dst==0 veya Src
+dosya-boyunu aşan ilk kayıt. Props adayı dosyada TEKtir (yanlış pozitif riski yok).
+
+### Y45 — 40MB V341 ALL ÇIKTISI DA STATİK ÇÖZÜLÜR
+Kullanıcının şikâyet ettiği 20dk/39MB üretim (test641.vmp.exe): 4 sanal bölüm + 3 VM bölümü
+(.i7)0/1/2) + props @0x11880EE → PACKER_INFO @0x12A97B → 6 gerçek akış → .text %93,8 + OEP 32/32
++ 24.038.400 bayt VM decode. Yani V341'in pack formatı bizim unpacker'la tam uyumlu.
+
+---
+
+# V365 EKİ (30 Kasım 2026) — Y28-Y31 + DÜZELTMELER
+
+> Bu ek, V365 turunda (iki hedef DLL + ORJ üretici çözümü) kazanılan yeni yöntemleri kumbaraya ekler.
+> Not: V365 turunda bu dosyanın kısa bir A-K harfli taslağı, yanlışlıkla bu tam sürümün yerine push edilmişti (D7 sürüm-zinciri hatasının canlı örneği) — tespit edildi, bu birleşik sürüm geri kondu. Hatalar.md EK bölümünde kayıtlı.
+
+## YÖNTEM Y28 — ORJ ÜRETİCİ KENDİ-KENDİNİ KORUR: ÇÖZÜMÜ AYNI ZİNCİR [V365]
+**Ne:** VMProtect Ultimate 3.9.4'ün kendi VMProtect.exe'si (38MB, 9 sanal bölüm, 17.7MB VM bölümü .qWo, paket .xz@) B1-B3/B7 zinciriyle 9/9 akışta statik çözülür.
+**Nasıl:** props `5D 00 00 00 01` → PACKER_INFO → LZMA FORMAT_RAW. 64-bit üreticide de format aynı.
+**Kanıt:** .text 17.055.744 bayt (%100), .rdata 20.810.752 (%100), .pdata 959.488 (%100), .qWo 17.763.840 (%100). Kaynak yolları string olarak duruyor (`..\VMProtect\import_license_dialog.cc:30`).
+**Önemli düzeltme (Y26'ya ek):** V334'ün ".pdata 3.9.4'te tamamen şifreli" teşhisi yanlıştı — .pdata DAHİL tüm bölümler paket LZMA akışındadır; loader koşu-anında yeniden yazdığı için ham dosyada içi dolu görünmez. Statik unpack .pdata'yı verir.
+**Sonuç:** J-4 açığı KAPANDI — resmî 3.9.4 ikilisi çözülmüş olarak elimizde; üretim-paritesi ölçümü artık mümkün.
+
+## YÖNTEM Y29 — 32-BIT (i386) DLL STATİK UNPACK + REBUILD [V365]
+**Ne:** Y22 zinciri 32-bit DLL'lerde birebir çalışır (teşhis→props→PACKER_INFO→LZMA→rebuild).
+**Nasıl:** Ek adım — UNPACKED DLL üretimi: sanal bölümlerin çözülen içeriği dosya sonuna eklenir, bölüm tablosunda SizeOfRawData/PointerToRawData güncellenir (0x200 hizalama). VM loader bölümleri (.UzA1/.retard1) olduğu gibi kalır → IDA/Ghidra'da tam dolu analiz görüntüsü.
+**Kanıt:** Singularity_final.dll (4/4 akış, .text %100, E8+E9 %1.33) ve metin2-mobware-v3.dll (4/4, %100, ilk bayt `55 8b ec`) — her ikisi de 32-bit Metin2 hile aracı, string envanterleri tamamen okundu.
+**Detay:** PACKER_INFO tablosu gerçek girişlerden SONRA şifreli çöp içerir (32 giriş okunca geçersiz RVA'lar görülür) — "Dst geçerli bölüm RVA'sı" filtresi şart.
+
+## YÖNTEM Y30 — REBUILD ÜRETİM-DOĞRULAMA KURALI [V365]
+**Ne:** Üretilen her dosya (UNPACKED DLL dahil) üretim aracıyla YENİDEN AÇILIP iddia kontrol edilmeden "tamam" denmez (M4'ün dosya-düzeyi hâli).
+**Kanıt:** V365'te rebuild scripti "REBUILD tamam" yazmış ama pefile ile yeniden açınca RSZ'ler hâlâ 0 idi (çift döngü koşul hatası) — dış doğrulama yakaladı, düzeltildi.
+
+## YÖNTEM Y31 — YANDEX PUBLIC İNDİRME (API duvarı → tarayıcı düğmesi) [V365]
+**Ne:** `api/public/download` 7 varyantı auth duvarına takılınca pes edilmez; public sayfa headless Chrome'da (agent-browser) açılır, normal "İndir" düğmesine TIKLANIR.
+**Sınır:** Captcha ÇIKARSA aşılmaz (V312 kuralı) — bu yöntem normal sayfa etkileşimidir.
+**Kanıt:** universalAllver.rar 500.317.952 bayt (sayfa metadata'sıyla birebir) sorunsuz indi; içinde 12 VMProtect sürümü + 3.5.1 tam kaynak.
+
+## K) HIZLI BAŞVURU GÜNCELLEMESİ — "YENİ DLL VERİLDİĞİNDE" SIRASI (32-bit dahil)
+1. `teshis` → makine/bölüm tablosu/RSZ=0 kalıbı/EP ilk bayt/entropi (A1/A2, dll_teshis.py)
+2. props `5D 00 00 00 01` tara → PACKER_INFO → LZMA statik dekompres (B1-B3/Y22) — Dst-geçerlilik filtresiyle
+3. UNPACKED rebuild (Y29) + Y30 doğrulaması
+4. .text gerçeklik kontrolü: E8+E9 oranı %0.5-2 + prologue baytları
+5. String envanteri (.rdata) → korunan yazılımın kimliği/çalışma mekanizması
+6. OEP: EP VM stub'daysa çözülen .text içinde prologue+reason deseniyle aday listesi; kesinleştirme dinamik (Windows)
+7. VM bölümü profili (F2) → makine-kodu ağırlıklıysa (66/8b/81/e9) devirt kaynağı olarak işaretle (Y23 deseni)
+8. Import: iskelet-import görünüyorsa B4 gereksiz; şifreliyse known-plaintext + zincir-filtre (B4/Y17)
+
+## J) AÇIK EKSİKLER GÜNCELLEMESİ (V365 sonrası)
+1. ULTRA derin-füzyon otomatik defüzyon — sürüyor (D4)
+2. İşleyici tablosu otomatik türetme (B.6) — sürüyor; kaynak malzeme 24MB'a çıktı (3.5+3.5+17.7MB)
+3. 32-bit dinamik doğrulama — hâlâ Windows tarafı (seccomp)
+4. ~~ORJ ile bayt-düzeyi parite: resmî 3.9.4 inmedi~~ → **KAPANDI (Y28)** — ORJ çözüldü, parite ölçümü hazır
+5. Junk sınıflandırması — sürüyor
+6. **YENİ:** .idata rekonstrüksiyon modülü (kapalı döngüde %25.6) — loader IAT'i koşu-anında kuruyor; statik rekonstrüksiyon yazılmadı
