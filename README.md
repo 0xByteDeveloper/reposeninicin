@@ -17,3 +17,15 @@ Sandbox sıfırlansa bile her şey buradan geri yüklenir.
 
 Açık kalemler: Analiz_Raporu.md §8 (VEH değeri, .pdata koşu-anı şifresi, ULTRA etiketleme
 test641'e uygulama, debugger_usermode akış analizi, improtprotection .f+! import envanteri).
+
+## 2026-11-30 Güncellemesi — Hata Otopsisi + Yöntem Kumbaresi
+
+- **Hatalar.md** — 7 günlük sohbetin (151 mesaj, V301-V346) tam hata otopsisi:
+  15 çöken tur, 7x tekrarlanan mesaj, 6 öfke noktası, MyRepo silinmesi, vm_count
+  12MB→6MB→3MB downgrade zinciri, teslimat-indirilemedi spiralı — her biri mesaj
+  numarası + alıntı + kök neden + önlem kuralıyla.
+- **Yontemler.md** — 46 turda KANITLANMIŞ tüm tersine mühendislik yöntemleri:
+  teşhis, LZMA/İMPORT/OEP unpack, mutation/virtualization devirt, oracle,
+  anti-analiz, differential motor analizi (V341-V346), ortam/derleme, kurtarma,
+  API madenciliği + "yeni DLL verildiğinde" hızlı başvuru sırası.
+- **sohbet_arşivi/** — kaynağın ham hali (151 mesajın tam transkripti + kullanıcı mesaj indeksi).
