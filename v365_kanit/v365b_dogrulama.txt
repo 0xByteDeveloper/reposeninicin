@@ -1,0 +1,22 @@
+====================================================================================================
+DOĞRULAMA: SINGULARITY
+====================================================================================================
+  .text (544768 bayt): CC=2960 00=28107 E8(call)=2413 E9(jmp)=242 ilk 200KB
+    ilk 64 bayt: 6a 10 e8 c8 eb 07 00 0f 57 c0 83 c4 04 0f 11 00 c3 cc cc cc cc cc cc cc cc cc cc cc cc cc cc cc 56 6a 6c e8 a7 eb 07 00 6a 6c 8b f0 6a 00 56 e8 af 04 08 00 83 c4 10 c7 46 0c 78 00 00 00 c7 46
+    E8+E9 oranı: %1.33 (gerçek kod tipik %0.5-2)
+  .rdata string: 2255 adet; DLL isimleri: ['xinput1_4.dll', 'xinput1_3.dll', 'xinput9_1_0.dll', 'xinput1_2.dll', 'xinput1_1.dll', 'd3d9.dll']
+    ilginç: ['combo_hack', 'target_metins', 'parse error', 'parse_error', 'type_error', 'other_error', 'syntax error ', '<parse error>', 'pattern %s not found, waiting..', 'Error retrieving module name', 'HEADER_CG_HACK', "Error: Signature for hook '%s' is null"]
+    .text SON 32 bayt: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  B4 known-plaintext (paketli dosyada KERNEL32.dll): []
+  EP 0x5408d3: çözülen akışların dışında → VM loader stub (beklenen)
+====================================================================================================
+DOĞRULAMA: MOBWARE_V3
+====================================================================================================
+  .text (1088512 bayt): CC=4904 00=29537 E8(call)=2775 E9(jmp)=247 ilk 200KB
+    ilk 64 bayt: 55 8b ec 51 89 4d fc 8b 45 fc 8b 4d 08 89 48 04 8b 55 fc 8b 45 0c 89 42 08 8b 4d fc c7 41 0c 00 00 00 00 52 e8 1e 44 34 00 8b 55 fc 89 02 8b 45 fc 83 78 04 00 74 3a 8b 4d fc 83 79 08 00 74 31
+    E8+E9 oranı: %1.51 (gerçek kod tipik %0.5-2)
+  .rdata string: 863 adet; DLL isimleri: ['python27.dll', 'user32.dll', 'xinput1_4.dll', 'xinput1_3.dll', 'xinput9_1_0.dll', 'xinput1_2.dll', 'xinput1_1.dll', 'ntdll.dll', 'shcore.dll']
+    ilginç: ['executable format error', 'io error', 'protocol error', 'unknown error', 'iostream stream error', 'unknown error', 'C:\\mobware_mt2\\points', 'WaitHack Radius', 'C:\\mobware_mt2', 'metin2_map_c1', 'metin2_map_BayBlackSand', 'metin2_map_dawnmistwood']
+    .text SON 32 bayt: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  B4 known-plaintext (paketli dosyada KERNEL32.dll): []
+  EP 0x78777d: çözülen akışların dışında → VM loader stub (beklenen)

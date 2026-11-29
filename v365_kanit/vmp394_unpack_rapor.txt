@@ -1,0 +1,86 @@
+
+====================================================================================================
+STATİK UNPACK: VMProtect.exe
+====================================================================================================
+  boyut=38277544 makine=0x8664 (64-bit) EP=0x368367b base=0x140000000
+    .text      vsz=0x1043eb2 va=   0x1000 rsz=      0x0 ra=      0x0
+    .rdata     vsz=0x13d8ad0 va=0x1045000 rsz=      0x0 ra=      0x0
+    .data      vsz=  0x3bcd0 va=0x241e000 rsz=      0x0 ra=      0x0
+    .pdata     vsz=  0xea2e8 va=0x245a000 rsz=      0x0 ra=      0x0
+    .tls       vsz=      0xd va=0x2545000 rsz=      0x0 ra=      0x0
+    .qtmetad   vsz=    0x110 va=0x2546000 rsz=      0x0 ra=      0x0
+    .gfids     vsz=    0x8e8 va=0x2547000 rsz=      0x0 ra=      0x0
+    _RDATA     vsz=    0x110 va=0x2548000 rsz=      0x0 ra=      0x0
+    .qWo       vsz=0x10f0c9b va=0x2549000 rsz=      0x0 ra=      0x0
+    .!*_       vsz=    0x108 va=0x363a000 rsz=    0x200 ra=    0x400
+    .xz@       vsz=0x2428e0c va=0x363b000 rsz=0x2429000 ra=    0x600
+    .rsrc      vsz=  0x54b05 va=0x5a64000 rsz=  0x54c00 ra=0x2429600
+    .reloc     vsz=    0x110 va=0x5ab9000 rsz=    0x200 ra=0x247e200
+  ADIM 1: 9 sanal bölüm: [('.text', '0x1000'), ('.rdata', '0x1045000'), ('.data', '0x241e000'), ('.pdata', '0x245a000'), ('.tls', '0x2545000'), ('.qtmetad', '0x2546000'), ('.gfids', '0x2547000'), ('_RDATA', '0x2548000'), ('.qWo', '0x2549000')]
+  ADIM 2: props adayları (1): ['0xdc4dda']
+  ADIM 3: PACKER_INFO @dosya-ofset 0x1b8cb3b (props RVA 0x43ff7da): 32 giriş
+    Src 0x43ff7da -> Dst 0x5
+    Src 0x36c1534 -> Dst 0x1000
+    Src 0x3bd2cb0 -> Dst 0x1045000
+    Src 0x43cf8e4 -> Dst 0x241e000
+    Src 0x4281f9b -> Dst 0x245a000
+    Src 0x4069eb7 -> Dst 0x2545000
+    Src 0x437dccb -> Dst 0x2546000
+    Src 0x36a4b2f -> Dst 0x2547000
+    Src 0x51bba8c -> Dst 0x2548000
+    Src 0x4405e74 -> Dst 0x2549000
+    Src 0x85883c71 -> Dst 0xe8db2dc1
+    Src 0x9dadea76 -> Dst 0x7b50babc
+    Src 0x315b0ac6 -> Dst 0xd366dc45
+    Src 0x2fa8191e -> Dst 0x3e453d89
+    Src 0x89263ba3 -> Dst 0x6336295b
+    Src 0xcc8441ee -> Dst 0xb19bca76
+    Src 0x787876ca -> Dst 0x35ba89e2
+    Src 0xcd8c760c -> Dst 0x1c282875
+    Src 0x32352e61 -> Dst 0xa755754b
+    Src 0xe3d7d654 -> Dst 0xaf72769e
+    Src 0x7f7c21a6 -> Dst 0xecb910e
+    Src 0x1480b3ac -> Dst 0x1ed146cf
+    Src 0x6e7b5180 -> Dst 0x95ded0c2
+    Src 0x8f6e2dfb -> Dst 0xb530b22c
+    Src 0x6a9250ce -> Dst 0x9c706e2e
+    Src 0xac1ef240 -> Dst 0xcf23d6b1
+    Src 0xe1a2a72e -> Dst 0xbc4f5058
+    Src 0x682ddf14 -> Dst 0x2966c306
+    Src 0xd3ab1c28 -> Dst 0x8e652ead
+    Src 0x59b7bd3e -> Dst 0xfb84f0e8
+    Src 0x72d0e69e -> Dst 0x6d45e827
+    Src 0x9ee3d7d6 -> Dst 0x53c10958
+  props çözümü: lc=3 lp=0 pb=2 dict=0x1000000
+    akış 0: Src 0x36c1534 → Dst 0x1000 (.text): 17055744 bayt ÇÖZÜLDÜ (hedef vsz 0x1043eb2, doluluk %100)
+    akış 1: Src 0x3bd2cb0 → Dst 0x1045000 (.rdata): 20810752 bayt ÇÖZÜLDÜ (hedef vsz 0x13d8ad0, doluluk %100)
+    akış 2: Src 0x43cf8e4 → Dst 0x241e000 (.data): 162304 bayt ÇÖZÜLDÜ (hedef vsz 0x3bcd0, doluluk %66)
+    akış 3: Src 0x4281f9b → Dst 0x245a000 (.pdata): 959488 bayt ÇÖZÜLDÜ (hedef vsz 0xea2e8, doluluk %100)
+    akış 4: Src 0x4069eb7 → Dst 0x2545000 (.tls): 512 bayt ÇÖZÜLDÜ (hedef vsz 0xd, doluluk %3938)
+    akış 5: Src 0x437dccb → Dst 0x2546000 (.qtmetad): 512 bayt ÇÖZÜLDÜ (hedef vsz 0x110, doluluk %188)
+    akış 6: Src 0x36a4b2f → Dst 0x2547000 (.gfids): 2560 bayt ÇÖZÜLDÜ (hedef vsz 0x8e8, doluluk %112)
+    akış 7: Src 0x51bba8c → Dst 0x2548000 (_RDATA): 512 bayt ÇÖZÜLDÜ (hedef vsz 0x110, doluluk %188)
+    akış 8: Src 0x4405e74 → Dst 0x2549000 (.qWo): 17763840 bayt ÇÖZÜLDÜ (hedef vsz 0x10f0c9b, doluluk %100)
+    akış 9: Src çözülemedi 0x85883c71
+    akış 10: Src çözülemedi 0x9dadea76
+    akış 11: Src çözülemedi 0x315b0ac6
+    akış 12: Src çözülemedi 0x2fa8191e
+    akış 13: Src çözülemedi 0x89263ba3
+    akış 14: Src çözülemedi 0xcc8441ee
+    akış 15: Src çözülemedi 0x787876ca
+    akış 16: Src çözülemedi 0xcd8c760c
+    akış 17: Src çözülemedi 0x32352e61
+    akış 18: Src çözülemedi 0xe3d7d654
+    akış 19: Src çözülemedi 0x7f7c21a6
+    akış 20: Src çözülemedi 0x1480b3ac
+    akış 21: Src çözülemedi 0x6e7b5180
+    akış 22: Src çözülemedi 0x8f6e2dfb
+    akış 23: Src çözülemedi 0x6a9250ce
+    akış 24: Src çözülemedi 0xac1ef240
+    akış 25: Src çözülemedi 0xe1a2a72e
+    akış 26: Src çözülemedi 0x682ddf14
+    akış 27: Src çözülemedi 0xd3ab1c28
+    akış 28: Src çözülemedi 0x59b7bd3e
+    akış 29: Src çözülemedi 0x72d0e69e
+    akış 30: Src çözülemedi 0x9ee3d7d6
+  [kaydedildi] work/binaries/cozulen/VMP394_ORJ_dst*.bin (9 akış)

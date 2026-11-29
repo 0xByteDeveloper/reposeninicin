@@ -180,3 +180,15 @@ Zaman çizelgesi: [32] (MyRepo) → [66] "YAPILAMAYAN DİYE BİRŞEY YOK" (11-25
 ---
 
 *Bu belge 151 mesajın tamamının (68 kullanıcı, 83 asistan; 15'i boş/çökmüş) tek tek okunmasıyla, mesaj numaraları ve tarihlerle kanıtlanmış şekilde hazırlanmıştır. Sohbetin ham hali: `work/zai/sohbet_tam_v2.md` (3.36MB) + `mesajlar_full_v2.json`.*
+
+---
+
+## EK — V365 TURU (30 Kasım, bu belge yazıldıktan sonraki ilk tur)
+
+Bu turda da 3 hata yapıldı; üçü de aynı turda yakalanıp düzeltildi — desen kataloğuna ek:
+
+1. **dll_teshis.py pefile API adı** (`PE_DIRECTORY_ENTRY_IMPORT` → `KeyError`): yazarken test etmeden bırakılmış; ilk koşuda patladı. Düzeltme: `IMAGE_DIRECTORY_ENTRY_*`. Ders: 10 satırlık script bile koşulmadan teslim edilmez.
+2. **v365c_rebuild.py çift döngü hatası:** ilk döngü `s[3]` (RSZ) değerini güncelleyince ikinci döngünün `if rsz == 0` koşulu düşmüş → bölüm tablosu hiç güncellenmeden "REBUILD tamam" yazıldı. Dış doğrulama (pefile ile yeniden açma) sayesinde yakalandı. Ders: ürettiğin dosyayı AYNI ARAÇLA yeniden açıp iddiayı kontrol etmeden "tamam" yazma (M4 kuralının bu turdaki somut örneği).
+3. **`| head -80` pipe kesmesi:** unpack scripti pipe'a yazdırılınca SIGPIPE ile rapor dosyası hiç yazılmadı. Ders: rapor üreten scriptler her zaman dosyaya yazar, terminal ayrı.
+
+**Yandex Disk notu:** download API'si (7 varyant) auth duvarına takıldı; V312 kuralına uyarak captcha aşılmadı, **public sayfanın "İndir" düğmesi agent-browser (headless Chrome) ile normal şekilde tıklandı** → 477MB sorunsuz indi. Engel karşısında "yol değiştir" kuralının (C5) çalışan örneği.

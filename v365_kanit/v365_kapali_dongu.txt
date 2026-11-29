@@ -1,0 +1,85 @@
+
+====================================================================================================
+STATİK UNPACK: test_v365_PACK.vmp.exe
+====================================================================================================
+  boyut=782848 makine=0x14c (32-bit) EP=0x11f4c4 base=0x400000
+    .text      vsz=   0x7120 va=   0x1000 rsz=      0x0 ra=      0x0
+    .data      vsz=     0x34 va=   0x9000 rsz=      0x0 ra=      0x0
+    .rdata     vsz=    0x71c va=   0xa000 rsz=      0x0 ra=      0x0
+    .eh_fram   vsz=   0x15a8 va=   0xb000 rsz=      0x0 ra=      0x0
+    .bss       vsz=    0xa54 va=   0xd000 rsz=      0x0 ra=      0x0
+    .edata     vsz=     0x61 va=   0xe000 rsz=      0x0 ra=      0x0
+    .idata     vsz=    0x5d0 va=   0xf000 rsz=      0x0 ra=      0x0
+    .tls       vsz=      0x8 va=  0x10000 rsz=      0x0 ra=      0x0
+    .T{}0      vsz= 0x105044 va=  0x11000 rsz=      0x0 ra=      0x0
+    .T{}1      vsz=    0x43c va= 0x117000 rsz=    0x600 ra=    0x400
+    .T{}2      vsz=  0xbe300 va= 0x118000 rsz=  0xbe400 ra=    0xa00
+    .reloc     vsz=    0x2c8 va= 0x1d7000 rsz=    0x400 ra=  0xbee00
+  ADIM 1: 9 sanal bölüm: [('.text', '0x1000'), ('.data', '0x9000'), ('.rdata', '0xa000'), ('.eh_fram', '0xb000'), ('.bss', '0xd000'), ('.edata', '0xe000'), ('.idata', '0xf000'), ('.tls', '0x10000'), ('.T{}0', '0x11000')]
+  ADIM 2: props adayları (1): ['0x15278']
+  ADIM 3: PACKER_INFO @dosya-ofset 0x186a8 (props RVA 0x12c878): 32 giriş
+    Src 0x12c878 -> Dst 0x5
+    Src 0x12427f -> Dst 0x1000
+    Src 0x12cf34 -> Dst 0x9000
+    Src 0x1ca72f -> Dst 0xa000
+    Src 0x1316d0 -> Dst 0xb000
+    Src 0x1345c3 -> Dst 0xe000
+    Src 0x1380c5 -> Dst 0xf000
+    Src 0x12f240 -> Dst 0x10000
+    Src 0x13f713 -> Dst 0x11000
+    Src 0x9f9f541 -> Dst 0xf5f9f07d
+    Src 0xe9d065d1 -> Dst 0xffff26e5
+    Src 0x83ff8566 -> Dst 0xe901c06d
+    Src 0x97595 -> Dst 0xba899bb9
+    Src 0x11ce9284 -> Dst 0x8e23cb8d
+    Src 0xa6861cb0 -> Dst 0xe9068f77
+    Src 0xffff236c -> Dst 0xc1ffe9
+    Src 0xe8ade900 -> Dst 0xe58bffff
+    Src 0x9b11e95d -> Dst 0x68bffff
+    Src 0x44e8b66 -> Dst 0xc479e9
+    Src 0x4568900 -> Dst 0xfffdd8e9
+    Src 0xf5f941ff -> Dst 0xfe8ff1e9
+    Src 0xd9e68ff -> Dst 0xe1e88906
+    Src 0x22fffec9 -> Dst 0x380028
+    Src 0x18 -> Dst 0x1c0034
+    Src 0x3c0010 -> Dst 0x240030
+    Src 0x300018 -> Dst 0x7d201928
+    Src 0x80038fc -> Dst 0x8fec019
+    Src 0x38717d -> Dst 0x5cd574
+    Src 0xbed46a85 -> Dst 0x19280570
+    Src 0x19247d0c -> Dst 0x193c7d30
+    Src 0x191c7d10 -> Dst 0x19007d34
+    Src 0x19387d18 -> Dst 0x2c001422
+  props çözümü: lc=3 lp=0 pb=2 dict=0x1000000
+    akış 0: Src 0x12427f → Dst 0x1000 (.text): 29184 bayt ÇÖZÜLDÜ (hedef vsz 0x7120, doluluk %101)
+    akış 1: Src 0x12cf34 → Dst 0x9000 (.data): 512 bayt ÇÖZÜLDÜ (hedef vsz 0x34, doluluk %985)
+    akış 2: Src 0x1ca72f → Dst 0xa000 (.rdata): 2048 bayt ÇÖZÜLDÜ (hedef vsz 0x71c, doluluk %113)
+    akış 3: Src 0x1316d0 → Dst 0xb000 (.eh_fram): 5632 bayt ÇÖZÜLDÜ (hedef vsz 0x15a8, doluluk %102)
+    akış 4: Src 0x1345c3 → Dst 0xe000 (.edata): 512 bayt ÇÖZÜLDÜ (hedef vsz 0x61, doluluk %528)
+    akış 5: Src 0x1380c5 → Dst 0xf000 (.idata): 1536 bayt ÇÖZÜLDÜ (hedef vsz 0x5d0, doluluk %103)
+    akış 6: Src 0x12f240 → Dst 0x10000 (.tls): 512 bayt ÇÖZÜLDÜ (hedef vsz 0x8, doluluk %6400)
+    akış 7: Src 0x13f713 → Dst 0x11000 (.T{}0): 1069568 bayt ÇÖZÜLDÜ (hedef vsz 0x105044, doluluk %100)
+    akış 8: Src çözülemedi 0x9f9f541
+    akış 9: Src çözülemedi 0xe9d065d1
+    akış 10: Src çözülemedi 0x83ff8566
+    akış 11: LZMA hatası: Corrupt input data
+    akış 12: Src çözülemedi 0x11ce9284
+    akış 13: Src çözülemedi 0xa6861cb0
+    akış 14: Src çözülemedi 0xffff236c
+    akış 15: Src çözülemedi 0xe8ade900
+    akış 16: Src çözülemedi 0x9b11e95d
+    akış 17: Src çözülemedi 0x44e8b66
+    akış 18: Src çözülemedi 0x4568900
+    akış 19: Src çözülemedi 0xf5f941ff
+    akış 20: Src çözülemedi 0xd9e68ff
+    akış 21: Src çözülemedi 0x22fffec9
+    akış 22: LZMA hatası: Corrupt input data
+    akış 23: Src çözülemedi 0x3c0010
+    akış 24: Src çözülemedi 0x300018
+    akış 25: Src çözülemedi 0x80038fc
+    akış 26: Src çözülemedi 0x38717d
+    akış 27: Src çözülemedi 0xbed46a85
+    akış 28: Src çözülemedi 0x19247d0c
+    akış 29: Src çözülemedi 0x191c7d10
+    akış 30: Src çözülemedi 0x19387d18
+  [kaydedildi] work/binaries/cozulen/TESTV365_dst*.bin (8 akış)

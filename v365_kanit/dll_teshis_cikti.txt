@@ -1,0 +1,65 @@
+====================================================================================================
+DOSYA: work/binaries/Singularity_final.dll
+Makine: 0x14c (i386/32-bit)
+ImageBase: 0x10000000 | EP_RVA: 0x5408d3 | Sections: 8
+Nitelikler: 0x2102 | DLL: True | ASLR: True
+----------------------------------------------------------------------------------------------------
+bölüm              VA        VSZ        RSZ         RA     bayrak  durum
+.text            1000      84f64          0          0   68000020  SANAL (RSZ=0!)
+.rdata          86000      d29c8          0          0   48000040  SANAL (RSZ=0!)
+.data          159000      5c23c          0          0   c0000040  SANAL (RSZ=0!)
+.UzA0          1b6000     34e883          0          0   68000020  SANAL (RSZ=0!)
+.UzA1          505000        764        800        400   c0000040  entropi=0.52
+.UzA2          506000     6f01b0     6f0200        c00   68000020  entropi=7.85 YÜKSEK=şifreli/paket
+.reloc         bf7000        658        800     6f0e00   40000040  entropi=3.66
+.rsrc          bf8000        1d5        200     6f1600   40000040  entropi=4.72
+RSZ=0 sanal bölüm sayısı: 4
+EP@0x5408d3 ilk 16 bayt: 68 40 e7 6d e4 e8 96 3e 0a 00 33 da 03 fa e9 59
+İlk bayt: 0x68 → belirsiz
+IMPORT DLL sayısı: 20
+  d3dx9_43.dll: 1 fonksiyon
+  KERNEL32.dll: 1 fonksiyon
+  USER32.dll: 1 fonksiyon
+  SHELL32.dll: 1 fonksiyon
+  ole32.dll: 1 fonksiyon
+  IMM32.dll: 1 fonksiyon
+  MSVCP140.dll: 1 fonksiyon
+  VCRUNTIME140.dll: 1 fonksiyon
+  api-ms-win-crt-stdio-l1-1-0.dll: 1 fonksiyon
+  api-ms-win-crt-utility-l1-1-0.dll: 1 fonksiyon
+EXPORT dizini yok
+TLS dizini VAR: CallbacksRVA=0x0 (gizli TLS olabilir — MVPALGORITHM hedefi)
+PACKER_INFO benzeri çift adayları: 5 (ilk 5: ['0xa8', '0xe0', '0xe8', '0x180', '0x20f898'])
+
+====================================================================================================
+DOSYA: work/binaries/metin2-mobware-v3.dll
+Makine: 0x14c (i386/32-bit)
+ImageBase: 0x10000000 | EP_RVA: 0x78777d | Sections: 7
+Nitelikler: 0x2102 | DLL: True | ASLR: True
+----------------------------------------------------------------------------------------------------
+bölüm              VA        VSZ        RSZ         RA     bayrak  durum
+.text            1000     109a21          0          0   60000020  SANAL (RSZ=0!)
+.rdata         10b000      27642          0          0   40000040  SANAL (RSZ=0!)
+.data          133000      20734          0          0   c0000040  SANAL (RSZ=0!)
+.retard0       154000     3fbe0d          0          0   60000060  SANAL (RSZ=0!)
+.retard1       550000     6b0320     6b0400        400   60000060  entropi=7.80 YÜKSEK=şifreli/paket
+.reloc         c01000        5cc        600     6b0800   40000040  entropi=4.31
+.rsrc          c02000         e9        200     6b0e00   40000040  entropi=2.52
+RSZ=0 sanal bölüm sayısı: 4
+EP@0x78777d ilk 16 bayt: 68 b1 83 b8 d6 e8 0d e6 e7 ff 48 e9 de 68 f7 ff
+İlk bayt: 0x68 → belirsiz
+IMPORT DLL sayısı: 15
+  d3d11.dll: 1 fonksiyon
+  SHLWAPI.dll: 1 fonksiyon
+  KERNEL32.dll: 1 fonksiyon
+  USER32.dll: 1 fonksiyon
+  GDI32.dll: 1 fonksiyon
+  SHELL32.dll: 1 fonksiyon
+  d3dx11_43.dll: 1 fonksiyon
+  IMM32.dll: 1 fonksiyon
+  D3DCOMPILER_43.dll: 1 fonksiyon
+  dwmapi.dll: 1 fonksiyon
+EXPORT dizini yok
+TLS dizini VAR: CallbacksRVA=0x0 (gizli TLS olabilir — MVPALGORITHM hedefi)
+PACKER_INFO benzeri çift adayları: 5 (ilk 5: ['0xe0', '0xe8', '0x180', '0xbd28', '0x22f874'])
+
