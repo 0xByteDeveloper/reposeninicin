@@ -170,3 +170,17 @@ gerekli (kullanıcıdan istenecek: hedef makinenin SysWOW64 ntdll/kernel32/user3
 bölüm-deşifresi (runtime LZMA!) → OEP → VM tablo hasatı → IAT rebuild.
 
 **Pushlananlar:** v371c köprüsü (üretim), tüm v370/v371 artefaktları, MVP_V371_HEAVENS_GATE.md.
+
+---
+## §62 — V372: DURUM RAPORU + ORİJİNAL DLL'LER PUSH (1 Aralık 2026)
+
+Kullanıcı talebi üzerine: orijinal VMP korumalı DLL'ler (Singularity 7.28 MB, mobware 7.02 MB)
+ilk kez repoya eklendi + faz-bazlı % çözüm tablosu (DURUM_RAPORU_V372.md).
+
+Özet: Singularity ~%14 (kabuk %90, istisna fazı sıradı), mobware ~%13 (kabuk %85, checksum
+bypass sıradı). Payload (~5.5 MB her biri) hâlâ runtime-şifreli; deşifre tetiklendiği an
+%5→%60 sıçraması olur. "File corrupted!" mesajı = VMP bütünlük kontrolünün MEŞRU cevabı
+(dosya gerçekten yamalı) → bypass edilecek, analizle kalkmaz.
+
+V372 tur hedefleri: (1) istisna sevkiyatı inşası → Singularity deşifre fazı, (2) mobware
+checksum bypass, (3) bölüm deşifresi + OEP + VM tablo hasadı, (4) her kilometre taşında push.
