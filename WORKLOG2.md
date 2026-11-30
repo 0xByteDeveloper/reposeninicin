@@ -18,3 +18,19 @@
 **Üretim:** MVP_DERIN_ANALIZ.md, SINGULARITY_vm_girisleri.txt (769), MOBWARE_vm_girisleri.txt (515), 7 kanıt scripti (scripts/v366_*.py).
 
 **V367 planı:** runtime dump (Windows VM) → IAT rebuild + OEP; .FYP handler semantiğinden statik VM lift; payload anahtarı VM lift sonrası.
+
+---
+## §58 — V367/V368: UNICORN K-ZİNCİRİ EMÜLATÖRÜ + VM PROTOKOLÜ + KAPI ANALİZİ (30 Kasım 2026)
+
+Simulator (K0-K10) mimarisi Python+Unicorn'a taşındı; KozDbg + helper metod bilgisiyle güçlendirildi.
+
+**Kanıtlı bulgular:**
+1. VM protokolü çözüldü: VIP=retaddr+1 (.text içinde bytecode!), xchg/ret direct-threaded dispatch, kuyruk tablo bölgesi .UzA0/.retard0 sonunda şifreli (reloc YOK).
+2. Loader emüle edildi: mobware 126.5M talimat (DllMain tam tur), Singularity 2.5M. 27 anti-debug API çözümü kanıtlandı (KozDbg listesiyle birebir).
+3. 6 ortam kontrolü kırıldı: GetProcessWindowStation stdcall-0, WTSSendMessageW argc=10, UOI_FLAGS WSF_VISIBLE, PEB ImageBaseAddress, gerçekçi stub prologları, wtsapi32 exportlar.
+4. WTS mesajı yakalandı: "File corrupted! ... cracked" — VMProtect bütünlük kapısı.
+5. CRC statik çoğaltıldı: özel tablo (0x75D7E0), anahtar=0x48f25d8f (6.16MB, init=0). Tablo şifresi basit dönüşümlerle açılmadı.
+6. jne-flip (34 dal) + tam-snapshot checkpoint/restore altyapısı — kapı çoklu-doğrulamalı çıktı.
+
+**Üretim:** 22 script (v367_kzincir + v367b fake_modules + 20 deney), MVP_V367_EMULASYON.md.
+**Sonraki:** gerçek Win DLL seti ile emülatör (tek eksik bu) veya KozDbg altında gerçek koşu → OEP dump.
