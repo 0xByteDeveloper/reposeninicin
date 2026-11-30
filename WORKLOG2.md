@@ -184,3 +184,57 @@ bypass sıradı). Payload (~5.5 MB her biri) hâlâ runtime-şifreli; deşifre t
 
 V372 tur hedefleri: (1) istisna sevkiyatı inşası → Singularity deşifre fazı, (2) mobware
 checksum bypass, (3) bölüm deşifresi + OEP + VM tablo hasadı, (4) her kilometre taşında push.
+
+---
+## §63 — V372: GERÇEKÇİ WIN7 ntdll + SYSCALL TUZAĞI + İSTİSNA MOTORU — VE "FILE CORRUPTED!" İKİ DLL'DE DE (1 Aralık 2026)
+
+**İNŞA EDİLENLER (scripts/v372_*):**
+1. **Gerçekçi Win7 SP1 x86 ntdll** (v372_ntdll_win7.py): 1149 gerçek export ismi, 1729
+   fonksiyon (ordinal-only dolgu), GERÇEK syscall stub kodu (mov eax,SSN; mov edx,0x7FFE0300;
+   call [edx]; ret argbytes), KiFastSystemCall gerçek baytlarla (mov edx,esp; sysenter; ret),
+   KUSER_SHARED_DATA (0x7FFE0000) — SystemCall işaretçisi + LDR girdileri 0x7FFE0000
+   çakışmasından 0x7FFE2000'ye taşındı. SSN'ler j00ru tablosuyla karşılaştırıldı: benim
+   liste 322/401 (eksik: NtAlpc* ailesi vb.) — SSN değerleri sapmada ama loader bunları
+   kullanmıyor (stub adreslerini çağırıyor!).
+2. **Syscall tuzağı** (v372_istisna.py): sysenter UC_HOOK_INSN ile yakalanır; SSN→Python
+   dispatch; argüman ofset ayrımı ([ESP] ntdll-stub içindeyse +8, inline ise +4 — kritik
+   düzeltme!); dönüş stub'taki ret argbytes'e (tam stdcall semantiği).
+3. **İstisna motoru**: NtRaiseException/RtlRaiseException/KiUserExceptionDispatcher →
+   VEH→SEH zinciri sevkiyatı (handler çağrısı GERÇEK koşu içinde MAGIC dönüş adresleriyle),
+   NtContinue (tam CONTEXT geri yükleme), RtlUnwind, RtlCaptureContext, DbgBreakPoint→int3,
+   int3/int1/int2D (UC_HOOK_INTR), int 0x2E eski syscall.
+4. **NtRaiseHardError TAM ReactOS semantiği** (ntoskrnl/ex/harderr.c): doğrulama zinciri
+   (nParams>5→INVALID_PARAMETER_2, option>8→INVALID_PARAMETER_4, probe'lar) + Response yazma.
+
+**SONUÇ ZİNCİRİ (Singularity, Win7 yolu, 300M bütçe):**
+- 6 HG kapısı yine geçti (aynı dönüşler) + akış V371'den 1.3M talimat İLERİ gitti
+- **GİZEM ÇÖZÜLDÜ — V371'in "NtRaiseException çözümü" yanlıştı: hedef NtRaiseHardError!**
+  V371'de tabloda yoktu → binary search NtRaiseException'la 'E'≠'H' 8. baytta patladı →
+  yürüyüş durdu. Yeni tabloda: isim BULUNDU (16 bayt okundu) → ordinal 0x127 →
+  NumberOfFunctions=1729 GEÇTİ → fonksiyon tablosu → stub RVA 0xFBE0 ÇÖZÜLDÜ.
+- **STUB-WALK KEŞFİ**: loader çözülen stub'tan başlayıp TÜM tabloyu (+32'lik adımlarla)
+  ÇAĞIRIYOR: 106 syscall (SSN 0xD8→0x141) + Rtl* prologue stub'ları — her çağrıda
+  [0x7FFE0300] okunuyor (KSD 106 okuma). Sabit davranış (yanıtlar 0 vs INVALID_HANDLE
+  hiçbir şeyi değiştirmedi — talimat sayısı birebir aynı).
+- **MESAJ YAKALANDI**: probların params[0] UNICODE_STRING'i = **"File corrupted! This
+  program has been manipulated and maybe..."** — SINGULARITY'DE DE AYNI HATA! V371'deki
+  "Singularity temiz/checksum geçti" hükmü yanlıştı: hata MESAJI native yoldan
+  (NtRaiseHardError) gösteriliyor, MessageBoxW yok — o yüzden görmemiştik.
+- **#GP istisna tetikleyici çözüldü**: akış DOS stub'ına (0x10000040) atlıyor → `pop ds`
+  (0x1F) → 32-bit korumalı modda #GP (vektör 0xD) → SEH handler 0x101d51a0 çağrıldı
+  (istisna motorumuz İLK KEZ GERÇEK SEH SEVKİYATI yaptı!) — ama .UzA0 deşifre
+  edilmemiş (sıfırlar) → handler ölü → 1.68M çöp talimat → çökme.
+- Handler kodu statik-unpack dosyada MEVCUT (klasik VMP SEH handler'ı: ExceptionFlags&6,
+  EstablisherFrame, ContextRecord manipülasyonu) — yani akış DOĞRU, .UzA0 deşifresi
+  tetiklenmemiş.
+
+**YENİ ANA HİPOTEZ (V372f testi sırasında):** "File corrupted!" iki DLL'de de çıkıyor →
+ortak neden emülatörümüz olabilir: IAT dolgumuz (Singularity .UzA1 içinde 120 bayt,
+mobware .retard1 içinde 107 bayt) loader bölümüne yazıyor — VMP checksum'ı kendi
+bölümünü doğrularken dolguyu görüyor olabilir. TEST: IAT'yi dosya değerlerinde bırak +
+çağrı anında (FETCH-UNMAPPED yakalama + ters değer haritası) doldur.
+
+**Düzeltmeler bu turda**: ssn_meta 3'lü tuple, arg ofset ayrımı, _ctx_pack efl/eflags,
+LDR taşıma sırası (KSD yazmadan ÖNCE!), stub aralığı 32 bayt (19 baytlık prologue
+16'lık aralıkta ÇAKIŞIYORDU), shim beyaz listesi (yanlış argc'li genel shim'ler
+stub-walk'ı kirletiyordu — RtlAbortRXcp çökmesinin kökü).
