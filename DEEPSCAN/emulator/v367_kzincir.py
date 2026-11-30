@@ -99,7 +99,7 @@ MAGIC_RET  = 0x0F000010   # EP dönüş = koşu sonu
 
 class KHarness:
     def __init__(self, path, verbose=False):
-        self.dll_path = 'C:\\game\\' + os.path.basename(path)
+        self.dll_path = os.environ.get('V370_PATH') or ('C:\\game\\' + os.path.basename(path))
         self.pe = PE(path)
         self.uc = Uc(UC_ARCH_X86, UC_MODE_32)
         self.verbose = verbose
@@ -188,7 +188,8 @@ class KHarness:
         struct.pack_into('<H', peb, 0xA4, 10)               # OSCSDVersion? — değil: OSMajorVersion +0xA4
         struct.pack_into('<I', peb, 0xA4, 10)               # OSMajorVersion = Win10
         struct.pack_into('<I', peb, 0xA8, 0)                # OSMinorVersion
-        struct.pack_into('<I', peb, 0xAC, 19045)            # OSBuildNumber (22H2)
+        _build = int(os.environ.get('V370_BUILD', '19045'))
+        struct.pack_into('<I', peb, 0xAC, _build)          # OSBuildNumber (varsayılan 19045 22H2)
         struct.pack_into('<I', peb, 0xB0, 2)                # OSPlatformId = VER_PLATFORM_WIN32_NT
         struct.pack_into('<I', peb, 0xB8, 2)                # ImageSubsystem = WINDOWS_CUI (konsol)
         struct.pack_into('<I', peb, 0x1000-4, 0)            # pad
@@ -200,10 +201,16 @@ class KHarness:
         self.mod_registry = {}   # isim → base
         self.mod_stubs = {}      # isim → {api: stub_adres}
         next_base = 0x75000000
+        _perturb = os.environ.get('V370_NTPERTURB')
         for name, (base, apis) in FAKE_MODULES.items():
             # V370: export isimleri ALFABETİK SIRALI olmalı (gerçek Windows gibi) —
             # loader ikili arama yapıyor; sırasız tablo aramayı bozuyordu!
-            img, stubs = make_module_image(base, name, sorted(apis) if apis else ['DllMain'])
+            _apis = list(apis)
+            if _perturb == '1' and name == 'ntdll.dll':
+                _apis = ['AaaDummyV370'] + _apis   # tüm ordinalleri +1 kaydır
+            if _perturb == '2' and name == 'kernel32.dll':
+                _apis = ['AaaDummyV370'] + _apis   # kernel32 stub ofsetlerini kaydır
+            img, stubs = make_module_image(base, name, sorted(_apis) if _apis else ['DllMain'])
             uc.mem_map(base, 0x40000)
             uc.mem_write(base, img)
             self.mod_registry[name] = base
@@ -329,8 +336,12 @@ class KHarness:
             try:
                 b = uc.mem_read(addr, 2)
                 if b == b'\x0f\x31':  # rdtsc
-                    # gerçekçi: her talimat ~3-6 cycle
-                    self.tsc = 0x1000 + self.insn * 4 + (self.insn % 7)
+                    # V370 TSC modeli seçimi: V370_TSC=fast → 0.75 cycle/talimat (gerçek IPC),
+                    # varsayılan → 4 cycle/talimat (eski model)
+                    if os.environ.get('V370_TSC') == 'fast':
+                        self.tsc = 0x1000 + (self.insn * 3) // 4 + (self.insn % 3)
+                    else:
+                        self.tsc = 0x1000 + self.insn * 4 + (self.insn % 7)
                     uc.reg_write(UC_X86_REG_EAX, self.tsc & 0xFFFFFFFF)
                     uc.reg_write(UC_X86_REG_EDX, (self.tsc >> 32) & 0xFFFFFFFF)
                     uc.reg_write(UC_X86_REG_EIP, addr + 2)  # gerçek rdtsc'yi atla
@@ -498,7 +509,9 @@ class KHarness:
             retv(1)
         elif fn == 'setprocessaffinitymask' or fn == 'setthreadaffinitymask': retv(0xF)
         elif fn == 'iswow64process':
-            if args[1]: uc.mem_write(args[1], struct.pack('<I', 1))  # WOW64 (x32dbg ortamı)
+            # V370 varyant deneyleri: V370_NOWOW64=1 → 32-bit OS gibi davran
+            wow = 0 if os.environ.get('V370_NOWOW64') else 1
+            if args[1]: uc.mem_write(args[1], struct.pack('<I', wow))
             retv(1)
         elif fn == 'widechartomultibyte':
             retv(0)

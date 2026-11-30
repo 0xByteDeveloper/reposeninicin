@@ -105,3 +105,41 @@ Simulator (K0-K10) mimarisi Python+Unicorn'a taşındı; KozDbg + helper metod b
 **V369'un kapanışı:** 0x1078bc56 flip'i = ceza döngüsü (0x1078bc6e'den 16384-talimatlık VM döngüsü — histogram aliasing'i tek-EIP sanıyordu). VM-içi dallar flip'lenemez: karar mantığı BYTECODE'ta, native değil.
 
 **Kalan (sıradaki):** KDF girdisi izolasyonu (çözülen API adresleri/ordinaller mi ortam verisi?), NtOpenFile fazı hazırlığı, Singularity şablonu.
+
+---
+## §60 — V370b: HEAVEN'S GATE KEŞFİ + ORTAM-PERTURBASYON MATRİSİ (30 Kasım 2026)
+
+**Dev bulgu 1 — HEAVEN'S GATE:** Win7 build'i (OSBuild=7601) ile loader FARKLI yola giriyor
+(KDF ~3.3 tur kısa) ve 0x10bb7f64'te `ljmp 0x33:0x105617b0` ile **64-bit moda geçiyor**
+(WoW64 Heaven's Gate!). 32-bit Unicorn bunu koşamıyor → UC_ERR_EXCEPTION.
+64-bit taraf da mutasyonlu VM kodu (push imm32; call; jmp deseni).
+→ Sıradaki büyük adım: ikinci Unicorn (64-bit) instance'ıyla bellek kopyalayıp
+   64-bit tarafı koşturmak, retf ile geri dönmek (tam gerçek-dünya WoW64 emülasyonu).
+
+**Dev bulgu 2 — OSBuild doğrudan hesap girdisi:** PEB+0xAC (OSBuildNumber) KDF'e giriyor:
+- 19045 (Win10 22H2) → error 3, 122,550,619 insn (baz akış)
+- 22631 (Win11 23H2) → error 3, AKIŞ BİREBİR AYNI (Win10+ ailesi tek yol)
+- 7601 (Win7 SP1) → FARKLI yol: faz A 138k talimat erken biter, Heaven's Gate'e ulaşır, çöker
+→ Loader sürüm-seçici: Win7 = native-syscall yolu (Heaven's Gate), Win10+ = 32-bit yol (error 3)
+
+**Perturbasyon matrisi (error-3'e DUYARLILIK):**
+| Girdi | Sonuç |
+|---|---|
+| kernel32↔kernelbase taban takası | değişmedi (bazı insn kayması) |
+| IsWow64=FALSE | değişmedi |
+| OSBuild 19045↔22631 | değişmedi (aynı akış) |
+| OSBuild→7601 | **FARKLI YOL + Heaven's Gate çökmesi** |
+| ntdll export ordinal kaydırma (+1) | değişmedi |
+| kernel32 export ordinal kaydırma | değişmedi (+4.7k insn — yürüyüş prob yolu) |
+| yol 'C:\game\'→'C:\Metin2\' | değişmedi (+28.9k insn — yol işleme) |
+| TSC modeli 4→0.75 cycle/insn | değişmedi (+101k insn — TUR SAYISI değişti!) |
+
+**Çıkarım:** error 3 kararı test edilen HİÇBİR ortam girdisine duyarlı değil; TSC/OSBuild
+yalnızca yol uzunluğunu (tur sayısını) etkiliyor. Kalan olasılıklar: (a) Win7 yolu doğru
+hedef (dev makinesi Win7) — Heaven's Gate emülasyonu gerekli, (b) gerçek sistem DLL'leri
+gerekli (kullanıcıdan istenecek: hedef makinenin SysWOW64 ntdll/kernel32/user32),
+(c) CPUID değerleri.
+
+**Bilinen çözümlemeler:** ntdll'den 5 API çözülüyor (NtOpenFile, NtCreate?, NtQ/R?, NtS/W?, NtClose)
+= native dosya-I/O seti; karar penceresi .retard1 hash turları (331/170/269/595/14 eleman)
+üzerinde; IAT ve stack kalıntısı OKUNMUYOR (teori elendi).

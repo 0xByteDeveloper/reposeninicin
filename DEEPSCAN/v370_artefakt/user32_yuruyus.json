@@ -1,5 +1,5 @@
 {
- "insn": 122550619,
+ "insn": 122651677,
  "crash": "None",
  "api": [
   {
@@ -13,7 +13,7 @@
    "ret": "0x10bcaa42"
   },
   {
-   "insn": 87853,
+   "insn": 163093,
    "api": "GetModuleHandleA",
    "dll": "kernel32.dll",
    "args": [
@@ -23,7 +23,7 @@
    "str0": "kernel32.dll"
   },
   {
-   "insn": 106239,
+   "insn": 179763,
    "api": "GetModuleHandleA",
    "dll": "kernel32.dll",
    "args": [
@@ -33,7 +33,7 @@
    "str0": "ntdll.dll"
   },
   {
-   "insn": 195795,
+   "insn": 237171,
    "api": "IsWow64Process",
    "dll": "kernel32.dll",
    "args": [
@@ -43,7 +43,7 @@
    "ret": "0x1058e981"
   },
   {
-   "insn": 120657885,
+   "insn": 120699261,
    "api": "GetModuleFileNameW",
    "dll": "kernel32.dll",
    "args": [
@@ -54,7 +54,7 @@
    "ret": "0x10bcacd5"
   },
   {
-   "insn": 121843199,
+   "insn": 121938017,
    "api": "GetModuleFileNameW",
    "dll": "kernel32.dll",
    "args": [
@@ -65,14 +65,14 @@
    "ret": "0x1076502b"
   },
   {
-   "insn": 122395046,
+   "insn": 122489864,
    "api": "GetProcessWindowStation",
    "dll": "user32.dll",
    "args": [],
    "ret": "0x1057aadf"
   },
   {
-   "insn": 122408557,
+   "insn": 122503375,
    "api": "GetUserObjectInformationW",
    "dll": "user32.dll",
    "args": [
@@ -86,7 +86,7 @@
    "str4": "\u0016"
   },
   {
-   "insn": 122460317,
+   "insn": 122555675,
    "api": "LoadLibraryA",
    "dll": "kernel32.dll",
    "args": [
@@ -96,7 +96,7 @@
    "str0": "user32.dll"
   },
   {
-   "insn": 122509067,
+   "insn": 122610525,
    "api": "MessageBoxW",
    "dll": "user32.dll",
    "args": [
@@ -110,7 +110,7 @@
    "str2": "metin2-mobware-v3.dll"
   },
   {
-   "insn": 122512979,
+   "insn": 122614437,
    "api": "FreeLibrary",
    "dll": "kernel32.dll",
    "args": [
@@ -122,7 +122,7 @@
  "u32_okuma": 29,
  "isimler": [
   [
-   122490230,
+   122591688,
    "GSMessageBoxW"
   ]
  ]
