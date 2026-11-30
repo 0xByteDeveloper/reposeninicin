@@ -1,0 +1,22 @@
+{
+ "insn": 150000000,
+ "sure": 201,
+ "wts": null,
+ "sec_writes": {},
+ "sec_pages": {},
+ "n_regions": 1,
+ "crash": null,
+ "eax": 3111248,
+ "flipped": [
+  "0x1078bc56"
+ ],
+ "katalog": null,
+ "apis": [
+  "kernel32.dll!LocalAlloc",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!IsWow64Process",
+  "kernel32.dll!GetModuleFileNameW",
+  "kernel32.dll!GetModuleFileNameW"
+ ]
+}

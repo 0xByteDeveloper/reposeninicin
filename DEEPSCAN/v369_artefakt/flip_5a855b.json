@@ -1,0 +1,24 @@
+{
+ "insn": 122434564,
+ "sure": 143,
+ "wts": null,
+ "sec_writes": {},
+ "sec_pages": {},
+ "n_regions": 1,
+ "crash": "FETCH-UNMAPPED 0xc3d36bd7 (EIP 0xc3d36bd7) \u2014 kontrol kayb\u0131",
+ "eax": 274370843,
+ "flipped": [
+  "0x105a855b"
+ ],
+ "katalog": null,
+ "apis": [
+  "kernel32.dll!LocalAlloc",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!IsWow64Process",
+  "kernel32.dll!GetModuleFileNameW",
+  "kernel32.dll!GetModuleFileNameW",
+  "USER32.dll!GetProcessWindowStation",
+  "USER32.dll!GetUserObjectInformationW"
+ ]
+}

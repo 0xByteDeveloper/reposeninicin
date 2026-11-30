@@ -1,0 +1,25 @@
+{
+ "insn": 122509682,
+ "sure": 143,
+ "wts": null,
+ "sec_writes": {},
+ "sec_pages": {},
+ "n_regions": 1,
+ "crash": "FETCH-UNMAPPED 0x0afb1f4c (EIP 0x0afb1f4c) \u2014 kontrol kayb\u0131",
+ "eax": 1973420032,
+ "flipped": [
+  "0x105c417a"
+ ],
+ "katalog": null,
+ "apis": [
+  "kernel32.dll!LocalAlloc",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!IsWow64Process",
+  "kernel32.dll!GetModuleFileNameW",
+  "kernel32.dll!GetModuleFileNameW",
+  "USER32.dll!GetProcessWindowStation",
+  "USER32.dll!GetUserObjectInformationW",
+  "kernel32.dll!LoadLibraryA"
+ ]
+}

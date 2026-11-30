@@ -1,0 +1,24 @@
+{
+ "insn": 122408567,
+ "sure": 144,
+ "wts": null,
+ "sec_writes": {},
+ "sec_pages": {},
+ "n_regions": 1,
+ "crash": "FETCH-UNMAPPED 0x11d069f1 (EIP 0x11d069f1) \u2014 kontrol kayb\u0131",
+ "eax": 251662408,
+ "flipped": [
+  "0x10b8b7ef"
+ ],
+ "katalog": null,
+ "apis": [
+  "kernel32.dll!LocalAlloc",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!IsWow64Process",
+  "kernel32.dll!GetModuleFileNameW",
+  "kernel32.dll!GetModuleFileNameW",
+  "USER32.dll!GetProcessWindowStation",
+  "USER32.dll!GetUserObjectInformationW"
+ ]
+}

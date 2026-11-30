@@ -635,3 +635,82 @@ Kullanıcının şikâyet ettiği 20dk/39MB üretim (test641.vmp.exe): 4 sanal b
 4. ~~ORJ ile bayt-düzeyi parite: resmî 3.9.4 inmedi~~ → **KAPANDI (Y28)** — ORJ çözüldü, parite ölçümü hazır
 5. Junk sınıflandırması — sürüyor
 6. **YENİ:** .idata rekonstrüksiyon modülü (kapalı döngüde %25.6) — loader IAT'i koşu-anında kuruyor; statik rekonstrüksiyon yazılmadı
+
+---
+
+# V366-V369 EKİ (30 Kasım 2026) — Y32-Y40: DERİN TEŞHİS + UNICORN KOŞUSU + KAPI SAVAŞI
+
+> Bu ek, V366 (dürüst muhasebe), V367 (K-zinciri emülatörü + VM protokolü), V368 (kapı patch denemeleri) ve V369 (gerçek-dünya bellek modeli + nokta atışı flip) turlarının yöntem birikimidir.
+
+## YÖNTEM Y32 — VM CENSUS: SANALLAŞTIRILMIŞ FONKSİYON SAYISINI KESİN SAYMA [V366]
+**Ne:** Çözülen .text'ten VM bölümüne (.UzA0/.retard0) giden tüm E8/E9 hedefleri toplanır → benzersiz VM giriş adresleri = sanallaştırılmış fonksiyon havuzu. Her hedef tam 1 kez çağrılıyorsa o bir thunk değil, FONKSİYON GİRİŞİ'dir.
+**Kanıt:** Singularity 769, mobware 515 benzersiz VM girişi (her biri tek çağrı noktası).
+**Kullanım:** Devirt işinin büyüklüğünü ölçmek + handler havuzu boyutuyla çapraz doğrulama (her fonksiyona ~4.5KB handler ≈ Ultra izi).
+
+## YÖNTEM Y33 — ŞİFRELİ BLOB TANIMA: HİSTOGRAM + LAG-ÖZİLİŞKİ + FLOAT64 TUZAĞI [V366]
+**Ne:** "Şifreli" sanılan bölge üç testten geçirilir: (1) bayt histogramı düz mü, (2) lag-1 özilişki %1'in altında mı (XOR/ADD izi arar), (3) 8 baytlık periyodik yapı var mı (float64 dizisi olabilir!).
+**Kanıt:** Singularity .rdata 657KB gerçek blok-şifreli (özilişki %0.4); mobware 0x124000 "şifreli" sanılan bölge aslında float64 koordinat dizisi (`3c 00`/`3f` deseni her 8 baytta).
+**Kural:** Tek/4-bayt XOR taraması + histogram + özilişki üçlüsü olmadan "şifreli" denmez.
+
+## YÖNTEM Y34 — UNICORN 32-BIT WIN32 ORTAMI (K-ZİNCİRİ) [V367]
+**Ne:** VMProtect loader'ı Linux'ta koşurmak için gereken minimum Windows taklidi:
+1. **FS hilesi:** Unicorn 32-bit segment yükleyemez → FS base=0 kabul et, 0. sayfayı (0x0-0x3000) TEB olarak map'le, fs:[0x30]→PEB lineer düşer.
+2. **Sahte modüller:** export tablolu kernel32/ntdll/user32 görüntüleri (gerçekçi API prologu: `mov edi,edi; push ebp; mov ebp,esp` — inline-hook taramasına karşı).
+3. **stdcall argc KRİTİĞİ:** Her API shim'inin argüman sayısı BİREBİR doğru olmalı; yanlış temizlik VM yığınını kaydırır (GetProcessWindowStation argc=0 hatası +16B bozulma yapmıştı).
+4. PEB ImageBaseAddress, Ldr listesi, BeingDebugged=0, NtGlobalFlag=0, RDTSC talimat-orantılı, CPUID GenuineIntel + hypervisor=0, kooperatif thread zamanlayıcı (CreateThread/NtCreateThreadEx kuyruğu).
+**Kanıt:** mobware loader 126.5M talimat koştu, 27 API'yi export-yürüyüşüyle çözdü (isim okumaları izlendi).
+
+## YÖNTEM Y35 — VM GİRİŞ PROTOKOLÜ: VIP=RETADDR+1, BYTECODE .TEXT İÇİNDE [V367]
+**Ne:** VMProtect 3.9.4 girişi: `push reg; mov reg,[esp+4]; lea reg,[reg+1]; mov [esp+4],reg; mov reg,TABAN; mov reg,[reg+off]; ...junk...; xchg [esp],reg; ret` → VIP = dönüş adresi + 1. **Yani bytecode, çağrı noktasından SONRAKİ .text baytlarında gömülüdür** — Ghidra'da çağrı sonrası kodun "anlamsız" görünmesinin sebebi budur (baytların bir kısmı VM verisidir, kod değil).
+**Devirt etkisi:** Handler havuzu .UzA0/.retard0'da düz x86 (nop-başlangıçlı mini fonksiyonlar); kuyruk tablosu bölgesi (ör. Singularity RVA 0x4B0000-0x504883, 86.560 dword) koşu-anına kadar ŞİFRELİ — 56'sı imaj-içi işaretçi, kalanı loader init'i bekler. Direct-threaded code (xchg [esp] + ret zinciri).
+
+## YÖNTEM Y36 — LOADER DAVRANIŞ HARİTASI ÇIKARMA [V367]
+**Ne:** Emülatörde api_log + isim-okuma izleriyle loader'ın faz sırası kaydedilir: LocalAlloc(kontext) → GetModuleHandle+export-yürüyüşü ile ~27 NT API çözümü → IsWow64 → GetModuleFileNameW ×2 → **CRC32 tablo-yönlü tarama (özel tablo, standart CRC değil)** → GetProcessWindowStation+UOI_FLAGS (WSF_VISIBLE) → LoadLibrary(wtsapi32) → **WTSSendMessageW("File corrupted!")** → FALSE.
+**Kural:** Loader haritası olmadan hangi ortam kontrolünün kırılacağı bilinemez; her faz bir öncekinin ardındadır (sıralı kır).
+
+## YÖNTEM Y37 — WTSSendMessageW = 3.9.4 BÜTÜNLÜK KAPISI KANALI; NOKTA ATIŞ ŞABLONU [V367-V369]
+**Ne:** "File corrupted! This program has been manipulated..." mesajı WTSSendMessageW ile gösterilir (MB_ICONERROR). Kapı saldırısı şablonu:
+1. WTS shim'inde çağrı anında dur → ret-addr + yığın (çağrı zincirini) kaydet.
+2. Tam koşuda kapı penceresindeki (CRC bitişi → WTS) TÜM koşulan jcc'leri katalogla (dinamik pencere; sabit pencere dal kaçırır — V368'in dersi).
+3. Adayları **ΔWTS (WTS'e talimat uzaklığı)** ile sırala; en yakın dal = kapı fonksiyonunun son kararı.
+4. Her aday için kesintisiz tam koşu + ilk geçişte bayrak ters çevir.
+**Kanıt (mobware):** 61 dallık katalogda 0x10b74d4c (jne) WTS'ten Δ58 talimat, ret-addr'ın 12 bayt gerisi — kapı fonksiyonunun içinde. Çağrı zinciri: 0x10b74d58 → 0x105c88f5 → 0x106e4214 → 0x10bf987a.
+**Durum:** Tek-flip yetmedi (WTS yine çağrıldı) → çoklu doğrulama / daha uzak dallar deneniyor (V369 sürüyor).
+
+## YÖNTEM Y38 — BAYRAK-TERS-FLIP + DETERMİNİZM TUZAĞI [V369]
+**Ne 1 (flip):** jcc'yi EFLAGS bayrak bitini XOR'layarak ters çevir: JO/JNO→OF(0x800), JB/JAE→CF(0x1), JZ/JNZ→ZF(0x40), JBE/JA→CF, JS/JNS→SF(0x80), JP/JNP→PF(0x4), JL/JGE→OF, JLE/JG→ZF. Opcode'a yazmaktan (NOP/toggle) güvenli — unicorn decode önbelleği bayrakta etkisiz.
+**Ne 2 (tuzak):** Unicorn disk-snapshot'ı YENİ instance'a yüklemek KOŞUYU SAPTIRIR: GP yazmaçlar+EFLAGS taşinsa da FPU/SSE/MMX/MXCSR/gizli-segment durumu taşınmaz → CRC döngüsü ~2300 talimat sonra 0x2f53 (null-TEB) gibi adreslere zıplar. **Çözüm:** restore yerine her deneme KESİNTİSİZ tam koşu (~146 sn, determinizm %100) veya aynı-instance context_restore (V368'de çalışıyordu).
+**Kural:** "Determinizm testi" şart: restore+devam koşusu WTS'i AYNI insn numarasında üretmeli.
+
+## YÖNTEM Y39 — GERÇEK DÜNYA BELLEK MODELİ: AÇ→YAZ→KAPA MUHASEBESİ [V369]
+**Ne:** Emülatörün VirtualAlloc/Protect/Free'si gerçek NT semantiğiyle çalışır (kullanıcı talimatı: "call virtualbellek aç fonksiyona denk geldiyse o virtualbelleği AÇIYOR MU?"):
+- VirtualAlloc/Ex + NtAllocateVirtualMemory → gerçek mem_map + bölge kaydı (base/size/protect/state/alloc_insn)
+- VirtualProtect → eski protect out-param'a + bölge güncelle (sayfa RWX kalır — loader'ın RW→RX geçişte yazması gerekir; protect API-düzeyinde raporlanır, sayfa-düzeyinde zorlanmaz)
+- VirtualFree(MEM_RELEASE) → içerik HASAT + gerçek unmap; MEM_DECOMMIT → hasat + sıfırla (**silinen VM tablolarını kurtarma şansı**)
+- VirtualQuery → MEMORY_BASIC_INFORMATION bölge tablosundan; imaj bölümlerine gerçek PAGE_* (text=RX, rdata=R, data=RW, VM bölümleri=RWX) + MEM_IMAGE tipi
+- Her alloc bölgesine yazma istatistiği; koşu sonu TÜM bölgeler + freed bölgeler diske hasat (VMProtectDumper'ın "harvest dynamically allocated regions" adımı)
+**Kanıt (mobware, kapı kapalıyken):** DllMain CRC-kapısında VirtualAlloc HENÜZ çağrılmıyor (sadece LocalAlloc) — VM tablo fazı kapının arkasında; kullanıcı tezi doğrulandı: kapı geçilirse loader'ın alloc→yaz→protect döngüsü bölge muhasebesinde görünecek.
+
+## YÖNTEM Y40 — DIŞ REPO YÖNTEM KATALOĞU (ne alındı, ne alınmadı) [V369]
+| Repo | Alınan yöntem | Bizdeki karşılık/uygulama |
+|---|---|---|
+| **bold97/vmprotect-research** | Unicorn'da dispatch tablosuna **mem-write hook** + şifre çözme anında **yazmaçlardan XOR anahtarı yakalama** (RAX/RCX/RDX); anahtar doğrulaması "geçerli kod adresi üretiyor mu" | Kuyruk tablosu init'i yakalanınca uygulanacak (Y35'in kilit adımı) — koşu-anı tablo çözümü |
+| **colby57/vid** | Canlı süreçten import onarımı: FF15/FF25 referanslı talimatları yeni IAT'e yönlendirme + yüklenebilir PE yazma | IAT rebuild fazında (kapı sonrası) |
+| **whoamicrashh/VMProtectDumper** | Dinamik alloc edilen çalıştırılabilir bölgeleri hasatlama; SMT/symbolic ile şifreli değer çözümü fikri | Y39 hasat modeli zaten uygulandı; SMT kuyruk tablosu için yedek plan |
+| **ivanpotatoes/KozDbg** | 3.3.1-3.10.1 anti-debug profil seti (user-mode, x32dbg/x64dbg) | V367'de loader API cephesiyle birebir eşleştirildi; 6 kontrol kırıldı |
+| **whowould/VMProtect-Unpacker** | VIP/VSP/key-register tespiti, handler sınıflandırma, vasm üretimi kavramları | Metod bilgisi; tekil-koruma sınırlı (kullanıcı notu: bizi yavaşlatmasın) |
+
+## K) HIZLI BAŞVURU GÜNCELLEMESİ — "KAPI SAVAŞI" SIRASI (V369)
+1. Emülatörde tam koşu → loader haritası (Y36) + WTS var mı?
+2. WTS varsa: katalog koşusu (dinamik pencere: CRC bitişi → WTS, tüm jcc'ler) (Y37)
+3. ΔWTS sıralı adaylar → kesintisiz tam koşu + bayrak-ters-flip (Y38); her deneme ~2.5dk
+4. Tek-flip yetmezse: çift-flip (aynı koşuda 2 dal), CRC kenar dalları, WTS çağrısınıNOP'lama
+5. Kapı açılırsa: bölüm yazma + alloc bölgesi hasat (Y39) → VM tablo init + IAT + OEP aynı koşuda
+6. Tablo çözümü: bold97 mem-write hook + yazmaç-XOR-yakalama (Y40)
+
+## J) AÇIK EKSİKLER GÜNCELLEMESİ (V369 yazımı anı)
+1. **mobware kapısı:** 0x10b74d4c tek-flip yetmedi; 61 aday taranıyor (sürüyor)
+2. **Singularity erken-FALSE kapısı:** ayrı kontrol, aynı şablon uygulanacak
+3. VM lift (769+515 fonksiyon): kuyruk tablosu init'ine kilitli (Y35/Y40)
+4. 657KB payload şifresi: anahtar VM'li fonksiyonda — VM lift'e kilitli
+5. Disk-snapshot restore: FPU/SSE durumu eklenebilir (Y38 tuzak notu); şimdilik kesintisiz koşu tercih edilir

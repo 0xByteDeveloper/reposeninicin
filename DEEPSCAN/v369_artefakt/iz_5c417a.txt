@@ -1,0 +1,123 @@
+[K] IAT dolduruldu: 27 slot
+    0x105cd000 d3d11.dll                      D3D11CreateDeviceAndSwapChain
+    0x105cd008 SHLWAPI.dll                    PathStripPathA
+    0x105cd010 KERNEL32.dll                   GlobalFree
+    0x105cd018 USER32.dll                     GetWindowLongA
+    0x105cd020 GDI32.dll                      GetDeviceCaps
+    0x105cd028 SHELL32.dll                    Shell_NotifyIconA
+    0x105cd030 d3dx11_43.dll                  D3DX11CreateShaderResourceViewFromFileA
+    0x105cd038 IMM32.dll                      ImmAssociateContextEx
+    0x105cd040 D3DCOMPILER_43.dll             D3DCompile
+    0x105cd048 dwmapi.dll                     DwmExtendFrameIntoClientArea
+    0x105cd050 WTSAPI32.dll                   WTSSendMessageW
+    0x105cd058 KERNEL32.dll                   VirtualQuery
+    0x105cd060 USER32.dll                     GetProcessWindowStation
+    0x105cd068 KERNEL32.dll                   LocalAlloc
+    0x105cd06c KERNEL32.dll                   LocalFree
+    0x105cd070 KERNEL32.dll                   GetModuleFileNameW
+    0x105cd074 KERNEL32.dll                   GetProcessAffinityMask
+    0x105cd078 KERNEL32.dll                   SetProcessAffinityMask
+    0x105cd07c KERNEL32.dll                   SetThreadAffinityMask
+    0x105cd080 KERNEL32.dll                   Sleep
+    0x105cd084 KERNEL32.dll                   ExitProcess
+    0x105cd088 KERNEL32.dll                   FreeLibrary
+    0x105cd08c KERNEL32.dll                   LoadLibraryA
+    0x105cd090 KERNEL32.dll                   GetModuleHandleA
+    0x105cd094 KERNEL32.dll                   GetProcAddress
+    0x105cd09c USER32.dll                     GetProcessWindowStation
+    0x105cd0a0 USER32.dll                     GetUserObjectInformationW
+[K] EP: 0x1078777d, talimat bütçesi: 150,000,000
+[K] Bitti: 122,509,682 talimat, 153.2s, crash=FETCH-UNMAPPED 0x0afb1f4c (EIP 0x0afb1f4c) — kontrol kaybı
+[K] Son EIP: 0x0afb1f4c
+[K] Son 25 talimat:
+    0x105d7c53 [.UzA2] jmp 0x10be9670
+    0x10be9670 [.UzA2] lea edx, [esp + 0x60]
+    0x10be9674 [.UzA2] cmp edi, edx
+    0x10be9676 [.UzA2] ja 0x10613cd9
+    0x10613cd9 [.UzA2] push ebp
+    0x10613cda [.UzA2] ret 
+    0x1058d32d [.UzA2] mov esp, edi
+    0x1058d32f [.UzA2] rdtsc 
+    0x1058d331 [.UzA2] sal di, 0xdd
+    0x1058d335 [.UzA2] pop ebp
+    0x1058d336 [.UzA2] cwde 
+    0x1058d337 [.UzA2] movzx edx, cx
+    0x1058d33a [.UzA2] pop edi
+    0x1058d33b [.UzA2] neg dl
+    0x1058d33d [.UzA2] cwde 
+    0x1058d33e [.UzA2] pop ebx
+    0x1058d33f [.UzA2] pop esi
+    0x1058d340 [.UzA2] sar dh, cl
+    0x1058d342 [.UzA2] seta al
+    0x1058d345 [.UzA2] pop ecx
+    0x1058d346 [.UzA2] pop eax
+    0x1058d347 [.UzA2] pop edx
+    0x1058d348 [.UzA2] popfd 
+    0x1058d349 [.UzA2] jmp 0x10606c67
+    0x10606c67 [.UzA2] ret 
+[K] Geçmiş bölüm dağılımı: {'.UzA2': 25}
+[İZ] flip=0x105c417a flipped=True insn=122,509,682 crash=FETCH-UNMAPPED 0x0afb1f4c (EIP 0x0afb1f4c) — kontrol kaybı
+[İZ] WTS=YOK
+[İZ] son 12 API: ['kernel32.dll!→IsWow64Process', 'kernel32.dll!IsWow64Process', 'kernel32.dll!→GetModuleFileNameW', 'kernel32.dll!GetModuleFileNameW', 'kernel32.dll!→GetModuleFileNameW', 'kernel32.dll!GetModuleFileNameW', 'USER32.dll!→GetProcessWindowStation', 'USER32.dll!GetProcessWindowStation', 'USER32.dll!→GetUserObjectInformationW', 'USER32.dll!GetUserObjectInformationW', 'kernel32.dll!→LoadLibraryA', 'kernel32.dll!LoadLibraryA']
+[İZ] çökme öncesi son 60 talimat:
+  #122,509,622 10b6e530: cmovno cx, di
+  #122,509,623 10b6e534: ror dl, 1
+  #122,509,624 10b6e536: sub dl, 0xb7
+  #122,509,625 10b6e539: rol dl, 1
+  #122,509,626 10b6e53b: add dl, 0xf4
+  #122,509,627 10b6e53e: xor bl, dl
+  #122,509,628 10b6e540: mov ecx, dword ptr [esp + edx]
+  #122,509,629 10b6e543: bsr dx, bx
+  #122,509,630 10b6e547: lea edi, [edi - 4]
+  #122,509,631 10b6e54d: adc edx, ecx
+  #122,509,632 10b6e54f: rcr dh, cl
+  #122,509,633 10b6e551: shl dl, 0x37
+  #122,509,634 10b6e554: mov dword ptr [edi], ecx
+  #122,509,635 10b6e556: mov edx, dword ptr [esi]
+  #122,509,636 10b6e558: test bp, cx
+  #122,509,637 10b6e55b: jmp 0x10ba5ec3
+  #122,509,638 10ba5ec3: add esi, 4
+  #122,509,639 10ba5ec9: xor edx, ebx
+  #122,509,640 10ba5ecb: clc 
+  #122,509,641 10ba5ecc: cmc 
+  #122,509,642 10ba5ecd: bswap edx
+  #122,509,643 10ba5ecf: test dl, bh
+  #122,509,644 10ba5ed1: cmp eax, ecx
+  #122,509,645 10ba5ed3: sub edx, 0x34cd5bd6
+  #122,509,646 10ba5ed9: stc 
+  #122,509,647 10ba5eda: not edx
+  #122,509,648 10ba5edc: rol edx, 2
+  #122,509,649 10ba5edf: test di, sp
+  #122,509,650 10ba5ee2: cmp cl, ch
+  #122,509,651 10ba5ee4: add edx, 0x1f5c0f29
+  #122,509,652 10ba5eea: cmp dx, sp
+  #122,509,653 10ba5eed: test esi, 0x7df12ba9
+  #122,509,654 10ba5ef3: xor ebx, edx
+  #122,509,655 10ba5ef5: add ebp, edx
+  #122,509,656 10ba5ef7: jmp 0x105d7c53
+  #122,509,657 105d7c53: jmp 0x10be9670
+  #122,509,658 10be9670: lea edx, [esp + 0x60]
+  #122,509,659 10be9674: cmp edi, edx
+  #122,509,660 10be9676: ja 0x10613cd9
+  #122,509,661 10613cd9: push ebp
+  #122,509,662 10613cda: ret 
+  #122,509,663 1058d32d: mov esp, edi
+  #122,509,664 1058d32f: rdtsc 
+  #122,509,665 1058d331: sal di, 0xdd
+  #122,509,666 1058d335: pop ebp
+  #122,509,667 1058d336: cwde 
+  #122,509,668 1058d337: movzx edx, cx
+  #122,509,669 1058d33a: pop edi
+  #122,509,670 1058d33b: neg dl
+  #122,509,671 1058d33d: cwde 
+  #122,509,672 1058d33e: pop ebx
+  #122,509,673 1058d33f: pop esi
+  #122,509,674 1058d340: sar dh, cl
+  #122,509,675 1058d342: seta al
+  #122,509,676 1058d345: pop ecx
+  #122,509,677 1058d346: pop eax
+  #122,509,678 1058d347: pop edx
+  #122,509,679 1058d348: popfd 
+  #122,509,680 1058d349: jmp 0x10606c67
+  #122,509,681 10606c67: ret 
+[İZ] yazmaçlar: EAX=75a00000 EBX=75a00000 ECX=002f7004 EDX=0000000c ESI=002f7b37 EDI=002f7148

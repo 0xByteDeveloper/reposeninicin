@@ -1,0 +1,24 @@
+{
+ "insn": 122434592,
+ "sure": 143,
+ "wts": null,
+ "sec_writes": {},
+ "sec_pages": {},
+ "n_regions": 1,
+ "crash": "FETCH-UNMAPPED 0x96d07c4a (EIP 0x96d07c4a) \u2014 kontrol kayb\u0131",
+ "eax": 274370843,
+ "flipped": [
+  "0x10bc1426"
+ ],
+ "katalog": null,
+ "apis": [
+  "kernel32.dll!LocalAlloc",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!IsWow64Process",
+  "kernel32.dll!GetModuleFileNameW",
+  "kernel32.dll!GetModuleFileNameW",
+  "USER32.dll!GetProcessWindowStation",
+  "USER32.dll!GetUserObjectInformationW"
+ ]
+}

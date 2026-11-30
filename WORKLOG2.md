@@ -34,3 +34,26 @@ Simulator (K0-K10) mimarisi Python+Unicorn'a taşındı; KozDbg + helper metod b
 
 **Üretim:** 22 script (v367_kzincir + v367b fake_modules + 20 deney), MVP_V367_EMULASYON.md.
 **Sonraki:** gerçek Win DLL seti ile emülatör (tek eksik bu) veya KozDbg altında gerçek koşu → OEP dump.
+
+---
+## §58 — V369: GERÇEK DÜNYA SİMÜLATÖRÜ + KAPI ANATOMİSİ (30 Kasım 2026)
+
+**Talimat:** "VirtualAlloc gerçekten açıyor mu? aç→yaz→kapa mantığı... simülatörü gerçek dünya koşullarına göre güncelle. Ne kaldı birebir nokta atışı çözümle. vid / VMProtectDumper / vmprotect-research / KozDbg / VMProtect-Unpacker kaynak. Çözümlerken hep push."
+
+**Yapılanlar:**
+1. **Yontemler.md Y32-Y40** — V366-V368 öğrenmeleri ilk kez Yontemler'e işlendi (kullanıcı sorusunun cevabı: eksikti, tamamlandı)
+2. **v369_gercek_dunya.py (KHarnessReal)** — gerçek NT bellek semantiği: VirtualAlloc→gerçek map+bölge kaydı, VirtualProtect→muhasebe+out-param, VirtualFree→hasat+GERÇEK unmap, VirtualQuery→doğru MBI, koşu sonu bölge hasatı. Kullanıcı teşhisi doğruydu: önceki model aç→yaz→kapa yapmıyordu!
+3. **Determinizm tuzağı (Y38):** disk-snapshot→yeni unicorn instance restore'u FPU/SSE durumu kaybettiriyor → koşu saptı → çözüm: kesintisiz tam koşu/deneme (146sn, %100 deterministik)
+4. **Kapı savaşı:** 61 dallık katalog (dinamik pencere), 14 dal flip'lendi:
+   - Δ58/64 mesaj-yolu (WTS yine çağrıldı)
+   - Δ304k-404k VM-içi CRC (sessiz tamper-crash — VM EXIT protokolü ilk kez tam görüntülendi: mov esp,edi; rdtsc; popfd; pop'lar; ret)
+   - **Δ410k CRC döngü-sonu** (0x10be9676: cmp edi,edx; ja → VM exit)
+   - **Δ418k 0x1078bc56: WTS'I ATLIYOR + 28M talimat crash'siz koşuyor (bogus/iç-hesap yolu)**
+   - **Δ970k 0x1076501f: loader kernel32 stub'ına YAZIYOR (API inline-hook fazı izi)**
+5. **WTS-sonrası 61k talimat = FreeLibrary + FALSE** — deşifre fazı WTS'ten sonra değil, kapının DOĞRU dalında
+6. **Kapı anatomisi:** tek jne değil, CRC-değer-zinciri (V367p anahtarları 0x48f25d8f/0xc4cde59b muhtemelen sonraki fazın anahtarı)
+7. **Dış repo yöntem kataloğu (Y40):** bold97 (dispatch XOR key capture — kuyruk tablosu için), vid (import onarımı), VMProtectDumper (bölge hasatı), KozDbg (zaten eşleşik), VMProtect-Unpacker (metod)
+
+**Kalan (nokta atışı listesi):** MVP_V369_KAPI_SAVASI.md §6 — Δ970k ikinci dal + Δ~2M bölgesi (~40 dal), 0x1078bc56 yolunun izi (28M talimat iç döngü ne?), CRC-değer-zinciri + bold97 tablo çözümü, 0x1076501f API-hook fazı, Singularity kapısı.
+
+**Pushlanan varlıklar:** PARTIAL_REVERSED/ — Singularity_final.UNPACKED.dll + metin2-mobware-v3.UNPACKED.dll (PACK katmanı %100 çözülmüş analiz görüntüleri) + 769/515 VM giriş listeleri.

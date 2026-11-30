@@ -1,0 +1,22 @@
+{
+ "insn": 121843185,
+ "sure": 143,
+ "wts": null,
+ "sec_writes": {},
+ "sec_pages": {},
+ "n_regions": 1,
+ "crash": "UcError: Invalid memory write (UC_ERR_WRITE_UNMAPPED) @EIP 0x77e02b40",
+ "eax": 2011179840,
+ "flipped": [
+  "0x1076501f"
+ ],
+ "katalog": null,
+ "apis": [
+  "kernel32.dll!LocalAlloc",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!GetModuleHandleA",
+  "kernel32.dll!IsWow64Process",
+  "kernel32.dll!GetModuleFileNameW",
+  "kernel32.dll!GetModuleFileNameW"
+ ]
+}

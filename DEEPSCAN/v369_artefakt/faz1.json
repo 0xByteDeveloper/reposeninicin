@@ -1,0 +1,15 @@
+{
+ "wts_insn": 122813241,
+ "katalog": {},
+ "katalog_adet": 0,
+ "kapi_fonk_tahmin": null,
+ "cagri_zinciri": [
+  "0x10b74d58",
+  "0x105c88f5",
+  "0x106e4214",
+  "0x10bf987a"
+ ],
+ "wts_ret": "0x10b74d58",
+ "deterministik": false,
+ "insn_son": 120000001
+}
