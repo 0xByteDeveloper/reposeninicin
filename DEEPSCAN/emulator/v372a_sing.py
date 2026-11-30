@@ -136,6 +136,43 @@ def kopru(uc32, h, target64, g):
     return True
 
 
+def uza0_enjekte(h, unpacked_yol=None):
+    """V372h: statik-unpack .UzA0 içeriğini runtime belleğine enjekte et.
+    Akış .UzA0'ı SEH handler'a kadar OKUMUYOR (karar penceresi sadece .UzA2) —
+    enjeksiyon görünmez; #GP anında handler CANLI olur."""
+    import os as _os
+    if _os.environ.get('V372_UZA0', '1') != '1':
+        return False
+    if unpacked_yol is None:
+        unpacked_yol = _os.environ.get(
+            'V372_UNPACKED', '/home/z/my-project/download/Singularity_final.UNPACKED.dll')
+    if 'mobware' in (getattr(h, 'dll_path_disk', '') or ''):
+        unpacked_yol = _os.environ.get(
+            'V372_UNPACKED', '/home/z/my-project/download/metin2-mobware-v3.UNPACKED.dll')
+    try:
+        import pefile
+        pe2 = pefile.PE(unpacked_yol)
+        hedef = None
+        for s in pe2.sections:
+            nm = s.Name.decode(errors='replace').rstrip('\x00')
+            if nm in ('.UzA0', '.retard0'):
+                hedef = s
+                break
+        if hedef is None:
+            log_yaz(f"[V372h] UYARI: {unpacked_yol} içinde .UzA0/.retard0 yok — enjeksiyon atlandı")
+            return False
+        data = pe2.get_data(hedef.VirtualAddress, hedef.Misc_VirtualSize)
+        rva = hedef.VirtualAddress
+        h.uc.mem_write(BASE + rva, data)
+        nz = sum(1 for b in data[:0x10000] if b)
+        log_yaz(f"[V372h] .UzA0 ENJEKSİYONU: 0x{rva:x} RVA'ya {len(data):,} bayt "
+                f"(ilk 64KB'de {nz:,} sıfır-olmayan) — SEH handler artık CANLI")
+        return True
+    except Exception as e:
+        log_yaz(f"[V372h] enjeksiyon hatası: {e}")
+        return False
+
+
 # ================= ntdll değiştirme + LDR taşıma =================
 def ntdll_degistir(h):
     """Eski sahte ntdll'yi gerçekçi Win7 inşasıyla değiştir + LDR girdilerini taşı."""
@@ -204,6 +241,35 @@ def ntdll_degistir(h):
     log_yaz(f"[V372] ntdll değişti: {meta['n_names']} isim / {meta['n_funcs']} fonksiyon, "
             f"KiFastSystemCall=0x{meta['kfs_va']:08x}, syscall stub={len(meta['syscall_va'])}")
     return meta
+
+
+def iat_tembel_kur(h, dll_yol):
+    """TEMBEL IAT (V372f): slotları DOSYA değerlerine geri yaz.
+    Çağrılar okuma-kancasında yakalanıp hijack edilir (checksum dosya değerini görür!).
+    VMP'in bütünlük kontrolü IAT bölgesini okursa SAF DOSYA baytları görür —
+    test: 'File corrupted!' kaybolursa IAT dolgumuz suçluydu."""
+    import os as _os
+    if _os.environ.get('V372_LAZYIAT', '0') != '1':
+        return None
+    uc = h.uc
+    h.iat_dosya = {}    # slot_va → (dosya_değeri, dll, fname)
+    h.iat_ters = {}     # dosya_değeri → slot_va (FETCH fallback için)
+    for slot, dll, fname in getattr(h, 'iat_slots', []):
+        rva = slot - BASE
+        off = h.pe.rva2off(rva)
+        if off is None:
+            continue
+        try:
+            deger = struct.unpack_from('<I', h.pe.data, off)[0]
+        except Exception:
+            continue
+        h.iat_dosya[slot] = (deger, dll, fname)
+        if deger not in h.iat_ters:
+            h.iat_ters[deger] = slot
+        uc.mem_write(slot, struct.pack('<I', deger))
+    log_yaz(f"[V372f] TEMBEL IAT: {len(h.iat_dosya)} slot dosya değerlerine döndü "
+            f"(checksum saf dosya görecek; çağrılar hijack edilecek)")
+    return True
 
 
 def ldr_tasi(uc, h):
@@ -580,20 +646,59 @@ def main():
             f"yeni-ntdll={yeni_nt} istisna={exc_acik} bütçe={bütçe:,}")
     h = KHarnessReal(DLL, verbose=False)
     meta = ntdll_degistir(h) if yeni_nt else None
+    uza0_enjekte(h)   # V372h: statik-unpack .UzA0 enjeksiyonu (V372_UZA0=0 ile kapat)
 
     eng = IstisnaMotoru(h, log_fn=lambda *a, **k: log_yaz(*a))
     eng.nt_base = NT_BASE
     eng.nt_stub_hi = NT_BASE + 0x80000
+    _vmidx = os.environ.get('V372_VMIDX')
+    if _vmidx is not None:
+        eng.vmidx_patch = int(_vmidx, 0)
+        log_yaz(f"[V372l] VM indeks yaması AKTİF: {eng.vmidx_patch} (ilk int anında)")
     if yeni_nt:
         kur_syscall_impl(h, eng, meta)
         kur_gpa(h, meta)
     kur_rtl_yakalama(h, eng)
 
     st = dict(gecis=0, atlanan_seg=0, sec_writes={})
-    iz = dict(nt=[], ksd=[], ring=[], map_olay=[], seh=[], iat=[], tsc_okuma=0)
+    iz = dict(nt=[], ksd=[], ring=[], map_olay=[], seh=[], iat=[], tsc_okuma=0, img_yaz=[],
+              img_okuma={}, baglam_dokum=[], tam_iz=[], iz_modu=False)
 
     # --- bellek kancaları ---
+    iat_tembel_kur(h, DLL)   # V372f: tembel IAT (V372_LAZYIAT=1 ile)
+
+    # V372g: karar penceresi imaj-okuma haritası + VM bağlam dökümü
+    iz['img_okuma'] = {}      # sayfa → sayaç (100M-141M)
+    iz['baglam_dokum'] = []   # (etiket, regs, stack_8k)
+
+    def baglam_dok(uc, etiket):
+        r = {k: uc.reg_read(getattr(sys.modules['unicorn.x86_const'], f'UC_X86_REG_{k}'))
+             for k in ['EAX', 'EBX', 'ECX', 'EDX', 'ESI', 'EDI', 'EBP', 'ESP', 'EIP']}
+        try:
+            stack = bytes(uc.mem_read(0x2f6000, 0x2000))
+        except Exception:
+            stack = b''
+        iz['baglam_dokum'].append((etiket, r, stack))
+        log_yaz(f"[V372g] BAĞLAM DÖKÜMÜ '{etiket}' @insn#{h.insn:,}: "
+                f"EAX=0x{r['EAX']:08x} EBX=0x{r['EBX']:08x} ECX=0x{r['ECX']:08x} "
+                f"EDX=0x{r['EDX']:08x} ESI=0x{r['ESI']:08x} EDI=0x{r['EDI']:08x} "
+                f"EBP=0x{r['EBP']:08x} ESP=0x{r['ESP']:08x} EIP=0x{r['EIP']:08x}")
+
+    oncelikli_dokum = dict(ongate=False, songate=False)
+
     def on_rd(uc, access, address, size, value, ud):
+        # V372g: karar penceresinde imaj okumaları (bölüm bazlı)
+        if 100_000_000 < h.insn < 141_500_000 and BASE <= address < BASE + 0xC100000:
+            pg = address & ~0xFFF
+            iz['img_okuma'][pg] = iz['img_okuma'].get(pg, 0) + 1
+        # V372m: karar penceresinde VM-yığını okumaları (hash karşılaştırmasını yakala)
+        if 130_000_000 < h.insn < 141_000_000 and 0x2f6000 <= address < 0x2f8000 \
+           and size == 4 and len(iz.setdefault('stack_okuma', [])) < 30000:
+            try:
+                v = int.from_bytes(bytes(uc.mem_read(address, 4)), 'little')
+            except Exception:
+                v = -1
+            iz['stack_okuma'].append((h.insn, address, v, uc.reg_read(UC_X86_REG_EIP)))
         if yeni_nt and h.insn > 139_000_000 and NT_BASE <= address < NT_BASE + 0x80000 \
            and len(iz['nt']) < 60000:
             try:
@@ -603,8 +708,30 @@ def main():
             iz['nt'].append((h.insn, address, size, v))
         if h.insn > 139_000_000 and KSD_BASE <= address < KSD_BASE + 0x1000 and len(iz['ksd']) < 2000:
             iz['ksd'].append((h.insn, address))
-        if 0x105cd000 <= address < 0x105cd0c0 and len(iz['iat']) < 60:
+        # IAT okuma izleme (her iki DLL'nin aralığı)
+        if (0x105cd000 <= address < 0x105cd0c0 or 0x10505000 <= address < 0x10505100) \
+           and len(iz['iat']) < 60:
             iz['iat'].append((h.insn, address))
+        # TEMBEL IAT: slot okundu — okuyan talimat call/jmp ise HIJACK
+        if getattr(h, 'iat_dosya', None) and address in h.iat_dosya:
+            deger, dll, fname = h.iat_dosya[address]
+            if size == 4:
+                eip = uc.reg_read(UC_X86_REG_EIP)
+                try:
+                    insn = next(md32.disasm(bytes(uc.mem_read(eip, 8)), eip))
+                    if insn.mnemonic in ('call', 'jmp') and '[' in insn.op_str:
+                        shim = h._make_shim(dll, fname)
+                        if insn.mnemonic == 'call':
+                            esp = uc.reg_read(UC_X86_REG_ESP) - 4
+                            uc.reg_write(UC_X86_REG_ESP, esp)
+                            uc.mem_write(esp, struct.pack('<I', eip + insn.size))
+                        uc.reg_write(UC_X86_REG_EIP, shim)
+                        if len(iz['iat']) < 60:
+                            iz['iat'].append((h.insn, address))
+                        h.api_log.append((f"IAT→{fname}", dll, [], eip + insn.size))
+                        return True
+                except Exception:
+                    pass
         return True
     h.uc.hook_add(UC_HOOK_MEM_READ, on_rd)
 
@@ -619,6 +746,10 @@ def main():
                 ('.UzA1', 0x505000, 0x506000), ('.UzA2', 0x506000, 0xbf7000)]
 
     def on_wr(uc, access, address, size, value, ud):
+        # V372m: karar penceresinde VM-yığını yazmaları
+        if 130_000_000 < h.insn < 141_000_000 and 0x2f6000 <= address < 0x2f8000 \
+           and size == 4 and len(iz.setdefault('stack_yazma', [])) < 30000:
+            iz['stack_yazma'].append((h.insn, address, value))
         if BASE <= address < BASE + 0xC100000:
             r = address - BASE
             for n, lo, hi in SECS:
@@ -626,6 +757,10 @@ def main():
                     d = st['sec_writes'].setdefault(n, [0, set()])
                     d[0] += size
                     d[1].add(address & ~0xFFF)
+                    # V372f: imaj-yazma detayı (deşifre tetikleyicilerini görmek için)
+                    if len(iz.get('img_yaz', [])) < 200:
+                        iz.setdefault('img_yaz', []).append(
+                            (h.insn, address, size, value, uc.reg_read(UC_X86_REG_EIP)))
                     break
         if address < 0x3000 and len(iz['seh']) < 5000:  # SEH zinciri / null-TEB yazmaları
             iz['seh'].append((h.insn, address, size, value))
@@ -645,10 +780,20 @@ def main():
         return True
     h.uc.hook_add(UC_HOOK_MEM_WRITE, on_wr)
 
-    # otomatik-map olaylarını izle
+    # otomatik-map olaylarını izle + TEMBEL IAT FETCH fallback
     orig_mem_invalid = h._on_mem_invalid
 
     def mem_invalid(uc, access, address, size, value, ud):
+        if access in (UC_MEM_FETCH_UNMAPPED, UC_MEM_FETCH_PROT):
+            eip = uc.reg_read(UC_X86_REG_EIP)
+            if eip in getattr(h, 'iat_ters', {}):
+                slot = h.iat_ters[eip]
+                deger, dll, fname = h.iat_dosya[slot]
+                shim = h._make_shim(dll, fname)
+                uc.mem_write(slot, struct.pack('<I', shim))
+                uc.reg_write(UC_X86_REG_EIP, shim)
+                log_yaz(f"[IAT-TEMBEL] FETCH yakalandı: slot 0x{slot:08x} {dll}!{fname} → 0x{shim:08x} @insn#{h.insn:,}")
+                return True
         if h.insn > 139_000_000 and len(iz['map_olay']) < 200:
             iz['map_olay'].append((h.insn, address, access))
         return orig_mem_invalid(uc, access, address, size, value, ud)
@@ -672,6 +817,27 @@ def main():
         iz['ring'].append((h.insn, addr))
         if len(iz['ring']) > 400:
             iz['ring'].pop(0)
+        # V372i: dispatch sonrası TAM İZ (her talimat) — cap 40k
+        if (not iz['iz_modu']) and eng.dispatch_count >= 1:
+            iz['iz_modu'] = True
+            log_yaz(f"[V372i] TAM İZ AÇIK @insn#{h.insn:,} (dispatch sonrası)")
+        if iz['iz_modu'] and len(iz['tam_iz']) < 40000:
+            try:
+                regs = (uc.reg_read(UC_X86_REG_EAX), uc.reg_read(UC_X86_REG_EBX),
+                        uc.reg_read(UC_X86_REG_ECX), uc.reg_read(UC_X86_REG_EDX),
+                        uc.reg_read(UC_X86_REG_ESI), uc.reg_read(UC_X86_REG_EDI),
+                        uc.reg_read(UC_X86_REG_EBP), uc.reg_read(UC_X86_REG_ESP))
+                iz['tam_iz'].append((h.insn, addr, regs))
+            except Exception:
+                pass
+        # V372g: kapı-1 öncesi + kapı-6 sonrası bağlam dökümü
+        if not oncelikli_dokum['ongate'] and 120_400_000 < h.insn < 120_640_000:
+            oncelikli_dokum['ongate'] = True
+            baglam_dok(uc, 'önce-kapı1')
+        if oncelikli_dokum['ongate'] and not oncelikli_dokum['songate'] \
+           and st['gecis'] >= 6 and h.insn > 121_700_000:
+            oncelikli_dokum['songate'] = True
+            baglam_dok(uc, 'sonra-kapı6')
         # istisna handler dönüşleri
         if MAGIC_RET_BASE <= addr < MAGIC_RET_END:
             eng.on_magic(addr)
@@ -718,6 +884,58 @@ def main():
     log_yaz(f"[V372] BÖLÜM YAZMALARI (DEŞİFRE TESPİTİ): "
             f"{ {k: (v[0], len(v[1])) for k, v in st['sec_writes'].items()} }")
     log_yaz(f"[V372] son API'ler: {[f'{d}!{f}' for f, d, a, r in h.api_log[-20:]]}")
+    # V372g: karar penceresi imaj-okuma haritası (bölüm bazlı özet)
+    if iz['img_okuma']:
+        bolum_say = {}
+        for pg, c in iz['img_okuma'].items():
+            rva = pg - BASE
+            for n, lo, hi in SECS:
+                if lo <= rva < hi:
+                    d = bolum_say.setdefault(n, [0, 0])
+                    d[0] += c
+                    d[1] += 1
+                    break
+        log_yaz(f"[V372g] KARAR PENCERESİ (100M-141.5M) imaj okumaları: "
+                f"{ {k: (f'{v[0]:,} okuma', f'{v[1]} sayfa') for k, v in bolum_say.items()} }")
+        en_cok = sorted(iz['img_okuma'].items(), key=lambda kv: -kv[1])[:15]
+        log_yaz(f"[V372g] en çok okunan 15 sayfa: "
+                f"{[(hex(p), f'{c:,}') for p, c in en_cok]}")
+    for etiket, r, stack in iz.get('baglam_dokum', []):
+        fn = os.path.join(OUTDIR, f'baglam_{etiket.replace("ı","i").replace("ö","o")}.bin')
+        with open(fn, 'wb') as f:
+            f.write(stack)
+    if iz['tam_iz']:
+        with open(os.path.join(OUTDIR, 'tam_iz_dispatch.txt'), 'w') as f:
+            for n, a, regs in iz['tam_iz']:
+                f.write(f"#{n} 0x{a:08x} EAX={regs[0]:08x} EBX={regs[1]:08x} ECX={regs[2]:08x} "
+                        f"EDX={regs[3]:08x} ESI={regs[4]:08x} EDI={regs[5]:08x} "
+                        f"EBP={regs[6]:08x} ESP={regs[7]:08x}\n")
+        log_yaz(f"[V372i] tam iz kaydedildi: {len(iz['tam_iz'])} talimat → tam_iz_dispatch.txt")
+    if iz.get('stack_okuma'):
+        with open(os.path.join(OUTDIR, 'stack_okuma_karar.json'), 'w') as f:
+            json.dump([(n, hex(a), hex(v & 0xFFFFFFFF), hex(e))
+                       for n, a, v, e in iz['stack_okuma']], f, indent=0)
+        # V372m: hash slotlarının okuma zaman çizelgesi + YAZMALAR
+        for slot in (0x2f7610, 0x2f77ac):
+            olaylar = [(n, hex(v & 0xFFFFFFFF), hex(e)) for n, a, v, e in iz['stack_okuma']
+                       if a == slot]
+            log_yaz(f"[V372m] hash slotu 0x{slot:08x} okumaları ({len(olaylar)}): {olaylar[:15]}")
+        yz = [(n, hex(a), hex(v & 0xFFFFFFFF), hex(e)) for n, a, s, v, e in iz.get('img_yaz', [])]
+        log_yaz(f"[V372m] imaj yazmaları: {yz[:10]}")
+        # yığın YAZMALARINI da yakala (hash ne zaman yazıldı?)
+        if iz.get('stack_yazma'):
+            for slot in (0x2f7610, 0x2f77ac):
+                olaylar = [(n, hex(v & 0xFFFFFFFF)) for n, a, v in iz['stack_yazma'] if a == slot]
+                log_yaz(f"[V372m] hash slotu 0x{slot:08x} YAZMALAR ({len(olaylar)}): {olaylar[:15]}")
+            log_yaz(f"[V372m] karar penceresi stack yazmaları: {len(iz['stack_yazma'])} kayıt")
+        log_yaz(f"[V372m] karar penceresi stack okumaları: {len(iz['stack_okuma'])} kayıt "
+                f"→ stack_okuma_karar.json")
+    log_yaz(f"[V372f] IAT okuma/hijack olayları ({len(iz['iat'])}): "
+            f"{[(f'#{n:,}', hex(a)) for n, a in iz['iat'][:30]]}")
+    if iz.get('img_yaz'):
+        log_yaz(f"[V372f] İMAJ YAZMALARI ({len(iz['img_yaz'])}) — ilk 20:")
+        for n, a, s, v, e in iz['img_yaz'][:20]:
+            log_yaz(f"    #{n:,} 0x{a:08x} sz={s} v=0x{v & 0xFFFFFFFF:08x} yazan EIP=0x{e:08x}")
     log_yaz(f"[V372] otomatik-MAP olayları (139M+): {len(iz['map_olay'])} — "
             f"{[(f'#{n:,}', hex(a)) for n, a, ac in iz['map_olay'][:10]]}")
     log_yaz(f"[V372] KSD okumaları: {len(iz['ksd'])}")
@@ -772,6 +990,9 @@ def main():
                                  for n, a, s, v in iz['nt'][-400:]],
                    seh=[(n, hex(a), hex(v & 0xFFFFFFFF)) for n, a, s, v in iz['seh'][:200]],
                    map_olay=[(n, hex(a)) for n, a, ac in iz['map_olay']],
+                   iat=[(n, hex(a)) for n, a in iz['iat']],
+                   img_yaz=[(n, hex(a), s, hex(v & 0xFFFFFFFF), hex(e))
+                            for n, a, s, v, e in iz.get('img_yaz', [])],
                    api=[[f, d, [hex(x) for x in a2], hex(r)] for f, d, a2, r in h.api_log[-60:]]),
               open(os.path.join(OUTDIR, 'v372a_sonuc.json'), 'w'), indent=1)
     log_yaz(f"[V372] sonuç: {OUTDIR}/v372a_sonuc.json")

@@ -60,6 +60,9 @@ class IstisnaMotoru:
         self.syscall_log = []
         self.nt_impl = {}             # SSN → impl(args)→NTSTATUS|None(yönlendirme)
         self.ssn_meta = {}            # SSN → (isim, argc)
+        self.vmidx_patch = None       # V372l: [frame+0xC] yaması (VM indeksini başlat)
+        self.vmidx_frame = 0x2f7fb4   # SEH frame adresi
+        self._vmidx_yapildi = False
         # sayfayı kur
         try:
             self.uc.mem_map(EXC_PAGE, 0x4000)
@@ -126,15 +129,17 @@ class IstisnaMotoru:
         return self._rd(0x0)
 
     # ---------- sevkiyat ----------
-    def dispatch(self, er_ptr, ctx_ptr, kaynak='api'):
-        """VEH → SEH zinciri. Handler'a yönlendirir (True) veya işlenmemiş (False)."""
+    def dispatch(self, er_ptr, ctx_ptr, kaynak='api', geri=None):
+        """VEH → SEH zinciri. Handler'a yönlendirir (True) veya işlenmemiş (False).
+        geri: (eip_atla, esp) — işlenmemiş durumda devam noktası (INT kökenli)."""
         self.dispatch_count += 1
         code = self._rd(er_ptr)
         addr = self._rd(er_ptr + 0xC)
         npar = self._rd(er_ptr + 0x10)
         self.log(f"[EXC#{self.dispatch_count}] {kaynak}: kod=0x{code:08x} addr=0x{addr:08x} "
                  f"nparams={npar} VEH={len(self.veh)} SEH_head=0x{self._seh_head():08x}")
-        durum = dict(er=er_ptr, ctx=ctx_ptr, veh_idx=0, seh_frame=self._seh_head(), kaynak=kaynak)
+        durum = dict(er=er_ptr, ctx=ctx_ptr, veh_idx=0, seh_frame=self._seh_head(),
+                     kaynak=kaynak, geri=geri)
         return self._ilerle(durum)
 
     def _ilerle(self, durum):
@@ -151,9 +156,10 @@ class IstisnaMotoru:
             self.next_magic = (self.next_magic + 1) & 0x3F
             self.pending[magic] = dict(durum, tip='veh')
             esp = uc.reg_read(UC_X86_REG_ESP)
+            # V372j DÜZELTME: [ESP]=magic (dönüş), [ESP+4]=ep (arg) — sıra KRİTİK!
             uc.reg_write(UC_X86_REG_ESP, esp - 8)
-            self._wr(esp - 8, struct.pack('<I', ep))       # arg1: EXCEPTION_POINTERS*
-            self._wr(esp - 4, struct.pack('<I', magic))    # dönüş adresi
+            self._wr(esp - 8, struct.pack('<I', magic))   # dönüş adresi (en düşük)
+            self._wr(esp - 4, struct.pack('<I', ep))      # arg1: EXCEPTION_POINTERS*
             uc.reg_write(UC_X86_REG_EIP, h)
             self.log(f"[EXC] → VEH handler 0x{h:08x} (EP=0x{ep:08x})")
             return True
@@ -170,12 +176,15 @@ class IstisnaMotoru:
             self.next_magic = (self.next_magic + 1) & 0x3F
             self.pending[magic] = dict(durum, tip='seh', frame=fr)
             esp = uc.reg_read(UC_X86_REG_ESP)
-            for v in (magic, 0, ctx, fr, er):   # yığına ters sırada: ER, frame, CTX, DC, magic
+            # V372k NİHAİ DÜZELTME: yığın (düşük→yüksek) = magic, ER, frame, CTX, DC(0)
+            # döngü AZALAN adrese yazar → YAZIM SIRASI ters: DC, CTX, frame, ER, magic
+            for v in (0, ctx, fr, er, magic):   # [ESP]=magic, [ESP+4]=er, [ESP+8]=fr, [ESP+12]=ctx, [ESP+16]=0
                 esp -= 4
                 self._wr(esp, struct.pack('<I', v))
             uc.reg_write(UC_X86_REG_ESP, esp)
             uc.reg_write(UC_X86_REG_EIP, handler)
-            self.log(f"[EXC] → SEH handler 0x{handler:08x} (frame=0x{fr:08x})")
+            self.log(f"[EXC] → SEH handler 0x{handler:08x} (frame=0x{fr:08x}, ER=0x{er:08x}, "
+                     f"CTX=0x{ctx:08x})")
             return True
         self.log("[EXC] işleyici kalmadı")
         return False
@@ -203,15 +212,22 @@ class IstisnaMotoru:
         return self._unhandled(d)
 
     def _unhandled(self, d):
-        """İşlenmemiş istisna: syscall dönüş yoluyla STATUS ver."""
+        """İşlenmemiş istisna: INT kökenliyse talimatı atlayıp devam;
+        aksi halde syscall dönüş yoluyla STATUS ver."""
         uc = self.uc
         esp = uc.reg_read(UC_X86_REG_ESP)
-        self.log(f"[EXC] İŞLENMEMİŞ — syscall dönüşü (ESP=0x{esp:08x})")
+        self.log(f"[EXC] İŞLENMEMİŞ ({d.get('kaynak')}) — ESP=0x{esp:08x}")
+        geri = d.get('geri')
+        if geri:
+            # INT kökenli: hatalı talimatı ATLA, orijinal yığınla devam
+            uc.reg_write(UC_X86_REG_EAX, 0xC0000026)
+            uc.reg_write(UC_X86_REG_EIP, geri[0])
+            uc.reg_write(UC_X86_REG_ESP, geri[1])
+            self.log(f"[EXC] INT kökenli devam: EIP=0x{geri[0]:08x} ESP=0x{geri[1]:08x}")
+            return True
         uc.reg_write(UC_X86_REG_EAX, 0xC0000026)
         ret_in_stub = self._rd(esp)
         if MAGIC_RET_BASE <= ret_in_stub < MAGIC_RET_END:
-            # sysenter'dan geldik: stub'taki ret'e döndür (o arg'ları temizler)
-            argc = 3  # NtRaiseException
             uc.reg_write(UC_X86_REG_ESP, esp + 4)
             uc.reg_write(UC_X86_REG_EIP, ret_in_stub)
         return True
@@ -307,15 +323,31 @@ class IstisnaMotoru:
             uc.reg_write(UC_X86_REG_EIP, ret)
             return
         kod = STATUS_BREAKPOINT if intno in (3, 0x2D) else STATUS_SINGLE_STEP
+        if intno == 0xD:   # #GP — segment yüklemesi/ayrıcalıklı talimat
+            kod = 0xC0000096   # STATUS_PRIVILEGED_INSTRUCTION
         r = self._regs()
         insn_uzunluk = 1 if (b and b[0] == 0xCC) else (2 if b and b[0] == 0xCD else 1)
         r['eip'] = eip  # istisna bağlamındaki EIP = talimatın kendisi
+        # V372i: INT anı tam ölçüm — gerçek hatalı talimatı bul
+        try:
+            cevre = bytes(uc.mem_read(eip - 8, 24))
+        except Exception:
+            cevre = b''
+        self.log(f"[V372i] INTR intno={intno:#x} EIP=0x{eip:08x} çevre={cevre.hex()} "
+                 f"ESP=0x{r['esp']:08x} [ESP]=0x{self._rd(r['esp']):08x}")
         er = self._scratch(ER_SIZE)
         self._wr(er, struct.pack('<IIIIII', kod, 0, 0, eip, 0, 0) + b'\0'*(ER_SIZE-24))
         ctx = self._scratch(CTX_SIZE)
         self._wr(ctx, self._ctx_pack(r))
+        # V372l: VM indeks yaması — ilk int anında [frame+0xC]'ye yaz
+        if self.vmidx_patch is not None and not self._vmidx_yapildi:
+            self._vmidx_yapildi = True
+            self._wr(self.vmidx_frame + 0xC, struct.pack('<I', self.vmidx_patch))
+            self.log(f"[V372l] VM İNDEKS YAMASI: [0x{self.vmidx_frame + 0xC:08x}] = "
+                     f"0x{self.vmidx_patch:x} (eski: 0xffffffff)")
         self.log(f"[EXC] int{intno:#x} @0x{eip:08x} — sevkiyat")
-        if not self.dispatch(er, ctx, kaynak=f'int{intno:#x}'):
+        if not self.dispatch(er, ctx, kaynak=f'int{intno:#x}',
+                             geri=(eip + insn_uzunluk, r['esp'])):
             uc.reg_write(UC_X86_REG_EIP, eip + insn_uzunluk)
             uc.reg_write(UC_X86_REG_EAX, kod)
 

@@ -1,0 +1,101 @@
+[V372] DLL=Singularity_final.dll BUILD=7601 yeni-ntdll=True istisna=True bütçe=300,000,000
+[K] IAT dolduruldu: 30 slot
+    0x10505000 d3dx9_43.dll                   D3DXVec4Transform
+    0x10505008 KERNEL32.dll                   MultiByteToWideChar
+    0x10505010 USER32.dll                     GetClientRect
+    0x10505018 SHELL32.dll                    ShellExecuteA
+    0x10505020 ole32.dll                      CoCreateGuid
+    0x10505028 IMM32.dll                      ImmReleaseContext
+    0x10505030 MSVCP140.dll                   ?_Gettrue@_Locinfo@std@@QBEPBDXZ
+    0x10505038 VCRUNTIME140.dll               memmove
+    0x10505040 api-ms-win-crt-stdio-l1-1-0.dll fseek
+    0x10505048 api-ms-win-crt-utility-l1-1-0.dll qsort
+    0x10505050 api-ms-win-crt-string-l1-1-0.dll tolower
+    0x10505058 api-ms-win-crt-heap-l1-1-0.dll free
+    0x10505060 api-ms-win-crt-convert-l1-1-0.dll strtod
+    0x10505068 api-ms-win-crt-runtime-l1-1-0.dll _errno
+    0x10505070 api-ms-win-crt-math-l1-1-0.dll _dsign
+    0x10505078 api-ms-win-crt-filesystem-l1-1-0.dll _unlock_file
+    0x10505080 api-ms-win-crt-locale-l1-1-0.dll localeconv
+    0x10505088 KERNEL32.dll                   GetSystemTimeAsFileTime
+    0x10505090 USER32.dll                     CharUpperBuffW
+    0x10505098 KERNEL32.dll                   LocalAlloc
+    0x1050509c KERNEL32.dll                   LocalFree
+    0x105050a0 KERNEL32.dll                   GetModuleFileNameW
+    0x105050a4 KERNEL32.dll                   GetProcessAffinityMask
+    0x105050a8 KERNEL32.dll                   SetProcessAffinityMask
+    0x105050ac KERNEL32.dll                   SetThreadAffinityMask
+    0x105050b0 KERNEL32.dll                   Sleep
+    0x105050b4 KERNEL32.dll                   ExitProcess
+    0x105050b8 KERNEL32.dll                   LoadLibraryA
+    0x105050bc KERNEL32.dll                   GetModuleHandleA
+    0x105050c0 KERNEL32.dll                   GetProcAddress
+[V372] LDR girdileri taşındı: 22 modül → 0x7ffe2000+
+[V372] ntdll değişti: 1149 isim / 1729 fonksiyon, KiFastSystemCall=0x77c166b0, syscall stub=644
+[V372] syscall tablosu: 322 SSN, 28 impl
+[V372f] TEMBEL IAT: 30 slot dosya değerlerine döndü (checksum saf dosya görecek; çağrılar hijack edilecek)
+[K] EP: 0x105408d3, talimat bütçesi: 300,000,000
+[SEH] fs:[0] → 0x002f7fb4 @insn#16,710 (Next=0xffffffff, Handler=0x101d51a0)
+[K] Bitti: 215,421 talimat, 1.3s, crash=FETCH-UNMAPPED 0x00c00000 (EIP 0x00bfffce) — kontrol kaybı
+[K] Son EIP: 0x00bfffce
+[K] Son 25 talimat:
+    0x00bfff9c [?] add byte ptr [eax], al
+    0x00bfff9e [?] add byte ptr [eax], al
+    0x00bfffa0 [?] add byte ptr [eax], al
+    0x00bfffa2 [?] add byte ptr [eax], al
+    0x00bfffa4 [?] add byte ptr [eax], al
+    0x00bfffa6 [?] add byte ptr [eax], al
+    0x00bfffa8 [?] add byte ptr [eax], al
+    0x00bfffaa [?] add byte ptr [eax], al
+    0x00bfffac [?] add byte ptr [eax], al
+    0x00bfffae [?] add byte ptr [eax], al
+    0x00bfffb0 [?] add byte ptr [eax], al
+    0x00bfffb2 [?] add byte ptr [eax], al
+    0x00bfffb4 [?] add byte ptr [eax], al
+    0x00bfffb6 [?] add byte ptr [eax], al
+    0x00bfffb8 [?] add byte ptr [eax], al
+    0x00bfffba [?] add byte ptr [eax], al
+    0x00bfffbc [?] add byte ptr [eax], al
+    0x00bfffbe [?] add byte ptr [eax], al
+    0x00bfffc0 [?] add byte ptr [eax], al
+    0x00bfffc2 [?] add byte ptr [eax], al
+    0x00bfffc4 [?] add byte ptr [eax], al
+    0x00bfffc6 [?] add byte ptr [eax], al
+    0x00bfffc8 [?] add byte ptr [eax], al
+    0x00bfffca [?] add byte ptr [eax], al
+    0x00bfffcc [?] add byte ptr [eax], al
+[K] Geçmiş bölüm dağılımı: {'?': 25}
+
+[V372] bitti: insn=215,421 (1s) crash=FETCH-UNMAPPED 0x00c00000 (EIP 0x00bfffce) — kontrol kaybı geçiş=0 atlanan-seg=0
+[V372] EAX (DllMain dönüş) = 0x00bbab7c
+[V372] İSTİSNA: dispatch=0 VEH=0 syscall=0
+[V372] BÖLÜM YAZMALARI (DEŞİFRE TESPİTİ): {}
+[V372] son API'ler: []
+[V372f] IAT okuma/hijack olayları (1): [('#54,726', '0x10505098')]
+[V372] otomatik-MAP olayları (139M+): 0 — []
+[V372] KSD okumaları: 0
+[V372] SEH/null-TEB yazmaları: 1 — ilk 15: [('#16,710', '0x0', '0x2f7fb4')]
+[V372] SON 20 talimat:
+    #215,401 00bfffa6: add byte ptr [eax], al
+    #215,402 00bfffa8: add byte ptr [eax], al
+    #215,403 00bfffaa: add byte ptr [eax], al
+    #215,404 00bfffac: add byte ptr [eax], al
+    #215,405 00bfffae: add byte ptr [eax], al
+    #215,406 00bfffb0: add byte ptr [eax], al
+    #215,407 00bfffb2: add byte ptr [eax], al
+    #215,408 00bfffb4: add byte ptr [eax], al
+    #215,409 00bfffb6: add byte ptr [eax], al
+    #215,410 00bfffb8: add byte ptr [eax], al
+    #215,411 00bfffba: add byte ptr [eax], al
+    #215,412 00bfffbc: add byte ptr [eax], al
+    #215,413 00bfffbe: add byte ptr [eax], al
+    #215,414 00bfffc0: add byte ptr [eax], al
+    #215,415 00bfffc2: add byte ptr [eax], al
+    #215,416 00bfffc4: add byte ptr [eax], al
+    #215,417 00bfffc6: add byte ptr [eax], al
+    #215,418 00bfffc8: add byte ptr [eax], al
+    #215,419 00bfffca: add byte ptr [eax], al
+    #215,420 00bfffcc: add byte ptr [eax], al
+[V372] DllMain dönüşü (MAGIC_RET): HAYIR
+[V372] imaj durumu (RSZ=0 bölümleri için sıfırdan-farklı bayt): {'.text': 0, '.rdata': 0, '.data': 0, '.UzA0': 0, '.UzA1': 0, '.UzA2': 0, '.reloc': 0, '.rsrc': 0}
+[V372] sonuç: /home/z/my-project/work/v372/v372a_sonuc.json

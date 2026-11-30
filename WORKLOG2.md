@@ -238,3 +238,56 @@ bölümünü doğrularken dolguyu görüyor olabilir. TEST: IAT'yi dosya değerl
 LDR taşıma sırası (KSD yazmadan ÖNCE!), stub aralığı 32 bayt (19 baytlık prologue
 16'lık aralıkta ÇAKIŞIYORDU), shim beyaz listesi (yanlış argc'li genel shim'ler
 stub-walk'ı kirletiyordu — RtlAbortRXcp çökmesinin kökü).
+
+---
+## §64 — V372 (devam): İSTİSNA MOTORU OLGUNLAŞTI + .UzA0 ENJEKSİYONU + VM MAKİNESİ KEŞFİ (1 Aralık, gece)
+
+**MÜHENDİSLİK DÜZELTMELERİ (v372h-v372k):**
+1. **Argüman sırası hatası (2 turda çözüldü)**: SEH handler çağrı çerçevesinde push sırası
+   tersmiş — [ESP]=magic(dönüş), [ESP+4]=ER, [ESP+8]=frame, [ESP+12]=CTX, [ESP+16]=DC.
+   Yanlış sıra → handler benim ER'imi dönüş adresi sanıp SCRATCH'e atlıyordu (6057 talimat
+   `add [eax],al` + .UzA2'ye 6046 bayt sıfır hasarı). VEH dalında da aynı hata.
+2. **_ctx_pack efl/eflags anahtar uyumsuzluğu** düzeltildi.
+3. **İşlenmemiş-istisna devamı**: INT kökenli dispatch'lerde hatalı talimat atlanır
+   (geri=(eip_atla, esp) — koşu ölmez).
+
+**KEŞİF ZİNCİRİ:**
+1. **#GP tetikleyicisi tam çözüldü**: loader `push -1; pop ds` yaparak (DOS stub @0x10000041,
+   bayt 0x1F) DETERMİNİSTİK #GP üretiyor — [ESP]=0xFFFFFFFF kanıtlandı. int 0x21'ler de
+   aynı stub'da (CD 21) — her biri istisna → handler → red → atlama döngüsü.
+2. **.UzA0 ENJEKSİYONU (v372h)**: akış karar penceresinde .UzA0'ı HİÇ OKUMUYOR (sadece
+   .UzA2: 3.79M okuma/518 sayfa) → statik-unpack .UzA0 içeriği (3.47MB) runtime'a
+   enjekte edildi → SEH handler 0x101d51a0 CANLI koştu!
+3. **SEH handler = VM DİSPATCH MOTORU**: handler kodu çözüldü (statik-unpack içerikten):
+   [frame+8]=VM tablo işaretçisi (0x10aaf998 .UzA2'de), [frame+0xC]=VM indeksi (-1=beklemede),
+   [frame-8]=VM veri işaretçisi, frame+0x10+=VM yazmaç bağlamı. Handler: VM adımı çağırır
+   (0x101d53e0), tablo girdilerini doğrular (next=-1 son işaretleri; 4 geçerli girdi,
+   func1'ler .UzA2 mutasyon-kodu), yazmaçları sıfırlayıp VM handler'ını çağırır.
+4. **VM tablosu**: 12 bayt/girdi {next, func1, func2}; girdi 0-3 geçerli (next=0xFFFFFFFF,
+   func1=0x10b7566e/0x10b55c5b/0x10639c61/0x10b3333d), girdi 4+ şifreli çöp.
+5. **VM indeks yaması denemesi (V372_VMIDX=0)**: handler bir SONRAKİ doğrulamada düştü —
+   [frame-8] tablo sayfasına işaret etmeli (bizde yığın işaretçisi 0x2f7900 vardı).
+   Hata yolu VM durumunu kasıtlı yarım bırakıyor: index=-1 → adım no-op → handler
+   ExceptionContinueSearch (EAX=1) → red. TEMİZ akış index'i başlatıp tüm VM durumunu kurar.
+6. **İstisna sevkiyatı TAM ÇALIŞIYOR**: handler gerçek koduyla koşuyor, kendi iç içe SEH
+   çerçevesini kuruyor (0x101cd1b0), temizleyip düzgün döndürüyor (EAX=1). Motorun
+   dispatch→handler→disposition zinciri uçtan uca doğrulandı.
+
+**CHECKSUM AVCISI (v372g-v372n):**
+- Karar penceresi imaj okuma haritası: SADECE .UzA2 (518 sayfa!) + .UzA1 3 okuma (IAT —
+  teori kesin öldü: gerçek Windows'ta IAT ASLR'lı gerçek adreslerle dolu, VMP oraya
+  doğrulanabilir veri koyamaz).
+- Hash adayları (0xab994b86 ×2 stack'te @0x2f7610/0x2f77ac, 0xaeb6f34e, 0x2175a4ab) —
+  130M sonrasında HİÇ okunmadı → A-fazı ara değerleri; karşılaştırma başka kanaldan.
+- Karar penceresi stack okuma izi: 30k cap 15k talimatta doldu (VM bytecode gürültüsü) —
+  karşılaştırma avı için SONRAKİ TUR: değer-filtreli iz (sadece dosyadan-dosyaya değişen
+  değerler = hesaplanan hash; mobware/singularity diferansiyeli) + kapı-6 anına dar pencere.
+
+**SONRAKİ TUR PLANI (V373):**
+1. Diferansiyel hash avı: iki DLL'nin (veya 1 bayt pertürbe dosyanın) post-gate stack
+   durumlarını karşılaştır — değişen slotlar = hesaplanan hash zinciri; değişmeyen komşular
+   = beklenen değer → yama: beklenen slotu hesaplananla eşitle → checksum GEÇER → temiz
+   akış tüm VM durumunu kendisi başlatır → bölüm deşifresi!
+2. VM durum manuel kurma (plan B): [frame-8]=tablo sayfası + index=0..3 + frame+0x10
+   bağlamı — handler'ın doğrulama zincirini tek tek geç.
+3. mobware'ye aynı altyapı uygula (kırık dosya — checksum yaması zorunlu).
