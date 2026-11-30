@@ -143,3 +143,30 @@ gerekli (kullanıcıdan istenecek: hedef makinenin SysWOW64 ntdll/kernel32/user3
 **Bilinen çözümlemeler:** ntdll'den 5 API çözülüyor (NtOpenFile, NtCreate?, NtQ/R?, NtS/W?, NtClose)
 = native dosya-I/O seti; karar penceresi .retard1 hash turları (331/170/269/595/14 eleman)
 üzerinde; IAT ve stack kalıntısı OKUNMUYOR (teori elendi).
+
+---
+## §61 — V371: HEAVEN'S GATE KÖPRÜSÜ ÇALIŞIYOR — MOBWARE=KIRIK KANITLANDI, SINGULARITY CHECKSUMU GEÇTİ (30 Kasım 2026)
+
+**ÜÇ DEV SONUÇ:**
+
+1. **HEAVEN'S GATE KÖPRÜSÜ (v371c_kopru.py):** Win7 yolundaki `ljmp 0x33:` geçişleri ikinci Unicorn
+   (64-bit) instance'ıyla emüle: bellek kopyası → 64-bit koşu (490k-740k talimat/geçiş, mutasyonlu
+   64-bit VM kodu) → retf → geri. 6 geçiş × 2 DLL kusursuz. Kritik detaylar: ESP=retf_rsp-8,
+   `66 8E` segment yazımları atlanır, TSC 32/64 tutarlı.
+
+2. **metin2-mobware-v3.dll = KIRILMIŞ/YAMALANMIŞ:** 6 kapı geçildi, VMP'in kendi mesajı geldi:
+   "File corrupted! This program has been manipulated and maybe it's infected by a virus or cracked".
+   Kanıt zinciri: kapı bağlamlarında SIFIR ortam verisi (deterministik); IAT tüm koşuda TEK okuma
+   (LocalAlloc slotu); imaj eşlemesi gerçek loader ile birebir (difftest); tüm ortam perturbasyonları
+   sonuç değiştirmiyor; **Singularity aynı emülasyonda GEÇTİ** → fark DOSYADA. Hüküm: bu kopya
+   derleme sonrası yamalanmış (crack/başka packer katmanı) — gerçek Win7'de de bu hatayı verir.
+
+3. **Singularity_final.dll TEMİZ — CHECKSUM GEÇİLDİ:** 6 kapı (dönüşler mobware ile birebir:
+   0x30,0x47,0x25,0x27,0x0c,0x0c — aynı VMP runtime). Error YOK. Yeni faz: ntdll'den
+   NtRaiseException(+NtContinue) çözüyor = istisna-tabanlı kontrol akışı. Sonra sessiz FALSE —
+   emülatörde istisna sevkiyatı (UC_HOOK_INTR → loader'ın SEH zinciri) eksik.
+
+**Sıradaki:** Unicorn istisna sevkiyatı (int3/int2E/NtRaiseException → VEH/SEH) → Singularity'nin
+bölüm-deşifresi (runtime LZMA!) → OEP → VM tablo hasatı → IAT rebuild.
+
+**Pushlananlar:** v371c köprüsü (üretim), tüm v370/v371 artefaktları, MVP_V371_HEAVENS_GATE.md.

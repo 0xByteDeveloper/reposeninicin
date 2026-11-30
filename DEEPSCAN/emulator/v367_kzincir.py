@@ -99,6 +99,7 @@ MAGIC_RET  = 0x0F000010   # EP dönüş = koşu sonu
 
 class KHarness:
     def __init__(self, path, verbose=False):
+        self.dll_path_disk = path
         self.dll_path = os.environ.get('V370_PATH') or ('C:\\game\\' + os.path.basename(path))
         self.pe = PE(path)
         self.uc = Uc(UC_ARCH_X86, UC_MODE_32)
@@ -264,6 +265,11 @@ class KHarness:
                     no = pe.rva2off(v)
                     fname = pe.cstr(v+2) if no else f"?{v:x}"
                 slot = BASE + arr + idx*4
+                if os.environ.get('V370_IAT_FILE'):
+                    # V371: IAT slotunu DOSYA içeriğiyle bırak (VMP verisini bozma!)
+                    self.iat_slots.append((slot, dll, fname))
+                    idx += 1
+                    continue
                 shim = self._make_shim(dll, fname)
                 uc.mem_write(slot, struct.pack('<I', shim))
                 self.iat_slots.append((slot, dll, fname))
@@ -372,6 +378,169 @@ class KHarness:
         # ---- implementasyonlar ----
         def retv(v):
             uc.reg_write(UC_X86_REG_EAX, v & 0xFFFFFFFF)
+
+        # ================= V371: SANAL DOSYA SİSTEMİ (native + kernel32) =================
+        fn = fname.lower()
+        def _vfs_init():
+            if not hasattr(self, 'vfs'):
+                self.vfs = {}
+                self.vfs_handles = {}
+                self.vfs_next = 0x2ABC0000
+                # DLL'nin kendi dosyasını kaydet (self-CRC için)
+                try:
+                    self.vfs[self.dll_path.lower()] = open(self.dll_path_disk, 'rb').read()
+                except Exception:
+                    pass
+        def _vfs_path_from_oa(oa_ptr):
+            """OBJECT_ATTRIBUTES* → yol string'i."""
+            try:
+                name_ptr = struct.unpack('<I', uc.mem_read(oa_ptr + 8, 4))[0]
+                ln, mx, buf = struct.unpack('<HHI', uc.mem_read(name_ptr, 8))
+                raw = bytes(uc.mem_read(buf, ln))
+                p = raw.decode('utf-16-le', errors='replace')
+                # \??\C:\... → C:\...
+                for pre in ('\\??\\', '\\??', ''):
+                    if p.startswith(pre):
+                        p2 = p[len(pre):]
+                        if p2 and (len(p2) > 1 and p2[1] == ':'):
+                            return p2
+                return p
+            except Exception:
+                return None
+        def _vfs_open(path, handle_out, iosb):
+            _vfs_init()
+            key = (path or '').lower()
+            for k, v in self.vfs.items():
+                if key.endswith(k) or k.endswith(key) or key in k:
+                    h = self.vfs_next; self.vfs_next += 4
+                    self.vfs_handles[h] = [k, 0]
+                    try:
+                        uc.mem_write(handle_out, struct.pack('<I', h))
+                        if iosb:
+                            uc.mem_write(iosb, struct.pack('<II', 0, 1))  # Status, FILE_OPENED
+                    except Exception:
+                        pass
+                    self.log.append(f"[VFS] AÇILDI: {path} → h=0x{h:x} ({len(v)} bayt)")
+                    return 0  # STATUS_SUCCESS
+            self.log.append(f"[VFS] BULUNAMADI: {path!r} (kayıtlı: {list(self.vfs.keys())})")
+            return 0xC0000035  # STATUS_OBJECT_NAME_NOT_FOUND
+        def _vfs_file(h):
+            _vfs_init()
+            return self.vfs_handles.get(h)
+
+        if fn in ('ntopenfile', 'zwopenfile'):
+            # (PHANDLE, ACCESS, POBJECT_ATTRIBUTES, PIO_STATUS_BLOCK, Share, Options)
+            st = _vfs_open(_vfs_path_from_oa(args[2]), args[0], args[3]) if len(args) > 3 else 0xC0000000
+            retv(st)
+        elif fn in ('ntcreatefile', 'zwcreatefile'):
+            # (PHANDLE, ACCESS, OA, IOSB, AllocSize*, Attributes, Share, Disposition, CreateOptions, EaBuffer, EaLen)
+            st = _vfs_open(_vfs_path_from_oa(args[2]), args[0], args[3]) if len(args) > 3 else 0xC0000000
+            retv(st)
+        elif fn in ('ntreadfile', 'zwreadfile'):
+            # (HANDLE, Event, Apc, Ctx, IOSB, Buffer, Length, ByteOffset*, Key)
+            fh = _vfs_file(args[0]) if args else None
+            if fh:
+                data = self.vfs.get(fh[0], b'')
+                ln = args[6] if len(args) > 6 else 0
+                try:
+                    off = struct.unpack('<I', uc.mem_read(args[7], 4))[0] if (len(args) > 7 and args[7]) else fh[1]
+                except Exception:
+                    off = fh[1]
+                chunk = data[off:off+ln]
+                try:
+                    uc.mem_write(args[5], chunk)
+                    if args[4]:
+                        uc.mem_write(args[4], struct.pack('<II', 0, len(chunk)))
+                except Exception:
+                    pass
+                fh[1] = off + len(chunk)
+                self.log.append(f"[VFS] OKU h=0x{args[0]:x} off={off} len={ln} → {len(chunk)}")
+                retv(0)
+            else:
+                retv(0xC0000008)  # INVALID_HANDLE
+        elif fn in ('ntqueryinformationfile', 'zwqueryinformationfile'):
+            # (HANDLE, IOSB, FileInfo*, Length, Class)
+            fh = _vfs_file(args[0]) if args else None
+            if fh and len(args) > 4:
+                cls = args[4]
+                data = self.vfs.get(fh[0], b'')
+                if cls == 5:  # FileStandardInformation
+                    try:
+                        uc.mem_write(args[2], struct.pack('<QQIBB', ((len(data)+0xFFF)&~0xFFF), len(data), 1, 0, 0))
+                        uc.mem_write(args[1], struct.pack('<II', 0, 24))
+                    except Exception:
+                        pass
+                elif cls in (14, 15):  # FileName/Position
+                    try:
+                        if cls == 15:
+                            uc.mem_write(args[2], struct.pack('<Q', fh[1]))
+                            uc.mem_write(args[1], struct.pack('<II', 0, 8))
+                    except Exception:
+                        pass
+                retv(0)
+            else:
+                retv(0xC0000008)
+        elif fn in ('ntsetinformationfile', 'zwsetinformationfile'):
+            fh = _vfs_file(args[0]) if args else None
+            if fh and len(args) > 4 and args[4] == 15:  # FilePositionInformation
+                try:
+                    fh[1] = struct.unpack('<Q', uc.mem_read(args[2], 8))[0]
+                except Exception:
+                    pass
+            retv(0)
+        elif fn in ('ntclose', 'zwclose'):
+            _vfs_init()
+            if args and args[0] in self.vfs_handles:
+                del self.vfs_handles[args[0]]
+            retv(0)
+        elif fn in ('createfilew', 'createfilea'):
+            # (lpFileName, ..., ...) — geniş/dar yolu çöz
+            try:
+                if fn.endswith('w'):
+                    raw = bytes(uc.mem_read(args[0], 512))
+                    p = raw.split(b'\0\0')[0].decode('utf-16-le', errors='replace')
+                else:
+                    p = s(args[0])
+            except Exception:
+                p = None
+            st = _vfs_open(p, 0, 0)
+            if st == 0:
+                retv(list(self.vfs_handles.keys())[-1])  # INVALID_HANDLE_VALUE yerine gerçek h
+            else:
+                retv(0xFFFFFFFF)  # INVALID_HANDLE_VALUE
+        elif fn == 'readfile':
+            # (hFile, Buffer, nToRead, *nRead, Overlapped)
+            fh = _vfs_file(args[0]) if args else None
+            if fh:
+                data = self.vfs.get(fh[0], b'')
+                ln = args[2]
+                chunk = data[fh[1]:fh[1]+ln]
+                try:
+                    uc.mem_write(args[1], chunk)
+                    if args[3]:
+                        uc.mem_write(args[3], struct.pack('<I', len(chunk)))
+                except Exception:
+                    pass
+                fh[1] += len(chunk)
+                retv(1)
+            else:
+                retv(0)
+        elif fn == 'getfilesize':
+            fh = _vfs_file(args[0]) if args else None
+            retv(len(self.vfs.get(fh[0], b'')) if fh else 0)
+        elif fn == 'setfilepointer':
+            fh = _vfs_file(args[0]) if args else None
+            if fh:
+                fh[1] = args[1] if len(args) > 1 else fh[1]
+                retv(fh[1] & 0xFFFFFFFF)
+            else:
+                retv(0xFFFFFFFF)
+        elif fn == 'closehandle':
+            _vfs_init()
+            if args and args[0] in self.vfs_handles:
+                del self.vfs_handles[args[0]]
+            retv(1)
+        # ================= /V371 VFS =================
         def s(x):  # C string oku
             if not x: return ''
             try:
@@ -825,6 +994,14 @@ API_IMPL = {
     'disablethreadlibrarycalls': (1,), 'heapalloc': (3,), 'heapfree': (3,),
     'heapcreate': (3,), 'heapdestroy': (1,), 'getprocessheap': (0,),
     'closehandle': (1,), 'getstartupinfow': (1,), 'getstartupinfoa': (1,),
+    # V371: dosya I/O argc'leri
+    'ntopenfile': (6,), 'zwopenfile': (6,), 'ntcreatefile': (11,), 'zwcreatefile': (11,),
+    'ntreadfile': (9,), 'zwreadfile': (9,), 'ntwritefile': (9,), 'zwwritefile': (9,),
+    'ntqueryinformationfile': (5,), 'zwqueryinformationfile': (5,),
+    'ntsetinformationfile': (5,), 'zwsetinformationfile': (5,),
+    'ntclose': (1,), 'zwclose': (1,),
+    'createfilew': (7,), 'createfilea': (7,), 'readfile': (5,), 'getfilesize': (2,),
+    'setfilepointer': (4,), 'getfilesizeex': (2,), 'setfilepointerex': (4,),
     'interlockedincrement': (1,), 'interlockeddecrement': (1,),
     # mobware IAT + Win32 standartları
     'getprocesswindowstation': (0,), 'getuserobjectinformationw': (5,),

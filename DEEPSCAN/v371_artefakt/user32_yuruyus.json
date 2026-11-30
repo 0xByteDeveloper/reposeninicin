@@ -1,0 +1,129 @@
+{
+ "insn": 122651677,
+ "crash": "None",
+ "api": [
+  {
+   "insn": 59079,
+   "api": "LocalAlloc",
+   "dll": "kernel32.dll",
+   "args": [
+    "0x0",
+    "0xb0"
+   ],
+   "ret": "0x10bcaa42"
+  },
+  {
+   "insn": 163093,
+   "api": "GetModuleHandleA",
+   "dll": "kernel32.dll",
+   "args": [
+    "0x2f7a50"
+   ],
+   "ret": "0x1063296d",
+   "str0": "kernel32.dll"
+  },
+  {
+   "insn": 179763,
+   "api": "GetModuleHandleA",
+   "dll": "kernel32.dll",
+   "args": [
+    "0x2f7a50"
+   ],
+   "ret": "0x1063296d",
+   "str0": "ntdll.dll"
+  },
+  {
+   "insn": 237171,
+   "api": "IsWow64Process",
+   "dll": "kernel32.dll",
+   "args": [
+    "0xffffffff",
+    "0x2f7f80"
+   ],
+   "ret": "0x1058e981"
+  },
+  {
+   "insn": 120699261,
+   "api": "GetModuleFileNameW",
+   "dll": "kernel32.dll",
+   "args": [
+    "0x10000000",
+    "0x2f7b74",
+    "0xfe"
+   ],
+   "ret": "0x10bcacd5"
+  },
+  {
+   "insn": 121938017,
+   "api": "GetModuleFileNameW",
+   "dll": "kernel32.dll",
+   "args": [
+    "0x10000000",
+    "0x2f791c",
+    "0x104"
+   ],
+   "ret": "0x1076502b"
+  },
+  {
+   "insn": 122489864,
+   "api": "GetProcessWindowStation",
+   "dll": "user32.dll",
+   "args": [],
+   "ret": "0x1057aadf"
+  },
+  {
+   "insn": 122503375,
+   "api": "GetUserObjectInformationW",
+   "dll": "user32.dll",
+   "args": [
+    "0x1",
+    "0x1",
+    "0x2f7b2c",
+    "0xc",
+    "0x2f7b3c"
+   ],
+   "ret": "0x10b8b814",
+   "str4": "\u0016"
+  },
+  {
+   "insn": 122555675,
+   "api": "LoadLibraryA",
+   "dll": "kernel32.dll",
+   "args": [
+    "0x2f7004"
+   ],
+   "ret": "0x1078756c",
+   "str0": "user32.dll"
+  },
+  {
+   "insn": 122610525,
+   "api": "MessageBoxW",
+   "dll": "user32.dll",
+   "args": [
+    "0x0",
+    "0x2f711c",
+    "0x2f792c",
+    "0x10"
+   ],
+   "ret": "0x10b8af1c",
+   "str1": "Initialization error 3",
+   "str2": "metin2-mobware-v3.dll"
+  },
+  {
+   "insn": 122614437,
+   "api": "FreeLibrary",
+   "dll": "kernel32.dll",
+   "args": [
+    "0x77a00000"
+   ],
+   "ret": "0x1056f702"
+  }
+ ],
+ "u32_okuma": 29,
+ "isimler": [
+  [
+   122591688,
+   "GSMessageBoxW"
+  ]
+ ]
+}

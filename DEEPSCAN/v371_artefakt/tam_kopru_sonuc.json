@@ -1,0 +1,51 @@
+{
+ "insn": 121310693,
+ "crash": "UcError: Unhandled CPU exception (UC_ERR_EXCEPTION) @EIP 0x10bb7f64",
+ "apis": [
+  [
+   "LocalAlloc",
+   "kernel32.dll",
+   [
+    "0x0",
+    "0xb0"
+   ],
+   "0x10bcaa42"
+  ],
+  [
+   "GetModuleHandleA",
+   "kernel32.dll",
+   [
+    "0x2f7a50"
+   ],
+   "0x1063296d"
+  ],
+  [
+   "GetModuleHandleA",
+   "kernel32.dll",
+   [
+    "0x2f7a50"
+   ],
+   "0x1063296d"
+  ],
+  [
+   "IsWow64Process",
+   "kernel32.dll",
+   [
+    "0xffffffff",
+    "0x2f7f80"
+   ],
+   "0x1058e981"
+  ],
+  [
+   "GetModuleFileNameW",
+   "kernel32.dll",
+   [
+    "0x10000000",
+    "0x2f7b74",
+    "0xfe"
+   ],
+   "0x10bcacd5"
+  ]
+ ],
+ "eax": "0x30"
+}

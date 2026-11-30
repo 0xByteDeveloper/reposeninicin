@@ -1,0 +1,75 @@
+[HG] BUILD=7601 — Win7 yolu
+[K] IAT dolduruldu: 27 slot
+    0x105cd000 d3d11.dll                      D3D11CreateDeviceAndSwapChain
+    0x105cd008 SHLWAPI.dll                    PathStripPathA
+    0x105cd010 KERNEL32.dll                   GlobalFree
+    0x105cd018 USER32.dll                     GetWindowLongA
+    0x105cd020 GDI32.dll                      GetDeviceCaps
+    0x105cd028 SHELL32.dll                    Shell_NotifyIconA
+    0x105cd030 d3dx11_43.dll                  D3DX11CreateShaderResourceViewFromFileA
+    0x105cd038 IMM32.dll                      ImmAssociateContextEx
+    0x105cd040 D3DCOMPILER_43.dll             D3DCompile
+    0x105cd048 dwmapi.dll                     DwmExtendFrameIntoClientArea
+    0x105cd050 WTSAPI32.dll                   WTSSendMessageW
+    0x105cd058 KERNEL32.dll                   VirtualQuery
+    0x105cd060 USER32.dll                     GetProcessWindowStation
+    0x105cd068 KERNEL32.dll                   LocalAlloc
+    0x105cd06c KERNEL32.dll                   LocalFree
+    0x105cd070 KERNEL32.dll                   GetModuleFileNameW
+    0x105cd074 KERNEL32.dll                   GetProcessAffinityMask
+    0x105cd078 KERNEL32.dll                   SetProcessAffinityMask
+    0x105cd07c KERNEL32.dll                   SetThreadAffinityMask
+    0x105cd080 KERNEL32.dll                   Sleep
+    0x105cd084 KERNEL32.dll                   ExitProcess
+    0x105cd088 KERNEL32.dll                   FreeLibrary
+    0x105cd08c KERNEL32.dll                   LoadLibraryA
+    0x105cd090 KERNEL32.dll                   GetModuleHandleA
+    0x105cd094 KERNEL32.dll                   GetProcAddress
+    0x105cd09c USER32.dll                     GetProcessWindowStation
+    0x105cd0a0 USER32.dll                     GetUserObjectInformationW
+[K] EP: 0x1078777d, talimat bütçesi: 300,000,000
+[K] Bitti: 2,756,980 talimat, 17.0s, crash=FETCH-UNMAPPED 0x00c00000 (EIP 0x00bfffba) — kontrol kaybı
+[K] Son EIP: 0x00bfffba
+[K] Son 25 talimat:
+    0x00bfff88 [?] add byte ptr [eax], al
+    0x00bfff8a [?] add byte ptr [eax], al
+    0x00bfff8c [?] add byte ptr [eax], al
+    0x00bfff8e [?] add byte ptr [eax], al
+    0x00bfff90 [?] add byte ptr [eax], al
+    0x00bfff92 [?] add byte ptr [eax], al
+    0x00bfff94 [?] add byte ptr [eax], al
+    0x00bfff96 [?] add byte ptr [eax], al
+    0x00bfff98 [?] add byte ptr [eax], al
+    0x00bfff9a [?] add byte ptr [eax], al
+    0x00bfff9c [?] add byte ptr [eax], al
+    0x00bfff9e [?] add byte ptr [eax], al
+    0x00bfffa0 [?] add byte ptr [eax], al
+    0x00bfffa2 [?] add byte ptr [eax], al
+    0x00bfffa4 [?] add byte ptr [eax], al
+    0x00bfffa6 [?] add byte ptr [eax], al
+    0x00bfffa8 [?] add byte ptr [eax], al
+    0x00bfffaa [?] add byte ptr [eax], al
+    0x00bfffac [?] add byte ptr [eax], al
+    0x00bfffae [?] add byte ptr [eax], al
+    0x00bfffb0 [?] add byte ptr [eax], al
+    0x00bfffb2 [?] add byte ptr [eax], al
+    0x00bfffb4 [?] add byte ptr [eax], al
+    0x00bfffb6 [?] add byte ptr [eax], al
+    0x00bfffb8 [?] add byte ptr [eax], al
+[K] Geçmiş bölüm dağılımı: {'?': 25}
+
+[HG] bitti: insn=2,756,980 (17s) crash=FETCH-UNMAPPED 0x00c00000 (EIP 0x00bfffba) — kontrol kaybı geçiş=0 atlanan-seg=0
+[HG] bayt okunamadı: invalid literal for int() with base 16: '0x00bfffba)'
+[HG] son API'ler: []
+[HG] EAX (DllMain dönüş) = 0x006daa60
+[HG] BÖLÜM YAZMALARI: {}
+[HG] DllMain dönüşü (MAGIC_RET): HAYIR
+[HG] İMAJ FARKI (runtime vs dosya):
+    .text      fark=987,138 / 1,088,033 bayt (DEĞİŞTİ!)
+    .rdata     fark=114,273 / 161,346 bayt (DEĞİŞTİ!)
+    .data      fark=104,695 / 132,916 bayt (DEĞİŞTİ!)
+    .retard0   fark=4,074,806 / 4,177,421 bayt (DEĞİŞTİ!)
+    .retard1   fark=0 / 4,194,304 bayt (aynı)
+    .reloc     fark=0 / 1,484 bayt (aynı)
+    .rsrc      fark=0 / 233 bayt (aynı)
+[HG] hasat: 0 bölge → work/v371/hasat_win7/

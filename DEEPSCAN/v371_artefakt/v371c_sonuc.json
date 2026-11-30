@@ -1,0 +1,71 @@
+{
+ "insn": 140370632,
+ "crash": "None",
+ "gecis": 6,
+ "atlanan_seg": 6,
+ "apis": [
+  [
+   "LocalAlloc",
+   "kernel32.dll",
+   [
+    "0x0",
+    "0xb0"
+   ],
+   "0x1056bf65"
+  ],
+  [
+   "GetModuleHandleA",
+   "kernel32.dll",
+   [
+    "0x2f77e8"
+   ],
+   "0x10bc76f6"
+  ],
+  [
+   "GetModuleHandleA",
+   "kernel32.dll",
+   [
+    "0x2f77e8"
+   ],
+   "0x10bc76f6"
+  ],
+  [
+   "IsWow64Process",
+   "kernel32.dll",
+   [
+    "0xffffffff",
+    "0x2f7f7c"
+   ],
+   "0x105197a8"
+  ],
+  [
+   "GetModuleFileNameW",
+   "kernel32.dll",
+   [
+    "0x10000000",
+    "0x2f7b14",
+    "0xfe"
+   ],
+   "0x10590f33"
+  ],
+  [
+   "GetModuleFileNameW",
+   "kernel32.dll",
+   [
+    "0x10000000",
+    "0x2f76ac",
+    "0x104"
+   ],
+   "0x1051cd3e"
+  ],
+  [
+   "GetModuleHandleA",
+   "kernel32.dll",
+   [
+    "0x2f6d94"
+   ],
+   "0x10bc76f6"
+  ]
+ ],
+ "eax": "0x0"
+}

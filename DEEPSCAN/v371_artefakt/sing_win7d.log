@@ -1,0 +1,422 @@
+[HG] BUILD=7601 — Win7 yolu
+[K] IAT dolduruldu: 30 slot
+    0x10505000 d3dx9_43.dll                   D3DXVec4Transform
+    0x10505008 KERNEL32.dll                   MultiByteToWideChar
+    0x10505010 USER32.dll                     GetClientRect
+    0x10505018 SHELL32.dll                    ShellExecuteA
+    0x10505020 ole32.dll                      CoCreateGuid
+    0x10505028 IMM32.dll                      ImmReleaseContext
+    0x10505030 MSVCP140.dll                   ?_Gettrue@_Locinfo@std@@QBEPBDXZ
+    0x10505038 VCRUNTIME140.dll               memmove
+    0x10505040 api-ms-win-crt-stdio-l1-1-0.dll fseek
+    0x10505048 api-ms-win-crt-utility-l1-1-0.dll qsort
+    0x10505050 api-ms-win-crt-string-l1-1-0.dll tolower
+    0x10505058 api-ms-win-crt-heap-l1-1-0.dll free
+    0x10505060 api-ms-win-crt-convert-l1-1-0.dll strtod
+    0x10505068 api-ms-win-crt-runtime-l1-1-0.dll _errno
+    0x10505070 api-ms-win-crt-math-l1-1-0.dll _dsign
+    0x10505078 api-ms-win-crt-filesystem-l1-1-0.dll _unlock_file
+    0x10505080 api-ms-win-crt-locale-l1-1-0.dll localeconv
+    0x10505088 KERNEL32.dll                   GetSystemTimeAsFileTime
+    0x10505090 USER32.dll                     CharUpperBuffW
+    0x10505098 KERNEL32.dll                   LocalAlloc
+    0x1050509c KERNEL32.dll                   LocalFree
+    0x105050a0 KERNEL32.dll                   GetModuleFileNameW
+    0x105050a4 KERNEL32.dll                   GetProcessAffinityMask
+    0x105050a8 KERNEL32.dll                   SetProcessAffinityMask
+    0x105050ac KERNEL32.dll                   SetThreadAffinityMask
+    0x105050b0 KERNEL32.dll                   Sleep
+    0x105050b4 KERNEL32.dll                   ExitProcess
+    0x105050b8 KERNEL32.dll                   LoadLibraryA
+    0x105050bc KERNEL32.dll                   GetModuleHandleA
+    0x105050c0 KERNEL32.dll                   GetProcAddress
+[K] EP: 0x105408d3, talimat bütçesi: 300,000,000
+[API] GetModuleHandleA('kernel32.dll') @101,195
+[API] GetModuleHandleA('ntdll.dll') @114,611
+[API] GetModuleFileNameW('MZ\x90') @132,109,915
+[HG1] geçiş: ESP=0x002f77f4 EAX=0x00000006 → 0x105a284c
+[HG1] RETF @0x105e3ac9 → 0x10b91b82 (535,519 talimat)
+[HG1] bağlam slotları: 299 (özdeşleşen 282):
+    [0x002f75b8] = 0x1070a478  img+0x70a478
+    [0x002f75c0] = 0x00000000  sayı(0)
+    [0x002f75c8] = 0x00000002  sayı(2)
+    [0x002f75d0] = 0x00000000  sayı(0)
+    [0x002f75d8] = 0x00000000  sayı(0)
+    [0x002f75e0] = 0x002f78c0  stack0x2f78c0
+    [0x002f75e8] = 0x00000000  sayı(0)
+    [0x002f75f0] = 0x002f78d8  stack0x2f78d8
+    [0x002f75f8] = 0x002f7ec0  stack0x2f7ec0
+    [0x002f7608] = 0x105a7040  img+0x5a7040
+    [0x002f7610] = 0x00000000  sayı(0)
+    [0x002f7611] = 0x00000000  sayı(0)
+    [0x002f7612] = 0x00000000  sayı(0)
+    [0x002f7613] = 0x00000000  sayı(0)
+    [0x002f7614] = 0x00000000  sayı(0)
+    [0x002f7615] = 0x00000000  sayı(0)
+    [0x002f7616] = 0x00000000  sayı(0)
+    [0x002f7617] = 0x00000000  sayı(0)
+    [0x002f7618] = 0x00000000  sayı(0)
+    [0x002f7619] = 0x00000000  sayı(0)
+    [0x002f761a] = 0x00000000  sayı(0)
+    [0x002f761b] = 0x00000000  sayı(0)
+    [0x002f761c] = 0x00000000  sayı(0)
+    [0x002f761d] = 0x00000000  sayı(0)
+    [0x002f761e] = 0x00000000  sayı(0)
+    [0x002f761f] = 0x00000000  sayı(0)
+    [0x002f7621] = 0x00000078  sayı(120)
+    [0x002f7622] = 0x0000002f  sayı(47)
+    [0x002f7623] = 0x00000000  sayı(0)
+    [0x002f7624] = 0x00000000  sayı(0)
+    [0x002f7625] = 0x00000000  sayı(0)
+    [0x002f7626] = 0x00000000  sayı(0)
+    [0x002f7627] = 0x00000000  sayı(0)
+    [0x002f7628] = 0x00000006  sayı(6)
+    [0x002f7629] = 0x00000000  sayı(0)
+    [0x002f762a] = 0x00000000  sayı(0)
+    [0x002f762b] = 0x00000000  sayı(0)
+    [0x002f762c] = 0x00000000  sayı(0)
+    [0x002f762d] = 0x00000000  sayı(0)
+    [0x002f762e] = 0x00000000  sayı(0)
+[HG1] geri: EIP=0x10b91b82 ESP=0x002f77fc EAX=0x00000030 (1.3s)
+[HG2] geçiş: ESP=0x002f77f4 EAX=0x002f785c → 0x10623151
+[HG2] RETF @0x1051626e → 0x10aa98e6 (591,681 talimat)
+[HG2] bağlam slotları: 299 (özdeşleşen 289):
+    [0x002f75b8] = 0x10bdad31  img+0xbdad31
+    [0x002f75c0] = 0x002f78d4  stack0x2f78d4
+    [0x002f75c8] = 0x00000002  sayı(2)
+    [0x002f75d0] = 0x002f78d4  stack0x2f78d4
+    [0x002f75d8] = 0x105c15f5  img+0x5c15f5
+    [0x002f75e0] = 0x002f78bc  stack0x2f78bc
+    [0x002f75e8] = 0x00000000  sayı(0)
+    [0x002f75f0] = 0x002f78bc  stack0x2f78bc
+    [0x002f75f8] = 0x00000000  sayı(0)
+    [0x002f7600] = 0x00000004  sayı(4)
+    [0x002f7608] = 0x10ac0423  img+0xac0423
+    [0x002f7610] = 0x00000007  sayı(7)
+    [0x002f7611] = 0x00000078  sayı(120)
+    [0x002f7612] = 0x0000002f  sayı(47)
+    [0x002f7613] = 0x00000000  sayı(0)
+    [0x002f7614] = 0x00000000  sayı(0)
+    [0x002f7615] = 0x00000000  sayı(0)
+    [0x002f7616] = 0x00000000  sayı(0)
+    [0x002f7617] = 0x00000000  sayı(0)
+    [0x002f7618] = 0x00000006  sayı(6)
+    [0x002f7619] = 0x00000015  sayı(21)
+    [0x002f761a] = 0x0000005c  sayı(92)
+    [0x002f761b] = 0x00000010  sayı(16)
+    [0x002f761c] = 0x00000000  sayı(0)
+    [0x002f761d] = 0x00000000  sayı(0)
+    [0x002f761e] = 0x00000000  sayı(0)
+    [0x002f761f] = 0x00000000  sayı(0)
+    [0x002f7620] = 0x10639fab  img+0x639fab
+    [0x002f7621] = 0x00000000  sayı(0)
+    [0x002f7622] = 0x00000000  sayı(0)
+    [0x002f7623] = 0x00000000  sayı(0)
+    [0x002f7624] = 0x00000000  sayı(0)
+    [0x002f7625] = 0x00000000  sayı(0)
+    [0x002f7626] = 0x00000000  sayı(0)
+    [0x002f7627] = 0x00000000  sayı(0)
+    [0x002f7628] = 0x00000000  sayı(0)
+    [0x002f7629] = 0x00000078  sayı(120)
+    [0x002f762a] = 0x0000002f  sayı(47)
+    [0x002f762b] = 0x00000000  sayı(0)
+    [0x002f762c] = 0x00000000  sayı(0)
+[HG2] geri: EIP=0x10aa98e6 ESP=0x002f77fc EAX=0x00000047 (1.4s)
+[HG3] geçiş: ESP=0x002f77f4 EAX=0x0000003c → 0x1075af31
+[HG3] RETF @0x10625741 → 0x10774d92 (740,882 talimat)
+[HG3] bağlam slotları: 330 (özdeşleşen 313):
+    [0x002f7588] = 0x1076d0ce  img+0x76d0ce
+    [0x002f7590] = 0x00000000  sayı(0)
+    [0x002f7598] = 0x00000000  sayı(0)
+    [0x002f75a0] = 0x00000000  sayı(0)
+    [0x002f75a8] = 0x002f78b0  stack0x2f78b0
+    [0x002f75b8] = 0x00000000  sayı(0)
+    [0x002f75c0] = 0x00000000  sayı(0)
+    [0x002f75c8] = 0x00000002  sayı(2)
+    [0x002f75d0] = 0x00000000  sayı(0)
+    [0x002f75d8] = 0x002f78c8  stack0x2f78c8
+    [0x002f75e0] = 0x00000006  sayı(6)
+    [0x002f75e8] = 0x10bb20aa  img+0xbb20aa
+    [0x002f75f0] = 0x00000000  sayı(0)
+    [0x002f75f8] = 0x00000000  sayı(0)
+    [0x002f7600] = 0x00000000  sayı(0)
+    [0x002f7608] = 0x10b61121  img+0xb61121
+    [0x002f7610] = 0x00000000  sayı(0)
+    [0x002f7611] = 0x0000007e  sayı(126)
+    [0x002f7612] = 0x0000002f  sayı(47)
+    [0x002f7613] = 0x00000000  sayı(0)
+    [0x002f7614] = 0x00000000  sayı(0)
+    [0x002f7615] = 0x00000000  sayı(0)
+    [0x002f7616] = 0x00000000  sayı(0)
+    [0x002f7617] = 0x00000000  sayı(0)
+    [0x002f7618] = 0x00000006  sayı(6)
+    [0x002f7619] = 0x00000000  sayı(0)
+    [0x002f761a] = 0x00000000  sayı(0)
+    [0x002f761b] = 0x00000000  sayı(0)
+    [0x002f761c] = 0x00000000  sayı(0)
+    [0x002f761d] = 0x00000000  sayı(0)
+    [0x002f761e] = 0x00000000  sayı(0)
+    [0x002f761f] = 0x00000000  sayı(0)
+    [0x002f7621] = 0x00000020  sayı(32)
+    [0x002f7622] = 0x000000bb  sayı(187)
+    [0x002f7623] = 0x00000010  sayı(16)
+    [0x002f7624] = 0x00000000  sayı(0)
+    [0x002f7625] = 0x00000000  sayı(0)
+    [0x002f7626] = 0x00000000  sayı(0)
+    [0x002f7627] = 0x00000000  sayı(0)
+    [0x002f7628] = 0x00000000  sayı(0)
+[HG3] geri: EIP=0x10774d92 ESP=0x002f77fc EAX=0x00000025 (1.8s)
+[HG4] geçiş: ESP=0x002f77f4 EAX=0x05008027 → 0x10be4781
+[HG4] RETF @0x105d619b → 0x10b60f99 (292,771 talimat)
+[HG4] bağlam slotları: 283 (özdeşleşen 267):
+    [0x002f75c8] = 0x00000002  sayı(2)
+    [0x002f75d8] = 0x00000000  sayı(0)
+    [0x002f75e0] = 0x00000000  sayı(0)
+    [0x002f75e8] = 0x10ab8360  img+0xab8360
+    [0x002f75f0] = 0x00000000  sayı(0)
+    [0x002f75f8] = 0x00000000  sayı(0)
+    [0x002f7600] = 0x00000027  sayı(39)
+    [0x002f7608] = 0x10bd8239  img+0xbd8239
+    [0x002f7610] = 0x00000000  sayı(0)
+    [0x002f7611] = 0x00000000  sayı(0)
+    [0x002f7612] = 0x00000000  sayı(0)
+    [0x002f7613] = 0x00000000  sayı(0)
+    [0x002f7614] = 0x00000000  sayı(0)
+    [0x002f7615] = 0x00000000  sayı(0)
+    [0x002f7616] = 0x00000000  sayı(0)
+    [0x002f7617] = 0x00000000  sayı(0)
+    [0x002f7618] = 0x00000000  sayı(0)
+    [0x002f7619] = 0x000000ff  sayı(255)
+    [0x002f761a] = 0x000000ff  sayı(255)
+    [0x002f761b] = 0x000000ff  sayı(255)
+    [0x002f761c] = 0x000000ff  sayı(255)
+    [0x002f761d] = 0x000000ff  sayı(255)
+    [0x002f761e] = 0x000000ff  sayı(255)
+    [0x002f761f] = 0x000000ff  sayı(255)
+    [0x002f7621] = 0x00000000  sayı(0)
+    [0x002f7622] = 0x00000000  sayı(0)
+    [0x002f7623] = 0x00000000  sayı(0)
+    [0x002f7624] = 0x00000000  sayı(0)
+    [0x002f7625] = 0x00000000  sayı(0)
+    [0x002f7626] = 0x00000000  sayı(0)
+    [0x002f7627] = 0x00000000  sayı(0)
+    [0x002f7628] = 0x00000000  sayı(0)
+    [0x002f7629] = 0x00000083  sayı(131)
+    [0x002f762a] = 0x000000ab  sayı(171)
+    [0x002f762b] = 0x00000010  sayı(16)
+    [0x002f762c] = 0x00000000  sayı(0)
+    [0x002f762d] = 0x00000000  sayı(0)
+    [0x002f762e] = 0x00000000  sayı(0)
+    [0x002f762f] = 0x00000000  sayı(0)
+    [0x002f7630] = 0x105f2606  img+0x5f2606
+[HG4] geri: EIP=0x10b60f99 ESP=0x002f77fc EAX=0x00000027 (0.7s)
+[HG5] geçiş: ESP=0x002f77f4 EAX=0x0000800c → 0x10be4781
+[HG5] RETF @0x105d619b → 0x10b60f99 (167,645 talimat)
+[HG5] bağlam slotları: 279 (özdeşleşen 271):
+    [0x002f75c8] = 0x00000002  sayı(2)
+    [0x002f75d0] = 0x00000000  sayı(0)
+    [0x002f75d8] = 0x00000000  sayı(0)
+    [0x002f75e0] = 0x00000000  sayı(0)
+    [0x002f75e8] = 0x10ab8360  img+0xab8360
+    [0x002f75f0] = 0x00000000  sayı(0)
+    [0x002f75f8] = 0x00000000  sayı(0)
+    [0x002f7600] = 0x0000000c  sayı(12)
+    [0x002f7608] = 0x10bd8239  img+0xbd8239
+    [0x002f7610] = 0x00000000  sayı(0)
+    [0x002f7611] = 0x00000000  sayı(0)
+    [0x002f7612] = 0x00000000  sayı(0)
+    [0x002f7613] = 0x00000000  sayı(0)
+    [0x002f7614] = 0x00000000  sayı(0)
+    [0x002f7615] = 0x00000000  sayı(0)
+    [0x002f7616] = 0x00000000  sayı(0)
+    [0x002f7617] = 0x00000000  sayı(0)
+    [0x002f7618] = 0x00000000  sayı(0)
+    [0x002f7619] = 0x00000000  sayı(0)
+    [0x002f761a] = 0x00000000  sayı(0)
+    [0x002f761b] = 0x00000000  sayı(0)
+    [0x002f761c] = 0x00000000  sayı(0)
+    [0x002f761d] = 0x00000000  sayı(0)
+    [0x002f761e] = 0x00000000  sayı(0)
+    [0x002f761f] = 0x00000000  sayı(0)
+    [0x002f7620] = 0x0000800c  sayı(32780)
+    [0x002f7621] = 0x00000000  sayı(0)
+    [0x002f7622] = 0x00000000  sayı(0)
+    [0x002f7623] = 0x00000000  sayı(0)
+    [0x002f7624] = 0x00000000  sayı(0)
+    [0x002f7625] = 0x00000000  sayı(0)
+    [0x002f7626] = 0x00000000  sayı(0)
+    [0x002f7627] = 0x00000000  sayı(0)
+    [0x002f7628] = 0x00000000  sayı(0)
+    [0x002f7629] = 0x00000083  sayı(131)
+    [0x002f762a] = 0x000000ab  sayı(171)
+    [0x002f762b] = 0x00000010  sayı(16)
+    [0x002f762c] = 0x00000000  sayı(0)
+    [0x002f762d] = 0x00000000  sayı(0)
+    [0x002f762e] = 0x00000000  sayı(0)
+[HG5] geri: EIP=0x10b60f99 ESP=0x002f77fc EAX=0x0000000c (0.4s)
+[HG6] geçiş: ESP=0x002f77f4 EAX=0x002f785c → 0x10623151
+[HG6] RETF @0x1051626e → 0x10aa98e6 (119,404 talimat)
+[HG6] bağlam slotları: 277 (özdeşleşen 269):
+    [0x002f75c8] = 0x00000002  sayı(2)
+    [0x002f75d0] = 0x002f78ec  stack0x2f78ec
+    [0x002f75d8] = 0x105c15f5  img+0x5c15f5
+    [0x002f75e0] = 0x00000000  sayı(0)
+    [0x002f75e8] = 0x00000000  sayı(0)
+    [0x002f75f0] = 0x105ef862  img+0x5ef862
+    [0x002f75f8] = 0x00000000  sayı(0)
+    [0x002f7600] = 0x00000004  sayı(4)
+    [0x002f7608] = 0x10ac0423  img+0xac0423
+    [0x002f7610] = 0x00000001  sayı(1)
+    [0x002f7611] = 0x00000078  sayı(120)
+    [0x002f7612] = 0x0000002f  sayı(47)
+    [0x002f7613] = 0x00000000  sayı(0)
+    [0x002f7614] = 0x00000000  sayı(0)
+    [0x002f7615] = 0x00000000  sayı(0)
+    [0x002f7616] = 0x00000000  sayı(0)
+    [0x002f7617] = 0x00000000  sayı(0)
+    [0x002f7618] = 0x00000093  sayı(147)
+    [0x002f7619] = 0x00000015  sayı(21)
+    [0x002f761a] = 0x0000005c  sayı(92)
+    [0x002f761b] = 0x00000010  sayı(16)
+    [0x002f761c] = 0x00000000  sayı(0)
+    [0x002f761d] = 0x00000000  sayı(0)
+    [0x002f761e] = 0x00000000  sayı(0)
+    [0x002f761f] = 0x00000000  sayı(0)
+    [0x002f7620] = 0x10b9d6e6  img+0xb9d6e6
+    [0x002f7621] = 0x00000000  sayı(0)
+    [0x002f7622] = 0x00000000  sayı(0)
+    [0x002f7623] = 0x00000000  sayı(0)
+    [0x002f7624] = 0x00000000  sayı(0)
+    [0x002f7625] = 0x00000000  sayı(0)
+    [0x002f7626] = 0x00000000  sayı(0)
+    [0x002f7627] = 0x00000000  sayı(0)
+    [0x002f7628] = 0x002f78ec  stack0x2f78ec
+    [0x002f7629] = 0x00000000  sayı(0)
+    [0x002f762a] = 0x00000000  sayı(0)
+    [0x002f762b] = 0x00000000  sayı(0)
+    [0x002f762c] = 0x00000000  sayı(0)
+    [0x002f762d] = 0x00000000  sayı(0)
+    [0x002f762e] = 0x00000000  sayı(0)
+[HG6] geri: EIP=0x10aa98e6 ESP=0x002f77fc EAX=0x0000000c (0.3s)
+[İZ] kapı-6 sonrası izleme AÇIK @insn 135,363,666
+[API] GetModuleFileNameW('MZ\x90') @139,743,221
+[API] GetModuleHandleA('ntdll.dll') @140,294,314
+[K] Bitti: 140,370,632 talimat, 334.3s, crash=None
+[K] Son EIP: 0x0f000010
+[K] Son 25 talimat:
+    0x10aa6f4a [.UzA2] and di, 0x3137
+    0x10aa6f4f [.UzA2] dec ch
+    0x10aa6f51 [.UzA2] clc 
+    0x10aa6f52 [.UzA2] pop ebx
+    0x10aa6f53 [.UzA2] btc ebp, 0xce
+    0x10aa6f57 [.UzA2] popfd 
+    0x10aa6f58 [.UzA2] lahf 
+    0x10aa6f59 [.UzA2] pop ebp
+    0x10aa6f5a [.UzA2] cmovo ecx, ebx
+    0x10aa6f5d [.UzA2] lahf 
+    0x10aa6f5e [.UzA2] pop esi
+    0x10aa6f5f [.UzA2] lahf 
+    0x10aa6f60 [.UzA2] xchg ch, cl
+    0x10aa6f62 [.UzA2] movzx cx, cl
+    0x10aa6f66 [.UzA2] pop ecx
+    0x10aa6f67 [.UzA2] movsx dx, bl
+    0x10aa6f6b [.UzA2] jmp 0x106318ed
+    0x106318ed [.UzA2] pop edi
+    0x106318ee [.UzA2] not dl
+    0x106318f0 [.UzA2] rdtsc 
+    0x106318f2 [.UzA2] cwd 
+    0x106318f4 [.UzA2] pop edx
+    0x106318f5 [.UzA2] pop eax
+    0x106318f6 [.UzA2] jmp 0x1056030b
+    0x1056030b [.UzA2] ret 
+[K] Geçmiş bölüm dağılımı: {'.UzA2': 25}
+
+[HG] bitti: insn=140,370,632 (334s) crash=None geçiş=6 atlanan-seg=6
+[HG] son API'ler: ['kernel32.dll!LocalAlloc', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!IsWow64Process', 'kernel32.dll!GetModuleFileNameW', 'kernel32.dll!GetModuleFileNameW', 'kernel32.dll!GetModuleHandleA']
+[HG] EAX (DllMain dönüş) = 0x00000000
+[HG] BÖLÜM YAZMALARI: {}
+[İZ] kapı-sonrası okuma sayfa (en sık 25):
+    0x002f6000   189,934 stack
+    0x10b27000    56,901 img
+    0x10b9c000    41,076 img
+    0x10591000    40,194 img
+    0x10bb9000     7,560 img
+    0x10bb8000     4,032 img
+    0x002f7000     2,868 stack
+    0x105d7000     1,848 img
+    0x10ae0000     1,848 img
+    0x1062d000     1,848 img
+    0x10551000     1,832 img
+    0x10bc0000     1,830 img
+    0x1059f000     1,803 img
+    0x10b94000     1,685 img
+    0x10b67000     1,680 img
+    0x1072a000     1,643 img
+    0x10b97000     1,540 img
+    0x1072c000     1,473 img
+    0x10538000     1,426 img
+    0x10ac2000     1,308 img
+    0x10712000     1,266 img
+    0x1054f000       836 img
+    0x10550000       718 img
+    0x10729000       637 img
+    0x1072d000       545 img
+[İZ] kapı-sonrası YAZMA sayfa: [('0x2f6000', 198506), ('0x2f7000', 2602), ('0x0', 1)]
+[KARAR] pencerede 140781 cmp/jcc kaydı
+[NT-SON] ntdll okuma: 40, okunan isimler: ['R', 'NtP', 'NtS', 'NtQ', 'NtQ', 'NtRe', 'NtRaiseE']
+[NT-SON] tablo okumaları (ilk 25): [(140304927, '0x77c01018', 102), (140304933, '0x77c01020', 4760), (140304964, '0x77c01360', 6287), (140305067, '0x77c012f8', 5778), (140305241, '0x77c0132c', 6043), (140305404, '0x77c01310', 5904), (140305578, '0x77c0131c', 5972), (140305752, '0x77c01324', 6010), (140305945, '0x77c01320', 5993), (140306253, '0x77c01014', 102)]
+[İAT] IAT sayfası okumaları (40): [('#118,637,785', '0x105cd000'), ('#118,637,802', '0x105cd001'), ('#118,637,819', '0x105cd002'), ('#118,637,836', '0x105cd003'), ('#118,637,853', '0x105cd004'), ('#118,637,870', '0x105cd005'), ('#118,637,887', '0x105cd006'), ('#118,637,904', '0x105cd007'), ('#118,637,921', '0x105cd008'), ('#118,637,938', '0x105cd009'), ('#118,637,955', '0x105cd00a'), ('#118,637,972', '0x105cd00b'), ('#118,637,989', '0x105cd00c'), ('#118,638,006', '0x105cd00d'), ('#118,638,023', '0x105cd00e'), ('#118,638,040', '0x105cd00f'), ('#118,638,057', '0x105cd010'), ('#118,638,074', '0x105cd011'), ('#118,638,091', '0x105cd012'), ('#118,638,108', '0x105cd013')]
+[SON-TALİMAT] son 16 (çökme olmasa da):
+    #140,370,616 10aa6f5d: lahf 
+    #140,370,617 10aa6f5e: pop esi
+    #140,370,618 10aa6f5f: lahf 
+    #140,370,619 10aa6f60: xchg ch, cl
+    #140,370,620 10aa6f62: movzx cx, cl
+    #140,370,621 10aa6f66: pop ecx
+    #140,370,622 10aa6f67: movsx dx, bl
+    #140,370,623 10aa6f6b: jmp 0x106318ed
+    #140,370,624 106318ed: pop edi
+    #140,370,625 106318ee: not dl
+    #140,370,626 106318f0: rdtsc 
+    #140,370,627 106318f2: cwd 
+    #140,370,628 106318f4: pop edx
+    #140,370,629 106318f5: pop eax
+    #140,370,630 106318f6: jmp 0x1056030b
+    #140,370,631 1056030b: ret 
+[KARAR] nadir (<=3) dal sayısı: 66 — SON 25:
+    #124,992,630 0x10abee7a cmp esi, 0xec02c4a                 EAX=0000009b EBX=6f469530 ECX=002f78f0 EFL=00000046
+    #124,993,088 0x10b42956 cmp eax, 0x6544596f                EAX=71b4a0fc EBX=a50c899b ECX=00000006 EFL=00000002
+    #124,993,100 0x105a0757 cmp eax, 0x165a27ab                EAX=2a8686f2 EBX=a50c899b ECX=00000006 EFL=00000013
+    #124,993,973 0x1055cab2 cmp ecx, 0x2c465bda                EAX=dc152d0e EBX=a315ff32 ECX=00000013 EFL=00000002
+    #124,995,056 0x10b6eab8 cmp ecx, 0x5efe7716                EAX=d51dda3d EBX=49c70722 ECX=00000002 EFL=00000082
+    #124,995,745 0x105ea967 cmp ebp, 0x3ccc2905                EAX=cd30bfb4 EBX=f7cff36d ECX=ffaf5588 EFL=00000086
+    #124,995,841 0x10621ed7 cmp edx, 0x71c00632                EAX=761c3655 EBX=f7978b39 ECX=ef882b9e EFL=00000046
+    #124,995,856 0x10621f04 cmp ebp, 0x4e350761                EAX=0e26c1ff EBX=f7978b39 ECX=ef882b9e EFL=00000006
+    #124,996,280 0x10bdbb52 cmp esi, 0x81f6e29                 EAX=260b4a2c EBX=f2bcc7db ECX=00000006 EFL=00000006
+    #124,996,572 0x10b662a9 cmp esp, 0x1eaa3b3f                EAX=00000000 EBX=0d4bf2db ECX=002f78ec EFL=00000013
+    #125,000,270 0x1057e4dd cmp eax, 0x12c6301b                EAX=10603f6a EBX=1d5bd7f1 ECX=10603f6a EFL=00000082
+    #125,001,299 0x1052ad9c cmp edx, 0x8245772                 EAX=002f7fa4 EBX=e75bc30b ECX=002f7fc4 EFL=00000092
+    #125,001,455 0x107706b8 cmp esi, 0x65773166                EAX=00000000 EBX=e7522b47 ECX=0008a6fd EFL=00000086
+    #125,001,594 0x10bebd56 cmp edi, 0x4b1a7add                EAX=0200800a EBX=e7308dc0 ECX=00009d0b EFL=00000083
+    #125,010,312 0x10ac53fa cmp ecx, 0x2b6753fd                EAX=002f785c EBX=c39bcd34 ECX=002f78ea EFL=00000082
+    #125,010,394 0x10ba1803 cmp esi, 0x37460dca                EAX=6f08894f EBX=3c0fab9c ECX=002f7807 EFL=00000897
+    #125,013,490 0x105efa71 cmp esi, 0x5ea14be3                EAX=000d67c6 EBX=53ba6730 ECX=00000007 EFL=00000002
+    #125,013,622 0x10628f77 cmp esi, 0x67706730                EAX=002f78e6 EBX=53ea3200 ECX=002f78e6 EFL=00000882
+    #125,014,319 0x1050ede0 cmp esp, 0x677e7bd1                EAX=002f78e8 EBX=704f39cd ECX=002f78e8 EFL=00000082
+    #125,014,338 0x1050b3b2 cmp ecx, 0x316a5760                EAX=002f78e8 EBX=704f39cd ECX=002f78e8 EFL=00000096
+    #125,016,971 0x10b9d5ad cmp esi, 0x6b680e29                EAX=002f785c EBX=2274f582 ECX=002f78ea EFL=00000897
+    #125,017,000 0x1072307f cmp eax, 0x79bd3d75                EAX=002f78ea EBX=ddccaf63 ECX=002f78ea EFL=00000006
+    #125,017,007 0x10b5273e cmp edi, 0x254c0609                EAX=002f78ea EBX=ddccaf63 ECX=002f78ea EFL=00000006
+    #125,020,589 0x105d49ca cmp eax, 0x78b371f7                EAX=002f7f80 EBX=21549a98 ECX=0000000c EFL=00000012
+    #125,020,950 0x106ff699 je 0x10b79f45                      EAX=00000000 EBX=2175a4ab ECX=10aee54b EFL=00000002
+[HG] DllMain dönüşü (MAGIC_RET): HAYIR
+[HG] İMAJ FARKI (runtime vs dosya):
+    .text      fark=481,863 / 544,612 bayt (DEĞİŞTİ!)
+    .rdata     fark=815,349 / 862,664 bayt (DEĞİŞTİ!)
+    .data      fark=352,403 / 377,404 bayt (DEĞİŞTİ!)
+    .UzA0      fark=3,373,418 / 3,467,395 bayt (DEĞİŞTİ!)
+    .UzA1      fark=120 / 1,892 bayt (DEĞİŞTİ!)
+    .UzA2      fark=0 / 4,194,304 bayt (aynı)
+    .reloc     fark=0 / 1,624 bayt (aynı)
+    .rsrc      fark=0 / 469 bayt (aynı)
+[HG] hasat: 1 bölge → work/v371/hasat_win7/

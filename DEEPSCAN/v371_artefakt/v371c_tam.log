@@ -1,0 +1,81 @@
+[HG] BUILD=7601 — Win7 yolu
+[K] IAT dolduruldu: 27 slot
+    0x105cd000 d3d11.dll                      D3D11CreateDeviceAndSwapChain
+    0x105cd008 SHLWAPI.dll                    PathStripPathA
+    0x105cd010 KERNEL32.dll                   GlobalFree
+    0x105cd018 USER32.dll                     GetWindowLongA
+    0x105cd020 GDI32.dll                      GetDeviceCaps
+    0x105cd028 SHELL32.dll                    Shell_NotifyIconA
+    0x105cd030 d3dx11_43.dll                  D3DX11CreateShaderResourceViewFromFileA
+    0x105cd038 IMM32.dll                      ImmAssociateContextEx
+    0x105cd040 D3DCOMPILER_43.dll             D3DCompile
+    0x105cd048 dwmapi.dll                     DwmExtendFrameIntoClientArea
+    0x105cd050 WTSAPI32.dll                   WTSSendMessageW
+    0x105cd058 KERNEL32.dll                   VirtualQuery
+    0x105cd060 USER32.dll                     GetProcessWindowStation
+    0x105cd068 KERNEL32.dll                   LocalAlloc
+    0x105cd06c KERNEL32.dll                   LocalFree
+    0x105cd070 KERNEL32.dll                   GetModuleFileNameW
+    0x105cd074 KERNEL32.dll                   GetProcessAffinityMask
+    0x105cd078 KERNEL32.dll                   SetProcessAffinityMask
+    0x105cd07c KERNEL32.dll                   SetThreadAffinityMask
+    0x105cd080 KERNEL32.dll                   Sleep
+    0x105cd084 KERNEL32.dll                   ExitProcess
+    0x105cd088 KERNEL32.dll                   FreeLibrary
+    0x105cd08c KERNEL32.dll                   LoadLibraryA
+    0x105cd090 KERNEL32.dll                   GetModuleHandleA
+    0x105cd094 KERNEL32.dll                   GetProcAddress
+    0x105cd09c USER32.dll                     GetProcessWindowStation
+    0x105cd0a0 USER32.dll                     GetUserObjectInformationW
+[K] EP: 0x1078777d, talimat bütçesi: 125,000,000
+[HG1] geçiş: ESP=0x002f7a5c EAX=0x06008030 → 0x105617b0
+[HG1] RETF @0x1062cbc7 → 0x1074e9be (490,443 talimat)
+[HG1] geri: EIP=0x1074e9be ESP=0x002f7a64 EAX=0x00000030 (1.1s)
+[HG2] geçiş: ESP=0x002f7a5c EAX=0x00000007 → 0x10570956
+[HG2] RETF @0x1075d13b → 0x1057fa50 (541,052 talimat)
+[HG2] geri: EIP=0x1057fa50 ESP=0x002f7a64 EAX=0x00000047 (1.2s)
+[HG3] geçiş: ESP=0x002f7a5c EAX=0x002f7ac4 → 0x105eef62
+[HG3] RETF @0x10582657 → 0x106b3586 (666,553 talimat)
+[HG3] geri: EIP=0x106b3586 ESP=0x002f7a64 EAX=0x00000025 (1.5s)
+[HG4] geçiş: ESP=0x002f7a5c EAX=0x00000028 → 0x10b746c1
+[HG4] RETF @0x1057e8ef → 0x10bc6d50 (237,397 talimat)
+[HG4] geri: EIP=0x10bc6d50 ESP=0x002f7a64 EAX=0x00000027 (0.6s)
+[HG5] geçiş: ESP=0x002f7a5c EAX=0x0000000c → 0x10b746c1
+[HG5] RETF @0x1057e8ef → 0x10bc6d50 (89,731 talimat)
+[HG5] geri: EIP=0x10bc6d50 ESP=0x002f7a64 EAX=0x0000000c (0.2s)
+[HG6] geçiş: ESP=0x002f7a5c EAX=0x00000001 → 0x10be5b50
+[HG6] RETF @0x1078815b → 0x106fa116 (90,351 talimat)
+[HG6] geri: EIP=0x106fa116 ESP=0x002f7a64 EAX=0x0000000c (0.2s)
+[K] Bitti: 127,115,515 talimat, 179.5s, crash=None
+[K] Son EIP: 0x106b3d17
+[K] Son 25 talimat:
+    0x1072a7c1 [.UzA2] jmp 0x106cc43d
+    0x106cc43d [.UzA2] lea eax, [esp + 0x60]
+    0x106cc441 [.UzA2] cmp ebp, 0x44c220fe
+    0x106cc447 [.UzA2] cmp ebp, eax
+    0x106cc449 [.UzA2] jmp 0x105a0377
+    0x105a0377 [.UzA2] ja 0x1074c9a0
+    0x1074c9a0 [.UzA2] push esi
+    0x1074c9a1 [.UzA2] ret 
+    0x10b7456c [.UzA2] mov edx, dword ptr [ebp]
+    0x10b74570 [.UzA2] inc edi
+    0x10b74571 [.UzA2] movsx edi, si
+    0x10b74574 [.UzA2] add ebp, 4
+    0x10b7457a [.UzA2] mov edi, edx
+    0x10b7457c [.UzA2] jmp 0x1056b616
+    0x1056b616 [.UzA2] jmp 0x106b3cf4
+    0x106b3cf4 [.UzA2] mov ebx, edi
+    0x106b3cf6 [.UzA2] mov edx, 0
+    0x106b3cfb [.UzA2] sub ebx, edx
+    0x106b3cfd [.UzA2] sbb esi, 0x6ef85a62
+    0x106b3d03 [.UzA2] bts esi, ecx
+    0x106b3d06 [.UzA2] lea esi, [0x106b3d06]
+    0x106b3d0c [.UzA2] mov eax, dword ptr [edi]
+    0x106b3d0e [.UzA2] add edi, 4
+    0x106b3d14 [.UzA2] xor eax, ebx
+    0x106b3d16 [.UzA2] clc 
+[K] Geçmiş bölüm dağılımı: {'.UzA2': 25}
+
+[HG] bitti: insn=127,115,515 (179s) crash=None geçiş=6 atlanan-seg=6
+[HG] son API'ler: ['kernel32.dll!LocalAlloc', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!IsWow64Process', 'kernel32.dll!GetModuleFileNameW']
+[HG] EAX (DllMain dönüş) = 0x005ce690
