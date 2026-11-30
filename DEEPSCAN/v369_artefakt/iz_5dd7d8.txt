@@ -1,0 +1,123 @@
+[K] IAT dolduruldu: 27 slot
+    0x105cd000 d3d11.dll                      D3D11CreateDeviceAndSwapChain
+    0x105cd008 SHLWAPI.dll                    PathStripPathA
+    0x105cd010 KERNEL32.dll                   GlobalFree
+    0x105cd018 USER32.dll                     GetWindowLongA
+    0x105cd020 GDI32.dll                      GetDeviceCaps
+    0x105cd028 SHELL32.dll                    Shell_NotifyIconA
+    0x105cd030 d3dx11_43.dll                  D3DX11CreateShaderResourceViewFromFileA
+    0x105cd038 IMM32.dll                      ImmAssociateContextEx
+    0x105cd040 D3DCOMPILER_43.dll             D3DCompile
+    0x105cd048 dwmapi.dll                     DwmExtendFrameIntoClientArea
+    0x105cd050 WTSAPI32.dll                   WTSSendMessageW
+    0x105cd058 KERNEL32.dll                   VirtualQuery
+    0x105cd060 USER32.dll                     GetProcessWindowStation
+    0x105cd068 KERNEL32.dll                   LocalAlloc
+    0x105cd06c KERNEL32.dll                   LocalFree
+    0x105cd070 KERNEL32.dll                   GetModuleFileNameW
+    0x105cd074 KERNEL32.dll                   GetProcessAffinityMask
+    0x105cd078 KERNEL32.dll                   SetProcessAffinityMask
+    0x105cd07c KERNEL32.dll                   SetThreadAffinityMask
+    0x105cd080 KERNEL32.dll                   Sleep
+    0x105cd084 KERNEL32.dll                   ExitProcess
+    0x105cd088 KERNEL32.dll                   FreeLibrary
+    0x105cd08c KERNEL32.dll                   LoadLibraryA
+    0x105cd090 KERNEL32.dll                   GetModuleHandleA
+    0x105cd094 KERNEL32.dll                   GetProcAddress
+    0x105cd09c USER32.dll                     GetProcessWindowStation
+    0x105cd0a0 USER32.dll                     GetUserObjectInformationW
+[K] EP: 0x1078777d, talimat bütçesi: 150,000,000
+[K] Bitti: 121,843,208 talimat, 153.5s, crash=FETCH-UNMAPPED 0x86c00c70 (EIP 0x86c00c70) — kontrol kaybı
+[K] Son EIP: 0x86c00c70
+[K] Son 25 talimat:
+    0x1076503b [.UzA2] bts ebx, edi
+    0x1076503e [.UzA2] pop ebx
+    0x1076503f [.UzA2] pop edi
+    0x10765040 [.UzA2] pop ebp
+    0x10765041 [.UzA2] sar al, 0x1b
+    0x10765044 [.UzA2] mov eax, dword ptr [ebp]
+    0x10765048 [.UzA2] cmc 
+    0x10765049 [.UzA2] test di, 0x583d
+    0x1076504e [.UzA2] lea ebp, [ebp + 4]
+    0x10765054 [.UzA2] xor eax, ebx
+    0x10765056 [.UzA2] jmp 0x1059e093
+    0x1059e093 [.UzA2] rol eax, 3
+    0x1059e096 [.UzA2] neg eax
+    0x1059e098 [.UzA2] test dx, 0x2260
+    0x1059e09d [.UzA2] clc 
+    0x1059e09e [.UzA2] cmc 
+    0x1059e09f [.UzA2] sub eax, 0x228457f1
+    0x1059e0a4 [.UzA2] xor eax, 0x5beb3927
+    0x1059e0a9 [.UzA2] jmp 0x1077ac5c
+    0x1077ac5c [.UzA2] xor ebx, eax
+    0x1077ac5e [.UzA2] cmp bp, 0x3e31
+    0x1077ac63 [.UzA2] add edi, eax
+    0x1077ac65 [.UzA2] jmp 0x1056abd3
+    0x1056abd3 [.UzA2] push edi
+    0x1056abd4 [.UzA2] ret 
+[K] Geçmiş bölüm dağılımı: {'.UzA2': 25}
+[İZ] flip=0x105dd7d8 flipped=True insn=121,843,208 crash=FETCH-UNMAPPED 0x86c00c70 (EIP 0x86c00c70) — kontrol kaybı
+[İZ] WTS=YOK
+[İZ] son 12 API: ['kernel32.dll!→LocalAlloc', 'kernel32.dll!LocalAlloc', 'kernel32.dll!→GetModuleHandleA', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!→GetModuleHandleA', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!→IsWow64Process', 'kernel32.dll!IsWow64Process', 'kernel32.dll!→GetModuleFileNameW', 'kernel32.dll!GetModuleFileNameW', 'kernel32.dll!→GetModuleFileNameW', 'kernel32.dll!GetModuleFileNameW']
+[İZ] çökme öncesi son 60 talimat:
+  #121,843,148 105f85ee: je 0x105f85f0
+  #121,843,149 105f85f0: imul eax, dword ptr [eax], 0x32006e
+  #121,843,150 105f85f4: xor al, byte ptr [eax]
+  #121,843,151 105f85f6: sub eax, 0x6f006d00
+  #121,843,152 105f85f8: insd dword ptr es:[edi], dx
+  #121,843,153 105f85fa: outsd dx, dword ptr [esi]
+  #121,843,154 105f85fc: bound eax, qword ptr [eax]
+  #121,843,155 105f85fd: add byte ptr [edi], dh
+  #121,843,156 105f85ff: add byte ptr [ecx], ah
+  #121,843,157 105f8603: add byte ptr [ebp], ah
+  #121,843,158 105f8604: add byte ptr gs:[0x33007600], ch
+  #121,843,159 105f8607: add byte ptr [esi], dh
+  #121,843,160 105f8608: jbe 0x105f860a
+  #121,843,161 105f860b: add byte ptr [esi], ch
+  #121,843,162 105f860d: add byte ptr [eax + eax + 0x6c], ah
+  #121,843,163 10b499e1: mov ebx, eax
+  #121,843,164 10b499e3: mov edx, ebx
+  #121,843,165 10b499e5: shl edx, 2
+  #121,843,166 10b499e8: sal al, cl
+  #121,843,167 10b499ea: cmp esp, eax
+  #121,843,168 10b499ec: mov eax, ebp
+  #121,843,169 10b499ee: add eax, edx
+  #121,843,170 10b499f0: mov dword ptr [ebp - 4], eax
+  #121,843,171 10b499f4: cmp di, si
+  #121,843,172 10b499f7: test ebx, ebx
+  #121,843,173 10b499f9: jmp 0x105dd7d8
+  #121,843,174 105dd7d8: je 0x10765025
+  #121,843,175 10765025: mov eax, dword ptr [ebp]
+  #121,843,176 10765029: call eax
+  #121,843,177 77e02b40: mov edi, edi
+  #121,843,178 1076502b: mov ebp, dword ptr [ebp - 4]
+  #121,843,179 1076502f: sar ebx, cl
+  #121,843,180 10765031: bt ebx, 0x11
+  #121,843,181 10765035: mov dword ptr [ebp], eax
+  #121,843,182 10765039: mov esi, ebp
+  #121,843,183 1076503b: bts ebx, edi
+  #121,843,184 1076503e: pop ebx
+  #121,843,185 1076503f: pop edi
+  #121,843,186 10765040: pop ebp
+  #121,843,187 10765041: sar al, 0x1b
+  #121,843,188 10765044: mov eax, dword ptr [ebp]
+  #121,843,189 10765048: cmc 
+  #121,843,190 10765049: test di, 0x583d
+  #121,843,191 1076504e: lea ebp, [ebp + 4]
+  #121,843,192 10765054: xor eax, ebx
+  #121,843,193 10765056: jmp 0x1059e093
+  #121,843,194 1059e093: rol eax, 3
+  #121,843,195 1059e096: neg eax
+  #121,843,196 1059e098: test dx, 0x2260
+  #121,843,197 1059e09d: clc 
+  #121,843,198 1059e09e: cmc 
+  #121,843,199 1059e09f: sub eax, 0x228457f1
+  #121,843,200 1059e0a4: xor eax, 0x5beb3927
+  #121,843,201 1059e0a9: jmp 0x1077ac5c
+  #121,843,202 1077ac5c: xor ebx, eax
+  #121,843,203 1077ac5e: cmp bp, 0x3e31
+  #121,843,204 1077ac63: add edi, eax
+  #121,843,205 1077ac65: jmp 0x1056abd3
+  #121,843,206 1056abd3: push edi
+  #121,843,207 1056abd4: ret 
+[İZ] yazmaçlar: EAX=86909128 EBX=86909128 ECX=77e02b40 EDX=0000000c ESI=002f710c EDI=86c00c70
