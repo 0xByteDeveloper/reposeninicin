@@ -94,6 +94,15 @@ NT_EXPORTS = [
 ]
 U32_EXPORTS = [
     'BeginPaint','CallNextHookEx','CallWindowProcA','CallWindowProcW','CharLowerA','CharLowerBuffA','CharUpperA','CharUpperBuffW','ClientToScreen','CreateWindowExA','CreateWindowExW','DefWindowProcA','DefWindowProcW','DispatchMessageA','DispatchMessageW','DrawTextA','DrawTextW','EndPaint','FindWindowA','FindWindowW','FindWindowExA','FindWindowExW','GetAsyncKeyState','GetClassInfoExW','GetClientRect','GetCursorPos','GetDC','GetFocus','GetForegroundWindow','GetKeyNameTextA','GetKeyState','GetKeyboardLayout','GetKeyboardState','GetMessageA','GetMessageW','GetSystemMetrics','GetWindowRect','GetWindowTextA','GetWindowTextW','HideCaret','keybd_event','LoadCursorA','LoadIconA','MapVirtualKeyA','MapVirtualKeyW','MessageBeep','mouse_event','MsgWaitForMultipleObjects','PeekMessageA','PeekMessageW','PostMessageA','PostMessageW','PostQuitMessage','PostThreadMessageW','RegisterClassA','RegisterClassExA','RegisterClassExW','RegisterClassW','ReleaseCapture','ReleaseDC','ScreenToClient','SendMessageA','SendMessageW','SetActiveWindow','SetCursorPos','SetForegroundWindow','SetKeyboardState','SetTimer','SetWindowLongA','SetWindowLongW','SetWindowPos','SetWindowTextA','SetWindowsHookExA','SetWindowsHookExW','ShowWindow','SystemParametersInfoA','SystemParametersInfoW','TranslateMessage','UnhookWindowsHookEx','UnregisterClassA','UnregisterClassW','WindowFromPoint','wsprintfA','wsprintfW','wvsprintfA','GetDoubleClickTime','SwapMouseButton','GetCursorInfo','ClipCursor','GetClipCursor',
+    # V370 eki — cheat/loader'ın arayabileceği yaygın user32 API'leri:
+    'MessageBoxA','MessageBoxW','GetWindowLongA','GetWindowLongW','GetProcessWindowStation','GetUserObjectInformationA','GetUserObjectInformationW','GetDesktopWindow','GetWindowThreadProcessId','IsWindow','IsWindowVisible','IsWindowEnabled',
+    'GetActiveWindow','GetLastActivePopup','SetWinEventHook','UnhookWinEvent','GetGUIThreadInfo',
+    'AttachThreadInput','PrintWindow','ToAscii','ToUnicode','MapVirtualKeyExA','MapVirtualKeyExW',
+    'LoadImageA','LoadImageW','GetAncestor','GetShellWindow','RealGetWindowClassA','RealGetWindowClassW',
+    'EnumThreadWindows','EnumWindows','EnumChildWindows','GetClassNameA','GetClassNameW',
+    'GetClassLongA','SetCapture','GetCapture','KillTimer','WaitMessage','SendInput','BlockInput',
+    'GetKeyboardType','ActivateKeyboardLayout','GetInputState','GetRawInputData',
+    'GetRawInputDeviceInfoA','GetRawInputDeviceInfoW','RegisterRawInputDevices',
 ]
 
 def make_module_image(base, name, api_list):

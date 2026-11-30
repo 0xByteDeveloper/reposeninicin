@@ -1,0 +1,108 @@
+[
+ {
+  "insn": 59079,
+  "api": "LocalAlloc",
+  "dll": "kernel32.dll",
+  "args": [
+   "0x0",
+   "0xb0"
+  ],
+  "ret": "0x10bcaa42"
+ },
+ {
+  "insn": 87853,
+  "api": "GetModuleHandleA",
+  "dll": "kernel32.dll",
+  "args": [
+   "0x2f7a50"
+  ],
+  "ret": "0x1063296d",
+  "str0": "\u656b\u6e72\u6c65\u3233\u642e\u6c6c"
+ },
+ {
+  "insn": 106239,
+  "api": "GetModuleHandleA",
+  "dll": "kernel32.dll",
+  "args": [
+   "0x2f7a50"
+  ],
+  "ret": "0x1063296d",
+  "str0": "\u746e\u6c64\u2e6c\u6c64\ufffd"
+ },
+ {
+  "insn": 195795,
+  "api": "IsWow64Process",
+  "dll": "kernel32.dll",
+  "args": [
+   "0xffffffff",
+   "0x2f7f80"
+  ],
+  "ret": "0x1058e981",
+  "str1": ""
+ },
+ {
+  "insn": 120657885,
+  "api": "GetModuleFileNameW",
+  "dll": "kernel32.dll",
+  "args": [
+   "0x10000000",
+   "0x2f7b74",
+   "0xfe"
+  ],
+  "ret": "0x10bcacd5",
+  "str1": ""
+ },
+ {
+  "insn": 121843199,
+  "api": "GetModuleFileNameW",
+  "dll": "kernel32.dll",
+  "args": [
+   "0x10000000",
+   "0x2f791c",
+   "0x104"
+  ],
+  "ret": "0x1076502b",
+  "str1": ""
+ },
+ {
+  "insn": 122395046,
+  "api": "GetProcessWindowStation",
+  "dll": "USER32.dll",
+  "args": [],
+  "ret": "0x1057aadf"
+ },
+ {
+  "insn": 122408557,
+  "api": "GetUserObjectInformationW",
+  "dll": "USER32.dll",
+  "args": [
+   "0x1",
+   "0x1",
+   "0x2f7b2c",
+   "0xc",
+   "0x2f7b3c"
+  ],
+  "ret": "0x10b8b814",
+  "str2": "",
+  "str4": "\ufffd"
+ },
+ {
+  "insn": 122460317,
+  "api": "LoadLibraryA",
+  "dll": "kernel32.dll",
+  "args": [
+   "0x2f7004"
+  ],
+  "ret": "0x1078756c",
+  "str0": "\u7375\u7265\u3233\u642e\u6c6c"
+ },
+ {
+  "insn": 122501668,
+  "api": "FreeLibrary",
+  "dll": "kernel32.dll",
+  "args": [
+   "0x77a00000"
+  ],
+  "ret": "0x1056f702"
+ }
+]

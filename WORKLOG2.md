@@ -82,3 +82,26 @@ Simulator (K0-K10) mimarisi Python+Unicorn'a taşındı; KozDbg + helper metod b
 **Kalan (nokta atışı listesi):** MVP_V369_KAPI_SAVASI.md §6 — Δ970k ikinci dal + Δ~2M bölgesi (~40 dal), 0x1078bc56 yolunun izi (28M talimat iç döngü ne?), CRC-değer-zinciri + bold97 tablo çözümü, 0x1076501f API-hook fazı, Singularity kapısı.
 
 **Pushlanan varlıklar:** PARTIAL_REVERSED/ — Singularity_final.UNPACKED.dll + metin2-mobware-v3.UNPACKED.dll (PACK katmanı %100 çözülmüş analiz görüntüleri) + 769/515 VM giriş listeleri.
+
+---
+## §59 — V370: ERROR-3 MERDİVENİ AÇILDI — 3 HARNESS GERÇEK-DÜNYA HATASI BULUNDU + DÜZELTİLDİ (30 Kasım 2026)
+
+**Talimat:** "dev çalış, her önemli durumda GitHub'a push et, kendine her adımda hatırlat."
+
+**Bulunan ve düzeltilen 3 harness hatası (gerçek Windows semantiğinden sapmalar):**
+1. **GetUserObjectInformationW/UOI_FLAGS 8 bayt yazıyordu (12 gerekli)** — USEROBJECTFLAGS{fInherit,fReserved,dwFlags}: dwFlags=WSF_VISIBLE hiç yazılmıyordu, loader yığın çöpü okuyordu → "interaktif oturum" tespiti başarısız. Düzeltildi → **hata görüntüleme yöntemi değişti: WTS yerine MessageBoxW** (görünür masaüstünde MessageBox, servis oturumunda WTS — klasik desen kanıtlandı).
+2. **Export tabloları ALFABETİK SIRALI DEĞİLDİ** — loader user32 exportlarında İKİLİ ARAMA yapıyor (probe deseni: HideCaret→SendMessageA→PeekMessageW→LoadImageW→MapVirtualKeyW→MsgWait→MessageBeep = MessageBoxA arıyor!). Sırasız tablo + eksik MessageBoxA/W = API bulunamadı → FreeLibrary + sessiz çıkış. Tüm modüller sıralandı + MessageBoxA/W eklendi → **MessageBoxW ÇAĞRILDI ve mesaj OKUNDU: "Initialization error 3" / başlık "metin2-mobware-v3.dll"**.
+3. **IAT tutarsızlığı** — 5 slot genel shim'e (0x0F00xxxx) işaret ediyordu; hepsi modül stub'larına bağlandı (GetWindowLongA, Shell_NotifyIconA, GetProcessWindowStation, GetUserObjectInformationW). +8 yeni sahte modül (gdi32/dwmapi/dxgi/d3dx11_43/d3dcompiler_43 dolu liste) + shlwapi/shell32/imm32 genişletildi.
+
+**Error-3 anatomisi (iz sürme sonuçları):**
+- Mesaj: "Initialization error 3" — numaralı hata merdiveni (adım adım tırmanılabilir!)
+- String çözümü: **her karakter TAM 41.471 talimat** (23 karakter, 'I'@120.85M → '\0'@121.83M) — kasıtlı anti-analiz KDF öğütmesi
+- 120M talimatlık A fazı = ~2.904 tur × 41.471 talimat KDF zinciri
+- Karar penceresinde (120.66M-120.85M): .retard1 hash turları (331/170/269/595/14 eleman) + **ntdll'den NtOpenFile çözümü** (kendi dosyasını açma hazırlığı — sonraki adım!)
+- 37k talimatlik ÇİZGİSEL blok (sıfır dallanma) — hata kodu aritmetik seçiliyor (flip'e bağışık)
+- **String'ler doğru çözülüyor → VM bölüm içerikleri sağlam** → hata ortam türevli veriden
+- IAT bölgesi hash'te OKUNMUYOR (0 okuma) — IAT teorisi elendi; modül taban sırası (ntdll>kernel32) da elendi
+
+**V369'un kapanışı:** 0x1078bc56 flip'i = ceza döngüsü (0x1078bc6e'den 16384-talimatlık VM döngüsü — histogram aliasing'i tek-EIP sanıyordu). VM-içi dallar flip'lenemez: karar mantığı BYTECODE'ta, native değil.
+
+**Kalan (sıradaki):** KDF girdisi izolasyonu (çözülen API adresleri/ordinaller mi ortam verisi?), NtOpenFile fazı hazırlığı, Singularity şablonu.

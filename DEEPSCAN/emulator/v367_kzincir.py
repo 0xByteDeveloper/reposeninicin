@@ -19,24 +19,28 @@ from capstone import *
 from v367b_fake_modules import make_module_image, K32_EXPORTS, NT_EXPORTS, U32_EXPORTS
 
 FAKE_MODULES = {
-    'kernel32.dll': (0x77E00000, K32_EXPORTS),
+    'kernel32.dll': (0x77800000, K32_EXPORTS),  # V370: ntdll > kernel32 (gerçek Win7/Win10 düzeni)
     'ntdll.dll':    (0x77C00000, NT_EXPORTS),
     'user32.dll':   (0x77A00000, U32_EXPORTS),
-    'kernelbase.dll': (0x77800000, K32_EXPORTS),
+    'kernelbase.dll': (0x77E00000, K32_EXPORTS),
     'msvcrt.dll':   (0x77600000, ['malloc','free','memcpy','memset','memmove','strlen','strcpy','strcmp','strncmp','_stricmp','printf','sprintf','qsort','bsearch','_errno','tolower','fseek','strtod','localeconv','_dsign','_lock','_unlock','_iob','calloc','realloc','wcslen','wcscpy']),
     'advapi32.dll': (0x77400000, ['RegOpenKeyExA','RegOpenKeyExW','RegQueryValueExA','RegQueryValueExW','RegCloseKey','RegSetValueExA','RegCreateKeyExA','RegDeleteKeyA','RegEnumKeyExA','SystemFunction036']),
     'd3dx9_43.dll': (0x77000000, ['D3DXVec4Transform']),
-    'shell32.dll':  (0x76E00000, ['ShellExecuteA','ShellExecuteW']),
+    'shell32.dll':  (0x76E00000, ['ShellExecuteA','ShellExecuteW','ShellExecuteExA','ShellExecuteExW','Shell_NotifyIconA','Shell_NotifyIconW','SHGetFolderPathA','SHGetFolderPathW','CommandLineToArgvW','DragAcceptFiles']),
     'ole32.dll':    (0x76C00000, ['CoCreateGuid','CoInitialize','CoUninitialize','CoTaskMemAlloc','CoTaskMemFree']),
-    'imm32.dll':    (0x76A00000, ['ImmReleaseContext','ImmGetContext']),
-    'shlwapi.dll':  (0x76800000, ['PathFileExistsA','PathFileExistsW']),
+    'imm32.dll':    (0x76A00000, ['ImmAssociateContextEx','ImmAssociateContext','ImmGetContext','ImmReleaseContext','ImmGetCompositionStringA','ImmGetCompositionStringW','ImmSetCompositionWindow','ImmSetCandidateWindow','ImmGetOpenStatus','ImmSetOpenStatus','ImmCreateContext','ImmDestroyContext','ImmGetVirtualDesktop','ImmIsUIMessageA','ImmIsUIMessageW']),
+    'shlwapi.dll':  (0x76800000, ['PathFileExistsA','PathFileExistsW','PathStripPathA','PathStripPathW','PathRemoveFileSpecA','PathRemoveFileSpecW','PathFindFileNameA','PathFindFileNameW','PathAppendA','PathAppendW','PathCombineA','PathCombineW','PathIsDirectoryA','PathIsDirectoryW','StrStrA','StrStrW','StrStrIA','StrStrIW','StrCmpIA','StrCmpIW','StrToIntA','StrToIntW','SHDeleteKeyA','PathMatchSpecA','PathMatchSpecW']),
+    'gdi32.dll':    (0x75400000, ['GetDeviceCaps','CreateCompatibleDC','CreateCompatibleBitmap','DeleteDC','DeleteObject','SelectObject','GetStockObject','BitBlt','CreateDIBSection','GetDIBits','SetDIBits','StretchBlt','TextOutA','TextOutW','GetTextMetricsA','GetTextMetricsW','SetTextColor','SetBkColor','SetBkMode','BeginPath','EndPath','FillPath','CreateFontA','CreateFontW','CreateSolidBrush','CreatePen','Rectangle','Ellipse','MoveToEx','LineTo','GetPixel','SetPixel','CreatePalette','RealizePalette','GetSystemPaletteEntries','SetDIBColorTable','GetDIBColorTable','GdiFlush']),
+    'dwmapi.dll':   (0x75600000, ['DwmExtendFrameIntoClientArea','DwmIsCompositionEnabled','DwmEnableComposition','DwmFlush','DwmGetWindowAttribute','DwmSetWindowAttribute','DwmEnableBlurBehindWindow','DwmInvalidateIconicBitmaps','DwmSetIconicThumbnail','DwmSetIconicLivePreviewBitmap','DwmAttachMilContent','DwmDetachMilContent']),
+    'dxgi.dll':     (0x75800000, ['CreateDXGIFactory','CreateDXGIFactory1','CreateDXGIFactory2','DXGID3D10CreateDevice','DXGID3D10CreateLayeredDevice','DXGID3D10GetLayeredDeviceSize','DXGID3D10RegisterLayers','DXGIGetDebugInterface','DXGIGetDebugInterface1','DXGIReportAdapterConfiguration','DXGIDumpJournal','SetAppMetadataString','TrimCopyScheduleBuffer','DXGIDeclareAdapterRemovalSupport','DXGIGetFrameStatistics']),
+    'd3dx11_43.dll': (0x75200000, ['D3DX11CreateShaderResourceViewFromFileA','D3DX11CreateShaderResourceViewFromFileW','D3DX11CreateTextureFromFileA','D3DX11CreateTextureFromFileW','D3DX11CreateTextureFromMemory','D3DX11GetImageInfoFromFileA','D3DX11GetImageInfoFromFileW','D3DX11GetImageInfoFromMemory','D3DX11CreateSprite','D3DX11FilterTexture','D3DX11SaveTextureToFileA','D3DX11SaveTextureToFileW','D3DX11UnsetAllPSResources','D3DX11CreateAsyncShaderResourceViewProcessor','D3DX11CreateAsyncTextureProcessor','D3DX11CreateAsyncMemoryProcessor','D3DX11ComputeNormalMap']),
     'ws2_32.dll':   (0x76600000, ['WSAStartup','socket','connect','send','recv','closesocket','WSACleanup','htons','inet_addr','select']),
     'winmm.dll':    (0x76400000, ['timeBeginPeriod','timeEndPeriod','timeGetTime']),
     'msvcp140.dll': (0x76200000, ['?_Gettrue@_Locinfo@std@@QBEPBDXZ']),
     'vcruntime140.dll': (0x76000000, ['memmove']),
     'wtsapi32.dll': (0x75A00000, ['WTSSendMessageW','WTSSendMessageA','WTSGetActiveConsoleSessionId','WTSEnumerateSessionsW','WTSEnumerateSessionsA','WTSQuerySessionInformationW','WTSQueryUserToken','WTSEnumerateProcessesW','WTSDisconnectSession','WTSShutdownSystem','WTSLogoffSession','WTSTerminateProcess','WTSVirtualChannelOpen','WTSFreeMemory','WTSRegisterSessionNotification','WTSUnRegisterSessionNotification']),
     'd3d11.dll':    (0x75E00000, ['D3D11CreateDeviceAndSwapChain','D3D11CreateDevice','D3D11CoreCreateDevice','D3D11CoreCreateLayeredDevice','D3D11CoreGetLayeredDeviceSize','D3D11CoreRegisterLayers','D3DKMTCreateAllocation']),
-    'd3dcompiler_43.dll': (0x75C00000, []),
+    'd3dcompiler_43.dll': (0x75C00000, ['D3DCompile','D3DCompile2','D3DCompileFromFile','D3DDisassemble','D3DDisassembleRegion','D3DGetTraceInstructionOffsets','D3DGetInputSignatureBlob','D3DGetOutputSignatureBlob','D3DGetInputAndOutputSignatureBlob','D3DReflect','D3DCreateLinker','D3DLoadModule','D3DPreprocess','D3DReadFileToBlob','D3DWriteBlobToFile','D3DCompressShaders','D3DDecompressShaders','D3DCreateFunctionLinkingGraph','D3DGetBlobPart','D3DSetBlobPart','D3DCreateBlob']),
 }
 
 md = Cs(CS_ARCH_X86, CS_MODE_32)
@@ -89,7 +93,7 @@ HEAP_SIZE  = 0x00800000
 TEB_BASE   = 0x7FFDE000   # K1
 PEB_BASE   = 0x7FFDF000
 FAKE_NT    = 0x77C00000   # sahte ntdll
-FAKE_K32   = 0x77E00000   # sahte kernel32
+FAKE_K32   = 0x77800000   # sahte kernel32 (V370: ntdll'nin altında)
 GDT_ADDR   = 0x30000000
 MAGIC_RET  = 0x0F000010   # EP dönüş = koşu sonu
 
@@ -197,7 +201,9 @@ class KHarness:
         self.mod_stubs = {}      # isim → {api: stub_adres}
         next_base = 0x75000000
         for name, (base, apis) in FAKE_MODULES.items():
-            img, stubs = make_module_image(base, name, apis if apis else ['DllMain'])
+            # V370: export isimleri ALFABETİK SIRALI olmalı (gerçek Windows gibi) —
+            # loader ikili arama yapıyor; sırasız tablo aramayı bozuyordu!
+            img, stubs = make_module_image(base, name, sorted(apis) if apis else ['DllMain'])
             uc.mem_map(base, 0x40000)
             uc.mem_write(base, img)
             self.mod_registry[name] = base
@@ -424,6 +430,14 @@ class KHarness:
             retv(n)
         elif fn == 'sleep':
             pass  # uyuma yok
+        elif fn in ('messageboxa', 'messageboxw', 'messagoboxw'):
+            # V370: IDOK döndür — loader hata kutusunu gösterip devam eder
+            try:
+                t = s(args[1]) if fn.endswith('a') else ws(args[1])
+            except Exception:
+                t = None
+            self.log.append(f"[MSGBOX] text={t!r} caption=0x{args[2]:08x} @insn#{self.insn}")
+            retv(1)
         elif fn == 'exitprocess' or fn == 'exitthread':
             self.log.append(f"[EXIT] {fname}({args[0]}) — koşu normal bitti")
             uc.emu_stop()
@@ -522,8 +536,11 @@ class KHarness:
                 txt = 'WinSta0'
             elif nindex == 3:    # UOI_TYPE → "WindowStation"
                 txt = 'WindowStation'
-            elif nindex == 1:    # UOI_FLAGS
-                if pv: uc.mem_write(pv, struct.pack('<II', 1, 1))  # WSF_VISIBLE
+            elif nindex == 1:    # UOI_FLAGS → USEROBJECTFLAGS{fInherit,fReserved,dwFlags}
+                # V370 düzeltmesi: 12 baytın TAMAMI yazılmalı — dwFlags=WSF_VISIBLE
+                # (önceki kod 8 bayt yazıyordu: dwFlags yığın çöpü kalıyordu →
+                #  loader "Initialization error 3" veriyordu!)
+                if pv: uc.mem_write(pv, struct.pack('<III', 0, 0, 1))  # fInherit=0, fReserved=0, dwFlags=WSF_VISIBLE
                 retv(1)
                 esp_fix = True
                 txt = None
