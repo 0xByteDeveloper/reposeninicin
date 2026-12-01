@@ -112,3 +112,50 @@ IAT rebuild → iki DLL + forum önerisi (statik devirt yolu, araç entegrasyonu
 mzf6 (ZFPF), mzf7 (ZFPF+ZFACC), mvadd (vAdd log), mflip96 (saf-veri flip @0x967800),
 mseg (segment EIPLOG + vAdd), mepi (epilog CRC EIPLOG), mtsc (TSC=fast diferansiyeli),
 + bold97 derleme/koşuları — toplam ~60 dk saf x86 emülasyonu
+
+---
+
+## EK — TUR SONU EK BULGULARI (SING muadili + TSC ızgarası)
+
+### 9) SINGULARITY muadil verileri (sepi koşusu + offline)
+- SING hash döngüsü bulundu: EAX=CRC, ECX=işaretçi, SBOX @RVA 0x563F3C, K=0x50B04C5C
+  → **SBOX 256/256 = standart CRC-32 tablosu^K** (mob ile aynı mimari, farklı mutasyon)
+- Epilog `not eax` @0x10b79f45 → **203 segment** (mob: 197) — CRC'ler yakalandı
+- **SING kontrol tablosu** (E-dizisi RVA 0x7284AA'dan — HİZASIZ başlangıç!):
+  | check | E | X | toplam |
+  |---|---|---|---|
+  | 1 | 0x5b1789f3 | 0xa4e88041 | **0x34** |
+  | 2 | 0xd2c10f66 | 0x2d3ef09e | **0x04** |
+  | 3 | 0x95f28166 | 0x6a0d7ea2 | **0x08** |
+  | 4 | 0xd48b662a | 0x2b74a1eb | **0x15** |
+  | 5 | 0xc4f6168b | 0x3b09f18a | **0x815** |
+- **ÇAPRAZ-DLL KANITI: check2=4 ve check3=8 İKİ DLL'de de birebir aynı** →
+  toplamlar TASARIM SABİTLERİ (hata değil!). "Corrupted" kararı bu toplamlardan
+  DEĞİL, başka bir tüketimden geliyor (sonraki tur: final agregasyon karşılaştırması)
+
+### 10) TSC model ızgarası (mob, tek-değişkenli diferansiyel)
+| TSC çarpanı | Akış | Kontrol fazı |
+|---|---|---|
+| ×0.75 | saptı | ULAŞILMADI (vAdd 16→1, ESI blob'a kaydı) |
+| ×1 | saptı | ULAŞILMADI |
+| ×2 | kısmi | E-dizisi işaretçileri VAR ama farklı değerler/noktalar |
+| ×4 (varsayılan) | tasarım yolu | TAM zincir: E1→E2→E3→E5, toplamlar 0xA2C/4/8/-0x816 |
+- Yorum: VM "çok hızlı = emülatör" ALT-SINIR testi yapıyor olabilir (gerçek çöp-kod
+  ~2-4 cycle/talimat; ×4 eşiği geçiyor, ×1 geçemiyor) → ×4 yönü DOĞRU aday
+- Altyapı: V370_TSC artık SAYISAL çarpan kabul ediyor (v367 32-bit + v373 c64 yamalı)
+
+### 11) SING handler kataloğu (sbase3 izinden, karar fazı #135.4M+)
+- 67,510 benzersiz EIP / 17.04M talimat:
+  STREAM-fetch-d 1090 site / VMREG-load 678 / FLAG-depo 574 / DISPATCH-add 339 /
+  VMREG-store 355 / STREAM-fetch-b 187 / DISPATCH-jmp 91 / vADD 61 /
+  **rdtsc 17 site / 1,604 çalışma** (mob'dan çok daha TSC-hassas!)
+- Çıktı: work/v374/sing_handler_katalog.json
+
+### 12) V375 planı (güncellenmiş)
+1. TSC ince-tarama: ×3, ×4, ×5, ×6 + jitter'sız varyant — toplamların (0xA2C/4/8)
+   model-duyarlılığını ölç → model-bağımsızsa tasarım değeri; duyarlıysa doğru modele ekstrapole
+2. Final agregasyon avı: son kontrol sonrası toplamların tüketicisi (karar dalını
+   besleyen SON karşılaştırma) — mvadd/mseg izlerinden geriye-akış analizi
+3. SING segment başlangıçları (prolog EIPLOG koşusu) + iki DLL handler-aile eşleştirmesi
+4. unicorn_extractor.py köprüsü: harness'ten dispatch-yazmalarını yakala → bold97'e besle
+5. TSC doğru model + agregasyon çözümü → temiz geçiş → OEP avı + VM tablo hasadı + IAT rebuild
