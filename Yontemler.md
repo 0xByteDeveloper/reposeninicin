@@ -1192,3 +1192,20 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   yaması birlikte).
 - Ders: "veri yok" kanıtı da bulgudur — hangi yolun kapalı olduğunu kanıtlamak,
   kalan tek yolu netleştirir.
+
+## YÖNTEM Y86 — ÇAPRAZ-KOŞU DEĞER-KARŞILAŞTIRMASI ile hipotez eliminasyonu (V377)
+- Soru: anahtar zehri TSC'den mi çatlaktan mı? Test: farklı TSC çarpanlarıyla koşulmuş
+  üç koşunun (×4.0, ×4.5, ×4.5) verdict değerlerini karşılaştır.
+- Sonuç: k=0xf3faa6e0 ve tsc-depo değeri 0xffba7cda ÜÇÜNDE DE AYNI → TSC elendi,
+  zehir deterministik (çatlak verisi). Bonus: "TSC deposu" (0x1076bc3e) yorumu düzeltildi —
+  sabit değer depoluyor, TSC değil.
+- Ders: "değer X'e bağlı mı" sorusu = X'i değiştirip değeri karşılaştırmak;
+  arşivlenmiş koşu verileri (mkey11/12 + v377b) yeni deney koşmadan cevap verir.
+
+## YÖNTEM Y87 — BÖLGE-KARAKTERİ ÇAPRAZ-KOŞU TESTİ (statik mi dinamik mi) (V377)
+- hash2 bölgesi (0x10719ff1+1653) statik sandım (simülasyon v377b ile birebir);
+  çapraz-koşu: raw koşular arası DEĞİŞİYOR (0x08a768e0/0x48adbcc6/0xd7c7e520) →
+  bölge RUNTIME YAZILAN VM çalışma-alanı (kontrol tablolarının altı).
+- Ders: "simülasyon == gözlem" tek koşuda bölgenin STATİKLİĞİNİ kanıtlamaz —
+  birden fazla koşunun anlık görüntüsü aynıysa statik, farklıysa dinamik.
+  (Formül doğrulaması ile bölge-karakteri çıkarımı AYRI kanıtlar ister.)

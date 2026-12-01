@@ -23,7 +23,8 @@
    "esi": "0x10615b67"
   },
   "zehir_penceresi": "(#123,222M, #128,066M) — kontroller #123,222M'de tasarım deltalarıyla geçti",
-  "kanit_mvfa": "VFORCE-a (EBX<-0x79d9bb98) verdict'i GEÇTİ (MessageBox yok) → k-poisoning hipotezi kanıtı"
+  "kanit_mvfa": "VFORCE-a (EBX<-0x79d9bb98) verdict'i GEÇTİ (MessageBox yok) → k-poisoning hipotezi kanıtı",
+  "zehir_kaynagi_sonuc": "TSC elendi (üç koşuda aynı k) → Δk=0x8a231d78 çatlak-verisinden türetilmiş girdilerin birikimi; giriş penceresi (#123,222M, #128,066M) — kesin girdi V378-1'in konusu"
  },
  "hash2_mob": {
   "bolge": "0x10719ff1 + 0x675 (1653 bayt)",
@@ -31,7 +32,8 @@
   "formul": "s' = (s>>8) ^ T[(bayt^s)&0xFF] ^ K, init=0",
   "raw_sonuc": "0xd7c7e520 (simülasyon = gözlem BİREBİR)",
   "final": "0x28381adf",
-  "hukum": "bölge İNTAKT — çatlak burada değil; sonuç verdict'e girmiyor (OK-yolu girdisi)"
+  "hukum": "bölge İNTAKT — çatlak burada değil; sonuç verdict'e girmiyor (OK-yolu girdisi)",
+  "duzeltme_v377_son": "ÇAPRAZ-KOŞU: hash2 raw koşular arası DEĞİŞİYOR (mkey11=0x08a768e0, mkey12=0x48adbcc6, v377b=0xd7c7e520) → bölge 0x10719ff1+1653 STATİK KOD DEĞİL, RUNTİME YAZILAN VM çalışma-alanı (kontrol tablolarının 0x1071a6xx hemen altı). hash2 = VM-durum sağlaması. Simülasyon v377b'nin anlık içeriğini (UNPACKED imaj = v377b dump'ı) birebir üretti — formül kesin, bölge karakteri dinamik."
  },
  "app_check_sing": {
   "fonksiyon": "0x1022c354 (pivot, EAX=0 FAIL)",
@@ -81,5 +83,11 @@
    "SING .UzA0 çatlak içerik analizi"
   ],
   "bu_kopyada_birebir": "kanıtlanmış imkânsız (Δk=0x8a231d78 zehiri geri alınamaz — orijinal baytlar olmadan)"
+ },
+ "tsc_duzeltmesi": {
+  "bulgu": "tsc-depo1 (0x1076bc3e) değeri 0xffba7cda ÜÇ koşuda da (TSC×4.0/×4.5/×4.5) AYNI",
+  "sonuc_1": "0xffba7cda TSC'den TÜRETİLMİYOR — V375'in 'TSC deposu' yorumu YANLIŞ (sabit/hesaplanmış değer)",
+  "sonuc_2": "verdict k=0xf3faa6e0 TSC-BAĞIMSIZ → zehir TSC'den değil ÇATLAK verisinden (deterministik)",
+  "sonuc_3": "anahtar #128,059,691'de 0xffba7cda sabitini aldı — bu değer zehir zincirinin parçası ama kendisi ortam-duyarlı değil"
  }
 }

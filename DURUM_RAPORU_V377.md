@@ -32,21 +32,27 @@ eklenir (Y73 decoder modeli bunun temeli).
 ### 2) Δk KESİNLEŞTİ: 0x8a231d78 (14 bit) — zehir kanıtı (Görev 2)
 - k_ours (verdict anı) = 0xf3faa6e0; k_design = 0x79d9bb98 → **Δk = 0x8a231d78**.
 - İKİ bağımsız yol aynı sonuç (V375 türetmesi + V377 gerçek-w türetmesi).
+- **TSC ELENDİ (çapraz-koşu)**: üç koşu (TSC×4.0, ×4.5, ×4.5) aynı k=0xf3faa6e0 ve aynı
+  tsc-depo değeri 0xffba7cda üretti → zehir TSC'den değil **ÇATLAK verisinden**
+  (deterministik). V375'in "TSC deposu" yorumu düzeltildi (0x1076bc3e sabit değer depoluyor).
 - **Zehir doğuş anı**: keylog'da 0xf3faa6e0 ilk kez **#128,066,654**'te (yazar
   0x106abd42, X=0x514218, ESI=0x10615b67 — verdict slotunun hemen üstü). Zehir son
   karıştırma dizisinde (#128,059M-#128,066M, 291-iterasyonlu döngü 0x10b77b24/33)
   birikti. Kontrol-kümesi #123,215,440-#123,222,588'de çekiler TASARIM deltalarıyla
   (+2604/+4/+8/−2070) geçti → k o anda hâlâ doğruydu; zehir (#123,222M, #128,066M)
   penceresinde girdi.
-- Kalan açık: ilk zehirli girdinin hangi segment-hash'i olduğu (kaynağın kaynağı).
+- Kalan açık: ilk zehirli girdinin hangi çatlak-veri kaynağı olduğu (V378-1).
 
-### 3) HASH2 TAM ÇÖZÜLDÜ — bölge İNTAKT (çatlak hash2'de değil) (Görev 2)
+### 3) HASH2 TAM ÇÖZÜLDÜ — formül kesin, bölge DİNAMİK VM çalışma-alanı (Görev 2)
 - Bölge: **0x10719ff1 + 0x675 (1653 bayt)** — setup kaydından (EAX=len, ECX=ptr).
 - SBOX @0x10572628 = CRC-tablosu ^ **K=0x6426319e**; formül gözlemlerden çözüldü:
   **s' = (s>>8) ^ T[(bayt^s)&0xFF] ^ K, init=0** → simülasyon raw=0xd7c7e520 =
-  gözlenen final BİREBİR. Bölgedeki baytlar imajla aynı → **çatlak bu 1653 baytta değil**.
-- hash2 sonucu (0x28381adf) verdict'e GİRMİYOR (verdict w'si statik) — hash2
-  OK-yolu/akümülatör girdisi.
+  v377b'nin gözlenen finali BİREBİR.
+- **ÇAPRAZ-KOŞU DÜZELTMESİ**: hash2 raw koşular arası DEĞİŞİYOR (mkey11=0x08a768e0,
+  mkey12=0x48adbcc6, v377b=0xd7c7e520) → bölge STATİK KOD DEĞİL — **runtime yazılan VM
+  çalışma-alanı** (kontrol tablolarının 0x1071a6xx hemen altı). hash2 = VM-durum sağlaması;
+  simülasyon v377b anlık içeriğini (UNPACKED imaj = o koşunun dump'ı) birebir üretti.
+- hash2 sonucu (0x28381adf) verdict'e GİRMİYOR (verdict w'si statik) — OK-yolu girdisi.
 
 ### 4) SING APP-CHECK TAM ÇÖZÜLDÜ — yazarın 2. katmanı (Görev 3)
 - Pivot 0x1022c354 (v377c, 12.073 EIPS kaydı): hash gövdesi 0x1042f146,
@@ -112,6 +118,13 @@ eklenir (Y73 decoder modeli bunun temeli).
 10. **V375 k_req "tahmin"inin statüsü**: o zaman kanıtsız türetmeydi; bu tur
     kanıtlandı (Y76) — ara raporlarda "kanıtlanmış" gibi yazılmamış olması doğruydu,
     şimdi yükseltildi.
+11. **"TSC deposu" yorumu (V375, bu tur düzeltildi)**: 0x1076bc3e'ye yazılan
+    0xffba7cda TSC sanıldı — üç koşuda TSC çarpanı farklıyken değer AYNI çıktı →
+    sabit/hesaplanmış değer; TSC anahtar zehirlenmesinde rol oynamıyor.
+12. **hash2 bölgesi "statik/intakt" varsayımı (bu tur, erken aşama)**: simülasyon
+    v377b ile tutunca bölgeyi statik sandım — çapraz-koşu raw farkları bölgenin
+    runtime yazılan VM çalışma-alanı olduğunu gösterdi (formül doğru kaldı, bölge
+    karakteri düzeltildi).
 
 ## FAZ TABLOSU (V377 sonu)
 | Katman | Singularity | Mobware |
