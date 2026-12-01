@@ -159,3 +159,14 @@ mseg (segment EIPLOG + vAdd), mepi (epilog CRC EIPLOG), mtsc (TSC=fast diferansi
 3. SING segment başlangıçları (prolog EIPLOG koşusu) + iki DLL handler-aile eşleştirmesi
 4. unicorn_extractor.py köprüsü: harness'ten dispatch-yazmalarını yakala → bold97'e besle
 5. TSC doğru model + agregasyon çözümü → temiz geçiş → OEP avı + VM tablo hasadı + IAT rebuild
+
+### 13) TSC ızgarası FINAL (×3 eklendi)
+| çarpan | E-dizisi erişim deseni @#123.2M |
+|---|---|
+| ×0.75 / ×1 | kontrol fazına ULAŞILAMADI |
+| ×2 | E işaretçileri var, farklı değerler |
+| ×3 | E+0x9C/0x9E/0xA2 — HİZASIZ erişim, farklı hız (yanlış yol) |
+| ×4 | E[0]→E[4]→E[8]→E[0x10]→E[0x1C] — HİZALI sıralı zincir (doğru-görünümlü) |
+- Sonuç: **×4 üretir tek temiz hizalı kontrol zincirini** → doğru model adayı;
+  TSC modeli VM'nin kontrol-zinciri YOLUNU VE HIZINI doğrudan yönlendiriyor
+- V375'te ×4 çevresinde ince varyantlar (×3.5, ×4.5, jitter'sız) + toplam stabilitesi
