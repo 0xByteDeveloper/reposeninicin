@@ -1,0 +1,85 @@
+{
+ "v377_ozet": {
+  "tarih": "2026-12-02",
+  "koşular": [
+   "v377a",
+   "v377b",
+   "v377c",
+   "v377d"
+  ],
+  "verdict_formulu": "transform(w,k) = ~rol1((w ^ k) - 0x4b994f98) == 0x5c454bb9",
+  "verdict_w_statik": {
+   "adres": "0x10615b63",
+   "deger": "0xe4af1223",
+   "kaynak": "statik imaj (kanıtlandı)"
+  },
+  "k_design": "0x79d9bb98",
+  "k_ours": "0xf3faa6e0",
+  "delta_k": "0x8a231d78 (14 bit) — İKİ bağımsız yolla kanıtlandı",
+  "zehir_dogus_ani": {
+   "insn": 128066654,
+   "yazar": "0x106abd42",
+   "X": "0x00514218",
+   "esi": "0x10615b67"
+  },
+  "zehir_penceresi": "(#123,222M, #128,066M) — kontroller #123,222M'de tasarım deltalarıyla geçti",
+  "kanit_mvfa": "VFORCE-a (EBX<-0x79d9bb98) verdict'i GEÇTİ (MessageBox yok) → k-poisoning hipotezi kanıtı"
+ },
+ "hash2_mob": {
+  "bolge": "0x10719ff1 + 0x675 (1653 bayt)",
+  "sbox": "0x10572628 = CRC_tablosu ^ K, K=0x6426319e",
+  "formul": "s' = (s>>8) ^ T[(bayt^s)&0xFF] ^ K, init=0",
+  "raw_sonuc": "0xd7c7e520 (simülasyon = gözlem BİREBİR)",
+  "final": "0x28381adf",
+  "hukum": "bölge İNTAKT — çatlak burada değil; sonuç verdict'e girmiyor (OK-yolu girdisi)"
+ },
+ "app_check_sing": {
+  "fonksiyon": "0x1022c354 (pivot, EAX=0 FAIL)",
+  "govde": "0x1042f146",
+  "bolge": "0x1036b5e0..0x1036c590 (4017 bayt, tam sıralı)",
+  "sbox": "0x1048c704 = CRC ^ K, K=0x71847985 (uygulamanın kendi katmanı)",
+  "formul": "s' = (s>>8) ^ T[(b^s)&0xFF] ^ K, init=0",
+  "bizim_final": "0x1ab8c464 (simülasyon birebir)",
+  "beklenen_mekanizma": "mid-stream SENTİNEL: her iterasyonda cmp edx,0x6a8864dd; tasarım akışı bu değere uğramalı; bizde 0 kez → FAIL",
+  "hukum": "çatlak .UzA0 içeriğinde (0x1036b5e0+4017) — VMP'ten bağımsız 2. katman"
+ },
+ "mob_ana_init_savrulma": {
+  "son_saglikli_okuma": "#132,095,860 @0x10332ca3",
+  "crt_string": "0x1017534a: 'ntime Error!\\n\\nProgram: \\0' — MSVC CRT runtime-error yolu",
+  "mekanizma": "initializer başarısız (soğuk durum) → CRT hata yolu → sanallaştırılmış import (çözülmemiş) → çöp adres → +2 yürüyüş",
+  "eksik_durum": "verdict-sonrası init dizisinin TAMAMI (import çözümü + global bayraklar)"
+ },
+ "cfg_cagri_dogasi": {
+  "slot": "0x1010b334 = __guard_check_icall_fptr",
+  "desen": "mov edi,[ecx+4]; mov eax,[edi]; mov esi,[eax+N]; call [CFG]; mov ecx,edi; call esi = C++ vtable dispatch",
+  "site_sayisi": 282
+ },
+ "api_kombo_imzalari": {
+  "anti_sandbox": [
+   "GetProcessWindowStation #128,029,202",
+   "GetUserObjectInformationW #128,042,713"
+  ],
+  "fail_yolu": [
+   "LoadLibraryA #128,097,875",
+   "MessageBoxW #128,141,565",
+   "FreeLibrary #128,145,477"
+  ],
+  "isim_cozumleme": "521 isimden ~9 API doğal akışta → fonksiyon-adı çözümlemesi OK-yolunda (soğukta gözlemez)"
+ },
+ "vip_decoder": {
+  "serim": "xor ebx,edx; add edi,edx; jmp — decode dword: anahtara XOR + VIP ilerletme (bağlı-liste)",
+  "mutasyon_kopyasi": "1346 benzersiz yazar EIP",
+  "a_sinifi_deltalar": "≤60, 4-katı (46 benzersiz) = VIP atlama adımları"
+ },
+ "tam_re_kalan": {
+  "anlayis_seviyesi": "~%91",
+  "tam_yeniden_insa": "~%72-75",
+  "engeller": [
+   "OK-yolu cerrahi açılışı (k + akümülatör yaması birlikte)",
+   "isim→slot sıralaması",
+   "IAT rebuild üretimi",
+   "SING .UzA0 çatlak içerik analizi"
+  ],
+  "bu_kopyada_birebir": "kanıtlanmış imkânsız (Δk=0x8a231d78 zehiri geri alınamaz — orijinal baytlar olmadan)"
+ }
+}

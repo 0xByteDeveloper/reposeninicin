@@ -1061,3 +1061,134 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - vid'in canlı --pid IAT izlemesi → statik karşılık: isim envanteri → modül-bazlı
   import MANİFESTİ (mob/sing_import_manifesti.json) — IAT-rebuild verisi;
   gerçek slot yazımı VM-çağrı-sitesi devirt'üne bağlı (kayıt zinciri şifreli).
+
+## YÖNTEM Y72 — KONTROL-KÜMESİ ZAMAN ÇİZELGESİ ARKEOLOJİSİ (V377)
+- mtam6_eips_log (18 EIP × 2.220 kayıt) yeniden sınıflandırma: bütünlük kontrol
+  kümesi #123,215,440-#123,222,588 (7.150 talimat!) — X-fetch'ler 0x1071a6xx-0x1071a9xx
+  tablosundan İNİCİ sırada okuyor (idx 192→58), vAdd çekileri tasarım deltaları üretiyor.
+- Aynı siteler #127,4M-#127,99M arasında 6 TEKRAR döngüsü (değerler birebir aynı —
+  deterministik yeniden-türetim), #128,066,665'te hash2 setup, #128,096,430'da final,
+  #128,096,451'de verdict cmp, #128,141,565'te MessageBoxW.
+- Ders: "hangi pencerede ne çalışıyor" sorusu eips_log arkeolojisiyle cevaplanır;
+  koşu başına 18-20 EIP kancası ucuz, zaman haritası paha biçilmez.
+
+## YÖNTEM Y73 — VIP DECODER SERİMİNİN DİSASSEMBLY ÇIKARIMI (V377)
+- C-sınıfı (büyük XOR-delta) EBX yazarlarının en sıkı 0x105fb5f9: `xor ebx,edx;
+  add edi,edx; jmp` — DECODE EDİLEN DWORD hem anahtara XOR'lanır hem VIP'ı (EDI)
+  İLERLETİR. Delta X = decode edilmiş dword'ün kendisi.
+- 1.346 benzersiz mutasyon kopyası aynı semantiği taşıyor (register varyasyonlu:
+  eax/edx × esi/edi). A-sınıfı küçük deltalar (4-60, 4 katı) = VIP ileri-atlamaları.
+- Ders: yazar EIP'lerini sayıp disassemble etmek mutasyon ailesini tek hamlede çözer;
+  decoder'ın "advance-by-decoded" doğası VIP'in bağlı-liste yapısı demek (doğrusal akış YOK).
+
+## YÖNTEM Y74 — VERDICT FORMÜLÜNÜN TAM DOĞRULAMASI + STATİK-w KANITI (V377)
+- Zincir birebir izlendı: 0x1060b378 `mov ecx,[esi]` (esi=0x10615b63, [esi]=0xe4af1223
+  = STATİK imaj sabiti!) → `xor ecx,ebx` → 0x10bee879 `sub ecx,0x4b994f98` →
+  `rol ecx,1` → 0x1077055a `not ecx` → `cmp ecx,0x5c454bb9`.
+- transform(w,k)=~rol1((w^k)-0x4b994f98); w STATİK olduğundan VERDICT = SAF ANAHTAR
+  TESTİ: k == w^ror1(~BEKLENEN)+C = 0x79d9bb98 olmalı.
+- Bağımsız çapraz-kanıt: mvfa koşusu (VFORCE-a, EBX←0x79d9bb98) verdict'i GEÇTİ
+  (MessageBox yok) → V375'in k_req tahmini DOĞRUYDU, şimdi kanıtlandı.
+- Ders: verdict girdisini hash-sonucu varsayma — [esi] statik olabilir; transform
+  modelini GERÇEK gözlenmiş değerlerle doğrula (ECX=0x688735a8 ile birebir tuttu).
+
+## YÖNTEM Y75 — HASH2 TAM REKONSTRÜKSİYONU (bölge+SBOX+formül+init) (V377)
+- hash2-setup kaydı: len=0x675 (1653), ptr=0x10719ff1 → bölge 0x10719ff1..0x1071a666.
+- kdf_reads ile bayt akışı (EIP 0x105824db, 1653 bayt sıralı) + tablo erişimleri
+  (EIP 0x105824ee, SBOX @0x10572628 = CRC-tablosu^K, K=0x6426319e).
+- Formül gözlemlerden çözüldü: s' = (s>>8) ^ T[(bayt^s)&0xFF] ^ K, init=0 →
+  simülasyon raw=0xd7c7e520 = gözlenen FİNAL BİREBİR. Bölge İNTAKT (çatlak burada değil).
+- cmp_log kuyruğu durum makinesi verir: ECX=işaretçi, EAX=kalan, EDX=durum;
+  grup-içi `s>>8` adımı görünür (f6d6ee85→00f6d6ee).
+- Ders: bayt-okuyucu + tablo-okuyucu EIP çifti + durum-yoğun cmp günlüğü = hash döngüsünün
+  tam rekonstrüksiyonu için yeterli üçlü; formülü aday-listeyle değil gözlemlerden TESİTLİ çöz.
+
+## YÖNTEM Y76 — Δk ÇAPRAZ-DOĞRULAMASI (iki bağımsız yol aynı sonuç) (V377)
+- Yol-1 (V375): k_req=0x79d9bb98 (w-doğru varsayımıyla türetme).
+- Yol-2 (V377): gerçek w=0xe4af1223 (statik) + transform modeli → k_design=0x79d9bb98.
+- Sonuç: Δk = k_ours(0xf3faa6e0) ^ k_design = 0x8a231d78 (14 bit) — İKİ yol aynı.
+- Ders: tek varsayımlı türetme şüphelidir; ikinci bağımsız yol (özgün gözlem) bulun.
+  Zehir bu kopyada kanıtlandı: verdict'i geçirmek k'yı 0x79d9bb98 yapmaktı.
+
+## YÖNTEM Y77 — ZEHİR DOĞUŞ-ANI AVI (keylog'da hedef değerin ilk görünümü) (V377)
+- keylog'da (162.848 güncelleme) zehirli k=0xf3faa6e0'ın İLK görüldüğü kayıt:
+  #128,066,654, yazar 0x106abd42, X=0x00514218, ESI=0x10615b67 (verdict slot üstü!).
+- Zehir son karıştırma dizisinde (#128,059M-#128,066M) birikmiş: EBX aileleri
+  (0xf3a…/0x0c4…/0x26…/0xd9…) VIP-çözücü zinciri; 291-iterasyonlu döngü
+  (0x10b77b24/33, okuma 0x10780a9c-0x10b82941) son karıştırıcı.
+- Kalan açık: ilk zehirli girdinin hangi segment-hash'i olduğu (kaynağın kaynağı).
+- Ders: "hedef değer keylog'da ilk ne zaman göründü" sorgusu — doğum-ani lokalizasyonu.
+
+## YÖNTEM Y78 — SING APP-CHECK KEYED-CRC ÇÖZÜMÜ (ikinci katman) (V377)
+- Gövde 0x1042f146: state=(state>>8)^T[(bayt^state)&0xFF]^K, T@0x1048c704=
+  CRC^0x71847985, init=0, bölge 0x1036b5e0..0x1036c590 (4.017 bayt, tam sıralı).
+- v377c EIPS (4.017 tetik) durum zincirini verdi: s1=0x90bf1d91... birebir simüle.
+- Bizim final: 0x1ab8c464 (loop-sonrası ilk cmp'de EDX olarak da göründü).
+- BEKLENEN DEĞER: döngü İÇİNDE her iterasyonda `cmp edx,0x6a8864dd` — mid-stream
+  SENTİNEL; bizim akış 0 kez eşleşti → FAIL (EAX=0). Tasarım akışı bu değere
+  uğramak zorunda (final karşılaştırması YOK!).
+- Ders: beklenen değer döngü sonunda olmak zorunda değil — akış-içi sentinel olabilir;
+  pivot+EIPS+cmp üçlüsü sanal fonksiyonun tam karar mantığını çözer.
+
+## YÖNTEM Y79 — SAVRULMA-YÜRÜYÜŞ ANALİZİ (bölge sınıflandırma + +2 dedektörü) (V377)
+- ring EIP'lerini bölüm tablosuyla sınıflandır → geçişler: .text → sıfır-dolgu →
+  .rdata; +2 adımlı koşu dedektörü yürüyüşün başlangıcını verir (add [eax],al = 00 00).
+- mpiv2 ring'i son 120k — yürüyüş ring başından önce başlamış; okuma-logunun 200k
+  kap'i #132,095,864'te dolduğu için kör bölge kaldı → v377d (kdf penceresi doğru
+  yerde) ile son sağlıklı okumalar yakalandı.
+- Ders: ring boyutu = kuyruk; sapma noktasını yakalamak için izleme penceresini
+  SAPMA NOKTASINA göre konumlandır (önce kabaca lokalize et, sonra hedefli koş).
+
+## YÖNTEM Y80 — CRT RUNTIME-ERROR İMZASI (son sağlıklı okumalardan teşhis) (V377)
+- Savrulmadan önceki son imaj okumaları: 0x1017534a'dan itibaren "ntime Error!\n\n
+  Program: \0" — MSVC CRT'nin runtime-error mesaj kurulum yolu!
+- Sapma mekanizması TAM ÇÖZÜLDÜ: soğuk-çağrılan ana-init'te bir initializer başarısız
+  → CRT hata yolu → mesajı göstermek için SANALLAŞTIRILMIŞ import (çözülmemiş VM slotu)
+  çağrısı → çöp adres → yürüyüş.
+- Eksik durum = verdict-sonrası init dizisinin TAMAMI (import çözümü + global bayraklar);
+  tek bir loader global'i değil.
+- Ders: çökme teşhisinde SON OKUMALARA bak — string kalıntıları katman teşhisini
+  tek hamlede verir (CRT katmanı vs VM katmanı vs uygulama katmanı).
+
+## YÖNTEM Y81 — CFG-GÖZETİMLİ ÇAĞRILARIN GERÇEK DOĞASI: vtable dispatch (V377)
+- 282 `call [0x1010b334]` sitesinin deseni: `mov edi,[ecx+4]; mov eax,[edi];
+  mov esi,[eax+N]; mov ecx,esi; call [CFG]; mov ecx,edi; call esi` = C++ SANAL
+  METOD çağrısı (CFG-guuard = __guard_check_icall_fptr, Y61 düzeltmesinin pekiştirilmesi).
+- Hedefler statik kod değil VTABLE slotları → imza eşlemesi vtable+slot bazında yapılmalı.
+- Ders: "import thunk" varsayımı ikinci kez çürütüldü; çağrı hedefinin KAYNAĞINI
+  (imm32 mi bellek mi) her zaman ayrıştır.
+
+## YÖNTEM Y82 — API BAĞLAM İMZALARI (çalışma-anı gözlem + ring korelasyonu) (V377)
+- GetProcessWindowStation (#128,029,202) + GetUserObjectInformationW (#128,042,713)
+  ardışıklığı = klâsik anti-sandbox MASAÜSTÜ-KONTROL imzası (WinSta0/default-desktop).
+- LoadLibraryA (#128,097,875, verdict-SONRASI) → MessageBoxW (#128,141,565) →
+  FreeLibrary (#128,145,477) = FAIL-yolu üçlüsü (mesaj gösterimi + temizlik).
+- Ders: izole API çağrıları değil ÇAĞRI KOMBO'LARI imzala; kombo = davranışsal parmak izi
+  (anti-sandbox / fail-path / init dizisi ayrımı).
+
+## YÖNTEM Y83 — FOREGROUND KOŞU DİSİPLİNİ (sandbox süreç-öldürme karşı) (V377)
+- Bu sandbox araç-çağrıları arası arka plan süreçlerini öldürüyor (2 koşu kaybı:
+  setsid+nohup bile yaşamadı) → koşular FOREGROUND + `timeout 590` + Bash 600s
+  penceresiyle (önceki turların örtük disiplini — açık yazıldı).
+- Ek: koşu süresi ~470-530s (128-132M talimat); bütçe env'i talimat değil BLOK
+  sınırlarında denetleniyor (v377a 123.4M bütçeyle #125.5M'e kadar koştu).
+- Ders: ortam kısıtını erken keşfet; her koşu değerli (~8dk) — pencere konumunu
+  önce offline veriyle hesapla, sonra TEK hedefli koş.
+
+## YÖNTEM Y84 — w/k AYRIMI HİPOTEZ-TEST DÜZENİ (V377)
+- Verdict başarısızlığında üç olası suçlu: (a) w zehirlenmiş, (b) k zehirlenmiş,
+  (c) ikisi de. Kanıt zinciri: w-statik-kanıtı (Y74) → k tek suçlu; hash2-bölge-
+  intakt-kanıtı (Y75) → çatlak hash2'de değil; Δk çapraz-doğrulaması (Y76) → k_d kesin.
+- Ders: çok-hipotezli hata-analizini SIRALI kanıt zincirine bağla; her adım bir
+  hipotezi ELE (eliminasyon = ilerleme).
+
+## YÖNTEM Y85 — İSİM-ÇÖZÜMLEMENİN OK-YOLU KANITI (import mekânizması) (V377)
+- Çalışma-anı API çağrıları (11 adet, mpiv2/v377b) sadece LocalAlloc + 2×GetModuleHandleA
+  + IsWow64Process + GetModuleFileNameW×2 + anti-sandbox + LoadLibraryA — 521 isimlik
+  tablonun KALANI doğal akışta HİÇ çağrılmadı → fonksiyon-adı çözümlemesi OK-yolunda
+  (verdict-sonrası) çalışıyor; soğuk pivot'ta görülemez.
+- Sonuç: isim→slot sıralaması RUNTIME izinden ÇIKMAZ; tek yol statik VIP devirt
+  (Y73 decoder modeli) veya OK-yolunun cerrahi açılması (Y76 k-yaması + akümülatör-
+  yaması birlikte).
+- Ders: "veri yok" kanıtı da bulgudur — hangi yolun kapalı olduğunu kanıtlamak,
+  kalan tek yolu netleştirir.
