@@ -714,3 +714,131 @@ Kullanıcının şikâyet ettiği 20dk/39MB üretim (test641.vmp.exe): 4 sanal b
 3. VM lift (769+515 fonksiyon): kuyruk tablosu init'ine kilitli (Y35/Y40)
 4. 657KB payload şifresi: anahtar VM'li fonksiyonda — VM lift'e kilitli
 5. Disk-snapshot restore: FPU/SSE durumu eklenebilir (Y38 tuzak notu); şimdilik kesintisiz koşu tercih edilir
+
+## YÖNTEM Y41 — GERÇEK-DÜNYA API SEMANTİĞİ: KÜÇÜK YANLIŞLAR BÜYÜK KAPILAR KAPATIR [V370]
+Emülatör shim'lerinde "yaklaşık doğru" yetmez — loader'lar API'lerin TAM sözleşmesini doğrular:
+1. **GetUserObjectInformationW/UOI_FLAGS → USEROBJECTFLAGS 12 bayttır** (fInherit, fReserved, dwFlags). 8 bayt yazmak dwFlags'ı yığın çöpü bırakır → "interaktif oturum" tespiti yanlış negatif → hata görüntüleme yöntemi değişir (MessageBoxW ↔ WTSSendMessageW seçimi!).
+2. **Export tabloları ALFABETİK SIRALI olmalı** — loader İKİLİ ARAMA yapar (probe deseni: HideCaret→SendMessageA→PeekMessageW→LoadImageW→MapVirtualKeyW→MsgWait→MessageBeep = MessageBoxA arıyor!). Sırasız tablo + eksik isim = "API yok" sanılır.
+3. **IAT her slotu kendi modülünün stub'ına işaret etmeli** (genel-shim sayfasına değil) — self-consistency.
+4. **argc tablosu kritik:** NtOpenFile=6, NtCreateFile=11, NtReadFile=9 — yanlış argc = yanlış yığın temizleme = çöp dönüş.
+DERS: "loader X API'sini çağırdı ama beklediği gibi davranmadı" → önce SHIM SÖZLEŞMESİNİ doğrula, sonra loader'ı suçla.
+
+## YÖNTEM Y42 — STRING-KDF ÖĞÜTMESİ ve HATA MERDİVENİ [V370]
+- Hata mesajları numaralıdır ("Initialization error 3") — her numara bir init adımıdır; adım adım tırmanılır.
+- VM string çözümü KASITLI yavaştır: mobware'de her karakter TAM 41.471 talimat (23 karakter ≈ 954k talimat). Bu bir anti-analiz KDF öğütmesidir — "uzun düz hesap" görünce şifre çözme sanma, zaman-ölçütü doğrula.
+- Karar dallsız olabilir: hata kodu aritmetik seçilir (çizgisel 37k talimat bloğu, sıfır jcc) → bayrak-flip imkânsız. Bu, kararı VERİ-DÜZEYİNDE aramak gerektiğinin işaretidir.
+
+## YÖNTEM Y43 — ORTAM-PERTURBASYON MATRİSİ (emülatör sadakat testi) [V370b]
+Bir kontrol emülatörde başarısızsa, girdilerini TEK TEK perturbe et ve sonuca bak:
+| Perturbasyon | Sonuç (mobware error-3) |
+|---|---|
+| modül taban sırası / IsWow64 / OSBuild(Win10 ailesi) / ntdll+kernel32 ordinalleri / yol / TSC modeli | değişmedi (yalnız yol uzunluğu/tur sayısı oynadı) |
+| OSBuild→7601 (Win7) | FARKLI KOD YOLU + Heaven's Gate! |
+SONUÇ: sonuç perturbasyona DUYARSIZSA kontrol ya (a) deterministiktir (imaj+bağımsız), ya (b) test edilmemiş bir girdisi vardır (CPUID, gerçek DLL'ler). Duyarlıysa girdi bulunmuştur.
+
+## YÖNTEM Y44 — HEAVEN'S GATE KÖPRÜSÜ (WoW64 çift-mod emülasyonu) [V371]
+32-bit Unicorn mod değiştiremez → `ljmp 0x33:` köprülenir:
+1. Kod kancasında ljmp yakala (EA + off32 + sel16; hedef `unpack('<IH', b[1:7])[0]`)
+2. TÜM belleği 64-bit Uc'ye kopyala (imaj GERÇEK boyutunda — size_image! — sabit 0xC01000 değil)
+3. RAX..RDI=EAX..EDI (sıfır-uzatmalı — 32-bit yazmaclar üst bitleri gerçek HW'de de sıfırlar), RSP=ESP, EFLAGS aynen; r8-r15=0 (gerçekte çöp — VMP bunlara dayanamaz, güvenli)
+4. 64-bit tarafta da sentetik TSC (32-bit formülle TUTARLI!) + retf yakalayıcısı (0xCB/0xCA)
+5. Geri: bellek+yazmaç kopyala, **ESP=retf_rsp−8** (32-bit kare 8 bayttı, 64-bit retf 16 söker — gerçek koddaki kare dönüştürmesinden kaynaklanan düzeltme), EIP=retf rip
+6. `66 8E /r` (mov sreg) talimatlarını ATLA — Heaven's Gate dönüş protokolü, flat modelde no-op; 0x66 önekini kontrol etmeyi unutma!
+7. Çoklu geçiş destekli (6 geçiş üst üste çalıştı).
+
+## YÖNTEM Y45 — "FILE CORRUPTED" HÜKMÜNÜ KANITLAMA ZİNCİRİ [V371]
+VMP'in dosya-bütünlük mesajı geldiğinde emülatörü suçlamadan ÖNCE:
+1. Kapıların okuduğu bağlamı değer-düzeyinde yakala → ortam verisi var mı? (bizde: YOK → deterministik)
+2. IAT sayfası okuma sayacını koy (bizde: 1 okuma — checksum IAT'yi okumuyor)
+3. İmaj difftesti: bellek vs dosya, bölüm-bazlı + boşluklar + başlık (bizde: birebir)
+4. RSZ=0 bölümlerinin sıfır-map edildiğini doğrula (gerçek loader gibi)
+5. Aynı emülasyonda İKİNCİ bir DLL koş (bizde: Singularity GEÇTİ) → fark emülatörde değil DOSYADA
+SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack). Gerçek Win7'de de aynı hatayı verir. Temiz kopya gerekir.
+
+
+## Y46 — İstisna sevkiyatı mühendisliği dersleri (V372)
+- SEH handler çağrı çerçevesi: [ESP]=dönüş, [ESP+4..]=ER, frame, CTX, DC — PUSH SIRASI
+  azalan adrese yazım döngüsünde TERS çevrilmeli: (DC, CTX, frame, ER, magic) sırasıyla yaz.
+- Handler dönüşleri MAGIC adreslere; disposition: SEH 0=devam(dalda kalsın), 1=sonraki.
+- İşlenmemiş INT: talimatı atla (koşu yaşasın); gerçek Windows'ta ölüm ama analiz için devam.
+- Unicorn INTR kancası hem INT talimatlarını hem #GP/#UD CPU hatalarını yakalar (intno=13/6).
+
+## Y47 — .UzA0 enjeksiyonu tekniği (V372h)
+- Akış bir bölümü OKUMUYORSA, o bölümü statik-unpack içerikyle doldurmak GÖRÜNMEZDIR
+  (okuma haritasıyla kanıtla!) — ölü SEH handler'ı canlandırır. Karar penceresi imaj
+  okuma haritası: Singularity'de SADECE .UzA2 (518 sayfa) — .UzA0 sıfır okuma.
+
+## Y48 — VMP istisna-tabanlı VM mimarisi (V372 keşfi)
+- Loader erken SEH çerçevesi kurar (insn ~17k): [frame+8]=VM tablosu (.UzA2'de, şifresiz
+  dosya verisi!), [frame+0xC]=VM indeksi (-1=beklemede), frame+0x10=VM bağlamı.
+- #GP tetikleyici: push -1; pop ds (DOS stub @0x10000041) — deterministik istisna adresi.
+- SEH handler (.UzA0'da) = VM dispatch: tablo girdisi {next, func1, func2} 12 bayt;
+  doğrulama zinciri (indeks → frame-8 → sayfa kaydı); yazmaçlar sıfırlanıp func1 çağrılır.
+- Hata yolu VM durumunu KASITLI yarım bırakır (index=-1) → handler reddeder → ölüm.
+  Temiz akış (checksum OK) durumu başlatır → istisna-başına-bir-VM-adımı motoru döner.
+- Checksum karşılaştırması dallsız (VM aritmetiği); avcılık: dosya-diferansiyelli değer
+  filtreleme + post-gate6 anına daraltılmış pencere.
+
+## Y49 — Bütünlük mimarisi tam çözümü: CRC-32 + segment sistemi (V374)
+- VMProtect 3.9.4 bütünlük hash'i GİZLİ STANDART CRC-32! SBOX[i] = crc32_tablosu[i] ^ K
+  (döngü başına sabit K, döngüde ^K tekrar iptal olur → net etkisiz). Kanıt: 256/256 giriş
+  doğrulandı (K=0x23824EDA @ RVA 0x75d7e0). Tarama yöntemi: d[i]^d[i+1]==0x77073096 testi.
+- Hash döngüsü (16 talimat): movzx esi,[eax] → xor esi,ecx → and 0xff → SBOX[esi*4+tablo]
+  → shr ecx,8 → xor ecx,esi → xor ecx,K → inc eax → dec edx → jne. Segment başı: sub ecx,ecx
+  (CRC=0); segment sonu: not ecx (final tümleyen) → mov [ebp],ecx (VM yuvasına yaz).
+- Segment sistemi: (başlangıç,uzunluk) çiftleri VM akışından; 197 segment, toplam 7,011,329
+  bayt ≈ tüm .retard1 + PE başlığından 5 parça + .reloc kuyruğu. IAT yuvaları hash DIŞI
+  (kapsayan segment 0x105cd0a8'den başlıyor — yuvalar 0x...a0'ta bitiyor!).
+- BULANIK-NOT: dosyada 100 adet farklı-K CRC tablosu var = 100 mutasyon-kopyası hash
+  döngüsü ailesi. Tek ailenin 197 segmenti tüm kapsamı veriyor (toplam bayt eşleşiyor).
+- Offline doğrulama yöntemi: EIPLOG'u döngü-epiloguna (not ecx @0x106141e0) tak → emülatör
+  rawCRC'lerini yakala → Python crc32(init=0) ile BİREBİR eşleşti (model %100 doğru).
+
+## Y50 — E-dizisi + X-decode kontrol zinciri (V374)
+- Beklenen-değer dizisi blob içinde UZUN dizi: RVA 0x6cf710'dan itibaren (mob) — her
+  kontrol bir dword; dizi 12 bayt DEĞİL, 197+ giriş.
+- X (hesaplanan taraf) VM akış sabitinden decode ediliyor: mov eax,[ebp] (akış) → xor eax,ebx
+  (rolling key) → rol/bswap/ror zinciri → lea eax,[eax+0x18ac6eeb] → mov [esi],eax.
+- Toplamlar E_i + X_i = (0xA2C, 4, 8, 0x816...) — KÜÇÜK ama TASARIM DEĞERLERİ (ikisi de
+  dosya sabiti → toplam sabit). Crack olsaydı rolling-key çığ etkisiyle RASTGELE büyük
+  olurdu → DOSYA İÇ-TUTARLI, crack teorisi ZAYIFLADI.
+- ZF-kuvvetleme bypass'ı neden çöktü: OK yolu toplamları VERİ olarak kullanıyor (rolling
+  key'e giriyor) — flag'leri zorla geçirmek veriyi bozmuyor ama veri zaten yanlış ortamda
+  decode edilmiş → dispatch (add edi,eax; jmp edi) çöpe gidiyor.
+
+## Y51 — TSC = gerçek ortam-bağımlılığı KANITLANDI (V374)
+- Emülatör TSC modeli (insn×4 vs insn×0.75) TÜM AKIŞI değiştiriyor: hızlı modelde kontrol
+  fazına hiç ulaşılmıyor (vAdd sayısı 16→1, ESI blob'a kayıyor). → rdtsc değerleri VM
+  kontrol akışına CANLI giriyor (97 okuma, 5 site; sıcak site 0x10706700).
+- Sıcak rdtsc zinciri: TSC-EAX akış-baytıyla eziliyor, TSC-EDX mangle ediliyor ama
+  `mov edx,[esp+eax]` (YIĞIN TABLOSU okuma — EAX=decode edilmiş bayt) ile EDX yenileniyor.
+- Yöntem: V370_TSC=fast ile tek değişkenli diferansiyel koşu → akış duyarlılığını kanıtla.
+- Kalan küçük deltaların (0xA2C/4/8) birincil şüphelisi: TSC ince-yapısı (talimat-tipi
+  başına gerçek cycle maliyeti) ve/veya KUSER_SHARED_DATA zaman alanları.
+
+## Y52 — Komutlu-difflü bypass geliştirme döngüsü (V374 süreç dersi)
+- Zorlama stratejileri merdiveni (her biri tek koşuyla test edildi):
+  a) Tam-pencere cmp/test ZF=1 (V373): verdict geçer, OK yolu 4.6k sonra jmp edi'de ölür.
+  b) pushfd bayrak-zorlaması (ZFPF): verdict geçer, aynı çöküş (deterministik!).
+  c) vAdd sonuç-0 zorlaması (ZFACC): çöküş ADRESİ değişir (0x8244dd51→0xe244e341) =
+     müdahale akışa giriyor ama durum yine tutarsız.
+- Ders: flag-zorlaması asla yeterli değil — OK yolu hash-türetilmiş VERİYLE çalışıyor;
+  doğru bypass = doğru ORTAM (TSC modeli) veya tam VM decode-zinciri devirt'u.
+
+## Y53 — Emülatör-dışı araç entegrasyon notları (V374)
+- bold97/vmp_devirt (Rust, cargo build 40sn): VMP≤3.6 statik dispatch tablosu arar;
+  3.9.4'te HESAPLI dispatch var (add edi,reg; jmp edi — 385+113 site) → temel uyumsuzluk.
+  Yine de: PE yükleme + tablo-tarama kodu yeniden kullanılabilir; unicorn_extractor.py
+  köprüsünün arabirimi çözüldü (python3 script <binary> <table_va> <ep> <base> <json>).
+- vid: canlı süreç ister (--pid) — algoritma (import rekonstrüksiyonu) emülatör
+  api_log/IAT verisine uygulanabilir; IAT tam haritası deşifre fazına kadar kapalı.
+- whowould_VMPU: MSVC/Windows hedefli (derlenmedi); --lift --vmenter VA arabirim notu alındı.
+- KozDbg: 3.3.1-3.10.1 anti-debug profilleri — okundu, rdtsc/istisna bilgimizle uyumlu.
+
+## Y54 — İz-tabanlı handler kataloğu yöntemi (V374)
+- VMP 3.9.4'te statik dispatch tablosu YOK → handler haritası = İZDEN EİP KATALOĞU.
+- Yöntem: tam izden benzersiz EIP'ler + capstone ile desen sınıflandırma:
+  DISPATCH-add(385 site)/DISPATCH-jmp(113)/VMREG-load(780)/VMREG-store(419)/
+  STREAM-fetch-d(612)/STREAM-fetch-b(148+96)/FLAG-depo(396)/vADD(84)/rdtsc(5).
+- 48,374 benzersiz EIP, 9.49M talimatlık VM fazından (mob, #116-125M).
+- Bu katalog = forum "Aşama 3: handler taksonomisi"nin 3.9.4'e uyarlanmış hali.
