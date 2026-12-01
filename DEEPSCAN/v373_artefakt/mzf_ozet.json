@@ -1,0 +1,12 @@
+{
+ "tag": "mzf",
+ "dll": "metin2-mobware-v3.dll",
+ "olay": "KO\u015eU-SONU (mesaj olay\u0131 YOK \u2014 ya ge\u00e7ti ya ba\u015fka yoldan bitti)",
+ "olay_insn": 123222051,
+ "olay_metin": "",
+ "insn": 123222051,
+ "crash": "FETCH-UNMAPPED 0x8244dd51 (EIP 0x8244dd51) \u2014 kontrol kayb\u0131",
+ "oep_adaylari": [],
+ "sync": [],
+ "eax": "0x71875d92"
+}

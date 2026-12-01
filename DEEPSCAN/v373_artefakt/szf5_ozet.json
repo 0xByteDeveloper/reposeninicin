@@ -1,0 +1,12 @@
+{
+ "tag": "szf5",
+ "dll": "Singularity_final.dll",
+ "olay": "KO\u015eU-SONU (mesaj olay\u0131 YOK \u2014 ya ge\u00e7ti ya ba\u015fka yoldan bitti)",
+ "olay_insn": 135468335,
+ "olay_metin": "",
+ "insn": 135468335,
+ "crash": "FETCH-UNMAPPED 0x7c10bb0d (EIP 0x7c10bb0d) \u2014 kontrol kayb\u0131",
+ "oep_adaylari": [],
+ "sync": [],
+ "eax": "0x12478d"
+}

@@ -1,0 +1,129 @@
+[V372] DLL=metin2-mobware-v3.dll BUILD=7601 yeni-ntdll=True istisna=True bütçe=300,000,000
+[K] IAT dolduruldu: 27 slot
+    0x105cd000 d3d11.dll                      D3D11CreateDeviceAndSwapChain
+    0x105cd008 SHLWAPI.dll                    PathStripPathA
+    0x105cd010 KERNEL32.dll                   GlobalFree
+    0x105cd018 USER32.dll                     GetWindowLongA
+    0x105cd020 GDI32.dll                      GetDeviceCaps
+    0x105cd028 SHELL32.dll                    Shell_NotifyIconA
+    0x105cd030 d3dx11_43.dll                  D3DX11CreateShaderResourceViewFromFileA
+    0x105cd038 IMM32.dll                      ImmAssociateContextEx
+    0x105cd040 D3DCOMPILER_43.dll             D3DCompile
+    0x105cd048 dwmapi.dll                     DwmExtendFrameIntoClientArea
+    0x105cd050 WTSAPI32.dll                   WTSSendMessageW
+    0x105cd058 KERNEL32.dll                   VirtualQuery
+    0x105cd060 USER32.dll                     GetProcessWindowStation
+    0x105cd068 KERNEL32.dll                   LocalAlloc
+    0x105cd06c KERNEL32.dll                   LocalFree
+    0x105cd070 KERNEL32.dll                   GetModuleFileNameW
+    0x105cd074 KERNEL32.dll                   GetProcessAffinityMask
+    0x105cd078 KERNEL32.dll                   SetProcessAffinityMask
+    0x105cd07c KERNEL32.dll                   SetThreadAffinityMask
+    0x105cd080 KERNEL32.dll                   Sleep
+    0x105cd084 KERNEL32.dll                   ExitProcess
+    0x105cd088 KERNEL32.dll                   FreeLibrary
+    0x105cd08c KERNEL32.dll                   LoadLibraryA
+    0x105cd090 KERNEL32.dll                   GetModuleHandleA
+    0x105cd094 KERNEL32.dll                   GetProcAddress
+    0x105cd09c USER32.dll                     GetProcessWindowStation
+    0x105cd0a0 USER32.dll                     GetUserObjectInformationW
+[V372] LDR girdileri taşındı: 22 modül → 0x7ffe2000+
+[V372] ntdll değişti: 1149 isim / 1729 fonksiyon, KiFastSystemCall=0x77c166b0, syscall stub=644
+[V372h] .UzA0 ENJEKSİYONU: 0x154000 RVA'ya 4,177,421 bayt (ilk 64KB'de 61,814 sıfır-olmayan) — SEH handler artık CANLI
+[V373] motor=V373Motor TAG=mkarar SNAP=115000000+250000
+[V372] syscall tablosu: 322 SSN, 28 impl
+[V373] HardError olay kancası kuruldu (SSN=0xd8)
+[K] EP: 0x1078777d, talimat bütçesi: 300,000,000
+[SEH] fs:[0] → 0x002f7fb4 @insn#17,284 (Next=0xffffffff, Handler=0x10172580)
+[V372g] BAĞLAM DÖKÜMÜ 'önce-kapı1' @insn#120,400,001: EAX=0x1060519e EBX=0xef340745 ECX=0x7c779fbc EDX=0x00000c1b ESI=0x00000083 EDI=0x106f10dc EBP=0x002f7b58 ESP=0x002f7a60 EIP=0x10721d70
+[HG1] geçiş: ESP=0x002f7a5c EAX=0x06008030 → 0x105617b0
+[HG1] RETF → 0x1074e9be (490,443 64-bit talimat)
+[HG1] geri: EIP=0x1074e9be ESP=0x002f7a64 EAX=0x00000030 (1.3s)
+[HG2] geçiş: ESP=0x002f7a5c EAX=0x00000007 → 0x10570956
+[HG2] RETF → 0x1057fa50 (541,052 64-bit talimat)
+[HG2] geri: EIP=0x1057fa50 ESP=0x002f7a64 EAX=0x00000047 (1.4s)
+[HG3] geçiş: ESP=0x002f7a5c EAX=0x002f7ac4 → 0x105eef62
+[HG3] RETF → 0x106b3586 (666,553 64-bit talimat)
+[HG3] geri: EIP=0x106b3586 ESP=0x002f7a64 EAX=0x00000025 (1.7s)
+[HG4] geçiş: ESP=0x002f7a5c EAX=0x00000028 → 0x10b746c1
+[HG4] RETF → 0x10bc6d50 (237,397 64-bit talimat)
+[HG4] geri: EIP=0x10bc6d50 ESP=0x002f7a64 EAX=0x00000027 (0.7s)
+[HG5] geçiş: ESP=0x002f7a5c EAX=0x0000000c → 0x10b746c1
+[HG5] RETF → 0x10bc6d50 (89,731 64-bit talimat)
+[HG5] geri: EIP=0x10bc6d50 ESP=0x002f7a64 EAX=0x0000000c (0.3s)
+[HG6] geçiş: ESP=0x002f7a5c EAX=0x00000001 → 0x10be5b50
+[HG6] RETF → 0x106fa116 (90,351 64-bit talimat)
+[HG6] geri: EIP=0x106fa116 ESP=0x002f7a64 EAX=0x0000000c (0.3s)
+[V372g] BAĞLAM DÖKÜMÜ 'sonra-kapı6' @insn#123,176,074: EAX=0x0000000c EBX=0x89bfb144 ECX=0x00000002 EDX=0x00000004 ESI=0x002f7b58 EDI=0x1056ed29 EBP=0x10b821da ESP=0x002f7a64 EIP=0x106fa116
+[V373] *** KARAR ANI: string ilk yazma [0x002f7118] @insn#123,217,873 — son 400 talimat + yığın + okumalar döküldü (EIP=0x106a7693) ***
+[V373] *** OLAY: MessageBoxW @insn#128,141,565 metin="File corrupted! This program has been manipulated and maybe\nit's infected by a V" — yığın+ring+yazma döküldü (EIP=0x77a02bc0 ESP=0x002f6ff8) ***
+[SEH] fs:[0] → 0xffffffff @insn#128,152,997
+[K] Bitti: 128,178,817 talimat, 436.2s, crash=None
+[K] Son EIP: 0x0f000010
+[K] Son 25 talimat:
+    0x10618c72 [.UzA2] mov esp, esi
+    0x10618c74 [.UzA2] cdq 
+    0x10618c75 [.UzA2] shld si, sp, 0xad
+    0x10618c7a [.UzA2] pop ecx
+    0x10618c7b [.UzA2] test edi, ebp
+    0x10618c7d [.UzA2] cdq 
+    0x10618c7e [.UzA2] pop ebp
+    0x10618c7f [.UzA2] pop ebx
+    0x10618c80 [.UzA2] shl esi, 0xdb
+    0x10618c83 [.UzA2] and si, 0x19de
+    0x10618c88 [.UzA2] bt esi, 0x96
+    0x10618c8c [.UzA2] pop esi
+    0x10618c8d [.UzA2] and dx, 0xf00
+    0x10618c92 [.UzA2] bswap eax
+    0x10618c94 [.UzA2] rcl al, 0x21
+    0x10618c97 [.UzA2] pop edi
+    0x10618c98 [.UzA2] sar dh, 0xd3
+    0x10618c9b [.UzA2] pop edx
+    0x10618c9c [.UzA2] shr eax, 0x94
+    0x10618c9f [.UzA2] pop eax
+    0x10618ca0 [.UzA2] test ebx, edi
+    0x10618ca2 [.UzA2] clc 
+    0x10618ca3 [.UzA2] popfd 
+    0x10618ca4 [.UzA2] jmp 0x10b52517
+    0x10b52517 [.UzA2] ret 
+[K] Geçmiş bölüm dağılımı: {'.UzA2': 25}
+
+[V372] bitti: insn=128,178,817 (436s) crash=None geçiş=6 atlanan-seg=6
+[V373] snapshot: 53 adet → mkarar_snap.bin (434,176 bayt)
+[V373] sayfa sayaçları: 1717 okunan / 0 yazılan sayfa → mkarar_sayfa_okuma.json
+[V373] OLAY ÖZETİ: tipi='MessageBoxW' insn=128141565 metin="File corrupted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. Thi"
+[V373] OEP AVI: olay sonrası .text'e giriş YOK (deşifre tetiklenmedi)
+[V372] EAX (DllMain dönüş) = 0x00000000
+[V372] İSTİSNA: dispatch=0 VEH=0 syscall=0
+[V372] BÖLÜM YAZMALARI (DEŞİFRE TESPİTİ): {}
+[V372] son API'ler: ['kernel32.dll!LocalAlloc', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!IsWow64Process', 'kernel32.dll!GetModuleFileNameW', 'kernel32.dll!GetModuleFileNameW', 'user32.dll!GetProcessWindowStation', 'user32.dll!GetUserObjectInformationW', 'kernel32.dll!LoadLibraryA', 'user32.dll!MessageBoxW', 'kernel32.dll!FreeLibrary']
+[V372g] KARAR PENCERESİ (100M-141.5M) imaj okumaları: {'.retard1': ('2,477,492 okuma', '367 sayfa')}
+[V372g] en çok okunan 15 sayfa: [('0x1075d000', '1,083,123'), ('0x10b86000', '41,076'), ('0x106f0000', '39,616'), ('0x10703000', '36,388'), ('0x106f1000', '33,018'), ('0x10bcb000', '28,477'), ('0x1057d000', '28,350'), ('0x10607000', '15,688'), ('0x10702000', '13,594'), ('0x105d1000', '12,496'), ('0x1057c000', '11,844'), ('0x10741000', '10,800'), ('0x10bca000', '9,280'), ('0x10782000', '8,834'), ('0x10704000', '5,970')]
+[V372f] IAT okuma/hijack olayları (33): [('#58,888', '0x105cd068'), ('#87,850', '0x105cd090'), ('#106,236', '0x105cd090'), ('#110,163,172', '0x105cd0a8'), ('#110,163,188', '0x105cd0a9'), ('#110,163,204', '0x105cd0aa'), ('#110,163,220', '0x105cd0ab'), ('#110,163,236', '0x105cd0ac'), ('#110,163,252', '0x105cd0ad'), ('#110,163,268', '0x105cd0ae'), ('#110,163,284', '0x105cd0af'), ('#110,163,300', '0x105cd0b0'), ('#110,163,316', '0x105cd0b1'), ('#110,163,332', '0x105cd0b2'), ('#110,163,348', '0x105cd0b3'), ('#110,163,364', '0x105cd0b4'), ('#110,163,380', '0x105cd0b5'), ('#110,163,396', '0x105cd0b6'), ('#110,163,412', '0x105cd0b7'), ('#110,163,428', '0x105cd0b8'), ('#110,163,444', '0x105cd0b9'), ('#110,163,460', '0x105cd0ba'), ('#110,163,476', '0x105cd0bb'), ('#110,163,492', '0x105cd0bc'), ('#110,163,508', '0x105cd0bd'), ('#110,163,524', '0x105cd0be'), ('#110,163,540', '0x105cd0bf'), ('#120,550,757', '0x105cd070'), ('#127,477,172', '0x105cd070'), ('#128,029,024', '0x105cd09c')]
+[V372] otomatik-MAP olayları (139M+): 0 — []
+[V372] KSD okumaları: 0
+[V372] SEH/null-TEB yazmaları: 2 — ilk 15: [('#17,284', '0x0', '0x2f7fb4'), ('#128,152,997', '0x0', '0xffffffff')]
+[V372] SON 20 talimat:
+    #128,178,797 10618c7d: cdq 
+    #128,178,798 10618c7e: pop ebp
+    #128,178,799 10618c7f: pop ebx
+    #128,178,800 10618c80: shl esi, 0xdb
+    #128,178,801 10618c83: and si, 0x19de
+    #128,178,802 10618c88: bt esi, 0x96
+    #128,178,803 10618c8c: pop esi
+    #128,178,804 10618c8d: and dx, 0xf00
+    #128,178,805 10618c92: bswap eax
+    #128,178,806 10618c94: rcl al, 0x21
+    #128,178,807 10618c97: pop edi
+    #128,178,808 10618c98: sar dh, 0xd3
+    #128,178,809 10618c9b: pop edx
+    #128,178,810 10618c9c: shr eax, 0x94
+    #128,178,811 10618c9f: pop eax
+    #128,178,812 10618ca0: test ebx, edi
+    #128,178,813 10618ca2: clc 
+    #128,178,814 10618ca3: popfd 
+    #128,178,815 10618ca4: jmp 0x10b52517
+    #128,178,816 10b52517: ret 
+[V372] DllMain dönüşü (MAGIC_RET): HAYIR
+[V372] imaj durumu (RSZ=0 bölümleri için sıfırdan-farklı bayt): {'.text': 0, '.rdata': 0, '.data': 0, '.retard0': 4074806, '.retard1': 107, '.reloc': 0, '.rsrc': 0}
+[V372] sonuç: /home/z/my-project/work/v373/v372a_sonuc.json

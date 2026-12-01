@@ -1,0 +1,192 @@
+[V372] DLL=sing_flip_bf0800.dll BUILD=7601 yeni-ntdll=True istisna=True bütçe=300,000,000
+[K] IAT dolduruldu: 30 slot
+    0x10505000 d3dx9_43.dll                   D3DXVec4Transform
+    0x10505008 KERNEL32.dll                   MultiByteToWideChar
+    0x10505010 USER32.dll                     GetClientRect
+    0x10505018 SHELL32.dll                    ShellExecuteA
+    0x10505020 ole32.dll                      CoCreateGuid
+    0x10505028 IMM32.dll                      ImmReleaseContext
+    0x10505030 MSVCP140.dll                   ?_Gettrue@_Locinfo@std@@QBEPBDXZ
+    0x10505038 VCRUNTIME140.dll               memmove
+    0x10505040 api-ms-win-crt-stdio-l1-1-0.dll fseek
+    0x10505048 api-ms-win-crt-utility-l1-1-0.dll qsort
+    0x10505050 api-ms-win-crt-string-l1-1-0.dll tolower
+    0x10505058 api-ms-win-crt-heap-l1-1-0.dll free
+    0x10505060 api-ms-win-crt-convert-l1-1-0.dll strtod
+    0x10505068 api-ms-win-crt-runtime-l1-1-0.dll _errno
+    0x10505070 api-ms-win-crt-math-l1-1-0.dll _dsign
+    0x10505078 api-ms-win-crt-filesystem-l1-1-0.dll _unlock_file
+    0x10505080 api-ms-win-crt-locale-l1-1-0.dll localeconv
+    0x10505088 KERNEL32.dll                   GetSystemTimeAsFileTime
+    0x10505090 USER32.dll                     CharUpperBuffW
+    0x10505098 KERNEL32.dll                   LocalAlloc
+    0x1050509c KERNEL32.dll                   LocalFree
+    0x105050a0 KERNEL32.dll                   GetModuleFileNameW
+    0x105050a4 KERNEL32.dll                   GetProcessAffinityMask
+    0x105050a8 KERNEL32.dll                   SetProcessAffinityMask
+    0x105050ac KERNEL32.dll                   SetThreadAffinityMask
+    0x105050b0 KERNEL32.dll                   Sleep
+    0x105050b4 KERNEL32.dll                   ExitProcess
+    0x105050b8 KERNEL32.dll                   LoadLibraryA
+    0x105050bc KERNEL32.dll                   GetModuleHandleA
+    0x105050c0 KERNEL32.dll                   GetProcAddress
+[V372] LDR girdileri taşındı: 22 modül → 0x7ffe2000+
+[V372] ntdll değişti: 1149 isim / 1729 fonksiyon, KiFastSystemCall=0x77c166b0, syscall stub=644
+[V372h] .UzA0 ENJEKSİYONU: 0x1b6000 RVA'ya 3,467,395 bayt (ilk 64KB'de 61,609 sıfır-olmayan) — SEH handler artık CANLI
+[V373] motor=V373Motor TAG=sflipbf SNAP=118000000+250000
+[V372] syscall tablosu: 322 SSN, 28 impl
+[V373] HardError olay kancası kuruldu (SSN=0xd8)
+[K] EP: 0x105408d3, talimat bütçesi: 300,000,000
+[SEH] fs:[0] → 0x002f7fb4 @insn#16,710 (Next=0xffffffff, Handler=0x101d51a0)
+[V372g] BAĞLAM DÖKÜMÜ 'önce-kapı1' @insn#120,400,001: EAX=0x1e834041 EBX=0x2175a4ab ECX=0x1059a01f EDX=0x00006f1c ESI=0x4eb1be34 EDI=0x002f78f0 EBP=0x1076483b ESP=0x002f77f8 EIP=0x10b7401f
+[V373] TAM İZ AÇIK @#128,000,000 → sflipbf_tamiz.txt
+[SYSCALL-CTX] SSN=0xd8 ZwRaiseHardError yol=stub ret0=0x77c0fbec args=['0x50000018', '0x4', '0x3', '0x2f78b8', '0x0', '0x2f78c8'] sonrası=['0x817f6555', '0x10a9ce68', '0x1070ec3e', '0x2f78e0', '0x2f76bc', '0x10bf2819'] params@0x002f78b8=['0x2f78d4', '0x2f78cc', '0x10', '0xffffffff', '0x6', '0x2a0028', '0x2f76bc', '0xfe00fc'] | US0="File corrupted! This program has been manipulated and maybe
+it's infected by a Virus or cracked. This file won't work anymore." | US1="sing_flip_bf0800.dll"
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: NtRaiseHardError(0x50000018) @insn#137,868,715 metin="File corrupted! This program has been manipulated and maybe\nit's infected by a V" — yığın+ring+yazma döküldü (EIP=0x77c166b2 ESP=0x002f6d7c) ***
+[HARDERR] ErrorStatus=0x50000018 nParams=4 mask=3 option=0 → SUCCESS, *Response=1
+[SEH] fs:[0] → 0x000000b4 @insn#137,868,716 (Next=0x00000000, Handler=0x00000000)
+[SYSCALL-CTX] SSN=0xd9 ZwReadFile yol=stub ret0=0x77c0fc0c args=['0x50000018', '0x4', '0x3', '0x2f78b8', '0x0', '0x2f78c8'] sonrası=['0x817f6555', '0x10a9ce68', '0x1070ec3e', '0x2f78e0', '0x2f76bc', '0x10bf2819'] params@0x002f78b8=['0x2f78d4', '0x2f78cc', '0x10', '0xffffffff', '0x1', '0x2a0028', '0x2f76bc', '0xfe00fc'] | US0="File corrupted! This program has been manipulated and maybe
+it's infected by a Virus or cracked. This file won't work anymore." | US1="sing_flip_bf0800.dll"
+[SYSCALL-CTX] SSN=0xda ZwReadFileScatter yol=stub ret0=0x77c0fc2c args=['0x50000018', '0x4', '0x3', '0x2f78b8', '0x0', '0x2f78c8'] sonrası=['0x817f6555', '0x10a9ce68', '0x1070ec3e', '0x2f78e0', '0x2f76bc', '0x10bf2819'] params@0x002f78b8=['0x2f78d4', '0x2f78cc', '0x10', '0xffffffff', '0x1', '0x2a0028', '0x2f76bc', '0xfe00fc'] | US0="File corrupted! This program has been manipulated and maybe
+it's infected by a Virus or cracked. This file won't work anymore." | US1="sing_flip_bf0800.dll"
+[SYSCALL-CTX] SSN=0xdb ZwReadRequestData yol=stub ret0=0x77c0fc4c args=['0x50000018', '0x4', '0x3', '0x2f78b8', '0x0', '0x2f78c8'] sonrası=['0x817f6555', '0x10a9ce68', '0x1070ec3e', '0x2f78e0', '0x2f76bc', '0x10bf2819'] params@0x002f78b8=['0x2f78d4', '0x2f78cc', '0x10', '0xffffffff', '0x1', '0x2a0028', '0x2f76bc', '0xfe00fc'] | US0="File corrupted! This program has been manipulated and maybe
+it's infected by a Virus or cracked. This file won't work anymore." | US1="sing_flip_bf0800.dll"
+[SYSCALL-CTX] SSN=0xdc ZwReadVirtualMemory yol=stub ret0=0x77c0fc6c args=['0x50000018', '0x4', '0x3', '0x2f78b8', '0x0', '0x2f78c8'] sonrası=['0x817f6555', '0x10a9ce68', '0x1070ec3e', '0x2f78e0', '0x2f76bc', '0x10bf2819'] params@0x002f78b8=['0x2f78d4', '0x2f78cc', '0x10', '0xffffffff', '0x1', '0x2a0028', '0x2f76bc', '0xfe00fc'] | US0="File corrupted! This program has been manipulated and maybe
+it's infected by a Virus or cracked. This file won't work anymore." | US1="sing_flip_bf0800.dll"
+[SYSCALL-CTX] SSN=0xdd ZwRegisterThreadTerminatePort yol=stub ret0=0x77c0fc8c args=['0x50000018', '0x4', '0x3', '0x2f78b8', '0x0', '0x2f78c8'] sonrası=['0x817f6555', '0x10a9ce68', '0x1070ec3e', '0x2f78e0', '0x2f76bc', '0x10bf2819'] params@0x002f78b8=['0x2f78d4', '0x2f78cc', '0x10', '0xffffffff', '0x1', '0x2a0028', '0x2f76bc', '0xfe00fc'] | US0="File corrupted! This program has been manipulated and maybe
+it's infected by a Virus or cracked. This file won't work anymore." | US1="sing_flip_bf0800.dll"
+[V373] INTR intno=0xd EIP=0x10000041 kod=0xc0000096 atla=1
+[EXC#1] int0xd: kod=0xc0000096 addr=0x10000041 nparams=0 VEH=0 SEH_head=0x002f7fb4
+[EXC] → SEH handler 0x101d51a0 (frame=0x002f7fb4, ER=0x0f101000, CTX=0x0f101050)
+[V372i] TAM İZ AÇIK @insn#137,870,224 (dispatch sonrası)
+[SEH] fs:[0] → 0x002f6d2c @insn#137,870,263 (Next=0x002f7fb4, Handler=0x101cd1b0)
+[SEH] fs:[0] → 0x002f7fb4 @insn#137,870,283 (Next=0xffffffff, Handler=0x101d51a0)
+[EXC] SEH handler döndü: EAX=1 (CTX.EIP=0x10000041 orijinal=0x10000041)
+[EXC] işleyici kalmadı
+[EXC] İŞLENMEMİŞ (int0xd) — ESP=0x002f6d68
+[EXC] INT kökenli devam: EIP=0x10000042 ESP=0x002f6d78
+[V373] INTR intno=0x21 EIP=0x10000049 kod=0xc0000096 atla=1
+[EXC#2] int0x21: kod=0xc0000096 addr=0x10000049 nparams=0 VEH=0 SEH_head=0x002f7fb4
+[EXC] → SEH handler 0x101d51a0 (frame=0x002f7fb4, ER=0x0f101320, CTX=0x0f101370)
+[SEH] fs:[0] → 0x002f6d2c @insn#137,870,345 (Next=0x002f7fb4, Handler=0x101cd1b0)
+[SEH] fs:[0] → 0x002f7fb4 @insn#137,870,365 (Next=0xffffffff, Handler=0x101d51a0)
+[EXC] SEH handler döndü: EAX=1 (CTX.EIP=0x10000049 orijinal=0x10000049)
+[EXC] işleyici kalmadı
+[EXC] İŞLENMEMİŞ (int0x21) — ESP=0x002f6d68
+[EXC] INT kökenli devam: EIP=0x1000004a ESP=0x002f6d78
+[SEH] fs:[0] → 0x000000b4 @insn#137,870,550 (Next=0x00000000, Handler=0x00000000)
+[K] Bitti: 137,876,827 talimat, 472.3s, crash=FETCH-UNMAPPED 0x00003000 (EIP 0x00002f3f) — kontrol kaybı
+[K] Son EIP: 0x00002f3f
+[K] Son 25 talimat:
+    0x00002f0d [?] add byte ptr [eax], al
+    0x00002f0f [?] add byte ptr [eax], al
+    0x00002f11 [?] add byte ptr [eax], al
+    0x00002f13 [?] add byte ptr [eax], al
+    0x00002f15 [?] add byte ptr [eax], al
+    0x00002f17 [?] add byte ptr [eax], al
+    0x00002f19 [?] add byte ptr [eax], al
+    0x00002f1b [?] add byte ptr [eax], al
+    0x00002f1d [?] add byte ptr [eax], al
+    0x00002f1f [?] add byte ptr [eax], al
+    0x00002f21 [?] add byte ptr [eax], al
+    0x00002f23 [?] add byte ptr [eax], al
+    0x00002f25 [?] add byte ptr [eax], al
+    0x00002f27 [?] add byte ptr [eax], al
+    0x00002f29 [?] add byte ptr [eax], al
+    0x00002f2b [?] add byte ptr [eax], al
+    0x00002f2d [?] add byte ptr [eax], al
+    0x00002f2f [?] add byte ptr [eax], al
+    0x00002f31 [?] add byte ptr [eax], al
+    0x00002f33 [?] add byte ptr [eax], al
+    0x00002f35 [?] add byte ptr [eax], al
+    0x00002f37 [?] add byte ptr [eax], al
+    0x00002f39 [?] add byte ptr [eax], al
+    0x00002f3b [?] add byte ptr [eax], al
+    0x00002f3d [?] add byte ptr [eax], al
+[K] Geçmiş bölüm dağılımı: {'?': 25}
+
+[V372] bitti: insn=137,876,827 (472s) crash=FETCH-UNMAPPED 0x00003000 (EIP 0x00002f3f) — kontrol kaybı geçiş=0 atlanan-seg=0
+[V373] snapshot: 80 adet → sflipbf_snap.bin (655,360 bayt)
+[V373] sayfa sayaçları: 1785 okunan / 4 yazılan sayfa → sflipbf_sayfa_okuma.json
+[V373] OLAY ÖZETİ: tipi='NtRaiseHardError(0x50000018)' insn=137868715 metin="File corrupted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. Thi"
+[V373] OEP AVI: olay sonrası .text'e giriş YOK (deşifre tetiklenmedi)
+[V372] EAX (DllMain dönüş) = 0x15900000
+[V372] İSTİSNA: dispatch=2 VEH=0 syscall=106
+[V372] syscall çağrıları (ilk 30):
+    #137,868,715 SSN=0xd8 ZwRaiseHardError(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,729 SSN=0xd9 ZwReadFile(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,743 SSN=0xda ZwReadFileScatter(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,757 SSN=0xdb ZwReadRequestData(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,771 SSN=0xdc ZwReadVirtualMemory(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,785 SSN=0xdd ZwRegisterThreadTerminatePort(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,799 SSN=0xde ZwReleaseKeyedEvent(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,813 SSN=0xdf ZwReleaseMutant(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,827 SSN=0xe0 ZwReleaseSemaphore(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,841 SSN=0xe1 ZwReleaseWorkerFactoryWorker(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,855 SSN=0xe2 ZwRemoveIoCompletion(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,869 SSN=0xe3 ZwRemoveProcessDebug(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,883 SSN=0xe4 ZwRenameKey(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,897 SSN=0xe5 ZwReplaceKey(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,911 SSN=0xe6 ZwReplyPort(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,925 SSN=0xe7 ZwReplyWaitReceivePort(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,939 SSN=0xe8 ZwReplyWaitReceivePortEx(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,953 SSN=0xe9 ZwReplyWaitReplyPort(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,967 SSN=0xea ZwRequestPort(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,981 SSN=0xeb ZwRequestWaitReplyPort(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,868,995 SSN=0xec ZwResetEvent(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,869,009 SSN=0xed ZwResetWriteWatch(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,869,023 SSN=0xee ZwRestoreKey(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,869,037 SSN=0xef ZwResumeProcess(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,869,051 SSN=0xf0 ZwResumeThread(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,869,065 SSN=0xf1 ZwSaveKey(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,869,079 SSN=0xf2 ZwSaveKeyEx(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,869,093 SSN=0xf3 ZwSaveMergedKeys(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,869,107 SSN=0xf4 ZwSecureConnectPort(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+    #137,869,121 SSN=0xf5 ZwSetBootEntryOrder(0x50000018, 0x4, 0x3, 0x2f78b8, 0x0, 0x2f78c8)
+[V372] BÖLÜM YAZMALARI (DEŞİFRE TESPİTİ): {'.UzA2': (5, 2)}
+[V372] son API'ler: ['kernel32.dll!LocalAlloc', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!IsWow64Process', 'kernel32.dll!GetModuleFileNameW', 'kernel32.dll!GetModuleHandleA']
+[V372g] KARAR PENCERESİ (100M-141.5M) imaj okumaları: {'.UzA2': ('3,737,619 okuma', '483 sayfa'), '.UzA1': ('2 okuma', '1 sayfa'), '.UzA0': ('2 okuma', '1 sayfa')}
+[V372g] en çok okunan 15 sayfa: [('0x10564000', '1,379,507'), ('0x10563000', '329,673'), ('0x10604000', '62,613'), ('0x10b27000', '60,997'), ('0x10b9c000', '45,172'), ('0x10591000', '40,236'), ('0x1077d000', '29,200'), ('0x10aa1000', '25,436'), ('0x10ae3000', '14,761'), ('0x10bae000', '12,387'), ('0x10bb9000', '11,647'), ('0x10bb8000', '8,128'), ('0x15900000', '6,246'), ('0x10ae0000', '5,944'), ('0x1062d000', '5,944')]
+[V372i] tam iz kaydedildi: 6605 talimat → tam_iz_dispatch.txt
+[V372m] hash slotu 0x002f7610 okumaları (0): []
+[V372m] hash slotu 0x002f77ac okumaları (0): []
+[V372m] imaj yazmaları: [(137870223, '0x1070ec3e', '0x91', '0x1000003f'), (137870413, '0x1070ec57', '0x16', '0x100000a0'), (137870426, '0x10aaf998', '0x25', '0x100000bc'), (137870432, '0x1070ec44', '0x7e', '0x100000c7'), (137870512, '0x1070ec44', '0x9', '0x10000177')]
+[V372m] hash slotu 0x002f7610 YAZMALAR (0): []
+[V372m] hash slotu 0x002f77ac YAZMALAR (0): []
+[V372m] karar penceresi stack yazmaları: 30000 kayıt
+[V372m] karar penceresi stack okumaları: 30000 kayıt → stack_okuma_karar.json
+[V372f] IAT okuma/hijack olayları (60): [('#54,726', '0x10505098'), ('#101,192', '0x105050bc'), ('#114,608', '0x105050bc'), ('#118,666,984', '0x105cd000'), ('#118,667,001', '0x105cd001'), ('#118,667,018', '0x105cd002'), ('#118,667,035', '0x105cd003'), ('#118,667,052', '0x105cd004'), ('#118,667,069', '0x105cd005'), ('#118,667,086', '0x105cd006'), ('#118,667,103', '0x105cd007'), ('#118,667,120', '0x105cd008'), ('#118,667,137', '0x105cd009'), ('#118,667,154', '0x105cd00a'), ('#118,667,171', '0x105cd00b'), ('#118,667,188', '0x105cd00c'), ('#118,667,205', '0x105cd00d'), ('#118,667,222', '0x105cd00e'), ('#118,667,239', '0x105cd00f'), ('#118,667,256', '0x105cd010'), ('#118,667,273', '0x105cd011'), ('#118,667,290', '0x105cd012'), ('#118,667,307', '0x105cd013'), ('#118,667,324', '0x105cd014'), ('#118,667,341', '0x105cd015'), ('#118,667,358', '0x105cd016'), ('#118,667,375', '0x105cd017'), ('#118,667,392', '0x105cd018'), ('#118,667,409', '0x105cd019'), ('#118,667,426', '0x105cd01a')]
+[V372f] İMAJ YAZMALARI (5) — ilk 20:
+    #137,870,223 0x1070ec3e sz=1 v=0x00000091 yazan EIP=0x1000003f
+    #137,870,413 0x1070ec57 sz=1 v=0x00000016 yazan EIP=0x100000a0
+    #137,870,426 0x10aaf998 sz=1 v=0x00000025 yazan EIP=0x100000bc
+    #137,870,432 0x1070ec44 sz=1 v=0x0000007e yazan EIP=0x100000c7
+    #137,870,512 0x1070ec44 sz=1 v=0x00000009 yazan EIP=0x10000177
+[V372] otomatik-MAP olayları (139M+): 0 — []
+[V372] KSD okumaları: 0
+[V372] SEH/null-TEB yazmaları: 115 — ilk 15: [('#16,710', '0x0', '0x2f7fb4'), ('#137,868,716', '0x0', '0xb4'), ('#137,868,717', '0x0', '0xb4'), ('#137,868,718', '0x0', '0xb4'), ('#137,868,719', '0x0', '0xb4'), ('#137,868,720', '0x0', '0xb4'), ('#137,868,721', '0x0', '0xb4'), ('#137,868,722', '0x0', '0xb4'), ('#137,868,723', '0x0', '0xb4'), ('#137,868,724', '0x0', '0xb4'), ('#137,869,150', '0x0', '0xb4'), ('#137,869,151', '0x0', '0xb4'), ('#137,869,152', '0x0', '0xb4'), ('#137,869,153', '0x0', '0xb4'), ('#137,869,154', '0x0', '0xb4')]
+[V372] SON 20 talimat:
+    #137,876,807 00002f17: add byte ptr [eax], al
+    #137,876,808 00002f19: add byte ptr [eax], al
+    #137,876,809 00002f1b: add byte ptr [eax], al
+    #137,876,810 00002f1d: add byte ptr [eax], al
+    #137,876,811 00002f1f: add byte ptr [eax], al
+    #137,876,812 00002f21: add byte ptr [eax], al
+    #137,876,813 00002f23: add byte ptr [eax], al
+    #137,876,814 00002f25: add byte ptr [eax], al
+    #137,876,815 00002f27: add byte ptr [eax], al
+    #137,876,816 00002f29: add byte ptr [eax], al
+    #137,876,817 00002f2b: add byte ptr [eax], al
+    #137,876,818 00002f2d: add byte ptr [eax], al
+    #137,876,819 00002f2f: add byte ptr [eax], al
+    #137,876,820 00002f31: add byte ptr [eax], al
+    #137,876,821 00002f33: add byte ptr [eax], al
+    #137,876,822 00002f35: add byte ptr [eax], al
+    #137,876,823 00002f37: add byte ptr [eax], al
+    #137,876,824 00002f39: add byte ptr [eax], al
+    #137,876,825 00002f3b: add byte ptr [eax], al
+    #137,876,826 00002f3d: add byte ptr [eax], al
+[V372] DllMain dönüşü (MAGIC_RET): HAYIR
+[V372] imaj durumu (RSZ=0 bölümleri için sıfırdan-farklı bayt): {'.text': 0, '.rdata': 0, '.data': 0, '.UzA0': 3373418, '.UzA1': 120, '.UzA2': 3, '.reloc': 0, '.rsrc': 0}
+[V372] sonuç: /home/z/my-project/work/v373/v372a_sonuc.json

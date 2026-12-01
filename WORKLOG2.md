@@ -291,3 +291,29 @@ stub-walk'ı kirletiyordu — RtlAbortRXcp çökmesinin kökü).
 2. VM durum manuel kurma (plan B): [frame-8]=tablo sayfası + index=0..3 + frame+0x10
    bağlamı — handler'ın doğrulama zincirini tek tek geç.
 3. mobware'ye aynı altyapı uygula (kırık dosya — checksum yaması zorunlu).
+
+---
+## §65 — V373: PARADİGMA DEĞİŞİKLİĞİ — BÜTÜNLÜK KATMANI TAM ÇÖZÜLDÜ + BYPASS KANITI (1 Aralık, gece 2)
+
+**19 tam emülasyon koşusu (≈2.4 saat saf x86) — tek turda:**
+
+1. **HER İKİ DLL "File corrupted!" yiyor** (gerçekçi Win7 ortamı): Singularity NtRaiseHardError
+   0x50000018 @#141,307,785; mobware MessageBoxW @#128,141,565. V371'deki "Singularity geçti"
+   hükmü eski sahte-ntdll artefaktıydı — düzeltildi.
+2. **Blob = 7MB'lık TEK VM programı**: her sayfa tam 4096 kez okunuyor (bayt başına 1 fetch),
+   segment-segment KARIŞIK sırada, koşunun başından sonuna yayılmış hash. İki farklı offset'li
+   flip (0x900000/0xbf0800) BİREBİR AYNI erken-abort'u üretti (yapısal algılama, checkpoint-A:
+   sing #132.25M / mob #120.75M).
+3. **Beklenen-hash blokları DOSYADA BULUNDU**: sing RVA 0x7284AA (5B1789F3 D2C10F66 95F28166),
+   mob RVA 0x6CF710 (D3406C50 A4475CC6 3D4E0D7C) — karar anında VM slotlarına yükleniyor.
+4. **Karar penceresi daraltıldı**: sing [#135,462,000, #135,463,239] / mob [#123,216,000, #123,217,233];
+   "File corrupted" string'i blob'da şifreli (sing 0xB515xx, mob 0x71A804) — karar→string arası 638 talimat.
+5. **BYPASS KANITI**: penceredeki cmp/test'leri ZF=1 zorlayınca string YAZILMIYOR, mesaj HİÇ
+   gösterilmiyor, akış OK yoluna giriyor. OK yolu `jmp ebp` hesaplı-dağıtımında sapıyor →
+   penceredeki TEK gerçek karar cmp'sini ayırmak kaldı (2000→1239 talimat daraltıldı).
+6. İstisna motoru düzeltmeleri: SEH -1/0/1 semantiği, int 0x2D EIP+3, int 0x21 → PRIVILEGED.
+7. Araç repoları klonlandı: colby57/vid, whoamicrashh/VMProtectDumper, bold97/vmprotect-research,
+   ivanpotatoes/KozDbg (statik devirt yolu için hazır).
+
+**V374 planı**: pencere yarılama (zf5a/b) → OK yolu sağlam → bölüm deşifresi → OEP → VM tablo
+hasadı → IAT rebuild. Bütünlük katmanı artık %100 anlaşılıyor; kalan tek şey cerrahi bypass.

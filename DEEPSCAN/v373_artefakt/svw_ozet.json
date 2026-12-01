@@ -1,0 +1,12 @@
+{
+ "tag": "svw",
+ "dll": "Singularity_final.dll",
+ "olay": "NtRaiseHardError(0x50000018)",
+ "olay_insn": 141307785,
+ "olay_metin": "File corrupted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. This file won't work anymore. | Singularity_final.dll | ",
+ "insn": 141315897,
+ "crash": "FETCH-UNMAPPED 0x00003000 (EIP 0x00002f3f) \u2014 kontrol kayb\u0131",
+ "oep_adaylari": [],
+ "sync": [],
+ "eax": "0x15900000"
+}

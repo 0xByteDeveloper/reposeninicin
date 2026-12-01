@@ -1,0 +1,403 @@
+# KARAR ANI: [0x002f6ea8] = 0x00000096 @insn#135,463,896
+# regs: {'EAX': 4, 'EBX': 3808985051, 'ECX': 0, 'EDX': 150, 'ESI': 3108520, 'EDI': 280303179, 'EBP': 273725653, 'ESP': 3108332, 'EIP': 273725723}
+# --- son 400 talimat (ring) ---
+#135463496 0x10bc932c: jmp 0x10ae04ef
+#135463497 0x10ae04ef: xor ebx, ecx
+#135463498 0x10ae04f1: add ebp, ecx
+#135463499 0x10ae04f3: jmp 0x1059c7c6
+#135463500 0x1059c7c6: push ebp
+#135463501 0x1059c7c7: ret 
+#135463502 0x1070f19b: mov edx, dword ptr [esi]
+#135463503 0x1070f19d: adc cl, 0xd7
+#135463504 0x1070f1a0: mov cx, 0x1f6a
+#135463505 0x1070f1a4: mov ecx, dword ptr [esi + 4]
+#135463506 0x1070f1a7: test edi, esp
+#135463507 0x1070f1a9: add edx, ecx
+#135463508 0x1070f1ab: jmp 0x10b5817b
+#135463509 0x10b5817b: mov dword ptr [esi + 4], edx
+#135463510 0x10b5817e: pushfd 
+#135463511 0x10b5817f: bt edx, 0xf
+#135463512 0x10b58183: adc dh, 0xad
+#135463513 0x10b58186: pop dword ptr [esi]
+#135463514 0x10b58188: mov edx, dword ptr [edi]
+#135463515 0x10b5818a: add edi, 4
+#135463516 0x10b58190: jmp 0x105ed265
+#135463517 0x105ed265: xor edx, ebx
+#135463518 0x105ed267: clc 
+#135463519 0x105ed268: stc 
+#135463520 0x105ed269: ror edx, 0x1e
+#135463521 0x105ed26c: jmp 0x105b45e0
+#135463522 0x105b45e0: neg edx
+#135463523 0x105b45e2: stc 
+#135463524 0x105b45e3: ror edx, 0x14
+#135463525 0x105b45e6: jmp 0x10639195
+#135463526 0x10639195: sub edx, 0x3ea46b4b
+#135463527 0x1063919b: stc 
+#135463528 0x1063919c: ror edx, 6
+#135463529 0x1063919f: jmp 0x105507c2
+#135463530 0x105507c2: inc edx
+#135463531 0x105507c3: xor ebx, edx
+#135463532 0x105507c5: add ebp, edx
+#135463533 0x105507c7: jmp 0x10b68444
+#135463534 0x10b68444: push ebp
+#135463535 0x10b68445: ret 
+#135463536 0x10591a5c: mov ecx, dword ptr [esi]
+#135463537 0x10591a5e: movzx dx, al
+#135463538 0x10591a62: shl dl, cl
+#135463539 0x10591a64: add esi, 4
+#135463540 0x10591a6a: bt dx, si
+#135463541 0x10591a6e: cmovp edx, edx
+#135463542 0x10591a71: movzx edx, byte ptr [edi]
+#135463543 0x10591a74: add edi, 1
+#135463544 0x10591a7a: cmp di, cx
+#135463545 0x10591a7d: xor dl, bl
+#135463546 0x10591a7f: jmp 0x10bde89a
+#135463547 0x10bde89a: dec dl
+#135463548 0x10bde89c: not dl
+#135463549 0x10bde89e: ror dl, 7
+#135463550 0x10bde8a1: cmc 
+#135463551 0x10bde8a2: not dl
+#135463552 0x10bde8a4: clc 
+#135463553 0x10bde8a5: jmp 0x10b746ca
+#135463554 0x10b746ca: rol dl, 1
+#135463555 0x10b746cc: test esi, 0x69fe0985
+#135463556 0x10b746d2: cmp di, 0x3bcc
+#135463557 0x10b746d7: clc 
+#135463558 0x10b746d8: add dl, 0x46
+#135463559 0x10b746db: cmp ch, bh
+#135463560 0x10b746dd: xor dl, 0xbe
+#135463561 0x10b746e0: xor bl, dl
+#135463562 0x10b746e2: jmp 0x1050ce9a
+#135463563 0x1050ce9a: mov dword ptr [esp + edx], ecx
+#135463564 0x1050ce9d: test cx, di
+#135463565 0x1050cea0: dec ch
+#135463566 0x1050cea2: mov ecx, dword ptr [edi]
+#135463567 0x1050cea4: jmp 0x10b32616
+#135463568 0x10b32616: lea edi, [edi + 4]
+#135463569 0x10b3261c: test edi, 0x344e1909
+#135463570 0x10b32622: stc 
+#135463571 0x10b32623: test esi, ebx
+#135463572 0x10b32625: xor ecx, ebx
+#135463573 0x10b32627: stc 
+#135463574 0x10b32628: ror ecx, 9
+#135463575 0x10b3262b: neg ecx
+#135463576 0x10b3262d: jmp 0x10b3508e
+#135463577 0x10b3508e: add ecx, 0x217f0794
+#135463578 0x10b35094: rol ecx, 0x15
+#135463579 0x10b35097: test dx, bx
+#135463580 0x10b3509a: cmp bp, sp
+#135463581 0x10b3509d: xor ebx, ecx
+#135463582 0x10b3509f: add ebp, ecx
+#135463583 0x10b350a1: jmp 0x105c75bf
+#135463584 0x105c75bf: jmp ebp
+#135463585 0x10be74c2: mov eax, esi
+#135463586 0x10be74c4: sub esi, 4
+#135463587 0x10be74ca: mov dword ptr [esi], eax
+#135463588 0x10be74cc: and dx, sp
+#135463589 0x10be74cf: inc dx
+#135463590 0x10be74d2: mov edx, dword ptr [edi]
+#135463591 0x10be74d4: cmp bh, cl
+#135463592 0x10be74d6: cmp eax, 0x177b2e18
+#135463593 0x10be74db: add edi, 4
+#135463594 0x10be74e1: stc 
+#135463595 0x10be74e2: jmp 0x10be3cf1
+#135463596 0x10be3cf1: xor edx, ebx
+#135463597 0x10be3cf3: clc 
+#135463598 0x10be3cf4: bswap edx
+#135463599 0x10be3cf6: stc 
+#135463600 0x10be3cf7: ror edx, 6
+#135463601 0x10be3cfa: clc 
+#135463602 0x10be3cfb: cmp ah, ah
+#135463603 0x10be3cfd: cmc 
+#135463604 0x10be3cfe: xor edx, 0x56c515ca
+#135463605 0x10be3d04: jmp 0x1062aee3
+#135463606 0x1062aee3: inc edx
+#135463607 0x1062aee4: ror edx, 0x11
+#135463608 0x1062aee7: cmc 
+#135463609 0x1062aee8: jmp 0x105e370d
+#135463610 0x105e370d: xor ebx, edx
+#135463611 0x105e370f: clc 
+#135463612 0x105e3710: add ebp, edx
+#135463613 0x105e3712: jmp 0x105a0e9b
+#135463614 0x105a0e9b: jmp 0x105dd2e8
+#135463615 0x105dd2e8: lea edx, [esp + 0x60]
+#135463616 0x105dd2ec: cmp si, si
+#135463617 0x105dd2ef: cmc 
+#135463618 0x105dd2f0: cmp esi, edx
+#135463619 0x105dd2f2: jmp 0x1060f040
+#135463620 0x1060f040: ja 0x105654bf
+#135463621 0x105654bf: push ebp
+#135463622 0x105654c0: ret 
+#135463623 0x10acffa6: mov ecx, dword ptr [esi]
+#135463624 0x10acffa8: adc ax, 0x6108
+#135463625 0x10acffac: mov edx, dword ptr ss:[ecx]
+#135463626 0x10acffaf: xor eax, 0x360c44c1
+#135463627 0x10acffb4: xor ax, cx
+#135463628 0x10acffb7: mov dword ptr [esi], edx
+#135463629 0x10acffb9: bt eax, 0xcf
+#135463630 0x10acffbd: or eax, 0x2c3548bd
+#135463631 0x10acffc2: mov eax, dword ptr [edi]
+#135463632 0x10acffc4: cmp di, 0x75d6
+#135463633 0x10acffc9: stc 
+#135463634 0x10acffca: add edi, 4
+#135463635 0x10acffd0: clc 
+#135463636 0x10acffd1: test ax, 0x423
+#135463637 0x10acffd5: cmp eax, esp
+#135463638 0x10acffd7: xor eax, ebx
+#135463639 0x10acffd9: cmc 
+#135463640 0x10acffda: cmp ax, 0x505e
+#135463641 0x10acffde: xor eax, 0x44037a3b
+#135463642 0x10acffe3: jmp 0x10be94e3
+#135463643 0x10be94e3: not eax
+#135463644 0x10be94e5: jmp 0x10b7562b
+#135463645 0x10b7562b: inc eax
+#135463646 0x10b7562c: cmc 
+#135463647 0x10b7562d: jmp 0x105da30d
+#135463648 0x105da30d: rol eax, 0x15
+#135463649 0x105da310: jmp 0x10788c10
+#135463650 0x10788c10: add eax, 0x5cbe3d26
+#135463651 0x10788c15: jmp 0x10aaebae
+#135463652 0x10aaebae: xor ebx, eax
+#135463653 0x10aaebb0: test bx, 0x4ddf
+#135463654 0x10aaebb5: add ebp, eax
+#135463655 0x10aaebb7: push ebp
+#135463656 0x10aaebb8: ret 
+#135463657 0x10512535: mov edx, dword ptr [esi]
+#135463658 0x10512537: btr eax, edi
+#135463659 0x1051253a: mov eax, dword ptr [esi + 4]
+#135463660 0x1051253d: clc 
+#135463661 0x1051253e: not edx
+#135463662 0x10512540: test bx, 0x1e33
+#135463663 0x10512545: clc 
+#135463664 0x10512546: not eax
+#135463665 0x10512548: and edx, eax
+#135463666 0x1051254a: movsx eax, si
+#135463667 0x1051254d: cmovbe eax, edi
+#135463668 0x10512550: mov dword ptr [esi + 4], edx
+#135463669 0x10512553: not eax
+#135463670 0x10512555: mov al, 0x8d
+#135463671 0x10512557: lahf 
+#135463672 0x10512558: pushfd 
+#135463673 0x10512559: bsf eax, esp
+#135463674 0x1051255c: rol ax, cl
+#135463675 0x1051255f: nop 
+#135463676 0x10512561: pop dword ptr [esi]
+#135463677 0x10512563: xadd al, ah
+#135463678 0x10512566: rol eax, cl
+#135463679 0x10512568: rcl eax, 0x78
+#135463680 0x1051256b: mov eax, dword ptr [edi]
+#135463681 0x1051256d: test si, cx
+#135463682 0x10512570: jmp 0x10b90c52
+#135463683 0x10b90c52: lea edi, [edi + 4]
+#135463684 0x10b90c58: xor eax, ebx
+#135463685 0x10b90c5a: not eax
+#135463686 0x10b90c5c: ror eax, 0x10
+#135463687 0x10b90c5f: test dh, 0x4f
+#135463688 0x10b90c62: neg eax
+#135463689 0x10b90c64: rol eax, 5
+#135463690 0x10b90c67: test si, 0x7ace
+#135463691 0x10b90c6c: cmc 
+#135463692 0x10b90c6d: clc 
+#135463693 0x10b90c6e: xor ebx, eax
+#135463694 0x10b90c70: test ah, dh
+#135463695 0x10b90c72: add ebp, eax
+#135463696 0x10b90c74: jmp 0x10b9814b
+#135463697 0x10b9814b: jmp ebp
+#135463698 0x105f50d5: mov ecx, dword ptr [esi]
+#135463699 0x105f50d7: movzx edx, bx
+#135463700 0x105f50da: lea esi, [esi + 4]
+#135463701 0x105f50e0: shr edx, cl
+#135463702 0x105f50e2: rol dh, cl
+#135463703 0x105f50e4: movzx edx, byte ptr [edi]
+#135463704 0x105f50e7: stc 
+#135463705 0x105f50e8: add edi, 1
+#135463706 0x105f50ee: xor dl, bl
+#135463707 0x105f50f0: jmp 0x1070735a
+#135463708 0x1070735a: dec dl
+#135463709 0x1070735c: not dl
+#135463710 0x1070735e: jmp 0x10b67b0a
+#135463711 0x10b67b0a: ror dl, 7
+#135463712 0x10b67b0d: stc 
+#135463713 0x10b67b0e: not dl
+#135463714 0x10b67b10: rol dl, 1
+#135463715 0x10b67b12: clc 
+#135463716 0x10b67b13: add dl, 0x46
+#135463717 0x10b67b16: test ecx, eax
+#135463718 0x10b67b18: xor dl, 0xbe
+#135463719 0x10b67b1b: xor bl, dl
+#135463720 0x10b67b1d: stc 
+#135463721 0x10b67b1e: mov dword ptr [esp + edx], ecx
+#135463722 0x10b67b21: movsx ecx, sp
+#135463723 0x10b67b24: mov ecx, dword ptr [edi]
+#135463724 0x10b67b26: cmp si, sp
+#135463725 0x10b67b29: test edi, esp
+#135463726 0x10b67b2b: lea edi, [edi + 4]
+#135463727 0x10b67b31: test bx, 0x5aea
+#135463728 0x10b67b36: jmp 0x1078ac4a
+#135463729 0x1078ac4a: xor ecx, ebx
+#135463730 0x1078ac4c: stc 
+#135463731 0x1078ac4d: ror ecx, 9
+#135463732 0x1078ac50: cmp dx, 0x6704
+#135463733 0x1078ac55: neg ecx
+#135463734 0x1078ac57: test sp, 0x66d
+#135463735 0x1078ac5c: cmp esi, 0x6ed206f5
+#135463736 0x1078ac62: add ecx, 0x217f0794
+#135463737 0x1078ac68: rol ecx, 0x15
+#135463738 0x1078ac6b: cmp esp, 0x18685cbc
+#135463739 0x1078ac71: clc 
+#135463740 0x1078ac72: xor ebx, ecx
+#135463741 0x1078ac74: cmc 
+#135463742 0x1078ac75: add ebp, ecx
+#135463743 0x1078ac77: jmp 0x105ce747
+#135463744 0x105ce747: jmp ebp
+#135463745 0x105c04f5: mov esi, dword ptr [esi]
+#135463746 0x105c04f7: inc cl
+#135463747 0x105c04f9: neg cx
+#135463748 0x105c04fc: sbb ecx, ebx
+#135463749 0x105c04fe: mov ecx, dword ptr [edi]
+#135463750 0x105c0500: cmc 
+#135463751 0x105c0501: clc 
+#135463752 0x105c0502: add edi, 4
+#135463753 0x105c0508: xor ecx, ebx
+#135463754 0x105c050a: jmp 0x10570461
+#135463755 0x10570461: inc ecx
+#135463756 0x10570462: jmp 0x10ab20ca
+#135463757 0x10ab20ca: rol ecx, 1
+#135463758 0x10ab20cc: clc 
+#135463759 0x10ab20cd: test ax, 0x29f8
+#135463760 0x10ab20d1: jmp 0x10aede52
+#135463761 0x10aede52: neg ecx
+#135463762 0x10aede54: jmp 0x105645e0
+#135463763 0x105645e0: inc ecx
+#135463764 0x105645e1: cmc 
+#135463765 0x105645e2: cmp bp, dx
+#135463766 0x105645e5: test si, 0x4d46
+#135463767 0x105645ea: xor ebx, ecx
+#135463768 0x105645ec: add ebp, ecx
+#135463769 0x105645ee: jmp 0x105dd2e8
+#135463770 0x105dd2e8: lea edx, [esp + 0x60]
+#135463771 0x105dd2ec: cmp si, si
+#135463772 0x105dd2ef: cmc 
+#135463773 0x105dd2f0: cmp esi, edx
+#135463774 0x105dd2f2: jmp 0x1060f040
+#135463775 0x1060f040: ja 0x105654bf
+#135463776 0x1060f046: mov edx, esp
+#135463777 0x1060f048: cmp cl, bl
+#135463778 0x1060f04a: mov ecx, 0x40
+#135463779 0x1060f04f: lea eax, [esi - 0x80]
+#135463780 0x1060f053: jmp 0x10580372
+#135463781 0x10580372: and eax, 0xfffffffc
+#135463782 0x10580377: sub eax, ecx
+#135463783 0x10580379: jmp 0x10b7b8ed
+#135463784 0x10b7b8ed: mov esp, eax
+#135463785 0x10b7b8ef: push edi
+#135463786 0x10b7b8f0: push esi
+#135463787 0x10b7b8f1: movzx edi, dx
+#135463788 0x10b7b8f4: movsx esi, bp
+#135463789 0x10b7b8f7: pushfd 
+#135463790 0x10b7b8f8: mov esi, ecx
+#135463791 0x10b7b8fa: jmp 0x10b33a5d
+#135463792 0x10b33a5d: mov esi, edx
+#135463793 0x10b33a5f: jmp 0x10ac3d48
+#135463794 0x10ac3d48: mov edi, eax
+#135463795 0x10ac3d4a: jmp 0x105b703d
+#135463796 0x105b703d: cld 
+#135463797 0x105b703e: jmp 0x10b670e6
+#135463798 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463799 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463800 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463801 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463802 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463803 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463804 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463805 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463806 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463807 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463808 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463809 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463810 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463811 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463812 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463813 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463814 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463815 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463816 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463817 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463818 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463819 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463820 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463821 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463822 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463823 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463824 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463825 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463826 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463827 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463828 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463829 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463830 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463831 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463832 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463833 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463834 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463835 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463836 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463837 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463838 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463839 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463840 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463841 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463842 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463843 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463844 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463845 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463846 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463847 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463848 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463849 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463850 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463851 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463852 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463853 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463854 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463855 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463856 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463857 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463858 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463859 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463860 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463861 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463862 0x10b670e6: rep movsb byte ptr es:[edi], byte ptr [esi]
+#135463863 0x10b670e8: bsf esi, ebx
+#135463864 0x10b670eb: jmp 0x10aa5bae
+#135463865 0x10aa5bae: popfd 
+#135463866 0x10aa5baf: pop esi
+#135463867 0x10aa5bb0: bswap edi
+#135463868 0x10aa5bb2: pop edi
+#135463869 0x10aa5bb3: jmp 0x105654bf
+#135463870 0x105654bf: push ebp
+#135463871 0x105654c0: ret 
+#135463872 0x1050b8d5: movzx eax, byte ptr [edi]
+#135463873 0x1050b8d8: ror dh, cl
+#135463874 0x1050b8da: add edi, 1
+#135463875 0x1050b8e0: neg dx
+#135463876 0x1050b8e3: xor al, bl
+#135463877 0x1050b8e5: rol dh, cl
+#135463878 0x1050b8e7: xor dl, 0x5d
+#135463879 0x1050b8ea: neg al
+#135463880 0x1050b8ec: inc al
+#135463881 0x1050b8ee: cmovo dx, di
+#135463882 0x1050b8f2: shrd edx, esi, 0x26
+#135463883 0x1050b8f6: xor al, 0x5e
+#135463884 0x1050b8f8: adc dl, 0xea
+#135463885 0x1050b8fb: cmp bp, 0x6daa
+#135463886 0x1050b900: add al, 0xa6
+#135463887 0x1050b902: xor bl, al
+#135463888 0x1050b904: inc dh
+#135463889 0x1050b906: mov edx, dword ptr [esp + eax]
+#135463890 0x1050b909: clc 
+#135463891 0x1050b90a: xor al, dh
+#135463892 0x1050b90c: bsr ax, ax
+#135463893 0x1050b910: lea esi, [esi - 4]
+#135463894 0x1050b916: btr ax, 0x2c
+#135463895 0x1050b91b: mov dword ptr [esi], edx
