@@ -857,6 +857,50 @@ def main():
     if VFORCE:
         log_yaz(f"[V375] VFORCE={VFORCE} VKEY=0x{VKEY:08x} VSLOT=0x{VSLOT:08x} "
                 f"VADDR=0x{VADDR:08x} VESI=0x{VESI:08x} — cerrahi OK-yolu")
+    # V378: MEMPATCH — talimat N'de bellek baytına XOR (anahtar-saptırma deneyi)
+    # Format: V373_MEMPATCH=0xADDR:0xVAL@INSN  →  @INSN'de [ADDR] ^= VAL (tek bayt)
+    MEMPATCH = os.environ.get('V373_MEMPATCH', '')
+    MP = None
+    if MEMPATCH:
+        try:
+            _bolum = MEMPATCH.split('@')
+            _ad, _vl = _bolum[0].split(':')
+            MP = {'addr': int(_ad, 16), 'val': int(_vl, 16), 'insn': int(_bolum[1]),
+                  'done': False}
+            log_yaz(f"[V378] MEMPATCH hazır: @#{MP['insn']:,} [0x{MP['addr']:08x}] ^= 0x{MP['val']:02x}")
+        except Exception as e:
+            log_yaz(f"[V378] MEMPATCH çözümleme hatası ({MEMPATCH!r}): {e}")
+    # V378: REGPATCH — talimat N'de yazmaca XOR uygula (anahtar-düzeltme: doğal verdict geçişi)
+    # Format: V373_REGPATCH=REG:0xVAL@INSN  →  @INSN'de REG ^= VAL (bir kez)
+    REGPATCH = os.environ.get('V373_REGPATCH', '')
+    RP = None
+    if REGPATCH:
+        try:
+            _b = REGPATCH.split('@')
+            _rg, _rv = _b[0].split(':')
+            RP = {'reg': _rg.strip().upper(), 'val': int(_rv, 16), 'insn': int(_b[1]),
+                  'done': False}
+            log_yaz(f"[V378] REGPATCH hazır: @#{RP['insn']:,} {RP['reg']} ^= 0x{RP['val']:08x}")
+        except Exception as e:
+            log_yaz(f"[V378] REGPATCH çözümleme hatası ({REGPATCH!r}): {e}")
+    # V378c: MODREAD — sahte-modül bölgesi (0x75000000-0x7A000000) okumaları:
+    # ihracat-tablosu yürüyüşleri (import çözümleme mekaniği) görünür olur
+    MODREAD = os.environ.get('V373_MODREAD', '0') == '1'
+    V3['mod_reads'] = []
+    if MODREAD:
+        log_yaz("[V378] MODREAD: 0x75000000-0x7A000000 okumaları kaydediliyor (cap 150k)")
+    # V378c: SHIMLOG — değeri stub-adresi olan yazmalar (çözümleme sonuç depoları)
+    SHIMLOG = os.environ.get('V373_SHIMLOG', '0') == '1'
+    V3['shim_yaz'] = []
+    V3['shim_map_ters'] = {}
+    if SHIMLOG:
+        try:
+            for _mn, _stubs in getattr(h, 'mod_stubs', {}).items():
+                for _api, _adr in _stubs.items():
+                    V3['shim_map_ters'][_adr] = (_mn, _api)
+            log_yaz(f"[V378] SHIMLOG: {len(V3['shim_map_ters'])} stub adresi izlenecek (değer=yazma)")
+        except Exception as e:
+            log_yaz(f"[V378] SHIMLOG hazırlık hatası: {e}")
     # V375: KEYLOG — penceredeki EBX (rolling anahtar) değişimleri + rdtsc siteleri
     # Amaç: verdict anahtarının zehirlenme NOKTASINI bulmak.
     # Kayıt: (yazan_insn, yazan_EIP, yeni_EBX, ESI, EBP) — değişim SONRAKİ talimatta görünür,
@@ -999,6 +1043,13 @@ def main():
     oncelikli_dokum = dict(ongate=False, songate=False)
 
     def on_rd(uc, access, address, size, value, ud):
+        # V378c: MODREAD — sahte-modül bölgesi okumaları (ihracat yürüyüşleri)
+        if MODREAD and 0x75000000 <= address < 0x7A000000 and len(V3['mod_reads']) < 150000:
+            try:
+                _mv = int.from_bytes(bytes(uc.mem_read(address, min(size, 4))), 'little')
+            except Exception:
+                _mv = -1
+            V3['mod_reads'].append((h.insn, address, _mv, uc.reg_read(UC_X86_REG_EIP)))
         # V376: KDF penceresi — imaj okumaları (şifreli isim baytları + SBOX erişimleri)
         if V3.get('kdf_lo') and V3['kdf_lo'] <= h.insn <= V3['kdf_hi'] \
            and BASE <= address < BASE + 0xC100000 and len(V3['kdf_reads']) < 400000:
@@ -1091,6 +1142,11 @@ def main():
                 ('.UzA1', 0x505000, 0x506000), ('.UzA2', 0x506000, 0xbf7000)]
 
     def on_wr(uc, access, address, size, value, ud):
+        # V378c: SHIMLOG — değeri stub-adresi olan yazma (çözümleme depoları)
+        if SHIMLOG and size == 4 and (value & 0xFFFFFFFF) in V3['shim_map_ters'] \
+           and len(V3['shim_yaz']) < 30000:
+            V3['shim_yaz'].append((h.insn, address, value & 0xFFFFFFFF,
+                                   uc.reg_read(UC_X86_REG_EIP)))
         # V373: yığın yazma kaydı (tüm koşu, rolling) + imaj sayfa-yazma sayacı
         if 0x2f6000 <= address < 0x2f8000:
             V3['stack_wr'].append((h.insn, address, size, value, uc.reg_read(UC_X86_REG_EIP)))
@@ -1409,6 +1465,30 @@ def main():
                             f"(cmp — ZF doğal 1) — OK yolu bizim anahtar + tasarım değeriyle!")
             except Exception:
                 pass
+        # V378: MEMPATCH — tek atımlık bellek baytı XOR (anahtar-saptırma)
+        if MP and not MP['done'] and h.insn >= MP['insn']:
+            try:
+                _eski = bytes(uc.mem_read(MP['addr'], 1))[0]
+                uc.mem_write(MP['addr'], bytes([_eski ^ MP['val']]))
+                MP['done'] = True
+                log_yaz(f"[V378] ★MEMPATCH uygulandı @#{h.insn:,}: [0x{MP['addr']:08x}] "
+                        f"0x{_eski:02x}→0x{_eski ^ MP['val']:02x}")
+            except Exception as e:
+                log_yaz(f"[V378] MEMPATCH hatası: {e}")
+        # V378: REGPATCH — tek atımlık yazmaç XOR (anahtar-düzeltme, doğal verdict)
+        if RP and not RP['done'] and h.insn >= RP['insn']:
+            try:
+                _regmap = {'EAX': UC_X86_REG_EAX, 'EBX': UC_X86_REG_EBX, 'ECX': UC_X86_REG_ECX,
+                           'EDX': UC_X86_REG_EDX, 'ESI': UC_X86_REG_ESI, 'EDI': UC_X86_REG_EDI,
+                           'EBP': UC_X86_REG_EBP, 'ESP': UC_X86_REG_ESP}
+                _r = _regmap[RP['reg']]
+                _eski_r = uc.reg_read(_r)
+                uc.reg_write(_r, (_eski_r ^ RP['val']) & 0xFFFFFFFF)
+                RP['done'] = True
+                log_yaz(f"[V378] ★REGPATCH uygulandı @#{h.insn:,}: {RP['reg']} "
+                        f"0x{_eski_r:08x}→0x{(_eski_r ^ RP['val']) & 0xFFFFFFFF:08x}")
+            except Exception as e:
+                log_yaz(f"[V378] REGPATCH hatası: {e}")
         # V374c: VADDLOG — penceredeki vAdd işlenenlerini kaydet (EDX=[esi]=beklenen,
         # EAX=[esi+4]=akümülatör; sonuç ve bayraklar degismez)
         if VADDLOG and VL_LO and VL_LO <= h.insn <= VL_HI:
@@ -1578,6 +1658,13 @@ def main():
         with open(os.path.join(OUTDIR, f'{TAG}_cmp_log.json'), 'w') as f:
             json.dump([(n, hex(a), s, r2) for n, a, s, r2 in V3['cmp_log']], f)
         log_yaz(f"[V373] cmp/test günlüğü (koşu sonu): {len(V3['cmp_log']):,} kayıt")
+    # V378c: MODREAD + SHIMLOG dökümleri
+    if V3.get('mod_reads'):
+        json.dump(V3['mod_reads'], open(os.path.join(OUTDIR, f'{TAG}_mod_reads.json'), 'w'))
+        log_yaz(f"[V378] MODREAD: {len(V3['mod_reads']):,} modül okuması → {TAG}_mod_reads.json")
+    if V3.get('shim_yaz'):
+        json.dump(V3['shim_yaz'], open(os.path.join(OUTDIR, f'{TAG}_shim_yaz.json'), 'w'))
+        log_yaz(f"[V378] SHIMLOG: {len(V3['shim_yaz']):,} stub-değerli yazma → {TAG}_shim_yaz.json")
 
     # ---------- V373: DİFERANSİYEL AV ÇIKTILARI ----------
     # 1) snapshot'lar: tek dosya (insn sıralı) + indeks

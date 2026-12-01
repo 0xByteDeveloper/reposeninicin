@@ -1209,3 +1209,97 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: "simülasyon == gözlem" tek koşuda bölgenin STATİKLİĞİNİ kanıtlamaz —
   birden fazla koşunun anlık görüntüsü aynıysa statik, farklıysa dinamik.
   (Formül doğrulaması ile bölge-karakteri çıkarımı AYRI kanıtlar ister.)
+
+# V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORMÜLÜ + DOĞAL VERDİCT + OK-YOLU EL-SIKIŞMASI
+
+## YÖNTEM Y88 — PE-EŞLEME DÜZELTMESİ: dosya-ofset ≠ RVA (SBOX orak kanıtı) (V378)
+- UNPACKED.dll bir PE dosyasıdır (bölümlü), ham bellek görüntüsü DEĞİL: okuma için
+  RVA→bölüm→RawOff eşlemesi şart. Naif `off = rva - base` yanlış değer verir.
+- KANIT YÖNTEMİ: bilinen bir yapıyı orak olarak kullan — SBOX @0x10572628'un
+  T[i]=CRC[i]^K ilişkisi (256/256 eşleşme) eşlemenin doğruluğunu kanıtlar.
+- Ders: "runtime ≠ imaj" bulgusu ortaya çıktığında ÖNCE eşlemeyi orakla doğrula;
+  bu tur 300 okumanın 'runtime-yazılmış' sanılması eşleme hatasıydı (82'si 1-bayt
+  okuma/dword karşılaştırma artefaktı, 218'i birebir statikti).
+
+## YÖNTEM Y89 — WALK-ZİNCİRİ TAM MODELİ: reset + saf-XOR + işaretçi tohumu (V378)
+- Verdict anahtarının tam formülü: `mov ebx,esi` (0x10bb2276, #128,056,235) ile
+  EBX ← akış-tepe-işaretçisi (0x10615fe0) RESET edilir; sonra ~297 güncelleme
+  saf-XOR (xor ebx,X / xor bl,X — EBX'te rotasyon YOK) ile akış dwordlerini karıştırır.
+- k@verdict = 0x10615fe0 ^ Σ(mutate(D_i)) — keylog üzerinden simüle edildi, birebir 0xf3faa6e0.
+- SONUÇ: walk-öncesi TÜM anahtar geçmişi önemsiz (reset atar); zehir walk akışının
+  KENDİSİNDEDİR (0x10615b63-0x10615fe0, ~1.2KB statik .retard1) — çatlak orada,
+  segment-hash kapsamı dışında (kontrollerin geçmesini açıklar).
+- Ders: zinciri GERİYE değil, SIFIRLAMA noktasından İLERİYE izle; reset (mov ebx,X)
+  siteleri zincirin gerçek başlangıcıdır.
+
+## YÖNTEM Y90 — FLİP-DİFERANSİYELİ ile dispatch-statikliği kanıtı (V378, v378a)
+- Tek baytlık runtime flip ([0x10615f1e] ^= 0x01 @#128,057,000 — MEMPATCH kancası):
+  anahtar 0x2660c008→0x6660c008 (bit-0→bit-30 mutasyonu) VE 23 talimat sonra çöküş
+  (add ebp,edx; push ebp; ret → FETCH 0x50bc3f64).
+- ÇÖZÜM: walk dword'ları ÇİFT GÖREVLİ — mutate(D) hem anahtara XOR'lanır hem VIP'i
+  (EBP) ilerletir; delta = mutate(statik akış dword'ü), ANAHTARDAN BAĞIMSIZ.
+- Ders: bir bellek bölgesinin rolünü saptırma deneyiyle test et: flip'in hem anahtar
+  etkisini (keylog) hem akış etkisini (ring) aynı koşuda gözle.
+
+## YÖNTEM Y91 — DOĞAL ANAHTAR-DÜZELTMESİ: Δk REGPATCH (V378, v378b)
+- VFORCE'un son-andaki EBX zorlaması neden çöküyordu: dispatch delta'sı tasarım
+  değeriyle hesaplanır ama EBP kendi (tutarlı) zincirinden gelir → tutarsız hedef.
+- DOĞRU YÖNTEM: walk bittikten SONRA (hash2 fazında EBX zaten sabit) EBX ^= Δk
+  (0x8a231d78) — güvenlik kanıtı: hash2 penceresinde EBX'i dokunan yalnız verdict
+  xor'u (cmp bx,0x13b4 sonucu çöp — mov ecx,[esi] üzerine yazar).
+- SONUÇ: verdict YAMASIZ FORMÜLLE doğal geçer (ECX=0x5c454bb9@cmp, MessageBox yok).
+- Ders: yamayı sistemin kendi tutarlılık noktasına yerleştir; son-andaki zorlama
+  (VFORCE) ile farkı = sonraki dispatch'in tutarlılığı.
+
+## YÖNTEM Y92 — OK-YOLU EL-SIKIŞMA KANITI: DLL-dışı hedef (V378, v378b)
+- Doğal-geçiş sonrası VM'in ilk (ve tek) DLL-içi sıçraması: EBP(0x10bca97f) +
+  delta_pass(0xf36f0eea) = 0x042bb869 → FETCH-UNMAPPED (bizde) = ÖNGÖRÜLEN hedef.
+- 0x042bb869 = 0x400000 + 0x2bb869 → gerçek süreçte HOST/ENJEKTÖR EXE bölgesi
+  (klasik 0x400000 tabanı, ~2.8MB'lik loader) — DLL kendi init'ini verdict'te
+  BİTİRİR ve kontrolü harici yükleyiciye devreder.
+- HÜKÜM: OK-yolu DLL içinde devam etmez → DLL-tek-başına emülasyonun yapısal tavanı
+  kanıtlandı; import çözümlemesi OK-yolunda DLL-içinde gözlenemez.
+- Ders: "hedef mapped-değil" çöküşü bir hata değil KANIT olabilir — adresin modül
+  haritasına göre yorumla (hangi süreç bileşeni orada yaşar?).
+
+## YÖNTEM Y93 — STATİK DEVİRT MODEL DOĞRULAMASI (Y73'ün nicelleşmesi) (V378)
+- Model: delta = mutate(D) (site-özel boru hattı; örnek: rol1→add K→ror3);
+  EBX ^= delta; EBP += delta; push ebp; ret → sonraki handler.
+- EBP'nin ham değeri ŞİFRELİ-VIP'tir (0xf4ad1e5e — imaj dışı!); delta eklenince
+  gerçek adres doğar (0x10bc3f64).
+- DOĞRULAMA: statik hesap (imaj baytlarından) == runtime ring gözlemi BİREBİR;
+  flip etkisi (0x40000000) == iki koşunun EBX/EBP farkı. Model artık tahmin değil ÖLÇÜM.
+- Ders: devirt modelini TEK sitede üç bağımsız kanalla doğrula (anahtar etkisi,
+  VIP etkisi, hedef adresi) — hepsi bir arada yalnız flip-diferansiyeli verir.
+
+## YÖNTEM Y94 — BÖLGE KARAKTERİZASYONU: kod mu veri mi (entropi+opcode eğilimi) (V378)
+- SING .UzA0 app-check bölgesi (0x1036b5e0+4017): entropi 7.60 (bölüm ortalaması
+  7.61 ile aynı), bayt dağılımı x86-opcode eğilimli (0x66/0xe9/0xff baskın),
+  fragman-geçerli disassembly %9.7, imaj-adresi dword %0.4, anlamlı dize yok.
+- HÜKÜM: mutasyona-uğramış x86 VM HANDLER KODU — app-check, VM kod akışının
+  öz-bütünlük hash'idir (segment-hash'ten bağımsız ikinci katman; SING çatlağı
+  handler kodunda → her iki katman da tutarlı).
+- Ders: kod/veri ayrımı için dört sinyal birlikte kullan: entropi-bölüm ortalaması,
+  opcode-bayt eğilimi, hizalı-fragman geçerliliği, işaretçi yoğunluğu.
+
+## YÖNTEM Y95 — TEMBEL-IMPORT MODELİ KANITI (MODREAD/SHIMLOG orakları) (V378, v378c)
+- Yeni kancalar: MODREAD (sahte-modül bölgesi okumaları) + SHIMLOG (değeri stub
+  olan yazmalar) → ihracat-yürüyüşleri görünür oldu.
+- 128M talimatta yalnız 3 yürüyüş: ntdll@#151k, kernel32!IsWow64Process@#216k,
+  user32!MessageBoxW@#128.12M — ikili-arama deseni (MZ→e_lfanew→export-dir→
+  isim-RVA dizisi→isim baytları harf-harf→fonksiyon dizisi) net görüldü.
+- HÜKÜM: KALICI isim→slot tablosu YOK; çözümleme çağrı-başına tembel (işaretçi
+  yığın-slotunda tutulur, çağrıdan sonra kaybolur); 521-isim manifestosu OK-yolunda
+  talep-üzerine çözümlenecekti. IAT rebuild = statik devirt + çağrı-yeri semantiği.
+- Ders: 'tablo aranıyor' varsayımını kanca-oraklarıyla çürüt/doğrula — yokluğun
+  kanıtı, aramanın yönünü değiştirir (dinamikten statike).
+
+## YÖNTEM Y96 — BELLEK-MODELİ MUHASEBESİ: kurulum-yazmaları vs emülasyon-yazmaları (V378)
+- Harness kurulumda (kancalardan ÖNCE) UNPACKED bölümlerini yükler + PE-IAT'ı
+  shim'lerle doldurur → emülasyon sırasında imaj ASLA yazılmaz (tüm doğal koşularda
+  sayfa_yazma boş; tek istisna v377d CRT-hata yolu 0x1017c000: 288 yazma).
+- DÜZELTME: V377'nin "hash2 bölgesi runtime-yazılan çalışma-alanı" (Y87) sonucu
+  bu muhasebeyle ÇÜRÜTÜLDÜ — imaj yazılamıyorsa koşular-arası raw farkı girdi
+  işaretçisinden/tohumdan gelmek zorundadır (bölge-statikliği yeniden test edilmeli).
+- Ders: kanca tabanlı gözlemlerin kapsamını kurulum aşamasıyla ayır — 'gözlemedim'
+  ile 'olmadı' arasındaki fark, kancanın takılma anına göredir.

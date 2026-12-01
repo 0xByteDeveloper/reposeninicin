@@ -1,0 +1,70 @@
+{
+ "tur": "V378",
+ "tarih": "2026-12-02",
+ "kopus": [
+  {
+   "tag": "v378a",
+   "amac": "MEMPATCH anahtar-saptırma + kör pencere KDF",
+   "insn": 128058031,
+   "sonuc": "flip [0x10615f1e]^0x01 → 23 talimatta çöküş (FETCH 0x50bc3f64) — bayt dispatch-kritik"
+  },
+  {
+   "tag": "v378b",
+   "amac": "REGPATCH doğal anahtar-düzeltmesi (EBX^=Δk@#128,066,700)",
+   "insn": 128096464,
+   "sonuc": "verdict DOĞAL GEÇTİ (ECX=0x5c454bb9@cmp, MessageBox YOK) → jmp EBP → FETCH 0x042bb869 = OK el-sıkışması (DLL DIŞI)"
+  },
+  {
+   "tag": "v378c",
+   "amac": "MODREAD+SHIMLOG tam koşu (import mekaniği)",
+   "insn": 128178817,
+   "sonuc": "yalnız 3 ihracat-yürüyüşü (ntdll@#151k, kernel32!IsWow64Process@#216k, user32!MessageBoxW@#128.12M) — TEMBEL çözümleme, kalıcı slot tablosu YOK"
+  }
+ ],
+ "ana_bulgular": {
+  "gorev1_zehir_kaynagi": {
+   "walk": "0x10615b63-0x10615fe0 (~1.2KB statik .retard1 akışı)",
+   "reset": "mov ebx,esi @0x10bb2276 @#128,056,235 — EBX ← 0x10615fe0 (akış tepe işaretçisi)",
+   "zincir": "saf-XOR: k@verdict = 0x10615fe0 ^ Σ(mutate(D_i)) — simüle edildi, birebir 0xf3faa6e0",
+   "kanit": "167.423 kör-pencere okumasının 167.419'u STATİK (imaj==runtime); API-değerli yalnız 3 (IAT fetch)",
+   "sonuc": "çatlak = walk akışının anahtar-malzeme baytlarında (segment-hash kapsamı DIŞINDA — kontroller geçiyor!)"
+  },
+  "gorev2_ok_yolu": {
+   "yontem": "REGPATCH: EBX ^= Δk(0x8a231d78) @#128,066,700 (hash2'de EBX sabit, yalnız verdict xor'u okur)",
+   "sonuc": "verdict yamasız-formülle geçti; post-verdict dispatch = EBP(0x10bca97f)+0xf36f0eea = 0x042bb869",
+   "el_sikisma": "0x042bb869 = 0x400000+0x2bb869 → DLL-injektor EXE bölgesi (gerçek süreçte)",
+   "hukum": "OK-yolu DLL içinde DEVAM ETMİYOR — verdict'ten sonra kontrol host/enjektöre devrolunuyor; DLL-tek-başına emülasyonda yapısal tavan"
+  },
+  "gorev3_sing_uza0": {
+   "bolge": "0x1036b5e0+4017 (.UzA0 içi ofset 0x1b55e0)",
+   "karakter": "mutasyona-uğramış x86 VM handler KODU (entropi 7.60≈bölüm ort.; 0x66/0xe9/0xff opcode-eğilimli; fragman-geçerli disassembly %9.7)",
+   "sonuc": "SING çatlağı = handler kod akışında bayt farkı; app-check = VM kodunun öz-bütünlük hash'i (segment-hash'ten bağımsız 2. katman)"
+  },
+  "gorev4_statik_devirt": {
+   "model": "delta = mutate(stream_dword); site örneği: rol1→add 0x24fe7638→ror3 @0x105af17e",
+   "vip": "EBP = şifreli-VIP (0xf4ad1e5e imaj-dışı); delta eklenince gerçek handler adresi doğuyor",
+   "dogrulama": "statik hesap 0x10bc3f64 == v377b ring gözlemi BİREBİR; flip etkisi (0x40000000) == EBX gözlem farkı"
+  },
+  "isim_slot_kapanisi": {
+   "model": "TEMBEL: çağrı-başına çözümleme (GetModuleHandle → ihracat ikili-araması → işaretçi → yığın slotu → çağrı)",
+   "kanit": "v378c: 128M talimatta 3 yürüyüş; ikili-arama deseni harf-harf görüldü (IsWow64Process, MessageBoxW)",
+   "hukum": "kalıcı isim→slot tablosu YOK; 521-isim manifestosu OK-yolunda talep-üzerine çözümlenir; IAT rebuild = statik devirt + çağrı-yeri semantiği"
+  },
+  "bellek_modeli": {
+   "aciklama": "harness kurulumda UNPACKED (önceden-deşifre) bölümleri yükler + PE-IAT'ı shim'lerle doldurur (kancalardan ÖNCE)",
+   "kanit": "emülasyon sırasında imaj yazması YOK (tüm doğal koşularda sayfa_yazma boş; tek istisna v377d CRT-hata yolu 0x1017c000)",
+   "düzeltme": "V377'nin 'hash2 bölgesi runtime-yazılan çalışma-alanı' yorumu DÜZELTİLDİ: imaj yazılmıyor; koşular-arası raw farkı girdi-işaretçi/tohum kaynaklı olmalı"
+  }
+ },
+ "yontemler": [
+  "Y88",
+  "Y89",
+  "Y90",
+  "Y91",
+  "Y92",
+  "Y93",
+  "Y94",
+  "Y95",
+  "Y96"
+ ]
+}
