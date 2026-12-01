@@ -842,3 +842,103 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   STREAM-fetch-d(612)/STREAM-fetch-b(148+96)/FLAG-depo(396)/vADD(84)/rdtsc(5).
 - 48,374 benzersiz EIP, 9.49M talimatlık VM fazından (mob, #116-125M).
 - Bu katalog = forum "Aşama 3: handler taksonomisi"nin 3.9.4'e uyarlanmış hali.
+
+## Y55 — Verdict anatomisinin TAM çözümü: değer-etkili devam, cmp aldatmacası (V375)
+- Ring'den GERÇEK talimat dizisi çıkarımı: `mov ecx,[esi](blob akış sözcüğü w) →
+  xor ecx,ebx(anahtar k) → sub 0x4b994f98 → rol1 → not → cmp 0x5c454bb9 →
+  neg → add 0x68d63ccd → not → dec → xor ebx,ecx → add ebp,ecx → jmp ebp`.
+- KRİTİK: cmp'nin bayrakları HİÇBİR koşullu dal tarafından tüketilmiyor (neg/xor
+  ezıyor) → cmp SAF ALDATMACA; GERÇEK verdict tüketimi = `add ebp, ecx` (akış
+  konumu seçimi)! Yanlış değer → yanlış konum → corrupted yolu; tasarım değeri
+  → tasarım OK-yolu.
+- Python birebir modeli %100 doğrulandı: transform(w=0xe4af1223 @0x10615b63,
+  k=0xf3faa6e0) = 0x688735a8 = gözlenen. Geçiş için (w^k) = 0x9d76a9bb
+  → k_required = 0x79d9bb98, Δk = 0x8a231d78 (14 bit).
+- Hash2 de çözüldü: düz CRC-32(init=0) statik dosya baytları [0x10719ff1,+0x675)
+  üzerinden — emülatör rawCRC 0xd7c7e520 ile birebir (V374'ün "SBOX2-raw"
+  Python hatası düzeltildi: net algoritma = standart tablo).
+- Yöntem dersi: bir VMProtect "karşılaştırması"nın anlamını yalnız talimat
+  zincirinin TAMAMI belirler — cmp'yi görüp "karar dalı" demek yeterli değil;
+  bayrak tüketimini ve değer akışını ayrı ayrı izle.
+
+## Y56 — KEYLOG: rolling anahtar zincirinin tam kaydı (V375)
+- Yeni harness modu (V373_KEYLOG/KLLO/KLHI): pencerede HER EBX değişimini
+  (yazan insn, yazan EIP, yeni EBX, ESI, EBP) + tüm rdtsc sitelerini kaydet.
+- mkey1: 162.848 anahtar güncellemesi [#123.2M,#128.2M] — anahtar zinciri
+  tamamen deterministik (mkey4≡mkey5≡mkey6 üçlü koşu birebir aynı).
+- Sınıflandırma: 53.612 küçük 4-katı güncelleme (4-60, 15 değer) = VM bytecode
+  operandları (bayt-decode: movzx edx,[esi]; xor dl,bl; rol/ror/add zinciri;
+  xor bl,dl) — tasarım değerleri, TSC kaynaklı DEĞİL.
+- rdtsc'lerin çoğu DECOY: TSC EDX:EAX junk-op'larla tüketiliyor (movzx eax,sp
+  TSC.lo'yu ezıyor; shld/btr/sar EDX'i dağıtıyor; btr'ın CF'si neg ile ölüyor).
+- Yöntem dersi: "rdtsc var = zamanlama kontrolü" varsayımı yanlış olabilir —
+  her rdtsc'nin TÜKETİM zincirini (yazmaç + bayrak ölümü) ayrıca kanıtla.
+
+## Y57 — Ortam-duyarlılık matrisi: verdict üçlüsü invaryant (V375)
+- Diferansiyel koşu matrisi (her biri tam koşu, tek-değişkenli):
+  yol uzunluğu 29/32/36, yol içeriği (game/gane/YYYY — tamamen farklı),
+  TSC tabanı 0/0x271000000000, TSC çarpanı 4/4.5, WOW64 0/1.
+- SONUÇ: verdict üçlüsü (anahtar 0xf3faa6e0, slot 0x10615b63, değer 0x688735a8)
+  TÜM pertürbasyonlara DİRENÇLİ — hash2 bölgesi ve mesaj noktası değişsede bile.
+- Yol uzunluğu: İÇERİK önemsiz (tampon asla okunmuyor!), yalnız DÖNÜŞ DEĞERİ
+  (uzunluk) VM operandı oluyor; ilk tüketim L mod 4'e bağlı akış-konumu seçimi
+  (@0x10703cb8: lea edi+0x69fb42d9; bswap; add edi,eax; mov ebx,edi).
+- WOW64=0 akışı erken çöküyor (#120.9M, kapılardan önce) → varsayılan WOW64=1
+  "çalışan" konfigürasyon.
+- Yöntem dersi: invaryans testi = en güçlü yanlış-hipotez eliminalarından biri;
+  "ortam düzeltmesi" aramadan önce verdict'in hangi girdilere duyarlı OLDUĞUNU
+  ölç.
+
+## Y58 — E+X çekileri = anahtar doğrulama çapaları (V375)
+- Hassas toplamlar (mod 2^32): check1=+2604, check2=+4, check3=+8,
+  check4=-2070, check5=-2070. check2/3 SING ile ÇAPRAZ-DLL birebir; check4≡check5
+  eşitliği = yapısal tasarım sabiti kanıtı.
+- YORUM: 5 çek de TASARIM değerlerinde → anahtar #123.218M'de %100 DOĞRU;
+  sapma kesinlikle (#123.218M, #128.096M) penceresinde.
+- Check toplamı |toplam| < 100K eşiği "geçti" sınıflandırması için pratik
+  ayırt edici (E-dizisi operand eşlemesi xor-add takasıına dikkat).
+
+## Y59 — Cerrahi verdict-force (VFORCE-a/b) ve konum-diverjansı kanıtı (V375)
+- VFORCE-a: verdict fetch'te (0x1060b37a, ESI=slot kimlikli tetik) EBX ← 0x79d9bb98
+  → zincir DOĞAL olarak 0x5c454bb9 üretti (cmp geçti, mesaj YOK!) ama OK yolu
+  ilk dispatch'te öldü: jmp ebp → 0x042bb869 (görüntü DIŞI).
+- Analiz: update(0x5c454bb9)=0xf36f0eea; bizim EBP=0x10bca97f → iniş 0x042bb869
+  geçersiz; doğal değerle iniş 0x10b99a58 (görüntü İÇİ, corrupted yolu).
+- KANIT: tasarım-değeriyle bile iniş geçersiz → EBP (akış konumu) DA diverje
+  olmuş → durum (anahtar+konum) birikimli sapmış → OK yolu dosya-içi bytecode
+  ile bu koşudan ERİŞİLEMEZ.
+- SONUÇ (V371 bulgusuyla birleşik): dosya GERÇEKTEN CRACK EDİLMİŞ — VMProtect
+  yürütme-bütünlüğü crack'i yakalıyor; "File corrupted" mesajı bu kopyada
+  GERÇEK DONANIMDA DA çıkar. (packed↔UNPACKED .retard1 birebir aynı — 7MB,
+  0 fark — UNPACKED de crack-li kaynaktan türetilmiş.)
+- Yöntem dersi: bypass merdiveninin son basamağı "durum-tam-restore" değil
+  "dosya-geri-alma"dır; anahtar tek başına yetmez — konum da restore edilmeli
+  (veya orijinal baytlar).
+
+## Y60 — Statik OEP kurtarma: çağıran-zinciri tırmanması (V375 — MOB ÇÖZÜLDÜ)
+- UNPACKED .text'te: TLS indeks (0x10152158) referansları (48 adet) → CRT TLS
+  init fonksiyonu (fs:[0x2c] + TLS idx + initterm deseni, int3 dolgusuyla
+  fonksiyon başı) → E8/E9 rel32 geriye çağıran taramasıyla seviye seviye yukarı.
+- Zirve: çağıranı OLMAYAN top-level fonksiyon + DllMain imzası kanıtı:
+  `ret 0xc` (3-arg stdcall), `sub [ebp+0xc],1; jne` (PROCESS_ATTACH), hinstDLL
+  yakalama, sanallaştırılmış init çağrıları.
+- **MOB OEP = 0x10009eb0 (RVA 0x9EB0)**; ana init = 0x10009cb0 (RVA 0x9CB0:
+  security-cookie + init-flag + 16-dword SSE kripto anahtarı + VM çağrıları).
+- SING: TLS dizini görüntü-dışı (0x201b4c5c — şifreli/artık), DllMain desen
+  taraması boş → SING OEP'i farklı yöntem gerektirir (sonraki tur).
+
+## Y61 — Uygulama import mekânızması: .rdata thunk tablosu (V375)
+- .text'te 0 IAT-slot referansı; 311 FF15 dolaylı çağrı — en sıcak: **0x1010b334
+  (282 çağrı)** + 0x1010b16c/164/168 → .rdata'da RUNTIME-DOLDURULAN thunk
+  tablosu (VMP import koruması). Slotlar statikte boş; isimler blob'da şifreli
+  (açık isim yalnız 4: GetProcAddress, LoadLibraryA, Sleep @retard0, SendMessageW
+  @blob 0x10BBB51F civarı).
+- IAT rebuild yolu: OK-yolu çözücü (VM) çalışmadan slot→API eşlemesi çıkmaz;
+  statik alternatif = şifreli isim tablosunun devirt'u.
+
+## Y62 — Sandbox dayanıklılığı: GitHub'dan modül kurtarma (V375 süreci)
+- Sandbox geri-dönüşümünde scripts/v372_*.py kaynakları kayboldu (pyc kalıntıları
+  10:24-10:52 zaman damgalı) → push edilmiş repodan geri yüklendi
+  (DEEPSCAN/emulator/v372_ntdll_win7.py vb.) — push disiplini kurtarıcı oldu.
+- Ders: her oturumun SONUNDA çalıştırma-zincirinin TAMAMINI (import edilen
+  modüller dahil) push et.

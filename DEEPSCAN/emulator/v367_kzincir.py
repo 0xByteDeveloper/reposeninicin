@@ -344,10 +344,17 @@ class KHarness:
                 if b == b'\x0f\x31':  # rdtsc
                     # V370 TSC modeli seçimi: V370_TSC=fast → 0.75 cycle/talimat (gerçek IPC),
                     # varsayılan → 4 cycle/talimat (eski model)
-                    if os.environ.get('V370_TSC') == 'fast':
-                        self.tsc = 0x1000 + (self.insn * 3) // 4 + (self.insn % 3)
-                    else:
-                        self.tsc = 0x1000 + self.insn * 4 + (self.insn % 7)
+                    _tsm = os.environ.get('V370_TSC', '')
+                    try:
+                        _carpan = float(_tsm)          # V374: sayısal çarpan (ör. 1, 2, 0.5)
+                    except ValueError:
+                        _carpan = 0.75 if _tsm == 'fast' else 4
+                    # V375: gerçekçi TSC tabanı (V370_TSCBASE, hex) — önyükleme süresi × GHz
+                    try:
+                        _tscbase = int(os.environ.get('V370_TSCBASE', '0'), 16)
+                    except ValueError:
+                        _tscbase = 0
+                    self.tsc = _tscbase + 0x1000 + int(self.insn * _carpan) + (self.insn % 7)
                     uc.reg_write(UC_X86_REG_EAX, self.tsc & 0xFFFFFFFF)
                     uc.reg_write(UC_X86_REG_EDX, (self.tsc >> 32) & 0xFFFFFFFF)
                     uc.reg_write(UC_X86_REG_EIP, addr + 2)  # gerçek rdtsc'yi atla
@@ -593,12 +600,46 @@ class KHarness:
         elif fn == 'getmodulefilenamew' or fn == 'getmodulefilenamea':
             buf = args[1] if fn.endswith('a') else args[2]
             path = getattr(self, 'dll_path', 'C:\\game\\module.dll')
+            # V375: çağrı-bazlı dönüş değeri override — V370_GMFN1 / V370_GMFN2
+            # (n. çağrının DÖNÜŞ DEĞERİNİ zorla; tampon yine gerçek yolu alır)
+            _cn = getattr(self, '_gmfn_n', 0) + 1
+            self._gmfn_n = _cn
+            _ret = len(path)
+            for _k in (1, 2, 3, 4):
+                _ov = os.environ.get(f'V370_GMFN{_k}')
+                if _ov is not None and _cn == _k:
+                    try:
+                        _ret = int(_ov)
+                    except ValueError:
+                        pass
             if fn.endswith('w'):
                 b = path.encode('utf-16-le')+b'\0\0'
             else:
                 b = path.encode('latin1')+b'\0'
             uc.mem_write(args[-2] if len(args)>1 else buf, b)
-            retv(len(path))
+            retv(_ret)
+        elif fn in ('pathstrippatha', 'pathstrippathw'):
+            # V375: GERÇEK Windows semantiği — yolu sondaki '\'/'/' e kadar yerinde kırpa
+            # (SHLWAPI PathStripPath: buffer'daki yolu dosya adına indirger, void döner)
+            try:
+                pbuf = args[0]
+                wide = fn.endswith('w')
+                if wide:
+                    raw = bytes(uc.mem_read(pbuf, 1040))
+                    s256 = raw.decode('utf-16-le', 'replace').split('\x00')[0]
+                    stripped = s256.replace('/', '\\').rsplit('\\', 1)[-1]
+                    uc.mem_write(pbuf, stripped.encode('utf-16-le') + b'\0\0')
+                    self.log.append(f"[V375] PathStripPathW: {s256!r} → {stripped!r} @insn#{self.insn}")
+                else:
+                    raw = bytes(uc.mem_read(pbuf, 520))
+                    s8 = raw.decode('latin1', 'replace').split('\x00')[0]
+                    stripped = s8.replace('/', '\\').rsplit('\\', 1)[-1]
+                    uc.mem_write(pbuf, stripped.encode('latin1') + b'\0')
+                    self.log.append(f"[V375] PathStripPathA: {s8!r} → {stripped!r} @insn#{self.insn}")
+                retv(0)
+            except Exception as e:
+                self.log.append(f"[V375] PathStripPath HATA: {e}")
+                retv(0)
         elif fn == 'multibytetowidechar':
             src, srclen, dst, dstlen = args[3], args[4], (args[5] if len(args)>5 else 0), 0
             if srclen == -1:

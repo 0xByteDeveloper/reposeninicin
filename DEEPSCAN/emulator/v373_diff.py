@@ -44,7 +44,7 @@ from v372_istisna import IstisnaMotoru, MAGIC_RET_BASE, MAGIC_RET_END, EXC_PAGE,
 CTX_EIP_OFST = _CTX_TABLO['eip']
 
 DLL    = os.environ.get('V372_DLL', '/home/z/my-project/work/binaries/Singularity_final.dll')
-OUTDIR = '/home/z/my-project/work/v373'
+OUTDIR = os.environ.get('V373_OUTDIR', '/home/z/my-project/work/v373')
 TAG    = os.environ.get('V373_TAG', 'run')
 SNAPFROM = int(os.environ.get('V373_SNAPFROM', '118000000'))
 SNAPSTEP = int(os.environ.get('V373_SNAPSTEP', '250000'))
@@ -192,8 +192,16 @@ def kopru(uc32, h, target64, g):
         except Exception:
             return
         if b == b'\x0f\x31':   # rdtsc — sentetik, 32-bit tarafla tutarlı
-            _carpan = 0.75 if os.environ.get('V370_TSC') == 'fast' else 4
-            tsc = 0x1000 + int((h.insn + gz['insn']) * _carpan)
+            _tsm = os.environ.get('V370_TSC', '')
+            try:
+                _carpan = float(_tsm) if _tsm else 4
+            except ValueError:
+                _carpan = 0.75 if _tsm == 'fast' else 4
+            try:
+                _tscbase = int(os.environ.get('V370_TSCBASE', '0'), 16)
+            except ValueError:
+                _tscbase = 0
+            tsc = _tscbase + 0x1000 + int((h.insn + gz['insn']) * _carpan)
             uc.reg_write(UC_X86_REG_RAX, tsc & 0xFFFFFFFF)
             uc.reg_write(UC_X86_REG_RDX, (tsc >> 32) & 0xFFFFFFFF)
             uc.reg_write(UC_X86_REG_RIP, addr + 2)
@@ -808,6 +816,59 @@ def main():
     # VERDICT-FORCE: penceredeki cmp/test'leri atla + ZF=1 (eşit) yaz
     ZF_LO = int(os.environ.get('V373_ZFLO', '0'))
     ZF_HI = int(os.environ.get('V373_ZFHI', '0'))
+    # V374: PUSHFD-FORCE — penceredeki her pushfd/pushf ÖNCESI EFLAGS'a ZF=1/CF=0/SF=0 yaz
+    # (talimat ATLANMAZ — itilen bayrak sözcüğü 'eşit' taşır; native akış ve veri bozulmaz)
+    ZFPF = os.environ.get('V373_ZFPF', '0') == '1'
+    # V374b: ZFACC — penceredeki 'add edx,<reg32>' vAdd'ları SONUÇ=0 ile çalıştır:
+    # EDX=0 yaz + bayrakları 'sonuç sıfır' kur (ZF=1,CF=0,SF=0,OF=0,PF=1).
+    # Gerçek geçişte H_i + E_i = 0 olduğundan akümülatör ÇÍFTLİK durumla birebir uyuşur.
+    ZFACC = os.environ.get('V373_ZFACC', '0') == '1'
+    # V374c: VADDLOG — penceredeki vAdd'ların işlenenlerini logla (zorlama YOK, saf gözlem)
+    # [esi]=beklenen dword, [esi+4]=akümülatör → 9 checkpoint'in tam tablosu
+    # KENDİ pencere env'leri (V373_ZFLO ile çakışmasın — zorlama açmasın!)
+    VADDLOG = os.environ.get('V373_VADDLOG', '0') == '1'
+    VL_LO = int(os.environ.get('V373_VLLO', '0')) or ZF_LO
+    VL_HI = int(os.environ.get('V373_VLHI', '0')) or ZF_HI
+    # V374: OEP avı olay beklemeden bu talimattan sonra başlar
+    OEPFROM = int(os.environ.get('V373_OEPFROM', '0'))
+    # V374: IAT bölgesi yazma günlüğü (import çözümleme avı)
+    IATLOG = os.environ.get('V373_IATLOG', '0') == '1'
+    IAT_VA = 0x105CD000 if 'mobware' in DLL.lower() else 0x10505000   # IAT sayfası
+    # V374d: EIP-kancalı yazmaç günlükçüsü — V373_EIPLOG=0xAABBCC (tek EIP, her tetikte yaz)
+    EIPLOG = int(os.environ.get('V373_EIPLOG', '0'), 16)
+    EIPLOG_MAX = int(os.environ.get('V373_EIPLOGMAX', '5000'))
+    # V375: çoklu-EIP yazmaç dökümü — V373_EIPS=0xaa,0xbb,... (+ V373_EIPSLO/HI pencere)
+    EIPS = [int(v.strip(), 16) for v in os.environ.get('V373_EIPS', '').split(',') if v.strip()]
+    EIPS_SET = set(EIPS)
+    EIPS_LO = int(os.environ.get('V373_EIPSLO', '0'))
+    EIPS_HI = int(os.environ.get('V373_EIPSHI', '0'))
+    if EIPS:
+        log_yaz(f"[V375] EIPS: {len(EIPS)} EIP kancalandı, pencere=[{EIPS_LO:,},{EIPS_HI:,}]")
+    # V375: VERDICT-FORCE — cerrahi OK-yolu geçişi (dosya crack'i telafi)
+    # VFORCE=a: xor ecx,ebx'den önce EBX ← VKEY (anahtar-diverjans hipotezi)
+    # VFORCE=b: cmp'de ECX ← 0x5c454bb9 (w-patch'lenmiş hipotezi; ZF doğal 1)
+    # Tetik koşulu: ESI/slot kimliği (handler çok kez çalışır — SADECE verdict anında!)
+    VFORCE = os.environ.get('V373_VFORCE', '')
+    VKEY = int(os.environ.get('V373_VKEY', '0x79d9bb98'), 16)
+    VSLOT = int(os.environ.get('V373_VSLOT', '0x10615b63'), 16)
+    if VFORCE:
+        log_yaz(f"[V375] VFORCE={VFORCE} VKEY=0x{VKEY:08x} VSLOT=0x{VSLOT:08x} — cerrahi OK-yolu")
+    # V375: KEYLOG — penceredeki EBX (rolling anahtar) değişimleri + rdtsc siteleri
+    # Amaç: verdict anahtarının zehirlenme NOKTASINI bulmak.
+    # Kayıt: (yazan_insn, yazan_EIP, yeni_EBX, ESI, EBP) — değişim SONRAKİ talimatta görünür,
+    # bu yüzden 'kl_prev' (önceki talimat) yazan olarak kaydedilir.
+    KEYLOG = os.environ.get('V373_KEYLOG', '0') == '1'
+    KL_LO = int(os.environ.get('V373_KLLO', '0'))
+    KL_HI = int(os.environ.get('V373_KLHI', '0'))
+    V3['keylog'] = []
+    V3['kl_last'] = None
+    V3['kl_prev'] = (0, 0)
+    V3['rdtsc_log'] = []
+    if KEYLOG:
+        log_yaz(f"[V375] KEYLOG: EBX zinciri [{KL_LO:,},{KL_HI:,}] + rdtsc siteleri")
+    # V374e: DEĞER-İZLEME — bu değerler herhangi bir yazmaçta göründüğünde kaydet (ilk N)
+    VALWATCH = [int(v, 16) for v in os.environ.get('V373_VALWATCH', '').split(',') if v.strip()]
+    VALWATCH_MAX = int(os.environ.get('V373_VALWATCHMAX', '40'))
     # CERRAHİ MOD: sadece beklenen sabit taşıyan cmp/test'ler zorlanır
     ZF_EXPECT = set()
     for _v in os.environ.get('V373_ZFEXPECT', '').split(','):
@@ -1026,6 +1087,10 @@ def main():
             v3_karar_ani(uc, address, value)
         if BASE <= address < BASE + 0xC100000:
             V3['page_writes'][address & ~0xFFF] += 1
+        # V374: IAT bölgesi yazmaları — import çözümleme (değer = çözülen API/shim adresi)
+        if IATLOG and IAT_VA <= address < IAT_VA + 0x2000 and len(V3.setdefault('iat_yaz', [])) < 4000:
+            V3['iat_yaz'].append((h.insn, address, size, value & 0xFFFFFFFF,
+                                  uc.reg_read(UC_X86_REG_EIP)))
         # V372m: karar penceresinde VM-yığını yazmaları
         if 130_000_000 < h.insn < 141_000_000 and 0x2f6000 <= address < 0x2f8000 \
            and size == 4 and len(iz.setdefault('stack_yazma', [])) < 30000:
@@ -1119,6 +1184,7 @@ def main():
 
     # 2) MessageBoxW/A shim çağrısı → olay (mobware yolu)
     _orig_disp2 = h._dispatch_api
+    V3['api_insn'] = []      # V375: (insn, fname, args, ret) — TÜM API çağrıları
 
     def disp2(uc, addr):
         ent = h.shim_map.get(addr)
@@ -1139,6 +1205,16 @@ def main():
                 v3_olay(uc, ent[0], metin)
             except Exception:
                 v3_olay(uc, ent[0], '(metin okunamadı)')
+        # V375: API çağrısı insn kaydı (dönüş DEĞERİ ile — retv sonrası yakalanamaz,
+        # bu yüzden argümanlar + çağrı anı; dönüş için api_log'a güven)
+        if ent and len(V3['api_insn']) < 3000:
+            try:
+                esp = uc.reg_read(UC_X86_REG_ESP)
+                _na = _argc_for(ent[0].lower())
+                _args = [struct.unpack('<I', uc.mem_read(esp + 4 + i * 4, 4))[0] for i in range(_na)]
+            except Exception:
+                _args = []
+            V3['api_insn'].append((h.insn, ent[0], ent[1], _args))
         return _orig_disp2(uc, addr)
     h._dispatch_api = disp2
 
@@ -1160,6 +1236,17 @@ def main():
         if h.insn >= V3['snap_sonraki']:
             v3_snapshot(uc, V3['snap_sonraki'])
             V3['snap_sonraki'] += SNAPSTEP
+            # V374: sigorta — her 5M talimatta kısa durum dosyası (timeout olursa veri kalır)
+            if h.insn % 5_000_000 < SNAPSTEP:
+                try:
+                    json.dump(dict(insn=h.insn, zfpf=V3.get('zfpf_sayac', 0),
+                                   zfacc=V3.get('zfacc_sayac', 0),
+                                   oep=V3['text_eip'][:20],
+                                   iat_yaz=V3.get('iat_yaz', [])[-200:],
+                                   olay=V3['olay_tipi']),
+                              open(os.path.join(OUTDIR, f'{TAG}_canli.json'), 'w'))
+                except Exception:
+                    pass
         for _insn, _src, _dst, _cfg in SYNC_LIST:
             if h.insn >= _insn and _insn not in V3['sync_yapildi']:
                 V3['sync_yapildi'].add(_insn)
@@ -1170,7 +1257,7 @@ def main():
                             f"(kaynak 0x{_src:08x}, cfg={_cfg})")
                 except Exception as e:
                     log_yaz(f"[V373] SYNC HATA: {e}")
-        if V3['olay_oldu'] and len(V3['text_eip']) < 400:
+        if (V3['olay_oldu'] or (OEPFROM and h.insn >= OEPFROM)) and len(V3['text_eip']) < 400:
             _r = addr - BASE
             for _n, _lo, _hi in SECS[:3]:          # .text/.rdata/.data = OEP bölgesi
                 if _lo <= _r < _hi:
@@ -1179,6 +1266,130 @@ def main():
                         log_yaz(f"[V373] *** OEP ADAYI: 0x{addr:08x} (RVA 0x{_r:06x}) "
                                 f"@insn#{h.insn:,} — olay sonrası İLK .text kodu! ***")
                     break
+        # V374e: DEĞER-İZLEME — izlenen değer yazmaçlarda göründü mü? (ilk doğuş anı avı)
+        if VALWATCH and len(V3.setdefault('valwatch', [])) < VALWATCH_MAX:
+            _vw = {k: uc.reg_read(getattr(sys.modules['unicorn.x86_const'], f'UC_X86_REG_{k}'))
+                   for k in ('EAX', 'EBX', 'ECX', 'EDX', 'ESI', 'EDI', 'EBP', 'ESP')}
+            for _k, _v in _vw.items():
+                if _v in VALWATCH:
+                    V3['valwatch'].append((h.insn, addr, _k, _v))
+                    if len(V3['valwatch']) <= 30:
+                        log_yaz(f"[V374-VW] #{h.insn:,} 0x{addr:08x}: {_k}={_v:#010x} "
+                                f"(kayıt #{len(V3['valwatch'])})")
+                    break
+        # V374d: EIP-kancalı yazmaç günlükçüsü (segment listesi vb.)
+        if EIPLOG and addr == EIPLOG and len(V3.setdefault('eiplog', [])) < EIPLOG_MAX:
+            V3['eiplog'].append((h.insn, addr,
+                                 uc.reg_read(UC_X86_REG_EAX), uc.reg_read(UC_X86_REG_EBX),
+                                 uc.reg_read(UC_X86_REG_ECX), uc.reg_read(UC_X86_REG_EDX),
+                                 uc.reg_read(UC_X86_REG_ESI), uc.reg_read(UC_X86_REG_EDI),
+                                 uc.reg_read(UC_X86_REG_EBP), uc.reg_read(UC_X86_REG_ESP)))
+        # V375: çoklu-EIP yazmaç dökümü
+        if EIPS_SET and addr in EIPS_SET and (not EIPS_LO or EIPS_LO <= h.insn <= EIPS_HI) \
+                and len(V3.setdefault('eips_log', [])) < EIPLOG_MAX:
+            V3['eips_log'].append((h.insn, addr,
+                                   uc.reg_read(UC_X86_REG_EAX), uc.reg_read(UC_X86_REG_EBX),
+                                   uc.reg_read(UC_X86_REG_ECX), uc.reg_read(UC_X86_REG_EDX),
+                                   uc.reg_read(UC_X86_REG_ESI), uc.reg_read(UC_X86_REG_EDI),
+                                   uc.reg_read(UC_X86_REG_EBP), uc.reg_read(UC_X86_REG_ESP)))
+        # V375: KEYLOG — EBX değişimi tespiti (yazan = önceki talimat) + rdtsc sitesi
+        if KEYLOG and KL_LO <= h.insn <= KL_HI:
+            try:
+                _ebx = uc.reg_read(UC_X86_REG_EBX)
+                if _ebx != V3['kl_last']:
+                    if V3['kl_last'] is not None:
+                        V3['keylog'].append((V3['kl_prev'][0], V3['kl_prev'][1], _ebx,
+                                             uc.reg_read(UC_X86_REG_ESI),
+                                             uc.reg_read(UC_X86_REG_EBP)))
+                    V3['kl_last'] = _ebx
+                V3['kl_prev'] = (h.insn, addr)
+                if size == 2:
+                    _rb = bytes(uc.mem_read(addr, 2))
+                    if _rb == b'\x0f\x31':
+                        V3['rdtsc_log'].append((h.insn, addr))
+            except Exception:
+                pass
+        # V375: VERDICT-FORCE — cerrahi OK-yolu (tek atım, kimlikli tetik)
+        if VFORCE and not V3.get('vforce_done'):
+            try:
+                if VFORCE == 'a' and addr == 0x1060b37a \
+                        and uc.reg_read(UC_X86_REG_ESI) == VSLOT:
+                    uc.reg_write(UC_X86_REG_EBX, VKEY)
+                    V3['vforce_done'] = True
+                    log_yaz(f"[V375] ★VFORCE-A: EBX ← 0x{VKEY:08x} @#{h.insn:,} 0x1060b37a "
+                            f"(verdict fetch, ESI=0x{VSLOT:08x}) — OK yolu tasarım anahtarıyla!")
+                elif VFORCE == 'b' and addr == 0x1077055c \
+                        and uc.reg_read(UC_X86_REG_EBX) == 0xf3faa6e0:
+                    uc.reg_write(UC_X86_REG_ECX, 0x5c454bb9)
+                    V3['vforce_done'] = True
+                    log_yaz(f"[V375] ★VFORCE-B: ECX ← 0x5c454bb9 @#{h.insn:,} 0x1077055c "
+                            f"(cmp — ZF doğal 1) — OK yolu bizim anahtar + tasarım değeriyle!")
+            except Exception:
+                pass
+        # V374c: VADDLOG — penceredeki vAdd işlenenlerini kaydet (EDX=[esi]=beklenen,
+        # EAX=[esi+4]=akümülatör; sonuç ve bayraklar degismez)
+        if VADDLOG and VL_LO and VL_LO <= h.insn <= VL_HI:
+            try:
+                # V375 hız: opcode önfiltre
+                #   03 /r: ADD r32(dest=reg), r/m32 → add edx,X: reg=010 → modrm 11_010_xxx → (b1&0xF8)==0xD0
+                #   01 /r: ADD r/m32(dest=rm), r32 → add edx,X: rm=010  → modrm 11_xxx_010 → (b1&0xC7)==0xC2
+                _b2 = bytes(uc.mem_read(addr, 2))
+                if ((_b2[0] == 0x03 and (_b2[1] & 0xF8) == 0xD0) or
+                        (_b2[0] == 0x01 and (_b2[1] & 0xC7) == 0xC2)):
+                    insn = next(md32.disasm(bytes(uc.mem_read(addr, 12)), addr))
+                    if insn.mnemonic == 'add' and insn.op_str in (
+                            'edx, ecx', 'edx, eax', 'edx, ebx', 'edx, esi', 'edx, edi',
+                            'edx, ebp', 'edx, esp', 'edx, edx'):
+                        _esi = uc.reg_read(UC_X86_REG_ESI)
+                        try:
+                            _s0 = struct.unpack('<I', bytes(uc.mem_read(_esi, 4)))[0]
+                            _s1 = struct.unpack('<I', bytes(uc.mem_read(_esi + 4, 4)))[0]
+                        except Exception:
+                            _s0 = _s1 = 0
+                        V3.setdefault('vadd_log', []).append(
+                            (h.insn, addr, uc.reg_read(UC_X86_REG_EDX), uc.reg_read(UC_X86_REG_EAX),
+                             _s0, _s1, _esi))
+                        log_yaz(f"[V374-VADDLOG] #{h.insn:,} 0x{addr:08x}: add {insn.op_str} "
+                                f"EDX={uc.reg_read(UC_X86_REG_EDX):#010x} EAX={uc.reg_read(UC_X86_REG_EAX):#010x} "
+                                f"[esi]={_s0:#010x} [esi+4]={_s1:#010x} esi={_esi:#x}")
+            except Exception:
+                pass
+        # V374b: ZFACC — vAdd (add edx,<reg32>) pencerede SONUÇ=0 ile çalışır
+        # (atlama + EDX=0 + bayraklar sıfır-sonuç; akümülatör ve VM bayrak slotu tutarlı kalır)
+        if ZFACC and ZF_LO and ZF_LO <= h.insn <= ZF_HI:
+            try:
+                insn = next(md32.disasm(bytes(uc.mem_read(addr, 12)), addr))
+                if insn.mnemonic == 'add' and insn.op_str in (
+                        'edx, ecx', 'edx, eax', 'edx, ebx', 'edx, esi', 'edx, edi',
+                        'edx, ebp', 'edx, esp', 'edx, edx'):
+                    uc.reg_write(UC_X86_REG_EDX, 0)
+                    efl = uc.reg_read(UC_X86_REG_EFLAGS)
+                    efl = (efl | 0x40 | 0x4) & ~0x1 & ~0x80 & ~0x400  # ZF=1,PF=1,CF=0,SF=0,OF=0
+                    uc.reg_write(UC_X86_REG_EFLAGS, efl)
+                    uc.reg_write(UC_X86_REG_EIP, addr + insn.size)
+                    V3['zfacc_sayac'] = V3.get('zfacc_sayac', 0) + 1
+                    if V3['zfacc_sayac'] <= 12:
+                        log_yaz(f"[V374-ZFACC] #{h.insn:,} 0x{addr:08x}: add {insn.op_str} "
+                                f"→ EDX=0 + sıfır-bayrakları (toplam {V3['zfacc_sayac']})")
+                    return
+            except Exception:
+                pass
+        # V374: PUSHFD-FORCE — penceredeki pushfd/pushf öncesi EFLAGS'a 'eşit' yaz.
+        # Talimat normal çalışır; itilen bayrak sözcüğü (VM bayrak slotuna giden) ZF=1 taşır.
+        # Native EFLAGS yalnız bir sonraki bayrak-yazan talimata kadar etkilenir.
+        if ZFPF and ZF_LO and ZF_LO <= h.insn <= ZF_HI:
+            try:
+                insn = next(md32.disasm(bytes(uc.mem_read(addr, 12)), addr))
+                if insn.mnemonic in ('pushfd', 'pushf'):
+                    efl = uc.reg_read(UC_X86_REG_EFLAGS)
+                    efl = (efl | 0x40) & ~0x1 & ~0x80 & ~0x400   # ZF=1, CF=0, SF=0, OF=0
+                    uc.reg_write(UC_X86_REG_EFLAGS, efl)
+                    V3['zfpf_sayac'] = V3.get('zfpf_sayac', 0) + 1
+                    if V3['zfpf_sayac'] <= 12:
+                        log_yaz(f"[V374-ZFPF] #{h.insn:,} 0x{addr:08x}: pushfd → EFLAGS ZF=1 "
+                                f"(toplam {V3['zfpf_sayac']})")
+            except Exception:
+                pass
         # V373: VERDICT-FORCE — cmp/test'i ATLA, ZF=1 CF=0 yaz (eşit sonucu)
         # CERRAHİ: operand yazmaçlarından biri ZF_EXPECT sabitini taşıyorsa YALNIZ o zorlanır
         # BYTE-MOD (ZF_BYTE=1): yalnız 8-bit yazmaç çifti karşılaştırmaları zorlanır
@@ -1317,11 +1528,40 @@ def main():
                 f"ilk 10: {[(f'#{n:,}', hex(a)) for n, a in V3['text_eip'][:10]]}")
     else:
         log_yaz("[V373] OEP AVI: olay sonrası .text'e giriş YOK (deşifre tetiklenmedi)")
+    # V374: IAT yazma günlüğü + zfpf sayacı dökümü
+    if V3.get('iat_yaz'):
+        json.dump([(n, hex(a), s, hex(v), hex(e)) for n, a, s, v, e in V3['iat_yaz']],
+                  open(os.path.join(OUTDIR, f'{TAG}_iat_yaz.json'), 'w'))
+        log_yaz(f"[V374] IAT YAZMALARI: {len(V3['iat_yaz'])} kayıt → {TAG}_iat_yaz.json — "
+                f"ilk 10: {[(f'#{n:,}', hex(a), hex(v)) for n, a, s, v, e in V3['iat_yaz'][:10]]}")
+    if V3.get('eiplog'):
+        json.dump([(n, hex(a), hex(r0), hex(r1), hex(r2), hex(r3), hex(r4), hex(r5), hex(r6), hex(r7))
+                   for n, a, r0, r1, r2, r3, r4, r5, r6, r7 in V3['eiplog']],
+                  open(os.path.join(OUTDIR, f'{TAG}_eiplog.json'), 'w'))
+        log_yaz(f"[V374] EIPLOG: {len(V3['eiplog'])} kayıt → {TAG}_eiplog.json")
+    if V3.get('eips_log'):
+        log_yaz(f"[V375] EIPS: {len(V3['eips_log'])} kayıt → {TAG}_eips_log.json")
+        json.dump(V3['eips_log'], open(os.path.join(OUTDIR, f'{TAG}_eips_log.json'), 'w'))
+    if V3.get('keylog'):
+        log_yaz(f"[V375] KEYLOG: {len(V3['keylog'])} EBX değişimi → {TAG}_keylog.json")
+        json.dump(V3['keylog'], open(os.path.join(OUTDIR, f'{TAG}_keylog.json'), 'w'))
+    if V3.get('rdtsc_log'):
+        log_yaz(f"[V375] RDTSC: {len(V3['rdtsc_log'])} okuma → {TAG}_rdtsc.json")
+        json.dump(V3['rdtsc_log'], open(os.path.join(OUTDIR, f'{TAG}_rdtsc.json'), 'w'))
+    if V3.get('api_insn'):
+        log_yaz(f"[V375] API-INSN: {len(V3['api_insn'])} çağrı → {TAG}_api_insn.json")
+        json.dump(V3['api_insn'], open(os.path.join(OUTDIR, f'{TAG}_api_insn.json'), 'w'))
+    if V3.get('zfpf_sayac'):
+        log_yaz(f"[V374] ZFPF: toplam {V3['zfpf_sayac']} pushfd bayrak-zorlaması uygulandı")
+    if V3.get('zfacc_sayac'):
+        log_yaz(f"[V374] ZFACC: toplam {V3['zfacc_sayac']} vAdd sıfır-sonuç zorlaması uygulandı")
     json.dump(dict(tag=TAG, dll=os.path.basename(DLL), olay=V3['olay_tipi'],
                    olay_insn=V3['olay_insn'], olay_metin=V3['olay_metin'],
                    insn=h.insn, crash=str(h.crash),
                    oep_adaylari=[(n, hex(a)) for n, a in V3['text_eip'][:50]],
                    sync=sorted(V3['sync_yapildi']),
+                   zfpf=V3.get('zfpf_sayac', 0),
+                   iat_yaz=[(n, hex(a), s, hex(v), hex(e)) for n, a, s, v, e in V3.get('iat_yaz', [])][:2000],
                    eax=hex(h.uc.reg_read(UC_X86_REG_EAX))),
               open(os.path.join(OUTDIR, f'{TAG}_ozet.json'), 'w'), indent=1)
 
