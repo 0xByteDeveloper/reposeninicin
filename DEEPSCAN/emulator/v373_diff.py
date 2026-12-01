@@ -848,11 +848,15 @@ def main():
     # VFORCE=a: xor ecx,ebx'den önce EBX ← VKEY (anahtar-diverjans hipotezi)
     # VFORCE=b: cmp'de ECX ← 0x5c454bb9 (w-patch'lenmiş hipotezi; ZF doğal 1)
     # Tetik koşulu: ESI/slot kimliği (handler çok kez çalışır — SADECE verdict anında!)
+    # VFORCE=g: GENEL mod — VADDR'de VESI eşitken EBX ← VKEY (her DLL için)
     VFORCE = os.environ.get('V373_VFORCE', '')
     VKEY = int(os.environ.get('V373_VKEY', '0x79d9bb98'), 16)
     VSLOT = int(os.environ.get('V373_VSLOT', '0x10615b63'), 16)
+    VADDR = int(os.environ.get('V373_VADDR', '0'), 16)
+    VESI = int(os.environ.get('V373_VESI', '0'), 16)
     if VFORCE:
-        log_yaz(f"[V375] VFORCE={VFORCE} VKEY=0x{VKEY:08x} VSLOT=0x{VSLOT:08x} — cerrahi OK-yolu")
+        log_yaz(f"[V375] VFORCE={VFORCE} VKEY=0x{VKEY:08x} VSLOT=0x{VSLOT:08x} "
+                f"VADDR=0x{VADDR:08x} VESI=0x{VESI:08x} — cerrahi OK-yolu")
     # V375: KEYLOG — penceredeki EBX (rolling anahtar) değişimleri + rdtsc siteleri
     # Amaç: verdict anahtarının zehirlenme NOKTASINI bulmak.
     # Kayıt: (yazan_insn, yazan_EIP, yeni_EBX, ESI, EBP) — değişim SONRAKİ talimatta görünür,
@@ -1312,7 +1316,12 @@ def main():
         # V375: VERDICT-FORCE — cerrahi OK-yolu (tek atım, kimlikli tetik)
         if VFORCE and not V3.get('vforce_done'):
             try:
-                if VFORCE == 'a' and addr == 0x1060b37a \
+                if VFORCE == 'g' and addr == VADDR and uc.reg_read(UC_X86_REG_ESI) == VESI:
+                    uc.reg_write(UC_X86_REG_EBX, VKEY)
+                    V3['vforce_done'] = True
+                    log_yaz(f"[V375] ★VFORCE-G: EBX ← 0x{VKEY:08x} @#{h.insn:,} 0x{VADDR:08x} "
+                            f"(ESI=0x{VESI:08x}) — cerrahi anahtar!")
+                elif VFORCE == 'a' and addr == 0x1060b37a \
                         and uc.reg_read(UC_X86_REG_ESI) == VSLOT:
                     uc.reg_write(UC_X86_REG_EBX, VKEY)
                     V3['vforce_done'] = True

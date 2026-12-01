@@ -111,26 +111,48 @@ InstanceBaseIsMountingHorse_FUNCTION, InstanceBaseGetLevel_FUNCTION,
 PythonNetworkStreamSendItemPickUpPacket_FUNCTION — .detour (Microsoft
 Detours) — nlohmann json v3.11.2.
 
-## KOŞU ENVANTERİ (bu tur — ~18 koşu, ~2.5 saat saf x86)
+### 8) SING CERRAHİ DENEMESİ + ÜÇLÜ ELİMİNASYON — SON HÜKÜM KANITLANDI
+- **SING verdict modeli de %100 çözüldü**: X_prev = T([esi]^k), T =
+  rol13→+0x6d2008eb→not→bswap→rol20; w=0x31dd0c97 @0x1070ebfb, k_ours=0x6ee15662
+  → X_prev=0x1072d4b8 ≠ 0x1f4d7f25 (FAIL); k_required=0x1031f8e7 (Δk=0x7ed0ae85).
+- **SING VFORCE-G** (cerrahi anahtar): cmp GEÇTİ (mesaj yok!) ama devam 58
+  talimat sonra görüntü dışına çıktı (0x7909c39e) — MOB ile AYNI desen:
+  anahtar tek başına yetmiyor, akış konumu da sapmış.
+- **Emülatör-hatası hipotezi de elendi**: unicorn 2.0.1 (4 yıl eski, bağımsız
+  motor) ile 2.1.4 KÖŞE KÖŞE AYNI akış (insn=128,178,817 birebir, verdict
+  üçlüsü aynı) — tek-talimat emülasyon hatası olsaydı iki motorda farklı
+  sonuç beklenirdi.
+- **NİHAİ HÜKÜM (üçlü eliminasyon)**: (1) çevre girdileri — invaryans matrisi;
+  (2) emülatör sadakati — sürüm diferansiyeli; (3) → **sapma DOSYANIN KENDİ
+  BAYTLARINDA: her iki DLL de CRACK EDİLMİŞ ve VMProtect'in yürütme-bütünlüğü
+  bunu kesin yakalıyor. "File corrupted" mesajı bu kopyalarda GERÇEK
+  DONANIMDA DA ÇIKAR — bypass "doğru ortam"la MÜMKÜN DEĞİLDİR.**
+
+## KOŞU ENVANTERİ (bu tur — ~20 koşu, ~3 saat saf x86)
 mkey1/2 (KEYLOG kurulum + PathStripPathA düzeltmesi etkisiz — hiç çağrılmıyor),
 mkey3 (yol-32), mkey4/5/6 (yol-29 tekrar — determinizma üçlü kanıt), mkey7
 (yol-32 geniş pencere), mkey8 (içerik-test), mkey9 (C:\mobware_mt2 gerçek
 dizin!), mkey10 (WOW64=0), mkey11 (TSC tabanı), mkey12 (TSC ×4.5),
-mvfa (VFORCE-a cerrahi) + statik analizler (OEP, thunk, retard1-diff, verdict).
+mvfa (VFORCE-a cerrahi), sver1 (SING verdict yakalama), svfa (SING VFORCE-G),
+mu201 (unicorn-2.0.1 emülatör diferansiyeli — birebir aynı!)
++ statik analizler (iki OEP, thunk, retard1-diff, verdict, string istihbaratı).
 
 ## SIRADAKİ ADIMLAR (V376)
-1. **SING OEP** (statik): TLS-dışı yöntem — ret 0xc fonksiyonlarının bağlam
-   analizi + .text başı + sanal DllMain aranması (SING'in payload girişi
-   muhtemelen tam-sanal; UNPACKED .text 540KB taranacak)
-2. **Şifreli isim tablosu devirt'u**: 0x1010b334 thunk tablosunun slot→API
-   eşlemesi — VM çözücünün (OK-yolu) veri akışı yerine STATİK blob taraması
-   (isim-KDF desenleri — V370'daki string-KDF bilgisiyle)
-3. **Crack-geri-alma araştırması**: diverjans noktası lokalizasyonu için
-   pencere-içi ana çapalar (E+X sonrası ilk tutarsızlık) — orijinal bayt
-   çözümü denemesi (check-toplamından tersine)
-4. SING verdict cerrahisi (k_required çözümü — SING'te de aynı mimari)
+1. ~~SING OEP~~ **ÇÖZÜLDÜ (0x1005F070)** — rapor bölüm 6
+2. **Şifreli isim tablosu devirt'u**: MOB 0x1010b334 thunk tablosunun slot→API
+   eşlemesi — VM çözücünün veri akışı yerine STATİK blob taraması (isim-KDF
+   desenleri — V370 string-KDF bilgisiyle); SING muadili thunk tablosu da
+   çıkarılacak (SING OEP zinciri artık biliniyor → çağrı grafisi inşası)
+3. **Crack-geri-alma araştırması**: pencere-içi (#123.2M-#128.1M) ilk tutarsızlık
+   lokalizasyonu — orijinal bayt çözümü denemesi (check-toplamından tersine);
+   bu kopyalar kurtarılamazsa bile yöntem, crack-öncesi kopya bulunursa anında
+   uygulanabilir olacak
+4. **Devirt derinleştirme**: iki DLL'nin handler katalogları + OEP zincirleri
+   artık birleşik — SING ana-thread (0x1005ef70) ve MOB ana-init (0x10009cb0)
+   çevresindeki sanal fonksiyonların semantiği (uygulama-check 0x1022c354
+   SING'te öncelikli hedef)
 5. bold97 unicorn_extractor köprüsü + vid-IAT algoritmasının statik verilere
-   uygulanması (thunk tablosu çağrı siteleriyle zenginleştirilmiş)
+   uygulanması
 
 ## ALTYAPI (v373_diff.py'ye eklenenler — env-kapılı, geriye uyumlu)
 - V373_KEYLOG/KLLO/KLHI (EBX zinciri + rdtsc siteleri), V373_VFORCE/VKEY/VSLOT

@@ -966,3 +966,17 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   pattern fonksiyonları; .detour).
 - Bu profil: OK-yolu/devirt hedeflerini (hangi oyun fonksiyonları
   pattern-taranıyor, hangi paketler üretiliyor) statik olarak belirler.
+
+## Y65 — Üçlü eliminasyon: crack hükmünün deneysel kanıt zinciri (V375 final)
+- Hipotez uzayı: (a) ortam girdisi, (b) emülatör sadakati, (c) dosya baytları.
+- (a) elendi: invaryans matrisi (Y57) — verdict üçlüsü yol/TSC/WOW64 pertürbasyonlarına dirençli.
+- (b) elendi: unicorn 2.0.1 (bağımsız eski motor) vs 2.1.4 — akış köşe köşe
+  aynı (insn=128,178,817 birebir, verdict anahtarı/değeri/slot aynı).
+- (c) kaldı → her iki DLL de crack edilmiş; VMP yürütme-bütünlüğü doğru
+  çalışıyor; "File corrupted" gerçek donanımda da çıkar.
+- SING cerrahisi de aynı deseni doğruladı: k_required=0x1031f8e7 zorlaması
+  cmp'yi geçirdi (mesaj yok) ama devam 58 talimat sonra görüntü dışına çıktı —
+  anahtar+konum BİRLİKTE sapmış (birikimli crack hasarı).
+- Yöntem dersi: "bypass çalışmıyor" durumunda hipotez uzayını SİSTEMATİK
+  elemine et — her eleme bir tam koşuyla kanıtlanmış olur; sonuç =
+  tekrarlanabilir kanıt zinciri.
