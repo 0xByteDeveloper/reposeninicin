@@ -76,9 +76,40 @@ OEP avı → VM tablo hasadı → IAT rebuild (+ TSC ince-model, SING muadilleri
 | Bütünlük GEÇİŞ (bu kopyada) | imkânsız-crack | **imkânsız-crack** (kanıtlandı) |
 | Statik imaj + VM giriş listesi | %90 | %90 |
 | Handler taksonomisi | %80 | %80 |
-| **OEP** | sıradaki (TLS dizini şifreli) | **%100 — 0x10009EB0** |
+| **OEP** | **%100 — 0x1005F070** | **%100 — 0x10009EB0** |
+| **Uygulama profili (statik istihbarat)** | **%85** (özellik+protokol+konfig) | **%85** (özellik+veri dosyaları+pattern fonksiyonları) |
 | **Uygulama import mekânızması** | — | **%80** (thunk tablosu bulundu; slot→API eşlemesi OK-yolu/devirt bekliyor) |
 | Runtime deşifre + IAT rebuild | crack nedeniyle kapalı | crack nedeniyle kapalı (statik devirt yolu açık) |
+
+### 6) SING OEP DE ÇÖZÜLDÜ — 0x1005F070 (RVA 0x5F070)
+- TLS-VA düzeltmesi (pefile AddressOfIndex zaten VA — çift taban hatası düzeltildi) →
+  40 referans → CRT zinciri → thread-spawner (0x1005c880, `_beginthreadex` deseni:
+  mov edx,start_routine; mov ecx,arg; call) → **DllMain: 0x1005f070**
+- Kanıt: `cmp [ebp+0xc],1` (PROCESS_ATTACH) + hinstDLL + sanal thread-oluşturma
+  (0x102aa20c, start=0x1005ef70) + `mov eax,1; ret 0xc` — kusursuz DllMain.
+- Ana thread (0x1005ef70): SEH + security-cookie + **uygulama-seviyesi bütünlük
+  çek’i** (`call 0x1022c354; test al,al` — VMProtect'ten AYRI ikinci katman!) →
+  hata yolu: **"Got a problem with ya" / "Don't modify the dll ok?"** (yazarın
+  kendi tamper mesajı — .rdata'da açık metin!) → ExitProcess; OK yolu: C++ init →
+  iş-thread'leri → keep-alive döngüsü.
+- ÇALIŞAN THREAD (ret 4): 0x1005bd10 (TLS-init zinciri buradan iniyor).
+
+### 7) İKİ UYGULAMANIN TAM PROFİLİ (statik string istihbaratı)
+**SING (Singularity):** ImGui menülü Metin2 otomatik oynayıcı — özellik
+anahtarları: move_speed, attack_speed, auto_pickup, auto_fish, combo_hack,
+target_metins, auto_revive, auto_login(+char/bind num) — konfig: config/*.json,
+imgui.ini/imgui_log.txt — oturum açma: keybd_event F1/ESC + SetForegroundWindow
+— EKSİK protokol tablosu: HEADER_CG_LOGIN/ATTACK/CHAT/CHARACTER_MOVE/
+ITEM_PICKUP/USE_SKILL/… (40+ paket türü) — desen tarama ('pattern %s not
+found, waiting..').
+**MOB (mobware-v3):** ImGui DX11+Win32 menü — 'WaitHack Radius', 'Show Bosses',
+'Exploit Radius' — **AnyAngle pathfinding teleport** ('Path found from (%d,%d)
+to (%d,%d)', RTTI .?AVAnyAngleAlgorithm@@) — C:\mobware_mt2\points+mapsinfo
+veri dosyaları, desteklenen haritalar (metin2_map_c1/BayBlackSand/
+dawnmistwood/Mt_Thunder) — pattern-taranan oyun fonksiyonları:
+InstanceBaseIsMountingHorse_FUNCTION, InstanceBaseGetLevel_FUNCTION,
+PythonNetworkStreamSendItemPickUpPacket_FUNCTION — .detour (Microsoft
+Detours) — nlohmann json v3.11.2.
 
 ## KOŞU ENVANTERİ (bu tur — ~18 koşu, ~2.5 saat saf x86)
 mkey1/2 (KEYLOG kurulum + PathStripPathA düzeltmesi etkisiz — hiç çağrılmıyor),

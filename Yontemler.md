@@ -942,3 +942,27 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   (DEEPSCAN/emulator/v372_ntdll_win7.py vb.) — push disiplini kurtarıcı oldu.
 - Ders: her oturumun SONUNDA çalıştırma-zincirinin TAMAMINI (import edilen
   modüller dahil) push et.
+
+## Y63 — SING OEP: TLS-VA tuzağı + thread-spawner tırmanışı (V375 — SING ÇÖZÜLDÜ)
+- DERS (kritik): pefile'in TLS struct AddressOfIndex alanı zaten TAM VA'dir —
+  taban ekleme! (çift-taban hatası 0 referans üretir; ham değer 0x101b4c5c
+  .data içindedir). Düzeltince 40 referans bulundu.
+- Zincir: TLS-ref fonksiyonu → çağıran tırmanışı → `_beginthreadex` deseni
+  (mov edx,start_routine; mov ecx,arg; call) → thread-spawner'ın da çağıranı:
+  **DllMain 0x1005f070** (cmp [ebp+0xc],1 + ret 0xc — kusursuz imza).
+- Yazarın İKİNCİ bütünlük katmanı: ana thread 0x1005ef70 içinde
+  `call 0x1022c354; test al,al` — VMProtect'in yürütme-bütünlüğünden BAĞIMSIZ
+  uygulama çek'i; hata dizileri AÇIK METİN: "Got a problem with ya" /
+  "Don't modify the dll ok?" (.rdata 0x1014ceb4/0x1014cecc).
+- Yöntem dersi: string tablosu = en hızlı uygulama-profillendirme kapısı;
+  hata mesajları mimarinin (katmanlı koruma) haritasını verir.
+
+## Y64 — Statik uygulama istihbaratı (V375)
+- UNPACKED .rdata/.data string çıkarımı + anahtar-kelime sınıflandırması ile:
+  SING = ImGui'li otomatik-oynayıcı (move_speed/auto_fish/combo_hack/
+  auto_login; config/*.json; HEADER_CG_* protokol tablosu; keybd_event
+  oturum açma), MOB = ImGui DX11 menü + AnyAngle pathfinding teleport
+  (C:\mobware_mt2\ veri dosyaları; InstanceBase*/PythonNetworkStream*
+  pattern fonksiyonları; .detour).
+- Bu profil: OK-yolu/devirt hedeflerini (hangi oyun fonksiyonları
+  pattern-taranıyor, hangi paketler üretiliyor) statik olarak belirler.
