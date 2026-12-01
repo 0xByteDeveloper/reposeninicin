@@ -980,3 +980,84 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Yöntem dersi: "bypass çalışmıyor" durumunda hipotez uzayını SİSTEMATİK
   elemine et — her eleme bir tam koşuyla kanıtlanmış olur; sonuç =
   tekrarlanabilir kanıt zinciri.
+
+# V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU DEVİRT + PIVOT + ÇEKİ-DELTA ANALİZİ
+
+## YÖNTEM Y66 — İSİM-KDF'İN EMÜLATÖR İZİNDEN ÇÖZÜLMESİ (V376 — ANA KAPI AÇICI)
+- Soru: VMP import korumasının şifreli isim tablosu nasıl STATİK çözülür?
+- Adımlar: (1) NAMELOG kancası — GetModuleHandle/LoadLibrary/GetProcAddress çağrı
+  anında arg'daki string'i bellekten dök (KDF çıktısı stack'te!); (2) KDF pencere
+  kancası — erken fazda imaj okumalarını kaydet; (3) tam izden döngü gövdesini çıkar.
+- BULGU: isim-çözücü döngü = 21 talimat/karakter VMP-mutasyonlu x86:
+  `xor al,[edi+esi]` (şifreli bayt) → `mov [esi],al` (açık bayt) → `je` (NUL'da ÇIKIŞ —
+  bayraklar xor'dan!) → `mov eax,SEED` → `rol eax,cl` → `lea esi,[ebp+edx-0x104]` →
+  `add al,dl` → döngü. Junk: btr/bswap/bsr/cmc/stc/clc (16-bit ve bayrak-operasyonları).
+- FORMÜL: **dec[i] = ((rol32(SEED, i mod 32) & 0xFF) + i) ^ enc[i]** — NUL sonlandırmalı.
+  SEED dosya-başı: MOB=0x37A93A62, SING=0x343C3DC2 (döngüdeki `mov eax,imm32`'den).
+- Ders: "41.471 talimat/karakter" (Y42) ERROR-string KDF'siydi; isim-KDF'si 21 talimat/karakter
+  — VMP'te birden çok KDF katmanı var, her birinin kendi hızı ve tohumu vardır; ölçümü
+  hangi döngüye ait olduğunu doğrulamadan genelleme.
+
+## YÖNTEM Y67 — TAM-BLOB STATİK İSİM TARAMASI (her ofsetten çöz + kelime filtresi)
+- İsimler blob içinde DAĞINIK (kernel32@0x6dfb5f, ntdll@0xbd490c — kayıt işaretçileri şifreli)
+  → çözüm: TÜM bölüm baytlarını her ofsetten formülle çöz, geçerli NUL-sonlu kelimeyi
+  filtrele (harf-başlangıç + ≥%70 alfanümerik).
+- SONUÇ: MOB 521 isim/23 modül (SoftICE sürücü seti: sice/ntice/siwvid/iceext/syser +
+  sbiedll Sandboxie + CheckRemoteDebuggerPresent/IsDebuggerPresent + 11 Nt-API),
+  SING 444 isim/27 modül (api-ms-win-crt-×9, VCRUNTIME140, MSVCP140, d3dx9_43).
+- Kayıt zinciri (isim→slot eşlemesi) VMP bayt-decode'lı (xor/not/neg/sub-3/xor-0x73 rolling)
+  → tam sıralama devirt bekliyor; isim LİSTESİ kesin, modül-gruplaması uzamsal yakınlıkça
+  bulanık (manifest'te belirtildi).
+
+## YÖNTEM Y68 — CFG-GUARD AYRIMI: "thunk tablosu" yanılgısı (Y61 DÜZELTMESİ)
+- Y61'de "runtime-doldurulan import thunk tablosu" sanan .rdata slotları (MOB 0x1010b334
+  ×282 çağrı) aslında **Control Flow Guard** dispatch işaretçileri: desen =
+  `mov ecx,hedef; call [slot]; mov ecx,this; call hedef` ve slot değeri `ret 0`
+  (_guard_check_icall_nop) — CFG kapalıyken no-op doğrulayıcı.
+- Ders: yüzlerce dolaylı çağrı TEK slota gidiyorsa ve çağrı öncesi hedef ECX'ye taşınıyorsa
+  bu import değil CFG-guard'dır; gerçek importlar tamamen SANALLAŞTIRILMIŞTIR
+  (isim tablosu = gerçek import listesi; .text'te 0 IAT referansı bunu zaten söylüyordu).
+- SING muadilleri: 0x10086040/44/48/4c, 0x100860c8, 0x10086320 (CFG + gerçek global'ler).
+
+## YÖNTEM Y69 — PIVOT: bütünlük kararı SONRASI yapay çağrı (soğuk-çalıştırma)
+- Kapalı OK-yolunu atlamak için: koşu, bölümler deşifre olduktan sonraki bir talimat
+  noktasında (V376_PIVOT_AT) yürütmeyi istenen fonksiyona YÖNLENDİR (EIP←hedef,
+  taze ESP, sentinel dönüş adresi); dönüşte EAX yakalanır (sentinel FETCH-UNMAPPED =
+  temiz return), imaj okumaları = fonksiyonun okuma profili.
+- SING uygulama-check 0x1022c354 (yazarın 2. katmanı): 99.577 talimat VM koşusu →
+  **EAX=0 = BAŞARISIZ** (crack'i VMP'ten BAĞIMSIZ olarak bu katman da yakalıyor);
+  hash bölgesi .UzA0 0x1035f07a-0x1036c590 (~50KB, 4.401 farklı adres, çoğu tekil okuma).
+- MOB ana-init 0x10009cb0: init-flag → VM çağrıları (0x10163a82 erken-ret yolu,
+  0x10395ed6 sonuçlü) + 16-dword SSE anahtarı (0xb425ca74…) + .data tabloları
+  (0x10179af0: 2,8,9,a,10,11,12… indeks tablosu) → soğuk durumda 4,5M talimat sonra
+  sıfır-bölgeye savruldu (OK-yolunun kuracağı eksik durum bağımlılığı).
+- Ders: sanallaştırılmış fonksiyonların SEMANTİĞİ yapay çağrıyla profillenebilir;
+  dönüş değeri + okuma profili = davranışsal imza.
+
+## YÖNTEM Y70 — ÇEKİ-DELTA ANALİZİ: tasarım-değer kanıtı (çatlak lokalizasyonunda tuzak)
+- vAdd çekilerinin gerçek deseni: `add edx,eax` + AYNA ([esi]=EDX, [esi+4]=EAX);
+  EDX=E-tablo değeri, EAX=H (hesaplanan) → delta = E+H.
+- E-tabloların yapısı: MOB tablo-1 @0x6cf710 = anahtarlı CRC-SBOX prefiksi
+  (K3=0xd3406c50, perm bloklar [0,3,2,5,4,7,6,9,8…] — 60 giriş), tablo-2 @0x6d1ee0 =
+  tam SBOX (K2=0xf974f27c, 84 giriş prefiks + kod), SING tablosu @0x7284aa = gerçek
+  beklenen değerler (SBOX değil!). Ana SBOX @0x1075d7e0: 256/256 SAĞLAM, kimlik perm.
+- ÇAPRAZ-DLL DELTA KARŞILAŞTIRMASI: MOB tur-1 [+2604,+4,+8,-2070,-2070,-1],
+  SING tur-1 [+2612,+4,+8,+2069,+2069]; check2/3 (+4/+8) İKİ DLL'de birebir →
+  TASARIM değeri (çatlak olsaydı farklılıklar rastgele olurdu); -2070=~2069 (bit-dümlemi)
+  → motor ikiye bölünmüş yapı (pozitif/negatif tamamlama çiftleri).
+- SONUÇ: görünen TÜM çekiler GEÇİYOR (anahtar her çeki noktasında doğru);
+  çatlak görünümlerde DEĞİL — segment hash'leri doğrudan rolling-key'e karışıyor
+  (düz-metin beklenen-hash tablosu YOK — 512 E girişinin hiçbiri segment finaliyle
+  eşleşmiyor, 3/197 şans-dışı eşleşme hariç). Crack-geri-alma için CRC tersine
+  çevirme hedefi yok → anahtar-zinciri modellemesi gerekir.
+- Ders: "küçük delta = bozukluk" varsayımı tuzağı; tasarımda delta≠0 olabilir —
+  kanıt: çapraz-DLL birebirlik + bit-tamamlama çiftleri.
+
+## YÖNTEM Y71 — bold97 KÖPRÜSÜ + vid-IAT STATİK UYGULAMASI (genelleştirme)
+- bold97'in "yazmaç-XOR-yakalama"sı bizim karşılık: KDF döngüsündeki `mov eax,SEED`
+  talimatından tohumu yakala (v376_kosu_kdf.sh pencere koşusu) → tohumla tüm blob'u
+  statik tara (v376_bold97_kopru.py) → yeni bir VMP 3.9.4 DLL'si TEK KOMUTLA isim
+  envanterine çevrilebilir (pipeline belgelendi).
+- vid'in canlı --pid IAT izlemesi → statik karşılık: isim envanteri → modül-bazlı
+  import MANİFESTİ (mob/sing_import_manifesti.json) — IAT-rebuild verisi;
+  gerçek slot yazımı VM-çağrı-sitesi devirt'üne bağlı (kayıt zinciri şifreli).

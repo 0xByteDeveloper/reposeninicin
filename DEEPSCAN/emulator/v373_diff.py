@@ -999,6 +999,14 @@ def main():
     oncelikli_dokum = dict(ongate=False, songate=False)
 
     def on_rd(uc, access, address, size, value, ud):
+        # V376: KDF penceresi — imaj okumaları (şifreli isim baytları + SBOX erişimleri)
+        if V3.get('kdf_lo') and V3['kdf_lo'] <= h.insn <= V3['kdf_hi'] \
+           and BASE <= address < BASE + 0xC100000 and len(V3['kdf_reads']) < 400000:
+            try:
+                _kv = int.from_bytes(bytes(uc.mem_read(address, min(size, 4))), 'little')
+            except Exception:
+                _kv = -1
+            V3['kdf_reads'].append((h.insn, address, _kv, uc.reg_read(UC_X86_REG_EIP)))
         # V373: KARAR PENCERESİ imaj okumaları — beklenen-hash blob'dan okunuyor!
         if STR_LO and W_LO <= h.insn <= W_HI and BASE <= address < BASE + 0xC100000 \
            and len(V3['vw_reads']) < 300000:
@@ -1189,6 +1197,27 @@ def main():
     # 2) MessageBoxW/A shim çağrısı → olay (mobware yolu)
     _orig_disp2 = h._dispatch_api
     V3['api_insn'] = []      # V375: (insn, fname, args, ret) — TÜM API çağrıları
+    # V376: NAMELOG — isim taşıyan API çağrılarının string dökümü (isim-KDF avı)
+    V3['namelog'] = os.environ.get('V376_NAMELOG', '0') == '1'
+    V3['namelog_kayit'] = []
+    # V376: KDF penceresi — imaj okuma kaydı (şifreli isim baytları avı)
+    V3['kdf_lo'] = int(os.environ.get('V376_KLO', '0'))
+    V3['kdf_hi'] = int(os.environ.get('V376_KHI', '0'))
+    V3['kdf_reads'] = []
+    if V3['kdf_lo']:
+        log_yaz(f"[V376] KDF penceresi [{V3['kdf_lo']:,},{V3['kdf_hi']:,}] — imaj okumaları kaydediliyor")
+    # V376: PIVOT — verilen talimat noktasında yürütmeyi PIVOT_EIP'e yönlendir
+    # (bölümler deşifre olduktan SONRA uygulama fonksiyonunu yapay çağır!)
+    V3['pivot_eip'] = int(os.environ.get('V376_PIVOT_EIP', '0'), 16)
+    V3['pivot_at'] = int(os.environ.get('V376_PIVOT_AT', '0'))
+    V3['pivot_yapildi'] = False
+    V3['pivot_sonuc'] = None
+    V3['PIVOT_SENTINEL'] = 0x0DEF0DEF
+    if V3['pivot_eip']:
+        log_yaz(f"[V376] PIVOT: @#{V3['pivot_at']:,} EIP←0x{V3['pivot_eip']:08x} "
+                f"(yapay çağrı — dönüşte EAX yakalanır)")
+    if V3['namelog']:
+        log_yaz("[V376] NAMELOG açık — modül/API isim string'leri çağrı anında dökülecek")
 
     def disp2(uc, addr):
         ent = h.shim_map.get(addr)
@@ -1219,6 +1248,31 @@ def main():
             except Exception:
                 _args = []
             V3['api_insn'].append((h.insn, ent[0], ent[1], _args))
+            # V376: NAMELOG — isim taşıyan API'lerde arg string'lerini BELLEKTEN dök
+            # (KDF'in stack'e çözülmüş modül/API isimleri = şifreli isim tablosunun açık metni!)
+            if V3.get('namelog') and ent[0].lower() in (
+                    'getmodulehandlea', 'getmodulehandlew', 'loadlibrarya', 'loadlibraryw',
+                    'loadlibraryexa', 'loadlibraryexw', 'getprocaddress'):
+                try:
+                    _genis = ent[0].lower().endswith('w')
+                    def _str_oku(p):
+                        if not (0x1000 < p < 0xF0000000):
+                            return None
+                        _raw = bytes(uc.mem_read(p, 256))
+                        if _genis:
+                            s = _raw.decode('utf-16-le', 'replace').split('\x00')[0]
+                        else:
+                            s = _raw.decode('latin-1', 'replace').split('\x00')[0]
+                        s = s[:128]
+                        return s if s and all(31 < ord(c) < 127 for c in s) else None
+                    s0 = _str_oku(_args[0]) if _args else None
+                    s1 = _str_oku(_args[1]) if len(_args) > 1 else None
+                    esp_deger = uc.reg_read(UC_X86_REG_ESP)
+                    V3['namelog_kayit'].append((h.insn, ent[0], _args, s0, s1, esp_deger))
+                    log_yaz(f"[V376-NAME] #{h.insn:,} {ent[0]} s0={s0!r} s1={s1!r} "
+                            f"arg0={_args[0]:#x}" if _args else f"[V376-NAME] #{h.insn:,} {ent[0]}")
+                except Exception as _e:
+                    log_yaz(f"[V376-NAME] hata: {_e}")
         return _orig_disp2(uc, addr)
     h._dispatch_api = disp2
 
@@ -1229,6 +1283,26 @@ def main():
         iz['ring'].append((h.insn, addr))
         if len(iz['ring']) > 400:
             iz['ring'].pop(0)
+        # ---------- V376: PIVOT — yapay çağrı (uygulama fonksiyonu profili) ----------
+        if V3['pivot_eip'] and not V3['pivot_yapildi'] and h.insn >= V3['pivot_at']:
+            V3['pivot_yapildi'] = True
+            esp_yeni = 0x2f7000
+            uc.reg_write(UC_X86_REG_ESP, esp_yeni)
+            uc.mem_write(esp_yeni, struct.pack('<I', V3['PIVOT_SENTINEL']))
+            uc.reg_write(UC_X86_REG_EBP, esp_yeni + 0x800)
+            for r in (UC_X86_REG_EAX, UC_X86_REG_EBX, UC_X86_REG_ECX, UC_X86_REG_EDX,
+                      UC_X86_REG_ESI, UC_X86_REG_EDI):
+                uc.reg_write(r, 0)
+            log_yaz(f"[V376] PIVOT ÇALIŞTI @#{h.insn:,}: EIP←0x{V3['pivot_eip']:08x} "
+                    f"ESP=0x{esp_yeni:x} (sentinel 0x{V3['PIVOT_SENTINEL']:08x})")
+            uc.reg_write(UC_X86_REG_EIP, V3['pivot_eip'])
+            return
+        if addr == V3['PIVOT_SENTINEL']:
+            _eax = uc.reg_read(UC_X86_REG_EAX)
+            V3['pivot_sonuc'] = (h.insn, _eax)
+            log_yaz(f"[V376] PIVOT DÖNÜŞ @#{h.insn:,}: EAX=0x{_eax:08x} — emulasyon durduruldu")
+            uc.emu_stop()
+            return
         # ---------- V373: ring + snapshot + SYNC + OEP avı ----------
         V3['ring_eip'].append((h.insn, addr))
         if TRACE_FROM and not V3['trace_aktif'] and h.insn >= TRACE_FROM:
@@ -1560,6 +1634,12 @@ def main():
     if V3.get('api_insn'):
         log_yaz(f"[V375] API-INSN: {len(V3['api_insn'])} çağrı → {TAG}_api_insn.json")
         json.dump(V3['api_insn'], open(os.path.join(OUTDIR, f'{TAG}_api_insn.json'), 'w'))
+    if V3.get('namelog_kayit'):
+        log_yaz(f"[V376] NAMELOG: {len(V3['namelog_kayit'])} isim çağrısı → {TAG}_namelog.json")
+        json.dump(V3['namelog_kayit'], open(os.path.join(OUTDIR, f'{TAG}_namelog.json'), 'w'))
+    if V3.get('kdf_reads'):
+        log_yaz(f"[V376] KDF-READS: {len(V3['kdf_reads'])} imaj okuması → {TAG}_kdf_reads.json")
+        json.dump(V3['kdf_reads'], open(os.path.join(OUTDIR, f'{TAG}_kdf_reads.json'), 'w'))
     if V3.get('zfpf_sayac'):
         log_yaz(f"[V374] ZFPF: toplam {V3['zfpf_sayac']} pushfd bayrak-zorlaması uygulandı")
     if V3.get('zfacc_sayac'):
@@ -1567,6 +1647,7 @@ def main():
     json.dump(dict(tag=TAG, dll=os.path.basename(DLL), olay=V3['olay_tipi'],
                    olay_insn=V3['olay_insn'], olay_metin=V3['olay_metin'],
                    insn=h.insn, crash=str(h.crash),
+                   pivot_sonuc=V3.get('pivot_sonuc'),
                    oep_adaylari=[(n, hex(a)) for n, a in V3['text_eip'][:50]],
                    sync=sorted(V3['sync_yapildi']),
                    zfpf=V3.get('zfpf_sayac', 0),
