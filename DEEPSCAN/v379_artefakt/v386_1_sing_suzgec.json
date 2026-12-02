@@ -1,0 +1,4500 @@
+{
+ "aday_sayisi": 120,
+ "beklenen_sans": 122.1,
+ "dogrulanan": 120,
+ "yurutulen_deyen": 4,
+ "kirici_deyen": 2,
+ "ascii_ikili": 18,
+ "mesafe_istatistik": {
+  "min": 24,
+  "medyan": 1034,
+  "max": 3548,
+  "kucuk4": 0
+ },
+ "kirici_profil_ortalama": 144.6,
+ "adaylar": [
+  {
+   "no": 1,
+   "konum1": 3999,
+   "delta1": 214,
+   "konum2": 3907,
+   "delta2": 113,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3999,
+     "adres": "0x1036c57f",
+     "eski": 3,
+     "yeni": 213,
+     "delta": 214,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 3907,
+     "adres": "0x1036c523",
+     "eski": 102,
+     "yeni": 23,
+     "delta": 113,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.69,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 92
+  },
+  {
+   "no": 2,
+   "konum1": 3990,
+   "delta1": 207,
+   "konum2": 1905,
+   "delta2": 51,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3990,
+     "adres": "0x1036c576",
+     "eski": 198,
+     "yeni": 9,
+     "delta": 207,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 1905,
+     "adres": "0x1036bd51",
+     "eski": 205,
+     "yeni": 254,
+     "delta": 51,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2085
+  },
+  {
+   "no": 3,
+   "konum1": 3974,
+   "delta1": 54,
+   "konum2": 947,
+   "delta2": 151,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": true,
+   "konum_detay": [
+    {
+     "konum": 3974,
+     "adres": "0x1036c566",
+     "eski": 240,
+     "yeni": 198,
+     "delta": 54,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": "#140,610,997 jmp 0x103bb5b7 (bayt 3/5)",
+     "kirici": false,
+     "etki": "operand-d\u00fczeyi (n\u00f6tr)"
+    },
+    {
+     "konum": 947,
+     "adres": "0x1036b993",
+     "eski": 13,
+     "yeni": 154,
+     "delta": 151,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 3027
+  },
+  {
+   "no": 4,
+   "konum1": 3928,
+   "delta1": 40,
+   "konum2": 441,
+   "delta2": 100,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3928,
+     "adres": "0x1036c538",
+     "eski": 233,
+     "yeni": 193,
+     "delta": 40,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 441,
+     "adres": "0x1036b799",
+     "eski": 62,
+     "yeni": 90,
+     "delta": 100,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 3487
+  },
+  {
+   "no": 5,
+   "konum1": 3928,
+   "delta1": 55,
+   "konum2": 2546,
+   "delta2": 147,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": true,
+   "yurutulen_deyen": true,
+   "konum_detay": [
+    {
+     "konum": 3928,
+     "adres": "0x1036c538",
+     "eski": 233,
+     "yeni": 222,
+     "delta": 55,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 2546,
+     "adres": "0x1036bfd2",
+     "eski": 249,
+     "yeni": 106,
+     "delta": 147,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.08,
+     "yurutulen": "#140,616,379 stc  (bayt 1/1)",
+     "kirici": true,
+     "etki": "TAL\u0130MAT BOZULDU"
+    }
+   ],
+   "mesafe": 1382
+  },
+  {
+   "no": 6,
+   "konum1": 3914,
+   "delta1": 181,
+   "konum2": 3541,
+   "delta2": 99,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3914,
+     "adres": "0x1036c52a",
+     "eski": 12,
+     "yeni": 185,
+     "delta": 181,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 3541,
+     "adres": "0x1036c3b5",
+     "eski": 222,
+     "yeni": 189,
+     "delta": 99,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.0,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 373
+  },
+  {
+   "no": 7,
+   "konum1": 3905,
+   "delta1": 250,
+   "konum2": 1780,
+   "delta2": 103,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3905,
+     "adres": "0x1036c521",
+     "eski": 65,
+     "yeni": 187,
+     "delta": 250,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1780,
+     "adres": "0x1036bcd4",
+     "eski": 77,
+     "yeni": 42,
+     "delta": 103,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.62,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2125
+  },
+  {
+   "no": 8,
+   "konum1": 3882,
+   "delta1": 107,
+   "konum2": 2776,
+   "delta2": 188,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3882,
+     "adres": "0x1036c50a",
+     "eski": 235,
+     "yeni": 128,
+     "delta": 107,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 2776,
+     "adres": "0x1036c0b8",
+     "eski": 0,
+     "yeni": 188,
+     "delta": 188,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.0,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 1106
+  },
+  {
+   "no": 9,
+   "konum1": 3872,
+   "delta1": 20,
+   "konum2": 3403,
+   "delta2": 34,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3872,
+     "adres": "0x1036c500",
+     "eski": 65,
+     "yeni": 85,
+     "delta": 20,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 3403,
+     "adres": "0x1036c32b",
+     "eski": 252,
+     "yeni": 222,
+     "delta": 34,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 469
+  },
+  {
+   "no": 10,
+   "konum1": 3872,
+   "delta1": 173,
+   "konum2": 446,
+   "delta2": 104,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3872,
+     "adres": "0x1036c500",
+     "eski": 65,
+     "yeni": 236,
+     "delta": 173,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 446,
+     "adres": "0x1036b79e",
+     "eski": 208,
+     "yeni": 184,
+     "delta": 104,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 3426
+  },
+  {
+   "no": 11,
+   "konum1": 3826,
+   "delta1": 10,
+   "konum2": 2015,
+   "delta2": 105,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3826,
+     "adres": "0x1036c4d2",
+     "eski": 65,
+     "yeni": 75,
+     "delta": 10,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 2015,
+     "adres": "0x1036bdbf",
+     "eski": 164,
+     "yeni": 205,
+     "delta": 105,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 1811
+  },
+  {
+   "no": 12,
+   "konum1": 3777,
+   "delta1": 108,
+   "konum2": 855,
+   "delta2": 120,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3777,
+     "adres": "0x1036c4a1",
+     "eski": 51,
+     "yeni": 95,
+     "delta": 108,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 855,
+     "adres": "0x1036b937",
+     "eski": 105,
+     "yeni": 17,
+     "delta": 120,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 2922
+  },
+  {
+   "no": 13,
+   "konum1": 3766,
+   "delta1": 36,
+   "konum2": 3677,
+   "delta2": 214,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3766,
+     "adres": "0x1036c496",
+     "eski": 15,
+     "yeni": 43,
+     "delta": 36,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 3677,
+     "adres": "0x1036c43d",
+     "eski": 133,
+     "yeni": 83,
+     "delta": 214,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 89
+  },
+  {
+   "no": 14,
+   "konum1": 3765,
+   "delta1": 216,
+   "konum2": 3719,
+   "delta2": 189,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3765,
+     "adres": "0x1036c495",
+     "eski": 255,
+     "yeni": 39,
+     "delta": 216,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 3719,
+     "adres": "0x1036c467",
+     "eski": 51,
+     "yeni": 142,
+     "delta": 189,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 46
+  },
+  {
+   "no": 15,
+   "konum1": 3763,
+   "delta1": 247,
+   "konum2": 1537,
+   "delta2": 197,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3763,
+     "adres": "0x1036c493",
+     "eski": 119,
+     "yeni": 128,
+     "delta": 247,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 1537,
+     "adres": "0x1036bbe1",
+     "eski": 70,
+     "yeni": 131,
+     "delta": 197,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.62
+    }
+   ],
+   "mesafe": 2226
+  },
+  {
+   "no": 16,
+   "konum1": 3755,
+   "delta1": 126,
+   "konum2": 2721,
+   "delta2": 74,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3755,
+     "adres": "0x1036c48b",
+     "eski": 131,
+     "yeni": 253,
+     "delta": 126,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    },
+    {
+     "konum": 2721,
+     "adres": "0x1036c081",
+     "eski": 240,
+     "yeni": 186,
+     "delta": 74,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.62,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1034
+  },
+  {
+   "no": 17,
+   "konum1": 3744,
+   "delta1": 153,
+   "konum2": 2209,
+   "delta2": 228,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3744,
+     "adres": "0x1036c480",
+     "eski": 255,
+     "yeni": 102,
+     "delta": 153,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 2209,
+     "adres": "0x1036be81",
+     "eski": 87,
+     "yeni": 179,
+     "delta": 228,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 1535
+  },
+  {
+   "no": 18,
+   "konum1": 3729,
+   "delta1": 168,
+   "konum2": 3477,
+   "delta2": 13,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3729,
+     "adres": "0x1036c471",
+     "eski": 252,
+     "yeni": 84,
+     "delta": 168,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.0,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 3477,
+     "adres": "0x1036c375",
+     "eski": 0,
+     "yeni": 13,
+     "delta": 13,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 252
+  },
+  {
+   "no": 19,
+   "konum1": 3721,
+   "delta1": 31,
+   "konum2": 1675,
+   "delta2": 104,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3721,
+     "adres": "0x1036c469",
+     "eski": 152,
+     "yeni": 135,
+     "delta": 31,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 1675,
+     "adres": "0x1036bc6b",
+     "eski": 25,
+     "yeni": 113,
+     "delta": 104,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 2046
+  },
+  {
+   "no": 20,
+   "konum1": 3713,
+   "delta1": 29,
+   "konum2": 2289,
+   "delta2": 170,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3713,
+     "adres": "0x1036c461",
+     "eski": 185,
+     "yeni": 164,
+     "delta": 29,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 2289,
+     "adres": "0x1036bed1",
+     "eski": 113,
+     "yeni": 219,
+     "delta": 170,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1424
+  },
+  {
+   "no": 21,
+   "konum1": 3701,
+   "delta1": 127,
+   "konum2": 237,
+   "delta2": 243,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3701,
+     "adres": "0x1036c455",
+     "eski": 211,
+     "yeni": 172,
+     "delta": 127,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 237,
+     "adres": "0x1036b6cd",
+     "eski": 17,
+     "yeni": 226,
+     "delta": 243,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 3464
+  },
+  {
+   "no": 22,
+   "konum1": 3697,
+   "delta1": 172,
+   "konum2": 2218,
+   "delta2": 93,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3697,
+     "adres": "0x1036c451",
+     "eski": 0,
+     "yeni": 172,
+     "delta": 172,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    },
+    {
+     "konum": 2218,
+     "adres": "0x1036be8a",
+     "eski": 148,
+     "yeni": 201,
+     "delta": 93,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1479
+  },
+  {
+   "no": 23,
+   "konum1": 3696,
+   "delta1": 4,
+   "konum2": 2274,
+   "delta2": 29,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3696,
+     "adres": "0x1036c450",
+     "eski": 4,
+     "yeni": 0,
+     "delta": 4,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 2274,
+     "adres": "0x1036bec2",
+     "eski": 65,
+     "yeni": 92,
+     "delta": 29,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1422
+  },
+  {
+   "no": 24,
+   "konum1": 3689,
+   "delta1": 242,
+   "konum2": 2048,
+   "delta2": 212,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3689,
+     "adres": "0x1036c449",
+     "eski": 212,
+     "yeni": 38,
+     "delta": 242,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 2048,
+     "adres": "0x1036bde0",
+     "eski": 164,
+     "yeni": 112,
+     "delta": 212,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 1641
+  },
+  {
+   "no": 25,
+   "konum1": 3678,
+   "delta1": 13,
+   "konum2": 2119,
+   "delta2": 150,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3678,
+     "adres": "0x1036c43e",
+     "eski": 207,
+     "yeni": 194,
+     "delta": 13,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 2119,
+     "adres": "0x1036be27",
+     "eski": 0,
+     "yeni": 150,
+     "delta": 150,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.62
+    }
+   ],
+   "mesafe": 1559
+  },
+  {
+   "no": 26,
+   "konum1": 3656,
+   "delta1": 102,
+   "konum2": 108,
+   "delta2": 199,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3656,
+     "adres": "0x1036c428",
+     "eski": 15,
+     "yeni": 105,
+     "delta": 102,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 108,
+     "adres": "0x1036b64c",
+     "eski": 15,
+     "yeni": 200,
+     "delta": 199,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.0,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 3548
+  },
+  {
+   "no": 27,
+   "konum1": 3653,
+   "delta1": 250,
+   "konum2": 805,
+   "delta2": 232,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3653,
+     "adres": "0x1036c425",
+     "eski": 241,
+     "yeni": 11,
+     "delta": 250,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 805,
+     "adres": "0x1036b905",
+     "eski": 134,
+     "yeni": 110,
+     "delta": 232,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2848
+  },
+  {
+   "no": 28,
+   "konum1": 3646,
+   "delta1": 47,
+   "konum2": 2420,
+   "delta2": 114,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3646,
+     "adres": "0x1036c41e",
+     "eski": 86,
+     "yeni": 121,
+     "delta": 47,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 2420,
+     "adres": "0x1036bf54",
+     "eski": 218,
+     "yeni": 168,
+     "delta": 114,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 1226
+  },
+  {
+   "no": 29,
+   "konum1": 3589,
+   "delta1": 98,
+   "konum2": 1000,
+   "delta2": 187,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3589,
+     "adres": "0x1036c3e5",
+     "eski": 15,
+     "yeni": 109,
+     "delta": 98,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1000,
+     "adres": "0x1036b9c8",
+     "eski": 83,
+     "yeni": 232,
+     "delta": 187,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.62,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 2589
+  },
+  {
+   "no": 30,
+   "konum1": 3560,
+   "delta1": 215,
+   "konum2": 2833,
+   "delta2": 149,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3560,
+     "adres": "0x1036c3c8",
+     "eski": 6,
+     "yeni": 209,
+     "delta": 215,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 2833,
+     "adres": "0x1036c0f1",
+     "eski": 194,
+     "yeni": 87,
+     "delta": 149,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 727
+  },
+  {
+   "no": 31,
+   "konum1": 3553,
+   "delta1": 179,
+   "konum2": 3529,
+   "delta2": 224,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3553,
+     "adres": "0x1036c3c1",
+     "eski": 242,
+     "yeni": 65,
+     "delta": 179,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 3529,
+     "adres": "0x1036c3a9",
+     "eski": 204,
+     "yeni": 44,
+     "delta": 224,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 24
+  },
+  {
+   "no": 32,
+   "konum1": 3531,
+   "delta1": 155,
+   "konum2": 2542,
+   "delta2": 248,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3531,
+     "adres": "0x1036c3ab",
+     "eski": 255,
+     "yeni": 100,
+     "delta": 155,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 2542,
+     "adres": "0x1036bfce",
+     "eski": 22,
+     "yeni": 238,
+     "delta": 248,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 989
+  },
+  {
+   "no": 33,
+   "konum1": 3514,
+   "delta1": 54,
+   "konum2": 757,
+   "delta2": 142,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3514,
+     "adres": "0x1036c39a",
+     "eski": 15,
+     "yeni": 57,
+     "delta": 54,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.62,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 757,
+     "adres": "0x1036b8d5",
+     "eski": 218,
+     "yeni": 84,
+     "delta": 142,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2757
+  },
+  {
+   "no": 34,
+   "konum1": 3495,
+   "delta1": 240,
+   "konum2": 1303,
+   "delta2": 199,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3495,
+     "adres": "0x1036c387",
+     "eski": 248,
+     "yeni": 8,
+     "delta": 240,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.08,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1303,
+     "adres": "0x1036baf7",
+     "eski": 57,
+     "yeni": 254,
+     "delta": 199,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 2192
+  },
+  {
+   "no": 35,
+   "konum1": 3484,
+   "delta1": 22,
+   "konum2": 2078,
+   "delta2": 182,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3484,
+     "adres": "0x1036c37c",
+     "eski": 66,
+     "yeni": 84,
+     "delta": 22,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 2078,
+     "adres": "0x1036bdfe",
+     "eski": 53,
+     "yeni": 131,
+     "delta": 182,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1406
+  },
+  {
+   "no": 36,
+   "konum1": 3473,
+   "delta1": 140,
+   "konum2": 1453,
+   "delta2": 107,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3473,
+     "adres": "0x1036c371",
+     "eski": 197,
+     "yeni": 73,
+     "delta": 140,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1453,
+     "adres": "0x1036bb8d",
+     "eski": 233,
+     "yeni": 130,
+     "delta": 107,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2020
+  },
+  {
+   "no": 37,
+   "konum1": 3382,
+   "delta1": 78,
+   "konum2": 2636,
+   "delta2": 223,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3382,
+     "adres": "0x1036c316",
+     "eski": 4,
+     "yeni": 74,
+     "delta": 78,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 2636,
+     "adres": "0x1036c02c",
+     "eski": 102,
+     "yeni": 185,
+     "delta": 223,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 746
+  },
+  {
+   "no": 38,
+   "konum1": 3377,
+   "delta1": 244,
+   "konum2": 3320,
+   "delta2": 27,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3377,
+     "adres": "0x1036c311",
+     "eski": 102,
+     "yeni": 146,
+     "delta": 244,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 3320,
+     "adres": "0x1036c2d8",
+     "eski": 201,
+     "yeni": 210,
+     "delta": 27,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 57
+  },
+  {
+   "no": 39,
+   "konum1": 3372,
+   "delta1": 36,
+   "konum2": 965,
+   "delta2": 70,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3372,
+     "adres": "0x1036c30c",
+     "eski": 0,
+     "yeni": 36,
+     "delta": 36,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 965,
+     "adres": "0x1036b9a5",
+     "eski": 236,
+     "yeni": 170,
+     "delta": 70,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2407
+  },
+  {
+   "no": 40,
+   "konum1": 3372,
+   "delta1": 158,
+   "konum2": 1945,
+   "delta2": 124,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3372,
+     "adres": "0x1036c30c",
+     "eski": 0,
+     "yeni": 158,
+     "delta": 158,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 1945,
+     "adres": "0x1036bd79",
+     "eski": 134,
+     "yeni": 250,
+     "delta": 124,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.08,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1427
+  },
+  {
+   "no": 41,
+   "konum1": 3326,
+   "delta1": 236,
+   "konum2": 1788,
+   "delta2": 112,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3326,
+     "adres": "0x1036c2de",
+     "eski": 193,
+     "yeni": 45,
+     "delta": 236,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1788,
+     "adres": "0x1036bcdc",
+     "eski": 6,
+     "yeni": 118,
+     "delta": 112,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.69,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 1538
+  },
+  {
+   "no": 42,
+   "konum1": 3325,
+   "delta1": 3,
+   "konum2": 1305,
+   "delta2": 213,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3325,
+     "adres": "0x1036c2dd",
+     "eski": 129,
+     "yeni": 130,
+     "delta": 3,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 1305,
+     "adres": "0x1036baf9",
+     "eski": 84,
+     "yeni": 129,
+     "delta": 213,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 2020
+  },
+  {
+   "no": 43,
+   "konum1": 3316,
+   "delta1": 22,
+   "konum2": 319,
+   "delta2": 41,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3316,
+     "adres": "0x1036c2d4",
+     "eski": 36,
+     "yeni": 50,
+     "delta": 22,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 319,
+     "adres": "0x1036b71f",
+     "eski": 251,
+     "yeni": 210,
+     "delta": 41,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 2997
+  },
+  {
+   "no": 44,
+   "konum1": 3307,
+   "delta1": 53,
+   "konum2": 2791,
+   "delta2": 44,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3307,
+     "adres": "0x1036c2cb",
+     "eski": 102,
+     "yeni": 83,
+     "delta": 53,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 2791,
+     "adres": "0x1036c0c7",
+     "eski": 119,
+     "yeni": 91,
+     "delta": 44,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 516
+  },
+  {
+   "no": 45,
+   "konum1": 3226,
+   "delta1": 21,
+   "konum2": 937,
+   "delta2": 210,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3226,
+     "adres": "0x1036c27a",
+     "eski": 202,
+     "yeni": 223,
+     "delta": 21,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 937,
+     "adres": "0x1036b989",
+     "eski": 121,
+     "yeni": 171,
+     "delta": 210,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 2289
+  },
+  {
+   "no": 46,
+   "konum1": 3217,
+   "delta1": 138,
+   "konum2": 2866,
+   "delta2": 102,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3217,
+     "adres": "0x1036c271",
+     "eski": 249,
+     "yeni": 115,
+     "delta": 138,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 2866,
+     "adres": "0x1036c112",
+     "eski": 102,
+     "yeni": 0,
+     "delta": 102,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 351
+  },
+  {
+   "no": 47,
+   "konum1": 3216,
+   "delta1": 216,
+   "konum2": 992,
+   "delta2": 54,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3216,
+     "adres": "0x1036c270",
+     "eski": 171,
+     "yeni": 115,
+     "delta": 216,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    },
+    {
+     "konum": 992,
+     "adres": "0x1036b9c0",
+     "eski": 84,
+     "yeni": 98,
+     "delta": 54,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.69,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 2224
+  },
+  {
+   "no": 48,
+   "konum1": 3214,
+   "delta1": 92,
+   "konum2": 1356,
+   "delta2": 171,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3214,
+     "adres": "0x1036c26e",
+     "eski": 102,
+     "yeni": 58,
+     "delta": 92,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.62
+    },
+    {
+     "konum": 1356,
+     "adres": "0x1036bb2c",
+     "eski": 192,
+     "yeni": 107,
+     "delta": 171,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 1858
+  },
+  {
+   "no": 49,
+   "konum1": 3210,
+   "delta1": 72,
+   "konum2": 3157,
+   "delta2": 173,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3210,
+     "adres": "0x1036c26a",
+     "eski": 139,
+     "yeni": 195,
+     "delta": 72,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 3157,
+     "adres": "0x1036c235",
+     "eski": 247,
+     "yeni": 90,
+     "delta": 173,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 53
+  },
+  {
+   "no": 50,
+   "konum1": 3165,
+   "delta1": 117,
+   "konum2": 1202,
+   "delta2": 113,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3165,
+     "adres": "0x1036c23d",
+     "eski": 195,
+     "yeni": 182,
+     "delta": 117,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1202,
+     "adres": "0x1036ba92",
+     "eski": 208,
+     "yeni": 161,
+     "delta": 113,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 1963
+  },
+  {
+   "no": 51,
+   "konum1": 3104,
+   "delta1": 27,
+   "konum2": 3050,
+   "delta2": 167,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 3104,
+     "adres": "0x1036c200",
+     "eski": 233,
+     "yeni": 242,
+     "delta": 27,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 3050,
+     "adres": "0x1036c1ca",
+     "eski": 139,
+     "yeni": 44,
+     "delta": 167,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 54
+  },
+  {
+   "no": 52,
+   "konum1": 2994,
+   "delta1": 189,
+   "konum2": 713,
+   "delta2": 195,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2994,
+     "adres": "0x1036c192",
+     "eski": 199,
+     "yeni": 122,
+     "delta": 189,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.0,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 713,
+     "adres": "0x1036b8a9",
+     "eski": 3,
+     "yeni": 192,
+     "delta": 195,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2281
+  },
+  {
+   "no": 53,
+   "konum1": 2940,
+   "delta1": 116,
+   "konum2": 1061,
+   "delta2": 179,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2940,
+     "adres": "0x1036c15c",
+     "eski": 0,
+     "yeni": 116,
+     "delta": 116,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 1061,
+     "adres": "0x1036ba05",
+     "eski": 68,
+     "yeni": 247,
+     "delta": 179,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.62,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 1879
+  },
+  {
+   "no": 54,
+   "konum1": 2920,
+   "delta1": 133,
+   "konum2": 1717,
+   "delta2": 186,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2920,
+     "adres": "0x1036c148",
+     "eski": 245,
+     "yeni": 112,
+     "delta": 133,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.08,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1717,
+     "adres": "0x1036bc95",
+     "eski": 59,
+     "yeni": 129,
+     "delta": 186,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1203
+  },
+  {
+   "no": 55,
+   "konum1": 2907,
+   "delta1": 12,
+   "konum2": 118,
+   "delta2": 1,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2907,
+     "adres": "0x1036c13b",
+     "eski": 233,
+     "yeni": 229,
+     "delta": 12,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.08,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 118,
+     "adres": "0x1036b656",
+     "eski": 133,
+     "yeni": 132,
+     "delta": 1,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2789
+  },
+  {
+   "no": 56,
+   "konum1": 2896,
+   "delta1": 200,
+   "konum2": 1897,
+   "delta2": 72,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2896,
+     "adres": "0x1036c130",
+     "eski": 102,
+     "yeni": 174,
+     "delta": 200,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 1897,
+     "adres": "0x1036bd49",
+     "eski": 45,
+     "yeni": 101,
+     "delta": 72,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 999
+  },
+  {
+   "no": 57,
+   "konum1": 2889,
+   "delta1": 96,
+   "konum2": 165,
+   "delta2": 49,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2889,
+     "adres": "0x1036c129",
+     "eski": 0,
+     "yeni": 96,
+     "delta": 96,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 165,
+     "adres": "0x1036b685",
+     "eski": 0,
+     "yeni": 49,
+     "delta": 49,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.75
+    }
+   ],
+   "mesafe": 2724
+  },
+  {
+   "no": 58,
+   "konum1": 2822,
+   "delta1": 137,
+   "konum2": 2719,
+   "delta2": 233,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2822,
+     "adres": "0x1036c0e6",
+     "eski": 102,
+     "yeni": 239,
+     "delta": 137,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 2719,
+     "adres": "0x1036c07f",
+     "eski": 15,
+     "yeni": 230,
+     "delta": 233,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 103
+  },
+  {
+   "no": 59,
+   "konum1": 2817,
+   "delta1": 116,
+   "konum2": 1136,
+   "delta2": 118,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2817,
+     "adres": "0x1036c0e1",
+     "eski": 3,
+     "yeni": 119,
+     "delta": 116,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 1136,
+     "adres": "0x1036ba50",
+     "eski": 39,
+     "yeni": 81,
+     "delta": 118,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.62,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 1681
+  },
+  {
+   "no": 60,
+   "konum1": 2780,
+   "delta1": 41,
+   "konum2": 2447,
+   "delta2": 16,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2780,
+     "adres": "0x1036c0bc",
+     "eski": 255,
+     "yeni": 214,
+     "delta": 41,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.0,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 2447,
+     "adres": "0x1036bf6f",
+     "eski": 104,
+     "yeni": 120,
+     "delta": 16,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 333
+  },
+  {
+   "no": 61,
+   "konum1": 2779,
+   "delta1": 55,
+   "konum2": 2063,
+   "delta2": 219,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2779,
+     "adres": "0x1036c0bb",
+     "eski": 245,
+     "yeni": 194,
+     "delta": 55,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.0,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 2063,
+     "adres": "0x1036bdef",
+     "eski": 91,
+     "yeni": 128,
+     "delta": 219,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 716
+  },
+  {
+   "no": 62,
+   "konum1": 2751,
+   "delta1": 191,
+   "konum2": 2437,
+   "delta2": 39,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2751,
+     "adres": "0x1036c09f",
+     "eski": 51,
+     "yeni": 140,
+     "delta": 191,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 2437,
+     "adres": "0x1036bf65",
+     "eski": 143,
+     "yeni": 168,
+     "delta": 39,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 314
+  },
+  {
+   "no": 63,
+   "konum1": 2737,
+   "delta1": 201,
+   "konum2": 2401,
+   "delta2": 170,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2737,
+     "adres": "0x1036c091",
+     "eski": 94,
+     "yeni": 151,
+     "delta": 201,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.62,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 2401,
+     "adres": "0x1036bf41",
+     "eski": 40,
+     "yeni": 130,
+     "delta": 170,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 336
+  },
+  {
+   "no": 64,
+   "konum1": 2723,
+   "delta1": 3,
+   "konum2": 510,
+   "delta2": 128,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2723,
+     "adres": "0x1036c083",
+     "eski": 49,
+     "yeni": 50,
+     "delta": 3,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.62,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 510,
+     "adres": "0x1036b7de",
+     "eski": 9,
+     "yeni": 137,
+     "delta": 128,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2213
+  },
+  {
+   "no": 65,
+   "konum1": 2705,
+   "delta1": 181,
+   "konum2": 1212,
+   "delta2": 234,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2705,
+     "adres": "0x1036c071",
+     "eski": 102,
+     "yeni": 211,
+     "delta": 181,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 1212,
+     "adres": "0x1036ba9c",
+     "eski": 224,
+     "yeni": 10,
+     "delta": 234,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 1493
+  },
+  {
+   "no": 66,
+   "konum1": 2688,
+   "delta1": 230,
+   "konum2": 1723,
+   "delta2": 81,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2688,
+     "adres": "0x1036c060",
+     "eski": 21,
+     "yeni": 243,
+     "delta": 230,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    },
+    {
+     "konum": 1723,
+     "adres": "0x1036bc9b",
+     "eski": 16,
+     "yeni": 65,
+     "delta": 81,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 965
+  },
+  {
+   "no": 67,
+   "konum1": 2682,
+   "delta1": 33,
+   "konum2": 2499,
+   "delta2": 245,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2682,
+     "adres": "0x1036c05a",
+     "eski": 15,
+     "yeni": 46,
+     "delta": 33,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 2499,
+     "adres": "0x1036bfa3",
+     "eski": 66,
+     "yeni": 183,
+     "delta": 245,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 183
+  },
+  {
+   "no": 68,
+   "konum1": 2633,
+   "delta1": 183,
+   "konum2": 2128,
+   "delta2": 171,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2633,
+     "adres": "0x1036c029",
+     "eski": 15,
+     "yeni": 184,
+     "delta": 183,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 2128,
+     "adres": "0x1036be30",
+     "eski": 186,
+     "yeni": 17,
+     "delta": 171,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 505
+  },
+  {
+   "no": 69,
+   "konum1": 2631,
+   "delta1": 132,
+   "konum2": 1547,
+   "delta2": 51,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2631,
+     "adres": "0x1036c027",
+     "eski": 102,
+     "yeni": 226,
+     "delta": 132,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1547,
+     "adres": "0x1036bbeb",
+     "eski": 246,
+     "yeni": 197,
+     "delta": 51,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1084
+  },
+  {
+   "no": 70,
+   "konum1": 2569,
+   "delta1": 51,
+   "konum2": 1831,
+   "delta2": 180,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": true,
+   "konum_detay": [
+    {
+     "konum": 2569,
+     "adres": "0x1036bfe9",
+     "eski": 45,
+     "yeni": 30,
+     "delta": 51,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": "#140,616,388 cmp edi, 0x2d2543b1 (bayt 6/6)",
+     "kirici": false,
+     "etki": "operand-d\u00fczeyi (n\u00f6tr)"
+    },
+    {
+     "konum": 1831,
+     "adres": "0x1036bd07",
+     "eski": 192,
+     "yeni": 116,
+     "delta": 180,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 738
+  },
+  {
+   "no": 71,
+   "konum1": 2545,
+   "delta1": 29,
+   "konum2": 292,
+   "delta2": 126,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": true,
+   "yurutulen_deyen": true,
+   "konum_detay": [
+    {
+     "konum": 2545,
+     "adres": "0x1036bfd1",
+     "eski": 210,
+     "yeni": 207,
+     "delta": 29,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.08,
+     "yurutulen": "#140,616,378 not edx (bayt 2/2)",
+     "kirici": true,
+     "etki": "TAL\u0130MAT BOZULDU"
+    },
+    {
+     "konum": 292,
+     "adres": "0x1036b704",
+     "eski": 102,
+     "yeni": 24,
+     "delta": 126,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 2253
+  },
+  {
+   "no": 72,
+   "konum1": 2540,
+   "delta1": 235,
+   "konum2": 2161,
+   "delta2": 5,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2540,
+     "adres": "0x1036bfcc",
+     "eski": 227,
+     "yeni": 8,
+     "delta": 235,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 2161,
+     "adres": "0x1036be51",
+     "eski": 149,
+     "yeni": 144,
+     "delta": 5,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 379
+  },
+  {
+   "no": 73,
+   "konum1": 2431,
+   "delta1": 74,
+   "konum2": 1988,
+   "delta2": 90,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2431,
+     "adres": "0x1036bf5f",
+     "eski": 140,
+     "yeni": 198,
+     "delta": 74,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 1988,
+     "adres": "0x1036bda4",
+     "eski": 220,
+     "yeni": 134,
+     "delta": 90,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 443
+  },
+  {
+   "no": 74,
+   "konum1": 2414,
+   "delta1": 141,
+   "konum2": 93,
+   "delta2": 139,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2414,
+     "adres": "0x1036bf4e",
+     "eski": 196,
+     "yeni": 73,
+     "delta": 141,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 93,
+     "adres": "0x1036b63d",
+     "eski": 54,
+     "yeni": 189,
+     "delta": 139,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 2321
+  },
+  {
+   "no": 75,
+   "konum1": 2385,
+   "delta1": 65,
+   "konum2": 2197,
+   "delta2": 199,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2385,
+     "adres": "0x1036bf31",
+     "eski": 19,
+     "yeni": 82,
+     "delta": 65,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 2197,
+     "adres": "0x1036be75",
+     "eski": 153,
+     "yeni": 94,
+     "delta": 199,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 188
+  },
+  {
+   "no": 76,
+   "konum1": 2354,
+   "delta1": 63,
+   "konum2": 301,
+   "delta2": 212,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2354,
+     "adres": "0x1036bf12",
+     "eski": 239,
+     "yeni": 208,
+     "delta": 63,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 301,
+     "adres": "0x1036b70d",
+     "eski": 232,
+     "yeni": 60,
+     "delta": 212,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2053
+  },
+  {
+   "no": 77,
+   "konum1": 2348,
+   "delta1": 93,
+   "konum2": 2026,
+   "delta2": 9,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2348,
+     "adres": "0x1036bf0c",
+     "eski": 143,
+     "yeni": 210,
+     "delta": 93,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.0
+    },
+    {
+     "konum": 2026,
+     "adres": "0x1036bdca",
+     "eski": 188,
+     "yeni": 181,
+     "delta": 9,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.62
+    }
+   ],
+   "mesafe": 322
+  },
+  {
+   "no": 78,
+   "konum1": 2341,
+   "delta1": 9,
+   "konum2": 1980,
+   "delta2": 68,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2341,
+     "adres": "0x1036bf05",
+     "eski": 246,
+     "yeni": 255,
+     "delta": 9,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 1980,
+     "adres": "0x1036bd9c",
+     "eski": 139,
+     "yeni": 207,
+     "delta": 68,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 361
+  },
+  {
+   "no": 79,
+   "konum1": 2267,
+   "delta1": 123,
+   "konum2": 545,
+   "delta2": 170,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2267,
+     "adres": "0x1036bebb",
+     "eski": 143,
+     "yeni": 244,
+     "delta": 123,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 545,
+     "adres": "0x1036b801",
+     "eski": 247,
+     "yeni": 93,
+     "delta": 170,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1722
+  },
+  {
+   "no": 80,
+   "konum1": 2248,
+   "delta1": 148,
+   "konum2": 1226,
+   "delta2": 130,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2248,
+     "adres": "0x1036bea8",
+     "eski": 72,
+     "yeni": 220,
+     "delta": 148,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1226,
+     "adres": "0x1036baaa",
+     "eski": 220,
+     "yeni": 94,
+     "delta": 130,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.08,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 1022
+  },
+  {
+   "no": 81,
+   "konum1": 2241,
+   "delta1": 9,
+   "konum2": 43,
+   "delta2": 44,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2241,
+     "adres": "0x1036bea1",
+     "eski": 8,
+     "yeni": 1,
+     "delta": 9,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 43,
+     "adres": "0x1036b60b",
+     "eski": 247,
+     "yeni": 219,
+     "delta": 44,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2198
+  },
+  {
+   "no": 82,
+   "konum1": 2240,
+   "delta1": 140,
+   "konum2": 122,
+   "delta2": 108,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2240,
+     "adres": "0x1036bea0",
+     "eski": 50,
+     "yeni": 190,
+     "delta": 140,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 122,
+     "adres": "0x1036b65a",
+     "eski": 203,
+     "yeni": 167,
+     "delta": 108,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 2118
+  },
+  {
+   "no": 83,
+   "konum1": 2237,
+   "delta1": 11,
+   "konum2": 938,
+   "delta2": 231,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2237,
+     "adres": "0x1036be9d",
+     "eski": 74,
+     "yeni": 65,
+     "delta": 11,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 938,
+     "adres": "0x1036b98a",
+     "eski": 2,
+     "yeni": 229,
+     "delta": 231,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 1299
+  },
+  {
+   "no": 84,
+   "konum1": 2194,
+   "delta1": 194,
+   "konum2": 935,
+   "delta2": 53,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2194,
+     "adres": "0x1036be72",
+     "eski": 209,
+     "yeni": 19,
+     "delta": 194,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 935,
+     "adres": "0x1036b987",
+     "eski": 115,
+     "yeni": 70,
+     "delta": 53,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 1259
+  },
+  {
+   "no": 85,
+   "konum1": 2176,
+   "delta1": 46,
+   "konum2": 1144,
+   "delta2": 33,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2176,
+     "adres": "0x1036be60",
+     "eski": 92,
+     "yeni": 114,
+     "delta": 46,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 1144,
+     "adres": "0x1036ba58",
+     "eski": 18,
+     "yeni": 51,
+     "delta": 33,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1032
+  },
+  {
+   "no": 86,
+   "konum1": 2145,
+   "delta1": 107,
+   "konum2": 196,
+   "delta2": 86,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2145,
+     "adres": "0x1036be41",
+     "eski": 166,
+     "yeni": 205,
+     "delta": 107,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    },
+    {
+     "konum": 196,
+     "adres": "0x1036b6a4",
+     "eski": 0,
+     "yeni": 86,
+     "delta": 86,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.62
+    }
+   ],
+   "mesafe": 1949
+  },
+  {
+   "no": 87,
+   "konum1": 2115,
+   "delta1": 224,
+   "konum2": 1268,
+   "delta2": 200,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2115,
+     "adres": "0x1036be23",
+     "eski": 176,
+     "yeni": 80,
+     "delta": 224,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1268,
+     "adres": "0x1036bad4",
+     "eski": 121,
+     "yeni": 177,
+     "delta": 200,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 847
+  },
+  {
+   "no": 88,
+   "konum1": 2114,
+   "delta1": 213,
+   "konum2": 570,
+   "delta2": 24,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2114,
+     "adres": "0x1036be22",
+     "eski": 17,
+     "yeni": 196,
+     "delta": 213,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 570,
+     "adres": "0x1036b81a",
+     "eski": 185,
+     "yeni": 161,
+     "delta": 24,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 1544
+  },
+  {
+   "no": 89,
+   "konum1": 2083,
+   "delta1": 135,
+   "konum2": 239,
+   "delta2": 219,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 2083,
+     "adres": "0x1036be03",
+     "eski": 5,
+     "yeni": 130,
+     "delta": 135,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 239,
+     "adres": "0x1036b6cf",
+     "eski": 139,
+     "yeni": 80,
+     "delta": 219,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1844
+  },
+  {
+   "no": 90,
+   "konum1": 1985,
+   "delta1": 158,
+   "konum2": 1115,
+   "delta2": 247,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1985,
+     "adres": "0x1036bda1",
+     "eski": 193,
+     "yeni": 95,
+     "delta": 158,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 1115,
+     "adres": "0x1036ba3b",
+     "eski": 129,
+     "yeni": 118,
+     "delta": 247,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 870
+  },
+  {
+   "no": 91,
+   "konum1": 1975,
+   "delta1": 235,
+   "konum2": 1627,
+   "delta2": 45,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1975,
+     "adres": "0x1036bd97",
+     "eski": 73,
+     "yeni": 162,
+     "delta": 235,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 1627,
+     "adres": "0x1036bc3b",
+     "eski": 144,
+     "yeni": 189,
+     "delta": 45,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 348
+  },
+  {
+   "no": 92,
+   "konum1": 1935,
+   "delta1": 29,
+   "konum2": 1508,
+   "delta2": 13,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1935,
+     "adres": "0x1036bd6f",
+     "eski": 61,
+     "yeni": 32,
+     "delta": 29,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1508,
+     "adres": "0x1036bbc4",
+     "eski": 26,
+     "yeni": 23,
+     "delta": 13,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 427
+  },
+  {
+   "no": 93,
+   "konum1": 1877,
+   "delta1": 217,
+   "konum2": 1704,
+   "delta2": 18,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1877,
+     "adres": "0x1036bd35",
+     "eski": 130,
+     "yeni": 91,
+     "delta": 217,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1704,
+     "adres": "0x1036bc88",
+     "eski": 133,
+     "yeni": 151,
+     "delta": 18,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 173
+  },
+  {
+   "no": 94,
+   "konum1": 1810,
+   "delta1": 208,
+   "konum2": 1606,
+   "delta2": 160,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1810,
+     "adres": "0x1036bcf2",
+     "eski": 237,
+     "yeni": 61,
+     "delta": 208,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 1606,
+     "adres": "0x1036bc26",
+     "eski": 245,
+     "yeni": 85,
+     "delta": 160,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 204
+  },
+  {
+   "no": 95,
+   "konum1": 1807,
+   "delta1": 194,
+   "konum2": 1594,
+   "delta2": 111,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1807,
+     "adres": "0x1036bcef",
+     "eski": 25,
+     "yeni": 219,
+     "delta": 194,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1594,
+     "adres": "0x1036bc1a",
+     "eski": 255,
+     "yeni": 144,
+     "delta": 111,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 213
+  },
+  {
+   "no": 96,
+   "konum1": 1782,
+   "delta1": 7,
+   "konum2": 726,
+   "delta2": 73,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1782,
+     "adres": "0x1036bcd6",
+     "eski": 74,
+     "yeni": 77,
+     "delta": 7,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.62,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 726,
+     "adres": "0x1036b8b6",
+     "eski": 109,
+     "yeni": 36,
+     "delta": 73,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 1056
+  },
+  {
+   "no": 97,
+   "konum1": 1740,
+   "delta1": 179,
+   "konum2": 1311,
+   "delta2": 92,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1740,
+     "adres": "0x1036bcac",
+     "eski": 24,
+     "yeni": 171,
+     "delta": 179,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 1311,
+     "adres": "0x1036baff",
+     "eski": 208,
+     "yeni": 140,
+     "delta": 92,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 429
+  },
+  {
+   "no": 98,
+   "konum1": 1737,
+   "delta1": 171,
+   "konum2": 1117,
+   "delta2": 217,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1737,
+     "adres": "0x1036bca9",
+     "eski": 174,
+     "yeni": 5,
+     "delta": 171,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 1117,
+     "adres": "0x1036ba3d",
+     "eski": 84,
+     "yeni": 141,
+     "delta": 217,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.62
+    }
+   ],
+   "mesafe": 620
+  },
+  {
+   "no": 99,
+   "konum1": 1708,
+   "delta1": 187,
+   "konum2": 1099,
+   "delta2": 171,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1708,
+     "adres": "0x1036bc8c",
+     "eski": 117,
+     "yeni": 206,
+     "delta": 187,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.75
+    },
+    {
+     "konum": 1099,
+     "adres": "0x1036ba2b",
+     "eski": 134,
+     "yeni": 45,
+     "delta": 171,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 609
+  },
+  {
+   "no": 100,
+   "konum1": 1619,
+   "delta1": 43,
+   "konum2": 811,
+   "delta2": 130,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1619,
+     "adres": "0x1036bc33",
+     "eski": 116,
+     "yeni": 95,
+     "delta": 43,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 811,
+     "adres": "0x1036b90b",
+     "eski": 67,
+     "yeni": 193,
+     "delta": 130,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 808
+  },
+  {
+   "no": 101,
+   "konum1": 1595,
+   "delta1": 124,
+   "konum2": 1482,
+   "delta2": 161,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1595,
+     "adres": "0x1036bc1b",
+     "eski": 86,
+     "yeni": 42,
+     "delta": 124,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1482,
+     "adres": "0x1036bbaa",
+     "eski": 129,
+     "yeni": 32,
+     "delta": 161,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 113
+  },
+  {
+   "no": 102,
+   "konum1": 1511,
+   "delta1": 207,
+   "konum2": 514,
+   "delta2": 95,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1511,
+     "adres": "0x1036bbc7",
+     "eski": 234,
+     "yeni": 37,
+     "delta": 207,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.0,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 514,
+     "adres": "0x1036b7e2",
+     "eski": 0,
+     "yeni": 95,
+     "delta": 95,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 997
+  },
+  {
+   "no": 103,
+   "konum1": 1477,
+   "delta1": 219,
+   "konum2": 1113,
+   "delta2": 106,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1477,
+     "adres": "0x1036bba5",
+     "eski": 139,
+     "yeni": 80,
+     "delta": 219,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 1113,
+     "adres": "0x1036ba39",
+     "eski": 100,
+     "yeni": 14,
+     "delta": 106,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 364
+  },
+  {
+   "no": 104,
+   "konum1": 1448,
+   "delta1": 134,
+   "konum2": 328,
+   "delta2": 109,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1448,
+     "adres": "0x1036bb88",
+     "eski": 65,
+     "yeni": 199,
+     "delta": 134,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 328,
+     "adres": "0x1036b728",
+     "eski": 137,
+     "yeni": 228,
+     "delta": 109,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 1120
+  },
+  {
+   "no": 105,
+   "konum1": 1441,
+   "delta1": 111,
+   "konum2": 507,
+   "delta2": 73,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1441,
+     "adres": "0x1036bb81",
+     "eski": 255,
+     "yeni": 144,
+     "delta": 111,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 507,
+     "adres": "0x1036b7db",
+     "eski": 47,
+     "yeni": 102,
+     "delta": 73,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.54,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    }
+   ],
+   "mesafe": 934
+  },
+  {
+   "no": 106,
+   "konum1": 1389,
+   "delta1": 183,
+   "konum2": 1245,
+   "delta2": 122,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1389,
+     "adres": "0x1036bb4d",
+     "eski": 191,
+     "yeni": 8,
+     "delta": 183,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1245,
+     "adres": "0x1036babd",
+     "eski": 116,
+     "yeni": 14,
+     "delta": 122,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 144
+  },
+  {
+   "no": 107,
+   "konum1": 1371,
+   "delta1": 29,
+   "konum2": 161,
+   "delta2": 143,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1371,
+     "adres": "0x1036bb3b",
+     "eski": 0,
+     "yeni": 29,
+     "delta": 29,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 161,
+     "adres": "0x1036b681",
+     "eski": 233,
+     "yeni": 102,
+     "delta": 143,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.62
+    }
+   ],
+   "mesafe": 1210
+  },
+  {
+   "no": 108,
+   "konum1": 1358,
+   "delta1": 36,
+   "konum2": 1038,
+   "delta2": 26,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1358,
+     "adres": "0x1036bb2e",
+     "eski": 246,
+     "yeni": 210,
+     "delta": 36,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 1038,
+     "adres": "0x1036b9ee",
+     "eski": 176,
+     "yeni": 170,
+     "delta": 26,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.15,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 320
+  },
+  {
+   "no": 109,
+   "konum1": 1320,
+   "delta1": 35,
+   "konum2": 80,
+   "delta2": 86,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1320,
+     "adres": "0x1036bb08",
+     "eski": 167,
+     "yeni": 132,
+     "delta": 35,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    },
+    {
+     "konum": 80,
+     "adres": "0x1036b630",
+     "eski": 102,
+     "yeni": 48,
+     "delta": 86,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 1240
+  },
+  {
+   "no": 110,
+   "konum1": 1319,
+   "delta1": 186,
+   "konum2": 1125,
+   "delta2": 202,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1319,
+     "adres": "0x1036bb07",
+     "eski": 62,
+     "yeni": 132,
+     "delta": 186,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 1125,
+     "adres": "0x1036ba45",
+     "eski": 53,
+     "yeni": 255,
+     "delta": 202,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 194
+  },
+  {
+   "no": 111,
+   "konum1": 1247,
+   "delta1": 124,
+   "konum2": 871,
+   "delta2": 133,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 1247,
+     "adres": "0x1036babf",
+     "eski": 205,
+     "yeni": 177,
+     "delta": 124,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 871,
+     "adres": "0x1036b947",
+     "eski": 110,
+     "yeni": 235,
+     "delta": 133,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 376
+  },
+  {
+   "no": 112,
+   "konum1": 989,
+   "delta1": 232,
+   "konum2": 947,
+   "delta2": 13,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 989,
+     "adres": "0x1036b9bd",
+     "eski": 53,
+     "yeni": 221,
+     "delta": 232,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.69,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 947,
+     "adres": "0x1036b993",
+     "eski": 13,
+     "yeni": 0,
+     "delta": 13,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 42
+  },
+  {
+   "no": 113,
+   "konum1": 988,
+   "delta1": 232,
+   "konum2": 409,
+   "delta2": 246,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 988,
+     "adres": "0x1036b9bc",
+     "eski": 238,
+     "yeni": 6,
+     "delta": 232,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.62,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 409,
+     "adres": "0x1036b779",
+     "eski": 182,
+     "yeni": 64,
+     "delta": 246,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 579
+  },
+  {
+   "no": 114,
+   "konum1": 777,
+   "delta1": 115,
+   "konum2": 39,
+   "delta2": 37,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 777,
+     "adres": "0x1036b8e9",
+     "eski": 19,
+     "yeni": 96,
+     "delta": 115,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 39,
+     "adres": "0x1036b607",
+     "eski": 126,
+     "yeni": 91,
+     "delta": 37,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.08,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 738
+  },
+  {
+   "no": 115,
+   "konum1": 686,
+   "delta1": 189,
+   "konum2": 242,
+   "delta2": 87,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 686,
+     "adres": "0x1036b88e",
+     "eski": 97,
+     "yeni": 220,
+     "delta": 189,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.46,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    },
+    {
+     "konum": 242,
+     "adres": "0x1036b6d2",
+     "eski": 0,
+     "yeni": 87,
+     "delta": 87,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 444
+  },
+  {
+   "no": 116,
+   "konum1": 667,
+   "delta1": 203,
+   "konum2": 549,
+   "delta2": 26,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 667,
+     "adres": "0x1036b87b",
+     "eski": 113,
+     "yeni": 186,
+     "delta": 203,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 549,
+     "adres": "0x1036b805",
+     "eski": 199,
+     "yeni": 221,
+     "delta": 26,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 118
+  },
+  {
+   "no": 117,
+   "konum1": 640,
+   "delta1": 87,
+   "konum2": 195,
+   "delta2": 222,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 640,
+     "adres": "0x1036b860",
+     "eski": 30,
+     "yeni": 73,
+     "delta": 87,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    },
+    {
+     "konum": 195,
+     "adres": "0x1036b6a3",
+     "eski": 11,
+     "yeni": 213,
+     "delta": 222,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.5
+    }
+   ],
+   "mesafe": 445
+  },
+  {
+   "no": 118,
+   "konum1": 605,
+   "delta1": 178,
+   "konum2": 221,
+   "delta2": 244,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 605,
+     "adres": "0x1036b83d",
+     "eski": 215,
+     "yeni": 101,
+     "delta": 178,
+     "ascii_yeni": true,
+     "ascii_komsu": 0.38,
+     "yurutulen": null,
+     "yapi_oy": 0.12
+    },
+    {
+     "konum": 221,
+     "adres": "0x1036b6bd",
+     "eski": 21,
+     "yeni": 225,
+     "delta": 244,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 384
+  },
+  {
+   "no": 119,
+   "konum1": 592,
+   "delta1": 201,
+   "konum2": 551,
+   "delta2": 169,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 592,
+     "adres": "0x1036b830",
+     "eski": 53,
+     "yeni": 252,
+     "delta": 201,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.62
+    },
+    {
+     "konum": 551,
+     "adres": "0x1036b807",
+     "eski": 165,
+     "yeni": 12,
+     "delta": 169,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    }
+   ],
+   "mesafe": 41
+  },
+  {
+   "no": 120,
+   "konum1": 277,
+   "delta1": 119,
+   "konum2": 218,
+   "delta2": 5,
+   "keyed_final": "0x6a8864dd",
+   "duz_final": "0x6a8864dd",
+   "dogrulandi": true,
+   "kirici_deyen": false,
+   "yurutulen_deyen": false,
+   "konum_detay": [
+    {
+     "konum": 277,
+     "adres": "0x1036b6f5",
+     "eski": 255,
+     "yeni": 136,
+     "delta": 119,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.31,
+     "yurutulen": null,
+     "yapi_oy": 0.38
+    },
+    {
+     "konum": 218,
+     "adres": "0x1036b6ba",
+     "eski": 133,
+     "yeni": 128,
+     "delta": 5,
+     "ascii_yeni": false,
+     "ascii_komsu": 0.23,
+     "yurutulen": null,
+     "yapi_oy": 0.25
+    }
+   ],
+   "mesafe": 59
+  }
+ ],
+ "ara_yurutulen_tekil": 5291,
+ "ara_bozucu": 3206,
+ "ara_notr": 2085,
+ "ara_notr_ornek": [
+  3351,
+  2545,
+  2,
+  9,
+  137
+ ],
+ "ara_bozucu_ornek": [
+  3621,
+  2544,
+  6,
+  2391,
+  7
+ ],
+ "hukum": "120/120 aday u\u00e7tan-uca do\u011fruland\u0131 (keyed + d\u00fcz-CRC ikisi de sentinel); 4 aday y\u00fcr\u00fct\u00fclen koda de\u011fiyor (2 tanesi bozucu); aday say\u0131s\u0131 tesad\u00fcfi yo\u011funlukta (120 \u2248 122); ara-durum taraf\u0131nda 2085 operand-n\u00f6tr \u00e7ift y\u00fcr\u00fct\u00fclen koda de\u011fiyor \u2014 fakat bunlar da \u015fans\u0131l yo\u011funluk i\u00e7inde ay\u0131rt edilemiyor. SONU\u00c7: iki-bayt s\u0131n\u0131f\u0131nda GER\u00c7EK YAMA KANITI YOK \u2014 bizim kopya ile sentinel-sa\u011flayan orijinal aras\u0131ndaki fark anlamsal s\u00fczge\u00e7ten ge\u00e7en 2-bayt yama olarak A\u00c7IKLANAMIYOR; farkl\u0131-yap\u0131 hipotezi (\u22653 bayt / blok bozulmas\u0131 / d\u0131\u015f-\u00e7\u00f6z\u00fcc\u00fc .UzA0 yeniden-yap\u0131land\u0131rma hatas\u0131 \u2014 paketli dosyada .UzA0 raw verisi RS=0, tek kaynak UNPACKED d\u00f6k\u00fcm\u00fc) KAPANIYOR",
+ "rapor": [
+  "B) y\u00fcr\u00fctme kapsamas\u0131: 60 talimat giri\u015fi \u00b7 90 bayt (v377c ring #140,602,830-#140,616,393; b\u00f6lge 4,017 bayt\u0131n %2.2'i)",
+  "C) kirici profil: y\u00fcr\u00fct\u00fclen bayt ba\u015f\u0131na ortalama 145/255 delta talimat\u0131 bozuyor (opcode baytlar\u0131nda ~255, immediate/displacement baytlar\u0131nda ~0)",
+  "A) MITM: 120 tekil final aday\u0131 (0 sn)",
+  "F) \u015fans-yo\u011funlu\u011fu: beklenen \u2248 122 \u00b7 g\u00f6zlenen 120 (0.98\u00d7) \u2192 TESAD\u00dcF\u0130 YO\u011eUNLUKTA \u2014 aday say\u0131s\u0131nda sinyal YOK",
+  "\nS\u00dcZGE\u00c7 (120 aday):",
+  "  A) u\u00e7tan-uca do\u011frulanan: 120/120",
+  "  B) y\u00fcr\u00fct\u00fclen 90 bayta DEYEN: 4",
+  "     aday #3 konum 3974: #140,610,997 jmp 0x103bb5b7 (bayt 3/5) \u2014 operand-d\u00fczeyi (n\u00f6tr)",
+  "     aday #5 konum 2546: #140,616,379 stc  (bayt 1/1) \u2014 TAL\u0130MAT BOZULDU",
+  "     aday #70 konum 2569: #140,616,388 cmp edi, 0x2d2543b1 (bayt 6/6) \u2014 operand-d\u00fczeyi (n\u00f6tr)",
+  "     aday #71 konum 2545: #140,616,378 not edx (bayt 2/2) \u2014 TAL\u0130MAT BOZULDU",
+  "  C) talimat BOZAN aday: 2",
+  "  D) iki konumda da yeni bayt ASCII: 18",
+  "  E) mesafe: min 24 \u00b7 medyan 1034 \u00b7 max 3548 \u2014 \u22644 bayt mesafeli (ayn\u0131 dword/talimat aday\u0131): 0",
+  "G) ara-durum KISITLI (y\u00fcr\u00fct\u00fclen bayta deyen): 5291 tekil (ad\u0131m,\u00e7ift)",
+  "   talimat BOZUCU: 3206 \u00b7 operand-n\u00f6tr: 2085",
+  "   n\u00f6tr \u00f6rnek: ad\u0131m 3351 \u2014 bayt 2545\u22950x02 + bayt 9\u22950x89",
+  "   bozucu \u00f6rnek: ad\u0131m 3621 \u2014 bayt 2544\u22950x06 + bayt 2391\u22950x07",
+  "\nH\u00dcK\u00dcM: 120/120 aday u\u00e7tan-uca do\u011fruland\u0131 (keyed + d\u00fcz-CRC ikisi de sentinel); 4 aday y\u00fcr\u00fct\u00fclen koda de\u011fiyor (2 tanesi bozucu); aday say\u0131s\u0131 tesad\u00fcfi yo\u011funlukta (120 \u2248 122); ara-durum taraf\u0131nda 2085 operand-n\u00f6tr \u00e7ift y\u00fcr\u00fct\u00fclen koda de\u011fiyor \u2014 fakat bunlar da \u015fans\u0131l yo\u011funluk i\u00e7inde ay\u0131rt edilemiyor. SONU\u00c7: iki-bayt s\u0131n\u0131f\u0131nda GER\u00c7EK YAMA KANITI YOK \u2014 bizim kopya ile sentinel-sa\u011flayan orijinal aras\u0131ndaki fark anlamsal s\u00fczge\u00e7ten ge\u00e7en 2-bayt yama olarak A\u00c7IKLANAMIYOR; farkl\u0131-yap\u0131 hipotezi (\u22653 bayt / blok bozulmas\u0131 / d\u0131\u015f-\u00e7\u00f6z\u00fcc\u00fc .UzA0 yeniden-yap\u0131land\u0131rma hatas\u0131 \u2014 paketli dosyada .UzA0 raw verisi RS=0, tek kaynak UNPACKED d\u00f6k\u00fcm\u00fc) KAPANIYOR"
+ ]
+}

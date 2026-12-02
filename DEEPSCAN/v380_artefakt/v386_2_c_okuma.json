@@ -1,0 +1,135 @@
+{
+ "kl_birebir": 161566,
+ "kl_toplam": 161566,
+ "hata": "E\u015eLENMEM\u0130\u015e 0xf000010 @ #128,178,817",
+ "son_insn": 128178817,
+ "son_eip": 251658256,
+ "sure_sn": 61.9,
+ "tohum_direkt": 0,
+ "tohum_arti1": 192343,
+ "tohum_miss": 1437,
+ "rep_sayisi": 1,
+ "api_okuma_isaret": 10,
+ "yazma": [
+  {
+   "etiket": "v378c yazma",
+   "es": 60000,
+   "fark": 0
+  },
+  {
+   "etiket": "v378d yazma \u2014 \u00c7\u0130FT KANIT",
+   "es": 60000,
+   "fark": 0
+  }
+ ],
+ "okuma_es": 2025,
+ "okuma_fark": 0,
+ "ring_es": 120000,
+ "ring_toplam": 120000,
+ "ring_fark": 0,
+ "api_es": 6,
+ "mesaj_tam": true,
+ "ring_hdr": [
+  9,
+  9
+ ],
+ "rep_kayit": [
+  {
+   "insn": 123217777,
+   "mn": "rep movsb byte ptr es:[edi], byte ptr [esi]",
+   "ecx": 64,
+   "esi": 3111524,
+   "edi": 3108956,
+   "df": 0
+  }
+ ],
+ "api_okuma": [
+  [
+   127477356,
+   3108928,
+   276189227,
+   "ret-adresi"
+  ],
+  [
+   127477356,
+   3108936,
+   3111196,
+   "arg2 lpFilename"
+  ],
+  [
+   128029203,
+   3108940,
+   274180831,
+   "ret-adresi"
+  ],
+  [
+   128042714,
+   3108920,
+   280541204,
+   "ret-adresi"
+  ],
+  [
+   128042714,
+   3108928,
+   1,
+   "arg2 nIndex"
+  ],
+  [
+   128042714,
+   3108932,
+   3111724,
+   "arg3 pvInfo"
+  ],
+  [
+   128097876,
+   3108852,
+   276329836,
+   "ret-adresi"
+  ],
+  [
+   128097876,
+   3108856,
+   3108868,
+   "arg1 lpFileName"
+  ],
+  [
+   128141566,
+   3108856,
+   280538908,
+   "ret-adresi"
+  ],
+  [
+   128145478,
+   3108868,
+   274134786,
+   "ret-adresi"
+  ]
+ ],
+ "rapor": [
+  "V386-2 MOTOR C-KO\u015eUSU: #123,200,026 \u2192 kanal sonu (okuma izi kayd\u0131yla)",
+  "  hedef 161,566 kl kayd\u0131 \u00b7 tohum 202,024 girdi \u00b7 c-log ge\u00e7i\u015fi: 2025 girdi",
+  "  ... #124,000,000 (10 sn, kl 26,232, miss 0)",
+  "  ... #125,000,000 (22 sn, kl 58,949, miss 0)",
+  "  ... #126,000,000 (35 sn, kl 91,663, miss 0)",
+  "  ... #127,000,000 (47 sn, kl 124,385, miss 0)",
+  "  ... #128,000,000 (60 sn, kl 157,868, miss 2)",
+  "  >>> kl hedefi TAMAM: 161,566/161,566 kay\u0131t \u2713 @#128,139,991",
+  "",
+  "==========================================================================",
+  "SONU\u00c7: kl 161,566/161,566 birebir \u2014 insn #128,178,817, 62 sn",
+  "  hata: E\u015eLENMEM\u0130\u015e 0xf000010 @ #128,178,817  \u2713 BEKLEND\u0130",
+  "  tohum: direkt=0 insn+1=192343 miss=1,437",
+  "  rep talimat say\u0131s\u0131: 1 \u00b7 API okuma i\u015fareti: 10",
+  "OKUMA \u0130Z\u0130 (#121,000,000+): 193,780 kay\u0131t \u2192 v386_2_c_okuma_tam.json",
+  "MISS DETAY: 1,437 kay\u0131t \u2192 v386_2_c_miss.json",
+  "REP/API: 1 rep \u00b7 10 API-okuma \u2192 v386_2_c_rep.json",
+  "YAZMA (v378c yazma): 60,000 insn birebir, 0 fark",
+  "YAZMA (v378d yazma \u2014 \u00c7\u0130FT KANIT): 60,000 insn birebir, 0 fark",
+  "OKUMA (c-logu, #128,058,031+): 2025 insn birebir, 0 fark",
+  "RING-BA\u015eLIK REGS (kanal sonu, insn-an\u0131nda): 9/9",
+  "EIP RING\u0130: 120,000/120,000 insn birebir",
+  "API: 6/6 \u00e7a\u011fr\u0131 birebir",
+  "mesaj: \u2713 TAM (126 karakter)",
+  "MAGIC_RET: \u2713 ULA\u015eILDI"
+ ]
+}

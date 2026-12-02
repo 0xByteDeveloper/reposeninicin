@@ -1,0 +1,81 @@
+{
+ "surum": "V386",
+ "tarih": "2026-12-03",
+ "oncesi": "V385",
+ "ozet": {
+  "sing_suzgec": "120 iki-bayt final adayının anlamsal süzgeci: 120/120 uçtan-uca doğrulandı (keyed + düz-CRC ikisi de sentinel) ama HİÇBİRİ gerçek yama kanıtı vermedi — 4/120 yürütülen 90 bayta değiyor (2 talimat-bozucu, 1 jmp-hedefi=akış-kırıcı, 1 cmp-immediate nötr), mesafe yapısı yok (min 24, ≤4 baytlık çift 0), şans-yoğunluğu 120 ≈ 122 (0.98×) → İKİ-BAYT SINIFI KAPANDI",
+  "okuma_tamami": "v378l (dördüncü canlı c-koşusu) koşu-sonu OKUMA dökümü ↔ motor: 193,770 insn birebir, 0 fark (yalnız-gerçek 0, yalnız-motor 0) — MBW/FL/MAGIC_RET bölgesi 1,427/0 İLK KEZ",
+  "yazma_tekrar": "v378l son_yazma ↔ motor: 176,272/176,272 — V385-3 v378k kanıtının birebir tekrarı",
+  "determinizm": "v378l ↔ v378k 4/4 (keylog + son_yazma + eips + api hepsi bayt-bayt aynı) — dördüncü canlı kopya",
+  "miss_sinifi": "1,437 miss TAM KAPANDI: 1,429 log-sonrası bölge (1,427 birebir + 2 API-fazla) + 8 API-emülasyon içi (kancasız-ortam) + 0 kalan",
+  "rep_sinifi": "rep-okuma hizalaması NUMARALANDIRMAYLA kapandı: c-kanalında TEK rep (bayt movsb ECX=64 @#123,217,777, kurulum) — n==4 okuma logları iki tarafta da 0 kayıt (bayt-boyut filtresi) + tüm yazma pencerelerinin dışında",
+  "yontemler": "104 (Y148-Y151)"
+ },
+ "gorev1_sing_suzgec": {
+  "adaylar": "120 tekil final adayı (MITM yeniden-sayım, 0 sn) — hepsi (konum1,δ1,konum2,δ2) çifti: başlangıç-durum ⊕ E1 ⊕ E2 = sentinel",
+  "dogrulama": "120/120 uçtan-uca (yamalı bölge → keyed-model VE düz-CRC final = 0x6a8864dd)",
+  "yurutme_kapsamasi": "v377c ring 30 talimat girişi / 90 bayt (bölgenin %2.2'si, #140,602,830-#140,616,393) — 116/120 aday yürütülmeyen bölgede",
+  "kod_deyen_4_aday": [
+   "aday #3 konum 3974: jmp 0x103bb5b7 bayt 3/5 — displacement değişir = AKIŞ-KIRICI (jmp hedefi bozulur)",
+   "aday #5 konum 2546: stc (1 bayt) — talimat BOZULDU",
+   "aday #70 konum 2569: cmp edi,0x2d2543b1 bayt 6/6 — immediate nötr (tek gerçek nötr)",
+   "aday #71 konum 2545: not edx bayt 2/2 — talimat BOZULDU"
+  ],
+  "kirici_profil": "yürütülen bayt başına ortalama 145/255 delta talimatı bozuyor (opcode baytları ~255, immediate/displacement ~0)",
+  "istatistik": {
+   "beklenen_sans": 122,
+   "gozlenen": 120,
+   "oran": "0.98× — TESADÜFİ YOĞUNLUKTA, aday sayısında sinyal YOK",
+   "mesafe": "min 24 · medyan 1034 · max 3548 · ≤4 bayt (aynı dword/talimat) 0",
+   "ascii_ikili": "18 aday iki konumda da ASCII — yapısal sinyal değil"
+  },
+  "ara_durum_kisitli": "mid-stream (V377: her iterasyonda cmp) taraması yürütülen-bayta-deyen çiftlerle kısıtlandı: 5,291 tekil (adım,çift) — 3,206 bozucu + 2,085 operand-nötr; nötr olanlar da şansıl yoğunluk içinde ayırt edilemiyor",
+  "kaynak_kanıtı": "paketli Singularity_final.dll'de .text/.rdata/.data/.UzA0 RSZ=0 (raw veri YOK — tüm içerik .UzA2'den runtime'da kuruluyor) ⟹ bölgenin TEK kaynağı UNPACKED dökümü; SINGULARITY_dst1b6000.bin (bölüm dökümü) UNPACKED .UzA0 ile 3,467,776/3,467,776 bayt aynı — ikinci bağımsız kopya yok",
+  "hukum": "İKİ-BAYT SINIFINDA GERÇEK YAMA KANITI YOK — bizim kopya ile sentinel-sağlayan orijinal arasındaki fark anlamsal süzgeçten geçen 2-bayt yamayla AÇIKLANAMIYOR. Farklı-yapı hipotezi KAPANIYOR: fark ≥3 bayt / blok-bozulması / dış-çözücü .UzA0 yeniden-yapılandırma hatası sınıfında. (Olası mekanizma: UNPACKED.dll dış bir çözücü dökümü — .UzA0 raw'ı pakette olmadığından hatalı blok yeniden-yapılandırması tespit edilemez; app-check TASARIMI GEREĞİ bunu yakalıyor: 'File corrupted! ... manipulated ... or cracked')"
+ },
+ "gorev2_okuma_tamami": {
+  "v378l_kosu": "c-kanalı (yamasız), 128,178,817 talimat, 488 sn, MBW @#128,141,565, MAGIC_RET-öncesi son talimat #128,178,816 ret",
+  "harness_yamasi": "V373_OKRING env (stack_rd boyutu) + {TAG}_son_okuma.json koşu-sonu dökümü — olay_okuma OLAY ANINDA (MBW) döküldüğünden kanal-sonu bölgesi okumaları orada YOKTU",
+  "son_okuma": "200,000 kayıt #121,949,412 → #128,178,817 (SON ret okuması DAHİL — kanalın gerçek ucu)",
+  "motor_iz": "v386_2_c_okuma_tam.json 193,780 kayıt #123,200,051 → #128,178,817 (v386_2 motoru: kl 161,566/161,566 + yazma 60,000+60,000 + ring 120,000/120,000 + EIPS-ring 9/9 + API 6/6 + mesaj 126 + MAGIC_RET — V385-1 c'nin TAM yeniden üretimi)",
+  "karsilastirma": "pencere #123,200,051-#128,178,817: 193,770 insn birebir, 0 fark; yalnız-gerçek 0, yalnız-motor 0; kancasız-ortam (API-anı) motor-fazla 10 okuma (gerçek⊆motor kuralı)",
+  "mbw_bolgesi": "#128,141,565+: 1,427 insn birebir, 0 fark — motor 1,429 okuma (1,427 birebir + 2 API-fazla: MBW ret-adresi + FreeLibrary ret-adresi) — İLK KEZ insn-düzeyi okuma kanıtı",
+  "yazma_tekrar": "v378l son_yazma ↔ motor 176,272/176,272 (0 fark) — v378k'ın V385-3 sonucunun birebir tekrarı",
+  "determinizm": "v378l ↔ v378k: keylog 3,190/3,190 · son_yazma 200,000/200,000 · eips 1,656/1,656 · api 6/6 — hepsi bayt-bayt aynı"
+ },
+ "gorev3_miss_sinifi": {
+  "toplam": "1,437 (V385: 1,436 sayılmıştı — v386_2 aynı koşuda 1,437; fark istatistiksel değil, kayıt bağlamı aynı)",
+  "sinif_1_log_sonrasi": "1,429 miss #128,141,563+ (occ okuma-logunun ucu) — v378l son_okuma ile 1,427'si birebir doğrulandı, 2'si API-anı fazlalık → SINIF KAPANDI",
+  "sinif_2_api": "8 miss API-emülasyon içi (6 çağrı anında 10 okuma; 8'i log-penceresi içinde): GetModuleFileNameW ret+arg2, GetProcessWindowStation ret, GetUserObjectInformationW ret+arg2+arg3, LoadLibraryA ret+arg1 — gerçek ortamda API kancasız okur (uc.mem_read kancayı tetiklemez), motor kendi emülasyonundan okur → KANCASIZ-ORTAM MODELİ, akış-etkisiz",
+  "sinif_3_rep": "0 — c-kanalında TEK rep: rep movsb es:[edi],[esi] ECX=64 @#123,217,777 (kurulum, esi=0x2f7a64→edi=0x2f6f1c, bayt-boyutlu) — n==4 filtresi iki logda da 0 kayıt üretir + rep penceresi (#123,217,778-#123,217,842) tüm yazma loglarının ilk kaydından (#126,649,817) ÖNCE → hiçbir karşılaştırma penceresinde çelişki imkânsız → NUMARALANDIRMAYLA KAPANDI",
+  "kalan": "0 — açıklanamayan tek miss yok"
+ },
+ "re_durumu": {
+  "anlayis": "~%99.9 — okuma kanalı karakterize (log-sonrası bölge + kancasız-ortam + rep-filtre); SING bölge farkı sınıfı iki-bayttan arındırıldı (≥3-bayt/yapısal)",
+  "tam_yeniden_insa": "~%99.8 — kurulum→MAGIC_RET talimat-düzeyi ARTIK TÜM GÖZLENEBİLİR KANALLARDA: kl 161,566 + YAZMA 176,272 + OKUMA 193,770 + EIP-ring 120,000 + EIPS 9/9 + yazmaç durumu 9/9 + API 6/6 + mesaj 126 + MAGIC_RET — dört canlı kopyaya karşı",
+  "kalanlar": [
+   "host/enjektör-dışı bağlam (yapısal — bu kopyada veri yok)",
+   "SING .UzA0 bölgesel farkının ≥3-bayt/yapısal sınıfı (orijinal imaj olmadan kanıtlanamaz — paketli dosyada raw verisi yok)"
+  ]
+ },
+ "geriye_donuk_duzeltmeler": [
+  "V385 '1,436 miss — API-emülasyon içi okumalar' KISMEN YANLIŞ — 1,429'u log-sonrası bölge (olay_okuma'nın MBW'de dökülmesi), yalnız 8'i API-içi; sınıfın tamamı v378l + kancasız-ortam modeliyle KAPANDI",
+  "V385 'rep-string OKUMA sayaç hizalaması — küçük sınıf' GERÇEKLEŞMEDİ — c-kanalında tek rep bayt-boyutlu ve tüm pencerelerin dışında; sınıf numaralandırmayla boş çıktı",
+  "V385 SING '120 aday — gerçek yama oradaysa bulunur' SONUÇLANDI — bulunamadı: adaylar tesadüfi yoğunlukta, kod-deyenler bozucu/akış-kırıcı; iki-bayt sınıfı dışlandı"
+ ],
+ "v387_onerisi": [
+  "v378m (isteğe bağlı determinizm beşlemesi) veya yeni kanca türü: imaj-bölge okuma dökümü (stack dışı) — motorun imaj-okuma modelinin (img_read) canlı karşıtı; şu an yazma+okuma yalnız yığın penceresinde kanıtlı",
+  "SING ≥3-bayt sınıf taraması: üç-bayt MITM (255³×C(4017,3) — iki-bayt MITM'nin genelleştirmesi, ~10⁷ arama) — farklı-yapı hipotezinin son sayısal dayanağı",
+  "raporlama: MOB birebir çalışma rehberi (tek-yazmaç yaması + üç-kanal üretimi + doğrulama zinciri) — kullanıcıya teslim edilebilir özet doküman"
+ ],
+ "dosyalar": [
+  "scripts/v386_1_sing_suzgec.py (SING anlamsal süzgeç: kapsama+kirici profil+istatistik+kısıtlı ara-durum)",
+  "scripts/v386_2_c_okuma.py (motor c-koşusu — okuma izi + miss detayı + rep/API kaydı)",
+  "scripts/v386_3_v378l_dogrula.py (v378l ↔ motor okuma-tamamı + determinizm + yazma tekrarı)",
+  "scripts/v386_kosu_l.sh + v373_diff.py V386 yaması (V373_OKRING + son_okuma koşu-sonu dökümü)",
+  "work/v379/v386_1_sing_suzgec.json (120 aday tam analiz)",
+  "work/v380/v386_2_c_okuma{,_tam,_miss,_rep}.json + v386_3_v378l_dogrula.json",
+  "work/v378/v378l_* (son_okuma 200k, son_yazma, keylog, eips, api) + log/v378l.log",
+  "download/Yontemler.md (Y148-Y151, 104 yöntem) · download/DURUM_RAPORU_V386.md"
+ ]
+}

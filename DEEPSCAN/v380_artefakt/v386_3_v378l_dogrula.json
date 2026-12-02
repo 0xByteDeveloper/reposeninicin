@@ -1,0 +1,63 @@
+{
+ "determinizm": "4/4",
+ "okuma_es": 193770,
+ "okuma_fark": 0,
+ "pencere": [
+  123200051,
+  128178817
+ ],
+ "api_fazlalik": 10,
+ "mbw_bolge_es": 1427,
+ "mbw_bolge_fark": 0,
+ "mbw_bolge_okuma": 1429,
+ "mbw_api_fazlalik": 2,
+ "yazma_es": 176272,
+ "yazma_fark": 0,
+ "yazma_sayi": 176272,
+ "rep_pencere": [
+  123217778,
+  123217842,
+  0,
+  0
+ ],
+ "miss_sinif": {
+  "bolge": 1429,
+  "api": 8,
+  "kalan": 0
+ },
+ "sonuc": "SONU\u00c7: determinizm 4/4 \u00b7 okuma 193,770 birebir/0 fark \u00b7 MBW+ b\u00f6lgesi 1,427/0 (1,429 okuma) \u00b7 yazma 176,272/0 (176,272) \u00b7 rep penceresi 0/0 \u2713 \u00b7 miss: 1,429 b\u00f6lge + 8 API + 0 kalan",
+ "rapor": [
+  "v378l son_okuma: 200,000 kay\u0131t #121,949,412 \u2192 #128,178,817",
+  "motor okuma izi: 193,780 kay\u0131t #123,200,051 \u2192 #128,178,817",
+  "\n1) DETERM\u0130N\u0130ZM (v378l \u2194 v378k \u2014 d\u00f6rd\u00fcnc\u00fc canl\u0131 kopya):",
+  "  keylog: \u2713 B\u0130REB\u0130R",
+  "  son_yazma: \u2713 B\u0130REB\u0130R",
+  "  eips_log: \u2713 B\u0130REB\u0130R",
+  "  api_insn: \u2713 B\u0130REB\u0130R",
+  "\n2) OKUMA (\u00f6zet pencere #123,200,051-#128,178,817):",
+  "  193,770 insn birebir, 0 fark (ger\u00e7ek 193,770 insn, motor 193,770 insn)",
+  "  kancas\u0131z-ortam (API-an\u0131, ger\u00e7ek\u2286motor): 10 motor-fazla okuma \u2014 BEKLENEN (ger\u00e7ek ortam API'si kancas\u0131z okur)",
+  "\n2b) MBW/FL/MAGIC_RET B\u00d6LGES\u0130 (#128,141,565+): 1,427 insn birebir, 0 fark",
+  "  motor 1,429 okma \u00fcretti \u2014 motorun log-sonras\u0131 miss s\u0131n\u0131f\u0131 1,429; API-an\u0131 fazlal\u0131k 2",
+  "  ger\u00e7ek-insn \u2229 motor-insn: 193,770 \u00b7 yaln\u0131z-ger\u00e7ek: 0 \u00b7 yaln\u0131z-motor: 0",
+  "\n3) YAZMA (v378l son_yazma \u2194 motor): 176,272 insn birebir, 0 fark (176,272 yazma \u2014 V385-3 v378k: 176,272)",
+  "\n4) REP penceresi #123,217,778-#123,217,842 (rep movsb byte ptr es:[edi], byte ptr [esi], ecx=64): ger\u00e7ek 0 \u00b7 motor 0 n==4 okuma \u2014 her ikisi de 0 \u2713 (bayt-boyutlu rep \u2014 iki logun n==4 filtresine tak\u0131l\u0131r; numaraland\u0131rmayla kapan\u0131\u015f\u0131n kan\u0131t\u0131)",
+  "\n5) MISS SINIFLAMASI (1,437 toplam):",
+  "  log-sonras\u0131 b\u00f6lge (#128,141,563+): 1,429 \u2014 v378l son_okuma ile KAPANDI \u2713",
+  "  API-em\u00fclasyon i\u00e7i (kancas\u0131z-ortam): 8 \u2014 model: ger\u00e7ek ortamda API kancas\u0131z okur, motor kendi em\u00fclasyonundan okur (ak\u0131\u015f-etkisiz)",
+  "  kalan: 0 \u2713 SINIF BO\u015e",
+  "\n6) KANCASIZ-ORTAM KANITI \u2014 motorun API-em\u00fclasyon okumalar\u0131:",
+  "  #127,477,356 [0x2f7040] = 0x1076502b (ret-adresi) \u2014 ger\u00e7ek logda YOK (kancas\u0131z-ortam)",
+  "  #127,477,356 [0x2f7048] = 0x2f791c (arg2 lpFilename) \u2014 ger\u00e7ek logda YOK (kancas\u0131z-ortam)",
+  "  #128,029,203 [0x2f704c] = 0x1057aadf (ret-adresi) \u2014 ger\u00e7ek logda YOK (kancas\u0131z-ortam)",
+  "  #128,042,714 [0x2f7038] = 0x10b8b814 (ret-adresi) \u2014 ger\u00e7ek logda YOK (kancas\u0131z-ortam)",
+  "  #128,042,714 [0x2f7040] = 0x1 (arg2 nIndex) \u2014 ger\u00e7ek logda YOK (kancas\u0131z-ortam)",
+  "  #128,042,714 [0x2f7044] = 0x2f7b2c (arg3 pvInfo) \u2014 ger\u00e7ek logda YOK (kancas\u0131z-ortam)",
+  "  #128,097,876 [0x2f6ff4] = 0x1078756c (ret-adresi) \u2014 ger\u00e7ek logda YOK (kancas\u0131z-ortam)",
+  "  #128,097,876 [0x2f6ff8] = 0x2f7004 (arg1 lpFileName) \u2014 ger\u00e7ek logda YOK (kancas\u0131z-ortam)",
+  "  #128,141,566 [0x2f6ff8] = 0x10b8af1c (ret-adresi) \u2014 ger\u00e7ek logda YOK (kancas\u0131z-ortam)",
+  "  #128,145,478 [0x2f7004] = 0x1056f702 (ret-adresi) \u2014 ger\u00e7ek logda YOK (kancas\u0131z-ortam)",
+  "\n==========================================================================",
+  "SONU\u00c7: determinizm 4/4 \u00b7 okuma 193,770 birebir/0 fark \u00b7 MBW+ b\u00f6lgesi 1,427/0 (1,429 okuma) \u00b7 yazma 176,272/0 (176,272) \u00b7 rep penceresi 0/0 \u2713 \u00b7 miss: 1,429 b\u00f6lge + 8 API + 0 kalan"
+ ]
+}

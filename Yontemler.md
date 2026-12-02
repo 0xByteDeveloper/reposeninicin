@@ -1874,3 +1874,70 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: 'anahtarlı CRC' iddiası her zaman afinlik testiyle denetlenmelidir —
   anahtar çoğu zaman T[0] ile kendini iptal eder; lineerlik bulunursa
   kombinatoryal tarama cebire dönüşür.
+
+## YÖNTEM Y148 — ÇATLAK ADAYLARININ ANLAMSAL SÜZGECİ (yürütme kapsaması + kırıcı profil + kod-bağlamı) (V386)
+- Kriptografik tarama (MITM vb.) 'sayılı aday kümesi' verir; gerçek yamayı
+  ayırt etmek için ADAY BAŞINA anlamsal katman kurulur:
+  (1) YÜRÜTME kapsaması — eldeki ring/tamiz EIP izlerinden bölgede gerçekte
+  çalıştırılan bayt haritası çıkar (SING: v377c ring 30 talimat/90 bayt);
+  (2) KIRICI PROFİL — yürütülen her bayt için 255 delta'nın tamamını uygula,
+  talimatı yeniden çöz: mnemonic/uzunluk değişiyorsa 'kırıcı' (SING: bayt
+  başına ortalama 145/255 kırıcı; opcode baytları ~255, immediate ~0);
+  (3) kod-bağlam etkisi — displacement değişimi (jmp/call hedefi) 'nötr'
+  görünse de AKIŞ-KIRICIdır, sınıflandırma bunu ayrı tutar;
+  (4) çift-yapı — iki konumun aynı talimat/dword içinde olması (mesafe ≤4)
+  gerçek yama hipotezini desteklerdi (SING: 0/120);
+  (5) ASCII/sabit tutarlılığı — yeni bayt değerlerinin yazdırılabilirliği.
+- Kanıt (SING 4,017 bayt @0x1036b5e0): 120 iki-bayt final adayının 116'sı
+  yürütülmeyen bölgede (junk/handler-gövde — ayırt edici değil), 4'ü koda
+  değiyor: 2 talimat-bozucu + 1 jmp-displacement (akış-kırıcı) + 1 cmp-
+  immediate (nötr) → gerçek yama kanıtı YOK.
+- Ders: kriptografik çözüm ailesi ≠ gerçek yama; aday sayısı şans-yoğunluğuyla
+  aynıysa (Y149) ve anlamsal katman hiçbir adayı öne çıkarmıyorsa aile
+  TAMAMEN tesadüfidir — fark sınıfı bir üst boyuta (≥3 bayt/yapısal) taşınır.
+
+## YÖNTEM Y149 — ŞANS-YOĞUNLUĞU KANIT TESTİ (gözlenen çözüm sayısı ↔ kombinatoryal beklenti) (V386)
+- 'Çözüm ailesi bulundu' iddiası, sayısal yoğunluk testiyle DENETLENİR:
+  beklenen tesadüfi çözüm = (uzay hacmi) / (hedef-uzayı). İki-bayt tam-değer:
+  C(4,017,2)×255² / 2³² ≈ 122. Gözlenen: 120 (0.98×) → TESADÜFİ — aday
+  sayısında sinyal yok. Aynı test ara-durum için: Σ_k C(k,2)×255²/2³² ≈ 1.6×10⁵
+  beklenti ↔ 3.3×10⁵ gözlem (aynı mertebe) → mid-stream ailesi de tesadüfi.
+- Sapma görülseydi (ör. gözlem ≥3× beklenti) aile 'tasarım' içeriyordur;
+  oran ~1 ise aile saf gürültüdür ve Y148 anlamsal süzgeci tek ayırt edici
+  kalır.
+- Ders: çözüm SAYISI önce beklentiyle karşılaştırılır — oran ~1 iken adayları
+  tek tek 'gerçek yama' diye sunmak yanılgıdır.
+
+## YÖNTEM Y150 — KOŞU-SONU OKUMA DÖKÜMÜ (olay-anı dökümünün kör bölgesi — yazmanın okuma-tamamı) (V386)
+- Olay-anı dökümleri (MessageBoxW vb. tetikleyicide ring'i boşaltan) olaydan
+  SONRAKİ bölgeyi asla göremez (V385'in 1,492 yazma sınıfı = aynı kusur).
+  Çare: kanca belleğini (deque) koşu SONUNA kadar tut + ayrı dosyaya dök
+  ({TAG}_son_okuma.json) — okuma halkası #128,141,563'te değil #128,178,817'de
+  (son ret okuması dahil) biter.
+- Kanıt: v378l ↔ motor okuma izi 193,770 insn birebir / 0 fark (yalnız-gerçek
+  0, yalnız-motor 0); MBW/FL/MAGIC_RET bölgesi 1,427/0 İLK KEZ insn-düzeyinde;
+  motorun 1,429'luk 'açıklanamayan miss' sınıfının tamamı bu tek dökümle
+  kapanır.
+- Ders: her olay-anı dökümü için 'hangi pencereyi göremiyor?' sorusu zorunlu;
+  yanıt koşu-sonu ikizi dosyaydır (Y145'in okuma-uyarlaması).
+
+## YÖNTEM Y151 — TOHUM-MISS SINIFLAMASI (log-sonrası bölge + kancasız-ortam modeli + rep numaralandırması) (V386)
+- Birebir motorda 'tohum miss' (gerçek logda karşılığı bulunamayan motor
+  okuması) üç sınıfa AYRIŞTIRILIR — her sınıfın kapanış kanıtı farklıdır:
+  (1) LOG-SONRASI BÖLGE: miss insn'i gerçek logun son kaydından büyükse
+  bu 'fark' değil 'log bitti' kanıtıdır — koşu-sonu dökümüyle (Y150) birebir
+  doğrulanır (SING-değil-MOB: 1,429 miss → 1,427 birebir + 2 API-fazla);
+  (2) KANCASIZ-ORTAM: motorun API-emülasyonu stack'i cpu.mem_read'la okur,
+  gerçek ortamda API kancasız okur (uc.mem_read kancayı tetiklemez) —
+  API-anı insn'lerinde 'gerçek ⊆ motor' kuralı uygulanır; işaretlenen 10
+  okuma (ret-adresi + argümanlar) gerçek logda yok, akış-etkisiz (8'i
+  log-penceresi içinde);
+  (3) REP NUMARALANDIRMASI: motor rep yinelemelerini tek insn'de loglar,
+  gerçek log per-yineleme numaralandırır — ÇAKIŞMA yalnız rep-penceresi bir
+  karşılaştırma penceresini kesiyorsa mümkündür; kanalın TÜM rep'lerini
+  sayarak pencerelerle kesişimini hesapla (c-kanalı: tek rep, bayt-boyutlu,
+  n==4 filtresine takılır + tüm yazma pencereleri dışında → sınıf BOŞ).
+- Kanıt: 1,437 miss = 1,429 bölge + 8 API + 0 kalan — açıklanamayan tek
+  okuma yok; okuma kanalı da (yazma gibi) %100 birebir.
+- Ders: miss sayısı raporlanırken sınıfsız tek sayı VERME — üç sınıfın her
+  biri için kapanış mekanizması ayrı kanıt ister.
