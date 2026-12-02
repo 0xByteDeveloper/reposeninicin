@@ -1,0 +1,102 @@
+{
+ "kanal": "atohumsuz",
+ "kl_birebir": 159938,
+ "kl_toplam": 159938,
+ "hata": "E\u015eLENMEM\u0130\u015e 0x50bc3f64 @ #128,058,031",
+ "beklenen_son": [
+  "E\u015eLENMEM\u0130\u015e 0x50bc3f64",
+  128058031
+ ],
+ "son_insn": 128058031,
+ "son_eip": 1354514276,
+ "sure_sn": 60.8,
+ "tohum_direkt": 0,
+ "tohum_arti1": 190318,
+ "tohum_miss": 7,
+ "mempatch": {
+  "insn": 128057000,
+  "on_deger": 1572686076,
+  "son_deger": 1572686077,
+  "eip_sonrasi": 274271286
+ },
+ "regpatch": {},
+ "yazma": [
+  {
+   "etiket": "v378a yazma",
+   "es": 60000,
+   "fark": 0,
+   "log_disi": 0
+  }
+ ],
+ "okuma_es": 1,
+ "okuma_fark": 0,
+ "ring_es": 120000,
+ "ring_toplam": 120000,
+ "ring_fark": 0,
+ "ring_esdeger": [],
+ "eips": [],
+ "ring_hdr": [
+  9,
+  9
+ ],
+ "api": [
+  [
+   127477356,
+   "GetModuleFileNameW",
+   29
+  ],
+  [
+   128029203,
+   "GetProcessWindowStation",
+   1
+  ],
+  [
+   128042714,
+   "GetUserObjectInformationW",
+   1
+  ]
+ ],
+ "api_es": 3,
+ "mesaj_uzunluk": 126,
+ "mesaj_tam": true,
+ "son_regs": {
+  "eax": 4293409696,
+  "ebx": 1717616648,
+  "ecx": 137,
+  "edx": 3109052,
+  "esi": 274816798,
+  "edi": 3109122,
+  "esp": 3108956
+ },
+ "rapor": [
+  "V385-1 TEK-KO\u015eU [atohumsuz]: #123,200,026 (kurulum IV) \u2192 kanal sonu",
+  "  hedef 159,938 kl kayd\u0131 \u00b7 tohum 199,999 girdi \u00b7 fork ret-okumas\u0131 tohumsuz b\u0131rak\u0131ld\u0131",
+  "  ... #124,000,000 (10 sn, kl 26,232)",
+  "  ... #125,000,000 (23 sn, kl 58,949)",
+  "  ... #126,000,000 (35 sn, kl 91,663)",
+  "  ... #127,000,000 (47 sn, kl 124,385)",
+  "  ... #128,000,000 (60 sn, kl 157,868)",
+  "  >>> MEMPATCH #128,057,000 sonras\u0131: [0x10615f1e] 0x5dbd48fc \u2192 0x5dbd48fd (sonraki eip 0x10590c36) \u2713 (statik 0xfc beklendi)",
+  "  >>> kl hedefi TAMAM: 159,938/159,938 kay\u0131t \u2713 @#128,058,018",
+  "",
+  "==========================================================================",
+  "[atohumsuz] SONU\u00c7: kl 159,938/159,938 birebir \u2014 insn #128,058,031, 61 sn",
+  "  hata: E\u015eLENMEM\u0130\u015e 0x50bc3f64 @ #128,058,031  \u2713 BEKLEND\u0130",
+  "  tohum: direkt=0 insn+1=190318 miss=7",
+  "YAZMA (v378a yazma): 60,000 insn birebir, 0 fark (log 60,000 insn, pencere #126,649,817-#128,058,030)",
+  "motor yazma izi (#124,000,000+): 172,578 kay\u0131t \u2192 /home/z/my-project/work/v380/v385_1_atohumsuz_yazma_tam.json",
+  "OKUMA (kanal-logu, #128,058,031+): 1 insn birebir, 0 fark",
+  "EIP RING\u0130 (v378a_olay_ring.txt): 120,000/120,000 insn birebir",
+  "RING-BA\u015eLIK REGS (kanal sonu, son-insn-sonras\u0131): 9/9 \u2014 EAX 0xffe83ba0\u2713 EBX 0x6660c008\u2713 ECX 0x89\u2713 EDX 0x2f70bc\u2713 ESI 0x10615f1e\u2713 EDI 0x2f7102\u2713 EBP 0x50bc3f64\u2713 ESP 0x2f705c\u2713 EIP 0x50bc3f64\u2713",
+  "API: 3/3 \u00e7a\u011fr\u0131 birebir (insn+isim+d\u00f6n\u00fc\u015f)",
+  "  #127,477,356 GetModuleFileNameW \u2192 0x1d \u2713",
+  "  #128,029,203 GetProcessWindowStation \u2192 0x1 \u2713",
+  "  #128,042,714 GetUserObjectInformationW \u2192 0x1 \u2713",
+  "motor dizesi: \"File corrupted! This program has been manipulated and maybe\\\\x0ait's infected by a Virus or cracked. This file won't work anymore.\" (126 karakter)",
+  "mesaj do\u011frulamas\u0131: \u2713 TAM (126 karakter)",
+  "son yazma\u00e7lar: EAX=0xffe83ba0 EBX=0x6660c008 ECX=0x89 EDX=0x2f70bc ESI=0x10615f1e EDI=0x2f7102 ESP=0x2f705c",
+  "son EIP: 0x50bc3f64 \u00b7 son talimat: (128058030, 1354514276, 'ret ')",
+  "MAGIC_RET (0xf000010): \u2014",
+  "rdtsc toplam: 81 \u00b7 FreeLibrary IAT tohumu: \u2014"
+ ]
+}

@@ -372,14 +372,43 @@ def calistir(cpu, insn):
                 if bits < 32:
                     yazilsin = False
             if g:
-                if g < bits:
-                    cpu.cf = (a >> (bits - g)) & 1 if mn == 'shld' else (a >> (g - 1)) & 1
-                else:  # tanımsız bölge — ölçülmüş: CF = sonuç MSB
-                    cpu.cf = (sonuc >> (bits - 1)) & 1
-                # V381 ölçümü (17 vaka): SHLD OF = CF ^ MSB(sonuç); SHRD OF = 0 (ağırlıklı)
-                cpu.of = (cpu.cf ^ (sonuc >> (bits - 1))) & 1 if mn == 'shld' else 0
-            cpu.zf = 1 if sonuc == 0 else 0; cpu.sf = 1 if sonuc & (1 << (bits-1)) else 0
-            cpu.pf = cpu._parity(sonuc); cpu.af = 0
+                # V385 motor düzeltmesi #14 — QEMU kesin bayrak modeli
+                # (unicorn 2.1.4 qemu/target/i386/translate.c gen_shiftd_rm_T1 +
+                # gen_shift_flags + cc_helper_template.h SHL/SAR şablonu):
+                #   kompozisyon: 16-bit: comp = dst | (src<<16) | (dst<<32)  (A:B:A)
+                #                32-bit: shld: src | (dst<<32) · shrd: dst | (src<<32)
+                #   cc_src = comp<>(g-1), cc_dst = comp<>g (S-bit maskeli; shld'de
+                #   64-bit kaydırmadan sonra >>32) → bayraklar:
+                #     cf = cc_src bit(S-1) [shld] / bit 0 [shrd]
+                #     of = MSB(cc_src) ^ MSB(cc_dst)
+                #     pf/zf/sf = cc_dst'ten · af = 0
+                #   Kanıtlar: shrd cx,bp,6 → OF = bp4^bp5 (1,500/1,500 Unicorn
+                #   ölçümü + kaynak türetimi); v378k pushfd #128,171,145 OF=1
+                #   (V381'in 'SHRD OF=0 ağırlıklı' sabiti yanlıştı); 32-bit SHLD
+                #   için V381 formülü (CF^MSB) bu modelin özel durumu.
+                # (#13: g==0'da HİÇBİR bayrak değişmez — yukarıdaki guard)
+                if bits == 16:
+                    comp = a | (b << 16) | (a << 32)
+                    if mn == 'shld':
+                        cc_src = ((comp << (g - 1)) >> 32) & 0xFFFF
+                        cc_dst = ((comp << g) >> 32) & 0xFFFF
+                    else:
+                        cc_src = (comp >> (g - 1)) & 0xFFFF
+                        cc_dst = (comp >> g) & 0xFFFF
+                else:
+                    comp = (b | (a << 32)) if mn == 'shld' else (a | (b << 32))
+                    if mn == 'shld':
+                        cc_src = ((comp << (g - 1)) >> 32) & M32
+                        cc_dst = ((comp << g) >> 32) & M32
+                    else:
+                        cc_src = (comp >> (g - 1)) & M32
+                        cc_dst = (comp >> g) & M32
+                cpu.cf = (cc_src >> (bits - 1)) & 1 if mn == 'shld' else cc_src & 1
+                cpu.of = ((cc_src ^ cc_dst) >> (bits - 1)) & 1
+                cpu.zf = 1 if cc_dst == 0 else 0
+                cpu.sf = 1 if cc_dst & (1 << (bits - 1)) else 0
+                cpu.pf = cpu._parity(cc_dst)
+                cpu.af = 0
             if yazilsin:
                 cpu.set(par[0], sonuc)
         elif mn == 'bswap':
@@ -423,7 +452,11 @@ def calistir(cpu, insn):
                 cpu.zf = 1
             else:
                 cpu.zf = 0
-                cpu.set(par[0], (v & -v).bit_length() - 1 if mn == 'bsf' else bits - 1 - v.bit_length() + 1)
+                # V385 motor düzeltmesi #12: bsr = EN YÜKSEK set bit'in İNDEKSİ
+                # = bit_length-1. Eski formül (bits - bit_length) hiçbir değerde
+                # doğruya eşit değil (2L=bits+1 tam sayı değil) — c-kanalı kl
+                # kaydı #128,121,990 `bsr bx,di` (v=0x7218): gerçek 14, eski 1.
+                cpu.set(par[0], (v & -v).bit_length() - 1 if mn == 'bsf' else v.bit_length() - 1)
         elif mn == 'imul':
             cpu.af = 0   # V381: qemu ölçümü
             if len(par) == 3:

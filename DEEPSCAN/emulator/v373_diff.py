@@ -828,7 +828,7 @@ def main():
         page_reads=Counter(),            # imaj sayfası → okuma sayısı (TÜM koşu)
         page_writes=Counter(),
         ring_eip=deque(maxlen=400000),   # (insn, eip)
-        stack_wr=deque(maxlen=100000),   # (insn, addr, size, value) 0x2f6000-0x2f8000
+        stack_wr=deque(maxlen=int(os.environ.get('V373_YAZRING', '100000'))),   # (insn, addr, size, value) 0x2f6000-0x2f8000 — V385: boyut env-configurable
         stack_rd=deque(maxlen=200000),   # (insn, addr, value, eip) 0x2f6000-0x2f8000
         trace_fh=None, trace_aktif=False,
         blob_ilk_okuma={},            # örneklenmiş blob sayfası → ilk/son okuma insn'leri
@@ -1743,6 +1743,20 @@ def main():
     if not V3['olay_oldu']:
         v3_olay(h.uc, 'KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)', '')
         V3['olay_oldu'] = False   # koşu-sonu dökümü 'olay' sayılmasın
+    # ---------- V385: KOŞU-SONU TAM YAZMA DÖKÜMÜ ----------
+    # olay_yazma.json OLAY ANINDA (MessageBoxW @#128,141,566) dökülür — MBW/FL/
+    # MAGIC_RET bölgesi yazmaları (#128,141,566+) o dosyada YOK (V384 Görev 2:
+    # 1,492 sınıfı = ring-dışı). Bu döküm KOŞU SONUNDA tüm stack_wr deque'ini
+    # ayrı dosyaya yazar ⟹ kanal-sonu bölgesi dahil tam yazma kanıtı (v378k).
+    try:
+        _sw = list(V3['stack_wr'])
+        with open(os.path.join(OUTDIR, f'{TAG}_son_yazma.json'), 'w') as f:
+            json.dump([(n, hex(a), s, hex(v & 0xFFFFFFFF), hex(e))
+                       for n, a, s, v, e in _sw], f)
+        log_yaz(f"[V385] KOŞU-SONU yazma dökümü: {len(_sw):,} kayıt (son insn "
+                f"#{_sw[-1][0]:,}) → {TAG}_son_yazma.json")
+    except Exception as _e:
+        log_yaz(f"[V385] koşu-sonu yazma dökümü hatası: {_e}")
     # cmp günlüğü olay tetiklenmediyse de dökülsün
     if V3.get('cmp_log') and not os.path.exists(os.path.join(OUTDIR, f'{TAG}_cmp_log.json')):
         with open(os.path.join(OUTDIR, f'{TAG}_cmp_log.json'), 'w') as f:

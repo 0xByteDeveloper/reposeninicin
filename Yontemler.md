@@ -1790,3 +1790,87 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: 'imge-dışı adres'e atlama hata değil KANAL SONU olabilir — gerçek koşunun
   crash kaydıyla (log: FETCH-UNMAPPED) son EIP'i karşılaştır, eşleşirse kanal
   üretimi TAMAMLANMIŞTIR (v378a: kontrol-kaybı kanalı #128,058,031'de bitti).
+
+## YÖNTEM Y142 — KANAL-SEÇİCİ TEK-OKUMA MODELİ (fork ret-okuma + hücre biti cebri) (V385)
+- Çatallanan akışlarda kanal seçimini YÖNTEM değil VERİ belirler: v378a/b/c
+  okuma loglarını (insn,addr) anahtarıyla karşılaştır — TAM OLARAK BİR girdi
+  farklıysa seçici odur. Kanıt: a↔b logları 199,618 ortak girdide tek fark
+  #128,058,031 [0x2f7058] (a: 0x50bc3f64 ölüm / b,c: 0x10bc3f64 devam).
+- Seçici değerin kaynağını geri-çebirle kanıtla: hücre [0x10615f1e] bit0
+  (statik 0xfc) → EDX zinciri (0xfc→0x00614e3a, 0xfd→0x40614e3a) → fork EBX
+  (0x26/0x66 60c008) VE EBP (0x105af12a+EDX = 0x10bc/0x50bc 3f64) — tek bit
+  iki yazmacı da belirliyor (0x40000000 biti).
+- Ders: V384'ün 'kol seçimi IV'e bağlı' yorumu YANLIŞTI — motorun EBP'si zaten
+  b/c kolundaydı (yazma-log kanıtı), ölüm EIP'si a-log tohumundan geliyordu;
+  kanal seçimi TOHUM KANALINDA, junk-EBP ise hücre bitinde.
+
+## YÖNTEM Y143 — ENJEKTÖR EYLEM ZAMANLAMASI (koşu-içi MEMPATCH/REGPATCH, post-execution semantiği) (V385)
+- Gerçek enjektörün '@#N' eylemlerini motorun talimat akışına bağlarken anı
+  doğru seç: REGPATCH @#128,066,700 kaydının ESI değeri (0x3fb7b52) post-`mov
+  esi` ⟹ eylem N. TALİMAT ÇALIŞTIKTAN SONRA uygulanır (sayaç N post-execution).
+  Yanlış zamanlama kl kaydında ESI farkı üretir (önceki deneme: 0x9b vs 0x3fb7b52).
+- MEMPATCH aynısı: [0x10615f1e] ^= 1 @#128,057,000 — motor insn N'den sonra
+  uygular; hücre N-öncesi okunmuyorsa erken/geç uygulama fark etmez (a-kanalı
+  her iki sınamada %100).
+- Ders: '@#N' log mesajının sayaç semantiği (pre/post-execution) komşu kaydın
+  yazmaç durumuyla amprik kararlaştırılır — varsayım yeterli değil.
+
+## YÖNTEM Y144 — ÇAPRAZ-KANAL LOG BİRLEŞTİRME (kanal-özel tohum geçişi + üçüncü kopya) (V385)
+- Kanal ayrıldıktan sonra her kanalın KENDİ loguyla tohumla, doğrula: c-koşusu
+  okuma tohumu fork'ta (#128,058,031) a-logundan c-loguna geçer (2,025 girdi);
+  kl hedefi a-keylog önyüzü + d-keylog arkayüzü (c-kanalının kendi keylog'u
+  YOK — d/e c-replikası: d≡e birebir, kl 1,909 kayıt ilk kez doğrulandı).
+- Aynı yöntem LLA thunk'unu çözdü: c-log tohumu motorun LLA hedefini harness-
+  junk 0x6f6732'den GERÇEK kernel32 thunk'u 0x77802e30'a taşıdı (c-ring
+  satırıyla artık birebir — V383-2'de eşdeğer kabul edilmişti).
+- Ders: 'yok sayılan' loglar (başka kanalın keylogu, farklı kanca) çapraz-kanal
+  doğrulamada birinci sınıf kaynaktır; tohum kaynağını insn-sınırında kanala
+  göre seçmek tek-koşuda çok-kanal üretimini mümkün kılar.
+
+## YÖNTEM Y145 — KOŞU-SONU TAM YAZMA DÖKÜMÜ (olay-anı ring'i vs koşu-sonu deque'i) (V385)
+- Olay kancası (MessageBoxW) ring'i OLAY ANINDA döker — kanal-sonu bölgesi
+  (#128,141,566+) olay-sonrası olduğu için logda YOK (V384'ün 1,492 sınıfı).
+  Çözüm: harness'e koşu-SONU dökümü ekle (ayrı dosya, tüm deque; boyut env ile
+  V373_YAZRING) — olay dökümünün semantiği bozulmadan kapsamı genişler.
+- Kanıt: v378k (üçüncü canlı c-koşusu) 200k koşu-sonu dökümü ↔ motor c-koşusu
+  yazma izi: 176,272/176,272 insn birebir, 0 fark; MBW/FL/MAGIC_RET alt-
+  penceresi 1,492/1,492 (V384'ün sayı tahminiyle TAM eşleşme).
+- Ders: 'log yok' ≠ 'olay yok' — döküm ANINI sorgula; koşu-sonu dökümü olay-
+  anı ring'inin kör bölgesini kapatır.
+
+## YÖNTEM Y146 — QEMU KESİN BAYRAK MODELİ (kaynak türetimi + kompozisyon formülü + diferansiyel) (V385)
+- Hedef ortam bir emülatörse (Unicorn/QEMU) 'undefined' bayraklar RASTGELE
+  değil DETERMİNİSTİK: kaynak kodu oku (translate.c gen_shiftd_rm_T1 +
+  gen_shift_flags + cc_helper_template.h). SHLD/SHRD modeli:
+  comp(16-bit)=dst|(src<<16)|(dst<<32) [A:B:A]; comp(32-bit)=shld: src|(dst<<32),
+  shrd: dst|(src<<32); cc_src=comp<>(g-1), cc_dst=comp<>g (S-bit maskeli, shld
+  64-bit >>32 sonrası); cf=cc_src bit(S-1)[shld]/bit0[shrd];
+  of=MSB(cc_src)^MSB(cc_dst); pf/zf/sf cc_dst'ten; af=0; g==0: HİÇBİR bayrak
+  değişmez.
+- Kanıt zinciri: (1) v378k'de 6/176,272 yazma farkı → hepsi pushfd EFLAGS
+  (3×PF + 1×OF + 2 yayılım); (2) üretici pencere-izolasyonu (shld g=0 ×3,
+  shrd OF ×1); (3) Unicorn karanlıktane ölçümü: shrd cx,bp,6 → OF=bp4^bp5
+  (1,500/1,500); (4) QEMU kaynağından aynı formülün türetilmesi; (5) motor↔
+  Unicorn diferansiyeli 840/840 (mn×boyut×sayı 0-31×rastgele işlenen).
+- Ders-1: V381'in 'SHRD OF=0 (ağırlıklı)' ölçümü şanslı örneklemdi — undefined
+  davranış 'çoğunluk' ile modellenmez, kaynak/diferansiyel ile kanıtlanır.
+- Ders-2: yazma farklarının TALİTAT SINIFI (pushfd = bayrak depolanması)
+  bayrak-modeli hatasını tek-bit hassasiyetle ele verir.
+
+## YÖNTEM Y147 — CRC ANAHTAR-İPTALİ + CEBİRSEL MITM ÇATLAK TARAMASI (V385)
+- Obfuscasyonlu sağlama fonksiyonunda tabloyu GF(2)-afinlik testinden geçir:
+  T[x] = T[0] ⊕ lin(x) ise 'anahtar' T[0]'ı tam iptal ediyor olabilir. Kanıt:
+  SING T[x] = 0x71847985 ⊕ std[x) ∀x (std = standart CRC-32 tablosu; taban
+  vektörleri 0xEDB88320 polinomu) ⟹ keyed güncelleme DÜZ CRC-32'ye iner
+  (init 0, xorout 0) — model-final 0x1ab8c464 iki yoldan da aynı.
+- CRC girdi-biti lineerliği ⟹ tek-bit flip etkisi E(p,j)=P^(k-p-1)(std[1<<j])
+  (P = sıfır-bayt güncellemesinin doğrusal haritası) ve çoklu flip'ler üst üste
+  biner (60/60 rastgele çift brute-doğrulaması). Uzak-çift uzayı (5.16×10⁸ çift
+  × ~1,000 adım ≈ 5×10¹¹ brute) MITM ile Σ8k ≈ 64.5M aramaya iner (10 sn);
+  tam-değer çift sınıfı (5.25×10¹¹ çift) de 2×10⁶ aramaya iner (1 sn).
+- Sonuç: iki-bit uzak-çift FINAL koşulu 0 hit (ara-durumlarda 159 şansıl);
+  tam-değer çift FINAL'da çözüm ailesi VAR (bkz. rapor) — çatlak ≥2-bayt
+  sınıfında ama ARTIK SAYILI ve KONUMLU.
+- Ders: 'anahtarlı CRC' iddiası her zaman afinlik testiyle denetlenmelidir —
+  anahtar çoğu zaman T[0] ile kendini iptal eder; lineerlik bulunursa
+  kombinatoryal tarama cebire dönüşür.

@@ -1,0 +1,389 @@
+{
+ "iki_bit_dogrulama": "3/3",
+ "final_tam_deger_cift_hit": 120,
+ "final_hitler": [
+  {
+   "konum1": 3999,
+   "delta1": 214,
+   "konum2": 3907,
+   "delta2": 113
+  },
+  {
+   "konum1": 3990,
+   "delta1": 207,
+   "konum2": 1905,
+   "delta2": 51
+  },
+  {
+   "konum1": 3974,
+   "delta1": 54,
+   "konum2": 947,
+   "delta2": 151
+  },
+  {
+   "konum1": 3928,
+   "delta1": 40,
+   "konum2": 441,
+   "delta2": 100
+  },
+  {
+   "konum1": 3928,
+   "delta1": 55,
+   "konum2": 2546,
+   "delta2": 147
+  },
+  {
+   "konum1": 3914,
+   "delta1": 181,
+   "konum2": 3541,
+   "delta2": 99
+  },
+  {
+   "konum1": 3905,
+   "delta1": 250,
+   "konum2": 1780,
+   "delta2": 103
+  },
+  {
+   "konum1": 3882,
+   "delta1": 107,
+   "konum2": 2776,
+   "delta2": 188
+  },
+  {
+   "konum1": 3872,
+   "delta1": 20,
+   "konum2": 3403,
+   "delta2": 34
+  },
+  {
+   "konum1": 3872,
+   "delta1": 173,
+   "konum2": 446,
+   "delta2": 104
+  },
+  {
+   "konum1": 3826,
+   "delta1": 10,
+   "konum2": 2015,
+   "delta2": 105
+  },
+  {
+   "konum1": 3777,
+   "delta1": 108,
+   "konum2": 855,
+   "delta2": 120
+  },
+  {
+   "konum1": 3766,
+   "delta1": 36,
+   "konum2": 3677,
+   "delta2": 214
+  },
+  {
+   "konum1": 3765,
+   "delta1": 216,
+   "konum2": 3719,
+   "delta2": 189
+  },
+  {
+   "konum1": 3763,
+   "delta1": 247,
+   "konum2": 1537,
+   "delta2": 197
+  },
+  {
+   "konum1": 3755,
+   "delta1": 126,
+   "konum2": 2721,
+   "delta2": 74
+  },
+  {
+   "konum1": 3744,
+   "delta1": 153,
+   "konum2": 2209,
+   "delta2": 228
+  },
+  {
+   "konum1": 3729,
+   "delta1": 168,
+   "konum2": 3477,
+   "delta2": 13
+  },
+  {
+   "konum1": 3721,
+   "delta1": 31,
+   "konum2": 1675,
+   "delta2": 104
+  },
+  {
+   "konum1": 3713,
+   "delta1": 29,
+   "konum2": 2289,
+   "delta2": 170
+  },
+  {
+   "konum1": 3701,
+   "delta1": 127,
+   "konum2": 237,
+   "delta2": 243
+  },
+  {
+   "konum1": 3697,
+   "delta1": 172,
+   "konum2": 2218,
+   "delta2": 93
+  },
+  {
+   "konum1": 3696,
+   "delta1": 4,
+   "konum2": 2274,
+   "delta2": 29
+  },
+  {
+   "konum1": 3689,
+   "delta1": 242,
+   "konum2": 2048,
+   "delta2": 212
+  },
+  {
+   "konum1": 3678,
+   "delta1": 13,
+   "konum2": 2119,
+   "delta2": 150
+  },
+  {
+   "konum1": 3656,
+   "delta1": 102,
+   "konum2": 108,
+   "delta2": 199
+  },
+  {
+   "konum1": 3653,
+   "delta1": 250,
+   "konum2": 805,
+   "delta2": 232
+  },
+  {
+   "konum1": 3646,
+   "delta1": 47,
+   "konum2": 2420,
+   "delta2": 114
+  },
+  {
+   "konum1": 3589,
+   "delta1": 98,
+   "konum2": 1000,
+   "delta2": 187
+  },
+  {
+   "konum1": 3560,
+   "delta1": 215,
+   "konum2": 2833,
+   "delta2": 149
+  },
+  {
+   "konum1": 3553,
+   "delta1": 179,
+   "konum2": 3529,
+   "delta2": 224
+  },
+  {
+   "konum1": 3531,
+   "delta1": 155,
+   "konum2": 2542,
+   "delta2": 248
+  },
+  {
+   "konum1": 3514,
+   "delta1": 54,
+   "konum2": 757,
+   "delta2": 142
+  },
+  {
+   "konum1": 3495,
+   "delta1": 240,
+   "konum2": 1303,
+   "delta2": 199
+  },
+  {
+   "konum1": 3484,
+   "delta1": 22,
+   "konum2": 2078,
+   "delta2": 182
+  },
+  {
+   "konum1": 3473,
+   "delta1": 140,
+   "konum2": 1453,
+   "delta2": 107
+  },
+  {
+   "konum1": 3382,
+   "delta1": 78,
+   "konum2": 2636,
+   "delta2": 223
+  },
+  {
+   "konum1": 3377,
+   "delta1": 244,
+   "konum2": 3320,
+   "delta2": 27
+  },
+  {
+   "konum1": 3372,
+   "delta1": 36,
+   "konum2": 965,
+   "delta2": 70
+  },
+  {
+   "konum1": 3372,
+   "delta1": 158,
+   "konum2": 1945,
+   "delta2": 124
+  },
+  {
+   "konum1": 3326,
+   "delta1": 236,
+   "konum2": 1788,
+   "delta2": 112
+  },
+  {
+   "konum1": 3325,
+   "delta1": 3,
+   "konum2": 1305,
+   "delta2": 213
+  },
+  {
+   "konum1": 3316,
+   "delta1": 22,
+   "konum2": 319,
+   "delta2": 41
+  },
+  {
+   "konum1": 3307,
+   "delta1": 53,
+   "konum2": 2791,
+   "delta2": 44
+  },
+  {
+   "konum1": 3226,
+   "delta1": 21,
+   "konum2": 937,
+   "delta2": 210
+  },
+  {
+   "konum1": 3217,
+   "delta1": 138,
+   "konum2": 2866,
+   "delta2": 102
+  },
+  {
+   "konum1": 3216,
+   "delta1": 216,
+   "konum2": 992,
+   "delta2": 54
+  },
+  {
+   "konum1": 3214,
+   "delta1": 92,
+   "konum2": 1356,
+   "delta2": 171
+  },
+  {
+   "konum1": 3210,
+   "delta1": 72,
+   "konum2": 3157,
+   "delta2": 173
+  },
+  {
+   "konum1": 3165,
+   "delta1": 117,
+   "konum2": 1202,
+   "delta2": 113
+  }
+ ],
+ "ara_durum_tam_deger_hit": 327716,
+ "ara_ornek": [
+  {
+   "adim": 66,
+   "konum1": 56,
+   "delta1": 213,
+   "konum2": 55,
+   "delta2": 161
+  },
+  {
+   "adim": 66,
+   "konum1": 55,
+   "delta1": 161,
+   "konum2": 56,
+   "delta2": 213
+  },
+  {
+   "adim": 79,
+   "konum1": 63,
+   "delta1": 223,
+   "konum2": 8,
+   "delta2": 164
+  },
+  {
+   "adim": 79,
+   "konum1": 8,
+   "delta1": 164,
+   "konum2": 63,
+   "delta2": 223
+  },
+  {
+   "adim": 82,
+   "konum1": 52,
+   "delta1": 31,
+   "konum2": 44,
+   "delta2": 22
+  },
+  {
+   "adim": 82,
+   "konum1": 44,
+   "delta1": 22,
+   "konum2": 52,
+   "delta2": 31
+  },
+  {
+   "adim": 101,
+   "konum1": 58,
+   "delta1": 110,
+   "konum2": 4,
+   "delta2": 133
+  },
+  {
+   "adim": 101,
+   "konum1": 4,
+   "delta1": 133,
+   "konum2": 58,
+   "delta2": 110
+  }
+ ],
+ "hukum": "\u0130K\u0130-BAYT TAM-DE\u011eER \u00e7\u00f6z\u00fcm\u00fc BULUNDU (final)",
+ "rapor": [
+  "3) iki-bit hit do\u011frulama: ad\u0131m #857 (bayt 785+322) \u2192 0x6a8864dd == sentinel \u2713",
+  "3) iki-bit hit do\u011frulama: ad\u0131m #1,043 (bayt 943+312) \u2192 0x6a8864dd == sentinel \u2713",
+  "3) iki-bit hit do\u011frulama: ad\u0131m #1,297 (bayt 393+353) \u2192 0x6a8864dd == sentinel \u2713",
+  "1) TAM-DE\u011eER \u00c7\u0130FT FINAL ko\u015fulu: 1,024,335 vekt\u00f6r MITM, 0 sn \u2014 120 TEK\u0130L HIT",
+  "   bayt 3999 (0x1036c57f) \u22950xd6 + bayt 3907 (0x1036c523) \u22950x71 \u2192 final=seninel \u2713",
+  "   bayt 3990 (0x1036c576) \u22950xcf + bayt 1905 (0x1036bd51) \u22950x33 \u2192 final=seninel \u2713",
+  "   bayt 3974 (0x1036c566) \u22950x36 + bayt 947 (0x1036b993) \u22950x97 \u2192 final=seninel \u2713",
+  "   bayt 3928 (0x1036c538) \u22950x28 + bayt 441 (0x1036b799) \u22950x64 \u2192 final=seninel \u2713",
+  "   bayt 3928 (0x1036c538) \u22950x37 + bayt 2546 (0x1036bfd2) \u22950x93 \u2192 final=seninel \u2713",
+  "   bayt 3914 (0x1036c52a) \u22950xb5 + bayt 3541 (0x1036c3b5) \u22950x63 \u2192 final=seninel \u2713",
+  "   bayt 3905 (0x1036c521) \u22950xfa + bayt 1780 (0x1036bcd4) \u22950x67 \u2192 final=seninel \u2713",
+  "   bayt 3882 (0x1036c50a) \u22950x6b + bayt 2776 (0x1036c0b8) \u22950xbc \u2192 final=seninel \u2713",
+  "   bayt 3872 (0x1036c500) \u22950x14 + bayt 3403 (0x1036c32b) \u22950x22 \u2192 final=seninel \u2713",
+  "   bayt 3872 (0x1036c500) \u22950xad + bayt 446 (0x1036b79e) \u22950x68 \u2192 final=seninel \u2713",
+  "   bayt 3826 (0x1036c4d2) \u22950x0a + bayt 2015 (0x1036bdbf) \u22950x69 \u2192 final=seninel \u2713",
+  "   bayt 3777 (0x1036c4a1) \u22950x6c + bayt 855 (0x1036b937) \u22950x78 \u2192 final=seninel \u2713",
+  "   ... ad\u0131m 1,000/4,017 (26 sn, 4958 hit)",
+  "   ... ad\u0131m 2,000/4,017 (118 sn, 40682 hit)",
+  "   ... ad\u0131m 3,000/4,017 (328 sn, 135920 hit)",
+  "   ... ad\u0131m 4,000/4,017 (717 sn, 323644 hit)",
+  "2) TAM-DE\u011eER \u00c7\u0130FT ARA-DURUM: 327,716 (ad\u0131m,\u00e7ift) isabet (725 sn) \u2014 \u015fans\u0131l yo\u011funluk beklenir (bkz. h\u00fck\u00fcm)"
+ ]
+}

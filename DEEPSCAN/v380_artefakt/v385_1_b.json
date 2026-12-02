@@ -1,0 +1,117 @@
+{
+ "kanal": "b",
+ "kl_birebir": 160236,
+ "kl_toplam": 160236,
+ "hata": "E\u015eLENMEM\u0130\u015e 0x42bb869 @ #128,096,464",
+ "beklenen_son": [
+  "E\u015eLENMEM\u0130\u015e 0x042bb869",
+  128096464
+ ],
+ "son_insn": 128096464,
+ "son_eip": 69974121,
+ "sure_sn": 62.4,
+ "tohum_direkt": 0,
+ "tohum_arti1": 190701,
+ "tohum_miss": 6,
+ "mempatch": {},
+ "regpatch": {
+  "insn": 128066700,
+  "eip": 274212078,
+  "on_ebx": 4093290208,
+  "xor": 2317557112,
+  "son_ebx": 2044312472
+ },
+ "yazma": [
+  {
+   "etiket": "v378b yazma",
+   "es": 60000,
+   "fark": 0,
+   "log_disi": 0
+  }
+ ],
+ "okuma_es": 383,
+ "okuma_fark": 0,
+ "ring_es": 120000,
+ "ring_toplam": 120000,
+ "ring_fark": 0,
+ "ring_esdeger": [],
+ "eips": [
+  [
+   128066663,
+   "9/9"
+  ],
+  [
+   128096430,
+   "9/9"
+  ],
+  [
+   128096451,
+   "9/9"
+  ]
+ ],
+ "ring_hdr": [
+  9,
+  9
+ ],
+ "api": [
+  [
+   127477356,
+   "GetModuleFileNameW",
+   29
+  ],
+  [
+   128029203,
+   "GetProcessWindowStation",
+   1
+  ],
+  [
+   128042714,
+   "GetUserObjectInformationW",
+   1
+  ]
+ ],
+ "api_es": 3,
+ "mesaj_uzunluk": 126,
+ "mesaj_tam": true,
+ "son_regs": {
+  "eax": 0,
+  "ebx": 2327229810,
+  "ecx": 4084141802,
+  "edx": 674765535,
+  "esi": 274815843,
+  "edi": 3109124,
+  "esp": 3108956
+ },
+ "rapor": [
+  "V385-1 TEK-KO\u015eU [b]: #123,200,026 (kurulum IV) \u2192 kanal sonu",
+  "  hedef 160,236 kl kayd\u0131 \u00b7 tohum 200,382 girdi \u00b7 b-log ge\u00e7i\u015fi: 383 girdi",
+  "  ... #124,000,000 (10 sn, kl 26,232)",
+  "  ... #125,000,000 (23 sn, kl 58,949)",
+  "  ... #126,000,000 (36 sn, kl 91,663)",
+  "  ... #127,000,000 (48 sn, kl 124,385)",
+  "  ... #128,000,000 (61 sn, kl 157,868)",
+  "  >>> REGPATCH #128,066,700 (0x105824ee mov esi) sonras\u0131: EBX 0xf3faa6e0 \u2192 0x79d9bb98 \u2713 (log: 0xf3faa6e0\u21920x79d9bb98)",
+  "  >>> kl hedefi TAMAM: 160,236/160,236 kay\u0131t \u2713 @#128,096,461",
+  "",
+  "==========================================================================",
+  "[b] SONU\u00c7: kl 160,236/160,236 birebir \u2014 insn #128,096,464, 62 sn",
+  "  hata: E\u015eLENMEM\u0130\u015e 0x42bb869 @ #128,096,464",
+  "  tohum: direkt=0 insn+1=190701 miss=6",
+  "YAZMA (v378b yazma): 60,000 insn birebir, 0 fark (log 60,000 insn, pencere #126,659,439-#128,096,433)",
+  "motor yazma izi (#124,000,000+): 172,996 kay\u0131t \u2192 /home/z/my-project/work/v380/v385_1_b_yazma_tam.json",
+  "OKUMA (kanal-logu, #128,058,031+): 383 insn birebir, 0 fark",
+  "EIP RING\u0130 (v378b_olay_ring.txt): 120,000/120,000 insn birebir",
+  "EIPS tek-nokta: #128066663: 9/9, #128096430: 9/9, #128096451: 9/9",
+  "RING-BA\u015eLIK REGS (kanal sonu, son-insn-sonras\u0131): 9/9 \u2014 EAX 0x0\u2713 EBX 0x8ab6b572\u2713 ECX 0xf36f0eea\u2713 EDX 0x28381adf\u2713 ESI 0x10615b63\u2713 EDI 0x2f7104\u2713 EBP 0x42bb869\u2713 ESP 0x2f705c\u2713 EIP 0x42bb869\u2713",
+  "API: 3/3 \u00e7a\u011fr\u0131 birebir (insn+isim+d\u00f6n\u00fc\u015f)",
+  "  #127,477,356 GetModuleFileNameW \u2192 0x1d \u2713",
+  "  #128,029,203 GetProcessWindowStation \u2192 0x1 \u2713",
+  "  #128,042,714 GetUserObjectInformationW \u2192 0x1 \u2713",
+  "motor dizesi: \"File corrupted! This program has been manipulated and maybe\\\\x0ait's infected by a Virus or cracked. This file won't work anymore.\" (126 karakter)",
+  "mesaj do\u011frulamas\u0131: \u2713 TAM (126 karakter)",
+  "son yazma\u00e7lar: EAX=0x0 EBX=0x8ab6b572 ECX=0xf36f0eea EDX=0x28381adf ESI=0x10615b63 EDI=0x2f7104 ESP=0x2f705c",
+  "son EIP: 0x42bb869 \u00b7 son talimat: (128096463, 69974121, 'jmp ebp')",
+  "MAGIC_RET (0xf000010): \u2014",
+  "rdtsc toplam: 83 \u00b7 FreeLibrary IAT tohumu: \u2014"
+ ]
+}

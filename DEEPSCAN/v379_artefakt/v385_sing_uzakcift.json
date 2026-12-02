@@ -1,0 +1,1342 @@
+{
+ "T_afin": true,
+ "anahtar_iptal": true,
+ "temel_final": "0x1ab8c464",
+ "temel_sentinel_hit": [],
+ "ustuste_binme_saglama": "60/60",
+ "arama_sayisi": 64561224,
+ "sure_sn": 13.1,
+ "tekil_hit": 159,
+ "final_hit": false,
+ "hitler": [
+  {
+   "adim": 857,
+   "flip1": {
+    "konum": 785,
+    "bit": 5
+   },
+   "flip2": {
+    "konum": 322,
+    "bit": 1
+   },
+   "durum": "0xaf462115",
+   "hedef_adim": 857
+  },
+  {
+   "adim": 1043,
+   "flip1": {
+    "konum": 943,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 312,
+    "bit": 0
+   },
+   "durum": "0x5d554bf8",
+   "hedef_adim": 1043
+  },
+  {
+   "adim": 1297,
+   "flip1": {
+    "konum": 393,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 353,
+    "bit": 5
+   },
+   "durum": "0xd52342a",
+   "hedef_adim": 1297
+  },
+  {
+   "adim": 1312,
+   "flip1": {
+    "konum": 977,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 611,
+    "bit": 1
+   },
+   "durum": "0x611c5996",
+   "hedef_adim": 1312
+  },
+  {
+   "adim": 1339,
+   "flip1": {
+    "konum": 1283,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 626,
+    "bit": 5
+   },
+   "durum": "0xeb8a67d0",
+   "hedef_adim": 1339
+  },
+  {
+   "adim": 1414,
+   "flip1": {
+    "konum": 1138,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 221,
+    "bit": 7
+   },
+   "durum": "0x7723f289",
+   "hedef_adim": 1414
+  },
+  {
+   "adim": 1702,
+   "flip1": {
+    "konum": 657,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 366,
+    "bit": 0
+   },
+   "durum": "0x1e6c60b0",
+   "hedef_adim": 1702
+  },
+  {
+   "adim": 1703,
+   "flip1": {
+    "konum": 1640,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 279,
+    "bit": 2
+   },
+   "durum": "0x98cc4cdc",
+   "hedef_adim": 1703
+  },
+  {
+   "adim": 1731,
+   "flip1": {
+    "konum": 1203,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 1153,
+    "bit": 2
+   },
+   "durum": "0xc219b172",
+   "hedef_adim": 1731
+  },
+  {
+   "adim": 1775,
+   "flip1": {
+    "konum": 1283,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 8,
+    "bit": 5
+   },
+   "durum": "0xb9e6c41b",
+   "hedef_adim": 1775
+  },
+  {
+   "adim": 1830,
+   "flip1": {
+    "konum": 1442,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 915,
+    "bit": 7
+   },
+   "durum": "0x653b94a7",
+   "hedef_adim": 1830
+  },
+  {
+   "adim": 1875,
+   "flip1": {
+    "konum": 1707,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 320,
+    "bit": 4
+   },
+   "durum": "0x1abd7b46",
+   "hedef_adim": 1875
+  },
+  {
+   "adim": 1875,
+   "flip1": {
+    "konum": 1246,
+    "bit": 3
+   },
+   "flip2": {
+    "konum": 749,
+    "bit": 4
+   },
+   "durum": "0x1abd7b46",
+   "hedef_adim": 1875
+  },
+  {
+   "adim": 1877,
+   "flip1": {
+    "konum": 1478,
+    "bit": 6
+   },
+   "flip2": {
+    "konum": 895,
+    "bit": 3
+   },
+   "durum": "0x25fbac26",
+   "hedef_adim": 1877
+  },
+  {
+   "adim": 1909,
+   "flip1": {
+    "konum": 1080,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 962,
+    "bit": 1
+   },
+   "durum": "0xd5d25c14",
+   "hedef_adim": 1909
+  },
+  {
+   "adim": 1930,
+   "flip1": {
+    "konum": 1794,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 1223,
+    "bit": 0
+   },
+   "durum": "0x2b8a1230",
+   "hedef_adim": 1930
+  },
+  {
+   "adim": 1942,
+   "flip1": {
+    "konum": 1603,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 547,
+    "bit": 3
+   },
+   "durum": "0xb0e876c6",
+   "hedef_adim": 1942
+  },
+  {
+   "adim": 1954,
+   "flip1": {
+    "konum": 1481,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 657,
+    "bit": 4
+   },
+   "durum": "0xd216c7f1",
+   "hedef_adim": 1954
+  },
+  {
+   "adim": 1985,
+   "flip1": {
+    "konum": 1622,
+    "bit": 3
+   },
+   "flip2": {
+    "konum": 158,
+    "bit": 0
+   },
+   "durum": "0xf3079ad4",
+   "hedef_adim": 1985
+  },
+  {
+   "adim": 2024,
+   "flip1": {
+    "konum": 1713,
+    "bit": 3
+   },
+   "flip2": {
+    "konum": 8,
+    "bit": 1
+   },
+   "durum": "0x745aa79c",
+   "hedef_adim": 2024
+  },
+  {
+   "adim": 2089,
+   "flip1": {
+    "konum": 1190,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 699,
+    "bit": 3
+   },
+   "durum": "0x82a81903",
+   "hedef_adim": 2089
+  },
+  {
+   "adim": 2109,
+   "flip1": {
+    "konum": 2085,
+    "bit": 6
+   },
+   "flip2": {
+    "konum": 1730,
+    "bit": 5
+   },
+   "durum": "0xe536e71b",
+   "hedef_adim": 2109
+  },
+  {
+   "adim": 2113,
+   "flip1": {
+    "konum": 390,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 319,
+    "bit": 7
+   },
+   "durum": "0x30ead7cc",
+   "hedef_adim": 2113
+  },
+  {
+   "adim": 2174,
+   "flip1": {
+    "konum": 836,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 775,
+    "bit": 5
+   },
+   "durum": "0xa3a73efa",
+   "hedef_adim": 2174
+  },
+  {
+   "adim": 2197,
+   "flip1": {
+    "konum": 698,
+    "bit": 5
+   },
+   "flip2": {
+    "konum": 640,
+    "bit": 2
+   },
+   "durum": "0xbdfc0b58",
+   "hedef_adim": 2197
+  },
+  {
+   "adim": 2210,
+   "flip1": {
+    "konum": 2142,
+    "bit": 5
+   },
+   "flip2": {
+    "konum": 1643,
+    "bit": 1
+   },
+   "durum": "0x469f7e3e",
+   "hedef_adim": 2210
+  },
+  {
+   "adim": 2229,
+   "flip1": {
+    "konum": 1354,
+    "bit": 3
+   },
+   "flip2": {
+    "konum": 785,
+    "bit": 7
+   },
+   "durum": "0xc70df7e0",
+   "hedef_adim": 2229
+  },
+  {
+   "adim": 2241,
+   "flip1": {
+    "konum": 1380,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 697,
+    "bit": 3
+   },
+   "durum": "0x70d8e7d",
+   "hedef_adim": 2241
+  },
+  {
+   "adim": 2286,
+   "flip1": {
+    "konum": 1115,
+    "bit": 6
+   },
+   "flip2": {
+    "konum": 11,
+    "bit": 1
+   },
+   "durum": "0x9b4a5966",
+   "hedef_adim": 2286
+  },
+  {
+   "adim": 2351,
+   "flip1": {
+    "konum": 1358,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 845,
+    "bit": 5
+   },
+   "durum": "0x30b12662",
+   "hedef_adim": 2351
+  },
+  {
+   "adim": 2354,
+   "flip1": {
+    "konum": 546,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 428,
+    "bit": 2
+   },
+   "durum": "0x4599554b",
+   "hedef_adim": 2354
+  },
+  {
+   "adim": 2376,
+   "flip1": {
+    "konum": 1906,
+    "bit": 3
+   },
+   "flip2": {
+    "konum": 1060,
+    "bit": 1
+   },
+   "durum": "0x644a5b02",
+   "hedef_adim": 2376
+  },
+  {
+   "adim": 2394,
+   "flip1": {
+    "konum": 1691,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 1206,
+    "bit": 4
+   },
+   "durum": "0x2f534b6",
+   "hedef_adim": 2394
+  },
+  {
+   "adim": 2407,
+   "flip1": {
+    "konum": 1383,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 490,
+    "bit": 5
+   },
+   "durum": "0x8546abf7",
+   "hedef_adim": 2407
+  },
+  {
+   "adim": 2449,
+   "flip1": {
+    "konum": 411,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 40,
+    "bit": 5
+   },
+   "durum": "0x6e7f6596",
+   "hedef_adim": 2449
+  },
+  {
+   "adim": 2457,
+   "flip1": {
+    "konum": 454,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 99,
+    "bit": 4
+   },
+   "durum": "0x8413103",
+   "hedef_adim": 2457
+  },
+  {
+   "adim": 2459,
+   "flip1": {
+    "konum": 2235,
+    "bit": 3
+   },
+   "flip2": {
+    "konum": 2191,
+    "bit": 0
+   },
+   "durum": "0xbb0594ca",
+   "hedef_adim": 2459
+  },
+  {
+   "adim": 2483,
+   "flip1": {
+    "konum": 1536,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 1513,
+    "bit": 1
+   },
+   "durum": "0x38643378",
+   "hedef_adim": 2483
+  },
+  {
+   "adim": 2505,
+   "flip1": {
+    "konum": 973,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 359,
+    "bit": 2
+   },
+   "durum": "0x811d12c7",
+   "hedef_adim": 2505
+  },
+  {
+   "adim": 2532,
+   "flip1": {
+    "konum": 1391,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 274,
+    "bit": 4
+   },
+   "durum": "0xd4223469",
+   "hedef_adim": 2532
+  },
+  {
+   "adim": 2561,
+   "flip1": {
+    "konum": 2435,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 1644,
+    "bit": 7
+   },
+   "durum": "0x635eefd6",
+   "hedef_adim": 2561
+  },
+  {
+   "adim": 2563,
+   "flip1": {
+    "konum": 1420,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 749,
+    "bit": 3
+   },
+   "durum": "0x49a245a0",
+   "hedef_adim": 2563
+  },
+  {
+   "adim": 2594,
+   "flip1": {
+    "konum": 1733,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 1181,
+    "bit": 3
+   },
+   "durum": "0xfc1feb16",
+   "hedef_adim": 2594
+  },
+  {
+   "adim": 2620,
+   "flip1": {
+    "konum": 1624,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 1453,
+    "bit": 2
+   },
+   "durum": "0x60eeb2a5",
+   "hedef_adim": 2620
+  },
+  {
+   "adim": 2624,
+   "flip1": {
+    "konum": 1159,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 1078,
+    "bit": 5
+   },
+   "durum": "0x3a6f62f3",
+   "hedef_adim": 2624
+  },
+  {
+   "adim": 2639,
+   "flip1": {
+    "konum": 1991,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 1954,
+    "bit": 3
+   },
+   "durum": "0x4518cc54",
+   "hedef_adim": 2639
+  },
+  {
+   "adim": 2644,
+   "flip1": {
+    "konum": 1550,
+    "bit": 3
+   },
+   "flip2": {
+    "konum": 160,
+    "bit": 6
+   },
+   "durum": "0x9a646f39",
+   "hedef_adim": 2644
+  },
+  {
+   "adim": 2680,
+   "flip1": {
+    "konum": 1903,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 1395,
+    "bit": 2
+   },
+   "durum": "0xee975518",
+   "hedef_adim": 2680
+  },
+  {
+   "adim": 2690,
+   "flip1": {
+    "konum": 664,
+    "bit": 5
+   },
+   "flip2": {
+    "konum": 199,
+    "bit": 3
+   },
+   "durum": "0xb456700",
+   "hedef_adim": 2690
+  },
+  {
+   "adim": 2719,
+   "flip1": {
+    "konum": 2011,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 697,
+    "bit": 4
+   },
+   "durum": "0x36ceec2b",
+   "hedef_adim": 2719
+  },
+  {
+   "adim": 2723,
+   "flip1": {
+    "konum": 1235,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 339,
+    "bit": 7
+   },
+   "durum": "0xbc221db4",
+   "hedef_adim": 2723
+  },
+  {
+   "adim": 2727,
+   "flip1": {
+    "konum": 1585,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 329,
+    "bit": 3
+   },
+   "durum": "0xd354f692",
+   "hedef_adim": 2727
+  },
+  {
+   "adim": 2759,
+   "flip1": {
+    "konum": 1311,
+    "bit": 5
+   },
+   "flip2": {
+    "konum": 1298,
+    "bit": 4
+   },
+   "durum": "0xd7ad40b1",
+   "hedef_adim": 2759
+  },
+  {
+   "adim": 2779,
+   "flip1": {
+    "konum": 1924,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 147,
+    "bit": 4
+   },
+   "durum": "0x7efb1396",
+   "hedef_adim": 2779
+  },
+  {
+   "adim": 2869,
+   "flip1": {
+    "konum": 2520,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 845,
+    "bit": 6
+   },
+   "durum": "0x64ee7ebe",
+   "hedef_adim": 2869
+  },
+  {
+   "adim": 2872,
+   "flip1": {
+    "konum": 1254,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 935,
+    "bit": 4
+   },
+   "durum": "0x239134e3",
+   "hedef_adim": 2872
+  },
+  {
+   "adim": 2882,
+   "flip1": {
+    "konum": 1452,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 1063,
+    "bit": 3
+   },
+   "durum": "0x8547a809",
+   "hedef_adim": 2882
+  },
+  {
+   "adim": 2886,
+   "flip1": {
+    "konum": 2722,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 1910,
+    "bit": 3
+   },
+   "durum": "0xa73da21c",
+   "hedef_adim": 2886
+  },
+  {
+   "adim": 2922,
+   "flip1": {
+    "konum": 2260,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 181,
+    "bit": 7
+   },
+   "durum": "0xbf28b35d",
+   "hedef_adim": 2922
+  },
+  {
+   "adim": 2970,
+   "flip1": {
+    "konum": 1964,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 1123,
+    "bit": 4
+   },
+   "durum": "0x7fef47c4",
+   "hedef_adim": 2970
+  },
+  {
+   "adim": 2988,
+   "flip1": {
+    "konum": 1289,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 544,
+    "bit": 4
+   },
+   "durum": "0xddecc01d",
+   "hedef_adim": 2988
+  },
+  {
+   "adim": 2993,
+   "flip1": {
+    "konum": 2422,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 646,
+    "bit": 6
+   },
+   "durum": "0x7890cfa",
+   "hedef_adim": 2993
+  },
+  {
+   "adim": 3022,
+   "flip1": {
+    "konum": 724,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 573,
+    "bit": 6
+   },
+   "durum": "0xe202a9c1",
+   "hedef_adim": 3022
+  },
+  {
+   "adim": 3057,
+   "flip1": {
+    "konum": 3007,
+    "bit": 3
+   },
+   "flip2": {
+    "konum": 207,
+    "bit": 2
+   },
+   "durum": "0x63478d5a",
+   "hedef_adim": 3057
+  },
+  {
+   "adim": 3061,
+   "flip1": {
+    "konum": 1240,
+    "bit": 5
+   },
+   "flip2": {
+    "konum": 364,
+    "bit": 7
+   },
+   "durum": "0x1709f007",
+   "hedef_adim": 3061
+  },
+  {
+   "adim": 3084,
+   "flip1": {
+    "konum": 1897,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 156,
+    "bit": 2
+   },
+   "durum": "0x989f794d",
+   "hedef_adim": 3084
+  },
+  {
+   "adim": 3093,
+   "flip1": {
+    "konum": 2323,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 350,
+    "bit": 6
+   },
+   "durum": "0xf066966f",
+   "hedef_adim": 3093
+  },
+  {
+   "adim": 3098,
+   "flip1": {
+    "konum": 2757,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 183,
+    "bit": 7
+   },
+   "durum": "0x98ea18aa",
+   "hedef_adim": 3098
+  },
+  {
+   "adim": 3153,
+   "flip1": {
+    "konum": 2739,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 1397,
+    "bit": 4
+   },
+   "durum": "0xeb0aa1d5",
+   "hedef_adim": 3153
+  },
+  {
+   "adim": 3159,
+   "flip1": {
+    "konum": 462,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 323,
+    "bit": 6
+   },
+   "durum": "0xa68ce4c3",
+   "hedef_adim": 3159
+  },
+  {
+   "adim": 3175,
+   "flip1": {
+    "konum": 2664,
+    "bit": 6
+   },
+   "flip2": {
+    "konum": 237,
+    "bit": 2
+   },
+   "durum": "0xfee2f2f4",
+   "hedef_adim": 3175
+  },
+  {
+   "adim": 3182,
+   "flip1": {
+    "konum": 3055,
+    "bit": 3
+   },
+   "flip2": {
+    "konum": 1138,
+    "bit": 0
+   },
+   "durum": "0x7a85bb71",
+   "hedef_adim": 3182
+  },
+  {
+   "adim": 3185,
+   "flip1": {
+    "konum": 2327,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 961,
+    "bit": 6
+   },
+   "durum": "0xb6099730",
+   "hedef_adim": 3185
+  },
+  {
+   "adim": 3192,
+   "flip1": {
+    "konum": 1833,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 190,
+    "bit": 5
+   },
+   "durum": "0xaef8d2a6",
+   "hedef_adim": 3192
+  },
+  {
+   "adim": 3204,
+   "flip1": {
+    "konum": 1738,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 173,
+    "bit": 4
+   },
+   "durum": "0xf82c84a3",
+   "hedef_adim": 3204
+  },
+  {
+   "adim": 3221,
+   "flip1": {
+    "konum": 2797,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 588,
+    "bit": 1
+   },
+   "durum": "0x7b7e3738",
+   "hedef_adim": 3221
+  },
+  {
+   "adim": 3227,
+   "flip1": {
+    "konum": 963,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 445,
+    "bit": 0
+   },
+   "durum": "0xaf0e132d",
+   "hedef_adim": 3227
+  },
+  {
+   "adim": 3239,
+   "flip1": {
+    "konum": 1129,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 940,
+    "bit": 4
+   },
+   "durum": "0x93ea117b",
+   "hedef_adim": 3239
+  },
+  {
+   "adim": 3248,
+   "flip1": {
+    "konum": 3239,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 2342,
+    "bit": 7
+   },
+   "durum": "0x62eb9a83",
+   "hedef_adim": 3248
+  },
+  {
+   "adim": 3255,
+   "flip1": {
+    "konum": 1536,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 656,
+    "bit": 2
+   },
+   "durum": "0x29e056bc",
+   "hedef_adim": 3255
+  },
+  {
+   "adim": 3260,
+   "flip1": {
+    "konum": 3186,
+    "bit": 2
+   },
+   "flip2": {
+    "konum": 963,
+    "bit": 1
+   },
+   "durum": "0xff2c549f",
+   "hedef_adim": 3260
+  },
+  {
+   "adim": 3260,
+   "flip1": {
+    "konum": 591,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 198,
+    "bit": 6
+   },
+   "durum": "0xff2c549f",
+   "hedef_adim": 3260
+  },
+  {
+   "adim": 3265,
+   "flip1": {
+    "konum": 2707,
+    "bit": 5
+   },
+   "flip2": {
+    "konum": 2694,
+    "bit": 3
+   },
+   "durum": "0xd9eff3e3",
+   "hedef_adim": 3265
+  },
+  {
+   "adim": 3266,
+   "flip1": {
+    "konum": 1173,
+    "bit": 6
+   },
+   "flip2": {
+    "konum": 28,
+    "bit": 7
+   },
+   "durum": "0x39da5c31",
+   "hedef_adim": 3266
+  },
+  {
+   "adim": 3281,
+   "flip1": {
+    "konum": 1086,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 758,
+    "bit": 4
+   },
+   "durum": "0x6da16a0a",
+   "hedef_adim": 3281
+  },
+  {
+   "adim": 3289,
+   "flip1": {
+    "konum": 2736,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 1066,
+    "bit": 0
+   },
+   "durum": "0xecd37323",
+   "hedef_adim": 3289
+  },
+  {
+   "adim": 3297,
+   "flip1": {
+    "konum": 1456,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 584,
+    "bit": 4
+   },
+   "durum": "0x3ea4f771",
+   "hedef_adim": 3297
+  },
+  {
+   "adim": 3298,
+   "flip1": {
+    "konum": 1364,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 563,
+    "bit": 7
+   },
+   "durum": "0x273ce55d",
+   "hedef_adim": 3298
+  },
+  {
+   "adim": 3302,
+   "flip1": {
+    "konum": 2260,
+    "bit": 3
+   },
+   "flip2": {
+    "konum": 1651,
+    "bit": 3
+   },
+   "durum": "0xe774fe05",
+   "hedef_adim": 3302
+  },
+  {
+   "adim": 3303,
+   "flip1": {
+    "konum": 834,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 754,
+    "bit": 5
+   },
+   "durum": "0xf35e05b6",
+   "hedef_adim": 3303
+  },
+  {
+   "adim": 3310,
+   "flip1": {
+    "konum": 2077,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 676,
+    "bit": 4
+   },
+   "durum": "0x13a32f58",
+   "hedef_adim": 3310
+  },
+  {
+   "adim": 3325,
+   "flip1": {
+    "konum": 2082,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 1780,
+    "bit": 7
+   },
+   "durum": "0x319b200c",
+   "hedef_adim": 3325
+  },
+  {
+   "adim": 3327,
+   "flip1": {
+    "konum": 2055,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 1464,
+    "bit": 3
+   },
+   "durum": "0x59200573",
+   "hedef_adim": 3327
+  },
+  {
+   "adim": 3341,
+   "flip1": {
+    "konum": 3195,
+    "bit": 0
+   },
+   "flip2": {
+    "konum": 1461,
+    "bit": 1
+   },
+   "durum": "0x8098fd48",
+   "hedef_adim": 3341
+  },
+  {
+   "adim": 3346,
+   "flip1": {
+    "konum": 113,
+    "bit": 6
+   },
+   "flip2": {
+    "konum": 9,
+    "bit": 6
+   },
+   "durum": "0x979c115b",
+   "hedef_adim": 3346
+  },
+  {
+   "adim": 3391,
+   "flip1": {
+    "konum": 2477,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 2448,
+    "bit": 2
+   },
+   "durum": "0x6c1d1e6c",
+   "hedef_adim": 3391
+  },
+  {
+   "adim": 3406,
+   "flip1": {
+    "konum": 2605,
+    "bit": 6
+   },
+   "flip2": {
+    "konum": 1916,
+    "bit": 1
+   },
+   "durum": "0xce26fc0a",
+   "hedef_adim": 3406
+  },
+  {
+   "adim": 3415,
+   "flip1": {
+    "konum": 635,
+    "bit": 4
+   },
+   "flip2": {
+    "konum": 466,
+    "bit": 2
+   },
+   "durum": "0xd036f327",
+   "hedef_adim": 3415
+  },
+  {
+   "adim": 3418,
+   "flip1": {
+    "konum": 3396,
+    "bit": 1
+   },
+   "flip2": {
+    "konum": 252,
+    "bit": 3
+   },
+   "durum": "0x98c7e09b",
+   "hedef_adim": 3418
+  },
+  {
+   "adim": 3434,
+   "flip1": {
+    "konum": 2088,
+    "bit": 7
+   },
+   "flip2": {
+    "konum": 1445,
+    "bit": 5
+   },
+   "durum": "0x275c2125",
+   "hedef_adim": 3434
+  }
+ ],
+ "hukum": "final ko\u015fulu 0 hit \u2014 \u0130K\u0130-B\u0130T \u00e7atlak TAMAMEN DI\u015eLANDI; 159 ara-durum isabeti \u015fans\u0131l yo\u011funluk (sentinel kullan\u0131m noktas\u0131 final kar\u015f\u0131la\u015ft\u0131rmas\u0131) \u2014 \u00e7atlak \u22652-bayt s\u0131n\u0131f\u0131nda",
+ "rapor": [
+  "1) T afinlik: T[x] = K \u2295 std[x] \u2200x \u2014 \u2713 KANITLANDI (T[0]=0x71847985=K, taban L[7]=0xedb88320=0xedb88320)",
+  "2) final: keyed-model 0x1ab8c464 \u00b7 d\u00fcz-CRC 0x1ab8c464 \u00b7 beklenen 0x1ab8c464 \u2014 \u2713 ANAHTAR \u0130PTAL + MODEL DO\u011eRULANDI",
+  "3) temel ak\u0131m: final 0x1ab8c464 \u00b7 ara durumlarda sentinel: YOK",
+  "4) \u00fcst\u00fcste-binme sa\u011flamas\u0131: 60/60 rastgele uzak-\u00e7ift brute-ile-birebir \u2713 CEB\u0130R DO\u011eRULANDI",
+  "5) MITK tarama: 64,561,224 vekt\u00f6r-arama, 13 sn \u2014 159 TEK\u0130L HIT",
+  "  ad\u0131m #857: bayt 785 (0x1036b8f1) bit 5 + bayt 322 (0x1036b722) bit 1 \u2192 durum 0xaf462115 == sentinel \u2713",
+  "  ad\u0131m #1,043: bayt 943 (0x1036b98f) bit 2 + bayt 312 (0x1036b718) bit 0 \u2192 durum 0x5d554bf8 == sentinel \u2713",
+  "  ad\u0131m #1,297: bayt 393 (0x1036b769) bit 0 + bayt 353 (0x1036b741) bit 5 \u2192 durum 0xd52342a == sentinel \u2713",
+  "  ad\u0131m #1,312: bayt 977 (0x1036b9b1) bit 2 + bayt 611 (0x1036b843) bit 1 \u2192 durum 0x611c5996 == sentinel \u2713",
+  "  ad\u0131m #1,339: bayt 1283 (0x1036bae3) bit 0 + bayt 626 (0x1036b852) bit 5 \u2192 durum 0xeb8a67d0 == sentinel \u2713",
+  "  ad\u0131m #1,414: bayt 1138 (0x1036ba52) bit 4 + bayt 221 (0x1036b6bd) bit 7 \u2192 durum 0x7723f289 == sentinel \u2713",
+  "  ad\u0131m #1,702: bayt 657 (0x1036b871) bit 0 + bayt 366 (0x1036b74e) bit 0 \u2192 durum 0x1e6c60b0 == sentinel \u2713",
+  "  ad\u0131m #1,703: bayt 1640 (0x1036bc48) bit 7 + bayt 279 (0x1036b6f7) bit 2 \u2192 durum 0x98cc4cdc == sentinel \u2713",
+  "  ad\u0131m #1,731: bayt 1203 (0x1036ba93) bit 4 + bayt 1153 (0x1036ba61) bit 2 \u2192 durum 0xc219b172 == sentinel \u2713",
+  "  ad\u0131m #1,775: bayt 1283 (0x1036bae3) bit 2 + bayt 8 (0x1036b5e8) bit 5 \u2192 durum 0xb9e6c41b == sentinel \u2713",
+  "  ad\u0131m #1,830: bayt 1442 (0x1036bb82) bit 0 + bayt 915 (0x1036b973) bit 7 \u2192 durum 0x653b94a7 == sentinel \u2713",
+  "  ad\u0131m #1,875: bayt 1707 (0x1036bc8b) bit 4 + bayt 320 (0x1036b720) bit 4 \u2192 durum 0x1abd7b46 == sentinel \u2713",
+  "  ad\u0131m #1,875: bayt 1246 (0x1036babe) bit 3 + bayt 749 (0x1036b8cd) bit 4 \u2192 durum 0x1abd7b46 == sentinel \u2713",
+  "  ad\u0131m #1,877: bayt 1478 (0x1036bba6) bit 6 + bayt 895 (0x1036b95f) bit 3 \u2192 durum 0x25fbac26 == sentinel \u2713",
+  "  ad\u0131m #1,909: bayt 1080 (0x1036ba18) bit 7 + bayt 962 (0x1036b9a2) bit 1 \u2192 durum 0xd5d25c14 == sentinel \u2713",
+  "  ad\u0131m #1,930: bayt 1794 (0x1036bce2) bit 2 + bayt 1223 (0x1036baa7) bit 0 \u2192 durum 0x2b8a1230 == sentinel \u2713",
+  "  ad\u0131m #1,942: bayt 1603 (0x1036bc23) bit 0 + bayt 547 (0x1036b803) bit 3 \u2192 durum 0xb0e876c6 == sentinel \u2713",
+  "  ad\u0131m #1,954: bayt 1481 (0x1036bba9) bit 0 + bayt 657 (0x1036b871) bit 4 \u2192 durum 0xd216c7f1 == sentinel \u2713",
+  "  ad\u0131m #1,985: bayt 1622 (0x1036bc36) bit 3 + bayt 158 (0x1036b67e) bit 0 \u2192 durum 0xf3079ad4 == sentinel \u2713",
+  "  ad\u0131m #2,024: bayt 1713 (0x1036bc91) bit 3 + bayt 8 (0x1036b5e8) bit 1 \u2192 durum 0x745aa79c == sentinel \u2713",
+  "6) final-durum ko\u015fulu: E1\u2295E2 = 0x7030a0b9 (final 0x1ab8c464 \u2295 sentinel 0x6a8864dd) \u2014 ad\u0131m 4,017'de hit YOK"
+ ]
+}
