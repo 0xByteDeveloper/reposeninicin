@@ -1,0 +1,71 @@
+{
+ "surum": "V384",
+ "tarih": "2025-12-03",
+ "oncesi": "V383 (push 44ee6d3)",
+ "ozet": {
+  "kurulum": "1,025/1,025 kayit %100 — V383'un 'cok-yollu junk ayrımı' engeli YOKTU: gercek neden ESP0 yanlisligi + kanca sayaç kayması + rep sayacı",
+  "tek_kosu": "kurulum IV (#123,200,026) → #128,058,031 (v378a kosu-sonu) KESINTISIZ: 4,858,006 talimat, 59 sn saf-python",
+  "kl": "159,937/159,938 kayit birebir (tek kayit: catallanma kl'si — kanal kolu)",
+  "yazma": "0 kapsam-içi fark (57,798+60,000 çift kanıt); V383'ün 1,492 'fark'ı = ring-buffer dışı motor üretimi (hata değil)",
+  "v378a_kanali": "SONUNA KADAR üretildi: #128,058,031 FETCH-UNMAPPED 0x50bc3f64 — gerçek koşunun çöküş noktasıyla AYNI insn + AYNI adres",
+  "sing": "lokal iki-bit çatlak DIŞLANDI (369,500 deneme, 0 hit)",
+  "yontemler": "94 (Y137-Y141)"
+ },
+ "kok_cozumler": {
+  "ESP0": {
+   "v383_yanlis": "0x2f7b58 (varsayım)",
+   "v384_dogru": "0x2f7a64",
+   "yontem": "Y137: push esi;ret çifti gerçek logda [0x2f7a60]→0x105e8167 okuyor ⟹ ESP0 = 0x2f7a60+4; önce ESP0 taraması plato 0x2f7358..0x2f7ac8 (477 aday EIP birebir) buldu"
+  },
+  "kanca_sayac_kaymasi": {
+   "bulgu": "olay_okuma kancası dallanma okumalarını (ret [esp]) insn+1 ile loglar (sayaç EIP geçişinde artar); yazma kancasında kayma YOK",
+   "cozum": "Y138: tohum aramasına (insn+1, addr) alternatifi — 190,313 isabet, 6 miss",
+   "kanit": "kayıt 116 [0x2f7b2c]=0x10580dce okuması insn 123,203,349'da loglu, talimat 123,203,348'de"
+  },
+  "rep_sayac": {
+   "bulgu": "gerçek iz koşucusu rep movsb'yi N+1 insn sayar (0x10be0b17 ECX=0x40 → 65 satır)",
+   "cozum": "Y139: motor döngüsünde rep'li string sonrası insn_say += N"
+  }
+ },
+ "fark_1492_cozumu": {
+  "v383_teshis": "API-emülasyon stack-yazmaları fark sınıfı (yapısal)",
+  "v384_gercek": "RING-BUFFER SINIRI: gerçek yazma logu (60,000 ring) #128,141,564'te doldu — MessageBoxW (#128,141,566) ve sonrası logda YOK; 1,492 = motorun ring-sonu sonrası ürettiği yazma insn sayısı (tam eşleşme)",
+  "kanit": "ilk 'fark' #128,141,567 motor [0x2f711c]=1 (MBW dönüş saklaması), gerçek logda kaynak yok; log kapsamında 60,000/60,000 birebir 0 gerçek fark",
+  "hukum": "yazma üretimi zaten birebir; V383 teşhisi geriye-dönük DÜZELTİLDİ (Y140)"
+ },
+ "kanal_tablosu": {
+  "v378a": "kontrol-kaybı: #128,058,031 FETCH-UNMAPPED 0x50bc3f64 (kl kaynağı — motor bu tur SONUNA KADAR üretti)",
+  "v378b": "yamalı el-sıkışma çöküşü: #128,096,464 0x042bb869 (V382 rollback'li üretilmişti)",
+  "v378c": "MessageBoxW→MAGIC_RET tam koşu: #128,178,817 (V383 rollback'li üretildi)",
+  "kol_secimi": "motor çatallanmada EBX=0x2660c008 (v378b/c kolu) üretti ama kolu v378a'ya çeviren junk-EBP zinciri IV kaynaklı — tek-koşu v378a kanalını izledi; 0x50bc3f64 push'ı gerçek yazma loguyla birebir (Y141)"
+ },
+ "tek_kosu_detay": {
+  "iv": "EDI0=0x106ea6d7, ESP0=0x2f7a64, EAX/ECX/EDX=0, EBP/EBX/ESI=kl[0]",
+  "katmanlar": "Y137 ESP0 + Y138 insn+1 tohum + Y139 rep hizalama + V383 API emülasyonu (GMFNW/GPWS/GWOI/LLA/MBW/FL + user32 sahte imaj + FreeLibrary IAT çağrı-anı tohumu) + TSC 9-anlık tablo",
+  "api": "GMFNW #127,477,356→29 · GPWS #128,029,203→1 · GWOI #128,042,714→1 (v378a api_insn ile birebir — v378a'da MBW yok)",
+  "mesaj": "126 karakter: 'File corrupted! This program has been manipulated and maybe\\nit's infected by a Virus or cracked. This file won't work anymore.'",
+  "tohum": "direkt=0 insn+1=190,313 miss=6 (API anı junk-okumaları, akış etkisiz)"
+ },
+ "sing_2bayt": {
+  "kapsam_A": "aynı-bayt iki-bit flip: 4,017×28=112,476 deneme — 0 hit (41 sn)",
+  "kapsam_B": "komşu-bayt bit çifti: 4,016×64=257,024 deneme — 0 hit (41 sn)",
+  "hukum": "lokal iki-bit çatlak DIŞLANDI; kalan: uzak-çift (~5×10^11 işlem) — maliyet/yarar düşük",
+  "yontem": "numpy paralel durum-uzayı: tüm denemelerin CRC durumları aynı anda ilerletilir, tüm ara durumlarda sentinel 0x6a8864dd taranır"
+ },
+ "geriye_donuk_duzeltmeler": [
+  "V383 'kurulum ÇOK-YOLLU junk işliyor' YANLIŞ — ESP0=0x2f7b58 varsayımı yanlıştı (doğru 0x2f7a64, Y137); değer-yakınsama sapmış akışın tesadüfi kl yakınsamasıydı",
+  "V383 'kalan 910 kayıt için ESP/EBP derinlik cebri gerekli' DEĞİŞTİ — çözüm tohum/ESP0/rep hizalamasındaydı",
+  "V383 '1,492 fark = API-emülasyon stack-yazma sınıfı' YANLIŞ — ring-buffer sınırı (Y140)",
+  "V383 EDI0=0x106ea6d7 DOĞRU ONAYLANDI (159,937 kayıtla bağımsız doğrulama)"
+ ],
+ "re_durumu": {
+  "anlayis": "~%99.8 — kanal-kol mimarisi (a/b/c) karakterize; IV uzayı kapandı; kanca sayaç-kayma modeli (okuma +1 / yazma 0) çözüldü; rep sayacı kalibre",
+  "tam_yeniden_insa": "~%99 — kl-kaynağı v378a kanalı talimat-düzeyinde sonuna kadar; kurulum+kör pencere tek IV'den",
+  "kalanlar": ["v378b kanalı tek-koşu üretimi (REGPATCH/MEMPATCH modeli hazır)", "MBW/FL bölgesi yazma-kanıtı (yeni kanca: ring büyüt ya da olay-sonrası döküm)", "SING uzak-çift taraması (maliyet analizi raporlandı)", "host/enjektör bağlamı (yapısal — veri yok)"]
+ },
+ "v385_onerisi": [
+  "v378b kanalı tek-koşu üretimi (MEMPATCH [0x10615f1e] 0xfc→0xfd @#128,057,000 + el-sıkışma kontratı)",
+  "yazma-kanıtı kapsamı: yeni canlı koşu (v378k) ring 60k→200k ya da olay-anı tam-döküm",
+  "SING uzak-çift taraması (düşük öncelik)"
+ ]
+}

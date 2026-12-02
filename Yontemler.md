@@ -1744,3 +1744,49 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   `cmp word [0x77a00000], 'MZ'` başarısız → HATA yolu → akış saptar.
 - Ders: API emülasyonu yalnız dönüş değeri değildir; çağrı sonrası kodun
   OKUYACAĞI bellek durumu da emüle edilmelidir (SON-KULLANICI görünümü bunu ister).
+
+## YÖNTEM Y137 — RET-OKUMA ADRESİNDEN ESP0 ÇÖZÜMÜ (kurulum IV) (V384)
+- Kurulum fazında `push X; ret` çifti: ret [ESP-4]'ten okur; GERÇEK okuma-logundaki
+  adres A ise gerçek ESP0 = A + 4 (net push-pop dengesi sıfırsa). Kanıt:
+  [0x2f7a60]→0x105e8167 okuması (olay_okuma insn+1=123,203,348) ⟹ ESP0=0x2f7a64.
+- V383'ün ESP0=0x2f7b58 varsayımı YANLIŞTI; +203 `ja` sapmasının ve 'çok-yollu
+  junk' teşhisinin gerçek nedeni buydu: ESP0 taraması (plato 0x2f7358..0x2f7ac8,
+  477 aday EIP'yi birebir hizalıyor) + ret-okuma cebri tek doğru değeri seçti.
+- Ders: kl EBP kayıtları ESP0'ı doğrulamaz (ESP kl'de yok) — ESP yalnız
+  okuma-logundaki push/ret hücre adreslerinden türetilebilir.
+
+## YÖNTEM Y138 — KANCA SAYAÇ-KAYMASI TOHUMU (insn+1 alternatifi) (V384)
+- Gerçek koşucunun okuma kancası DALLANMA talimatlarındaki okumaları (ret [esp],
+  jmp tablo) bir SONRAKİ insn numarasıyla loglar (sayaç EIP geçişinde artar).
+  Tohum aramasında (insn, addr) bulunamazsa (insn+1, addr) dene — 190,313/190,319
+  okuma-tohumu bu kanaldan isabet etti (0 miss ile 159,937 kl kaydı).
+- Ders: iki log kaynağı (okuma vs yazma) farklı kanca noktalarındaysa sayaç
+  kaymaları FARKLI yönde olur — yazma kancası talimat-SONU (kayma yok), okuma
+  kancası talimat-ÖNCESİ (+1): her kanca için kayma yönü amprik doğrulanmalı.
+
+## YÖNTEM Y139 — REP-STRING SAYAÇ HİZALAMASI (koşucu N+1 kuralı) (V384)
+- Gerçek iz koşucusu `rep movsb`'yi N+1 insn sayar (N=başlangıç ECX; kanıt:
+  0x10be0b17 ECX=0x40 → izde 65 satır). Motor döngüsü talimat başına +1 sayar ⟹
+  rep'li string'de işlemden sonra insn_say += N ekle.
+- Ders: iki 'insn sayacı' asla aynı varlık değildir — kanca seviyesi (bayt hook
+  mu talimat hook mu) ve rep/kesme davranışı amprik kalibre edilmelidir.
+
+## YÖNTEM Y140 — RING-BUFFER SINIRI = 'FARK SINIFI' TEŞHİSİ (log kapsam kontrolü) (V384)
+- Karşılaştırma logu ring-buffer ise (son 60,000 kayıt), 'N fark' sayısı motorun
+  log-dışı ürettiği insn sayısına EŞİTSE fark sınıfı HATA DEĞİL kaynaksızlıktır.
+  Kanıt: v383_2'nin 1,492 'API-emülasyon stack-yazma' farkı = ring-sonu
+  (#128,141,564, MessageBoxW'den 2 insn önce) sonrası motor yazmaları (1,492) —
+  V383 teşhisi geriye-dönük DÜZELTİLDİ.
+- Ders: fark analizi yapmadan önce logun kapsadığı insn aralığını ve motor
+  üretiminin log sınırını AŞAN kısmını raporla — 'fark' çoğu zaman ölçüm
+  penceresinin kenarıdır.
+
+## YÖNTEM Y141 — KANAL-KOL AYRIMININ YAZMA-BİREBİR KANITI (junk EBP dalı) (V384)
+- Çatallanma (kl-son kaydı) sonrası motorun ürettiği push değerini gerçek yazma
+  loguyla karşılaştır: birebirse motor GERÇEK kanalın kolunu izliyor demektir.
+  Kanıt: motor [0x2f7058]=0x50bc3f64 yazması v378a loguyla birebir ⟹ 0x50bc3f64
+  gerçek koşunun gerçek dalı; motor v378a kanalını ÇÖKÜŞ NOKTASINA KADAR
+  (FETCH-UNMAPPED, aynı insn #128,058,031, aynı adres) birebir üretti.
+- Ders: 'imge-dışı adres'e atlama hata değil KANAL SONU olabilir — gerçek koşunun
+  crash kaydıyla (log: FETCH-UNMAPPED) son EIP'i karşılaştır, eşleşirse kanal
+  üretimi TAMAMLANMIŞTIR (v378a: kontrol-kaybı kanalı #128,058,031'de bitti).

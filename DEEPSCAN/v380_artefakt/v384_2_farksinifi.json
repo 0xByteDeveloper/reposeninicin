@@ -1,0 +1,41 @@
+{
+ "v383_2": {
+  "ring_son_insn": 128141564,
+  "ring_istisna": "MessageBoxW #128,141,566 çağrısı ring sınırından 2 insn SONRA — MBW+FreeLibrary+MAGIC_RET yazmaları logda YOK",
+  "motor_sonrasi_insn": 1492,
+  "eslesme_1492": true,
+  "hukum": "1,492 'fark' = ring-buffer dışı motor üretimi (kaynak yok). V383'ün 'API-emülasyon stack-yazma fark sınıfı' teşhisi YANLIŞ — geriye-dönük düzeltme. Log kapsamında yazma %100 birebir (60,000/60,000)."
+ },
+ "v384_1g": {
+  "kl_birebir": 159937,
+  "kl_toplam": 159938,
+  "catallanma": true,
+  "yazma_es": 57798,
+  "yazma_fark": 0,
+  "yazma_fark_aciklama": "motor #128,058,031 (v378a koşu-sonu) durduğundan ring sonuna (128,141,564) 2,533 insn kala karşılaştırma kesildi — kapsam-içi 0 fark",
+  "son_eip": "0x50bc3f64",
+  "v378a_kanal_uretimi": "kurulum IV (EDI0=0x106ea6d7, ESP0=0x2f7a64) → #128,058,031 FETCH-UNMAPPED 0x50bc3f64 — v378a gerçek koşusunun çöküş noktasıyla AYNI talimat, AYNI adres",
+  "tohum": {
+   "direkt": 0,
+   "arti1": 190319,
+   "miss": 6
+  },
+  "api": [
+   [
+    127477356,
+    "GetModuleFileNameW",
+    29
+   ],
+   [
+    128029203,
+    "GetProcessWindowStation",
+    1
+   ],
+   [
+    128042714,
+    "GetUserObjectInformationW",
+    1
+   ]
+  ]
+ }
+}
