@@ -59,6 +59,7 @@ class CPU:
         self._kl_last = None
         self._kl_prev = None
         self.tsc = 0x1000
+        self.df = 0            # V383: yön bayrağı (std/cld; string talimatlar için)
 
     def get(self, ad):
         if ad in self.R: return self.R[ad]
@@ -207,7 +208,13 @@ def deger(co, cpu, eip=0, boyut=4):
 def boyut_bul(co):
     if co in SUBREG: return SUBREG[co][2]
     m = re.match(r'^(byte|word|dword)?ptr', co)
-    if m: return {'byte': 1, 'word': 2, 'dword': 4, None: 4}[m.group(1)]
+    # V383 düzeltmesi #10: ptr-operand boyutu BİT cinsinden (bayt değil!) —
+    # kanıt: `cmp dword [ebp+8], ebx` @0x10559ddb post-handshake: bits=4 (4-bit
+    # aritmetik!) → SF yanlış → jle alınmadı → akış #128,122,179'da saptı.
+    # Register-operandlar 'return 32' ile doğruydu; bug yalnız bellek-operandlarda
+    # (V382 #9 cmp bellek-operand desteğinden beri). C(-106) %100'u 4-bit maske
+    # alt-indirgemesi aynı işaret verdiği için tesadüfen geçti.
+    if m: return {'byte': 8, 'word': 16, 'dword': 32, None: 32}[m.group(1)]
     return 32
 
 def yaz(ad, v, cpu):
@@ -493,8 +500,42 @@ def calistir(cpu, insn):
         elif mn == 'stc': cpu.cf = 1
         elif mn == 'clc': cpu.cf = 0
         elif mn == 'cmc': cpu.cf ^= 1
-        elif mn == 'std': pass
-        elif mn == 'cld': pass
+        elif mn == 'std': cpu.df = 1
+        elif mn == 'cld': cpu.df = 0
+        elif mn in ('outsb', 'outsw', 'outsd', 'outs'):
+            # V383: string-out — gerçek koşuda harness I/O yazmayı görünmez no-op
+            # yapıyor (unicorn OUT; log yok). [esi] okuması mem_read'tan geçer
+            # (okuma-tohum kancasına düşer); ESI DF'e göre ±boyut. ECX etkilenmez
+            # (rep öneki bu akışta yok — kanıt: logda tek okuma).
+            _boyut = {'outsb': 1, 'outs': 2, 'outsw': 2, 'outsd': 4}[mn]
+            cpu.mem_read(R['esi'], _boyut, cpu.eip)
+            R['esi'] = (R['esi'] + (-_boyut if cpu.df else _boyut)) & M32
+        elif mn.split()[-1] in ('movsb', 'movsw', 'movsd', 'stosb', 'stosw', 'stosd',
+                                'lodsb', 'lodsw', 'lodsd'):
+            # V383 düzeltmesi #11: string talimatları + rep öneki — kurulum fazında
+            # `rep movsb byteptres:[edi], byteptr[esi]` @0x105ae4b5 (kl[7] bölgesi).
+            # DF'e göre yön; rep ECX sayar; erişimler mem_read/write (kancalara düşer).
+            _cekirdek = mn.split()[-1]
+            _rep = mn.startswith('rep')
+            _b = {'movsb': 1, 'movsw': 2, 'movsd': 4,
+                  'stosb': 1, 'stosw': 2, 'stosd': 4,
+                  'lodsb': 1, 'lodsw': 2, 'lodsd': 4}[_cekirdek]
+            _adim = -_b if cpu.df else _b
+            for _ in range(R['ecx'] if _rep else 1):
+                if _cekirdek.startswith('movs'):
+                    _v = cpu.mem_read(R['esi'], _b, cpu.eip)
+                    cpu.mem_write(R['edi'], _b, _v)
+                    R['esi'] = (R['esi'] + _adim) & M32
+                    R['edi'] = (R['edi'] + _adim) & M32
+                elif _cekirdek.startswith('stos'):
+                    cpu.mem_write(R['edi'], _b, cpu.get({1: 'al', 2: 'ax', 4: 'eax'}[_b]))
+                    R['edi'] = (R['edi'] + _adim) & M32
+                else:   # lods
+                    cpu.set({1: 'al', 2: 'ax', 4: 'eax'}[_b],
+                            cpu.mem_read(R['esi'], _b, cpu.eip))
+                    R['esi'] = (R['esi'] + _adim) & M32
+            if _rep:
+                R['ecx'] = 0
         elif mn == 'nop': pass
         elif mn == 'push':
             v = deger(par[0], cpu, eip)

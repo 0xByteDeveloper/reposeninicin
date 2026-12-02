@@ -1,0 +1,6 @@
+C(-106) başlangıç: kl[1025] #123,229,729 yazar 0x10563a29 `xor ebx, edx` → EIP0=0x10563a2b
+  IV: EBX=0xefaffd40 ESI=0x2f7108 EBP=0x10702e79
+hedef: 1095 kayıt (#123,229,780 → #123,263,242)
+
+C(-106) SONUÇ: 1/1095 kayıt birebir — insn #123,229,793, 0 sn
+  hata: HATA: outsd ['dx', 'dwordptr[esi]'] @ 0x109f60b1: desteklenmeyen talimat: outsd dx dwordptr[esi] @ 0x109f60b1 @ #123,229,793

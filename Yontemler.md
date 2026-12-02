@@ -1675,3 +1675,72 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Kullanım: keylog'un olmadığı koşularda (v378c) tek-nokta kanıt + yazma-orak
   birlikte 'kanal aynı mı' sorusunu kapatır.
 - Ders: seyrek kanca kayıtları bile doğru yerdeyseler tam kanıt gücündedir.
+
+## YÖNTEM Y130 — OKUMA-TOHUMLU ROLLBACK (read-log'u tohum olarak kullanma) (V383)
+- Yazma-logun olmadığı bölgelerde (kurulum/C(-106)) OKUMA-logu bellek tohumudur:
+  hücreye insn0→okuma arası yazma yoksa, okunan DEĞER = insn0 anındaki değer.
+- Uygulama: C(-106) rollback'ine [0x2f7058]=0x1074a96c (ret dönüş adresi, gerçek
+  okuma #123,229,740) + [0x2f705c]=0x0 (#123,229,762) — V382'nin 'EŞLENMEMİŞ 0x6'
+  hatası bu iki hücreyle çözüldü (EAX/ECX junk zinciri teşhisi YANLIŞTI).
+- Ders: read-log yalnız kısıt değil, yazılmamış hücrelerde doğrudan IV-bellektir.
+
+## YÖNTEM Y131 — DİNAMİK OKUMA-TOHUMU (insn+addr eşleşmeli ileri-hizalama) (V383)
+- Koşu sırasında motor bir yığın dword'unu okuduğunda, gerçek okuma logunda AYNI
+  insn+aynı adres varsa DEĞERİ gerçek değere zorla: görünmez yazmalar (write-log
+  kapsamı dışı) anlık telafi edilir.
+- Kanıt: C(-106) +62: motor [0x2f7058]'i 0x109f60b1 yerine 0x10bd28cc okudu
+  (gerçek ikinci push edi değeri) → akış 0x10bd28cc bloğuna döndü, kl[1027] üretildi.
+- Sınır: akış insn-kayması yaşarsa (insn,addr) anahtarı kaçar — o zaman EIP-iz
+  hizalaması (Y135) gerekir. Kurulum fazında kl DEĞERLERİ yakınsarken okuma
+  dizileri ayrıştı (VMP çok-yollu junk): değer-yakınsama ≠ birebir üretim.
+
+## YÖNTEM Y132 — İMGDUP: ANLIK İMAJ DÖKÜMÜ (canlı koşuda retard bölgesi) (V383)
+- v373_diff'e V373_IMGDUMP=insn[,insn...] kancası: istenen talimat anında
+  retard0+retard1 (VA 0x10154000-0x10c01000, 11.2 MB) TAM dökümü dosyaya.
+- Kullanım: motor img_read'ını dökümle sarmala (statik UNPACKED yerine o ANKİ
+  baytlar) — retard runtime inşasının hangi anda ne olduğu sorunu kökten kapanır.
+- Kanıtlar: (a) C(-106) anı: retard1 statikle AYNI, retard0 FARKLI (4,074,913
+  bayt — UNPACKED dump'ı çok sonraki bir an); (b) C(-106)→#128,122,180 arasında
+  retard SIFIR fark (koşu ortasında retard sabit); (c) lcall @0x109a7eb3 gerçek
+  bayt (0xf60b6c31 imaj-dışı → koşu ölürdü; akış oraya hiç gitmedi).
+
+## YÖNTEM Y133 — RDTSC-DEĞER KANCASI (görünmez TSC yakalama) (V383)
+- 32-bit taraf: cb kancasında 0f31 baytları tespit → SONRAKİ talimat kancasında
+  EAX/EDX oku (kanca talimattan önce çalışır — değer sonraki kancada görünür).
+- HG 64-bit taraf: kopru() c64 rdtsc dalında formül değerini logla
+  (tsc = base + 0x1000 + (h.insn + gz.insn)×4 — tek kayıtla doğrulandı).
+- Bulgular: m32 rdtsc'ler koşular arası DETERMİNİSTİK çıktı (#128,107,971'de
+  v378c ile v378d aynı 0x1e8b2716); v378d'den 129 anlık görüntü alındı.
+- Ders: 'TSC host-rastgele' varsayımı yanlış; değerler tohumlanabilir — ama
+  önce ETKİYİ test et (bu koşuda rdtsc EAX'i hemen ezildi: değer akış-dışıydı).
+
+## YÖNTEM Y134 — GERÇEK-İZ TERSİNE EDI/ESP TÜRETİMİ (dispatch dönüş adresi) (V383)
+- VMP dispatch deseni `push X; ret` = jmp X. İlk push;ret'in DÖNÜŞ ADRESİ (tamiz
+  izinde talimat sonrası EIP) = push edilen değer = EDI0+EDX (add edi,edx sonrası).
+- C(-106) çözümü: dönüş 0x1074a96c ⟹ EDI0 = 0x1074a96c − 0x25c16 = 0x10724d56
+  (V382'nin 0x1054853b türetimi YANLIŞTI — 0x1056e151'i dönüş sanmıştı).
+- ESP0: push [ESP-4]'e değil [ESP-8]'e yazıyorsa ESP 4 büyük demektir; ret'in
+  okuduğu hücre okuma-logundaki ADRESTEN ESP türetilir: ilk okuma [0x2f7058] +
+  push hedefi [0x2f7054] arasındaki fark ⟹ ESP0 = okuma-adresi + 4 = 0x2f705c.
+- Ders: tek bir gerçek-iz EIP'i + tek okuma adresi, iki IV yazmacını kesin çözer.
+
+## YÖNTEM Y135 — MOTOR-GERÇEK EIP İZ HİZALAMASI (ilk sapma = kök neden) (V383)
+- TRACE_FROM tam iz (gerçek EIP dizisi) ile motor izini insn-bazlı karşılaştır:
+  İLK sapma talimatı her zaman kök nedendir (bu tur üç kez işe yaradı):
+  (1) C(-106): +229 sapması → retard bayt şüphesi → İMGDUP'la aklandı (baytlar
+      aynı) → asıl fark EDI0 (Y134);
+  (2) post-handshake: #128,122,179 sapması → `jle` yanlış → boyut_bul bug'ı (#10);
+  (3) post-handshake: #128,145,475 `call eax` junk → IAT tohumu eksikliği.
+- Ders: 'değer farkı' raporlama (kl/yazma) sapmanın SONUCUDUR; EIP hizalaması
+  sapmanın NEDENİNİ verir — iz almak için koşu maliyeti her zaman değer.
+
+## YÖNTEM Y136 — SAHTE-MODÜL STUB_MAP DOĞRULAMASI (bilinmeyen thunk'ları kesinleştirme) (V383)
+- Harness build_fake_module() DETERMİNİSTİK stub adresleri üretir: bilinen 3
+  thunk'la (GPWS=0x77a029f0, GWOI=0x77a02a60, GMFNW=0x77802b40) üretimi doğrula
+  ⟹ aynı tablodan bilinmeyenler KESİN: MessageBoxW=0x77a02bc0, FreeLibrary=
+  0x778029b0 (V382'nin iki tahmini de yanlıştı).
+- LoadLibraryA emülasyonunda SAHTE İMAJI BELLEĞE YAZ (MZ/PE + export tablosu):
+  VMP export-yürüyüşü elle gezer (GetProcAddress çağrılmıyor) — imaj yoksa
+  `cmp word [0x77a00000], 'MZ'` başarısız → HATA yolu → akış saptar.
+- Ders: API emülasyonu yalnız dönüş değeri değildir; çağrı sonrası kodun
+  OKUYACAĞI bellek durumu da emüle edilmelidir (SON-KULLANICI görünümü bunu ister).

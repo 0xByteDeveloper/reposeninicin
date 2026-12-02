@@ -57,6 +57,28 @@ BASE = 0x10000000
 md32 = Cs(CS_ARCH_X86, CS_MODE_32)
 md64 = Cs(CS_ARCH_X86, CS_MODE_64)
 
+# V383: RDTSC-DEĞER KANCASI — rdtsc dönüş değerlerini yazma loguna düşür.
+# Sorun: post-handshake fazında 2 rdtsc değeri hiçbir bellek yazmasına yansımıyor
+# (görünmez TSC). Canlı koşuda değerleri yakala → motor tohumu.
+# m32: ('m32', rdtsc_insn, sonraki_insn, sonraki_addr, EAX, EDX)
+# hg64: ('hg64', h.insn, gz_insn, rdtsc_addr, tsc32)
+TSCLOG = os.environ.get('V373_TSCLOG', '0') == '1'
+RDTSC_DEGER = []          # global: kopru() + cb() + çıkış bölümü erişir
+RDTSC_BEKLE = [None]      # [rdtsc_insn] — bir sonraki talimat kancasında EAX okunur
+# V383: RETARD1-YAZMA LOGU — .retard1 (VA 0x10550000-0x10c01000) runtime inşası.
+# Sorun: C(-106) anında 0x109a7eb3'teki baytlar ≠ UNPACKED son hali (lcall ≠ gerçek).
+# Çözüm: retard1'e yapılan TÜM yazmalar (insn, addr, size, value, eip) loglanır →
+# C(-106) anındaki gerçek baytlar geri-oynatılabilir.
+RETARDLOG = os.environ.get('V373_RETARDLOG', '0') == '1'
+RETARD_YAZ = []
+# V383: RETARD1-OKUMA LOGU — retard bölgesi okumaları (insn, addr, size, value)
+RETARD_OKU = []
+# V383: İMGDUMP — belirli insn anında retard0+retard1 bölgesinin TAM dökümü
+# (C(-106) IV anındaki gerçek imaj baytları → motor tohumu)
+IMGDUMP = [int(x) for x in os.environ.get('V373_IMGDUMP', '').split(',') if x.strip()]
+# V383: TRACE_MAX — {TAG}_tamiz.txt satır limiti (TRACE_FROM sonrası erken faz izi)
+TRACE_MAX = int(os.environ.get('V373_TRACE_MAX', '0'))   # 0 = limitsiz
+
 
 def log_yaz(*a):
     print(*a, flush=True)
@@ -205,6 +227,8 @@ def kopru(uc32, h, target64, g):
             uc.reg_write(UC_X86_REG_RAX, tsc & 0xFFFFFFFF)
             uc.reg_write(UC_X86_REG_RDX, (tsc >> 32) & 0xFFFFFFFF)
             uc.reg_write(UC_X86_REG_RIP, addr + 2)
+            if TSCLOG:
+                RDTSC_DEGER.append(('hg64', h.insn, gz['insn'], addr, tsc & 0xFFFFFFFF))
             return
         if b[0] == 0xCB or b[0] == 0xCA:
             sp = uc.reg_read(UC_X86_REG_RSP)
@@ -220,6 +244,14 @@ def kopru(uc32, h, target64, g):
             log_yaz(f"[HG{g}] RETF → 0x{gz['retf_rip']:08x} ({gz['insn']:,} 64-bit talimat)")
             uc.emu_stop()
     uc64.hook_add(UC_HOOK_CODE, c64)
+    # V383: 64-bit taraf retard-yazma kancası — retard1 inşası HG stub'larından
+    # geliyor (32-bit on_wr boş kaldı — kanıt). Kayıt: (h.insn, gz_insn, addr, size, value, 0)
+    if RETARDLOG:
+        def w64(uc, access, address, size, value, ud):
+            if 0x10550000 <= address < 0x10C01000 and len(RETARD_YAZ) < 3_000_000:
+                RETARD_YAZ.append((h.insn, gz['insn'], address, size,
+                                   value & ((1 << (8 * size)) - 1), 0))
+        uc64.hook_add(UC_HOOK_MEM_WRITE, w64)
 
     m32_64 = dict(EAX='RAX', EBX='RBX', ECX='RCX', EDX='RDX', ESI='RSI', EDI='RDI', EBP='RBP', ESP='RSP')
     for k32, k64 in m32_64.items():
@@ -1050,6 +1082,13 @@ def main():
             except Exception:
                 _mv = -1
             V3['mod_reads'].append((h.insn, address, _mv, uc.reg_read(UC_X86_REG_EIP)))
+        # V383: RETARD-OKU — retard0+1 bölgesi okumaları (runtime bayt kanıtı)
+        if RETARDLOG and 0x10154000 <= address < 0x10C01000 and len(RETARD_OKU) < 800000:
+            try:
+                _rv = int.from_bytes(bytes(uc.mem_read(address, min(size, 4))), 'little')
+            except Exception:
+                _rv = -1
+            RETARD_OKU.append((h.insn, address, size, _rv, uc.reg_read(UC_X86_REG_EIP)))
         # V376: KDF penceresi — imaj okumaları (şifreli isim baytları + SBOX erişimleri)
         if V3.get('kdf_lo') and V3['kdf_lo'] <= h.insn <= V3['kdf_hi'] \
            and BASE <= address < BASE + 0xC100000 and len(V3['kdf_reads']) < 400000:
@@ -1155,6 +1194,10 @@ def main():
             v3_karar_ani(uc, address, value)
         if BASE <= address < BASE + 0xC100000:
             V3['page_writes'][address & ~0xFFF] += 1
+        # V383: retard1 bölgesi yazmaları — C(-106) runtime baytlarını çözmek için
+        if RETARDLOG and 0x10550000 <= address < 0x10C01000 and len(RETARD_YAZ) < 3_000_000:
+            RETARD_YAZ.append((h.insn, address, size, value & ((1 << (8 * size)) - 1),
+                               uc.reg_read(UC_X86_REG_EIP)))
         # V374: IAT bölgesi yazmaları — import çözümleme (değer = çözülen API/shim adresi)
         if IATLOG and IAT_VA <= address < IAT_VA + 0x2000 and len(V3.setdefault('iat_yaz', [])) < 4000:
             V3['iat_yaz'].append((h.insn, address, size, value & 0xFFFFFFFF,
@@ -1339,6 +1382,33 @@ def main():
         iz['ring'].append((h.insn, addr))
         if len(iz['ring']) > 400:
             iz['ring'].pop(0)
+        # V383: rdtsc-değer kancası (32-bit taraf) — önceki talimat rdtsc ise EAX/EDX yakala
+        if IMGDUMP and h.insn in IMGDUMP and h.insn not in V3.get('imgdump_yapildi', set()):
+            V3.setdefault('imgdump_yapildi', set()).add(h.insn)
+            try:
+                with open(os.path.join(OUTDIR, f'{TAG}_imgdump_{h.insn}.bin'), 'wb') as f:
+                    f.write(bytes(uc.mem_read(BASE + 0x154000, 0xC01000 - 0x154000)))
+                log_yaz(f"[V383] İMGDUMP @#{h.insn:,}: retard0+1 → {TAG}_imgdump_{h.insn}.bin")
+            except Exception as _e:
+                log_yaz(f"[V383] İMGDUMP hata: {_e}")
+        if TSCLOG:
+            if RDTSC_BEKLE[0] is not None:
+                RDTSC_DEGER.append(('m32', RDTSC_BEKLE[0], h.insn, addr,
+                                    uc.reg_read(UC_X86_REG_EAX), uc.reg_read(UC_X86_REG_EDX)))
+                RDTSC_BEKLE[0] = None
+            if size == 2:
+                try:
+                    if bytes(uc.mem_read(addr, 2)) == b'\x0f\x31':
+                        RDTSC_BEKLE[0] = h.insn
+                except Exception:
+                    pass
+            if h.insn % 1_000_000 == 0 and (RDTSC_DEGER or RETARD_YAZ):
+                # periyodik sigorta — süreç ölürse (timeout) veri kaybolmasın
+                try:
+                    json.dump(RDTSC_DEGER, open(os.path.join(OUTDIR, f'{TAG}_rdtsc_deger.json'), 'w'))
+                    json.dump(RETARD_YAZ, open(os.path.join(OUTDIR, f'{TAG}_retard_yaz.json'), 'w'))
+                except Exception:
+                    pass
         # ---------- V376: PIVOT — yapay çağrı (uygulama fonksiyonu profili) ----------
         if V3['pivot_eip'] and not V3['pivot_yapildi'] and h.insn >= V3['pivot_at']:
             V3['pivot_yapildi'] = True
@@ -1364,9 +1434,16 @@ def main():
         if TRACE_FROM and not V3['trace_aktif'] and h.insn >= TRACE_FROM:
             V3['trace_aktif'] = True
             V3['trace_fh'] = open(os.path.join(OUTDIR, f'{TAG}_tamiz.txt'), 'w', buffering=1 << 20)
+            V3['trace_say'] = 0
             log_yaz(f"[V373] TAM İZ AÇIK @#{h.insn:,} → {TAG}_tamiz.txt")
         if V3['trace_aktif'] and V3['trace_fh'] is not None:
             V3['trace_fh'].write(f"{h.insn} {addr:08x}\n")
+            if TRACE_MAX:
+                V3['trace_say'] = V3.get('trace_say', 0) + 1
+                if V3['trace_say'] >= TRACE_MAX:
+                    V3['trace_fh'].close()
+                    V3['trace_fh'] = None
+                    log_yaz(f"[V383] TAM İZ KAPANDI: {TRACE_MAX} satır (#{h.insn:,})")
         if h.insn >= V3['snap_sonraki']:
             v3_snapshot(uc, V3['snap_sonraki'])
             V3['snap_sonraki'] += SNAPSTEP
@@ -1731,6 +1808,17 @@ def main():
     if V3.get('rdtsc_log'):
         log_yaz(f"[V375] RDTSC: {len(V3['rdtsc_log'])} okuma → {TAG}_rdtsc.json")
         json.dump(V3['rdtsc_log'], open(os.path.join(OUTDIR, f'{TAG}_rdtsc.json'), 'w'))
+    if TSCLOG and RDTSC_DEGER:
+        log_yaz(f"[V383] RDTSC-DEGER: {len(RDTSC_DEGER)} kayit -> {TAG}_rdtsc_deger.json")
+        json.dump(RDTSC_DEGER, open(os.path.join(OUTDIR, f'{TAG}_rdtsc_deger.json'), 'w'))
+        print(f"[V383] rdtsc-deger ilk 5: {RDTSC_DEGER[:5]}", flush=True)
+        print(f"[V383] rdtsc-deger son 5: {RDTSC_DEGER[-5:]}", flush=True)
+    if RETARDLOG and RETARD_YAZ:
+        log_yaz(f"[V383] RETARD-YAZ: {len(RETARD_YAZ)} kayit -> {TAG}_retard_yaz.json")
+        json.dump(RETARD_YAZ, open(os.path.join(OUTDIR, f'{TAG}_retard_yaz.json'), 'w'))
+    if RETARDLOG and RETARD_OKU:
+        log_yaz(f"[V383] RETARD-OKU: {len(RETARD_OKU)} kayit -> {TAG}_retard_oku.json")
+        json.dump(RETARD_OKU, open(os.path.join(OUTDIR, f'{TAG}_retard_oku.json'), 'w'))
     if V3.get('api_insn'):
         log_yaz(f"[V375] API-INSN: {len(V3['api_insn'])} çağrı → {TAG}_api_insn.json")
         json.dump(V3['api_insn'], open(os.path.join(OUTDIR, f'{TAG}_api_insn.json'), 'w'))

@@ -1,0 +1,81 @@
+{
+ "surum": "V383",
+ "tarih": "2025-12-02",
+ "oncesi": "V382",
+ "ozet": {
+  "c106": "1,095/1,095 kayit %100, hata YOK, 0 dinamik tohum — EDI0/ESP0 kok duzeltmeleriyle akis kendi kendine uretildi",
+  "post_handshake": "insn0'dan #128,178,817'ye (KOSU SONU) kesintisiz — gercek kosuyla AYNI talimatta (ret -> MAGIC_RET 0xf000010) bitti",
+  "eip_dogrulama": "19,664/19,664 %100 (v378h tamiz kapsami, sifir fark)",
+  "yazma": "60,000/60,000 insn birebir (v378c + v378d CIFT KANIT; fark sinifi: yalniz API-emulasyon stack-yazmalari)",
+  "api_zinciri": ["GMFNW #127,477,356 -> 29", "GPWS #128,029,203 -> 1", "GWOI #128,042,714 -> 1", "LoadLibraryA #128,097,876 -> 0x77a00000", "MessageBoxW #128,141,566 (0, 0x2f711c, 0x2f792c, MB_ICONERROR) -> 1", "FreeLibrary #128,145,478 -> 1"],
+  "mesaj": "125 karakter motor uretimi + gercek F = 126/126",
+  "kurulum": "115/1,025 kayit + EDI0=0x106ea6d7 cozumu + v378i IMGDUMP + v378j 40k tam iz (kalan: cok-yollu junk ayrimi, V384)"
+ },
+ "c106_kok_duzeltmeleri": {
+  "EDI0": {
+   "v382_yanlis": "0x1054853b",
+   "v383_dogru": "0x10724d56",
+   "yontem": "Y134: ilk push edi;ret donus adresi (tamiz #123,229,740 EIP=0x1074a96c) - EDX(0x25c16); V382 0x1056e151'i donus sanmisti (o push edi;ret ciftinin kendisi)"
+  },
+  "ESP0": {
+   "v382_yanlis": "0x2f7058",
+   "v383_dogru": "0x2f705c",
+   "yontem": "push [0x2f7058]'e yazar, ret oradan okur (okuma-log [0x2f7058] adresinden)"
+  },
+  "okuma_tohumlari": {
+   "0x2f7058": "0x1074a96c (gercek okuma #123,229,740)",
+   "0x2f705c": "0x0 (gercek okuma #123,229,762)",
+   "yontem": "Y130 okuma-tohumlu rollback (write-log yokken read-log tohum)"
+  },
+  "lcall_0x109a7eb3_akinmasi": "IMGDUP kaniti: C(-106) aninda retard1 statikle AYNI (lcall baytlari gercekten var) ama akis oraya hic gitmedi; retard1 C(-106)->#128,122,180 arasi SIFIR yazma; sapmanin kaynagi EDI0 yazmaciydi"
+ },
+ "tsc_bulgulari": {
+  "rdtsc_deger_kancasi": "Y133: m32 (sonraki-talimat EAX yakalama) + hg64 (kopru formül loglama)",
+  "determinizm": "32-bit rdtsc'ler kusular arasi DETERMINISTIK (v378c == v378d @#128,107,971: 0x1e8b2716)",
+  "tohum_tablosu_9": [128059696, 128099478, 128102753, 128105108, 128107971, 128108213, 128114383, 128121922, 128169575],
+  "kritik_bulgu": "TSC degerleri akisi etkilemiyor — rdtsc sonrasi EAX aninda movzx ile eziliyor; V382'nin '2 gorunmez TSC akisi saptiriyor' teshisi YANLIS (geriye-donuk duzeltme)"
+ },
+ "motor_duzeltmeleri": {
+  "10_boyut_bul_bitsarmasi": "boyut_bul ptr-operand BAYT (4) donduruyordu, _arith BIT (32) bekliyordu -> bellek-operand cmp'ler 4-bit aritmetik! Kanit: cmp dword[ebp+8],ebx @0x10559ddb -> SF yanlis -> jle alinmadi -> #128,122,179 sapmasi. Duzeltme: byte->8, word->16, dword->32. Register-operandlar 'return 32' ile dogruydu; bug V382 #9'dan beri yalniz bellek-operand sinifinda; C(-106) %100'u 4-bit maske cogu zaman ayni isaret verdigi icin tesadufen gecmisti",
+  "11_string_rep": "movsb/sw/sd + stos* + lods* + rep oneki + DF yonu (cpu.df; std/cld). Kanit: rep movsb es:[edi],[esi] @0x105ae4b5 (kurulum, 64 bayt kopya); outsd [esi] @0x109a7eb3 (C(-106))"
+ },
+ "user32_shte_imaj": {
+  "sorun": "VMP export tablosunu ELLE geziyor (GetProcAddress yok): cmp word [0x77a00000],'MZ' — motor bellekte imaj yoktu -> ZF=0 -> HATA yolu -> sapma #128,122,032",
+  "cozum": "build_fake_module(0x77a00000, user32, U32_EXPORTS) imaji (12,288 bayt) LoadLibraryA emulasyonunda bellege yazildi",
+  "stub_map_kaniti": "GPWS=0x77a029f0, GWOI=0x77a02a60, GMFNW=0x77802b40 birebir dogrulandi -> MessageBoxW=0x77a02bc0, FreeLibrary=0x778029b0 KESIN (V382 tahminleri yanlisti)",
+  "freelib_iat_tohumu": "[0x105cd088]=0x778029b0 (statik junk 0xbde632; cagri aninda harness thunk yazar)"
+ },
+ "kurulum_bulgulari": {
+  "EDI0": "0x106ea6d7 (kl[1] EBX'ten ECX zinciri geriye cozum -> [edi]=0x2caccba4 -> v378i IMGDUP'ta TEK eslesme)",
+  "ilerleme": "115/1,025 kayit (kl[1..115] EBX/ESI/EBP ucluleri birebir)",
+  "sapma_sinifi": "motor-gercek EIP akislari +203'te ayrisiyor (ja 0x106d677f) AMA kl degerleri 115 kayit yakinsiyor — VMP kurulumu COK-YOLLU junk isliyor (farkli talimat dizileri ayni yazmac sonuclarina gidiyor); motor 141 okumanin yalniz 9'u gercekle ayni insn'de",
+  "altyapi": "v378j 40k satir kurulum tam izi + v378i IMGDUP + okuma-tohum kanca hazir (V384 EIP-hizalamali iterasyon)"
+ },
+ "yeni_kancalar_v373_diff": {
+  "TSCLOG": "rdtsc-deger kancasi (m32 + hg64) — 129 deger yakalandi",
+  "RETARDLOG": "retard bolgesi yazma (32+64-bit) + okuma loglari — yazmalar HICBIR tarafta gorunmedi (107 bayt 'fark' UNPACKED dump artifact'i)",
+  "IMGDUMP": "anlik imaj dokumu (11.2 MB, coklu an destekli) — 3 dokum alindi (kurulum basi, C(-106), #128,122,180)",
+  "TRACE_MAX": "tam iz satir limiti + olay aninda kapanma"
+ },
+ "canli_kusular": ["v378d (TSCLOG+RETARDLOG+dar iz)", "v378e (64-bit retard-yazma)", "v378f (IMGDUMP C(-106))", "v378g (2-an IMGDUMP)", "v378h (post-handshake tam iz)", "v378i (kurulum IMGDUP)", "v378j (kurulum tam iz)"],
+ "geriye_donuk_duzeltmeler": [
+  "V382 EDI0=0x1054853b YANLIS -> 0x10724d56 (dispatch donus adresi turetimi)",
+  "V382 ESP0=0x2f7058 YANLIS -> 0x2f705c (push/ret adres cozumlemesi)",
+  "V382 '2 gorunmez TSC akisi saptiriyor' YANLIS — TSC EAX'i aninda eziliyor; gercek nedenler: user32 imaji yoklugu + boyut_bul bug'i + IAT tohumu",
+  "V382 MessageBoxW thunk 0x778029b0 YANLIS -> 0x77a02bc0; FreeLibrary 0x778029a0 YANLIS -> 0x778029b0 (stub_map)",
+  "V382 motor duzeltmesi #9 eksik uygulanmisti (bits bayt sayisi olarak tasiyordu) — #10 bu turda kokten cozdu",
+  "V381R 'EAX/ECX junk zinciri C(-106)'yi saptiriyor' YANLIS — gercek neden [0x2f7058] rollback eksikligi + EDI0/ESP0 turetim hatalari"
+ ],
+ "yontemler_yeni": ["Y130 okuma-tohumlu rollback", "Y131 dinamik okuma-tohumu", "Y132 IMGDUP anlik imaj dokumu", "Y133 rdtsc-deger kancasi", "Y134 gercek-iz tersine EDI/ESP turetimi", "Y135 motor-gercek EIP iz hizalamasi", "Y136 sahte-modul stub_map dogrulamasi"],
+ "re_durumu": {
+  "anlayis": "~%99.7",
+  "tam_yeniden_ins": "~%98-99",
+  "kalanlar": ["kurulum 910 kayit (cok-yollu junk ayrimi — altyapı hazır)", "API-emulasyon stack-yazma sinifi (yapisal)", "SING taramasi", "host/enjektor baglami"]
+ },
+ "v384_onerisi": [
+  "Kurulum tamamlanmasi: v378j tam iz + v378i IMGDUP ile EIP-hizalamali iz-iterasyon (Y135)",
+  "API-emulasyon stack-yazmalari: gercek kosu IAT-thunk emulasyon yigin yazmalarini logla + motor emulasyonunu birebire yaklastir",
+  "SING iki-bayt taramasi (dusuk oncelik)",
+  "Host/enjektor baglami (bu kopyada veri yok)"
+ ]
+}
