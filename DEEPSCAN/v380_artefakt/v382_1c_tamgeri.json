@@ -1,0 +1,27 @@
+{
+ "kayit": 157819,
+ "toplam": 157819,
+ "hata": "E\u015eLENMEM\u0130\u015e 0x50bc3f64 @ #128,058,031",
+ "olum": [
+  128058032,
+  1354514276
+ ],
+ "yazma_eslesen": 60000,
+ "yazma_fark": 0,
+ "okuma_eslesen": 187831,
+ "okuma_fark": 31,
+ "ilk_yazma_fark": null,
+ "ilk_okuma_fark": [
+  123263222,
+  [
+   [
+    3108960,
+    0
+   ]
+  ],
+  null
+ ],
+ "enc_min": 280644715,
+ "mesaj": "ile corrupted! This program has been manipulated and maybe\\x0ait's infected by a Virus or cracked. This file won't work anymore.",
+ "sure_sn": 58.4
+}

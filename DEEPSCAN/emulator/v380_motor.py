@@ -266,13 +266,15 @@ def calistir(cpu, insn):
             else: sonuc = cpu._arith(a, b, cpu.cf, bits, 'sub')  # sbb
             cpu.set(par[0], sonuc) if par[0] in cpu.R or par[0] in SUBREG else hedefe_yaz(par[0], cpu, sonuc, eip)
         elif mn == 'cmp':
+            # V382 düzeltmesi: par[0] bellek operandı olabilir ('wordptr[edi]', ax) —
+            # deger() register+bellek+imm hepsini çözer (ilk karşılaşma @0x106e1f78)
             bits = boyut_bul(par[0])
-            a = (cpu.get(par[0]) if par[0] in SUBREG else R[par[0]]) & ((1 << bits) - 1)
+            a = deger(par[0], cpu, eip) & ((1 << bits) - 1)
             b = deger(par[1], cpu, eip) & ((1 << bits) - 1)
             cpu._arith(a, b, 0, bits, 'sub')
         elif mn == 'test':
             bits = boyut_bul(par[0])
-            a = (cpu.get(par[0]) if par[0] in SUBREG else R[par[0]]) & ((1 << bits) - 1)
+            a = deger(par[0], cpu, eip) & ((1 << bits) - 1)
             b = deger(par[1], cpu, eip) & ((1 << bits) - 1)
             cpu._logik(a & b, bits)
         elif mn == 'not':
@@ -433,9 +435,32 @@ def calistir(cpu, insn):
             if bits == 32:
                 ham = R['eax'] * a
                 R['eax'] = ham & M32; R['edx'] = (ham >> 32) & M32
+                yuk = (ham >> 32) & M32
+                son = R['eax']
             elif bits == 16:
                 ham = (R['eax'] & 0xFFFF) * a
                 R['eax'] = (R['eax'] & 0xFFFF0000) | (ham & 0xFFFF); R['edx'] = (R['edx'] & 0xFFFF0000) | ((ham >> 16) & 0xFFFF)
+                yuk = (ham >> 16) & 0xFFFF
+                son = ham & 0xFFFF
+            else:
+                ham = (R['eax'] & 0xFF) * a
+                R['eax'] = (R['eax'] & 0xFFFFFF00) | (ham & 0xFF)
+                yuk = (ham >> 8) & 0xFF
+                son = ham & 0xFF
+            # V382 düzeltmesi (unicorn ölçümü, 9 vaka): mul bayrakları qemu'da HESAPLANIYOR
+            # (Intel tanımsız der): CF=OF=(yüksek yarı ≠ 0); AF=0; PF=parity(düşük sonuç);
+            # ZF=(sonuç==0); SF=MSB(sonuç). Kanıt: mul edx @#128,110,040 → pushfd 0x6
+            # ([0x2f7020] gerçek 6 vs motor 18 — AF sızıntısı).
+            cpu.cf = 1 if yuk else 0
+            cpu.of = cpu.cf
+            cpu.af = 0
+            v = son & 0xFF
+            p = v; c = 0
+            while p:
+                c ^= p & 1; p >>= 1
+            cpu.pf = 1 - c
+            cpu.zf = 1 if son == 0 else 0
+            cpu.sf = (son >> (bits - 1)) & 1
         elif mn == 'div':
             bits = boyut_bul(par[0])
             bolen = deger(par[0], cpu, eip)

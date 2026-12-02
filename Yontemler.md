@@ -1615,3 +1615,63 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   talimatlık iz dökümü + kaynak-geri-takip (bu turda: rdtsc @#128,059,696).
 - Ders: 'kayıt birebir ama sonuç yanlış' durumu = görünmez-bölgeler (imaj
   hücreleri, TSC, EDX/EAX iç değerleri) — yazma-logu bu boşluğun penceresidir.
+
+## YÖNTEM Y124 — ÇEVRİM-DELTA GERİ SARMA (periyodik fazın backward üretimi) (V382)
+- Periyodik fazda (sabit faz 33,488 talimat/çevrim) ardışık çevrim-sınırı belleklerini
+  FARKLA → delta hücre seti küçüktür (bizde 12 hücre): sayaçlar (+1/çevrim), tampon
+  işaretçileri (+2), yardımcı ptr (+1), junk, tampon karakter hücreleri.
+- Geri üretim: C(0)-başı doğrulanmış belleği k çevrim geri sar (sayaç-k, ptr-2k,
+  tampon ≥ pozisyon sıfırla — DOLU kalan pozisyonlar GERÇEK karakter değerleri
+  snapshot'tan korunur) + kl[j-2] IV (yapı çevrim-değişmez: aynı yazar/EBX/ESI/EBP)
+  + sabit yazarmaç deseni (ECX=0xB8, EDI, ESP).
+- Doğrulama merdiveni: 1 çevrim (k=1) yazma-loguyla → tam k=105 sürekli koşu
+  (kayıt+yazma+okuma üçlü orak). Sonuç: 157,819/157,819 kayıt + 60,000/60,000 yazma.
+- Ders: periyodik fazda 'erken bölüm log yok' ≠ 'üretilemez' — çevrim-delta modeli
+  tek doğrulanmış çevrimden TÜM fazı geri üretir.
+
+## YÖNTEM Y125 — KAYNAK-FARKLI ORAK KATMANLARI (yazma > okuma > kayıt) (V382)
+- Log kapsamları farklıdır: keylog (tüm), olay_yazma (son 60k), olay_okuma (son
+  200k). Üretimde her kanal KENDİ kapsamında doğrulanır; kapsam dışı 'fark' sayılmaz
+  (v382-1c'de 143,888 sahte fark bu hatayla ortaya çıktı — filtre: insn ≥ log başı).
+- Güç sırası: yazma-değeri (hücre-bazlı, seyrek ama kesin) > okuma-değeri (adres+
+  değer) > kayıt (EBX-değişimi). Junk kaynaklı okuma-adresi farkları (31/187,862 —
+  [esp+ecx] farklı adresten AYNI değer=0 okur) akışı etkilemez: kayıt+yazma orakları
+  berraksa 'junk emilimi' olarak sınıflandırılır.
+
+## YÖNTEM Y126 — KAYIT-GERİ YAZMAÇ TÜRETİMİ (kl zincirinden IV) (V382)
+- Keylog ardışık kayıtları yazmaç geri-türetimi için denklemlerdir:
+  kl[j-1].EBX → kl[j].EBX (yazar `xor ebx,edx`) ⟹ EDX = EBX_new ^ EBX_old.
+- İlk okuma kaydı eip'siz yorumlanamaz: eip'teki talimat kimliğini çöz (ret ⟹
+  okunan adres ESP'dir ⟹ ESP türetilir; `mov [esp+ecx]` ⟹ ECX = adres-ESP).
+- Uygulama (C(-106) denemesi): EDX=0x00025c16, ESP=0x2f7058, EDI=0x1054853b
+  (dispatch `add edi,edx`+`push edi;ret` zinciriyle) — 3 yazmaç 3 kanaldan.
+- Ders: IV uzayı kayıtların CEBİRİNDEN çıkar; kalan bilinmeyenler (EAX/ECX junk)
+  için iz-dökümüyle iterasyon.
+
+## YÖNTEM Y127 — JUNK-API ADRES EMÜLASYONU (görünmez IAT çözümlemesi) (V382)
+- Motor imaj-dışı eip'e düştüğünde önce STATİK IAT hücre değerini kontrol et:
+  0x6f6732 = [0x105cd08c] statik junk = LoadLibraryA'nın ÇÖZÜLMEMİŞ hücresi —
+  gerçek koşuda harness o hücreye thunk yazmıştır (python-seviye, log görünmez).
+- Emülasyon: junk adresi çağrı noktasında API olarak yorumla (insn sayısıyla
+  kimliklendir: api_insn kayıtlarıyla eşleştir), stdcall temizliği uygula.
+- Ders: 'eşlenmemiş eip = crash' değil; VMP imajındaki junk değerler çağrı
+  anlarında API-adresine dönüşebilir — her junk düşüş bir IAT-hücresi adayıdır.
+
+## YÖNTEM Y128 — UB-SEMANTİK ENVANTERİNİN BÜYÜMESİ (mul bayrakları, cmp bellek) (V382)
+- Yeni UB sınıfları yüzeye çıktı (her biri mikro-ölçümle):
+  (1) mul: qemu TÜM bayrakları hesaplar (Intel tanımsız der): CF=OF=(yüksek yarı≠0),
+      AF=0, PF=parity(sonuç düşük bayt), ZF/SF=sonuçtan — kanıt: mul edx @#128,110,040
+      → pushfd [0x2f7020] gerçek 0x6 vs motor 0x12 (AF sızıntısı).
+  (2) cmp/test par[0] BELLEK olabilir ('wordptr[edi]', ax) — deger() genel çözücüyle
+      işlenmeli (ilk karşılaşma @0x106e1f78 post-handshake fazında).
+- Ders: talimat kapsamı koştukça genişler; UB düzeltmesi yapıldıkça 'fark azalır
+  ama kalan fark derinleşir' — her yeni faz yeni UB sınıfı getirir (bu tur: 8. ve
+  9. semantik düzeltme).
+
+## YÖNTEM Y129 — EIPS TEK-NOKTA KANITI (tek yazmaç dökümüyle kanal doğrulama) (V382)
+- Tek noktalı yazmaç dökümü (EIPS kancası, 1 kayıt) kanal kimliğinin parmak izidir:
+  v378c #128,096,451 (0x10702ec6): EBX=0xf3faa6e0 (REGPATCH'siz), EDX=0x28381adf
+  (hash2!), ESI/EDI/EBP — motorun 6 yazmacı birebir ⟹ kanal doğrulandı.
+- Kullanım: keylog'un olmadığı koşularda (v378c) tek-nokta kanıt + yazma-orak
+  birlikte 'kanal aynı mı' sorusunu kapatır.
+- Ders: seyrek kanca kayıtları bile doğru yerdeyseler tam kanıt gücündedir.

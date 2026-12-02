@@ -1330,7 +1330,51 @@
   "yığın_slot_yazmaları": 40,
   "kalıcı_IAT": "YOK — çözümleme çağrı-başına tembel (V378c kanıtı: 128M talimatta 3 yürüyüş)",
   "pe_import_dizini": "RVA=0 SIZE=0 (VMP tam sanallaştırma)",
-  "doğal_çözülenler_notu": "V381R: 8 çağrı-yeri motor-üretimli doğrulandı (3'ü IAT hücre+thunk düzeyinde). SoftICE-grubu isimleri (ntice/sice/siwvid.sys) import planının çözücü-grubu etiketleridir; gerçek çözümleme kernel32/user32 (çağrı-zamanı kanıt)."
+  "doğal_çözülenler_notu": "V381R: 8 çağrı-yeri motor-üretimli doğrulandı (3'ü IAT hücre+thunk düzeyinde). SoftICE-grubu isimleri (ntice/sice/siwvid.sys) import planının çözücü-grubu etiketleridir; gerçek çözümleme kernel32/user32 (çağrı-zamanı kanıt).",
+  "modül_düzeltmeleri_v382": {
+   "yöntem": "çağrı-zamanı kanıtı (v378a/b/c api_insn + motor üretimi) — V376 manifest grup-etiketleri çözücü-grubu ayraçlarıdır, gerçek modül üyeliği değildir",
+   "kanıtlı_atamalar": {
+    "GetModuleFileNameW": "kernel32 (ntice.sys/siwvid.sys gruplarında listelenmişti — yanlış)",
+    "GetProcessWindowStation": "user32 (sice.sys grubunda listelenmişti)",
+    "GetUserObjectInformationW": "user32 ✓",
+    "LoadLibraryA": "kernel32 ✓",
+    "FreeLibrary": "kernel32 (syser.sys/GDI32.dll gruplarında listelenmişti)",
+    "MessageBoxW": "user32 (d3dx11_43.dll grubunda da listelenmişti)",
+    "IsWow64Process": "kernel32 (user32.dll grubunda listelenmişti)",
+    "LocalAlloc": "kernel32 (IMM32.dll grubunda listelenmişti)",
+    "GetModuleHandleA": "kernel32 ((başlangıç)/iceext.sys gruplarında listelenmişti)"
+   },
+   "kanıtlı_iat_slotları_v378c": {
+    "0x105cd000": "d3d11.dll!D3D11CreateDeviceAndSwapChain",
+    "0x105cd008": "SHLWAPI.dll!PathStripPathA",
+    "0x105cd010": "KERNEL32.dll!GlobalFree",
+    "0x105cd018": "USER32.dll!GetWindowLongA",
+    "0x105cd020": "GDI32.dll!GetDeviceCaps",
+    "0x105cd028": "SHELL32.dll!Shell_NotifyIconA",
+    "0x105cd030": "d3dx11_43.dll!D3DX11CreateShaderResourceViewFromFileA",
+    "0x105cd038": "IMM32.dll!ImmAssociateContextEx",
+    "0x105cd040": "D3DCOMPILER_43.dll!D3DCompile",
+    "0x105cd048": "dwmapi.dll!DwmExtendFrameIntoClientArea",
+    "0x105cd050": "WTSAPI32.dll!WTSSendMessageW",
+    "0x105cd058": "KERNEL32.dll!VirtualQuery",
+    "0x105cd060": "USER32.dll!GetProcessWindowStation",
+    "0x105cd068": "KERNEL32.dll!LocalAlloc",
+    "0x105cd06c": "KERNEL32.dll!LocalFree",
+    "0x105cd070": "KERNEL32.dll!GetModuleFileNameW",
+    "0x105cd074": "KERNEL32.dll!GetProcessAffinityMask",
+    "0x105cd078": "KERNEL32.dll!SetProcessAffinityMask",
+    "0x105cd07c": "KERNEL32.dll!SetThreadAffinityMask",
+    "0x105cd080": "KERNEL32.dll!Sleep",
+    "0x105cd084": "KERNEL32.dll!ExitProcess",
+    "0x105cd088": "KERNEL32.dll!FreeLibrary",
+    "0x105cd08c": "KERNEL32.dll!LoadLibraryA",
+    "0x105cd090": "KERNEL32.dll!GetModuleHandleA",
+    "0x105cd094": "KERNEL32.dll!GetProcAddress",
+    "0x105cd09c": "USER32.dll!GetProcessWindowStation (2. slot)",
+    "0x105cd0a0": "USER32.dll!GetUserObjectInformationW"
+   },
+   "not": "27 slot'un tamamı v378c koşusunun IAT-doldurma kaydından (harness log satırları) — statik çözümleme kanıtı; motor 5 slot'ı ([0x105cd070/9c/a0] thunk-tohum + [0x105cd08c] LoadLibraryA junk-emu 0x6f6732) üretimde kullandı"
+  }
  },
  "kullanım": [
   "1) Yeniden-inşa DLL'i kendi tembel çözümleyicisini korur (VM akışı değişmez).",
