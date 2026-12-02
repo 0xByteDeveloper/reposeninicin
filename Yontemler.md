@@ -1487,3 +1487,131 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: bilgi birikimi eklemeli değil DÜZELTİCİ olmalı; her yeni katman eski
   katmanın kesinliğini ya yükseltir ya artifact olarak damgalar — ikisi de kayda
   geçmeli (bu dosya + durum raporu hata-defteri).
+
+## YÖNTEM Y114 — SABİT-FAZ MOTOR İV KURULUMU (yazar-devamı + tohum-zinciri + junk türetme) (V381)
+- Sabit fazda EBP dispatch hedefi DEĞİL (yığın-slot göstergesi); kod İMAJDA. Motor
+  başlangıcı: kl[M-2] kaydının YAZAR TALİMATININ SONRASINDAN (disasm(yazar)+size),
+  IV yazmaçları kl'den (EBP/EBX/ESI), insn0 = yazar insn#+1.
+- Tohum zinciri: snapshot (8KB@0x2f6000, en yakın ≤250k önce) → write-log'un
+  snapshot→insn0 arası yazmaları (bayt-bazlı kronolojik). Eksik kalırsa fark
+  analizinde 'snapshot/ara-yazma yok' sapması olarak görünür.
+- Junk IV türetme (ECX=0xB8): yazma değerinden GERİYE zincir — ilk talimat
+  mov edx,[esp+ecx] ve gerçek yazma 0x0 → [0x2f705c+ecx]=0 kısıtı → aday
+  hücrelerden çevrimsel dene (yalnız 0xB8 1097/1097 verdi). Junk EAX/EDX
+  ilk talimatlarda overwrite edildiğinden etkisiz — JUNK ETKİ ANALİZÜ yapmadan
+  brute-force yapma.
+- Ders: 'kaynak kaydı kl[M-2], başlangıç yazar-sonrası EIP' kalıbı her fazda
+  yeniden kurulmalı; EBP anlamı fazdan faza değişir (kuyrukta dispatch, sabit
+  fazda yığın-slot göstergesi).
+
+## YÖNTEM Y115 — BAYRAK-SADAKAT DÖNGÜSÜ (pushfd→pointer tuzası) (V381)
+- VM pushfd ile FLAGS'İ YIĞINA YAZAR ve o hücre sonra İŞLENİP POINTER ÜRETİR
+  ([0x2f7058] flags → ... → [0x2f7100] API adresi). Bayraklardaki 1-bitlik
+  model hatası (TF/IF=0x300, AF, OF) uzakta ve sessizce DEĞERE dönüşür.
+- DÖNGÜ: (1) motor yazmalarını insn# bazlı write-log'la karşılaştır; (2) ilk
+  fark = pushfd yazması ise fark-biti tanimla (0x300=TF|IF, 0x10=AF, 0x800=OF);
+  (3) pushfd'yi tetikleyen İŞLEM sınıfını izden bul; (4) unicorn mikro-ölçüm
+  (başlangıç-bayrak set et, tek talimat çalıştır, oku); (5) motoru yamala.
+- V381'de ölçülüp düzeltilenler: pushfd TF|IF=0 (kanca davranışı); TEST/AND/OR/
+  XOR AF=0; shift/shl/shr/sar AF=0; imul/bsf AF=0; SHLD OF = CF ^ MSB(sonuç)
+  (17 vaka), 16-bit tanımsız bölgede DEĞER YAZILMAZ ama bayraklar hesaplanır;
+  SHRD OF=0 (ağırlıklı).
+- Ders: 'bayraklar junk' varsayımı YANLIŞ — VMP flags'i VERİ olarak kullanır;
+  tanımsız-bölge davranışları hedef emülatörde (unicorn/qemu) ölçülüp aynalanır.
+
+## YÖNTEM Y116 — API EMÜLASYON KATMANI (thunk-tohum + stdcall + kanca-argüman) (V381)
+- call eax → 0x77xxxxxx (imaj dışı) = harness emüle-API thunk'u. Motor için:
+  (1) eip 0x77xxxxxx bölgesindeyse API işleyicisi; (2) argümanlar [esp+4..];
+  (3) stdcall: dönüşte esp += 4 + 4×arg_sayısı (argümanlar callee temizler);
+  (4) API adı kanca kaydından (api_insn logu insn# ile eşleşir).
+- Thunk-tohumu: API ilk çağrı kör-pencere-öncesinde olduysa imaj üstüne yazılan
+  çözümleme adresi (ör. [0x105cd070]=0x77802b40) write-log kapsamı DIŞINDAdır —
+  kanca kaydından tohumla (motor mem'ine yaz; img_read'ten önce bakılır).
+- İz-sapması toleransı: call sarmalında motor push'u farklı değerle yapabilirsa
+  (bizde lpFilename 0x2f791c vs gerçek 0x2f711c) API çıktısını GERÇEK kanca
+  argümanına yaz + motorun push'ladığı adrese de (çift-buffer) — VM hangisinden
+  okursa okusun doğru veriyi bulur.
+- Ders: 'call imaj-dışı = crash' değil; emülatör-kancalı ortamda API sınırı
+  motorun da modellenmesi gereken bir KATMANDIR (ad, argüman, temizlik, tohum).
+
+## YÖNTEM Y117 — KARAKTER-ÜRETİM GERİ-TAKİBİ (kopya-fanout zinciri) (V381)
+- Şifreli-kaynaktan-karaktere zincir: (1) son yazmayı bul ([X+4]←char, X=[ebp]
+  tampon-ptr hücresi); (2) yazma talimatının kaynak OKUMASINI 40-talimat
+  penceresinde değer-eşleşmeli ara; (3) okunan hücreye yazanı bul; (4) register
+  geçişinde (cx=0x20) register'ın 0x20'ye GEÇTİĞİ talimatı izden tara (önce/sonra
+  karşılaştırması, 8 geçiş = 8 mutasyon-kopyası); (5) imaj okumasına ulaşırsa dur.
+- Sonuç (sabit faz): char = rol1([edi] ^ bl) — [edi] = 0x10b86628+ bayt akışı,
+  bl = key akışı (her boru adımında xor ile güncellenir). 10 kopya adımı +
+  8 bağımsız üretim kopyası = fan-out güvenlik (tek nokta hataya dayanıklı).
+- Ders: VMP değer üretimini FAN-OUT yapar; 'ilk üretim noktası' nı bulmak için
+  değer-eşleşmeli geri-takip yeterli — tüm kopyalar aynı formülün mutasyonudur.
+
+## YÖNTEM Y118 — ÇİFT DOĞRULAMA KANALI AYRIMI (enc-word vs bayt-akışı) (V381)
+- V380 'karakter = enc_low ^ K (K=akış-baytı)' modeli eksikti: enc-word akışı
+  (0x10ba4c69+2p, pozisyon eşlemeli) KARAKTER ÜRETİMİNE DİREKT GİRMİYOR —
+  karakter EDI bayt akışından (0x10b86628+) üretiliyor; enc-word ayrı bir kanıt
+  kanalı (20 çift pozisyon birebir: poz=(enc_adr-0x10ba4c69)/2).
+- Motor = nihai hakem: 41,706/42,739 kl kaydı insn#-dahil birebir + tüm word
+  yazmaları write-log'la satır-satır eşleşince her iki kanal da kapandı.
+- Ders: iki bağıntılı-veri kaynağı bulunca 'hangisi üretim, hangisi yan-ürün'
+  sorusunu ÜRETİM ZİNCİRİ (Y117) ile çöz; istatistiksel eşleşme (pozisyon hizası)
+  tek başına nedensellik göstermez.
+
+## YÖNTEM Y119 — ROTASYON SAYI-MASKESİ ÖLÇÜMÜ (rcr/rcl &0x1F) (V381R)
+- Belirti: kayıt 41,707'de (yazar `rcr bx,0x79`) EBX alt-word farkı — motor
+  sayıyı &0xFF ile yorumluyordu (121%17=2), gerçek x86 32-bit modda 5-bit
+  maskeler (25%17=8). ROL/ROR'da 96≡0 (mod 8/16/32) olduğundan fark YALNIZ
+  RCL/RCR'da görünür (halka 9/17/33, 96'yı bölmez).
+- Ölçüm (Y110): unicorn'da sayı=0x79 ve 0x20 ile 16/16 vaka — RCR/RCL sonucu
+  VE CF, (sayı&0x1F)%halka modeliyle birebir; sayı=0x20 (maskeli 0) hiçbir
+  şey yapmıyor. Motor: `sayi &= 0x1F` (hem imm hem CL).
+- Ders: tanımsız/limit durumları yalnız GERÇEKLEŞTİĞİ noktada ortaya çıkar —
+  ilerledikçe yeni UB sınıfları (bu tur: 7. talimat-semantiği düzeltmesi)
+  yüzeye çıkar; her biri mikro-ölçümle kanıtlanıp motora yazılır.
+
+## YÖNTEM Y120 — ÇATALLANMA-İKİLİ KOŞU (koşuya-özgü hücre → iki sonlanma) (V381R)
+- Belirti: son keylog kaydında (42,739) tek-bit EBX farkı; yazma-logu
+  karşılaştırması sapmayı [0x10615f1e] kuyruk-delta hücresine (statik+1)
+  izole etti. Aynı hücre v378b'de STATİK kalmış → İKİ KOŞU farklı biter:
+  v378a: EDX=0x40614e3a → dispatch 0x50bc3f64 (FETCH-UNMAPPED ölüm);
+  v378b: EDX=0x00614e3a → dispatch 0x10bc3f64 (geçerli) → REGPATCH → el-sıkışma.
+- Yöntem: hücre değerini İKİ ayrı koşuda tohumla (a: +1, b: statik) — her
+  koşu kendi keylog hedefine (v378a 42,739 / v378b 299 kuyruk kaydı) doğrulanır.
+- Kök: hücre değeri koşuya-özgü (TSC-junk türevi) — deterministik motor tek
+  değer üretebilir; GERÇEK koşu hangi değeri aldıysa log kanıtından tohumlanır.
+- Ders: 'log'un son kaydı = kap değil, koşunun KENDİSİ bitebilir; önce ozet/
+  crash alanını oku (v378a: crash FETCH-UNMAPPED @#128,058,031 = keylog sonu!).
+
+## YÖNTEM Y121 — ÖLÜM ÜRETİMİ (doğal koşunun crash'i motorla) (V381R)
+- Doğal (yamasız) koşunun sonlanması bir ÇIKTI olarak doğrulanır: motor
+  dispatch'i üretir, eip imaj-dışı değer + gerçek ozet crash adresiyle
+  KARŞILAŞTIRILIR (v378a: motor 0x50bc3f64 @#128,058,031 == gerçek crash
+  0x50bc3f64 @#128,058,031 — bayt-bayt, talimat-sayısı-dahil birebir).
+- Eski 'doğal fail-yolu 0x6f6732' öngörüsü (V380) bu ölçümle YANLIŞlandı —
+  doğal akış verdict'e HİÇ ulaşmıyor, kuyruk-delta junk'ıyla kontrol kaybediyor.
+- Ders: öngörü ≠ kanıt; motorla üretilen ölüm adresi gerçek crash kaydıyla
+  eşleşmedikçe sonlanma-modeli kabul edilmez.
+
+## YÖNTEM Y122 — TSC-TOHUM (rdtsc anlık görüntüsü logdan enjekte) (V381R)
+- Belirti: kuyrukta (ptr,len)=(0x1078a194,414) üretilmiş, gerçek (0x10719ff1,
+  1653). Yazma-ikili-araması (Y123) sapmayı #128,059,706'daki yazmaya
+  izole etti; iz `rdtsc` @#128,059,696 → EAX'in [0x2f7104]'e yazıldığını
+  gösterdi. Gerçek değer 0x1e8834c7 (v378b yaz-logunda kanıtlı) = host-TSC
+  anlık görüntüsü — motor üretilemez (tsc+=0x10 modeli 0x1500 veriyordu).
+- Yöntem: motora insn-bazlı TSC-tohum tablosu (cpu.tsc_tohum={insn:değer});
+  rdtsc işleyicisi tablodan bakar, yoksa artan-model. Bu değer (ptr,len)
+  SEÇİMİNİ besliyor → hash2 girdisinin doğru seçilmesi için zorunlu.
+- Ders: ortam-bağımlı (TSC) değerler motorun 'hesap' alanı değil 'tohum'
+  alanıdır; gerçek koşunun anlık görüntüsü loglarda yazma-değeri olarak
+  kalırsa oradan enjekte edilir.
+
+## YÖNTEM Y123 — YAZMA-DEĞER İKİLİ ARAMASI (ilk sapmanın izolasyonu) (V381R)
+- Keylog kayıtları seyrek kısıttır (EBX değişimi); YAZMA logu yoğun kısıttır.
+- Motor tüm yığın yazmalarını (insn+1, eip, addr, n, v) üretir; gerçek
+  olay_yazma ile insn-sıralı karşılaştırır — İLK değer-sapması sapmanın
+  GERÇEK noktasını verir (kayıt-farkından binlerce talimat öncesi).
+- Uygulama sırası: (1) v378a logu (kör pencere); (2) çatallanma sonrası
+  v378b logu (kuyruk) — hangi koşuysa o log; (3) sapma noktasında 10-20
+  talimatlık iz dökümü + kaynak-geri-takip (bu turda: rdtsc @#128,059,696).
+- Ders: 'kayıt birebir ama sonuç yanlış' durumu = görünmez-bölgeler (imaj
+  hücreleri, TSC, EDX/EAX iç değerleri) — yazma-logu bu boşluğun penceresidir.

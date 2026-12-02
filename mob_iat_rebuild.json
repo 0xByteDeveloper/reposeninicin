@@ -1277,15 +1277,60 @@
     "sonuç": "ÇÖZÜLDÜ (ikili-arama, harf-harf)"
    },
    {
-    "faz": "#128.12M (verdict-öncesi)",
+    "faz": "#120.55M (isim-fazı)",
+    "modul": "kernel32.dll",
+    "isim": "GetModuleFileNameW",
+    "iat_hucresi": "0x105cd070",
+    "thunk": "0x77802b40",
+    "sonuç": "ÇÖZÜLDÜ — 1. çağrı; thunk yazımı write-log dışı (motor tohumu)"
+   },
+   {
+    "faz": "#127.48M (geçiş — MOTOR ÜRETTİ)",
+    "modul": "kernel32.dll",
+    "isim": "GetModuleFileNameW",
+    "iat_hucresi": "0x105cd070",
+    "thunk": "0x77802b40",
+    "sonuç": "ÇÖZÜLDÜ — 2. çağrı (0x10000000, 0x2f791c, 260) → 29; DLL kendi yolunu soruyor"
+   },
+   {
+    "faz": "#128.03M (anti-sandbox — MOTOR ÜRETTİ)",
+    "modul": "user32.dll",
+    "isim": "GetProcessWindowStation",
+    "iat_hucresi": "0x105cd09c",
+    "thunk": "0x77a029f0",
+    "sonuç": "ÇÖZÜLDÜ → 1 (else-dalı); statik imaj 0x778434 — görünmez harness çözümlemesi"
+   },
+   {
+    "faz": "#128.04M (anti-sandbox — MOTOR ÜRETTİ)",
+    "modul": "user32.dll",
+    "isim": "GetUserObjectInformationW",
+    "iat_hucresi": "0x105cd0a0",
+    "thunk": "0x77a02a60",
+    "sonuç": "ÇÖZÜLDÜ — UOI_FLAGS (1,1,0x2f7b2c,12,0x2f7b3c) → 1; (0,0,WSF_VISIBLE)"
+   },
+   {
+    "faz": "#128.10M (el-sıkışma-SONRASI — v378c)",
+    "modul": "kernel32.dll",
+    "isim": "LoadLibraryA",
+    "sonuç": "ÇÖZÜLDÜ — 'user32.dll' (MessageBoxW için)"
+   },
+   {
+    "faz": "#128.14M (el-sıkışma-SONRASI — v378c)",
     "modul": "user32.dll",
     "isim": "MessageBoxW",
-    "sonuç": "ÇÖZÜLDÜ (FAIL yolu)"
+    "sonuç": "ÇÖZÜLDÜ — (0, 0x2f711c, 0x2f792c, MB_ICONERROR) — çözülen 'File corrupted!' uyarısının gösterimi; V379'un 'verdict-öncesi #128.12M' kaydı düzeltildi"
+   },
+   {
+    "faz": "#128.15M (el-sıkışma-SONRASI — v378c)",
+    "modul": "kernel32.dll",
+    "isim": "FreeLibrary",
+    "sonuç": "ÇÖZÜLDÜ — (0x77a00000)"
    }
   ],
   "yığın_slot_yazmaları": 40,
   "kalıcı_IAT": "YOK — çözümleme çağrı-başına tembel (V378c kanıtı: 128M talimatta 3 yürüyüş)",
-  "pe_import_dizini": "RVA=0 SIZE=0 (VMP tam sanallaştırma)"
+  "pe_import_dizini": "RVA=0 SIZE=0 (VMP tam sanallaştırma)",
+  "doğal_çözülenler_notu": "V381R: 8 çağrı-yeri motor-üretimli doğrulandı (3'ü IAT hücre+thunk düzeyinde). SoftICE-grubu isimleri (ntice/sice/siwvid.sys) import planının çözücü-grubu etiketleridir; gerçek çözümleme kernel32/user32 (çağrı-zamanı kanıt)."
  },
  "kullanım": [
   "1) Yeniden-inşa DLL'i kendi tembel çözümleyicisini korur (VM akışı değişmez).",

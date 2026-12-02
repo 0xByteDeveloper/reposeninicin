@@ -1,0 +1,74 @@
+{
+ "zincir": [
+  [
+   0,
+   "0x2f7102",
+   126803078,
+   "0x10593048",
+   "mov word ptr [ebp], dx"
+  ],
+  [
+   1,
+   "0x2f7068",
+   126802595,
+   "0x106e6cc7",
+   "mov dword ptr [esp + edx], eax"
+  ],
+  [
+   2,
+   "0x2f70f8",
+   126801926,
+   "0x105acb62",
+   "mov dword ptr [esi], eax"
+  ],
+  [
+   3,
+   "0x2f7070",
+   126800657,
+   "0x105f3165",
+   "mov dword ptr [esp + edx], ecx"
+  ],
+  [
+   4,
+   "0x2f70f8",
+   126799920,
+   "0x105567e9",
+   "mov dword ptr [esi], eax"
+  ],
+  [
+   5,
+   "0x2f7084",
+   126792526,
+   "0x105ca017",
+   "mov dword ptr [esp + edx], ecx"
+  ],
+  [
+   6,
+   "0x2f70e8",
+   126792274,
+   "0x106e1a0e",
+   "mov dword ptr [esi], eax"
+  ],
+  [
+   7,
+   "0x2f7068",
+   126787331,
+   "0x106d002d",
+   "mov dword ptr [esp + edx], ecx"
+  ],
+  [
+   8,
+   "0x2f710c",
+   126787275,
+   "0x106d81cf",
+   "mov word ptr [esi], cx"
+  ],
+  [
+   9,
+   "0x2f706c",
+   126787081,
+   "0x10766625",
+   "mov word ptr [esp + edx], cx"
+  ]
+ ]
+}

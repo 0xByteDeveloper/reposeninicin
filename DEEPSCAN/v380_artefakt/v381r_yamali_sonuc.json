@@ -1,0 +1,70 @@
+{
+ "mod": "--yamali",
+ "eslesen_a": 42738,
+ "eslesen_b": 299,
+ "hata": null,
+ "olum": null,
+ "kontrat": {
+  "eax": 0,
+  "ebx": 2327229810,
+  "ecx": 4084141802,
+  "edx": 674765535,
+  "esi": 274815843,
+  "edi": 3109124,
+  "esp": 3108956
+ },
+ "api": [
+  [
+   127477356,
+   "GetModuleFileNameW",
+   29
+  ],
+  [
+   128029203,
+   "GetProcessWindowStation",
+   1
+  ],
+  [
+   128042714,
+   "GetUserObjectInformationW",
+   1
+  ]
+ ],
+ "mesaj": " won't work anymore.",
+ "hash2_okuma_say": 1653,
+ "hash2_aralik": [
+  128066675,
+  128096411
+ ],
+ "son_insn": 128096464,
+ "sure_sn": 16.2,
+ "rapor": [
+  "==============================================================================",
+  "KO\u015eU: YAMALI (v378b \u2014 el-s\u0131k\u0131\u015fma \u00fcretimi)",
+  "==============================================================================",
+  "  >>> A\u015eAMA A1: 1 \u00e7evrim 1097/1097 \u2713 (#126,812,971)",
+  "  >>> A\u015eAMA A2: 3 \u00e7evrim 3290/3290 \u2713 (#126,879,991)",
+  "  >>> A\u015eAMA A3: sabit faz 22,864 \u2713 (#127,477,351)",
+  "  >>> A\u015eAMA: ilk deneme s\u0131n\u0131r\u0131 41,706 ge\u00e7ildi \u2713 (#128,029,137)",
+  "  >>> \u00c7ATALLANMA NOKTASI #128,058,017: motor EBX=0x2660c008 (v378b yolu \u2014 v378a kayd\u0131 0x6660c008) \u2192 hedef v378b'ye ge\u00e7iyor",
+  "  >>> v378b hedefi: ilk 100 kay\u0131t birebir \u2713 (#128,060,956)",
+  "  >>> REGPATCH #128,066,700 @ 0x105824ee: EBX ^= 0x8a231d78 \u2192 0x79d9bb98",
+  "  >>> EL-SIKI\u015eMA 0x42bb869 @ #128,096,464",
+  "",
+  "==============================================================================",
+  "SONU\u00c7 (YAMALI/v378b): v378a 42738/42739 + v378b 299/299 kay\u0131t birebir \u2014 insn #128,096,464, 16 sn",
+  "  hata: None",
+  "  EL-SIKI\u015eMA KONTRATI (beklenen \u2192 motor):",
+  "     EAX: 0x00000000 \u2192 0x00000000 \u2713",
+  "     EBX: 0x8ab6b572 \u2192 0x8ab6b572 \u2713",
+  "     ECX: 0xf36f0eea \u2192 0xf36f0eea \u2713",
+  "     EDX: 0x28381adf \u2192 0x28381adf \u2713",
+  "     ESI: 0x10615b63 \u2192 0x10615b63 \u2713",
+  "  KONTRAT: 5/5 \u2014 TAMAM!",
+  "  hash2 EDX = 0x28381adf (beklenen 0x28381adf \u2713 \u00dcRET\u0130LD\u0130 \u2014 G\u00d6REV 2 TAMAM)",
+  "  motor dizesi: \" won't work anymore.\" (20 karakter)",
+  "  hash2-b\u00f6lge (0x10719ff1+) okuma: 1,653 | ilk: (128066675, '0x10719ff1')",
+  "  API: [('#127,477,356', 'GetModuleFileNameW', 29), ('#128,029,203', 'GetProcessWindowStation', 1), ('#128,042,714', 'GetUserObjectInformationW', 1)]",
+  "  son yazma\u00e7lar: EAX=0x0 EBX=0x8ab6b572 ECX=0xf36f0eea EDX=0x28381adf ESI=0x10615b63 EDI=0x2f7104 ESP=0x2f705c"
+ ]
+}

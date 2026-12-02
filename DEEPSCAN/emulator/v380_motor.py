@@ -108,6 +108,7 @@ class CPU:
         self.of = 0
         self.pf = self._parity(sonuc)
         self.cf = 0
+        self.af = 0   # V381: unicorn ölçümü — TEST/AND/OR/XOR AF'yi sıfırlar
         return sonuc
 
     def _arith(self, a, b, cin, bits, islem, sonuclu_cf=None):
@@ -293,7 +294,10 @@ def calistir(cpu, insn):
             bits = boyut_bul(par[0])
             m = (1 << bits) - 1
             a = (cpu.get(par[0]) if par[0] in SUBREG else R[par[0]]) & m
-            sayi = cpu.get('cl') if par[1] == 'cl' else (deger(par[1], cpu, eip) & 0xFF)
+            # V381R düzeltmesi: rotasyon/shift sayısı 32-bit modda 5-bit maskelenir
+            # (unicorn 16/16 ölçüm: rcr bx,0x79 → efektif (0x79&0x1F)%17=8; eski &0xFF
+            #  121%17=2 üretiyordu — kayıt 41,707 sapması @#128,029,181 `rcr bx,0x79`)
+            sayi = (cpu.get('cl') if par[1] == 'cl' else deger(par[1], cpu, eip)) & 0x1F
             if mn in ('rol', 'ror', 'rcl', 'rcr'):
                 g = sayi % bits if bits else 0
                 g2 = 0
@@ -338,29 +342,37 @@ def calistir(cpu, insn):
                 cpu.zf = 1 if sonuc == 0 else 0
                 cpu.sf = 1 if sonuc & (1 << (bits - 1)) else 0
                 cpu.pf = cpu._parity(sonuc)
+                cpu.af = 0   # V381: qemu — shift'ler AF'yi sıfırlar
             cpu.set(par[0], sonuc)
         elif mn in ('shld', 'shrd'):
             bits = boyut_bul(par[0]); m = (1 << bits) - 1
             a = (cpu.get(par[0]) if par[0] in SUBREG else R[par[0]]) & m
             b = (cpu.get(par[1]) if par[1] in SUBREG else R[par[1]]) & m
             g = deger(par[2], cpu, eip) & 31
+            yazilsin = True
             if g == 0:
                 sonuc = a
             elif g < bits:
                 if mn == 'shld': sonuc = ((a << g) | (b >> (bits - g))) & m
                 else: sonuc = ((a >> g) | (b << (bits - g))) & m
             else:
-                # tanımsız bölge (sayı >= bits) — unicorn/qemu davranışı (ölçülmüş)
+                # tanımsız bölge (sayı >= bits) — unicorn/qemu davranışı (V381 ölçümü):
+                # 32-bit: değer YAZILIR; 16-bit: değer YAZILMAZ. Bayraklar her iki durumda hesaplanır.
                 if mn == 'shld': sonuc = ((a >> (32 - g)) | ((b << (g - bits)) & m)) & m
                 else: sonuc = (((a << (32 - g)) & m) | (b >> (g - bits))) & m
+                if bits < 32:
+                    yazilsin = False
             if g:
                 if g < bits:
                     cpu.cf = (a >> (bits - g)) & 1 if mn == 'shld' else (a >> (g - 1)) & 1
-                else:  # tanımsız bölge — ölçülmüş: sonuç MSB
+                else:  # tanımsız bölge — ölçülmüş: CF = sonuç MSB
                     cpu.cf = (sonuc >> (bits - 1)) & 1
+                # V381 ölçümü (17 vaka): SHLD OF = CF ^ MSB(sonuç); SHRD OF = 0 (ağırlıklı)
+                cpu.of = (cpu.cf ^ (sonuc >> (bits - 1))) & 1 if mn == 'shld' else 0
             cpu.zf = 1 if sonuc == 0 else 0; cpu.sf = 1 if sonuc & (1 << (bits-1)) else 0
-            cpu.pf = cpu._parity(sonuc); cpu.of = 0
-            cpu.set(par[0], sonuc)
+            cpu.pf = cpu._parity(sonuc); cpu.af = 0
+            if yazilsin:
+                cpu.set(par[0], sonuc)
         elif mn == 'bswap':
             if par[0] in cpu.R:
                 a = R[par[0]]
@@ -395,6 +407,7 @@ def calistir(cpu, insn):
                 if hedef_reg: cpu.set(par[0], sonuc)
                 else: bellek_yaz(par[0], cpu, sonuc)
         elif mn in ('bsf', 'bsr'):
+            cpu.af = 0   # V381: qemu ölçümü
             bits = boyut_bul(par[1]); m = (1 << bits) - 1
             v = deger(par[1], cpu, eip) & m
             if v == 0:
@@ -403,6 +416,7 @@ def calistir(cpu, insn):
                 cpu.zf = 0
                 cpu.set(par[0], (v & -v).bit_length() - 1 if mn == 'bsf' else bits - 1 - v.bit_length() + 1)
         elif mn == 'imul':
+            cpu.af = 0   # V381: qemu ölçümü
             if len(par) == 3:
                 a = deger(par[1], cpu, eip); b = deger(par[2], cpu, eip)
                 cpu.set(par[0], (a * b) & M32)
@@ -466,7 +480,10 @@ def calistir(cpu, insn):
             R['esp'] = (R['esp'] + 4) & M32
             hedefe_yaz(par[0], cpu, v, eip)
         elif mn == 'pushfd':
-            fl = (cpu.cf) | (1 << 1) | (cpu.pf << 2) | (0 << 3) | (cpu.af << 4) | (0 << 5) | (cpu.zf << 6) | (cpu.sf << 7) | (1 << 8) | (1 << 9) | (0 << 10) | (cpu.of << 11)
+            # V381 düzeltmesi: TF/IF (bit 8-9) = 0 — kanca davranışı (gerçek kayıt 0x6;
+            # motorun eski (1<<8)|(1<<9) sabiti 0x300 farkı üretip flags-hücre tabanlı
+            # pointer üretimini (0x57d880 vs 0x77802b40) bozuyordu)
+            fl = (cpu.cf) | (1 << 1) | (cpu.pf << 2) | (0 << 3) | (cpu.af << 4) | (0 << 5) | (cpu.zf << 6) | (cpu.sf << 7) | (0 << 8) | (0 << 9) | (0 << 10) | (cpu.of << 11)
             R['esp'] = (R['esp'] - 4) & M32
             cpu.mem_write(R['esp'], 4, fl)
         elif mn == 'popfd':
@@ -475,8 +492,16 @@ def calistir(cpu, insn):
             cpu.cf = fl & 1; cpu.pf = (fl >> 2) & 1; cpu.af = (fl >> 4) & 1
             cpu.zf = (fl >> 6) & 1; cpu.sf = (fl >> 7) & 1; cpu.of = (fl >> 11) & 1
         elif mn == 'rdtsc':
-            cpu.tsc += 0x10
-            R['eax'] = cpu.tsc; R['edx'] = 0
+            # V381R: TSC-tohum — gerçek koşunun rdtsc anlık görüntüsü (logdan bilinen
+            # host-TSC değerleri) insn bazında enjekte edilir; yoksa tsc+=0x10 modeli.
+            # Kanıt: #128,059,696 rdtsc → EAX=0x1e8834c7 ([0x2f7104]'e yazıldı — v378b log).
+            _tv = getattr(cpu, 'tsc_tohum', {}).get(cpu.insn)
+            if _tv is not None:
+                R['eax'] = _tv & 0xFFFFFFFF
+                R['edx'] = (_tv >> 32) & 0xFFFFFFFF
+            else:
+                cpu.tsc += 0x10
+                R['eax'] = cpu.tsc; R['edx'] = 0
         elif mn == 'jmp':
             if par[0] in cpu.R:
                 cpu.eip = R[par[0]]; return False
