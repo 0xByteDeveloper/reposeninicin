@@ -1,0 +1,598 @@
+#!/usr/bin/env python3
+"""V380 MOTOR: SAF-PYTHON YÜRÜYÜŞ (ring'siz devirt — son katman).
+Girdi: UNPACKED imaj (statik) + IV (EBP, EBX, ESI, EDI, ESP @ yürüyüş girişi)
+Çıktı: tam yürüyüş olay akışı (yazar EIP, yeni EBX, ESI, EBP, insn#) + bellek okuma akışı
+Doğrulama: v378b keylog (579 kayıt) + v378a kdf_reads (EDI/ESI akış adresleri)
+Yöntem: capstone ile imajdan anlık disasm → tam x86 değerlendirici (bayraklı) → dispatch takibi.
+"""
+import capstone, json, struct, re, sys
+from collections import Counter
+
+WORK = '/home/z/my-project/work'
+BASE = 0x10000000
+M32 = 0xFFFFFFFF
+
+# ---------- imaj ----------
+img = open(f'{WORK}/binaries/metin2-mobware-v3.UNPACKED.dll', 'rb').read()
+e = struct.unpack('<I', img[0x3C:0x40])[0]
+nsec = struct.unpack('<H', img[e+6:e+8])[0]; opts = struct.unpack('<H', img[e+20:e+22])[0]
+so = e + 24 + opts
+SEC = []
+for i in range(nsec):
+    s = img[so+40*i:so+40*i+40]
+    vs, va, rs, ra = struct.unpack('<IIII', s[8:24]); SEC.append((va, vs, ra, rs))
+
+def img_read(adres, n):
+    rva = adres - BASE
+    for va, vs, ra, rs in SEC:
+        if va <= rva < va + max(vs, rs):
+            d = rva - va
+            if 0 <= d and d + n <= rs:
+                return img[ra+d:ra+d+n]
+    return None
+
+md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_32)
+md.detail = False
+
+# ---------- CPU ----------
+REG32 = ['eax', 'ecx', 'edx', 'ebx', 'esp', 'ebp', 'esi', 'edi']
+SUBREG = {  # ad: (tam, shift, bit)
+    'al': ('eax', 0, 8), 'ah': ('eax', 8, 8), 'ax': ('eax', 0, 16),
+    'cl': ('ecx', 0, 8), 'ch': ('ecx', 8, 8), 'cx': ('ecx', 0, 16),
+    'dl': ('edx', 0, 8), 'dh': ('edx', 8, 8), 'dx': ('edx', 0, 16),
+    'bl': ('ebx', 0, 8), 'bh': ('ebx', 8, 8), 'bx': ('ebx', 0, 16),
+    'spl': ('esp', 0, 8), 'sp': ('esp', 0, 16),
+    'bpl': ('ebp', 0, 8), 'bp': ('ebp', 0, 16),
+    'sil': ('esi', 0, 8), 'si': ('esi', 0, 16),
+    'dil': ('edi', 0, 8), 'di': ('edi', 0, 16),
+}
+
+class CPU:
+    def __init__(self):
+        self.R = {r: 0 for r in REG32}
+        self.cf = self.zf = self.sf = self.of = self.pf = self.af = 0
+        self.mem = {}          # yazma hafızası (VM yığını + diğer)
+        self.eip = 0
+        self.insn = 0
+        self.okuma_log = []    # (insn, addr, value, eip)
+        self.yazar_log = []    # (insn, eip_yazar, yeni_ebx, esi, ebp) — kanca modeli
+        self._kl_last = None
+        self._kl_prev = None
+        self.tsc = 0x1000
+
+    def get(self, ad):
+        if ad in self.R: return self.R[ad]
+        tam, sh, n = SUBREG[ad]
+        return (self.R[tam] >> sh) & ((1 << n) - 1)
+
+    def set(self, ad, v):
+        if ad in self.R: self.R[ad] = v & M32; return
+        tam, sh, n = SUBREG[ad]
+        mask = ((1 << n) - 1) << sh
+        self.R[tam] = (self.R[tam] & ~mask & M32) | ((v & ((1 << n) - 1)) << sh)
+
+    def mem_read(self, addr, n, eip):
+        addr &= M32
+        # önce yazma hafızası (bayt-bayt)
+        if all((addr + i) in self.mem for i in range(n)):
+            ham = bytes(self.mem[addr + i] for i in range(n))
+        else:
+            imaj = img_read(addr, n)
+            if imaj is not None:
+                ham = imaj
+            else:
+                ham = bytes(self.mem.get(addr + i, 0) for i in range(n))
+        v = int.from_bytes(ham, 'little')
+        self.okuma_log.append((self.insn, addr, v, eip))
+        return v
+
+    def mem_write(self, addr, n, v):
+        addr &= M32
+        for i in range(n):
+            self.mem[addr + i] = (v >> (8 * i)) & 0xFF
+
+    # ---- bayrak yardımcıları ----
+    def _parity(self, v):
+        v &= 0xFF
+        p = 1
+        while v:
+            p ^= v & 1
+            v >>= 1
+        return p
+
+    def _logik(self, sonuc, bits):
+        m = (1 << bits) - 1
+        sonuc &= m
+        self.zf = 1 if sonuc == 0 else 0
+        self.sf = 1 if sonuc & (1 << (bits - 1)) else 0
+        self.of = 0
+        self.pf = self._parity(sonuc)
+        self.cf = 0
+        return sonuc
+
+    def _arith(self, a, b, cin, bits, islem, sonuclu_cf=None):
+        m = (1 << bits) - 1
+        a &= m; b &= m
+        if islem == 'add':
+            ham = a + b + cin
+            sonuc = ham & m
+            self.cf = 1 if ham > m else 0
+            self.of = 1 if (~(a ^ b) & (a ^ sonuc) & (1 << (bits - 1))) else 0
+        else:  # sub
+            ham = a - b - cin
+            sonuc = ham & m
+            self.cf = 1 if ham < 0 else 0
+            self.of = 1 if ((a ^ b) & (a ^ sonuc) & (1 << (bits - 1))) else 0
+        self.zf = 1 if sonuc == 0 else 0
+        self.sf = 1 if sonuc & (1 << (bits - 1)) else 0
+        self.pf = self._parity(sonuc)
+        self.af = 1 if ((a ^ b ^ sonuc) & 0x10) else 0
+        return sonuc
+
+    # ---- koşul kodları ----
+    def kosul(self, cc):
+        if cc in ('e', 'z'): return self.zf
+        if cc in ('ne', 'nz'): return 1 - self.zf
+        if cc == 'a': return (1 - self.cf) & (1 - self.zf)
+        if cc == 'ae': return 1 - self.cf
+        if cc == 'b': return self.cf
+        if cc == 'be': return self.cf | self.zf
+        if cc == 'g': return (1 - self.zf) & (1 - (self.sf ^ self.of))
+        if cc == 'ge': return 1 - (self.sf ^ self.of)
+        if cc == 'l': return self.sf ^ self.of
+        if cc == 'le': return self.zf | (self.sf ^ self.of)
+        if cc == 's': return self.sf
+        if cc == 'ns': return 1 - self.sf
+        if cc == 'o': return self.of
+        if cc == 'no': return 1 - self.of
+        if cc == 'p': return self.pf
+        if cc == 'np': return 1 - self.pf
+        raise ValueError(f'bilinmeyen koşul {cc}')
+
+# ---------- talimat çözümleme ----------
+def adres_hesapla(ic, cpu):
+    """'[esi+0x4]' iç ifadesi → adres değeri (okuma YAPMAZ)"""
+    if ic.startswith('ptr['): ic = ic[4:]
+    if ic.startswith('[') and ic.endswith(']'): ic = ic[1:-1]
+    addr = 0
+    for km in re.finditer(r'([+-]?)\s*([*\w]+)', ic):
+        isaret = -1 if km.group(1) == '-' else 1
+        token = km.group(2)
+        # token: reg, reg*k, 0xhex, dec
+        m2 = re.match(r'^(\w+)\*(\d+)$', token)
+        if m2:
+            reg, k = m2.group(1), int(m2.group(2))
+            if reg in cpu.R: addr += isaret * k * cpu.R[reg]
+            elif reg in SUBREG: addr += isaret * k * cpu.get(reg)
+            else: raise ValueError(f'adres bilinmeyen reg {reg}')
+        elif token in cpu.R:
+            addr += isaret * cpu.R[token]
+        elif token in SUBREG:
+            addr += isaret * cpu.get(token)
+        else:
+            try:
+                addr += isaret * int(token, 0)
+            except ValueError:
+                raise ValueError(f'adres token çözülemedi: {token}')
+    return addr & M32
+
+def parcala(insn):
+    """capstone insn → (mnemonic, [operand stringleri])"""
+    t = insn.op_str.replace(' ', '')
+    return insn.mnemonic, (t.split(',') if t else [])
+
+def bellek_operand(co, cpu, yazma_mi=False, boyut=4, eip=0):
+    """'dwordptr[esi+0x4]' / 'byteptrss:[edx]' → (adres, boyut)"""
+    co = re.sub(r'^(byte|word|dword|qword)?ptr(?:[cdefgs]s)?:', lambda m: (m.group(1) or '') + 'ptr', co)
+    m = re.match(r'^(byte|word|dword|qword)?ptr\[(.+)\]$', co)
+    if not m: return None, None
+    boy, ic = m.group(1), m.group(2)
+    n = {'byte': 1, 'word': 2, 'dword': 4, None: 4}[boy]
+    return adres_hesapla(ic, cpu), n
+
+def deger(co, cpu, eip=0, boyut=4):
+    """operand → değer (register/sabit/bellek)"""
+    if co in cpu.R: return cpu.R[co]
+    if co in SUBREG: return cpu.get(co)
+    m = re.match(r'^(byte|word|dword)?ptr\[', co)
+    if m or co.endswith(']'):
+        adr, n = bellek_operand(co, cpu, eip=eip)
+        if adr is None: raise ValueError(f'bellek operand çözülemedi: {co}')
+        return cpu.mem_read(adr, n, eip)
+    if co.startswith('0x'): return int(co, 16) & M32
+    try: return int(co) & M32
+    except ValueError: raise ValueError(f'operand çözülemedi: {co}')
+
+def boyut_bul(co):
+    if co in SUBREG: return SUBREG[co][2]
+    m = re.match(r'^(byte|word|dword)?ptr', co)
+    if m: return {'byte': 1, 'word': 2, 'dword': 4, None: 4}[m.group(1)]
+    return 32
+
+def yaz(ad, v, cpu):
+    cpu.set(ad, v)
+
+def hedefe_yaz(co, cpu, v, eip=0):
+    """hedef operand (register VEYA bellek) → yaz"""
+    if co in cpu.R or co in SUBREG:
+        cpu.set(co, v)
+    elif 'ptr' in co or co.endswith(']'):
+        adr, n = bellek_operand(co, cpu)
+        if adr is None: raise ValueError(f'hedef çözülemedi: {co}')
+        cpu.mem_write(adr, n, v)
+    else:
+        raise ValueError(f'hedef türü bilinmiyor: {co}')
+
+def bellek_yaz(co, cpu, v):
+    adr, n = bellek_operand(co, cpu, yazma_mi=True)
+    if adr is None: raise ValueError(f'yazma operandı çözülemedi: {co}')
+    cpu.mem_write(adr, n, v)
+# ---------- ana talimat çalıştırıcı ----------
+def calistir(cpu, insn):
+    """bir talimat çalıştır; True = devam, False = kontrol-aktarımı işlendi (eip güncel)"""
+    mn, par = parcala(insn)
+    eip = insn.address
+    R = cpu.R
+    try:
+        if mn == 'mov':
+            if (par[0].endswith(']') or 'ptr' in par[0]):
+                # bellek-hedef: kaynak değer boyutu hedefin
+                adr, n = bellek_operand(par[0], cpu)
+                v = deger(par[1], cpu, eip)
+                cpu.mem_write(adr, n, v)
+            else:
+                v = deger(par[1], cpu, eip)
+                cpu.set(par[0], v)
+        elif mn in ('movzx', 'movsx'):
+            v = deger(par[1], cpu, eip)
+            kaynak_bit = boyut_bul(par[1]) if par[1] in SUBREG else (8 if 'byte' in par[1] else 16 if 'word' in par[1] else 32)
+            if mn == 'movsx':
+                if v & (1 << (kaynak_bit - 1)): v -= (1 << kaynak_bit)
+            cpu.set(par[0], v & M32)
+        elif mn == 'lea':
+            # 'lea reg, [ifade]' — adresi hesapla (okuma YAPMA)
+            cpu.set(par[0], adres_hesapla(par[1], cpu))
+        elif mn in ('xor', 'and', 'or', 'add', 'sub', 'adc', 'sbb'):
+            bits = boyut_bul(par[0])
+            a = cpu.get(par[0]) & ((1 << bits) - 1) if par[0] in SUBREG else R[par[0]]
+            b = deger(par[1], cpu, eip) & ((1 << bits) - 1)
+            if mn == 'xor': sonuc = cpu._logik(a ^ b, bits)
+            elif mn == 'and': sonuc = cpu._logik(a & b, bits)
+            elif mn == 'or': sonuc = cpu._logik(a | b, bits)
+            elif mn == 'add': sonuc = cpu._arith(a, b, 0, bits, 'add')
+            elif mn == 'adc': sonuc = cpu._arith(a, b, cpu.cf, bits, 'add')
+            elif mn == 'sub': sonuc = cpu._arith(a, b, 0, bits, 'sub')
+            else: sonuc = cpu._arith(a, b, cpu.cf, bits, 'sub')  # sbb
+            cpu.set(par[0], sonuc) if par[0] in cpu.R or par[0] in SUBREG else hedefe_yaz(par[0], cpu, sonuc, eip)
+        elif mn == 'cmp':
+            bits = boyut_bul(par[0])
+            a = (cpu.get(par[0]) if par[0] in SUBREG else R[par[0]]) & ((1 << bits) - 1)
+            b = deger(par[1], cpu, eip) & ((1 << bits) - 1)
+            cpu._arith(a, b, 0, bits, 'sub')
+        elif mn == 'test':
+            bits = boyut_bul(par[0])
+            a = (cpu.get(par[0]) if par[0] in SUBREG else R[par[0]]) & ((1 << bits) - 1)
+            b = deger(par[1], cpu, eip) & ((1 << bits) - 1)
+            cpu._logik(a & b, bits)
+        elif mn == 'not':
+            bits = boyut_bul(par[0])
+            a = (cpu.get(par[0]) if par[0] in SUBREG else (R[par[0]] if par[0] in R else deger(par[0], cpu, eip))) & ((1 << bits) - 1)
+            hedefe_yaz(par[0], cpu, (~a) & ((1 << bits) - 1), eip)
+        elif mn == 'neg':
+            bits = boyut_bul(par[0])
+            a = (cpu.get(par[0]) if par[0] in SUBREG else (R[par[0]] if par[0] in R else deger(par[0], cpu, eip))) & ((1 << bits) - 1)
+            hedefe_yaz(par[0], cpu, cpu._arith(0, a, 0, bits, 'sub'), eip)
+        elif mn in ('inc', 'dec'):
+            bits = boyut_bul(par[0])
+            a = (cpu.get(par[0]) if par[0] in SUBREG else R[par[0]]) & ((1 << bits) - 1)
+            onceki_of = cpu.of
+            sonuc = cpu._arith(a, 1, 0, bits, 'add' if mn == 'inc' else 'sub')
+            cpu.of = onceki_of  # inc/dec CF'yi KORUR
+            cpu.set(par[0], sonuc)
+        elif mn in ('rol', 'ror', 'rcl', 'rcr', 'shl', 'sal', 'shr', 'sar'):
+            bits = boyut_bul(par[0])
+            m = (1 << bits) - 1
+            a = (cpu.get(par[0]) if par[0] in SUBREG else R[par[0]]) & m
+            sayi = cpu.get('cl') if par[1] == 'cl' else (deger(par[1], cpu, eip) & 0xFF)
+            if mn in ('rol', 'ror', 'rcl', 'rcr'):
+                g = sayi % bits if bits else 0
+                g2 = 0
+                if mn == 'rol': sonuc = ((a << g) | (a >> (bits - g))) & m if g else a
+                elif mn == 'ror': sonuc = ((a >> g) | (a << (bits - g))) & m if g else a
+                elif mn == 'rcl':
+                    v = a | (cpu.cf << bits)
+                    g2 = sayi % (bits + 1)
+                    sonuc = ((v << g2) | (v >> (bits + 1 - g2))) & m if g2 else a
+                    if g2: cpu.cf = (v >> (bits + 1 - g2)) & 1
+                else:  # rcr
+                    v = a | (cpu.cf << bits)
+                    g2 = sayi % (bits + 1)
+                    sonuc = ((v >> g2) | (v << (bits + 1 - g2))) & m if g2 else a
+                    if g2: cpu.cf = (v >> (g2 - 1)) & 1
+                if g or g2:
+                    cpu.of = ((sonuc >> (bits - 1)) ^ (sonuc >> (bits - 2))) & 1 if bits > 1 else 0
+            else:
+                g = sayi & 31
+                if g >= bits:
+                    # sayı operand boyutunu aşıyor: sonuç 0 (veya sar'da işaret-dolgu)
+                    if mn == 'sar':
+                        isaret = (a >> (bits - 1)) & 1
+                        sonuc = ((1 << bits) - 1) if isaret else 0
+                        cpu.cf = isaret
+                    else:
+                        sonuc = 0
+                        cpu.cf = (a >> (bits - 1)) & 1 if g == bits else 0
+                elif mn in ('shl', 'sal'):
+                    sonuc = (a << g) & m if g else a
+                    if g: cpu.cf = (a >> (bits - g)) & 1
+                    cpu.of = ((sonuc >> (bits - 1)) & 1) ^ cpu.cf if g else cpu.of
+                elif mn == 'shr':
+                    sonuc = (a >> g) if g else a
+                    if g: cpu.cf = (a >> (g - 1)) & 1
+                    cpu.of = (a >> (bits - 1)) & 1
+                else:  # sar
+                    isaretli = a | (-(a & (1 << (bits - 1))))
+                    sonuc = (isaretli >> g) & m if g else a
+                    if g: cpu.cf = (a >> (g - 1)) & 1
+                    cpu.of = 0
+                cpu.zf = 1 if sonuc == 0 else 0
+                cpu.sf = 1 if sonuc & (1 << (bits - 1)) else 0
+                cpu.pf = cpu._parity(sonuc)
+            cpu.set(par[0], sonuc)
+        elif mn in ('shld', 'shrd'):
+            bits = boyut_bul(par[0]); m = (1 << bits) - 1
+            a = (cpu.get(par[0]) if par[0] in SUBREG else R[par[0]]) & m
+            b = (cpu.get(par[1]) if par[1] in SUBREG else R[par[1]]) & m
+            g = deger(par[2], cpu, eip) & 31
+            if g == 0:
+                sonuc = a
+            elif g < bits:
+                if mn == 'shld': sonuc = ((a << g) | (b >> (bits - g))) & m
+                else: sonuc = ((a >> g) | (b << (bits - g))) & m
+            else:
+                # tanımsız bölge (sayı >= bits) — unicorn/qemu davranışı (ölçülmüş)
+                if mn == 'shld': sonuc = ((a >> (32 - g)) | ((b << (g - bits)) & m)) & m
+                else: sonuc = (((a << (32 - g)) & m) | (b >> (g - bits))) & m
+            if g:
+                if g < bits:
+                    cpu.cf = (a >> (bits - g)) & 1 if mn == 'shld' else (a >> (g - 1)) & 1
+                else:  # tanımsız bölge — ölçülmüş: sonuç MSB
+                    cpu.cf = (sonuc >> (bits - 1)) & 1
+            cpu.zf = 1 if sonuc == 0 else 0; cpu.sf = 1 if sonuc & (1 << (bits-1)) else 0
+            cpu.pf = cpu._parity(sonuc); cpu.of = 0
+            cpu.set(par[0], sonuc)
+        elif mn == 'bswap':
+            if par[0] in cpu.R:
+                a = R[par[0]]
+                cpu.set(par[0], int.from_bytes(a.to_bytes(4, 'little'), 'big'))
+            else:
+                # 16-bit bswap (66 önekli) — unicorn/qemu davranışı: alt word ← 0, üst korunur
+                tam = SUBREG[par[0]][0]
+                R[tam] = R[tam] & 0xFFFF0000
+        elif mn == 'xchg':
+            a = cpu.get(par[0]); b = cpu.get(par[1])
+            cpu.set(par[0], b); cpu.set(par[1], a)
+        elif mn == 'xadd':
+            bits = boyut_bul(par[0]); m = (1 << bits) - 1
+            a = cpu.get(par[0]) & m; b = deger(par[1], cpu, eip) & m
+            sonuc = cpu._arith(a, b, 0, bits, 'add')
+            cpu.set(par[1], a); cpu.set(par[0], sonuc)
+        elif mn in ('bt', 'bts', 'btr', 'btc'):
+            bits = boyut_bul(par[0]); m = (1 << bits) - 1
+            hedef_reg = par[0] in cpu.R or par[0] in SUBREG
+            a = (cpu.get(par[0]) if par[0] in SUBREG else R[par[0]]) & m if hedef_reg else deger(par[0], cpu, eip) & m
+            if par[1] in cpu.R or par[1] in SUBREG:
+                indx = cpu.get(par[1])
+                bit = indx & (bits - 1) if hedef_reg else indx
+            else:
+                bit = deger(par[1], cpu, eip) & (bits - 1)
+            cpu.cf = (a >> bit) & 1
+            if mn == 'bts': sonuc = a | (1 << bit)
+            elif mn == 'btr': sonuc = a & ~(1 << bit)
+            elif mn == 'btc': sonuc = a ^ (1 << bit)
+            else: sonuc = a
+            if mn != 'bt':
+                if hedef_reg: cpu.set(par[0], sonuc)
+                else: bellek_yaz(par[0], cpu, sonuc)
+        elif mn in ('bsf', 'bsr'):
+            bits = boyut_bul(par[1]); m = (1 << bits) - 1
+            v = deger(par[1], cpu, eip) & m
+            if v == 0:
+                cpu.zf = 1
+            else:
+                cpu.zf = 0
+                cpu.set(par[0], (v & -v).bit_length() - 1 if mn == 'bsf' else bits - 1 - v.bit_length() + 1)
+        elif mn == 'imul':
+            if len(par) == 3:
+                a = deger(par[1], cpu, eip); b = deger(par[2], cpu, eip)
+                cpu.set(par[0], (a * b) & M32)
+            elif len(par) == 2:
+                a = cpu.get(par[0]) if par[0] in SUBREG else R[par[0]]
+                b = deger(par[1], cpu, eip)
+                cpu.set(par[0], (a * b) & M32)
+            else:
+                a = R['eax']; b = deger(par[0], cpu, eip)
+                R['eax'] = (a * b) & M32
+        elif mn == 'mul':
+            bits = boyut_bul(par[0])
+            a = deger(par[0], cpu, eip)
+            if bits == 32:
+                ham = R['eax'] * a
+                R['eax'] = ham & M32; R['edx'] = (ham >> 32) & M32
+            elif bits == 16:
+                ham = (R['eax'] & 0xFFFF) * a
+                R['eax'] = (R['eax'] & 0xFFFF0000) | (ham & 0xFFFF); R['edx'] = (R['edx'] & 0xFFFF0000) | ((ham >> 16) & 0xFFFF)
+        elif mn == 'div':
+            bits = boyut_bul(par[0])
+            bolen = deger(par[0], cpu, eip)
+            if bolen:
+                if bits == 32:
+                    ham = ((R['edx'] << 32) | R['eax'])
+                    R['eax'] = (ham // bolen) & M32; R['edx'] = (ham % bolen) & M32
+                elif bits == 16:
+                    ham = ((R['edx'] & 0xFFFF) << 16) | (R['eax'] & 0xFFFF)
+                    R['eax'] = (R['eax'] & 0xFFFF0000) | ((ham // bolen) & 0xFFFF)
+                    R['edx'] = (R['edx'] & 0xFFFF0000) | ((ham % bolen) & 0xFFFF)
+        elif mn == 'cbw': R['eax'] = (R['eax'] & 0xFFFFFF00) | ((R['eax'] & 0xFF) ^ 0x80) - 0x80 & 0xFFFF
+        elif mn == 'cwde': R['eax'] = ((R['eax'] & 0xFFFF) ^ 0x8000) - 0x8000 & M32
+        elif mn == 'cwd': R['edx'] = 0xFFFF if R['eax'] & 0x8000 else 0
+        elif mn == 'cdq': R['edx'] = 0xFFFFFFFF if R['eax'] & 0x80000000 else 0
+        elif mn.startswith('set'):
+            cc = mn[3:]
+            cpu.set(par[0], cpu.kosul(cc))
+        elif mn.startswith('cmov'):
+            cc = mn[4:]
+            if cpu.kosul(cc):
+                cpu.set(par[0], deger(par[1], cpu, eip))
+        elif mn == 'lahf':
+            ah = (cpu.sf << 7) | (cpu.zf << 6) | (0x2 << 4) | (cpu.af << 4) | (cpu.pf << 2) | 0x2 | cpu.cf
+            cpu.set('ah', ah & 0xFF)
+        elif mn == 'sahf':
+            v = cpu.get('ah')
+            cpu.sf = (v >> 7) & 1; cpu.zf = (v >> 6) & 1; cpu.af = (v >> 4) & 1
+            cpu.pf = (v >> 2) & 1; cpu.cf = v & 1
+        elif mn == 'stc': cpu.cf = 1
+        elif mn == 'clc': cpu.cf = 0
+        elif mn == 'cmc': cpu.cf ^= 1
+        elif mn == 'std': pass
+        elif mn == 'cld': pass
+        elif mn == 'nop': pass
+        elif mn == 'push':
+            v = deger(par[0], cpu, eip)
+            R['esp'] = (R['esp'] - 4) & M32
+            cpu.mem_write(R['esp'], 4, v)
+        elif mn == 'pop':
+            v = cpu.mem_read(R['esp'], 4, eip)
+            R['esp'] = (R['esp'] + 4) & M32
+            hedefe_yaz(par[0], cpu, v, eip)
+        elif mn == 'pushfd':
+            fl = (cpu.cf) | (1 << 1) | (cpu.pf << 2) | (0 << 3) | (cpu.af << 4) | (0 << 5) | (cpu.zf << 6) | (cpu.sf << 7) | (1 << 8) | (1 << 9) | (0 << 10) | (cpu.of << 11)
+            R['esp'] = (R['esp'] - 4) & M32
+            cpu.mem_write(R['esp'], 4, fl)
+        elif mn == 'popfd':
+            fl = cpu.mem_read(R['esp'], 4, eip)
+            R['esp'] = (R['esp'] + 4) & M32
+            cpu.cf = fl & 1; cpu.pf = (fl >> 2) & 1; cpu.af = (fl >> 4) & 1
+            cpu.zf = (fl >> 6) & 1; cpu.sf = (fl >> 7) & 1; cpu.of = (fl >> 11) & 1
+        elif mn == 'rdtsc':
+            cpu.tsc += 0x10
+            R['eax'] = cpu.tsc; R['edx'] = 0
+        elif mn == 'jmp':
+            if par[0] in cpu.R:
+                cpu.eip = R[par[0]]; return False
+            cpu.eip = int(par[0], 16); return False
+        elif mn.startswith('j') and (mn[1:] in ('e','ne','z','nz','a','ae','b','be','g','ge','l','le','s','ns','o','no','p','np')):
+            cc = mn[1:]
+            if cpu.kosul(cc):
+                cpu.eip = int(par[0], 16)
+                return False
+            # alınmadı → düşer
+        elif mn == 'ret':
+            v = cpu.mem_read(R['esp'], 4, eip)
+            R['esp'] = (R['esp'] + 4) & M32
+            cpu.eip = v
+            return False
+        elif mn == 'call':
+            hedef = int(par[0], 16) if par[0].startswith('0x') else R[par[0]]
+            R['esp'] = (R['esp'] - 4) & M32
+            cpu.mem_write(R['esp'], 4, (insn.address + insn.size) & M32)
+            cpu.eip = hedef
+            return False
+        else:
+            raise ValueError(f'desteklenmeyen talimat: {mn} {" ".join(par)} @ {eip:#x}')
+    except (ValueError, KeyError, IndexError, ZeroDivisionError) as ex:
+        raise ValueError(f'HATA: {mn} {par} @ {eip:#x}: {ex}')
+    return True
+
+# ---------- yürüyüş simülatörü ----------
+def yuruyus(iv, maks_insn=200_000, maks_olay=700, tohum=None, regpatch=None):
+    """regpatch: (insn#, yazmaç, xor_değeri) — harness REGPATCH modeli"""
+    cpu = CPU()
+    cpu.R['ebp'], cpu.R['ebx'], cpu.R['esi'], cpu.R['edi'], cpu.R['esp'] = iv['ebp'], iv['ebx'], iv['esi'], iv['edi'], iv['esp']
+    cpu.R['eax'], cpu.R['ecx'], cpu.R['edx'] = iv.get('eax', 0), iv.get('ecx', 0), iv.get('edx', 0)
+    if tohum:
+        for a, v in tohum.items():
+            cpu.mem_write(a, 4, v)
+    cpu.eip = iv['ebp']
+    insn_say = iv.get('insn0', 0)
+    kod_oku = set()
+    while insn_say < iv.get('insn0', 0) + maks_insn and len(cpu.yazar_log) < maks_olay:
+        # REGPATCH modeli: hedef insn# çalıştırılmadan ÖNCE xor uygula
+        if regpatch and insn_say == regpatch[0]:
+            cpu.R[regpatch[1]] = (cpu.R[regpatch[1]] ^ regpatch[2]) & M32
+            print(f'  [REGPATCH] #{insn_say:,} {regpatch[1].upper()} ^= {regpatch[2]:#x} → {cpu.R[regpatch[1]]:#x}')
+        ham = img_read(cpu.eip, 16)
+        if ham is None:
+            return cpu, f'EŞLENMEMİŞ kod okuması: {cpu.eip:#x} (insn #{insn_say:,})'
+        try:
+            insn = next(md.disasm(ham, cpu.eip))
+        except StopIteration:
+            return cpu, f'disasm başarısız: {cpu.eip:#x}'
+        onceki_ebx = cpu.R['ebx']
+        # kanca modeli (harness ile birebir): talimat ÖNCESİ EBX kontrolü
+        ebx_simdi = cpu.R['ebx']
+        if ebx_simdi != cpu._kl_last:
+            if cpu._kl_last is not None:
+                cpu.yazar_log.append((cpu._kl_prev[0], cpu._kl_prev[1], ebx_simdi,
+                                      cpu.R['esi'], cpu.R['ebp']))
+            cpu._kl_last = ebx_simdi
+        cpu._kl_prev = (insn_say, cpu.eip)
+        devam = calistir(cpu, insn)
+        insn_say += 1
+        cpu.insn = insn_say
+        if not devam:
+            cpu.eip = cpu.eip & M32
+        else:
+            cpu.eip = (insn.address + insn.size) & M32
+    return cpu, None
+
+# ---------- doğrulama ----------
+if __name__ == '__main__':
+    kl = json.load(open(f'{WORK}/v378/v378b_keylog.json'))
+    yo = json.load(open(f'{WORK}/v378/v378a_olay_okuma.json'))
+    # ---- IV: #128,050,025 dispatch'i (handler 0x10bd2aab) ----
+    # yazmaçlar: ring + keylog kayıt-1 + pushfd/pop dörtlemesinden
+    IV = {'ebp': 0x10bd2aab, 'ebx': 0xe9103b4b, 'esi': 0x10b87f42,
+          'edi': 0x2f70fc, 'esp': 0x2f705c, 'eax': 0, 'ecx': 0, 'edx': 0,
+          'insn0': 128050025}
+    # VM yığını tohumu: kronolojik BAYT-BAZLI (ilk-kapsayan-okuma kazanır — 2-bayt hizalı
+    # çakışan dword okumaları nedeniyle hücre-bazlı tohumlama BİRBİRİNİ EZER)
+    bayt_tohum = {}
+    okumalar = sorted(((int(i), int(a, 16), int(v, 16)) for i, a, v, e in yo
+                       if int(i) >= 128050025 and 0x2f6000 <= int(a, 16) < 0x2f8000), key=lambda x: x[0])
+    for i, a, v in okumalar:
+        for k in range(4):
+            if (a + k) not in bayt_tohum:
+                bayt_tohum[a + k] = (v >> (8 * k)) & 0xFF
+    print(f"IV hazır: {len(bayt_tohum)} bayt tohumlandı ({len(okumalar)} okumadan)")
+
+    cpu, hata = yuruyus(IV, maks_insn=120_000, maks_olay=2000, tohum=bayt_tohum,
+                       regpatch=(128066700, 'ebx', 0x8a231d78))
+    if hata:
+        print(f'DURDU: {hata}')
+    print(f'olay: {len(cpu.yazar_log)}, insn: #{cpu.insn:,} (son EIP {cpu.eip:#x})')
+
+    # ---- karşılaştırma: olay DEĞER akışı vs keylog (kayıt-2'den itibaren) ----
+    motor_olaylar = cpu.yazar_log
+    hedef = kl[1:]   # kayıt-1 motor-başlangıcından önce
+    eslesen = 0
+    ilk_fark = None
+    for j, (m, k) in enumerate(zip(motor_olaylar, hedef)):
+        if (m[2], m[3], m[4]) == (k[2], k[3], k[4]):
+            eslesen += 1
+        elif ilk_fark is None:
+            ilk_fark = (j, m, k)
+    print(f'\nDEĞER-AKIŞI KARŞILAŞTIRMASI: {eslesen}/{min(len(motor_olaylar), len(hedef))} kayıt birebir (yeniEBX, ESI, EBP)')
+    print(f'motor olay: {len(motor_olaylar)}, keylog hedef: {len(hedef)}')
+    if ilk_fark:
+        j, m, k = ilk_fark
+        print(f'İLK FARK (kayıt {j+2}):')
+        print(f'  motor : yazar={m[1]:#x} yeniEBX={m[2]:#x} ESI={m[3]:#x} EBP={m[4]:#x} (#{m[0]:,})')
+        print(f'  keylog: yazar={k[1]:#x} yeniEBX={k[2]:#x} ESI={k[3]:#x} EBP={k[4]:#x} (#{k[0]:,})')
+    # ilk 5 olay örneği
+    print('\nmotor ilk 5 olay:')
+    for m in motor_olaylar[:5]:
+        print(f'  yazar={m[1]:#x} yeniEBX={m[2]:#x} ESI={m[3]:#x} EBP={m[4]:#x} (#{m[0]:,})')
+    print('keylog ilk 5 hedef:')
+    for k in hedef[:5]:
+        print(f'  yazar={k[1]:#x} yeniEBX={k[2]:#x} ESI={k[3]:#x} EBP={k[4]:#x} (#{k[0]:,})')

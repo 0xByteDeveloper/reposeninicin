@@ -1385,3 +1385,105 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   yığın tepesi 0 (dönüş adresi YOK). ret → 0x00000000 null-yürüyüşü → 0x3000.
 - Ders: eksik bağlamı (host EXE) yapay-en-basit-davranışla doldurursan ölçtüğün
   şey 'protokol beklentisi'dir: kabul/red ölümdür, sözleşme parametreleri kalır.
+
+## YÖNTEM Y105 — ZİYARET-DİLİMLEMELİ DETERMİNİZM TESTİ (bileşik handler keşfi) (V380, v380_a4/a5)
+- EBP→yazar-site 'çakışma' saymak YANILTIR: her handler yürütmesi BİLEŞİK —
+  [W_b bayt-adımı yazarı + W_d dword-adımı yazarı] ÇİFTİ üretir (mutasyon
+  serpmesi nedeniyle farklı EIP'lerde). Doğru test: keylog'u aynı-EBP ardışık
+  kayıtlara böl (ziyaret), her ziyaretin yazar-DİZİSİNİ çıkar, aynı handler'ın
+  ziyaretleri arasında dizinin KARARLILIĞINA bak.
+- Sonuç: 164 handler'ın 156'sı tam deterministik; 8 'çakışan'ın 7'si no-op
+  artefaktı (Y106), 1'i hash döngüsü (farklı yapı). V379'un '232 çakışma =
+  koşullu dallanma' bulgusu TAMAMEN artifakt.
+- Ders: çoklu-eşlem saymak yerine TEKİL ZİYARET yapısını modelle — çoğulluk
+  yapının kendisi olabilir, belirsizlik değil.
+
+## YÖNTEM Y106 — RING-KEYLOG ÇAPRAZ-DENETİMİ (no-op yazıcı keşfi) (V380, v380_a6/a7/a8)
+- Ring'de yazar talimatı ÇALIŞIYOR ama keylog'da kayıt YOK → kanca DEĞER-DEĞİŞİM
+  filtresi (EBX≠önceki) kaydetmemiş → yazar NO-OP üretti (bl ^= 0). Boru çıkısının
+  0 olduğu, zehir baytının c0 = bl^0xFE olduğu şekil-özgü formülle doğrulanır.
+- Sonuç: 'bayt adımı bazen atlanıyor' YANLIŞ — adım HER ziyarette çalışıyor;
+  7 görünmez no-op ziyaret tespit edildi. Keylog ADIM SAYISINI eksik sayar,
+  k-zinciri doğrulaması yine geçerli (no-op k'yı değiştirmez).
+- Ders: iki bağımsız ölçüm kaynağını (iz + olay günlüğü) talimat-düzeyinde
+  çaprazlaştır — 'kayıt yok' ile 'çalışmadı' asla eş anlamlı değildir.
+
+## YÖNTEM Y107 — ÇEVRİM-YAZMA DİFİ (döngü durumunun tekil izolasyonu) (V380, v380_d/d2)
+- Periyodik bir VM döngüsündeyken İKİ ardışık çevrimin bellek-yazma LİSTESİNİ
+  pozisyon-hizalı karşılaştır: binlerce yazmadan yalnız 1-2'si farklıysa, döngünün
+  TÜM durumu o hücrelerdir (gerisi çevre-şartı/sabit yeniden-yazım).
+- Sonuç: 1.423 yazmanın 1.422'si birebir; tek fark ADRES +2 ilerleyen sabit
+  değerli word-yazma → döngü = tablo-üretici, durum = tek ilerleyen işaretçi.
+- Ders: büyük yapıların durumunu 'hepsini modelle' yerine 'farkı bul' ile çıkar —
+  değişmeyen kısımlar kanıt değil ortamdır.
+
+## YÖNTEM Y108 — ÇIKTI-KİMLİĞİ ÇÖZÜMÜ (üretilen veriyi insani formda oku) (V380, v380_e/f)
+- İlerleyen word-yazmaların DEĞERLERİNİ ASCII olarak yaz: 0x66,0x69,0x6c,0x65...
+  → 'file won't work anymore.' — döngünün ne ürettiği ANINDA teşhis. Tam dizeyi
+  bitişik yığın dökümünden (olay_yigin.bin) UTF-16LE tara.
+- Sonuç: kör pencerenin 4.14M talimatı = VMProtect 'File corrupted!...' uyarı
+  dizesinin çözücü döngüsü (karakter başına 33.488 talimat!); geçiş fazı = DLL'in
+  kendi yolu 'C:\game\metin2-mobware-v3.dll' + NT biçimi.
+- Ders: üretilen baytları her zaman İNSAN-OKUR biçimde de yazdır — anlamsız
+  görünen akışlar bazen düz metindir ve tüm faz-kimliğini tek hamlede çözer.
+
+## YÖNTEM Y109 — PER-ÇEVRİM DEĞİŞKEN AYRIŞTIRMASI (okuma-dizisi hizalama) (V380, v380_g)
+- Determinizmi kanıtlamak istediğin döngüde İKİ çevrimin bellek-OKUMA dizilerini
+  pozisyon-hizalı karşılaştır: sabit adresler = program+tablo; ilerleyenler =
+  veri akışı. 1.156 okumadan 1.154 sabit, yalnız 2 okuma +2 ilerliyor →
+  döngü-değişkeni TEK kelime (şifreli dize işaretçisi 0x10ba4d51+).
+- EBX/ESI/EBP 1096/1096 çevrim-değişmezliği ile birleşince: karakter =
+  f(şifreli_word, sabit tablolar) — anahtar evrimi YOK, karakter başına 33k
+  talimat saf obfuscation yükü.
+- Ders: 'ne değişiyor' sorusu 'ne sabit' sorusuyla birlikte yanıtlanır — ikisinin
+  oranı mimarinin obfuscation verimliliğini ölçer (burada 1/578).
+
+## YÖNTEM Y110 — UNICORN-SEMANTİK AYNALAMA (tanımsız-x86 davranışının ölçümü) (V380, v380_motor)
+- Saf-python motor, emülatörün (unicorn/qemu) TANIMSIZ x86 davranışlarını birebir
+  taklit etmeli: 66-önekli 16-bit bswap (alt word ← 0, üst korunur — ölçüldü),
+  shld/shrd sayı ≥ bits (ölçülmüş formül: (a>>(32-g))|((b<<(g-bits))&m)), shift
+  sayısı ≥ operand boyutu (0 / sar'da işaret-dolgu), ss: segment öneki.
+- Her kural 4-6 girdiyle unicorn'a karşı doğrulanır; motor-zemin uyumu insn#
+  hizalamasıyla (Y111) kanıtlanır.
+- Ders: devirt motorunun doğruluğu zemin-emülatörün kenar-davranışlarına kadardır;
+  'tanımsız' diye atlanan her talimat bir gelecekteki sessiz sapmadır.
+
+## YÖNTEM Y111 — SAF-PYTHON YÜRÜYÜŞ MOTORU (ring'siz devirt son katmanı) (V380, v380_motor.py)
+- Girdi: statik imaj + IV (5 yazmaç: EBP/EBX/ESI/EDI/ESP @ tek dispatch noktası)
+  + VM-yığını tohum baytları. Çıktı: TAM yürüyüş. Yöntem: capstone anlık-disasm
+  (görüntüden), tam x86 değerlendirici (bayraklı), gerçek kontrol-akışı (jmp/push
+  ebp;ret/ja takibi), kanca modelinin birebir taklidi (EBX-değişim olayları).
+- Doğrulama ÜÇ katmanlı: (1) değer akışı (yeniEBX/ESI/EBP), (2) yazar EIP'leri,
+  (3) TALİMAT SAYILARI (insn# hizalaması — junk yollar dahil tam determinizm).
+  Sonuç: 576/576 yürüyüş kaydı insn#-dahil birebir; REGPATCH uygulanınca verdict
+  doğal geçiş → 0x042bb869 el-sıkışma dispatch'i birebir üretildi.
+- Motor geliştirme döngüsü: her bug tek bir SOMUT sapmada teşhis (rol-anında '1'
+  ayrı özel-durumu CL okutuyordu; sub/sbb aynı dala düşüyor CF borcu sızdırıyordu;
+  cmov öneki [5:] yerine [4:]) → düzelt → sonraki sapma. Sapma noktası = teşhis.
+- Ders: 'motor doğru' iddiasının en güçlü biçimi insn-sayısı hizalamasıdır —
+  değer uyuşması şans olabilir, talimat-sayısı uyuşması yol birebirliği demektir.
+
+## YÖNTEM Y112 — KRONOLOJİK BAYT-TOHUMU (çakışan hücre tuzağı) (V380, v380_motor tohumu)
+- VM yığın hücreleri 2-bayt hizalı ÇAKIŞAN dword okumalarıyla okunur (0x2f7102,
+  0x2f7104...). Hücre-bazlı tohumlama (adres→dword) sonraki tohumun öncekini
+  EZMESİNE yol açar → sessiz değer bozulması → motor 0x80'lik sapma.
+- ÇÖZÜM: bayt-bazlı, KRONOLOJİK, ilk-kapsayan-okuma-kazanır tohumlama: her okuma
+  (insn sırasıyla) 4 baytının tohumsuz olanlarını yazar. 112 bayt tohum → 576/576.
+- Ders: bellek tohumlarken hizalama varsayımı (4-bayt hücre) DOĞRULANMADAN
+  kullanıma girerse hata uzakta ve sessiz patlar; tohumlamayı okuma-kanalının
+  kendi ayrıntı düzeyinde (burada bayt) yap.
+
+## YÖNTEM Y113 — GERİYE-DÖNÜK BULGU-DENETİM PROTOKOLÜ (V380, tümü)
+- Her yeni yapısal keşif, eski bulguların AYNISINI yeniden test eder: (1) V379
+  '232 EBP→site çakışması = koşullu dallanma' → Y105 ziyaret analiziyle ARTIFAKT
+  (bileşik handler + no-op filtresi); motor 576 kayıt insn#-dahil üretince
+  akış-determinizmi KANITLANDI, çakışma hikâyesi tamamen kapandı. (2) V379 'kör
+  pencere = segment-hash fazı' hipotezi → Y108: DİZE ÇÖZÜCÜ (VMProtect uyarısı +
+  DLL yolu) — bölge-hash yok. (3) faz sırası: bytecode FAZI önce (#128.05M),
+  slot fazı sonra — V379 özeti ters listeliyordu. (4) 'bytecode dword zincirleri
+  anahtarsız' → netleştirme: EDI opcode akışı anahtarsız, ESI dword adımları
+  ANAHTARLI (xor edx,ebx). (5) kesilen oturumun 'ja hep 0x1076153c'te' bulgusu →
+  6 mutasyon-kopyası var (eksik sayılmıştı).
+- Ders: bilgi birikimi eklemeli değil DÜZELTİCİ olmalı; her yeni katman eski
+  katmanın kesinliğini ya yükseltir ya artifact olarak damgalar — ikisi de kayda
+  geçmeli (bu dosya + durum raporu hata-defteri).

@@ -1,0 +1,29 @@
+{
+ "dogal": {
+  "olay_sayisi": 620,
+  "hata": "E\u015eLENMEM\u0130\u015e kod okumas\u0131: 0x6f6732 (insn #128,068,894)",
+  "son_eip": "0x6f6732",
+  "son_insn": 128068894,
+  "deger_eslesme": 576,
+  "insn_dahil_eslesme": 576,
+  "hedef_sayisi": 578,
+  "son_ebx": "0x7e",
+  "son_esi": "0x2f700e",
+  "son_edx": "0xa",
+  "son_ebp": "0x2f7108"
+ },
+ "yamali": {
+  "olay_sayisi": 578,
+  "hata": "E\u015eLENMEM\u0130\u015e kod okumas\u0131: 0x42bb869 (insn #128,067,484)",
+  "son_eip": "0x42bb869",
+  "son_insn": 128067484,
+  "deger_eslesme": 577,
+  "insn_dahil_eslesme": 576,
+  "hedef_sayisi": 578,
+  "son_ebx": "0x8ab6b572",
+  "son_esi": "0x10615b63",
+  "son_edx": "0x64321a13",
+  "son_ebp": "0x42bb869"
+ },
+ "insn_ilk_fark": 576
+}
