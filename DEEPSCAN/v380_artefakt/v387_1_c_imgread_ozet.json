@@ -1,0 +1,71 @@
+{
+ "kl_birebir": 161566,
+ "kl_toplam": 161566,
+ "hata": "E\u015eLENMEM\u0130\u015e 0xf000010 @ #128,178,817",
+ "son_insn": 128178817,
+ "son_eip": 251658256,
+ "sure_sn": 61.7,
+ "tohum_miss": 1437,
+ "img_okuma_sayisi": 175452,
+ "img_okuma_ilk_insn": 123200030,
+ "img_okuma_son_insn": 128178766,
+ "img_boyut_dagilimi": {
+  "4": 113464,
+  "1": 60200,
+  "2": 1788
+ },
+ "img_bolum_dagilimi": {
+  ".retard1": 175452
+ },
+ "yazma": [
+  {
+   "etiket": "v378c yazma",
+   "es": 60000,
+   "fark": 0
+  },
+  {
+   "etiket": "v378d yazma \u2014 \u00c7\u0130FT KANIT",
+   "es": 60000,
+   "fark": 0
+  }
+ ],
+ "okuma_es": 2025,
+ "okuma_fark": 0,
+ "ring_es": 120000,
+ "ring_toplam": 120000,
+ "ring_fark": 0,
+ "api_es": 6,
+ "mesaj_tam": true,
+ "ring_hdr": [
+  9,
+  9
+ ],
+ "rapor": [
+  "V387-1 MOTOR C-KO\u015eUSU + \u0130MAJ-OKUMA \u0130Z\u0130: #123,200,026 \u2192 kanal sonu",
+  "  hedef 161,566 kl kayd\u0131 \u00b7 tohum 202,024 girdi \u00b7 c-log ge\u00e7i\u015fi: 2025 girdi",
+  "  ... #124,000,000 (10 sn, kl 26,232, img-okuma 27,659)",
+  "  ... #125,000,000 (22 sn, kl 58,949, img-okuma 62,165)",
+  "  ... #126,000,000 (34 sn, kl 91,663, img-okuma 96,672)",
+  "  ... #127,000,000 (47 sn, kl 124,385, img-okuma 131,192)",
+  "  ... #128,000,000 (59 sn, kl 157,868, img-okuma 166,347)",
+  "  >>> kl hedefi TAMAM: 161,566/161,566 kay\u0131t \u2713 @#128,139,991",
+  "",
+  "==========================================================================",
+  "SONU\u00c7: kl 161,566/161,566 birebir \u2014 insn #128,178,817, 62 sn",
+  "  hata: E\u015eLENMEM\u0130\u015e 0xf000010 @ #128,178,817  \u2713 BEKLEND\u0130",
+  "  tohum: direkt=0 insn+1=192343 miss=1,437",
+  "  \u0130MAJ-OKUMA \u0130Z\u0130: 175,452 kay\u0131t",
+  "\u0130MAJ-OKUMA: 175,452 kay\u0131t (ilk #123,200,030 \u2192 son #128,178,766) \u2192 v387_1_c_imgread.json",
+  "  boyut da\u011f\u0131l\u0131m\u0131: {4: 113464, 1: 60200, 2: 1788}",
+  "  b\u00f6l\u00fcm da\u011f\u0131l\u0131m\u0131: {'.retard1': 175452}",
+  "YAZMA (v378c yazma): 60,000 insn birebir, 0 fark",
+  "YAZMA (v378d yazma \u2014 \u00c7\u0130FT KANIT): 60,000 insn birebir, 0 fark",
+  "OKUMA (c-logu, #128,058,031+): 2025 insn birebir, 0 fark",
+  "RING-BA\u015eLIK REGS (kanal sonu, insn-an\u0131nda): 9/9",
+  "EIP RING\u0130: 120,000/120,000 insn birebir",
+  "API: 6/6 \u00e7a\u011fr\u0131 birebir",
+  "mesaj: \u2713 TAM (126 karakter)",
+  "MAGIC_RET: \u2713 ULA\u015eILDI",
+  "V386-2 ile e\u015fitlik: kl 161566=161566 \u00b7 son_eip 0xf000010 \u00b7 miss 1437=1437 \u00b7 \u2713 AYNI Y\u00dcR\u00dcTME"
+ ]
+}

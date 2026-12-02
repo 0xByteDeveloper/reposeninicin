@@ -1,0 +1,439 @@
+{
+ "yontem": "V387-2 \u00fc\u00e7-bayt MITM + kapal\u0131-bi\u00e7im yo\u011funluk",
+ "kapali_bicim_beklenen": {
+  "final_tamami": 41676430.5,
+  "final_3/3_yurutulen": 453.5,
+  "final_2/3_yurutulen": 60718.9,
+  "final_1/3_yurutulen": 2678455.2,
+  "final_0/3_yurutulen": 38936802.8,
+  "ara_durum_toplam": 41863974407.7
+ },
+ "uclu_final_3/3_yurutulen": {
+  "gozlenen": 464,
+  "beklenen": 453.5,
+  "oran": 1.023
+ },
+ "sinif_dagilimi": {
+  "kirici \u2192 kirici \u2192 kirici": 67,
+  "kirici \u2192 kirici \u2192 operand": 59,
+  "kirici \u2192 operand \u2192 kirici": 48,
+  "kirici \u2192 kirici \u2192 akis": 49,
+  "kirici \u2192 akis \u2192 operand": 15,
+  "kirici \u2192 akis \u2192 akis": 9,
+  "kirici \u2192 akis \u2192 kirici": 17,
+  "kirici \u2192 operand \u2192 operand": 42,
+  "operand \u2192 kirici \u2192 kirici": 36,
+  "operand \u2192 operand \u2192 kirici": 22,
+  "kirici \u2192 operand \u2192 akis": 20,
+  "operand \u2192 operand \u2192 akis": 9,
+  "operand \u2192 akis \u2192 operand": 8,
+  "operand \u2192 kirici \u2192 operand": 13,
+  "operand \u2192 akis \u2192 kirici": 7,
+  "operand \u2192 kirici \u2192 akis": 14,
+  "operand \u2192 operand \u2192 operand": 10,
+  "operand \u2192 akis \u2192 akis": 3,
+  "akis \u2192 operand \u2192 operand": 3,
+  "akis \u2192 kirici \u2192 akis": 3,
+  "akis \u2192 operand \u2192 kirici": 5,
+  "akis \u2192 akis \u2192 akis": 1,
+  "akis \u2192 kirici \u2192 kirici": 2,
+  "akis \u2192 kirici \u2192 operand": 1,
+  "akis \u2192 operand \u2192 akis": 1
+ },
+ "tam_notr": 0,
+ "beklenen_tam_notr": 0.0,
+ "notr_veya_operand": 10,
+ "beklenen_notr_veya_operand": 11.4,
+ "kirici_veya_akis": 454,
+ "uclar_arasi_dogrulama": "20/20",
+ "ara_durum_orneklem": [
+  {
+   "adim": 4000,
+   "m_k": 90,
+   "gozlenen_tekil": 423,
+   "beklenen": 453.5,
+   "oran": 0.933
+  },
+  {
+   "adim": 3900,
+   "m_k": 74,
+   "gozlenen_tekil": 265,
+   "beklenen": 250.3,
+   "oran": 1.059
+  },
+  {
+   "adim": 3800,
+   "m_k": 74,
+   "gozlenen_tekil": 249,
+   "beklenen": 250.3,
+   "oran": 0.995
+  },
+  {
+   "adim": 3600,
+   "m_k": 74,
+   "gozlenen_tekil": 246,
+   "beklenen": 250.3,
+   "oran": 0.983
+  }
+ ],
+ "hit_ornekler": [
+  {
+   "konumlar": [
+    2544,
+    2550,
+    2571
+   ],
+   "deltalar": [
+    169,
+    139,
+    74
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bfd6",
+    "0x1036bfeb"
+   ],
+   "sinif": [
+    "kirici",
+    "kirici",
+    "kirici"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2550,
+    2587
+   ],
+   "deltalar": [
+    119,
+    239,
+    188
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bfd6",
+    "0x1036bffb"
+   ],
+   "sinif": [
+    "kirici",
+    "kirici",
+    "operand"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2552,
+    2569
+   ],
+   "deltalar": [
+    76,
+    40,
+    123
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bfd8",
+    "0x1036bfe9"
+   ],
+   "sinif": [
+    "kirici",
+    "kirici",
+    "operand"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2565,
+    2589
+   ],
+   "deltalar": [
+    132,
+    59,
+    59
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bfe5",
+    "0x1036bffd"
+   ],
+   "sinif": [
+    "kirici",
+    "kirici",
+    "operand"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2566,
+    2584
+   ],
+   "deltalar": [
+    105,
+    226,
+    163
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bfe6",
+    "0x1036bff8"
+   ],
+   "sinif": [
+    "kirici",
+    "operand",
+    "kirici"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2567,
+    2608
+   ],
+   "deltalar": [
+    207,
+    94,
+    104
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bfe7",
+    "0x1036c010"
+   ],
+   "sinif": [
+    "kirici",
+    "operand",
+    "kirici"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2570,
+    3962
+   ],
+   "deltalar": [
+    111,
+    63,
+    139
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bfea",
+    "0x1036c55a"
+   ],
+   "sinif": [
+    "kirici",
+    "kirici",
+    "kirici"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2572,
+    2604
+   ],
+   "deltalar": [
+    156,
+    149,
+    66
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bfec",
+    "0x1036c00c"
+   ],
+   "sinif": [
+    "kirici",
+    "kirici",
+    "operand"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2575,
+    2601
+   ],
+   "deltalar": [
+    5,
+    23,
+    142
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bfef",
+    "0x1036c009"
+   ],
+   "sinif": [
+    "kirici",
+    "kirici",
+    "kirici"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2576,
+    2585
+   ],
+   "deltalar": [
+    105,
+    137,
+    219
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bff0",
+    "0x1036bff9"
+   ],
+   "sinif": [
+    "kirici",
+    "kirici",
+    "kirici"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2576,
+    2590
+   ],
+   "deltalar": [
+    168,
+    143,
+    88
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bff0",
+    "0x1036bffe"
+   ],
+   "sinif": [
+    "kirici",
+    "kirici",
+    "operand"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2576,
+    3972
+   ],
+   "deltalar": [
+    36,
+    141,
+    75
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bff0",
+    "0x1036c564"
+   ],
+   "sinif": [
+    "kirici",
+    "kirici",
+    "kirici"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2579,
+    3974
+   ],
+   "deltalar": [
+    54,
+    200,
+    56
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bff3",
+    "0x1036c566"
+   ],
+   "sinif": [
+    "kirici",
+    "kirici",
+    "akis"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2580,
+    2587
+   ],
+   "deltalar": [
+    101,
+    40,
+    131
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bff4",
+    "0x1036bffb"
+   ],
+   "sinif": [
+    "kirici",
+    "akis",
+    "operand"
+   ]
+  },
+  {
+   "konumlar": [
+    2544,
+    2580,
+    2605
+   ],
+   "deltalar": [
+    196,
+    169,
+    175
+   ],
+   "adresler": [
+    "0x1036bfd0",
+    "0x1036bff4",
+    "0x1036c00d"
+   ],
+   "sinif": [
+    "kirici",
+    "akis",
+    "operand"
+   ]
+  }
+ ],
+ "profil_ozet": {
+  "kirici": 13104,
+  "akis": 3060,
+  "operand": 6874,
+  "notr": 2
+ },
+ "hukum": "\u00fc\u00e7-bayt final ailesi TAMAMI kapal\u0131-bi\u00e7im g\u00fcr\u00fclt\u00fcde: 41,676,430 beklenen \u00e7\u00f6z\u00fcm (C(4,017,3)\u00d7255\u00b3/2\u00b3\u00b2) \u2014 \u00e7\u00f6z\u00fcm varl\u0131\u011f\u0131 kan\u0131t DE\u011e\u0130L, bulunmas\u0131 ka\u00e7\u0131n\u0131lmaz; 3/3-y\u00fcr\u00fct\u00fclen alt-aile empirik: 464 g\u00f6zlenen \u2194 454 beklenen (1.02\u00d7) \u2014 TESAD\u00dcF\u0130 YO\u011eUNLUKTA; tam-N\u00d6TR (disasm birebir) aday YOK \u2014 y\u00fcr\u00fct\u00fclen koda de\u011fen \u00fc\u00e7-bayt yamalar\u0131n hepsi talimat\u0131/ak\u0131\u015f\u0131 bozuyor ya da operand de\u011fi\u015ftiriyor; ara-durum ailesi (\u00f6rneklem 4 ad\u0131m, ortalama 0.99\u00d7 beklenti) + kapal\u0131-bi\u00e7im 41,863,974,408 \u2014 g\u00fcr\u00fclt\u00fc. SONU\u00c7: \u00dc\u00c7-BAYT SINIFI DA DI\u015eLANDI \u2014 bizim kopya ile sentinel-sa\u011flayan orijinal aras\u0131ndaki fark \u22654-bayt / blok-bozulmas\u0131 / yap\u0131sal (uzunluk-yerle\u015fim) / d\u0131\u015f-\u00e7\u00f6z\u00fcc\u00fc .UzA0 yeniden-yap\u0131land\u0131rma hatas\u0131 s\u0131n\u0131f\u0131nda; app-check TASARIMI GERE\u011e\u0130 \u00e7al\u0131\u015f\u0131yor \u2014 elimizdeki d\u00f6k\u00fcm ger\u00e7ekten de\u011fi\u015ftirilmi\u015f/onar\u0131lamaz bi\u00e7imde farkl\u0131 bir kopya.",
+ "rapor": [
+  "std tablosu GF(2)-do\u011frusall\u0131\u011f\u0131 \u2713 (\u00fc\u00e7 \u00f6rnek) \u2014 E = P^d(std[\u03b4]) yay\u0131l\u0131m\u0131 ge\u00e7erli",
+  "y\u00fcr\u00fctme kapsamas\u0131: 60 talimat / 90 bayt \u00b7 profil (90 bayt \u00d7 255 delta): {'kirici': 13104, 'akis': 3060, 'operand': 6874, 'notr': 2}",
+  "yay\u0131l\u0131m tablosu haz\u0131r (0 sn) \u2014 TARGET=0x7030a0b9 (MODEL_FINAL \u2295 SENTINEL)",
+  "A) KAPALI-B\u0130\u00c7\u0130M beklentiler (aramas\u0131z):",
+  "   final_tamami          :       41,676,430 beklenen \u00e7\u00f6z\u00fcm",
+  "   final_3/3_yurutulen   :              454 beklenen \u00e7\u00f6z\u00fcm",
+  "   final_2/3_yurutulen   :           60,719 beklenen \u00e7\u00f6z\u00fcm",
+  "   final_1/3_yurutulen   :        2,678,455 beklenen \u00e7\u00f6z\u00fcm",
+  "   final_0/3_yurutulen   :       38,936,803 beklenen \u00e7\u00f6z\u00fcm",
+  "   ara_durum_toplam      :   41,863,974,408 beklenen \u00e7\u00f6z\u00fcm",
+  "B) 3/3-Y\u00dcR\u00dcT\u00dcLEN FINAL: 464 \u00e7\u00f6z\u00fcm (5 sn) \u2014 beklenen 454 (1.02\u00d7)",
+  "C) s\u00fczge\u00e7: tam-N\u00d6TR 0 (beklenen \u2248 0.00) \u00b7 n\u00f6tr+operand 10 (beklenen \u2248 11.4) \u00b7 kirici/akis'li 454",
+  "   s\u0131n\u0131f da\u011f\u0131l\u0131m\u0131: {'kirici\u2192kirici\u2192kirici': 67, 'kirici\u2192kirici\u2192operand': 59, 'kirici\u2192kirici\u2192akis': 49, 'kirici\u2192operand\u2192kirici': 48, 'kirici\u2192operand\u2192operand': 42, 'operand\u2192kirici\u2192kirici': 36, 'operand\u2192operand\u2192kirici': 22, 'kirici\u2192operand\u2192akis': 20}",
+  "D) u\u00e7tan-uca do\u011frulama: 20/20 \u00f6rnek \u2014 keyed VE d\u00fcz-CRC ikisi de sentinel \u2713",
+  "E) ara-durum ad\u0131m 4000: m_k=90 \u00b7 tekil-\u00fc\u00e7l\u00fc 423 \u2194 beklenen 454 (0.93\u00d7) (51 sn)",
+  "E) ara-durum ad\u0131m 3900: m_k=74 \u00b7 tekil-\u00fc\u00e7l\u00fc 265 \u2194 beklenen 250 (1.06\u00d7) (84 sn)",
+  "E) ara-durum ad\u0131m 3800: m_k=74 \u00b7 tekil-\u00fc\u00e7l\u00fc 249 \u2194 beklenen 250 (0.99\u00d7) (118 sn)",
+  "E) ara-durum ad\u0131m 3600: m_k=74 \u00b7 tekil-\u00fc\u00e7l\u00fc 246 \u2194 beklenen 250 (0.98\u00d7) (150 sn)",
+  "\nH\u00dcK\u00dcM: \u00fc\u00e7-bayt final ailesi TAMAMI kapal\u0131-bi\u00e7im g\u00fcr\u00fclt\u00fcde: 41,676,430 beklenen \u00e7\u00f6z\u00fcm (C(4,017,3)\u00d7255\u00b3/2\u00b3\u00b2) \u2014 \u00e7\u00f6z\u00fcm varl\u0131\u011f\u0131 kan\u0131t DE\u011e\u0130L, bulunmas\u0131 ka\u00e7\u0131n\u0131lmaz; 3/3-y\u00fcr\u00fct\u00fclen alt-aile empirik: 464 g\u00f6zlenen \u2194 454 beklenen (1.02\u00d7) \u2014 TESAD\u00dcF\u0130 YO\u011eUNLUKTA; tam-N\u00d6TR (disasm birebir) aday YOK \u2014 y\u00fcr\u00fct\u00fclen koda de\u011fen \u00fc\u00e7-bayt yamalar\u0131n hepsi talimat\u0131/ak\u0131\u015f\u0131 bozuyor ya da operand de\u011fi\u015ftiriyor; ara-durum ailesi (\u00f6rneklem 4 ad\u0131m, ortalama 0.99\u00d7 beklenti) + kapal\u0131-bi\u00e7im 41,863,974,408 \u2014 g\u00fcr\u00fclt\u00fc. SONU\u00c7: \u00dc\u00c7-BAYT SINIFI DA DI\u015eLANDI \u2014 bizim kopya ile sentinel-sa\u011flayan orijinal aras\u0131ndaki fark \u22654-bayt / blok-bozulmas\u0131 / yap\u0131sal (uzunluk-yerle\u015fim) / d\u0131\u015f-\u00e7\u00f6z\u00fcc\u00fc .UzA0 yeniden-yap\u0131land\u0131rma hatas\u0131 s\u0131n\u0131f\u0131nda; app-check TASARIMI GERE\u011e\u0130 \u00e7al\u0131\u015f\u0131yor \u2014 elimizdeki d\u00f6k\u00fcm ger\u00e7ekten de\u011fi\u015ftirilmi\u015f/onar\u0131lamaz bi\u00e7imde farkl\u0131 bir kopya."
+ ]
+}

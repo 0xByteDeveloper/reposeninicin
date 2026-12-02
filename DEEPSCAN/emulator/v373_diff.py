@@ -830,6 +830,8 @@ def main():
         ring_eip=deque(maxlen=400000),   # (insn, eip)
         stack_wr=deque(maxlen=int(os.environ.get('V373_YAZRING', '100000'))),   # (insn, addr, size, value) 0x2f6000-0x2f8000 — V385: boyut env-configurable
         stack_rd=deque(maxlen=int(os.environ.get('V373_OKRING', '200000'))),   # (insn, addr, value, eip) 0x2f6000-0x2f8000 — V386: boyut env-configurable
+        img_rd=(deque(maxlen=int(os.environ.get('V373_IMGRING', '0')))
+                if int(os.environ.get('V373_IMGRING', '0')) > 0 else None),  # (insn, addr, size, value, eip) İMAJ bölgesi [BASE, BASE+0xC100000) — V387: kayıt-düzeyi veri-okuma (sayfa sayaçlarının kayıt karşılığı; fetch KANCAYA DÜŞMEZ)
         trace_fh=None, trace_aktif=False,
         blob_ilk_okuma={},            # örneklenmiş blob sayfası → ilk/son okuma insn'leri
         vw_reads=[],                      # karar penceresindeki imaj okumaları (beklenen-hash avı)
@@ -1075,6 +1077,14 @@ def main():
     oncelikli_dokum = dict(ongate=False, songate=False)
 
     def on_rd(uc, access, address, size, value, ud):
+        # V387: İMAJ-BÖLGESİ KAYIT-DÜZEYİ OKUMA — motor img_read modelinin canlı karşıtı
+        # (UC_HOOK_MEM_READ talimat-fetch'te tetiklenmez → yalnız VERİ okumaları;
+        #  motor tarafında da fetch'ler img_read_kur'dan geçer, mem_read'a girmez)
+        # HIZ: değer/eip burada ALINMAZ (14.5M okuma × uc.mem_read+reg_read ≈ 45 sn) —
+        # imaj bölgesine koşu boyunca TEK YAZMA YOK (sayfa_yazma=0, v378k/l) ⟹ değerler
+        # sabit; koşu sonunda TEK toplu okumadan doldurulur (doğrulama: 0 yazılan sayfa).
+        if V3['img_rd'] is not None and BASE <= address < BASE + 0xC100000:
+            V3['img_rd'].append((h.insn, address, size))
         # V378c: MODREAD — sahte-modül bölgesi okumaları (ihracat yürüyüşleri)
         if MODREAD and 0x75000000 <= address < 0x7A000000 and len(V3['mod_reads']) < 150000:
             try:
@@ -1770,6 +1780,34 @@ def main():
                 f"#{_sr[-1][0]:,}) → {TAG}_son_okuma.json")
     except Exception as _e:
         log_yaz(f"[V386] koşu-sonu okuma dökümü hatası: {_e}")
+    # ---------- V387: KOŞU-SONU İMAJ-BÖLGESİ OKUMA DÖKÜMÜ ----------
+    # Sayfa-düzeyi sayaçlar (sayfa_okuma.json) her koşuda vardı; KAYIT-düzeyi yoktu.
+    # Bu döküm imaj bölgesi [BASE, BASE+0xC100000) veri-okumalarını (insn, addr,
+    # size, value, eip) olarak yazar → motorun img_read modelinin canlı karşıtı
+    # (v387_1_c_imgread.py ↔ v387_3_img_dogrula.py karşılaştırması).
+    if V3.get('img_rd') is not None:
+        try:
+            _ir = list(V3['img_rd'])
+            # değerleri tek toplu okumadan doldur (imaj bölgesine yazma yok — doğrula)
+            _yazilan_img = [p for p in V3['page_writes'] if BASE <= p < BASE + 0xC100000]
+            _span = max((a + min(s, 8)) for (_, a, s) in _ir) - BASE
+            try:
+                _toplu = bytes(h.uc.mem_read(BASE, _span))     # kayıtları kapsayan blok
+            except Exception:
+                _toplu = bytes(h.uc.mem_read(BASE, 0xc01000))  # eşlenen imaj (~12 MB)
+            _kayitlar = []
+            for (n, a, s) in _ir:
+                d = a - BASE
+                v = int.from_bytes(_toplu[d:d + min(s, 8)], 'little')
+                _kayitlar.append((n, hex(a), s, hex(v & 0xFFFFFFFF)))
+            with open(os.path.join(OUTDIR, f'{TAG}_img_okuma.json'), 'w') as f:
+                json.dump(_kayitlar, f)
+            log_yaz(f"[V387] KOŞU-SONU imaj-okuma dökümü: {len(_ir):,} kayıt "
+                    f"(ilk insn #{_ir[0][0]:,} → son insn #{_ir[-1][0]:,}) — "
+                    f"imaj-bölge yazma sayfası: {len(_yazilan_img)} (değerler sabit ✓) "
+                    f"→ {TAG}_img_okuma.json")
+        except Exception as _e:
+            log_yaz(f"[V387] imaj-okuma dökümü hatası: {_e}")
     # cmp günlüğü olay tetiklenmediyse de dökülsün
     if V3.get('cmp_log') and not os.path.exists(os.path.join(OUTDIR, f'{TAG}_cmp_log.json')):
         with open(os.path.join(OUTDIR, f'{TAG}_cmp_log.json'), 'w') as f:

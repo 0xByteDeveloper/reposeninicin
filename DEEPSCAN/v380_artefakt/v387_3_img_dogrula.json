@@ -1,0 +1,59 @@
+{
+ "motor_kayit": 175452,
+ "canli_kayit": 400000,
+ "pencere_bas": 123200030,
+ "pencere_son": 128178817,
+ "insn_birebir": 175452,
+ "insn_toplam": 175452,
+ "fark_adres": 0,
+ "fark_cokluk": 0,
+ "fark_deger": 0,
+ "yalniz_motor": 0,
+ "yalniz_canli": 0,
+ "kayit_motor_pencere": 175452,
+ "kayit_canli_pencere": 175452,
+ "mbw_bolge": {
+  "birebir": 1379,
+  "fark": 0,
+  "motor": 1379,
+  "canli": 1379
+ },
+ "determinizm_v378l": {
+  "keylog": true,
+  "son_yazma": true,
+  "son_okuma": true,
+  "eips": true,
+  "api": true
+ },
+ "kosu_cros_v378m_run1": {
+  "keylog": true,
+  "son_yazma": true,
+  "son_okuma": true,
+  "eips": true,
+  "api": true
+ },
+ "hukum": "\u0130maj-b\u00f6lge okuma kanal\u0131: pencere i\u00e7inde 175,452/175,452 insn birebir, 0 fark \u2014 motorun img_read modeli (DUMP+statik imaj servisli veri-okumalar\u0131) canl\u0131 v378m ko\u015fusunun imaj okumalar\u0131yla kay\u0131t-d\u00fczeyinde \u00d6RT\u00dc\u015e\u00dcYOR. Bu, okuma kan\u0131t\u0131n\u0131 y\u0131\u011f\u0131n (193,770) + imaj (175,452) olarak ikiye katlar; kurulum\u2192MAGIC_RET talimat-d\u00fczeyi art\u0131k kl + yazma + y\u0131\u011f\u0131n-okuma + \u0130MAJ-OKUMA + ring + EIPS + yazma\u00e7 + API + mesaj kanallar\u0131n\u0131n TAMAMINDA be\u015f canl\u0131 kopyaya kar\u015f\u0131 kan\u0131tl\u0131.",
+ "rapor": [
+  "motor imaj-okuma: 175,452 kay\u0131t \u00b7 ilk #123,200,030 \u2192 son #128,178,766",
+  "canl\u0131 imaj-okuma (v378m ring 400k): 400,000 kay\u0131t \u00b7 ilk #118,564,339 \u2192 son #128,178,766",
+  "kar\u015f\u0131la\u015ft\u0131rma penceresi: #123,200,030 \u2192 #128,178,817 (4,978,787 talimat)",
+  "",
+  "\u0130MAJ-OKUMA KAR\u015eILA\u015eTIRMASI: 175,452 insn birebir / 175,452 insn \u2014 0 adres \u00b7 0 \u00e7okluk \u00b7 0 de\u011fer fark\u0131 \u00b7 yaln\u0131z-motor 0 \u00b7 yaln\u0131z-canl\u0131 0",
+  "   kay\u0131t toplam\u0131: motor 175,452 \u00b7 canl\u0131 175,452 (pencere i\u00e7i)",
+  "MBW/FL/MAGIC_RET b\u00f6lgesi (#128,141,565+): 1379 insn birebir \u00b7 0 fark \u00b7 kay\u0131t motor 1379 / canl\u0131 1379",
+  "",
+  "determinizm v378m \u2194 v378l \u00b7 keylog    : \u2713 B\u0130REB\u0130R (179,141 bayt)",
+  "determinizm v378m \u2194 v378l \u00b7 son_yazma : \u2713 B\u0130REB\u0130R (10,615,478 bayt)",
+  "determinizm v378m \u2194 v378l \u00b7 son_okuma : \u2713 B\u0130REB\u0130R (10,079,804 bayt)",
+  "determinizm v378m \u2194 v378l \u00b7 eips      : \u2713 B\u0130REB\u0130R (161,728 bayt)",
+  "determinizm v378m \u2194 v378l \u00b7 api       : \u2713 B\u0130REB\u0130R (1,007 bayt)",
+  "",
+  "ko\u015fu-\u00e7apraz v378m \u2194 v378m-run1 \u00b7 keylog    : \u2713 B\u0130REB\u0130R",
+  "ko\u015fu-\u00e7apraz v378m \u2194 v378m-run1 \u00b7 son_yazma : \u2713 B\u0130REB\u0130R",
+  "ko\u015fu-\u00e7apraz v378m \u2194 v378m-run1 \u00b7 son_okuma : \u2713 B\u0130REB\u0130R",
+  "ko\u015fu-\u00e7apraz v378m \u2194 v378m-run1 \u00b7 eips      : \u2713 B\u0130REB\u0130R",
+  "ko\u015fu-\u00e7apraz v378m \u2194 v378m-run1 \u00b7 api       : \u2713 B\u0130REB\u0130R",
+  "",
+  "H\u00dcK\u00dcM: \u0130maj-b\u00f6lge okuma kanal\u0131: pencere i\u00e7inde 175,452/175,452 insn birebir, 0 fark \u2014 motorun img_read modeli (DUMP+statik imaj servisli veri-okumalar\u0131) canl\u0131 v378m ko\u015fusunun imaj okumalar\u0131yla kay\u0131t-d\u00fczeyinde \u00d6RT\u00dc\u015e\u00dcYOR. Bu, okuma kan\u0131t\u0131n\u0131 y\u0131\u011f\u0131n (193,770) + imaj (175,452) olarak ikiye katlar; kurulum\u2192MAGIC_RET talimat-d\u00fczeyi art\u0131k kl + yazma + y\u0131\u011f\u0131n-okuma + \u0130MAJ-OKUMA + ring + EIPS + yazma\u00e7 + API + mesaj kanallar\u0131n\u0131n TAMAMINDA be\u015f canl\u0131 kopyaya kar\u015f\u0131 kan\u0131tl\u0131."
+ ]
+}

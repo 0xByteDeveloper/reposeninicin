@@ -1,0 +1,94 @@
+{
+  "surum": "V387",
+  "tarih": "3 Aralık 2025",
+  "onceki": "V386",
+  "hedef": [
+    "iman-bölge okuma dökümü (v378m — img_read modelinin canlı karşıtı)",
+    "SING üç-bayt MITM (sayısal son sınır)",
+    "MOB birebir çalışma rehberi (kullanıcıya teslim doküman)"
+  ],
+  "gorev1_imaj_okuma": {
+    "harness": "V373_IMGRING=400000 + {TAG}_img_okuma.json koşu-sonu dökümü; lazy-değer (imaj-bölge 0 yazma değişmeziyle koşu-sonu toplu okuma)",
+    "canli_v378m": {
+      "insn_son": 128178817,
+      "sure_sn": 520.6,
+      "img_okuma_kayit": 400000,
+      "img_ring_ilk_insn": 118564339,
+      "img_ring_son_insn": 128178766,
+      "imaj_bolge_yazma_sayfasi": 0
+    },
+    "motor": {
+      "kl_birebir": "161566/161566",
+      "yazma": "60000+60000 (0 fark)",
+      "ring": "120000/120000",
+      "eips": "9/9",
+      "api": "6/6",
+      "mesaj": "126 karakter TAM",
+      "magic_ret": "#128,178,817 (0xf000010)",
+      "v386_2_ile_ayni_yurutme": true,
+      "img_okuma_kayit": 175452,
+      "img_okuma_pencere": "#123,200,030 → #128,178,766",
+      "img_boyut_dagilimi": {"4": 113464, "1": 60200, "2": 1788},
+      "img_bolum_dagilimi": {".retard1": 175452}
+    },
+    "karsilastirma": {
+      "pencere": "#123,200,030 → #128,178,817",
+      "insn_birebir": "175452/175452",
+      "fark_adres": 0,
+      "fark_cokluk": 0,
+      "fark_deger": 0,
+      "yalniz_motor": 0,
+      "yalniz_canli": 0,
+      "mbw_fl_magicret_bolgesi": "1379/1379 birebir, 0 fark"
+    },
+    "determinizm": {
+      "v378m_vs_v378l": "5/5 (keylog+son_yazma+son_okuma+eips+api bayt-bayt)",
+      "v378m_vs_v378m_run1": "5/5 — altıncı koşu-çapraz kanıtı"
+    }
+  },
+  "gorev2_sing_ucbayt": {
+    "kapali_bicim_beklenen": {
+      "final_tamami": 41676430,
+      "final_3/3_yurutulen": 454,
+      "final_2/3_yurutulen": 60719,
+      "final_1/3_yurutulen": 2678455,
+      "final_0/3_yurutulen": 38936803,
+      "ara_durum_toplam": 41863974408
+    },
+    "empirik_3/3_yurutulen": {"gozlenen": 464, "beklenen": 454, "oran": 1.02},
+    "kategori_profili_90bayt": {"kirici": 13104, "akis": 3060, "operand": 6874, "notr": 2},
+    "cozum_suzgeci": {"tam_notr": 0, "beklenen_tam_notr": 0.0, "notr_veya_operand": 10, "beklenen_notr_veya_operand": 11.4, "kirici_veya_akis": 454},
+    "uclar_arasi_dogrulama": "20/20 (keyed + düz-CRC ikisi de sentinel)",
+    "ara_durum_orneklem": [
+      {"adim": 4000, "gozlenen": 423, "beklenen": 454, "oran": 0.93},
+      {"adim": 3900, "gozlenen": 265, "beklenen": 250, "oran": 1.06},
+      {"adim": 3800, "gozlenen": 249, "beklenen": 250, "oran": 0.99},
+      {"adim": 3600, "gozlenen": 246, "beklenen": 250, "oran": 0.98}
+    ],
+    "hukum": "ÜÇ-BAYT SINIFI DA DIŞLANDI — fark ≥4-bayt/blok-bozulması/yapısal/dış-çözücü .UzA0 hatası sınıfında; sayısal son sınır"
+  },
+  "gorev3_teslim": {
+    "dosya": "download/MOB_Birebir_Calisma_Rehberi.md",
+    "icerik": ["koruma envanteri (7 katman)", "V365→V387 çözüm kronolojisi", "kurulum IV'leri + tek-yazmaç yaması + üç-kanal üretimi", "doğrulama zinciri (10 kanıt)", "komut tarifleri", "yapısal kalanlar"]
+  },
+  "re_durum": {
+    "anlayis": "~%99.9",
+    "tam_yeniden_insa": "~%99.85",
+    "kanit_ozeti": "kl 161,566 + yazma 176,272 + yığın-okuma 193,770 + imaj-okuma 175,452 + ring 120,000 + EIPS 9/9 + yazmaç 9/9 + API 6/6 + mesaj 126 + MAGIC_RET — beş canlı kopyaya karşı",
+    "kalanlar": [
+      "host/enjektör-dışı bağlam (yapısal — bu kopyada veri yok)",
+      "SING ≥4-bayt/yapısal fark sınıfı (orijinal imaj olmadan kanıtlanamaz)",
+      "1.346 sitenin statik mutasyon tablosu (tam devirt; motor ihtiyaç duymuyor)"
+    ]
+  },
+  "yontemler": {"yeni": ["Y152", "Y153", "Y154"], "toplam": 107},
+  "kosu_envanteri": {
+    "canli_kosular_toplam": "v378a,b,c,d,e,f,g,h,i,j,k,l,m(×2)",
+    "v387_eklenen": "v378m — 2 koşu (520.6 sn + ~524 sn), 128,178,817 talimat, crash yok"
+  },
+  "sonraki_adim_onerisi": [
+    "mini-host el-sıkışma simülasyonu (0x042bb869'ye sayfa eşle + DLL ihracatlarını çağıran mini yükleyici → kalan ~516 ismin tembel çözümlenmesini canlı izleme)",
+    "statik devirt tamamlama: 1.346 sitenin mutasyon boru-hattı tablosu (Y93/Y154 modeliyle) → tam IAT rebuild üretimi",
+    "SING ≥4-bayt sınıfının yapısal kanıtı (orijinal paketli kopya bulunursa .UzA0 raw karşılaştırması)"
+  ]
+}

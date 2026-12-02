@@ -1941,3 +1941,64 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   okuma yok; okuma kanalı da (yazma gibi) %100 birebir.
 - Ders: miss sayısı raporlanırken sınıfsız tek sayı VERME — üç sınıfın her
   biri için kapanış mekanizması ayrı kanıt ister.
+
+## YÖNTEM Y152 — İMAJ-BÖLGESİ KAYIT-DÜZEYİ OKUMA RİNGİ (img_read modelinin canlı karşıtı) (V387)
+- Sorun: motor her VERİ okumasını (addr, n) ile mem_read'ten geçirir ve
+  imaj bölgesi için img_read modeliyle (DUMP+statik imaj) servis eder; canlı
+  tarafta yalnız YIĞIN penceresi (0x2f6000-0x2f8000) kayıt-düzeyinde
+  loglanıyordu — imaj için sayfa-düzeyi sayaçlar vardı, kayıt yoktu. Okuma
+  kanıtının 'imaj yarısı' kanıtsızdı.
+- Çare: hook'a imaj bölgesi [BASE, BASE+0xC100000) ring'i ekle
+  (V373_IMGRING; (insn, addr, size) üçlüsü). KRİTİK simetri: unicorn'da
+  UC_HOOK_MEM_READ talimat-FETCH'te tetiklenmez; motor tarafında da fetch'ler
+  img_read_kur'dan geçer, mem_read'a girmez → iki taraf da SADECE veri
+  okumalarını görür, hizalama (insn, addr, boyut) birebir kurulur.
+- Kanıt: motor 175,452 imaj-okuma ↔ v378m canlı 175,452 — 175,452/175,452
+  insn birebir, 0 fark (adres+çokluk+değer); MBW/FL/MAGIC_RET bölgesi
+  1,379/1,379. Sayfa sayaçları (2.48M okuma, 367 sayfa) artık kayıt
+  düzeyinde temsil ediliyor.
+- Ders: kanca tabanlı kanıt tasarımında HER hook tipinin neyi GÖRMEDİĞİNİ
+  (fetch vs veri) iki tarafta da aynı doğrulamak — asimetri fark üretir,
+  model hatası değil.
+
+## YÖNTEM Y153 — SABİT-BÖLGE LAZY-DEĞER (değer yakalama maliyetini koşu-sonuna erteleme) (V387)
+- Sorun: 14.5M imaj okumasının HER birinde değer okumak (uc.mem_read) ve
+  eip almak (reg_read) kanca içi ~45 sn ekler — 10 dk'lık koşu bütçesini
+  aşırır.
+- Gözlem: imaj bölgesine koşu boyunca TEK YAZMA YOK (sayfa_yazma=0 —
+  kurulumdan sonra imaj sabit) ⟹ okuma anındaki değer == koşu sonundaki
+  değer.
+- Çare: hook yalnız (insn, addr, size) yazar (≈0.4 µs/kayıt); koşu sonunda
+  TEK toplu uc.mem_read ile değerler doldurulur; 'yazılan imaj sayfası: 0'
+  çıktısı değişmezin kanıtı olarak loglanır. Yanlış değer üretse motor
+  karşılaştırması (deger-farkı sınıfı) derhal yakalardı.
+- Ders: pahalı gözlemi, gözlemlenen büyüklüğün DEĞİŞMEZLİK kanıtıyla
+  (write-free bölge) erteleyebiliyorsan ertele — kanca sıcak yolunda
+  yalnız en ucuz kısmı tut.
+
+## YÖNTEM Y154 — ÜÇ-BAYT ÇATLAK SINIFININ DIŞLANMASI (kapalı-biçim yoğunluk + kısıtlı MITM tam sayım + kategori profili) (V387)
+- Sorun: 'bizim kopya orijinalden N bayt farklı' hipotezi N=1,2 dışlandıktan
+  sonra N=3 kalır; tam tarama C(4,017,3)×255³ ≈ 1.8×10¹⁷ kombinasyon —
+  arama imkânsız.
+- Çare iki katman:
+  (1) KAPALI-BİÇİM: her alt-aile için beklenen çözüm sayısı kombinatorik
+  hesapla (final tamamı: C·255³/2³² = 41,676,430; ara-durum:
+  C(4,018,4)·255³/2³² = 4.19×10¹⁰) — aile ZATEN saf gürültü yoğunluğunda;
+  'çözüm bulundu' olgusu kanıt taşımaz, bulunması kaçınılmazdır;
+  (2) EMPİRİK ANKRA: sayımı yapılabilir alt-aile (3/3-yürütülen 90 bayt,
+  C(90,3)=117,480 üçlü) MITM ile TAM sayılır — (p1,p2) çift-XOR tablosu bir
+  kez kurulur, p3 yalnız p2'den büyüklerde taranır; gözlenen 464 ↔ beklenen
+  454 (1.02×) → şans yoğunluğu DOĞRULANIR.
+- Kategori profili (Y148'in genişletilmesi): her delta dört sınıfa ayrılır —
+  kirici (mnemonic/boyut değişir) · akış-kırıcı (jmp/jcc/call op_str) ·
+  operand-değişimi · nötr (disasm birebir). 464 çözümün 454'ü kirici/akis'li,
+  tam-nötr 0 (beklenen ≈0), nötr+operand 10 ↔ 11.4 — akış-korumalı aday
+  YOK.
+- Ara-durum örneklemesi: 4 adımda 3SUM-XOR hedef sayımı (0.93×-1.06×) —
+  kapalı-biçimi doğrular.
+- Kanıt zinciri: hüküm = fark ≥4-bayt/yapısal/dış-çözücü hatası sınıfı —
+  sayısal son sınır. Örneklemler uçtan-uca doğrulanır (keyed+düz CRC ikisi
+  de sentinel, 20/20).
+- Ders: 'aranamayan uzay' için yoğunluk matematiği + 'aranabilen ankra
+  alt-aile' tam sayımı İKİSİ BİRLİKTE hüküm verir; tek başına ankra, aile
+  dışı hacmi temsil etmez, tek başına matematik empirik doğrulama taşımaz.
