@@ -1,0 +1,1523 @@
+{
+ "0x10b68116": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 5,
+  "son": "boru-son",
+  "son_t": "sub edx, 0x18ea7863",
+  "vip": [
+   275654576,
+   "add ebp, edx"
+  ]
+ },
+ "0x106fe89c": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "sub ecx, 0x329031fc",
+  "vip": null
+ },
+ "0x10bf2fb3": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx - 0x7fa01dba]",
+  "vip": [
+   280965045,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10b8d4b0": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "sub ecx, 0x329031fc",
+  "vip": null
+ },
+ "0x1073e136": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "sub ecx, 0x7fa01dba",
+  "vip": [
+   276029752,
+   "add ebp, ecx"
+  ]
+ },
+ "0x106fe8f2": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 2,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add edx, 0x1f5c0f29",
+  "vip": [
+   275769588,
+   "add ebp, edx"
+  ]
+ },
+ "0x10708112": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx + 0xa7909e9]",
+  "vip": [
+   275808532,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10b4c55c": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 5,
+  "son": "boru-son",
+  "son_t": "sub edx, 0x18ea7863",
+  "vip": [
+   280282465,
+   "add ebp, edx"
+  ]
+ },
+ "0x105bbeeb": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 12,
+  "son": "boru-son",
+  "son_t": "sub edx, 0x18ea7863",
+  "vip": [
+   274448121,
+   "add ebp, ecx"
+  ]
+ },
+ "0x1057aa14": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add ecx, 0xa7909e9",
+  "vip": [
+   274180632,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10b85935": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 5,
+  "son": "boru-son",
+  "son_t": "sub edx, 0x18ea7863",
+  "vip": [
+   280516923,
+   "add ebp, edx"
+  ]
+ },
+ "0x105fcb9d": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 2,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea edx, [edx + 0x1f5c0f29]",
+  "vip": [
+   274713503,
+   "add ebp, edx"
+  ]
+ },
+ "0x1077d0f6": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx + 0xa7909e9]",
+  "vip": [
+   280481461,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10ba0907": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 3,
+  "son": "bilinmeyen-cmp",
+  "son_t": "cmp edx, 0xc6c0697",
+  "vip": [
+   280627468,
+   "add ebp, edx"
+  ]
+ },
+ "0x10619af2": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 5,
+  "son": "boru-son",
+  "son_t": "sub edx, 0x18ea7863",
+  "vip": [
+   274832116,
+   "add ebp, edx"
+  ]
+ },
+ "0x10b8f052": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 2,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add edx, 0x1f5c0f29",
+  "vip": [
+   280555605,
+   "add ebp, edx"
+  ]
+ },
+ "0x1060266b": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add edx, 0x1f5c0f29",
+  "vip": [
+   274736753,
+   "add ebp, edx"
+  ]
+ },
+ "0x106da823": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add edx, 0x1f5c0f29",
+  "vip": [
+   275621938,
+   "add ebp, edx"
+  ]
+ },
+ "0x10584463": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add edx, 0x1f5c0f29",
+  "vip": [
+   274220145,
+   "add ebp, edx"
+  ]
+ },
+ "0x105ab02b": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "bilinmeyen-test",
+  "son_t": "test edx, 0x339a7be3",
+  "vip": [
+   274378806,
+   "add ebp, edx"
+  ]
+ },
+ "0x10b42c3b": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add edx, 0x1f5c0f29",
+  "vip": [
+   280243269,
+   "add ebp, edx"
+  ]
+ },
+ "0x10ba5ef3": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add edx, 0x1f5c0f29",
+  "vip": [
+   280649461,
+   "add ebp, edx"
+  ]
+ },
+ "0x1078c64a": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea edx, [edx + 0x1f5c0f29]",
+  "vip": [
+   276350541,
+   "add ebp, edx"
+  ]
+ },
+ "0x1060f7dd": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea edx, [edx + 0x1f5c0f29]",
+  "vip": [
+   274790367,
+   "add ebp, edx"
+  ]
+ },
+ "0x105f48d2": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 2,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx - 0x3a081084]",
+  "vip": [
+   274625141,
+   "add ebp, ecx"
+  ]
+ },
+ "0x105b7671": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 7,
+  "zincir_uzun": 8,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx - 0x3a081084]",
+  "vip": [
+   274080519,
+   "add ebp, eax"
+  ]
+ },
+ "0x10572574": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 7,
+  "zincir_uzun": 14,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx - 0x3a081084]",
+  "vip": [
+   274146684,
+   "add ebp, eax"
+  ]
+ },
+ "0x10764ea5": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 7,
+  "zincir_uzun": 20,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx - 0x3a081084]",
+  "vip": [
+   276188844,
+   "add ebp, eax"
+  ]
+ },
+ "0x10b44dce": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 7,
+  "zincir_uzun": 26,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx - 0x3a081084]",
+  "vip": [
+   280251865,
+   "add ebp, eax"
+  ]
+ },
+ "0x106bb731": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 7,
+  "zincir_uzun": 32,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx - 0x3a081084]",
+  "vip": [
+   275494710,
+   "add ebp, eax"
+  ]
+ },
+ "0x106bab22": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 7,
+  "zincir_uzun": 38,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx - 0x3a081084]",
+  "vip": [
+   280300314,
+   "add ebp, eax"
+  ]
+ },
+ "0x10be3d4c": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 7,
+  "zincir_uzun": 44,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx - 0x3a081084]",
+  "vip": [
+   280902991,
+   "add ebp, eax"
+  ]
+ },
+ "0x105bdb40": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 7,
+  "zincir_uzun": 50,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx - 0x3a081084]",
+  "vip": [
+   274455362,
+   "add ebp, eax"
+  ]
+ },
+ "0x106abd42": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 7,
+  "zincir_uzun": 56,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx - 0x3a081084]",
+  "vip": [
+   275430724,
+   "add ebp, eax"
+  ]
+ },
+ "0x106c8428": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 6,
+  "zincir_uzun": 6,
+  "son": "bilinmeyen-test",
+  "son_t": "test ebx, edi",
+  "vip": [
+   275547186,
+   "add ebp, eax"
+  ]
+ },
+ "0x105ceb0f": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 6,
+  "zincir_uzun": 6,
+  "son": "bilinmeyen-test",
+  "son_t": "test ebx, ecx",
+  "vip": [
+   274132020,
+   "add ebp, eax"
+  ]
+ },
+ "0x106ebb6f": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 4,
+  "zincir_uzun": 12,
+  "son": "bilinmeyen-test",
+  "son_t": "test ebx, ecx",
+  "vip": null
+ },
+ "0x105c406c": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 4,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add ecx, 0x230d2fd6",
+  "vip": [
+   274481262,
+   "add ebp, ecx"
+  ]
+ },
+ "0x106ec786": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 3,
+  "zincir_uzun": 6,
+  "son": "bilinmeyen-cmp",
+  "son_t": "cmp ebx, esp",
+  "vip": null
+ },
+ "0x10b6fa8b": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 3,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add ecx, 0x230d2fd6",
+  "vip": [
+   280427149,
+   "add ebp, ecx"
+  ]
+ },
+ "0x1058899a": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 3,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor ecx, 0x3599789e",
+  "vip": [
+   274237856,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10590c6b": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 4,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": [
+   274271341,
+   "add ebp, eax"
+  ]
+ },
+ "0x105b2cb9": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 2,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x786579d7",
+  "vip": [
+   274410684,
+   "add ebp, eax"
+  ]
+ },
+ "0x107200fe": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 4,
+  "zincir_uzun": 2,
+  "son": "bilinmeyen-cmp",
+  "son_t": "cmp eax, 0x3ef63860",
+  "vip": [
+   280562588,
+   "add ebp, eax"
+  ]
+ },
+ "0x106f4b04": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 3,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor ecx, 0x3599789e",
+  "vip": [
+   275729158,
+   "add ebp, ecx"
+  ]
+ },
+ "0x1077794d": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 4,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": [
+   275526811,
+   "add ebp, eax"
+  ]
+ },
+ "0x1076fd9e": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 5,
+  "zincir_uzun": 14,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": null
+ },
+ "0x105887c8": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 5,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx + 0x230d2fd6]",
+  "vip": [
+   275717521,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10629c88": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 3,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor ecx, 0x3599789e",
+  "vip": [
+   274898059,
+   "add ebp, ecx"
+  ]
+ },
+ "0x1059dcc7": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 4,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": [
+   274324681,
+   "add ebp, eax"
+  ]
+ },
+ "0x106d712b": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 2,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x786579d7",
+  "vip": [
+   275607853,
+   "add ebp, eax"
+  ]
+ },
+ "0x1078d67d": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 4,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": [
+   276354689,
+   "add ebp, eax"
+  ]
+ },
+ "0x106225bb": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 3,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor ecx, 0x3599789e",
+  "vip": [
+   274867645,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10594b60": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 4,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": [
+   280973133,
+   "add ebp, eax"
+  ]
+ },
+ "0x10565f84": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "add eax, 0x3f261e6c",
+  "vip": [
+   274096006,
+   "add ebp, eax"
+  ]
+ },
+ "0x105e3647": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 3,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x9ed7f21",
+  "vip": [
+   274609738,
+   "add ebp, eax"
+  ]
+ },
+ "0x10602781": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 5,
+  "son": "boru-son",
+  "son_t": "sub edx, 0x1ef6063a",
+  "vip": [
+   274737028,
+   "add ebp, edx"
+  ]
+ },
+ "0x1058d353": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 3,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x21950b27",
+  "vip": [
+   274256728,
+   "add ebp, eax"
+  ]
+ },
+ "0x105af190": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "add edx, 0x24fe7638",
+  "vip": [
+   274395544,
+   "add ebp, edx"
+  ]
+ },
+ "0x105b3e46": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 2,
+  "son": "lea-son",
+  "son_t": "lea edx, [edx + 0x4e0c2c2f]",
+  "vip": [
+   274415177,
+   "add ebp, edx"
+  ]
+ },
+ "0x106e279d": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 2,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor ecx, 0x3599789e",
+  "vip": [
+   275654567,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10789c53": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 2,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor ecx, 0x3599789e",
+  "vip": [
+   276339797,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10bdb8ce": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea edx, [edx + 0x27250b4c]",
+  "vip": [
+   280869072,
+   "add ebp, edx"
+  ]
+ },
+ "0x106fcc36": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 2,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor ecx, 0x3599789e",
+  "vip": [
+   275762232,
+   "add ebp, ecx"
+  ]
+ },
+ "0x1069fd4c": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 4,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": [
+   275381585,
+   "add ebp, eax"
+  ]
+ },
+ "0x10581901": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "sub ecx, 0x180d074a",
+  "vip": [
+   274209032,
+   "add ebp, ecx"
+  ]
+ },
+ "0x105bd0a8": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add eax, 0x594f3148",
+  "vip": [
+   274452659,
+   "add ebp, eax"
+  ]
+ },
+ "0x10748c75": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 2,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor ecx, 0x3599789e",
+  "vip": [
+   276073592,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10592db6": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 2,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor ecx, 0x3599789e",
+  "vip": [
+   274279867,
+   "add ebp, ecx"
+  ]
+ },
+ "0x1078d923": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x7a59131a",
+  "vip": [
+   276355368,
+   "add ebp, eax"
+  ]
+ },
+ "0x1060f47d": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 2,
+  "zincir_uzun": 16,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x7a59131a",
+  "vip": null
+ },
+ "0x107080ca": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 2,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add ecx, 0x230d2fd6",
+  "vip": [
+   275808461,
+   "add ebp, ecx"
+  ]
+ },
+ "0x105ab0ed": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 3,
+  "zincir_uzun": 7,
+  "son": "boru-son",
+  "son_t": "add ecx, 0x230d2fd6",
+  "vip": null
+ },
+ "0x1055f93f": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 3,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "add ecx, 0x230d2fd6",
+  "vip": [
+   276325331,
+   "add ebp, ecx"
+  ]
+ },
+ "0x106b0af1": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 2,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor ecx, 0x3599789e",
+  "vip": [
+   275450615,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10554dbd": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 3,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": [
+   274025920,
+   "add ebp, eax"
+  ]
+ },
+ "0x1059a376": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x786579d7",
+  "vip": [
+   274310009,
+   "add ebp, eax"
+  ]
+ },
+ "0x10578f7a": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 3,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": [
+   274173820,
+   "add ebp, eax"
+  ]
+ },
+ "0x106d2bfe": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x7a59131a",
+  "vip": [
+   275590144,
+   "add ebp, eax"
+  ]
+ },
+ "0x10b91295": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 3,
+  "son": "boru-son",
+  "son_t": "add eax, 0x51fc5445",
+  "vip": [
+   280564375,
+   "add ebp, eax"
+  ]
+ },
+ "0x105a3520": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 2,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor ecx, 0x3599789e",
+  "vip": [
+   274347298,
+   "add ebp, ecx"
+  ]
+ },
+ "0x106d5dfb": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 3,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": [
+   275602944,
+   "add ebp, eax"
+  ]
+ },
+ "0x1076bc92": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x21ef5367",
+  "vip": [
+   276216987,
+   "add ebp, eax"
+  ]
+ },
+ "0x1056707d": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 3,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": [
+   274100354,
+   "add ebp, eax"
+  ]
+ },
+ "0x105a4d4c": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 3,
+  "zincir_uzun": 14,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": null
+ },
+ "0x105a4d93": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 3,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx + 0x230d2fd6]",
+  "vip": [
+   274353557,
+   "add ebp, ecx"
+  ]
+ },
+ "0x1059e934": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 2,
+  "zincir_uzun": 2,
+  "son": "bilinmeyen-test",
+  "son_t": "test edx, ebx",
+  "vip": null
+ },
+ "0x107276d5": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 2,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx + 0x230d2fd6]",
+  "vip": [
+   275936987,
+   "add ebp, ecx"
+  ]
+ },
+ "0x105c18d1": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x786579d7",
+  "vip": [
+   274471123,
+   "add ebp, eax"
+  ]
+ },
+ "0x10581ea8": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 3,
+  "zincir_uzun": 20,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x3ad753a1",
+  "vip": null
+ },
+ "0x107877c8": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 3,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx + 0x230d2fd6]",
+  "vip": [
+   276330443,
+   "add ebp, ecx"
+  ]
+ },
+ "0x10b44a0a": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 4,
+  "zincir_uzun": 7,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx + 0x230d2fd6]",
+  "vip": null
+ },
+ "0x10631aed": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 4,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx + 0x230d2fd6]",
+  "vip": [
+   274930422,
+   "add ebp, ecx"
+  ]
+ },
+ "0x1056cf00": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x786579d7",
+  "vip": [
+   274124550,
+   "add ebp, eax"
+  ]
+ },
+ "0x10550f48": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 2,
+  "zincir_uzun": 7,
+  "son": "boru-son",
+  "son_t": "add ecx, 0x230d2fd6",
+  "vip": null
+ },
+ "0x10746911": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 2,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx + 0x230d2fd6]",
+  "vip": [
+   276064537,
+   "add ebp, ecx"
+  ]
+ },
+ "0x105ff2d6": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x786579d7",
+  "vip": [
+   274723544,
+   "add ebp, eax"
+  ]
+ },
+ "0x10b8a230": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "sub ecx, 0x27087dff",
+  "vip": [
+   280535602,
+   "add ebp, ecx"
+  ]
+ },
+ "0x106c8996": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x786579d7",
+  "vip": [
+   275548569,
+   "add ebp, eax"
+  ]
+ },
+ "0x10b84d7b": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "bilinmeyen-test",
+  "son_t": "test eax, 0x32da565f",
+  "vip": [
+   280513920,
+   "add ebp, eax"
+  ]
+ },
+ "0x10bbb5bf": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x786579d7",
+  "vip": [
+   280737217,
+   "add ebp, eax"
+  ]
+ },
+ "0x10bded7a": {
+  "reg": "edx",
+  "yazar": "xor ebx, edx",
+  "adet": 2,
+  "zincir_uzun": 7,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx + 0x230d2fd6]",
+  "vip": null
+ },
+ "0x105a7eb8": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 2,
+  "zincir_uzun": 1,
+  "son": "lea-son",
+  "son_t": "lea ecx, [ecx + 0x230d2fd6]",
+  "vip": [
+   274366145,
+   "add ebp, ecx"
+  ]
+ },
+ "0x106f4e3c": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x786579d7",
+  "vip": [
+   275729987,
+   "add ebp, eax"
+  ]
+ },
+ "0x105c51ee": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x786579d7",
+  "vip": [
+   274485750,
+   "add ebp, eax"
+  ]
+ },
+ "0x1074c891": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "add eax, 0x3f261e6c",
+  "vip": [
+   276088982,
+   "add ebp, eax"
+  ]
+ },
+ "0x10b78810": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 3,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x9ed7f21",
+  "vip": [
+   280463378,
+   "add ebp, eax"
+  ]
+ },
+ "0x105e25a5": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "add eax, 0x3f261e6c",
+  "vip": [
+   274605479,
+   "add ebp, eax"
+  ]
+ },
+ "0x106be3d8": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 3,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x9ed7f21",
+  "vip": [
+   275506141,
+   "add ebp, eax"
+  ]
+ },
+ "0x105f46a8": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x7a59131a",
+  "vip": [
+   274078600,
+   "add ebp, eax"
+  ]
+ },
+ "0x10bb390d": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x7a59131a",
+  "vip": [
+   280705295,
+   "add ebp, eax"
+  ]
+ },
+ "0x105db5a6": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "add eax, 0x3f261e6c",
+  "vip": [
+   274576815,
+   "add ebp, eax"
+  ]
+ },
+ "0x1075fb7b": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 3,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x9ed7f21",
+  "vip": [
+   276167555,
+   "add ebp, eax"
+  ]
+ },
+ "0x1055cb29": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x7a59131a",
+  "vip": [
+   274058031,
+   "add ebp, eax"
+  ]
+ },
+ "0x1056f796": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x7a59131a",
+  "vip": [
+   274134938,
+   "add ebp, eax"
+  ]
+ },
+ "0x106db2b3": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "add eax, 0x3f261e6c",
+  "vip": [
+   275624630,
+   "add ebp, eax"
+  ]
+ },
+ "0x1056bbfb": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x786579d7",
+  "vip": [
+   274119678,
+   "add ebp, eax"
+  ]
+ },
+ "0x1074286a": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x131653ee",
+  "vip": [
+   276047980,
+   "add ebp, eax"
+  ]
+ },
+ "0x1058fc1c": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "add eax, 0x3f261e6c",
+  "vip": [
+   274267167,
+   "add ebp, eax"
+  ]
+ },
+ "0x10bf50df": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 3,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x9ed7f21",
+  "vip": [
+   280973541,
+   "add ebp, eax"
+  ]
+ },
+ "0x10745a15": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "add eax, 0x3f261e6c",
+  "vip": [
+   276060695,
+   "add ebp, eax"
+  ]
+ },
+ "0x105b1043": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 3,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x9ed7f21",
+  "vip": [
+   274403412,
+   "add ebp, eax"
+  ]
+ },
+ "0x1076b3f0": {
+  "reg": "ecx",
+  "yazar": "xor ebx, ecx",
+  "adet": 1,
+  "zincir_uzun": 1,
+  "son": "boru-son",
+  "son_t": "sub ecx, 0x43fc7913",
+  "vip": [
+   276214772,
+   "add ebp, ecx"
+  ]
+ },
+ "0x1077a5f8": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x7a59131a",
+  "vip": [
+   276276730,
+   "add ebp, eax"
+  ]
+ },
+ "0x1075f552": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "add eax, 0x3f261e6c",
+  "vip": [
+   276165973,
+   "add ebp, eax"
+  ]
+ },
+ "0x10775777": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 3,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x9ed7f21",
+  "vip": [
+   276256634,
+   "add ebp, eax"
+  ]
+ },
+ "0x10742491": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x7a59131a",
+  "vip": [
+   276046995,
+   "add ebp, eax"
+  ]
+ },
+ "0x105df891": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x7a59131a",
+  "vip": [
+   274593945,
+   "add ebp, eax"
+  ]
+ },
+ "0x105ceb02": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 4,
+  "son": "boru-son",
+  "son_t": "add eax, 0x3f261e6c",
+  "vip": [
+   274524932,
+   "add ebp, eax"
+  ]
+ },
+ "0x10bf8433": {
+  "reg": "eax",
+  "yazar": "xor ebx, eax",
+  "adet": 1,
+  "zincir_uzun": 2,
+  "son": "boru-son",
+  "son_t": "xor eax, 0x131653ee",
+  "vip": [
+   280986677,
+   "add ebp, eax"
+  ]
+ }
+}

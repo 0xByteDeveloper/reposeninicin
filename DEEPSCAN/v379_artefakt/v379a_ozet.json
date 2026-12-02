@@ -1,0 +1,15 @@
+{
+ "tag": "v379a",
+ "dll": "metin2-mobware-v3.dll",
+ "olay": "KO\u015eU-SONU (mesaj olay\u0131 YOK \u2014 ya ge\u00e7ti ya ba\u015fka yoldan bitti)",
+ "olay_insn": 128102513,
+ "olay_metin": "",
+ "insn": 128102513,
+ "crash": "FETCH-UNMAPPED 0x00003000 (EIP 0x00002f6e) \u2014 kontrol kayb\u0131",
+ "pivot_sonuc": null,
+ "oep_adaylari": [],
+ "sync": [],
+ "zfpf": 0,
+ "iat_yaz": [],
+ "eax": "0x7f9a"
+}

@@ -1303,3 +1303,85 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   işaretçisinden/tohumdan gelmek zorundadır (bölge-statikliği yeniden test edilmeli).
 - Ders: kanca tabanlı gözlemlerin kapsamını kurulum aşamasıyla ayır — 'gözlemedim'
   ile 'olmadı' arasındaki fark, kancanın takılma anına göredir.
+
+## YÖNTEM Y97 — GERİYE-TILING DISASSEMBLY ve SINIRI (V379, v379_gorev1a)
+- 1.656 EBX-yazar için yazıcıdan geriye tüm başlangıç ofsetleri denenir, eip'e TAM
+  ulaşan en uzun düzgün decoding zinciri boru hattı olarak alınır.
+- Sonuç: 1.081 sitede boru çıktı ama %53'ünde `rol reg,cl` (dinamik sayı) ve
+  jmp-merkezli SAÇILMA tespit edildi — mutasyon kodu kısa jmp'lerle ADRES ADRES
+  dağıtılmış; doğrusal pencere = yürütülen yol DEĞİL.
+- Ders: geriye-tiling yalnız 'düz akış' kanıtıdır; jmp/koşullu görünürse zinciri
+  STATİK değil İZ'den (ring) çıkar (→Y98).
+
+## YÖNTEM Y98 — İZ-TABANLI GERİ-VERİAKIŞI (ring dilimleme) (V379, v379_gorev1c/d/f/g)
+- Yazar talimatından ring'de (yürütülen iz) geriye yürü; hedef yazmacı yazan
+  talimatları topla; `mov reg,[esi]` yüklemesine ulaşınca dur.
+- Kritik kurallar: (1) karışım (`xor reg,ebx`) takibi DEĞİŞTİRMEZ — reg'in önceki
+  değerini izlemeye devam (yükleme yukarıda); (2) esi-güncelleme yüklemeden önce
+  VEYA sonra olabilir (pre-dec dword / post-inc bayt) — ikisini de ara;
+  (3) alt-yazmaç yazarları (xor bl,cl) ALT yazmaç zinciri olarak izlenir.
+- 130 walk sitesi → 50 semantik şekil: mutasyon = az sayıda semantik borunun
+  yüzlerce kod-kopyası. Motorun birimi 'site' değil 'şekil × kopya'.
+- Ders: veri-akışı sorusu varsa cevap izdedir; statik disassembly sadece iz
+  yoksa (henüz yürütülmemiş fazlar) ikinci seçenektir.
+
+## YÖNTEM Y99 — BİRLEŞİK ZİNCİR DEĞERLENDİRİCİSİ = STATİK DEVİRRT ÇEKİRDEĞİ (V379, v379_gorev1g/2b)
+- Dilimlenmiş zincir mini x86 değerlendiricide koşar: yükleme (mov/movzx/movsx
+  [esi]/[edi], bayt/kelime/dword), karışım, rol/ror/bswap/not/neg/inc/dec/add/sub/
+  xor/lea/btc/bts/btr/xchg/imul + alt-yazmaç maskeleri.
+- DOĞRULAMA ÖLÇEĞİ: adım adım k-zinciri (EBX) birebir — 361/361 slot fazı +
+  214/214 bytecode fazı; final k = 0xf3faa6e0 (zehir) saf statik hesap.
+- İki mod: (a) statik-imaj modu (D=[esi] imajdan); (b) değer-enjekte modu
+  (D=kdf_reads kaydından — işaretçi takibi olmayan fazlar için).
+- Ders: devirt'in kanıtı 'model doğru' değil 'TÜM adımlar birebir' olmalı;
+  tek adım bile yanlışsa model eksik demektir.
+
+## YÖNTEM Y100 — ÜÇ-KANALLI MODEL DOĞRULAMASI (daireselliği önleme) (V379, v379_gorev1b)
+- V378'in delta modeli (Y93) anahtarsızdı ve EBP_before'u KENDİ modelinden geri
+  türetmişti (dairesel). Düzeltme: EBP_before/keylog'dan, delta=EBP-farkından
+  GÖZLEM; model yalnızca hesaplar.
+- Üç kanal birden: (1) doğal delta 0x00614e3a = EBP ilerlemesi; (2) flip delta
+  0x40614e3a XOR-farkı 0x40000000 = gözlenen EBX etkisi; (3) flip hedef
+  0x50bc3f64 = v378a çöküş adresi BİREBİR. Doğru model: delta = pipeline(D^k).
+- Ders: 'doğrulandı' iddiasından önce hangi değerler GÖZLEMLENDİ hangileri
+  MODELDEN TÜRETİLDİ ayrıştır — türetilen değerle model doğrulamak daireseldir.
+
+## YÖNTEM Y101 — FAZ-GENELLEŞME TESTİ (çift-akış keşfi) (V379, v379_gorev2a/2b)
+- Motor yeni fazda ilk denemede 214/214 BAŞARISIZ → nedenler: (1) bytecode fazı
+  İKİ akış taşır (EDI dword + ESI bayt, aynı bölge dönüşümlü [dword][bayt]);
+  (2) ESI post-increment (yüklemesi esi_log-1'den); (3) dword boruları anahtarsız,
+  bayt boruları anahtarlı (xor al,bl); (4) değerlendiricide R[ebx]=0 bug'ı.
+- Her düzeltme tek kayıtla doğrulandı → 214/214. Faz-bağımsızlık ancak böyle
+  kanıtlanır: aynı motor, farklı akış-kuralları.
+- Ders: 'motor geneldir' iddiası yeni fazda %100 başarıyla test edilmeden
+  söylenemez; başarısızlık türleri (adres mi değer mi karışım mı) teşhis motorudur.
+
+## YÖNTEM Y102 — ÇOKLU-ÖRNEK KARMAŞASI (hash sitesi bölge doğrulaması) (V379, v379_gorev4)
+- V377'nin 'hash2 koşular-arası değişiyor' bulgusu: ölçüm noktası 0x1060b356
+  birden çok hash ÖRNEĞİ tarafından paylaşılıyor (farklı girdi bölgeleri:
+  0x106c1d3c, 0x1078488a, 0x10719ff1). mkey11/12 penceresi farklı örnek yakalamış.
+- ÇÖZÜM: hash2'nin KENDİ okuma dizisi çıkarılır (eip=0x105824db) → 1.653 okuma
+  adres+değer İKİ koşuda birebir, 1653/1653 statik imaj eşleşmesi → hash2 saf
+  statik hesap; koşu farkı ölçüm artefaktı.
+- BONUS: walk reset'i (mov ebx,esi) k@verdict'i TÜM yukarı-akış pertürbasyonlarından
+  bağımsızlaştırır (mkey11'de EBX erken zehir değerine değdi, reset sildi).
+- Ders: paylaşılan kod sitesi gözlemi ASLA tek başına kimlik kanıtı değildir —
+  girdi İŞARETÇİSİ bölgesini de doğrula; 'aynı site' ≠ 'aynı hesap'.
+
+## YÖNTEM Y103 — SENTİNEL FLIP-TARAMASI (tek-bayt dışlama kanıtı) (V379, v379_gorev5)
+- Ara-sentinel (0x6a8864dd) hipotezi tümevarımsız test edilir: her konum × her
+  değer için tam-zincir simülasyon (bit-flip 32.136 + tam-değer 1.024.335, numpy
+  vektörel 255 durum paralel) → sentinel HİÇBİR tek-bayt değişiminde doğmuyor.
+- HÜKÜM: çatlak kanıtlanmış ≥2 bayt (çoklu-bayt) — derleyici/yapı farkı hipotezini
+  (V378 Görev 3: mutasyonlu handler kodu bölgesi) destekler.
+- Ders: 'bulamadım' sonuçlarını da sayısallaştır — dışlama (exclusion) kanıtı,
+  pozitif bulgu kadar RE-intelligence üretir ve sonraki arama uzayını küçültür.
+
+## YÖNTEM Y104 — MINIHOST RET-SONDASI (tek-yönlü sözleşme karakterizasyonu) (V379, v379a)
+- El-sıkışma adresine (0x042bb869) sayfa eşle + 0xC3 (ret) doldur (V373_MINIHOST
+  ortam değişkeni) → DLL'in devrettiği kontrolün yazmaç dökümü + ret'e tepkisi.
+- Sonuç: sözleşme PARAMETRELİ ama DÖNÜŞSÜZ — EAX=0 (durum), EDX=hash2-sonucu
+  (0x28381adf), ESI=verdict-slotu, EBX=evrimleşmiş anahtar, ECX=dispatch-delta'sı;
+  yığın tepesi 0 (dönüş adresi YOK). ret → 0x00000000 null-yürüyüşü → 0x3000.
+- Ders: eksik bağlamı (host EXE) yapay-en-basit-davranışla doldurursan ölçtüğün
+  şey 'protokol beklentisi'dir: kabul/red ölümdür, sözleşme parametreleri kalır.

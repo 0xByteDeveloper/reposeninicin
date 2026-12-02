@@ -1643,6 +1643,19 @@ def main():
     h.uc.hook_del(h.hook_code)
     h.uc.hook_add(UC_HOOK_CODE, cb)
 
+    # --- V379: MINIHOST — enjektör el-sıkışma bölgesine sayfa eşle + ret doldur ---
+    MINIHOST = os.environ.get('V373_MINIHOST', '')
+    if MINIHOST:
+        try:
+            mh_adr = int(MINIHOST, 16)
+            mh_taban = mh_adr & ~0xFFF
+            h.uc.mem_map(mh_taban, 0x2000)
+            h.uc.mem_write(mh_taban, b'\xC3' * 0x2000)   # her adres ret
+            log_yaz(f"[V379] MINIHOST: 0x{mh_taban:08x}+0x2000 eşlendi, ret (0xC3) dolduruldu — "
+                    f"el-sıkışma 0x{mh_adr:08x} artık yakalanabilir")
+        except Exception as e:
+            log_yaz(f"[V379] MINIHOST hatası: {e}")
+
     # --- KOŞU ---
     t0 = time.time()
     h.run(h.pe.entry_rva, max_insn=bütçe)

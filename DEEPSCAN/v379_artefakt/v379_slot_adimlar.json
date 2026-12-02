@@ -1,0 +1,6462 @@
+[
+ {
+  "insn": 128056263,
+  "site": 274680018,
+  "esi": 274816988,
+  "delta": 4289906262,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 4023622070,
+  "ebp": 280699527,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "not ecx",
+   "rol ecx, 1",
+   "lea ecx, [ecx - 0x3a081084]",
+   "bswap ecx"
+  ]
+ },
+ {
+  "insn": 128056290,
+  "site": 280823182,
+  "esi": 274816987,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4023622046,
+  "ebp": 275638493,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128056314,
+  "site": 274429553,
+  "esi": 274816983,
+  "delta": 5251218,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4018387212,
+  "ebp": 275638493,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ah, al",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128056349,
+  "site": 280889793,
+  "esi": 274816982,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4018387232,
+  "ebp": 280889711,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128056364,
+  "site": 274146676,
+  "esi": 274816978,
+  "delta": 4290377533,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 272256541,
+  "ebp": 280889711,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128056391,
+  "site": 276300009,
+  "esi": 274816977,
+  "delta": 8,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 272256533,
+  "ebp": 276299948,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128056409,
+  "site": 276188837,
+  "esi": 274816973,
+  "delta": 4386923,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 276348542,
+  "ebp": 276299948,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128056440,
+  "site": 274232370,
+  "esi": 274816972,
+  "delta": 52,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 276348490,
+  "ebp": 280686871,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128056461,
+  "site": 280251854,
+  "esi": 274816968,
+  "delta": 4288775446,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4023991132,
+  "ebp": 280686871,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ax, bp",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128056493,
+  "site": 274495089,
+  "esi": 274816967,
+  "delta": 60,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4023991136,
+  "ebp": 274495021,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128056512,
+  "site": 275494705,
+  "esi": 274816963,
+  "delta": 4294551387,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 270572603,
+  "ebp": 274495021,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128056542,
+  "site": 274079180,
+  "esi": 274816962,
+  "delta": 48,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 270572555,
+  "ebp": 274079112,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128056562,
+  "site": 275491618,
+  "esi": 274816958,
+  "delta": 6693340,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 273071575,
+  "ebp": 274079112,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128056593,
+  "site": 275379244,
+  "esi": 274816957,
+  "delta": 20,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 273071555,
+  "ebp": 280772452,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128056616,
+  "site": 280902988,
+  "esi": 274816953,
+  "delta": 4288999729,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4024585458,
+  "ebp": 280772452,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128056650,
+  "site": 280927899,
+  "esi": 274816952,
+  "delta": 28,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4024585454,
+  "ebp": 274804885,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128056674,
+  "site": 274455360,
+  "esi": 274816948,
+  "delta": 669394,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4024990268,
+  "ebp": 274804885,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128056701,
+  "site": 275474340,
+  "esi": 274816947,
+  "delta": 12,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4024990256,
+  "ebp": 275474279,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128056717,
+  "site": 275430722,
+  "esi": 274816943,
+  "delta": 4294289219,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 270392691,
+  "ebp": 275474279,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128056746,
+  "site": 274796266,
+  "esi": 274816942,
+  "delta": 32,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 270392659,
+  "ebp": 274796202,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128056765,
+  "site": 275547176,
+  "esi": 274816938,
+  "delta": 4294903886,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4024620317,
+  "ebp": 274796202,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128056796,
+  "site": 274732876,
+  "esi": 274816937,
+  "delta": 4,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4024620313,
+  "ebp": 274732792,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128056816,
+  "site": 274524943,
+  "esi": 274816933,
+  "delta": 959548,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4025250085,
+  "ebp": 274732792,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128056840,
+  "site": 275692399,
+  "esi": 274816929,
+  "delta": 647743134,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3380066235,
+  "ebp": 275692340,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128056868,
+  "site": 274481260,
+  "esi": 274816925,
+  "delta": 4293497899,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 916333456,
+  "ebp": 275692340,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6"
+  ]
+ },
+ {
+  "insn": 128056898,
+  "site": 275695494,
+  "esi": 274816921,
+  "delta": 275598722,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 653487634,
+  "ebp": 274222943,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128056924,
+  "site": 280427147,
+  "esi": 274816917,
+  "delta": 4294859666,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3641521536,
+  "ebp": 274222943,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6"
+  ]
+ },
+ {
+  "insn": 128056952,
+  "site": 280302108,
+  "esi": 274816916,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3641521576,
+  "ebp": 274115313,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128056980,
+  "site": 274237850,
+  "esi": 274816912,
+  "delta": 116499,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3641504443,
+  "ebp": 274115313,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128057020,
+  "site": 274271339,
+  "esi": 274816908,
+  "delta": 1406681,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3642328162,
+  "ebp": 274231812,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "test ax, 0x9f3",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128057047,
+  "site": 280823182,
+  "esi": 274816907,
+  "delta": 36,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3642328134,
+  "ebp": 275638493,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128057071,
+  "site": 274429553,
+  "esi": 274816903,
+  "delta": 696756,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3641910770,
+  "ebp": 275638493,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ah, al",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128057101,
+  "site": 274410681,
+  "esi": 274816899,
+  "delta": 4438542,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3645939708,
+  "ebp": 276335249,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7"
+  ]
+ },
+ {
+  "insn": 128057133,
+  "site": 275906814,
+  "esi": 274816895,
+  "delta": 115920,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3645987628,
+  "ebp": 280773791,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp eax, edi",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "cmp eax, 0x3ef63860",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128057165,
+  "site": 280889793,
+  "esi": 274816894,
+  "delta": 56,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3645987604,
+  "ebp": 280889711,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128057180,
+  "site": 274146676,
+  "esi": 274816890,
+  "delta": 4290222040,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 652659916,
+  "ebp": 280889711,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128057204,
+  "site": 274602802,
+  "esi": 274816889,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 652659940,
+  "ebp": 276144455,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128057235,
+  "site": 275729156,
+  "esi": 274816885,
+  "delta": 120743,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 652680003,
+  "ebp": 276144455,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128057279,
+  "site": 276265293,
+  "esi": 274816881,
+  "delta": 34750,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 652713213,
+  "ebp": 276265198,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "test ax, bp",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128057326,
+  "site": 276188837,
+  "esi": 274816876,
+  "delta": 4294143682,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3642028607,
+  "ebp": 276299948,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128057348,
+  "site": 276233630,
+  "esi": 274816872,
+  "delta": 277036087,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3382169096,
+  "ebp": 275476334,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128057370,
+  "site": 274237384,
+  "esi": 274816868,
+  "delta": 216006,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3381953998,
+  "ebp": 275476334,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128057402,
+  "site": 275692399,
+  "esi": 274816864,
+  "delta": 275598726,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3657025608,
+  "ebp": 275692340,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128057430,
+  "site": 274481260,
+  "esi": 274816860,
+  "delta": 4293730035,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 638899899,
+  "ebp": 275692340,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6"
+  ]
+ },
+ {
+  "insn": 128057457,
+  "site": 280821961,
+  "esi": 274816859,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 638899859,
+  "ebp": 274455079,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128057480,
+  "site": 274898056,
+  "esi": 274816855,
+  "delta": 4294951666,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3656062049,
+  "ebp": 274455079,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128057523,
+  "site": 274324679,
+  "esi": 274816851,
+  "delta": 6247422,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3652470687,
+  "ebp": 274439449,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128057554,
+  "site": 274232370,
+  "esi": 274816850,
+  "delta": 32,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3652470719,
+  "ebp": 280686871,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128057575,
+  "site": 280251854,
+  "esi": 274816846,
+  "delta": 4294729463,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 642259272,
+  "ebp": 280686871,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ax, bp",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128057603,
+  "site": 275607851,
+  "esi": 274816842,
+  "delta": 4294795532,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3652548676,
+  "ebp": 280449038,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "test ax, 0x8cc",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7",
+   "cmp ah, 0x5c"
+  ]
+ },
+ {
+  "insn": 128057639,
+  "site": 276354685,
+  "esi": 274816838,
+  "delta": 4289185043,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 638762327,
+  "ebp": 280277274,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp al, al",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "test eax, 0xaee0222",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128057670,
+  "site": 274495089,
+  "esi": 274816837,
+  "delta": 16,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 638762311,
+  "ebp": 274495021,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128057689,
+  "site": 275494705,
+  "esi": 274816833,
+  "delta": 4294679411,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3655935540,
+  "ebp": 274495021,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128057709,
+  "site": 274207179,
+  "esi": 274816832,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3655935516,
+  "ebp": 274207136,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128057739,
+  "site": 274867643,
+  "esi": 274816828,
+  "delta": 284876,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3656220368,
+  "ebp": 274207136,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "test cx, sp",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128057781,
+  "site": 274287456,
+  "esi": 274816824,
+  "delta": 4294554396,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 638897612,
+  "ebp": 274492012,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128057813,
+  "site": 274079180,
+  "esi": 274816823,
+  "delta": 36,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 638897640,
+  "ebp": 274079112,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128057833,
+  "site": 275491618,
+  "esi": 274816819,
+  "delta": 329018,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 638699730,
+  "ebp": 274079112,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128057861,
+  "site": 274096004,
+  "esi": 274816815,
+  "delta": 965374,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 639595052,
+  "ebp": 274408130,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "add eax, 0x3f261e6c",
+   "rol eax, 1",
+   "inc eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128057899,
+  "site": 274609735,
+  "esi": 274816811,
+  "delta": 4293643810,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3656694798,
+  "ebp": 275373504,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 1",
+   "bswap eax",
+   "lea eax, [eax - 0x74236ad1]",
+   "xor eax, 0x9ed7f21",
+   "bswap eax",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128057933,
+  "site": 274737025,
+  "esi": 274816807,
+  "delta": 1903016,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3655972262,
+  "ebp": 274050018,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "dec edx",
+   "ror edx, 2",
+   "sub edx, 0x1ef6063a",
+   "not edx",
+   "dec edx",
+   "rol edx, 2",
+   "inc edx"
+  ]
+ },
+ {
+  "insn": 128057951,
+  "site": 274077652,
+  "esi": 274816806,
+  "delta": 52,
+  "yazar": "xor bl, al",
+  "ebx_yeni": 3655972242,
+  "ebp": 275953034,
+  "zincir": [
+   "movzx eax, byte ptr [esi]",
+   "xor al, bl",
+   "dec al",
+   "rol al, 1",
+   "neg al",
+   "not al"
+  ]
+ },
+ {
+  "insn": 128057973,
+  "site": 274256723,
+  "esi": 274816802,
+  "delta": 4293409696,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 637636146,
+  "ebp": 275953034,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "xor eax, 0x25097cda",
+   "add eax, 0x7406493a",
+   "xor eax, 0x21950b27",
+   "test ax, si",
+   "not eax",
+   "bswap eax"
+  ]
+ },
+ {
+  "insn": 128058017,
+  "site": 274395536,
+  "esi": 274816798,
+  "delta": 6377018,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 643874824,
+  "ebp": 274395434,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "cmp edx, 0x56e16f7f",
+   "xor edx, 0x14b93b02",
+   "rol edx, 1",
+   "test dh, 0x8d",
+   "add edx, 0x24fe7638",
+   "ror edx, 3"
+  ]
+ },
+ {
+  "insn": 128058057,
+  "site": 275379244,
+  "esi": 274816797,
+  "delta": 36,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 643874860,
+  "ebp": 280772452,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128058080,
+  "site": 280902988,
+  "esi": 274816793,
+  "delta": 14708,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 643889496,
+  "ebp": 280772452,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128058132,
+  "site": 274415174,
+  "esi": 274816788,
+  "delta": 4289800576,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3654406360,
+  "ebp": 280787160,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "sub edx, 0x5bda7762",
+   "neg edx",
+   "sub edx, 0x4ce52b58",
+   "rol edx, 2",
+   "dec edx",
+   "rol edx, 1",
+   "lea edx, [edx + 0x4e0c2c2f]",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128058154,
+  "site": 275620486,
+  "esi": 274816787,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3654406388,
+  "ebp": 275620440,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128058186,
+  "site": 275654557,
+  "esi": 274816783,
+  "delta": 5081653,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3650902721,
+  "ebp": 275620440,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "cmp cx, 0x4892",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128058214,
+  "site": 275940115,
+  "esi": 274816782,
+  "delta": 36,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3650902757,
+  "ebp": 280702093,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128058241,
+  "site": 276339795,
+  "esi": 274816778,
+  "delta": 4289070088,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 641359597,
+  "ebp": 280702093,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "test ecx, ecx",
+   "bswap ecx",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128058283,
+  "site": 280927899,
+  "esi": 274816777,
+  "delta": 16,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 641359613,
+  "ebp": 274804885,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128058307,
+  "site": 274455360,
+  "esi": 274816773,
+  "delta": 4294248046,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3654244499,
+  "ebp": 274804885,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128058329,
+  "site": 274085691,
+  "esi": 274816771,
+  "delta": 31734,
+  "yazar": "xor bx, cx",
+  "ebx_yeni": 3654230885,
+  "ebp": 274085635,
+  "zincir": [
+   "movzx ecx, word ptr [esi]",
+   "xor cx, bx",
+   "xor cx, 0x8e3",
+   "neg cx",
+   "not cx",
+   "ror cx, 1"
+  ]
+ },
+ {
+  "insn": 128058351,
+  "site": 280869070,
+  "esi": 274816767,
+  "delta": 1390699,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3654949646,
+  "ebp": 274085635,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "rol edx, 3",
+   "inc edx",
+   "neg edx",
+   "lea edx, [edx + 0x27250b4c]"
+  ]
+ },
+ {
+  "insn": 128058382,
+  "site": 276233630,
+  "esi": 274816763,
+  "delta": 275598791,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3384235721,
+  "ebp": 275476334,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128058404,
+  "site": 274237384,
+  "esi": 274816759,
+  "delta": 5059280,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3388630041,
+  "ebp": 275476334,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128058433,
+  "site": 280535660,
+  "esi": 274816758,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3388630065,
+  "ebp": 280535614,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128058467,
+  "site": 275762230,
+  "esi": 274816754,
+  "delta": 4290575642,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 910596395,
+  "ebp": 280535614,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128058512,
+  "site": 275381580,
+  "esi": 274816750,
+  "delta": 4294297615,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3383972132,
+  "ebp": 276143960,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp ah, ch",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128058540,
+  "site": 275474340,
+  "esi": 274816749,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3383972156,
+  "ebp": 275474279,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128058556,
+  "site": 275430722,
+  "esi": 274816745,
+  "delta": 56028,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3383987168,
+  "ebp": 275474279,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128058595,
+  "site": 274209025,
+  "esi": 274816741,
+  "delta": 4293585511,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 911827335,
+  "ebp": 275530307,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "dec ecx",
+   "rol ecx, 1",
+   "sub ecx, 0x729958f2",
+   "xor ecx, 0x7e436cd0",
+   "ror ecx, 1",
+   "sub ecx, 0x180d074a",
+   "rol ecx, 1"
+  ]
+ },
+ {
+  "insn": 128058633,
+  "site": 274452648,
+  "esi": 274816737,
+  "delta": 647680,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 911246215,
+  "ebp": 274148522,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "xor eax, 0x3f1363aa",
+   "add eax, 0x58933d61",
+   "not eax",
+   "ror eax, 3",
+   "add eax, 0x594f3148"
+  ]
+ },
+ {
+  "insn": 128058672,
+  "site": 274796266,
+  "esi": 274816736,
+  "delta": 56,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 911246271,
+  "ebp": 274796202,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128058691,
+  "site": 275547176,
+  "esi": 274816732,
+  "delta": 61791,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 911241952,
+  "ebp": 274796202,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128058714,
+  "site": 274858044,
+  "esi": 274816731,
+  "delta": 16,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 911241968,
+  "ebp": 274857993,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128058741,
+  "site": 276073589,
+  "esi": 274816727,
+  "delta": 5824665,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 906531433,
+  "ebp": 274857993,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128058769,
+  "site": 280682701,
+  "esi": 274816726,
+  "delta": 16,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 906531449,
+  "ebp": 280682658,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128058795,
+  "site": 274279862,
+  "esi": 274816722,
+  "delta": 4289004238,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3383595191,
+  "ebp": 280682658,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "test cx, 0x6f8d",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128058847,
+  "site": 276355363,
+  "esi": 274816718,
+  "delta": 13192,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3383599935,
+  "ebp": 274719600,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "test ax, di",
+   "xor eax, 0x7a59131a",
+   "dec eax",
+   "not eax",
+   "dec eax"
+  ]
+ },
+ {
+  "insn": 128058878,
+  "site": 274732876,
+  "esi": 274816717,
+  "delta": 56,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3383599879,
+  "ebp": 274732792,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128058898,
+  "site": 274524943,
+  "esi": 274816713,
+  "delta": 6258157,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3388137194,
+  "ebp": 274732792,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128058920,
+  "site": 274789501,
+  "esi": 274816709,
+  "delta": 162010,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3387991600,
+  "ebp": 280990949,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128058948,
+  "site": 275808458,
+  "esi": 274816705,
+  "delta": 4288355283,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 913030627,
+  "ebp": 280990949,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6",
+   "cmp cl, 0xd0"
+  ]
+ },
+ {
+  "insn": 128058982,
+  "site": 274378989,
+  "esi": 274816701,
+  "delta": 275598793,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 637988906,
+  "ebp": 274378936,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128059010,
+  "site": 274069823,
+  "esi": 274816697,
+  "delta": 1665003,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 639604673,
+  "ebp": 274378936,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6"
+  ]
+ },
+ {
+  "insn": 128059039,
+  "site": 276043976,
+  "esi": 274816696,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 639604713,
+  "ebp": 276043939,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128059061,
+  "site": 275450609,
+  "esi": 274816692,
+  "delta": 4863687,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 643146030,
+  "ebp": 276043939,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128059102,
+  "site": 274025917,
+  "esi": 274816688,
+  "delta": 4289698163,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3657054301,
+  "ebp": 280907626,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "add eax, 0x72fe4d9b",
+   "cmp ax, 0x3bef",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128059130,
+  "site": 280823182,
+  "esi": 274816687,
+  "delta": 32,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3657054333,
+  "ebp": 275638493,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128059154,
+  "site": 274429553,
+  "esi": 274816683,
+  "delta": 629713,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3656623020,
+  "ebp": 275638493,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ah, al",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128059182,
+  "site": 274310006,
+  "esi": 274816679,
+  "delta": 4293625154,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 639117038,
+  "ebp": 276268206,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7"
+  ]
+ },
+ {
+  "insn": 128059217,
+  "site": 274173818,
+  "esi": 274816675,
+  "delta": 5963647,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 641915281,
+  "ebp": 274926064,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128059248,
+  "site": 280889793,
+  "esi": 274816674,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 641915273,
+  "ebp": 280889711,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128059263,
+  "site": 274146676,
+  "esi": 274816670,
+  "delta": 4290231783,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3656737902,
+  "ebp": 280889711,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128059301,
+  "site": 275590142,
+  "esi": 274816666,
+  "delta": 145750,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3656867128,
+  "ebp": 276154198,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "xor eax, 0x7a59131a",
+   "dec eax",
+   "not eax",
+   "dec eax"
+  ]
+ },
+ {
+  "insn": 128059327,
+  "site": 276300009,
+  "esi": 274816665,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3656867104,
+  "ebp": 276299948,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128059345,
+  "site": 276188837,
+  "esi": 274816661,
+  "delta": 4294919393,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 638065089,
+  "ebp": 276299948,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128059384,
+  "site": 280564373,
+  "esi": 274816657,
+  "delta": 4434826,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 642495051,
+  "ebp": 276252045,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "ror eax, 2",
+   "add eax, 0x51fc5445",
+   "ror eax, 1",
+   "dec eax"
+  ]
+ },
+ {
+  "insn": 128059423,
+  "site": 274232370,
+  "esi": 274816656,
+  "delta": 56,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 642495091,
+  "ebp": 280686871,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128059444,
+  "site": 280251854,
+  "esi": 274816652,
+  "delta": 4288775446,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3656005477,
+  "ebp": 280686871,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ax, bp",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128059495,
+  "site": 275494705,
+  "esi": 274816647,
+  "delta": 4294551387,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 638816318,
+  "ebp": 274495021,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128059525,
+  "site": 274079180,
+  "esi": 274816646,
+  "delta": 36,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 638816282,
+  "ebp": 274079112,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128059545,
+  "site": 275491618,
+  "esi": 274816642,
+  "delta": 6787558,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 645136892,
+  "ebp": 274079112,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128059594,
+  "site": 274347296,
+  "esi": 274816637,
+  "delta": 4288357747,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3656328335,
+  "ebp": 280866670,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128059636,
+  "site": 275602939,
+  "esi": 274816633,
+  "delta": 6515331,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3649850892,
+  "ebp": 274257121,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128059668,
+  "site": 275379244,
+  "esi": 274816632,
+  "delta": 32,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3649850924,
+  "ebp": 280772452,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128059691,
+  "site": 280902988,
+  "esi": 274816628,
+  "delta": 4290411738,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 641086198,
+  "ebp": 280772452,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128059726,
+  "site": 276216978,
+  "esi": 274816624,
+  "delta": 123693,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 641192411,
+  "ebp": 276216894,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 1",
+   "not eax",
+   "xor eax, 0x36b4370c",
+   "sub eax, 0x60e71976",
+   "cmp al, 0xd9",
+   "xor eax, 0x21ef5367"
+  ]
+ },
+ {
+  "insn": 128059769,
+  "site": 274100349,
+  "esi": 274816620,
+  "delta": 4293431594,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3655287025,
+  "ebp": 276340587,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128059805,
+  "site": 280927899,
+  "esi": 274816619,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3655287005,
+  "ebp": 274804885,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128059829,
+  "site": 274455360,
+  "esi": 274816615,
+  "delta": 4294515842,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 640048223,
+  "ebp": 274804885,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128059853,
+  "site": 274353484,
+  "esi": 274816611,
+  "delta": 708706868,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 202923627,
+  "ebp": 274353431,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128059877,
+  "site": 274353555,
+  "esi": 274816607,
+  "delta": 355102,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 203240821,
+  "ebp": 274353431,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128059901,
+  "site": 274327860,
+  "esi": 274816603,
+  "delta": 275598797,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 477132984,
+  "ebp": 274708533,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "test edx, ebx",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128059931,
+  "site": 275936981,
+  "esi": 274816599,
+  "delta": 4294374076,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3817245188,
+  "ebp": 274708533,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "cmp cx, bp",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128059961,
+  "site": 280302108,
+  "esi": 274816598,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3817245228,
+  "ebp": 274115313,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128059989,
+  "site": 274237850,
+  "esi": 274816594,
+  "delta": 116499,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3817295167,
+  "ebp": 274115313,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128060029,
+  "site": 274271339,
+  "esi": 274816590,
+  "delta": 1242467,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3818240092,
+  "ebp": 274231812,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "test ax, 0x9f3",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128060056,
+  "site": 275474340,
+  "esi": 274816589,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3818240112,
+  "ebp": 275474279,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128060072,
+  "site": 275430722,
+  "esi": 274816585,
+  "delta": 4294090322,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 476522018,
+  "ebp": 275474279,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128060100,
+  "site": 274471121,
+  "esi": 274816581,
+  "delta": 6176486,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 473503940,
+  "ebp": 274597305,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7"
+  ]
+ },
+ {
+  "insn": 128060130,
+  "site": 275906814,
+  "esi": 274816577,
+  "delta": 4288989707,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3818771151,
+  "ebp": 280773791,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp eax, edi",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "cmp eax, 0x3ef63860",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128060159,
+  "site": 274796266,
+  "esi": 274816576,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3818771171,
+  "ebp": 274796202,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128060178,
+  "site": 275547176,
+  "esi": 274816572,
+  "delta": 1468996,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3817584807,
+  "ebp": 274796202,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128060215,
+  "site": 276265293,
+  "esi": 274816568,
+  "delta": 4293434890,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 476260013,
+  "ebp": 276265198,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "test ax, bp",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128060247,
+  "site": 274732876,
+  "esi": 274816567,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 476260021,
+  "ebp": 274732792,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128060267,
+  "site": 274524943,
+  "esi": 274816563,
+  "delta": 905701,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 477034320,
+  "ebp": 274732792,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128060294,
+  "site": 280823182,
+  "esi": 274816562,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 477034312,
+  "ebp": 275638493,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128060318,
+  "site": 274429553,
+  "esi": 274816558,
+  "delta": 4293539234,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3817128682,
+  "ebp": 275638493,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ah, al",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128060340,
+  "site": 274210472,
+  "esi": 274816554,
+  "delta": 3424027531,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 798114145,
+  "ebp": 274210431,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128060364,
+  "site": 276330440,
+  "esi": 274816550,
+  "delta": 4294777582,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3496958863,
+  "ebp": 274210431,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]",
+   "test cx, 0x2902"
+  ]
+ },
+ {
+  "insn": 128060393,
+  "site": 280250890,
+  "esi": 274816546,
+  "delta": 275598801,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3221362270,
+  "ebp": 274020717,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128060428,
+  "site": 274930413,
+  "esi": 274816542,
+  "delta": 2123738,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3223482756,
+  "ebp": 274020717,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128060463,
+  "site": 274602802,
+  "esi": 274816541,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3223482796,
+  "ebp": 276144455,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128060494,
+  "site": 275729156,
+  "esi": 274816537,
+  "delta": 4293262290,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 1070041726,
+  "ebp": 276144455,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128060536,
+  "site": 274324679,
+  "esi": 274816533,
+  "delta": 6450262,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 1067836968,
+  "ebp": 274439449,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128060567,
+  "site": 280889793,
+  "esi": 274816532,
+  "delta": 16,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 1067836984,
+  "ebp": 280889711,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128060582,
+  "site": 274146676,
+  "esi": 274816528,
+  "delta": 4288824774,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3221726206,
+  "ebp": 280889711,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128060611,
+  "site": 274124544,
+  "esi": 274816524,
+  "delta": 5530085,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3226714651,
+  "ebp": 274747189,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7"
+  ]
+ },
+ {
+  "insn": 128060650,
+  "site": 276354685,
+  "esi": 274816520,
+  "delta": 4290989970,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 1066438025,
+  "ebp": 280277274,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp al, al",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "test eax, 0xaee0222",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128060679,
+  "site": 276300009,
+  "esi": 274816519,
+  "delta": 32,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 1066438057,
+  "ebp": 276299948,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128060697,
+  "site": 276188837,
+  "esi": 274816515,
+  "delta": 4293122427,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3228783826,
+  "ebp": 276299948,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128060715,
+  "site": 280821961,
+  "esi": 274816514,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3228783818,
+  "ebp": 274455079,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128060738,
+  "site": 274898056,
+  "esi": 274816510,
+  "delta": 4294735160,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 1066344946,
+  "ebp": 274455079,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128060769,
+  "site": 275695494,
+  "esi": 274816506,
+  "delta": 1670671,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 1066819581,
+  "ebp": 274222943,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128060795,
+  "site": 280427147,
+  "esi": 274816502,
+  "delta": 4294754240,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3228229693,
+  "ebp": 274222943,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6"
+  ]
+ },
+ {
+  "insn": 128060823,
+  "site": 274009928,
+  "esi": 274816498,
+  "delta": 275598805,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3490164200,
+  "ebp": 274009887,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128060854,
+  "site": 276064529,
+  "esi": 274816494,
+  "delta": 197249,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3489967977,
+  "ebp": 274009887,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128060883,
+  "site": 274207179,
+  "esi": 274816493,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3489967937,
+  "ebp": 274207136,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128060913,
+  "site": 274867643,
+  "esi": 274816489,
+  "delta": 284876,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3489724301,
+  "ebp": 274207136,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "test cx, sp",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128060955,
+  "site": 274287456,
+  "esi": 274816485,
+  "delta": 6194859,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3495850278,
+  "ebp": 274492012,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128060989,
+  "site": 274232370,
+  "esi": 274816484,
+  "delta": 4,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3495850274,
+  "ebp": 280686871,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128061010,
+  "site": 280251854,
+  "esi": 274816480,
+  "delta": 26230,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3495827284,
+  "ebp": 280686871,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ax, bp",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128061035,
+  "site": 274723542,
+  "esi": 274816476,
+  "delta": 4290398155,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 803491999,
+  "ebp": 280713101,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7"
+  ]
+ },
+ {
+  "insn": 128061072,
+  "site": 275381580,
+  "esi": 274816472,
+  "delta": 4293318357,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3489826378,
+  "ebp": 276143960,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp ah, ch",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128061102,
+  "site": 274495089,
+  "esi": 274816471,
+  "delta": 4,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3489826382,
+  "ebp": 274495021,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128061121,
+  "site": 275494705,
+  "esi": 274816467,
+  "delta": 46329,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3489804983,
+  "ebp": 274495021,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128061158,
+  "site": 280535600,
+  "esi": 274816463,
+  "delta": 4294505058,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 804962517,
+  "ebp": 274541350,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "dec ecx",
+   "ror ecx, 1",
+   "bswap ecx",
+   "sub ecx, 0x27087dff"
+  ]
+ },
+ {
+  "insn": 128061187,
+  "site": 274079180,
+  "esi": 274816462,
+  "delta": 4,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 804962513,
+  "ebp": 274079112,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128061207,
+  "site": 275491618,
+  "esi": 274816458,
+  "delta": 1613228,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 803364221,
+  "ebp": 274079112,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128061231,
+  "site": 275692399,
+  "esi": 274816454,
+  "delta": 117440524,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 685923697,
+  "ebp": 275692340,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128061259,
+  "site": 274481260,
+  "esi": 274816450,
+  "delta": 4294751290,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3609127243,
+  "ebp": 275692340,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6"
+  ]
+ },
+ {
+  "insn": 128061290,
+  "site": 276233630,
+  "esi": 274816446,
+  "delta": 275598809,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3346244754,
+  "ebp": 275476334,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128061312,
+  "site": 274237384,
+  "esi": 274816442,
+  "delta": 144106,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3346110072,
+  "ebp": 275476334,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128061342,
+  "site": 275620486,
+  "esi": 274816441,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3346110032,
+  "ebp": 275620440,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128061374,
+  "site": 275654557,
+  "esi": 274816437,
+  "delta": 5287186,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3340843842,
+  "ebp": 275620440,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "cmp cx, 0x4892",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128061415,
+  "site": 274025917,
+  "esi": 274816433,
+  "delta": 4294832122,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 953996472,
+  "ebp": 280907626,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "add eax, 0x72fe4d9b",
+   "cmp ax, 0x3bef",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128061447,
+  "site": 275379244,
+  "esi": 274816432,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 953996436,
+  "ebp": 280772452,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128061470,
+  "site": 280902988,
+  "esi": 274816428,
+  "delta": 4294454261,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3341090657,
+  "ebp": 280772452,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128061493,
+  "site": 275548566,
+  "esi": 274816424,
+  "delta": 4289633943,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 948593142,
+  "ebp": 280259417,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7"
+  ]
+ },
+ {
+  "insn": 128061529,
+  "site": 274173818,
+  "esi": 274816420,
+  "delta": 4294846117,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3346286419,
+  "ebp": 274926064,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128061562,
+  "site": 280927899,
+  "esi": 274816419,
+  "delta": 32,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3346286451,
+  "ebp": 274804885,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128061586,
+  "site": 274455360,
+  "esi": 274816415,
+  "delta": 702845,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3346988558,
+  "ebp": 274804885,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128061627,
+  "site": 280513915,
+  "esi": 274816411,
+  "delta": 4294933845,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 948011867,
+  "ebp": 275507730,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "inc eax",
+   "not eax",
+   "xor eax, 0x50a42e39",
+   "rol eax, 3",
+   "test eax, 0x17d7139c",
+   "add eax, 0x2972f09",
+   "test eax, 0x32da565f"
+  ]
+ },
+ {
+  "insn": 128061664,
+  "site": 275474340,
+  "esi": 274816410,
+  "delta": 56,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 948011875,
+  "ebp": 275474279,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128061680,
+  "site": 275430722,
+  "esi": 274816406,
+  "delta": 4294289219,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3346277408,
+  "ebp": 275474279,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128061709,
+  "site": 274796266,
+  "esi": 274816405,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3346277388,
+  "ebp": 274796202,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128061728,
+  "site": 275547176,
+  "esi": 274816401,
+  "delta": 4294903886,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 948644930,
+  "ebp": 274796202,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128061759,
+  "site": 274732876,
+  "esi": 274816400,
+  "delta": 4,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 948644934,
+  "ebp": 274732792,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128061779,
+  "site": 274524943,
+  "esi": 274816396,
+  "delta": 905701,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 948370851,
+  "ebp": 274732792,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128061806,
+  "site": 280823182,
+  "esi": 274816395,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 948370831,
+  "ebp": 275638493,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128061830,
+  "site": 274429553,
+  "esi": 274816391,
+  "delta": 5063600,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 952876607,
+  "ebp": 275638493,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ah, al",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128061851,
+  "site": 275940115,
+  "esi": 274816390,
+  "delta": 4,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 952876603,
+  "ebp": 280702093,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128061878,
+  "site": 276339795,
+  "esi": 274816386,
+  "delta": 4288618634,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3344211633,
+  "ebp": 280702093,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "test ecx, ecx",
+   "bswap ecx",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128061910,
+  "site": 274353484,
+  "esi": 274816382,
+  "delta": 4162776480,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 1061843729,
+  "ebp": 274353431,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128061934,
+  "site": 274353555,
+  "esi": 274816378,
+  "delta": 25505,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 1061818544,
+  "ebp": 274353431,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128061966,
+  "site": 274378989,
+  "esi": 274816374,
+  "delta": 275598813,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 791108973,
+  "ebp": 274378936,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128061994,
+  "site": 274069823,
+  "esi": 274816370,
+  "delta": 6156678,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 796568811,
+  "ebp": 274378936,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6"
+  ]
+ },
+ {
+  "insn": 128062025,
+  "site": 280535660,
+  "esi": 274816369,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 796568771,
+  "ebp": 280535614,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128062059,
+  "site": 275762230,
+  "esi": 274816365,
+  "delta": 4288688803,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3503988320,
+  "ebp": 280535614,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128062101,
+  "site": 275602939,
+  "esi": 274816361,
+  "delta": 6632590,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3502222062,
+  "ebp": 274257121,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128062134,
+  "site": 280889793,
+  "esi": 274816360,
+  "delta": 32,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3502222030,
+  "ebp": 280889711,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128062149,
+  "site": 274146676,
+  "esi": 274816356,
+  "delta": 4289557744,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 789765694,
+  "ebp": 280889711,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128062174,
+  "site": 280737215,
+  "esi": 274816352,
+  "delta": 860428,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 790626098,
+  "ebp": 275480159,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7"
+  ]
+ },
+ {
+  "insn": 128062206,
+  "site": 274100349,
+  "esi": 274816348,
+  "delta": 4294926657,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3504381555,
+  "ebp": 276340587,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128062235,
+  "site": 276300009,
+  "esi": 274816347,
+  "delta": 16,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3504381539,
+  "ebp": 276299948,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128062253,
+  "site": 276188837,
+  "esi": 274816343,
+  "delta": 4293525341,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 789143870,
+  "ebp": 276299948,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128062274,
+  "site": 274858044,
+  "esi": 274816342,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 789143830,
+  "ebp": 274857993,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128062301,
+  "site": 276073589,
+  "esi": 274816338,
+  "delta": 4294341115,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3506376941,
+  "ebp": 274857993,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128062340,
+  "site": 274271339,
+  "esi": 274816334,
+  "delta": 6455059,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3499978750,
+  "ebp": 274231812,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "test ax, 0x9f3",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128062372,
+  "site": 274232370,
+  "esi": 274816333,
+  "delta": 56,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3499978694,
+  "ebp": 280686871,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128062393,
+  "site": 280251854,
+  "esi": 274816329,
+  "delta": 86920,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3499899982,
+  "ebp": 280686871,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ax, bp",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128062427,
+  "site": 275906814,
+  "esi": 274816325,
+  "delta": 4288688526,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 792464832,
+  "ebp": 280773791,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp eax, edi",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "cmp eax, 0x3ef63860",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128062456,
+  "site": 274495089,
+  "esi": 274816324,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 792464876,
+  "ebp": 274495021,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128062475,
+  "site": 275494705,
+  "esi": 274816320,
+  "delta": 4294551387,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3502615223,
+  "ebp": 274495021,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128062505,
+  "site": 274079180,
+  "esi": 274816319,
+  "delta": 16,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3502615207,
+  "ebp": 274079112,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128062525,
+  "site": 275491618,
+  "esi": 274816315,
+  "delta": 6603546,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 3500239293,
+  "ebp": 274079112,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128062545,
+  "site": 280682701,
+  "esi": 274816314,
+  "delta": 16,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 3500239277,
+  "ebp": 280682658,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128062571,
+  "site": 274279862,
+  "esi": 274816310,
+  "delta": 4288993171,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 788905534,
+  "ebp": 280682658,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "test cx, 0x6f8d",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128062597,
+  "site": 274327860,
+  "esi": 274816306,
+  "delta": 3438745155,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3824330877,
+  "ebp": 274708533,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "test edx, ebx",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128062627,
+  "site": 275936981,
+  "esi": 274816302,
+  "delta": 4294891339,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 470581046,
+  "ebp": 274708533,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "cmp cx, bp",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128062657,
+  "site": 280882554,
+  "esi": 274816298,
+  "delta": 275598828,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 207696602,
+  "ebp": 274632576,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128062680,
+  "site": 274366136,
+  "esi": 274816294,
+  "delta": 1411363,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 208976889,
+  "ebp": 274632576,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "cmp ecx, esi",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128062710,
+  "site": 276043976,
+  "esi": 274816293,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 208976849,
+  "ebp": 276043939,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128062732,
+  "site": 275450609,
+  "esi": 274816289,
+  "delta": 221259,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 209181594,
+  "ebp": 276043939,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128062778,
+  "site": 276265293,
+  "esi": 274816285,
+  "delta": 4507254,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 204676588,
+  "ebp": 276265198,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "test ax, bp",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128062811,
+  "site": 275379244,
+  "esi": 274816284,
+  "delta": 32,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 204676556,
+  "ebp": 280772452,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128062834,
+  "site": 280902988,
+  "esi": 274816280,
+  "delta": 4289871670,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4085326586,
+  "ebp": 280772452,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128062862,
+  "site": 275729980,
+  "esi": 274816276,
+  "delta": 4293729919,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 208419973,
+  "ebp": 275676826,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "cmp eax, esi",
+   "xor eax, 0x786579d7"
+  ]
+ },
+ {
+  "insn": 128062898,
+  "site": 274324679,
+  "esi": 274816272,
+  "delta": 365436,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 208252921,
+  "ebp": 274439449,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128062931,
+  "site": 280927899,
+  "esi": 274816271,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 208252885,
+  "ebp": 274804885,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128062955,
+  "site": 274455360,
+  "esi": 274816267,
+  "delta": 5472389,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 205139792,
+  "ebp": 274804885,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128062992,
+  "site": 276354685,
+  "esi": 274816263,
+  "delta": 4290164301,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4086077725,
+  "ebp": 280277274,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp al, al",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "test eax, 0xaee0222",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128063021,
+  "site": 275474340,
+  "esi": 274816262,
+  "delta": 56,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4086077733,
+  "ebp": 275474279,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128063037,
+  "site": 275430722,
+  "esi": 274816258,
+  "delta": 4294166029,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 209674024,
+  "ebp": 275474279,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128063063,
+  "site": 274485742,
+  "esi": 274816254,
+  "delta": 803322,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 208871122,
+  "ebp": 274673012,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7"
+  ]
+ },
+ {
+  "insn": 128063087,
+  "site": 276233630,
+  "esi": 274816250,
+  "delta": 2906760588,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 2704456542,
+  "ebp": 275476334,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128063109,
+  "site": 274237384,
+  "esi": 274816246,
+  "delta": 612588,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 2705056690,
+  "ebp": 275476334,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128063144,
+  "site": 276088977,
+  "esi": 274816242,
+  "delta": 4902027,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2708549433,
+  "ebp": 276088922,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "add eax, 0x3f261e6c",
+   "rol eax, 1",
+   "inc eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128063175,
+  "site": 274789501,
+  "esi": 274816238,
+  "delta": 4,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 2708549437,
+  "ebp": 280990949,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128063203,
+  "site": 275808458,
+  "esi": 274816234,
+  "delta": 4288468359,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 1592654522,
+  "ebp": 280990949,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6",
+   "cmp cl, 0xd0"
+  ]
+ },
+ {
+  "insn": 128063246,
+  "site": 274287456,
+  "esi": 274816230,
+  "delta": 304190,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 1592352388,
+  "ebp": 274492012,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128063277,
+  "site": 274796266,
+  "esi": 274816229,
+  "delta": 32,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 1592352420,
+  "ebp": 274796202,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128063296,
+  "site": 275547176,
+  "esi": 274816225,
+  "delta": 5667096,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 1589585852,
+  "ebp": 274796202,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128063334,
+  "site": 280463376,
+  "esi": 274816221,
+  "delta": 4290477554,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2701417038,
+  "ebp": 280463298,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 1",
+   "bswap eax",
+   "lea eax, [eax - 0x74236ad1]",
+   "xor eax, 0x9ed7f21",
+   "bswap eax",
+   "test al, bl",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128063361,
+  "site": 274605477,
+  "esi": 274816217,
+  "delta": 4293700428,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 1592324354,
+  "ebp": 275973556,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "test ah, 0xe3",
+   "add eax, 0x3f261e6c",
+   "rol eax, 1",
+   "inc eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128063399,
+  "site": 275506136,
+  "esi": 274816213,
+  "delta": 4294534109,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2702283487,
+  "ebp": 274706688,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 1",
+   "bswap eax",
+   "sub eax, 0x74236ad1",
+   "xor eax, 0x9ed7f21",
+   "bswap eax",
+   "neg eax",
+   "cmp ax, ax"
+  ]
+ },
+ {
+  "insn": 128063434,
+  "site": 274679464,
+  "esi": 274816209,
+  "delta": 459291,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2702610628,
+  "ebp": 274273501,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "cmp eax, ebx",
+   "xor eax, 0x7a59131a",
+   "dec eax",
+   "not eax",
+   "dec eax"
+  ]
+ },
+ {
+  "insn": 128063465,
+  "site": 274732876,
+  "esi": 274816208,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 2702610652,
+  "ebp": 274732792,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128063485,
+  "site": 274524943,
+  "esi": 274816204,
+  "delta": 1550417,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2701211789,
+  "ebp": 274732792,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128063517,
+  "site": 280705293,
+  "esi": 274816200,
+  "delta": 4294322580,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 1593250073,
+  "ebp": 276283209,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "xor eax, 0x7a59131a",
+   "dec eax",
+   "not eax",
+   "dec eax"
+  ]
+ },
+ {
+  "insn": 128063543,
+  "site": 280823182,
+  "esi": 274816199,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 1593250049,
+  "ebp": 275638493,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128063567,
+  "site": 274429553,
+  "esi": 274816195,
+  "delta": 4293707739,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2702956250,
+  "ebp": 275638493,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ah, al",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128063595,
+  "site": 274378989,
+  "esi": 274816191,
+  "delta": 1388206707,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 4087712937,
+  "ebp": 274378936,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128063623,
+  "site": 274069823,
+  "esi": 274816187,
+  "delta": 523882,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 4087509699,
+  "ebp": 274378936,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6"
+  ]
+ },
+ {
+  "insn": 128063660,
+  "site": 274576806,
+  "esi": 274816183,
+  "delta": 4294417909,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 206958390,
+  "ebp": 274902818,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "add eax, 0x3f261e6c",
+   "rol eax, 1",
+   "inc eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128063694,
+  "site": 274353484,
+  "esi": 274816179,
+  "delta": 8,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 206958398,
+  "ebp": 274353431,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128063718,
+  "site": 274353555,
+  "esi": 274816175,
+  "delta": 1790529,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 206486911,
+  "ebp": 274353431,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128063762,
+  "site": 275381580,
+  "esi": 274816171,
+  "delta": 4745751,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 201774952,
+  "ebp": 276143960,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp ah, ch",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128063795,
+  "site": 280889793,
+  "esi": 274816170,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 201774916,
+  "ebp": 280889711,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128063810,
+  "site": 274146676,
+  "esi": 274816166,
+  "delta": 4290122632,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4088448204,
+  "ebp": 280889711,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128063840,
+  "site": 276167547,
+  "esi": 274816162,
+  "delta": 4293383366,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 207032330,
+  "ebp": 276045047,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 1",
+   "bswap eax",
+   "lea eax, [eax - 0x74236ad1]",
+   "xor eax, 0x9ed7f21",
+   "bswap eax",
+   "test al, 0x7c",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128063884,
+  "site": 274058025,
+  "esi": 274816158,
+  "delta": 1838831,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 206249701,
+  "ebp": 274461117,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "xor eax, 0x7a59131a",
+   "dec eax",
+   "not eax",
+   "dec eax"
+  ]
+ },
+ {
+  "insn": 128063912,
+  "site": 276300009,
+  "esi": 274816157,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 206249725,
+  "ebp": 276299948,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128063930,
+  "site": 276188837,
+  "esi": 274816153,
+  "delta": 4292960652,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4088037233,
+  "ebp": 276299948,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128063969,
+  "site": 274134934,
+  "esi": 274816149,
+  "delta": 6393567,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4090229166,
+  "ebp": 274293304,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "xor eax, 0x7a59131a",
+   "dec eax",
+   "not eax",
+   "dec eax"
+  ]
+ },
+ {
+  "insn": 128064001,
+  "site": 274232370,
+  "esi": 274816148,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4090229122,
+  "ebp": 280686871,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128064022,
+  "site": 280251854,
+  "esi": 274816144,
+  "delta": 4288608464,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 206899538,
+  "ebp": 280686871,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ax, bp",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128064054,
+  "site": 275624627,
+  "esi": 274816140,
+  "delta": 4294659974,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4088284884,
+  "ebp": 274328039,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "add eax, 0x3f261e6c",
+   "rol eax, 1",
+   "inc eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128064082,
+  "site": 280250890,
+  "esi": 274816136,
+  "delta": 273903742,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 3825022634,
+  "ebp": 274020717,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128064117,
+  "site": 274930413,
+  "esi": 274816132,
+  "delta": 611859,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 3824443577,
+  "ebp": 274020717,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128064148,
+  "site": 280882554,
+  "esi": 274816128,
+  "delta": 275598681,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 4086902240,
+  "ebp": 274632576,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128064171,
+  "site": 274366136,
+  "esi": 274816124,
+  "delta": 6234094,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 4089852430,
+  "ebp": 274632576,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "cmp ecx, esi",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128064202,
+  "site": 280866713,
+  "esi": 274816123,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4089852454,
+  "ebp": 280866670,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128064231,
+  "site": 274347296,
+  "esi": 274816119,
+  "delta": 40956,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 4089884122,
+  "ebp": 280866670,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128064270,
+  "site": 274025917,
+  "esi": 274816115,
+  "delta": 4288554691,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 207129369,
+  "ebp": 280907626,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "add eax, 0x72fe4d9b",
+   "cmp ax, 0x3bef",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128064300,
+  "site": 274495089,
+  "esi": 274816114,
+  "delta": 4,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 207129373,
+  "ebp": 274495021,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128064319,
+  "site": 275494705,
+  "esi": 274816110,
+  "delta": 5929980,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 201519329,
+  "ebp": 274495021,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128064348,
+  "site": 274119675,
+  "esi": 274816106,
+  "delta": 4289468359,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4088325926,
+  "ebp": 280425001,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7"
+  ]
+ },
+ {
+  "insn": 128064384,
+  "site": 274173818,
+  "esi": 274816102,
+  "delta": 4294120344,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 207484094,
+  "ebp": 274926064,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128064413,
+  "site": 274079180,
+  "esi": 274816101,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 207484070,
+  "ebp": 274079112,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128064433,
+  "site": 275491618,
+  "esi": 274816097,
+  "delta": 36201,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 207452623,
+  "ebp": 274079112,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128064453,
+  "site": 280302108,
+  "esi": 274816096,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 207452647,
+  "ebp": 274115313,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128064481,
+  "site": 274237850,
+  "esi": 274816092,
+  "delta": 141808,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 207573015,
+  "ebp": 274115313,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128064524,
+  "site": 275602939,
+  "esi": 274816088,
+  "delta": 6515331,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 205273748,
+  "ebp": 274257121,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128064556,
+  "site": 275379244,
+  "esi": 274816087,
+  "delta": 4,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 205273744,
+  "ebp": 280772452,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128064579,
+  "site": 280902988,
+  "esi": 274816083,
+  "delta": 4288999729,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4086877089,
+  "ebp": 280772452,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128064613,
+  "site": 280927899,
+  "esi": 274816082,
+  "delta": 4,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4086877093,
+  "ebp": 274804885,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128064637,
+  "site": 274455360,
+  "esi": 274816078,
+  "delta": 4294183128,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 208454525,
+  "ebp": 274804885,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128064657,
+  "site": 280250890,
+  "esi": 274816074,
+  "delta": 4,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 208454521,
+  "ebp": 274020717,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128064692,
+  "site": 274930413,
+  "esi": 274816070,
+  "delta": 2319870,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 206546567,
+  "ebp": 274020717,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128064736,
+  "site": 274100349,
+  "esi": 274816066,
+  "delta": 4294100988,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4089274747,
+  "ebp": 276340587,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128064765,
+  "site": 275474340,
+  "esi": 274816065,
+  "delta": 32,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4089274715,
+  "ebp": 275474279,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128064781,
+  "site": 275430722,
+  "esi": 274816061,
+  "delta": 4293594914,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 206990969,
+  "ebp": 275474279,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128064809,
+  "site": 276047978,
+  "esi": 274816057,
+  "delta": 2042558,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 206128327,
+  "ebp": 274101897,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "bswap eax",
+   "cmp eax, esp",
+   "neg eax",
+   "xor eax, 0x131653ee",
+   "rol eax, 3"
+  ]
+ },
+ {
+  "insn": 128064833,
+  "site": 274602802,
+  "esi": 274816056,
+  "delta": 16,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 206128343,
+  "ebp": 276144455,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128064864,
+  "site": 275729156,
+  "esi": 274816052,
+  "delta": 190794,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 206286237,
+  "ebp": 276144455,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128064899,
+  "site": 274410681,
+  "esi": 274816048,
+  "delta": 4292842478,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4086578803,
+  "ebp": 276335249,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7"
+  ]
+ },
+ {
+  "insn": 128064919,
+  "site": 274210472,
+  "esi": 274816044,
+  "delta": 2906760588,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 1591057407,
+  "ebp": 274210431,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128064943,
+  "site": 276330440,
+  "esi": 274816040,
+  "delta": 4294830648,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 2703782343,
+  "ebp": 274210431,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]",
+   "test cx, 0x2902"
+  ]
+ },
+ {
+  "insn": 128064980,
+  "site": 274267164,
+  "esi": 274816036,
+  "delta": 149160,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2703898479,
+  "ebp": 274073783,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "add eax, 0x3f261e6c",
+   "rol eax, 1",
+   "inc eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128065011,
+  "site": 275695494,
+  "esi": 274816032,
+  "delta": 4,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 2703898475,
+  "ebp": 274222943,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128065037,
+  "site": 280427147,
+  "esi": 274816028,
+  "delta": 8869,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 2703889870,
+  "ebp": 274222943,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6"
+  ]
+ },
+ {
+  "insn": 128065076,
+  "site": 274271339,
+  "esi": 274816024,
+  "delta": 564390,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2703395176,
+  "ebp": 274231812,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "test ax, 0x9f3",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128065105,
+  "site": 274796266,
+  "esi": 274816023,
+  "delta": 32,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 2703395144,
+  "ebp": 274796202,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128065124,
+  "site": 275547176,
+  "esi": 274816019,
+  "delta": 6097419,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2709488451,
+  "ebp": 274796202,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128065150,
+  "site": 280973535,
+  "esi": 274816015,
+  "delta": 4288350760,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 1592035691,
+  "ebp": 280893621,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 1",
+   "bswap eax",
+   "lea eax, [eax - 0x74236ad1]",
+   "xor eax, 0x9ed7f21",
+   "bswap eax",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128065182,
+  "site": 276060693,
+  "esi": 274816011,
+  "delta": 1483664,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 1592929019,
+  "ebp": 274277085,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "add eax, 0x3f261e6c",
+   "rol eax, 1",
+   "inc eax",
+   "not eax",
+   "cmp ax, cx"
+  ]
+ },
+ {
+  "insn": 128065221,
+  "site": 274403395,
+  "esi": 274816007,
+  "delta": 4293827249,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2703011914,
+  "ebp": 275760749,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 1",
+   "bswap eax",
+   "sub eax, 0x74236ad1",
+   "xor eax, 0x9ed7f21",
+   "bswap eax",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128065263,
+  "site": 276214768,
+  "esi": 274816003,
+  "delta": 112090,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 2703033744,
+  "ebp": 274620702,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "lea ecx, [ecx + 0x2a563b94]",
+   "neg ecx",
+   "rol ecx, 1",
+   "sub ecx, 0x43fc7913"
+  ]
+ },
+ {
+  "insn": 128065294,
+  "site": 274732876,
+  "esi": 274816002,
+  "delta": 56,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 2703033768,
+  "ebp": 274732792,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128065314,
+  "site": 274524943,
+  "esi": 274815998,
+  "delta": 1204347,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2702140883,
+  "ebp": 274732792,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128065354,
+  "site": 276276728,
+  "esi": 274815994,
+  "delta": 4294668650,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 1593054393,
+  "ebp": 275937139,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "test eax, edx",
+   "xor eax, 0x7a59131a",
+   "dec eax",
+   "not eax",
+   "dec eax"
+  ]
+ },
+ {
+  "insn": 128065380,
+  "site": 280823182,
+  "esi": 274815993,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 1593054369,
+  "ebp": 275638493,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128065404,
+  "site": 274429553,
+  "esi": 274815989,
+  "delta": 4293338690,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 2702389987,
+  "ebp": 275638493,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ah, al",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128065427,
+  "site": 274009928,
+  "esi": 274815985,
+  "delta": 1388206707,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 4088227984,
+  "ebp": 274009887,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128065458,
+  "site": 276064529,
+  "esi": 274815981,
+  "delta": 838375,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 4087456375,
+  "ebp": 274009887,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128065496,
+  "site": 276165970,
+  "esi": 274815977,
+  "delta": 844078,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4088218457,
+  "ebp": 274848262,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "add eax, 0x3f261e6c",
+   "rol eax, 1",
+   "inc eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128065529,
+  "site": 275692399,
+  "esi": 274815973,
+  "delta": 8,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 4088218449,
+  "ebp": 275692340,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128065557,
+  "site": 274481260,
+  "esi": 274815969,
+  "delta": 5081451,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 4091595322,
+  "ebp": 275692340,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "add ecx, 0x230d2fd6"
+  ]
+ },
+ {
+  "insn": 128065596,
+  "site": 275906814,
+  "esi": 274815965,
+  "delta": 115920,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4091612906,
+  "ebp": 280773791,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp eax, edi",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "cmp eax, 0x3ef63860",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128065628,
+  "site": 280889793,
+  "esi": 274815964,
+  "delta": 48,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4091612890,
+  "ebp": 280889711,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128065643,
+  "site": 274146676,
+  "esi": 274815960,
+  "delta": 4288661109,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 209635503,
+  "ebp": 280889711,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128065670,
+  "site": 276256631,
+  "esi": 274815956,
+  "delta": 4294888018,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4085252861,
+  "ebp": 274583524,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 1",
+   "bswap eax",
+   "lea eax, [eax - 0x74236ad1]",
+   "xor eax, 0x9ed7f21",
+   "bswap eax",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128065705,
+  "site": 276046993,
+  "esi": 274815952,
+  "delta": 1795702,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4087047307,
+  "ebp": 274504246,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "xor eax, 0x7a59131a",
+   "dec eax",
+   "not eax",
+   "dec eax"
+  ]
+ },
+ {
+  "insn": 128065732,
+  "site": 276300009,
+  "esi": 274815951,
+  "delta": 56,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4087047347,
+  "ebp": 276299948,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128065750,
+  "site": 276188837,
+  "esi": 274815947,
+  "delta": 4292695065,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 205926570,
+  "ebp": 276299948,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128065788,
+  "site": 274593937,
+  "esi": 274815943,
+  "delta": 6659154,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 203664632,
+  "ebp": 274027717,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "xor eax, 0x7a59131a",
+   "dec eax",
+   "not eax",
+   "dec eax"
+  ]
+ },
+ {
+  "insn": 128065820,
+  "site": 274232370,
+  "esi": 274815942,
+  "delta": 56,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 203664576,
+  "ebp": 280686871,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128065841,
+  "site": 280251854,
+  "esi": 274815938,
+  "delta": 4288517926,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4089330662,
+  "ebp": 280686871,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "cmp ax, bp",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128065873,
+  "site": 274524930,
+  "esi": 274815934,
+  "delta": 1238833,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4088192215,
+  "ebp": 274237501,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "add eax, 0x3f261e6c",
+   "rol eax, 1",
+   "inc eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128065904,
+  "site": 276233630,
+  "esi": 274815930,
+  "delta": 4,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 4088192211,
+  "ebp": 275476334,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128065926,
+  "site": 274237384,
+  "esi": 274815926,
+  "delta": 788864,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 4087403859,
+  "ebp": 275476334,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128065970,
+  "site": 276265293,
+  "esi": 274815922,
+  "delta": 4293197119,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 205793388,
+  "ebp": 276265198,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "test ax, bp",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128066001,
+  "site": 274495089,
+  "esi": 274815921,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 205793396,
+  "ebp": 274495021,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128066020,
+  "site": 275494705,
+  "esi": 274815917,
+  "delta": 4294557682,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4089288582,
+  "ebp": 274495021,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128066052,
+  "site": 280986675,
+  "esi": 274815913,
+  "delta": 4294902606,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 205690056,
+  "ebp": 274085407,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "bswap eax",
+   "neg eax",
+   "xor eax, 0x131653ee",
+   "rol eax, 3"
+  ]
+ },
+ {
+  "insn": 128066072,
+  "site": 280250890,
+  "esi": 274815909,
+  "delta": 274798130,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 472089338,
+  "ebp": 274020717,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128066107,
+  "site": 274930413,
+  "esi": 274815905,
+  "delta": 189714,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 471951336,
+  "ebp": 274020717,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "add ecx, 0x44751f15",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]"
+  ]
+ },
+ {
+  "insn": 128066137,
+  "site": 274210472,
+  "esi": 274815901,
+  "delta": 275598832,
+  "yazar": "xor ebx, edx",
+  "ebx_yeni": 206318104,
+  "ebp": 274210431,
+  "zincir": [
+   "mov edx, dword ptr [esi]",
+   "xor edx, ebx",
+   "inc edx",
+   "bswap edx",
+   "rol edx, 2",
+   "bswap edx"
+  ]
+ },
+ {
+  "insn": 128066161,
+  "site": 276330440,
+  "esi": 274815897,
+  "delta": 244648,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 206541232,
+  "ebp": 274210431,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "neg ecx",
+   "bswap ecx",
+   "lea ecx, [ecx + 0x44751f15]",
+   "neg ecx",
+   "rol ecx, 1",
+   "not ecx",
+   "lea ecx, [ecx + 0x230d2fd6]",
+   "test cx, 0x2902"
+  ]
+ },
+ {
+  "insn": 128066189,
+  "site": 280821961,
+  "esi": 274815896,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 206541208,
+  "ebp": 274455079,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128066212,
+  "site": 274898056,
+  "esi": 274815892,
+  "delta": 4294951666,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 4088419178,
+  "ebp": 274455079,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "sub ecx, 0x1fc07ac4",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128066255,
+  "site": 274324679,
+  "esi": 274815888,
+  "delta": 4294606959,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 206230277,
+  "ebp": 274439449,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128066284,
+  "site": 274079180,
+  "esi": 274815887,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 206230301,
+  "ebp": 274079112,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128066304,
+  "site": 275491618,
+  "esi": 274815883,
+  "delta": 6369926,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 204202395,
+  "ebp": 274079112,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128066329,
+  "site": 275607851,
+  "esi": 274815879,
+  "delta": 4294795532,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4090921111,
+  "ebp": 280449038,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "test ax, 0x8cc",
+   "xor eax, ebx",
+   "not eax",
+   "bswap eax",
+   "inc eax",
+   "xor eax, 0x786579d7",
+   "cmp ah, 0x5c"
+  ]
+ },
+ {
+  "insn": 128066365,
+  "site": 276354685,
+  "esi": 274815875,
+  "delta": 495178,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4090564317,
+  "ebp": 280277274,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp al, al",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "test eax, 0xaee0222",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128066398,
+  "site": 275379244,
+  "esi": 274815874,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4090564337,
+  "ebp": 280772452,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128066421,
+  "site": 280902988,
+  "esi": 274815870,
+  "delta": 4288401980,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 206232781,
+  "ebp": 280772452,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128066441,
+  "site": 274207179,
+  "esi": 274815869,
+  "delta": 40,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 206232805,
+  "ebp": 274207136,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "add cl, 0x90",
+   "not cl",
+   "xor cl, 0x42",
+   "dec cl"
+  ]
+ },
+ {
+  "insn": 128066471,
+  "site": 274867643,
+  "esi": 274815865,
+  "delta": 284876,
+  "yazar": "xor ebx, ecx",
+  "ebx_yeni": 206472233,
+  "ebp": 274207136,
+  "zincir": [
+   "mov ecx, dword ptr [esi]",
+   "xor ecx, ebx",
+   "inc ecx",
+   "bswap ecx",
+   "test cx, sp",
+   "lea ecx, [ecx - 0x1fc07ac4]",
+   "not ecx",
+   "xor ecx, 0x3599789e",
+   "dec ecx"
+  ]
+ },
+ {
+  "insn": 128066513,
+  "site": 274287456,
+  "esi": 274815861,
+  "delta": 312873,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 206193152,
+  "ebp": 274492012,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "lea eax, [eax + 0x72fe4d9b]",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128066549,
+  "site": 280927899,
+  "esi": 274815860,
+  "delta": 24,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 206193176,
+  "ebp": 274804885,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128066573,
+  "site": 274455360,
+  "esi": 274815856,
+  "delta": 1339075,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 207498459,
+  "ebp": 274804885,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ },
+ {
+  "insn": 128066610,
+  "site": 275381580,
+  "esi": 274815852,
+  "delta": 4294297615,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4088128724,
+  "ebp": 276143960,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "not eax",
+   "cmp ah, ch",
+   "add eax, 0x72fe4d9b",
+   "xor eax, 0x3ad753a1",
+   "neg eax"
+  ]
+ },
+ {
+  "insn": 128066638,
+  "site": 275474340,
+  "esi": 274815851,
+  "delta": 44,
+  "yazar": "xor bl, cl",
+  "ebx_yeni": 4088128760,
+  "ebp": 275474279,
+  "zincir": [
+   "movzx ecx, byte ptr [esi]",
+   "xor cl, bl",
+   "rol cl, 1",
+   "inc cl",
+   "not cl",
+   "dec cl",
+   "rol cl, 1"
+  ]
+ },
+ {
+  "insn": 128066654,
+  "site": 275430722,
+  "esi": 274815847,
+  "delta": 5325336,
+  "yazar": "xor ebx, eax",
+  "ebx_yeni": 4093290208,
+  "ebp": 275474279,
+  "zincir": [
+   "mov eax, dword ptr [esi]",
+   "xor eax, ebx",
+   "rol eax, 2",
+   "not eax",
+   "dec eax",
+   "not eax"
+  ]
+ }
+]
