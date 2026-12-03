@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<style>
+  @page { size: 794px 1123px; margin: 0; }
+  html, body { margin: 0; padding: 0; background: #f5f4f3; }
+  @media screen {
+    html { height: auto; display: flex; justify-content: center; }
+    body { transform-origin: top center; scale: min(1, calc(100vh / 1123px)); margin: 0 auto; }
+  }
+  .poster {
+    position: relative; width: 794px; height: 1123px;
+    background: #f5f4f3;
+    font-family: 'DejaVu Sans', 'Liberation Sans', sans-serif;
+  }
+  /* Katman 1: ızgara */
+  .grid {
+    position: absolute; inset: 0; z-index: 1;
+    background-image:
+      linear-gradient(to right, rgba(88,80,59,0.05) 0.5px, transparent 0.5px),
+      linear-gradient(to bottom, rgba(88,80,59,0.05) 0.5px, transparent 0.5px);
+    background-size: 50px 50px;
+  }
+  /* Katman 2: sol kalın çapa çizgisi */
+  .anchor {
+    position: absolute; left: 95px; top: 112px; bottom: 112px;
+    width: 8px; background: #58503b; z-index: 2;
+  }
+  /* Katman 3: içerik */
+  .content { position: absolute; left: 150px; right: 60px; top: 0; bottom: 0; z-index: 3; }
+  .kicker {
+    position: absolute; top: 168px; left: 0;
+    font-size: 15px; font-weight: 400; letter-spacing: 4px;
+    color: rgba(39,38,35,0.62); text-transform: uppercase;
+  }
+  .hero {
+    position: absolute; top: 300px; left: 0; max-width: 580px;
+    font-size: 54px; line-height: 1.15; font-weight: 700;
+    color: #272623; letter-spacing: 0.5px;
+  }
+  .hero .dll { font-size: 24px; font-weight: 400; color: #58503b;
+               letter-spacing: 1px; margin-top: 18px; }
+  .summary {
+    position: absolute; top: 588px; left: 0; max-width: 470px;
+    font-size: 16px; line-height: 1.65; font-weight: 400;
+    color: rgba(39,38,35,0.85);
+  }
+  .meta {
+    position: absolute; top: 852px; left: 0;
+    font-size: 15px; line-height: 1.9; color: #272623;
+  }
+  .meta .et { color: #908d86; letter-spacing: 1px; font-size: 12px;
+              text-transform: uppercase; }
+  .footer {
+    position: absolute; bottom: 64px; left: 0; right: 0;
+    font-size: 11px; letter-spacing: 2px; color: #908d86;
+    text-transform: uppercase; display: flex; justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+<div class="poster">
+  <div class="grid"></div>
+  <div class="anchor"></div>
+  <div class="content">
+    <div class="kicker">Tersine Mühendislik Rehberi · Sürüm V387</div>
+    <div class="hero">
+      MOB — Birebir<br>Çalışma Rehberi
+      <div class="dll">metin2-mobware-v3.dll · tam envanter</div>
+    </div>
+    <div class="summary">
+      23 sürümlük tersine mühendislik çalışmasının birebir yeniden-üretim
+      rehberi: koruma katmanları envanteri, çözüm kronolojisi, kurulum
+      IV'leri, üç-kanal üretimi ve dokuz kanallı doğrulama zinciri —
+      saf-Python motorla 4.978.791 talimatın kayıt-düzeyinde kanıtlanması.
+    </div>
+    <div class="meta">
+      <div><span class="et">Kapsam</span>&nbsp;&nbsp;V365 → V387 (tam proje)</div>
+      <div><span class="et">Tarih</span>&nbsp;&nbsp;3 Aralık 2025</div>
+      <div><span class="et">Yöntem</span>&nbsp;&nbsp;107 yöntem (Y1–Y154) · 9 kanal %100 birebir</div>
+    </div>
+  </div>
+  <div class="footer">
+    <div>MOB / SING koruma analizi</div>
+    <div>Statik unpack · VM devirt · saf-Python motor</div>
+  </div>
+</div>
+</body>
+</html>

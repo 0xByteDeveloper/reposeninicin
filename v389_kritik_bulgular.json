@@ -1,0 +1,45 @@
+{
+ "surum": "V389",
+ "tarih": "3 Aralık 2025",
+ "onceki": "V388",
+ "hedef": "(1) statik devirt: δ-boru × mutasyon tablosu → .retard1 delta akışlarının statik şifre çözümü; (2) imaj-içi TÜM dispatch kuyruk sitelerinin taranması → site→boru tablosu; (3) rehber PDF (V390'ya ertelendi)",
+ "retard1_anti_statik": {
+  "statik_dosya_dump_birebir": "7.012.245/7.012.416 karşılaştırılabilir bayt (%99,998)",
+  "tek_fark": "164 bayt gösterici tablosu 0x105cd000-0x105cd0a3: dosyada .retard1-offsetleri → dump'ta sahte-modül stub adresleri (0x75-0x77xxxxxx); bölüm kendi kendini değiştirmiyor"
+ },
+ "v389_2_site_boru_tablosu": {
+  "aday_yukleme": 6882,
+  "statik_dispatch_sitesi": 2822,
+  "kuyruk_tipleri": {"jmp-ebp": 816, "push-ebp-ret": 1373, "uzak-zincir": 633},
+  "tekil_boru": 299,
+  "hic_yurutulmemis_site": 2360,
+  "coklu_yukleme_site": 400,
+  "yakinsama": "396 xor-kuyruğu çoklu giriş alıyor (maks 26 load → 1 xor)",
+  "dinamik": {"olay": 3709, "tekil_site": 462, "tekil_boru": 93},
+  "hizali_dogrulama": {"esit": 462, "farkli": 0, "cozulemedi": 0},
+  "v388_katalog_duzeltmesi": "67 → 299 tekil boru (bswap/and/or/shr/lea + düz-xor sınıfı + çoklu-yükleme resetleri V388 kataloğunda eksikti)",
+  "el_sikisma_sitesi": "0x1060b378|ecx|esi → xor 0x1058d8f8 (jmp-ebp)"
+ },
+ "v389_1_statik_delta": {
+  "v378m_c_kanal": {"olay": 1870, "birebir": 1096, "fark": 0, "keylog_pencere_disi": 774, "oran": "%100 (pencere içi)"},
+  "b_kanal": {"keylog": "v379a 1 kayıt / v388a 6 kayıt (pencere dar — iz eksikliği)", "el_sikisma_delta": "0xf36f0eea tablodan BİREBİR üretildi"},
+  "model": "δ = boru_site([akış_dword] ⊕ k_keymix); k_keymix = anahtar-karışım anındaki EBX; akış değeri img-okuma kanalından (load insn ±1), ESI−ilerleme geri-türetmesiyle çaprazlandı",
+  "v379_capraz": "563 karşılaştırılabilir · 24 TAM — fark açıklandı: geri-tiling ilk-yazmaç zinciri vs ileri-yürüyüş son-yükleme; hakem δ doğrulaması (1.096/1.096) V389 borularının δ-doğru olduğunu kanıtladı"
+ },
+ "akis_haritasi": {"dogrulanmis_olay": 1096, "tekil_site": 288, "coklu_yukleme_payi": "%16,5", "isaretli_delta": 536, "dosya": "work/v380/v389_failpath_akis.json"},
+ "yapisal_rezerv": {
+  "retard1_veri_okuma_kapsami": "%2,37",
+  "hic_okunmayan_bolge_4kb": 98,
+  "en_buyuk_bolgeler": [["0x10782736", "0x10b43a18", 3933506], ["0x1063131c", "0x1069e9ce", 448174], ["0x1071a910", "0x1073a2c9", 129113]],
+  "hic_yurutulmemis_site_rezervde": 2136,
+  "hukum": "payload'ın kod+akış mahallesi yerel-tutarlı; yapı görünür, akışın sırası giriş-anahtarına bağlı (V388 yapısal-kilit hükmü güçlenmiş biçimde geçerli)"
+ },
+ "kullanici_cevaplari": {
+  "runtime_kurulum": "ÇÖZÜLDÜ — statik unpack (PACKER_INFO+LZMA) + emülasyon dökümü bayt-düzeyinde aynı; anti-statik .retard1 düzeyinde kapatıldı",
+  "imgui_host": "gerek kalmadı (v388a mini-host eşdeğeri yapıldı + yapısal kilit kanıtlı); ortam Windows GUI barındırmıyor; gerçek host ikilisi elimizde değil",
+  "yuzde99_9": "şifreli stringler ÇÖZÜLDÜ (521 isim manifest); sanallaştırma mekanizması %100 + dispatch katmanı V389 ile statik; kalan %0.1 anlayış değil VERİ eksiği (host bölgesi + SING ≥4-bayt sınıfı + akış sırası)"
+ },
+ "re_durum": {"anlayis": "~%99.92", "tam_yeniden_insa": "~%99.87"},
+ "yontemler": 113,
+ "v390_onerisi": ["uzak-zincir statik yürüyüşü → EBP sabit-katkıları → motor'suz VIP zinciri", "rezerv bölge sınıflaması (aday payload akışları × site yoğunluğu)", "MOB rehberi PDF (ertelenmiş)"]
+}

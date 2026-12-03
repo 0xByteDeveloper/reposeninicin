@@ -2064,3 +2064,122 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   ele — her elenen sınıf, protokolün karakterizasyonuna bir satır ekler;
   'yapısal olarak imkânsız' hükmü ancak dört bağımsız sınıfın canlı
   eliminasyonuyla söylenebilir.
+
+## YÖNTEM Y158 — SİTE→BORU TABLOSUNUN STATİK ÇIKARIMI (hizalı yürüyüş + süpürme envanteri) (V389)
+- Sorun: V388'in δ-boru kataloğu ring (yürütme izi) kaynaklıydı — hiç
+  yürütülmemiş sitelerin borusu bilinmiyordu; ayrıca katalog operasyon
+  alfabesi eksikti (bswap/and/or/shr/lea yok; düz-xor sınıfı ve çoklu-yükleme
+  resetleri modellenmemişti → 67 tekil boru UNDERCOUNT).
+- Çare: (1) HİZALI statik yürüyüş: bilinen load_eip'ten başla, imaj
+  baytlarıyla talimat talimat ilerle — koşulsuz jmp TAKİP, jcc DÜŞÜŞ
+  (dinamikte boru-içi jcc payı ~%0,4), `xor R,ebx` anahtar-karışımı ATLA,
+  aynı-R yeni [esi/edi] yüklemesinde BORUYU SIFIRLA (son yükleme kazanır —
+  çok-yükleme handler'ları), `xor ebx,R` + `add ebp,R` = dispatch sonu
+  (jmp ebp/push ebp;ret yalnız TİP bilgisidir: VIP-birikimli sitelerde kuyruk
+  sonraki handler zincirinin sonundadır → 'uzak-zincir' sınıfı); (2) TAM
+  ENVANTER: .retard1 doğrusal süpürme (capstone skipdata — geçersiz baytta
+  durma!) → tüm [esi/edi] yükleme adayları → her adaydan yürüyüş → kuyruğa
+  ulaşanlar = statik dispatch siteleri (hiç yürütülmemişler dahil).
+- Kanıt: 462/462 dinamik sitede statik boru ≡ ring borusu (0 farklı, 0
+  çözülemedi); envanter 2.822 site / 299 tekil boru / 2.360 hiç-yürütülmemiş;
+  yakınsama mimarisi görünür oldu (396 xor-kuyruğu çoklu yükleme-girişli,
+  maks 26→1 — saçılım junk'ının 'toplama' tarafı).
+- Ders: iz-tabanlı katalog ile statik envanter aynı soruyu farklı cevaplar;
+  statik çıkarıcıyı dinamik kümeyle ANÇAK üç kural ekleyerek eşitleyebilirsin
+  (son-yükleme kazanır · karışım-anı anahtarı · kuyruk-tip≠sınıflama). Ve:
+  katalog sayısı yöntemin alfabesine bağlıdır — 67 değil 299.
+
+## YÖNTEM Y159 — δ'NIN STATİK ŞİFRE ÇÖZÜMÜ (anahtar-evrimi hakemliği) (V389)
+- Sorun: 'boru doğru' iddiasının kanıtı boru-eşleşmesi DEĞİL, δ'nın ÜRETİMİ
+  olmalı; ayrıca anahtar hangi anda girer (karışım-anı mı xor-anı mı)?
+- Çare: her dispatch olayında δ'yı üç bağımsız kaynaktan kur ve karşılaştır:
+  (1) δ_stat = boru_site([akış] ⊕ k_keymix) — akış değeri img-okuma
+  kanalından (yüklemenin kendi insn'ı ±1; kanca kayması), ESI−ilerleme
+  geri-türetmesiyle ÇAPRAZLANIR; (2) k_keymix = anahtar-karışım anındaki
+  EBX (keylog; karışım ile dispatch arasına alt-yazmaç mutasyonu
+  girebildiğinden xor-anı değil); (3) δ_obs = EBX@sonraki ⊕ EBX@önceki
+  (keylog'un kendi yazmaç-evrimi).
+- Kanıt: c-kanal 1.096/1.096 (pencere içi TAMAMI, 0 fark) + b-kanal
+  el-sıkışma δ'sı (0xf36f0eea) tablo girişinden üretildi; V379'un geri-tiling
+  tablosuyla 24/563 TAM kalması farkla DEĞİL yöntem-farklılığıyla açıklandı
+  (hakem: δ üretimi).
+- Ders: iki çıkarıcı ayrışınca üçüncü bir ÖLÇÜM kanalı hakemlik eder —
+  'hangi boru δ üretiyor' sorusu 'hangi boru izle örtüşüyor'dan güçlüdür.
+
+## YÖNTEM Y160 — YAPISAL REZERV HARİTASI (hiç-yürütülmemiş kod × hiç-okunmamış veri kesişimi) (V389)
+- Sorun: 'payload bu kopyada veri dışı' hükmü NEGATİF bir kapanıştır;
+  pozitif tarafı — yapının NE KADARI görünür — ölçülmemişti.
+- Çare: (1) statik site envanterinden hiç-yürütülmemiş dispatch sitelerini
+  ayır (kod rezervi); (2) img-okuma kanalından .retard1 veri-okuma
+  kapsamını bit-haritasına dök, ≥4KB bitişik hiç-okunmamış bölgeleri çıkar
+  (veri rezervi); (3) KESİŞİM: hiç-yürütülmemiş sitelerin kaçır hiç-okunmamış
+  bölgelerin içinde kaldığına bak — kod ve akış aynı mahalledeyse payload
+  programının yerel-tutarlılığı nicetlenir.
+- Kanıt: .retard1 %2,37 veri-okuma kapsamı; 98 bölge (maks 3.845 KB);
+  2.360 hiç-yürütülmemiş sitenin 2.136'sı rezerv bölgelerde; el-sıkışma
+  akış-bölgesi okunan tarafta (ayrışım temiz).
+- Ders: 'elimizde olmayan'ı haritalamak da üretimdir — host ikilisi bir gün
+  gelirse, site→boru tablosu + rezerv haritası O AN kullanılmaya hazır
+  statik sermayedir; negatif hükümle pozitif envanteri aynı tabloda tut.
+
+## YÖNTEM Y161 — UZAK-ZİNCİR TRAMPLEN KATALOĞU (kararlanabilir jcc ile statik kuyruk izleme) (V390)
+- Sorun: 633 uzak-zincir dispatch sitesinde `add ebp,R` biliniyor ama terminal
+  `jmp ebp`/`push ebp;ret` 40-talimat penceresinin dışındaydı; kuyruktaki
+  EBP sabit-katkıları (V379'un '133 sabit' sınıfı) ve VIP-birikimi statik
+  kapalı değildi.
+- Çare: add_eip'ten sembolik yürüyüş — her talimat sınıflanır: EBP
+  sabitleri (add/sub/lea/inc/dec), iç-içe δ-segmentleri (add_eip indeksiyle
+  site bağlama), ESI hareketi (push/pop dengeli model), mutlak-çapa
+  (`lea ebp,[imm]`); jcc'ler YALNIZ KARARLANABİLİR sınıfta kararlanır:
+  `cmp esi/edi, esp-türetilmiş` → stream > yığın her zaman → ja/jb kesin.
+  Sahte stack-pivot yolları (mov esp,edx; rep movsb) hiç yürütülmez —
+  karar kuralı bunu statik doğrular.
+- Kanıt: 633/633 kuyruk çözüldü; HEPSİ yalnız İKİ ortak tramplene yakınsıyor
+  (0x1070aab2 push-ebp-ret ×329 · 0x10bc5cd8 push-ebp-ret ×304); kuyruk
+  sabit-katkısı SIFIR (K=0 kuralı); iç-içe segment 0; 633/633 kesin-jcc.
+- Ders: 'uzun kuyruk' sandığın sınıf aslında yakınsama trambenidir; jcc'yi
+  guess'leme — register SINIFINI izle (stream/stackish/vip) ve yalnız
+  sınıf-farklı karşılaştırmaları kararla; kalanlar düşüş + ring doğrulaması.
+
+## YÖNTEM Y162 — MOTOR'SUZ VIP ZİNCİRİ (durum-yürütücü: baytkod + mutasyon + köprü) (V390)
+- Sorun: devirt'in son katmanı — dispatch'ler ARASI akış — motor (unicorn)
+  olmadan tekrarlanabilir miydi? Baytkod handler'ları (bayt okuma, 8-bit
+  boru, `xor bl,al` anahtar evrimi), mutasyon-only siteleri (anahtar evrimi
+  VIP'siz) ve akış-devir köprüleri (`mov esi,[edi]` → `mov ebx,esi`) motor
+  modelinin dışında kalan katmanlardı.
+- Çare: SafVM durum-yürütücüsü — x86 emülasyonu YOK; durum = (EBP, k, ESI,
+  EDI + 8/16-bit alt-yazmaç boruları). (1) site zincirleri tablodan;
+  (2) site-DIŞI dword yüklemeleri 'bekleyen boru' olarak izlenir, `xor ebx,R`
+  mutasyon-evrimini üretir; (3) bayt/kelime yüklemeleri (movzx/mov, herhangi
+  bir hedef yazmaç) b8/w16 değerlendiricisine girer — 8/16-bit ALU + bl/bh/bx
+  anahtar evrimi; yalnız-oku talimatları (cmp/test/bt*) iz GEÇERSİZ KILMAZ;
+  (4) `mov [esi|edi],R` akış geri-yazmaları overlay katmanına (okuma önce
+  overlay'e bakar); (5) köprüler: `mov ebx,esi` → k:=esi (yeni VM bağlamı
+  kuralı), `lea ebp,[$]` → mutlak VIP çapası; (6) doğrulama: her dispatch
+  adımında iniş adresi ring'le, k keylog'la karşılaştırılır — GÖZLEM-
+  YARDIMISIZ SERİ uzunluğu asıl metrik.
+- Kanıt: c-kanalda 385 adımda 198 iniş-birebir; en uzun kesintisiz seri 93
+  dispatch (k zinciri 93/93); 3 yapısal köprü-resync (esi=k=0x10b88107:
+  k:=esi kuralı canlı kanıt); mutasyon-evrimi kataloğu 49 olay.
+- Ders: 'emülatör gerekli' sanılan katman, sınıflanmış talimat-alt-kümesiyle
+  (aritmetik + akış + anahtar) saf Python'a iner; ölçüt toplam eşleşme değil
+  KESİNTİSİZ seridir — her resync bir eksik idiom sınıfının itirafıdır.
+
+## YÖNTEM Y163 — REZERV SINIFLAMASI (4KB ızgara: dword-yapı × site-yoğunluk × akış-imzası) (V390)
+- Sorun: 'payload mahallesi' kabaca bölge listesiydi; ana rezervin (3.845 KB)
+  İÇ yapısı — akış mı, kod mu, tablo mu — sınıflanmamıştı.
+- Çare: (1) 4KB blok ızgarası: site/hic-site/okuma sayıları + bayt entropisi
+  + sıfır oranı; (2) dword-yapı taraması: ±4 ilerlemeli koşular (ofset
+  tabloları), .retard1-VA gösterici koşuları; (3) AKIŞ-İMZASI: bilinen iki
+  akışın (el-sıkışma 0x10615b63 entropi 7.532 · fail-path 0x10b87f42 entropi
+  7.865) istatistiği referans alınır; (4) blok sınıfları: handler-havuzu /
+  akış-adayı / gösterici-tablosu / ±4-dizi / dolgu.
+- Kanıt: ana rezerv 961 bloğun 949'u akış-adayı (ortalama entropi 7.954 —
+  bilinen akışlardan YÜKSEK; ±4 koşusu 0, gösterici koşusu 0 → tablosuz,
+  saf şifreli akış kütlesi); handler-havuzları ana rezervde değil ORTA BOY
+  rezervlerde (0x10bba200 86 site · 0x1071a910 83 · 0x10618ecc 80 ·
+  0x10550000 73...); 2.136 rezerv-içi sitenin dağılımı çıktı.
+- Ders: entropi imzasını YERLEŞİK doğrulukla (bilinen akış bölgeleriyle)
+  kalibre et; büyük tek-parça yüksek-entropi + sıfır tablo yapısı = akış
+  haznesi, dağınık orta-boy site-yoğun bölgeler = handler havuzları —
+  payload kodu ile akışı coğrafi olarak AYIR.

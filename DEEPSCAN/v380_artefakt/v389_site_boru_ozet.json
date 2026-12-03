@@ -1,0 +1,62 @@
+{
+ "retard1_statik_dump_esitlik": {
+  "esit": 7012245,
+  "toplam": 7013376
+ },
+ "dinamik": {
+  "olay": 3709,
+  "site": 462,
+  "tekil_boru": 93
+ },
+ "hizali_dogrulama": {
+  "esit": 462,
+  "farkli": 0,
+  "cozulemedi": 0,
+  "toplam": 462
+ },
+ "envanter": {
+  "site": 2822,
+  "kuyruk": {
+   "push-ebp-ret": 1373,
+   "uzak-zincir": 633,
+   "jmp-ebp": 816
+  },
+  "hic_yurutulmemis": 2360,
+  "tekil_boru": 299,
+  "aday_yukleme": 6882
+ },
+ "v379_capraz": {
+  "karsilastirilabilir": 563,
+  "tam": 24,
+  "kismi": 554,
+  "tabloda_yok": 2244
+ },
+ "rapor": [
+  "dump 12,582,912 bayt (RVA 0xc00000) · SizeOfImage 0xc03000 — .retard1 taranan uç: 0x10c00000",
+  "0) .retard1 STATİK DOSYA ↔ RUNTIME DUMP: 7,012,245/7,013,376 bayt eşit (%99.984) — statik unpack imajı = yürütülen imaj",
+  "",
+  "1) DİNAMİK DISPATCH OLAYLARI (ring yürütme-sırası, genişletilmiş alfabe):",
+  "   v379a-b: 1839 dispatch olayı · 165 mutasyon-only (add ebpsiz)",
+  "   v378m-c: 1870 dispatch olayı · 419 mutasyon-only (add ebpsiz)",
+  "   tekil dinamik site (load_eip,R,kaynak): 462 · tekil dinamik boru: 93",
+  "",
+  "2) HİZALI STATİK ÇIKARMA (dinamik sitelerde statik↔ring birebirliği):",
+  "   birebir: 462/462 · farklı: 0 · statik çözülemedi: 0",
+  "",
+  "3) TAM STATİK ENVANTER (.retard1 süpürme → aday yükleme → yürüyüş):",
+  "   süpürme (skipdata): .retard1 [0x10550000,0x10c00000) → 6,882 [esi/edi] yükleme adayı",
+  "   statik dispatch sitesi (TOPLAM envanter): 2822 · kuyruk tipleri: {'push-ebp-ret': 1373, 'uzak-zincir': 633, 'jmp-ebp': 816}",
+  "   bunların hiç yürütülmemiş olanı (payload/vardiya haznesi): 2360",
+  "   tekil boru (envanter): 299 — en sık 5: ",
+  "     ×37: [('add', 703406748), ('ror', 1), ('neg', None), ('inc', None)]",
+  "     ×26: [('dec', None), ('not', None), ('sub', 1685209969), ('neg', None), ('not', None), ('inc', None), ('neg', None)]",
+  "     ×25: [('rol', 1), ('xor', 1624785128), ('neg', None), ('add', 175704553)]",
+  "     ×22: [('inc', None), ('rol', 2), ('dec', None), ('ror', 1)]",
+  "     ×22: [('not', None), ('xor', 1965383228), ('not', None), ('bswap', None)]",
+  "",
+  "4) V379 MUTASYON TABLOSU ÇAPRAZ KONTROL (xor_eip anahtarıyla):",
+  "   karşılaştırılabilir: 563 · TAM eşleşme: 24 · kısmi/farklı: 554 · tabloda olmayan xor_eip: 2244",
+  "",
+  "→ work/v380/v389_site_boru.json (2822 site)"
+ ]
+}

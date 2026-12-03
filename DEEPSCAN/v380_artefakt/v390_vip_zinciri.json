@@ -1,0 +1,857 @@
+{
+ "seriler": [
+  93,
+  36,
+  44,
+  25
+ ],
+ "en_uzun_seri": 93,
+ "canka": {
+  "insn": 128050049,
+  "site": "0x10bf6403|ecx|esi",
+  "k": "0xe9103b4b",
+  "ebp": "0x10bd2aab",
+  "esi": "0x10b87f42",
+  "ring_sira": 607
+ },
+ "saf_adim": 385,
+ "istatistik": {
+  "iniş-birebir": 198,
+  "kopru-resync": 3,
+  "iniş-farklı": 183,
+  "yeniden-hizalama": 183,
+  "hata": 1
+ },
+ "sapmalar": [
+  [
+   94,
+   700,
+   [
+    "KÖPRÜ-RESYNC",
+    "esi←0x10b88107 k←0x10b88107",
+    "site 0x1061a31c"
+   ]
+  ],
+  [
+   131,
+   736,
+   [
+    "KÖPRÜ-RESYNC",
+    "esi←0x10615fdc k←0x10615fe0",
+    "site 0x10bb22a0"
+   ]
+  ],
+  [
+   176,
+   780,
+   [
+    "iniş-farklı",
+    "saf=0x106f34fe",
+    "ring=0x106b6f6e",
+    "site=0x10563761"
+   ]
+  ],
+  [
+   177,
+   781,
+   [
+    "iniş-farklı",
+    "saf=0x69275bd1",
+    "ring=0x10b8a23e",
+    "site=0x1076fdb1"
+   ]
+  ],
+  [
+   178,
+   782,
+   [
+    "iniş-farklı",
+    "saf=0x0cdac22f",
+    "ring=0x10759f58",
+    "site=0x10b8a293"
+   ]
+  ],
+  [
+   179,
+   783,
+   [
+    "iniş-farklı",
+    "saf=0xe6393d96",
+    "ring=0x106b6767",
+    "site=0x1069fd1b"
+   ]
+  ],
+  [
+   180,
+   784,
+   [
+    "iniş-farklı",
+    "saf=0xd084077b",
+    "ring=0x106c4243",
+    "site=0x106b67b9"
+   ]
+  ],
+  [
+   181,
+   785,
+   [
+    "iniş-farklı",
+    "saf=0x30736d4c",
+    "ring=0x10572caa",
+    "site=0x106c426b"
+   ]
+  ],
+  [
+   182,
+   786,
+   [
+    "iniş-farklı",
+    "saf=0xfad9f23b",
+    "ring=0x10610eaa",
+    "site=0x10572cdd"
+   ]
+  ],
+  [
+   183,
+   787,
+   [
+    "iniş-farklı",
+    "saf=0x26852f0b",
+    "ring=0x10620009",
+    "site=0x10610f01"
+   ]
+  ],
+  [
+   184,
+   788,
+   [
+    "iniş-farklı",
+    "saf=0x6df759b2",
+    "ring=0x10bae0a2",
+    "site=0x1062006e"
+   ]
+  ],
+  [
+   185,
+   789,
+   [
+    "iniş-farklı",
+    "saf=0x0e5b77a1",
+    "ring=0x105fe370",
+    "site=0x10bae0ec"
+   ]
+  ],
+  [
+   186,
+   790,
+   [
+    "iniş-farklı",
+    "saf=0xdcf2837e",
+    "ring=0x106016f8",
+    "site=0x105fe3b0"
+   ]
+  ],
+  [
+   187,
+   791,
+   [
+    "iniş-farklı",
+    "saf=0x10bf615d",
+    "ring=0x10bf94e5",
+    "site=0x10601764"
+   ]
+  ],
+  [
+   188,
+   792,
+   [
+    "iniş-farklı",
+    "saf=0x0ffb32cb",
+    "ring=0x105ab0b8",
+    "site=0x1060f4a7"
+   ]
+  ],
+  [
+   189,
+   793,
+   [
+    "iniş-farklı",
+    "saf=0x10d8fcd0",
+    "ring=0x107418a3",
+    "site=0x105ab105"
+   ]
+  ],
+  [
+   190,
+   794,
+   [
+    "iniş-farklı",
+    "saf=0x10a4e77f",
+    "ring=0x10be4f6a",
+    "site=0x107418e5"
+   ]
+  ],
+  [
+   191,
+   795,
+   [
+    "iniş-farklı",
+    "saf=0x1023b216",
+    "ring=0x106de8dd",
+    "site=0x10554da0"
+   ]
+  ],
+  [
+   192,
+   796,
+   [
+    "iniş-farklı",
+    "saf=0x10c7eb3b",
+    "ring=0x107784ae",
+    "site=0x10bd05aa"
+   ]
+  ],
+  [
+   193,
+   797,
+   [
+    "iniş-farklı",
+    "saf=0x10596e1f",
+    "ring=0x106309f0",
+    "site=0x107784c7"
+   ]
+  ],
+  [
+   194,
+   798,
+   [
+    "iniş-farklı",
+    "saf=0x10d2842d",
+    "ring=0x10be096f",
+    "site=0x10578f57"
+   ]
+  ],
+  [
+   195,
+   799,
+   [
+    "iniş-farklı",
+    "saf=0x101ac7d7",
+    "ring=0x1075c756",
+    "site=0x105eea1c"
+   ]
+  ],
+  [
+   196,
+   800,
+   [
+    "iniş-farklı",
+    "saf=0x10c042c5",
+    "ring=0x107800ac",
+    "site=0x1075c794"
+   ]
+  ],
+  [
+   197,
+   801,
+   [
+    "iniş-farklı",
+    "saf=0x10750c37",
+    "ring=0x1077458d",
+    "site=0x107800fa"
+   ]
+  ],
+  [
+   198,
+   802,
+   [
+    "iniş-farklı",
+    "saf=0x10bbac36",
+    "ring=0x10baf117",
+    "site=0x107745ba"
+   ]
+  ],
+  [
+   199,
+   803,
+   [
+    "iniş-farklı",
+    "saf=0x1018caa3",
+    "ring=0x105c762d",
+    "site=0x10587450"
+   ]
+  ],
+  [
+   200,
+   804,
+   [
+    "iniş-farklı",
+    "saf=0x10b49872",
+    "ring=0x10561d88",
+    "site=0x105c768c"
+   ]
+  ],
+  [
+   201,
+   805,
+   [
+    "iniş-farklı",
+    "saf=0x10c40813",
+    "ring=0x10bdaf6e",
+    "site=0x106b870e"
+   ]
+  ],
+  [
+   202,
+   806,
+   [
+    "iniş-farklı",
+    "saf=0x0ff142fb",
+    "ring=0x1058d4e1",
+    "site=0x10bdafbe"
+   ]
+  ],
+  [
+   203,
+   807,
+   [
+    "iniş-farklı",
+    "saf=0x112119f1",
+    "ring=0x10bc3f64",
+    "site=0x106d5ddd"
+   ]
+  ]
+ ],
+ "istisnalar": [
+  [
+   "0x10703bde",
+   "mutasyon-evrimi ecx δ=0x16fca601"
+  ],
+  [
+   "0x106f63b2",
+   "mutasyon-evrimi ecx δ=0x106d4d41"
+  ],
+  [
+   "0x10bba313",
+   "mutasyon-evrimi ecx δ=0xe183f16"
+  ],
+  [
+   "0x106fe89c",
+   "mutasyon-evrimi ecx δ=0x106d4d45"
+  ],
+  [
+   "0x106f63b2",
+   "mutasyon-evrimi ecx δ=0xa9c33fbd"
+  ],
+  [
+   "0x10b7b6f7",
+   "mutasyon-evrimi ecx δ=0x106d4d49"
+  ],
+  [
+   "0x10bba313",
+   "mutasyon-evrimi ecx δ=0x18bf93cc"
+  ],
+  [
+   "0x10735478",
+   "mutasyon-evrimi ecx δ=0x106d4d4d"
+  ],
+  [
+   "0x1061a300",
+   "mov ebx,esi → k:=0x7b875151 (KÖPRÜ)"
+  ],
+  [
+   "0x1061a316",
+   "lea ebp,[imm] (mutlak-çapa)"
+  ],
+  [
+   "0x106fe89c",
+   "mutasyon-evrimi ecx δ=0xc69fde07"
+  ],
+  [
+   "0x10b8d4b0",
+   "mutasyon-evrimi ecx δ=0x106d4d51"
+  ],
+  [
+   "0x10bb2276",
+   "mov ebx,esi → k:=0xd2b83b3f (KÖPRÜ)"
+  ],
+  [
+   "0x10bb2287",
+   "lea ebp,[imm] (mutlak-çapa)"
+  ],
+  [
+   "0x106ebb6f",
+   "mutasyon-evrimi edx δ=0x269bc69e"
+  ],
+  [
+   "0x106ec786",
+   "mutasyon-evrimi edx δ=0x106d4d82"
+  ],
+  [
+   "0x1076fd9e",
+   "mutasyon-evrimi edx δ=0x10833c37"
+  ],
+  [
+   "0x106ebb6f",
+   "mutasyon-evrimi edx δ=0x106d4d86"
+  ],
+  [
+   "0x1076fd9e",
+   "mutasyon-evrimi edx δ=0x1159b55d"
+  ],
+  [
+   "0x1060f47d",
+   "mutasyon-evrimi edx δ=0x278da"
+  ],
+  [
+   "0x105ab0ed",
+   "mutasyon-evrimi edx δ=0x106d4dc9"
+  ],
+  [
+   "0x105a4d4c",
+   "mutasyon-evrimi edx δ=0x2a3e0234"
+  ],
+  [
+   "0x1059e934",
+   "mutasyon-evrimi edx δ=0x106d4dcd"
+  ],
+  [
+   "0x10581ea8",
+   "mutasyon-evrimi edx δ=0xcc16838b"
+  ],
+  [
+   "0x10b44a0a",
+   "mutasyon-evrimi edx δ=0x106d4dd1"
+  ],
+  [
+   "0x106ec786",
+   "mutasyon-evrimi edx δ=0x197e0f"
+  ],
+  [
+   "0x10550f48",
+   "mutasyon-evrimi edx δ=0x106d4dd5"
+  ],
+  [
+   "0x106ebb6f",
+   "mutasyon-evrimi edx δ=0x700000c"
+  ],
+  [
+   "0x1076fd9e",
+   "mutasyon-evrimi edx δ=0x106d4dd9"
+  ],
+  [
+   "0x105a4d4c",
+   "mutasyon-evrimi edx δ=0xf81eeda0"
+  ],
+  [
+   "0x105ab0ed",
+   "mutasyon-evrimi edx δ=0x106d4ddd"
+  ],
+  [
+   "0x1059e934",
+   "mutasyon-evrimi edx δ=0xccf71643"
+  ],
+  [
+   "0x10bded7a",
+   "mutasyon-evrimi edx δ=0x106d4dec"
+  ],
+  [
+   "0x1076fd9e",
+   "mutasyon-evrimi edx δ=0xad41a58c"
+  ],
+  [
+   "0x1060f47d",
+   "mutasyon-evrimi edx δ=0x4"
+  ],
+  [
+   "0x105ab0ed",
+   "mutasyon-evrimi edx δ=0x52be5a73"
+  ],
+  [
+   "0x105a4d4c",
+   "mutasyon-evrimi edx δ=0x8"
+  ],
+  [
+   "0x10b44a0a",
+   "mutasyon-evrimi edx δ=0x1053707e"
+  ],
+  [
+   "0x10bded7a",
+   "mutasyon-evrimi edx δ=0x106d4d59"
+  ],
+  [
+   "0x10b44a0a",
+   "mutasyon-evrimi edx δ=0x4"
+  ],
+  [
+   "0x10581ea8",
+   "mutasyon-evrimi edx δ=0xad41a58c"
+  ],
+  [
+   "0x106ec786",
+   "mutasyon-evrimi edx δ=0x4"
+  ],
+  [
+   "0x10550f48",
+   "mutasyon-evrimi edx δ=0x52be5a73"
+  ],
+  [
+   "0x106ebb6f",
+   "mutasyon-evrimi edx δ=0x8"
+  ],
+  [
+   "0x1076fd9e",
+   "mutasyon-evrimi edx δ=0x4"
+  ],
+  [
+   "0x10b44a0a",
+   "mutasyon-evrimi edx δ=0x10611632"
+  ],
+  [
+   "0x10581ea8",
+   "mutasyon-evrimi edx δ=0x106d4df0"
+  ],
+  [
+   "0x106ec786",
+   "mutasyon-evrimi edx δ=0xfa91fe1f"
+  ],
+  [
+   "0x10550f48",
+   "mutasyon-evrimi edx δ=0x106d4ef9"
+  ]
+ ],
+ "k_dogrulama": {
+  "esit": 93,
+  "toplam": 93
+ },
+ "ilk_50_adim": [
+  {
+   "adim": 1,
+   "iniş": "0x1076bd2b",
+   "ring_insn": 128050049,
+   "site": "0x10bf6403|ecx|esi"
+  },
+  {
+   "adim": 2,
+   "iniş": "0x105d9af0",
+   "ring_insn": 128050106,
+   "site": "0x1076bd84|edx|esi"
+  },
+  {
+   "adim": 3,
+   "iniş": "0x10bc7646",
+   "ring_insn": 128050142,
+   "site": "0x10be362e|ecx|esi"
+  },
+  {
+   "adim": 4,
+   "iniş": "0x10592c59",
+   "ring_insn": 128050195,
+   "site": "0x106d6fb0|eax|esi"
+  },
+  {
+   "adim": 5,
+   "iniş": "0x10b93620",
+   "ring_insn": 128050258,
+   "site": "0x10592cc2|edx|esi"
+  },
+  {
+   "adim": 6,
+   "iniş": "0x1076f3af",
+   "ring_insn": 128050288,
+   "site": "0x10b93630|eax|esi"
+  },
+  {
+   "adim": 7,
+   "iniş": "0x1072becf",
+   "ring_insn": 128050327,
+   "site": "0x1076f3db|ecx|esi"
+  },
+  {
+   "adim": 8,
+   "iniş": "0x10781703",
+   "ring_insn": 128050358,
+   "site": "0x1072befa|ecx|esi"
+  },
+  {
+   "adim": 9,
+   "iniş": "0x10b7cef4",
+   "ring_insn": 128050426,
+   "site": "0x1078176f|edx|esi"
+  },
+  {
+   "adim": 10,
+   "iniş": "0x10bc973b",
+   "ring_insn": 128050479,
+   "site": "0x106a2eb7|edx|esi"
+  },
+  {
+   "adim": 11,
+   "iniş": "0x1071b56c",
+   "ring_insn": 128050509,
+   "site": "0x107208c6|ecx|esi"
+  },
+  {
+   "adim": 12,
+   "iniş": "0x1076b205",
+   "ring_insn": 128050560,
+   "site": "0x1071b5bb|edx|esi"
+  },
+  {
+   "adim": 13,
+   "iniş": "0x10743509",
+   "ring_insn": 128050595,
+   "site": "0x1076b22f|ecx|esi"
+  },
+  {
+   "adim": 14,
+   "iniş": "0x105e2c0e",
+   "ring_insn": 128050632,
+   "site": "0x1057a29d|eax|esi"
+  },
+  {
+   "adim": 15,
+   "iniş": "0x10be2329",
+   "ring_insn": 128050693,
+   "site": "0x105e1c60|edx|esi"
+  },
+  {
+   "adim": 16,
+   "iniş": "0x105fcb06",
+   "ring_insn": 128050741,
+   "site": "0x1056bb49|edx|esi"
+  },
+  {
+   "adim": 17,
+   "iniş": "0x10b789cc",
+   "ring_insn": 128050800,
+   "site": "0x105fcb71|edx|esi"
+  },
+  {
+   "adim": 18,
+   "iniş": "0x106fc17d",
+   "ring_insn": 128050837,
+   "site": "0x10619a17|eax|esi"
+  },
+  {
+   "adim": 19,
+   "iniş": "0x106c35c2",
+   "ring_insn": 128050895,
+   "site": "0x106fc1e0|edx|esi"
+  },
+  {
+   "adim": 20,
+   "iniş": "0x10718730",
+   "ring_insn": 128050941,
+   "site": "0x10703bf6|ecx|esi"
+  },
+  {
+   "adim": 21,
+   "iniş": "0x106d21ec",
+   "ring_insn": 128050990,
+   "site": "0x106f63c0|ecx|esi"
+  },
+  {
+   "adim": 22,
+   "iniş": "0x10bf2f65",
+   "ring_insn": 128051044,
+   "site": "0x106aa252|edx|esi"
+  },
+  {
+   "adim": 23,
+   "iniş": "0x10bba569",
+   "ring_insn": 128051086,
+   "site": "0x107080e6|ecx|esi"
+  },
+  {
+   "adim": 24,
+   "iniş": "0x105f3400",
+   "ring_insn": 128051138,
+   "site": "0x10bba5b7|edx|esi"
+  },
+  {
+   "adim": 25,
+   "iniş": "0x1061fa3c",
+   "ring_insn": 128051166,
+   "site": "0x105f340d|ecx|esi"
+  },
+  {
+   "adim": 26,
+   "iniş": "0x106333ed",
+   "ring_insn": 128051199,
+   "site": "0x1075d169|ecx|esi"
+  },
+  {
+   "adim": 27,
+   "iniş": "0x10bd7e14",
+   "ring_insn": 128051256,
+   "site": "0x10bad0a8|edx|esi"
+  },
+  {
+   "adim": 28,
+   "iniş": "0x10619cd3",
+   "ring_insn": 128051287,
+   "site": "0x10bd7e31|eax|esi"
+  },
+  {
+   "adim": 29,
+   "iniş": "0x10776730",
+   "ring_insn": 128051344,
+   "site": "0x106e1a55|edx|esi"
+  },
+  {
+   "adim": 30,
+   "iniş": "0x105b1cb7",
+   "ring_insn": 128051388,
+   "site": "0x10776768|eax|esi"
+  },
+  {
+   "adim": 31,
+   "iniş": "0x10b78059",
+   "ring_insn": 128051451,
+   "site": "0x1077b5c7|edx|esi"
+  },
+  {
+   "adim": 32,
+   "iniş": "0x105a6423",
+   "ring_insn": 128051501,
+   "site": "0x105ee34f|ecx|esi"
+  },
+  {
+   "adim": 33,
+   "iniş": "0x10734ffa",
+   "ring_insn": 128051556,
+   "site": "0x106fe8b1|ecx|esi"
+  },
+  {
+   "adim": 34,
+   "iniş": "0x105f2dc5",
+   "ring_insn": 128051609,
+   "site": "0x10735054|edx|esi"
+  },
+  {
+   "adim": 35,
+   "iniş": "0x1073c4e2",
+   "ring_insn": 128051646,
+   "site": "0x106a8ac8|ecx|esi"
+  },
+  {
+   "adim": 36,
+   "iniş": "0x1075461e",
+   "ring_insn": 128051698,
+   "site": "0x10bb92f2|edx|esi"
+  },
+  {
+   "adim": 37,
+   "iniş": "0x10b6cd49",
+   "ring_insn": 128051732,
+   "site": "0x10754634|ecx|esi"
+  },
+  {
+   "adim": 38,
+   "iniş": "0x1076bd2b",
+   "ring_insn": 128051773,
+   "site": "0x1057c8a0|ecx|esi"
+  },
+  {
+   "adim": 39,
+   "iniş": "0x1077e80e",
+   "ring_insn": 128051832,
+   "site": "0x1076bd84|edx|esi"
+  },
+  {
+   "adim": 40,
+   "iniş": "0x10592c59",
+   "ring_insn": 128051865,
+   "site": "0x106d6e94|ecx|esi"
+  },
+  {
+   "adim": 41,
+   "iniş": "0x10781703",
+   "ring_insn": 128051925,
+   "site": "0x10592cc2|edx|esi"
+  },
+  {
+   "adim": 42,
+   "iniş": "0x10718730",
+   "ring_insn": 128051989,
+   "site": "0x1078176f|edx|esi"
+  },
+  {
+   "adim": 43,
+   "iniş": "0x10b7b6c9",
+   "ring_insn": 128052034,
+   "site": "0x106f63c0|ecx|esi"
+  },
+  {
+   "adim": 44,
+   "iniş": "0x10bb14cf",
+   "ring_insn": 128052088,
+   "site": "0x10b7b701|ecx|esi"
+  },
+  {
+   "adim": 45,
+   "iniş": "0x105f5051",
+   "ring_insn": 128052137,
+   "site": "0x10bb151c|edx|esi"
+  },
+  {
+   "adim": 46,
+   "iniş": "0x1071b56c",
+   "ring_insn": 128052176,
+   "site": "0x10bb946b|ecx|esi"
+  },
+  {
+   "adim": 47,
+   "iniş": "0x10b745cf",
+   "ring_insn": 128052228,
+   "site": "0x1071b5bb|edx|esi"
+  },
+  {
+   "adim": 48,
+   "iniş": "0x106b7dde",
+   "ring_insn": 128052252,
+   "site": "0x10b745df|ecx|esi"
+  },
+  {
+   "adim": 49,
+   "iniş": "0x105e2c0e",
+   "ring_insn": 128052284,
+   "site": "0x1061eda7|ecx|esi"
+  },
+  {
+   "adim": 50,
+   "iniş": "0x10607032",
+   "ring_insn": 128052340,
+   "site": "0x105e1c60|edx|esi"
+  }
+ ],
+ "rapor": [
+  "ring: 120000 insn",
+  "ring dispatch olayları (tekil, yürütme sırasında): 1522",
+  "",
+  "1) ÇAPA OLAYI — keylog+img tam kapsamalı ilk ring olayı:",
+  "   olay insn#128,050,049 site 0x10bf6403|ecx|esi · k=0xe9103b4b · EBP@xor=0x10bd2aab · ESI@load=0x10b87f42 · EDI@iniş=?",
+  "   ring olay sırası: 607/1522 — bu noktadan itibaren saf yürüyüş",
+  "",
+  "2) SAF YÜRÜYÜŞ (motor'suz) — ring olaylarıyla adım adım karşılaştırma:",
+  "   ... 250 adım · iniş-birebir 173 · farklı 75",
+  "   DURUM: 385 saf adım · istatistik: {'iniş-birebir': 198, 'kopru-resync': 3, 'iniş-farklı': 183, 'yeniden-hizalama': 183, 'hata': 1}",
+  "   GÖZLEM-YARDIMISIZ SERİLER (köprü-resync ve sapmalar arası): [93, 36, 44, 25]",
+  "   en uzun seri: 93 · toplam seri-olayı: 198",
+  "     sapma: (94, 700, ('KÖPRÜ-RESYNC', 'esi←0x10b88107 k←0x10b88107', 'site 0x1061a31c'))",
+  "     sapma: (131, 736, ('KÖPRÜ-RESYNC', 'esi←0x10615fdc k←0x10615fe0', 'site 0x10bb22a0'))",
+  "     sapma: (176, 780, ('iniş-farklı', 'saf=0x106f34fe', 'ring=0x106b6f6e', 'site=0x10563761'))",
+  "     sapma: (177, 781, ('iniş-farklı', 'saf=0x69275bd1', 'ring=0x10b8a23e', 'site=0x1076fdb1'))",
+  "     sapma: (178, 782, ('iniş-farklı', 'saf=0x0cdac22f', 'ring=0x10759f58', 'site=0x10b8a293'))",
+  "     sapma: (179, 783, ('iniş-farklı', 'saf=0xe6393d96', 'ring=0x106b6767', 'site=0x1069fd1b'))",
+  "     sapma: (180, 784, ('iniş-farklı', 'saf=0xd084077b', 'ring=0x106c4243', 'site=0x106b67b9'))",
+  "     sapma: (181, 785, ('iniş-farklı', 'saf=0x30736d4c', 'ring=0x10572caa', 'site=0x106c426b'))",
+  "     sapma: (182, 786, ('iniş-farklı', 'saf=0xfad9f23b', 'ring=0x10610eaa', 'site=0x10572cdd'))",
+  "     sapma: (183, 787, ('iniş-farklı', 'saf=0x26852f0b', 'ring=0x10620009', 'site=0x10610f01'))",
+  "     sapma: (184, 788, ('iniş-farklı', 'saf=0x6df759b2', 'ring=0x10bae0a2', 'site=0x1062006e'))",
+  "     sapma: (185, 789, ('iniş-farklı', 'saf=0x0e5b77a1', 'ring=0x105fe370', 'site=0x10bae0ec'))",
+  "   istisna (EBP yazımı) sayısı: 49 · ilk 8: [('0x10703bde', 'mutasyon-evrimi ecx δ=0x16fca601'), ('0x106f63b2', 'mutasyon-evrimi ecx δ=0x106d4d41'), ('0x10bba313', 'mutasyon-evrimi ecx δ=0xe183f16'), ('0x106fe89c', 'mutasyon-evrimi ecx δ=0x106d4d45'), ('0x106f63b2', 'mutasyon-evrimi ecx δ=0xa9c33fbd'), ('0x10b7b6f7', 'mutasyon-evrimi ecx δ=0x106d4d49'), ('0x10bba313', 'mutasyon-evrimi ecx δ=0x18bf93cc'), ('0x10735478', 'mutasyon-evrimi ecx δ=0x106d4d4d')]",
+  "   k zinciri (yeniden-hizalamasız ardışık bölüm): 93/93 keylog-kapsamalı adda birebir"
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "dolu_slot": 27,
+ "bagli": 27,
+ "slotlar": [
+  {
+   "slot": 0,
+   "adres": "0x105cd000",
+   "statik_rva": "0xbd610e",
+   "isim": "D3D11CreateDeviceAndSwapChain",
+   "runtime_stub": "0x75e021a0",
+   "baglandi": true
+  },
+  {
+   "slot": 1,
+   "adres": "0x105cd004",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 2,
+   "adres": "0x105cd008",
+   "statik_rva": "0x620a2a",
+   "isim": "PathStripPathA",
+   "runtime_stub": "0x768022e0",
+   "baglandi": true
+  },
+  {
+   "slot": 3,
+   "adres": "0x105cd00c",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 4,
+   "adres": "0x105cd010",
+   "statik_rva": "0xbd2984",
+   "isim": "GlobalFree",
+   "runtime_stub": "0x77802d00",
+   "baglandi": true
+  },
+  {
+   "slot": 5,
+   "adres": "0x105cd014",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 6,
+   "adres": "0x105cd018",
+   "statik_rva": "0x5e63fc",
+   "isim": "GetWindowLongA",
+   "runtime_stub": "0x77a02a70",
+   "baglandi": true
+  },
+  {
+   "slot": 7,
+   "adres": "0x105cd01c",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 8,
+   "adres": "0x105cd020",
+   "statik_rva": "0x7503ac",
+   "isim": "GetDeviceCaps",
+   "runtime_stub": "0x754023a0",
+   "baglandi": true
+  },
+  {
+   "slot": 9,
+   "adres": "0x105cd024",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 10,
+   "adres": "0x105cd028",
+   "statik_rva": "0x5f2d9e",
+   "isim": "Shell_NotifyIconA",
+   "runtime_stub": "0x76e021f0",
+   "baglandi": true
+  },
+  {
+   "slot": 11,
+   "adres": "0x105cd02c",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 12,
+   "adres": "0x105cd030",
+   "statik_rva": "0xb42fe6",
+   "isim": "D3DX11CreateShaderResourceViewFromFileA",
+   "runtime_stub": "0x752021f0",
+   "baglandi": true
+  },
+  {
+   "slot": 13,
+   "adres": "0x105cd034",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 14,
+   "adres": "0x105cd038",
+   "statik_rva": "0x6e2bde",
+   "isim": "ImmAssociateContextEx",
+   "runtime_stub": "0x76a021b0",
+   "baglandi": true
+  },
+  {
+   "slot": 15,
+   "adres": "0x105cd03c",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 16,
+   "adres": "0x105cd040",
+   "statik_rva": "0x5f2c26",
+   "isim": "D3DCompile",
+   "runtime_stub": "0x75c021e0",
+   "baglandi": true
+  },
+  {
+   "slot": 17,
+   "adres": "0x105cd044",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 18,
+   "adres": "0x105cd048",
+   "statik_rva": "0xbb21f0",
+   "isim": "DwmExtendFrameIntoClientArea",
+   "runtime_stub": "0x756021c0",
+   "baglandi": true
+  },
+  {
+   "slot": 19,
+   "adres": "0x105cd04c",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 20,
+   "adres": "0x105cd050",
+   "statik_rva": "0xbbb51a",
+   "isim": "WTSSendMessageW",
+   "runtime_stub": "0x75a02250",
+   "baglandi": true
+  },
+  {
+   "slot": 21,
+   "adres": "0x105cd054",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 22,
+   "adres": "0x105cd058",
+   "statik_rva": "0x5537b8",
+   "isim": "VirtualQuery",
+   "runtime_stub": "0x77803170",
+   "baglandi": true
+  },
+  {
+   "slot": 23,
+   "adres": "0x105cd05c",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 24,
+   "adres": "0x105cd060",
+   "statik_rva": "0x569dca",
+   "isim": "GetProcessWindowStation",
+   "runtime_stub": "0x77a029f0",
+   "baglandi": true
+  },
+  {
+   "slot": 25,
+   "adres": "0x105cd064",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 26,
+   "adres": "0x105cd068",
+   "statik_rva": "0x6daa60",
+   "isim": "LocalAlloc",
+   "runtime_stub": "0x77802e80",
+   "baglandi": true
+  },
+  {
+   "slot": 27,
+   "adres": "0x105cd06c",
+   "statik_rva": "0x718348",
+   "isim": "LocalFree",
+   "runtime_stub": "0x77802e90",
+   "baglandi": true
+  },
+  {
+   "slot": 28,
+   "adres": "0x105cd070",
+   "statik_rva": "0x57d880",
+   "isim": "GetModuleFileNameW",
+   "runtime_stub": "0x77802b40",
+   "baglandi": true
+  },
+  {
+   "slot": 29,
+   "adres": "0x105cd074",
+   "statik_rva": "0x6f9c74",
+   "isim": "GetProcessAffinityMask",
+   "runtime_stub": "0x77802bd0",
+   "baglandi": true
+  },
+  {
+   "slot": 30,
+   "adres": "0x105cd078",
+   "statik_rva": "0x6eb740",
+   "isim": "SetProcessAffinityMask",
+   "runtime_stub": "0x77803030",
+   "baglandi": true
+  },
+  {
+   "slot": 31,
+   "adres": "0x105cd07c",
+   "statik_rva": "0x5aa6c0",
+   "isim": "SetThreadAffinityMask",
+   "runtime_stub": "0x77803040",
+   "baglandi": true
+  },
+  {
+   "slot": 32,
+   "adres": "0x105cd080",
+   "statik_rva": "0x564930",
+   "isim": "Sleep",
+   "runtime_stub": "0x77803070",
+   "baglandi": true
+  },
+  {
+   "slot": 33,
+   "adres": "0x105cd084",
+   "statik_rva": "0xbd4dfc",
+   "isim": "ExitProcess",
+   "runtime_stub": "0x77802900",
+   "baglandi": true
+  },
+  {
+   "slot": 34,
+   "adres": "0x105cd088",
+   "statik_rva": "0xbde632",
+   "isim": "FreeLibrary",
+   "runtime_stub": "0x778029b0",
+   "baglandi": true
+  },
+  {
+   "slot": 35,
+   "adres": "0x105cd08c",
+   "statik_rva": "0x6f6732",
+   "isim": "LoadLibraryA",
+   "runtime_stub": "0x77802e30",
+   "baglandi": true
+  },
+  {
+   "slot": 36,
+   "adres": "0x105cd090",
+   "statik_rva": "0x77abfc",
+   "isim": "GetModuleHandleA",
+   "runtime_stub": "0x77802b50",
+   "baglandi": true
+  },
+  {
+   "slot": 37,
+   "adres": "0x105cd094",
+   "statik_rva": "0x611d78",
+   "isim": "GetProcAddress",
+   "runtime_stub": "0x77802bc0",
+   "baglandi": true
+  },
+  {
+   "slot": 38,
+   "adres": "0x105cd098",
+   "statik_rva": "0x0",
+   "isim": null,
+   "runtime_stub": "0x0",
+   "baglandi": false
+  },
+  {
+   "slot": 39,
+   "adres": "0x105cd09c",
+   "statik_rva": "0x778434",
+   "isim": "GetProcessWindowStation",
+   "runtime_stub": "0x77a029f0",
+   "baglandi": true
+  },
+  {
+   "slot": 40,
+   "adres": "0x105cd0a0",
+   "statik_rva": "0xb44e4a",
+   "isim": "GetUserObjectInformationW",
+   "runtime_stub": "0x77a02a60",
+   "baglandi": true
+  }
+ ],
+ "tuketim": {
+  "v378m-img": [
+   {
+    "insn": 120550757,
+    "tip": "okuma",
+    "hedef": "0x105cd070"
+   },
+   {
+    "insn": 127477172,
+    "tip": "okuma",
+    "hedef": "0x105cd070"
+   },
+   {
+    "insn": 128029024,
+    "tip": "okuma",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128042497,
+    "tip": "okuma",
+    "hedef": "0x105cd0a0"
+   },
+   {
+    "insn": 128097872,
+    "tip": "okuma",
+    "hedef": "0x105cd08c"
+   },
+   {
+    "insn": 128145285,
+    "tip": "okuma",
+    "hedef": "0x105cd088"
+   }
+  ],
+  "v376-mpiv1-yaz": [
+   {
+    "insn": 127476975,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd070"
+   },
+   {
+    "insn": 127477107,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd070"
+   },
+   {
+    "insn": 128028816,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128028952,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128042021,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128042272,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd0a0"
+   },
+   {
+    "insn": 128042408,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd0a0"
+   }
+  ],
+  "v377b-yaz": [
+   {
+    "insn": 127476975,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd070"
+   },
+   {
+    "insn": 127477107,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd070"
+   },
+   {
+    "insn": 128028816,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128028952,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128042021,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128042272,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd0a0"
+   },
+   {
+    "insn": 128042408,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd0a0"
+   }
+  ],
+  "v378a-yaz": [
+   {
+    "insn": 127476975,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd070"
+   },
+   {
+    "insn": 127477107,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd070"
+   },
+   {
+    "insn": 128028816,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128028952,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128042021,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128042272,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd0a0"
+   },
+   {
+    "insn": 128042408,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd0a0"
+   }
+  ],
+  "v378m-yaz": [
+   {
+    "insn": 127476975,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd070"
+   },
+   {
+    "insn": 127477107,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd070"
+   },
+   {
+    "insn": 128028816,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128028952,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128042021,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd09c"
+   },
+   {
+    "insn": 128042272,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd0a0"
+   },
+   {
+    "insn": 128042408,
+    "tip": "deger-kullanimi",
+    "hedef": "0x105cd0a0"
+   }
+  ]
+ },
+ "okuyucular": [
+  [
+   "0x1073a1eb",
+   "mov eax, dword ptr [0x105cd08c]"
+  ]
+ ]
+}
