@@ -1,0 +1,84 @@
+{
+ "surum": "V391",
+ "tarih": "2025-12-03",
+ "ozet": {
+  "kisa_isim_sinifi": {
+   "toplam_kayit": 521,
+   "gercek_uzun": 354,
+   "gercek_kisa": 2,
+   "gurultu": 165,
+   "kanitlar": [
+    "E1: 20 yanlis-SEED kalibrasyonu — gurultu ort 130.3 sd 19.3, dogru SEED 167 = 1.9sigma (bir kontrol 174 uretti)",
+    "E2: mekansal dagilim gurultu profiliyle ayni (%58-70 >16KB uzak)",
+    "E3: 00-onek yapisi uzun %36 vs kisa %4 (9x ayrim)",
+    "E4: runtime KDF-okuma capraz referansi 0/165 (gurultu hic okunmadi)",
+    "E5: KDF dongusu tek katman (V376)"
+   ],
+   "hukum": "H2 dogru: kisa kayitlar tarama gurultusu; ikinci sifre katmani YOK"
+  },
+  "safvm2_name_fazi": {
+   "iniş_birebir": 381,
+   "toplam_adim": 385,
+   "kopru_resync": 3,
+   "vm_cikisi": 1,
+   "seriler": [93, 36, 227, 25],
+   "en_uzun_seri": 227,
+   "k_zinciri": "381/381 esit",
+   "kok_neden": "#780: 16-bit mini-dispatch dongusu (movzx ecx,word[esi] + xor cx,bx + xor bx,cx) SafVM'de yoktu",
+   "idiomlar": [
+    "D1 xor/add/sub bx,{ax|cx|dx|si|di} 16-bit anahtar evrimi",
+    "D2 xor/add/sub {rg16},bx 16-bit keymix",
+    "D3 16-bit neg/inc/dec/not",
+    "D4 mov word/byte ptr [esi|edi],{16} geri-yazma overlay",
+    "D5 mov {16},word ptr [esi|edi] yukleme"
+   ],
+   "gizli_bug": "_anahtar_evrim ve _akis_yukle 16-bit regexleri hic eslesmiyordu (name-fazina kadar calismadigi icin gizli)",
+   "vm_cikis_zinciri": "ret 0x106c8023 → mov eax,0x37a93a62 (isim-KDF SEED) → native isim-cozumleme dongusu"
+  },
+  "elsikisma_hash": {
+   "algoritma": "h=0; h = ((h>>8) ^ SBOX[(bayt^h)&0xFF]) ^ SBOX[0]",
+   "sbox": {"adres": "0x10572628", "tur": "256-dword bire-bir permutasyon"},
+   "akis": {"adres": "0x10719ff1", "uzunluk": 1653},
+   "final_hash": "0xd7c7e520",
+   "runtime_dogrulama": "1653/1653 kayit + 1652/1652 gecis birebir",
+   "statik_runtime_ayni": true,
+   "sozlesme_turetimi": {
+    "EAX": "0 (dongu sayaci bitti)",
+    "ECX": "0xf36f0eea = delta=pipe([esi]^k) (V388)",
+    "EDX": "0x28381adf = ~hash",
+    "EDI": "0x2f7104 = hash yuvasi"
+   },
+   "hukum": "el-sikisma protokolu mekanik olarak kapandi — 4/4 bilesen giristen turetilebilir"
+  },
+  "sing_devri": {
+   "vm_bolum": ".UzA0 (3.47MB, EP 0x5408d3)",
+   "yukleme_aday": 5611,
+   "dispatch_site": 2106,
+   "mutasyon_site": 1283,
+   "kuyruk_tipleri": {"push-ebp-ret": 1224, "jmp-ebp": 566, "uzak-zincir": 316},
+   "tekil_boru": 212,
+   "uzak_zincir": "316/316 cozuldu — TEK tramplen (push-ebp-ret, 0x1045dd13) x316, %100 yogunlasma",
+   "kural": "K=0 (kuyruk sabit-katkisi sifir), ic-ice segment 0, kesin-jcc 316/316",
+   "boru_alfabesi": "10 ortak op (add,bswap,dec,inc,neg,not,rol,ror,sub,xor); SING kumesi MOB alt-kumesi (yalniz 'and'x2 MOB'da)",
+   "capalar": {"lea_ebp_imm": 21, "kendi_adresine": 3, "adresler": ["0x1021c1b7", "0x10269e1a", "0x1040ec87"]},
+   "idiom_16bit": "D1-D5 ailesi SING'de de var (xor bx,R16 x112, keymix x131, mov R16 x677) — aile-geneli mekanizma",
+   "hukum": "ayni VM cekirdegi, iki ayri program; SING tek-tramplen kurulum; SafVM2 SING'e dogrudan tasinabilir"
+  }
+ },
+ "re_durumu": {
+  "anlayis_yuzde": 99.95,
+  "tam_yeniden_insa_yuzde": 99.93,
+  "yontem_sayisi": 120,
+  "kalanlar": [
+   "host baglami (~516 tembel isim — payload ayri program, bu kopyada giris verisi yok; V388 hukmu degismedi)",
+   "dump-sonu 960 bayt (veri eksigi)",
+   "SING runtime kanallari (kosulursa SafVM2 hazir — V392)"
+  ],
+  "kosacak_yer": "KALMADI — tum MOB kanallari (7 canli kosu + 5/5 determinizm) tuketildi"
+ },
+ "v392_onerisi": [
+  "SING canli kosusu: V367 kurulumunu V378 tarzi kanallarla donat (ring+keylog+img+eips) → SafVM2 + uzak-zincir SING'e uygulanir; SBOX-CRC cekirdegi ailede ortaksa tek denemeyle gorulur",
+  "SING isim-fazi: MOB name-KDF (SEED 0x37a93a62) ↔ SING KDF (SEED 0x343c3dc2) — 16-bit mini-dispatch D1-D5 imzalari .UzA0'da statik aranabilir",
+  "MOB rehberine SING bolumu (fark tablosu + tek-tramplen tasarimi + aile ortak cekirdegi)"
+ ]
+}

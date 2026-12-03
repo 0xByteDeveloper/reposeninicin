@@ -1,0 +1,6006 @@
+{
+ "0x101b646b|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101b6e83|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101b80ca|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101b89b9|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101ba6fd|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101bc452|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101bd7ee|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101bea96|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101bfcf9|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101c56dc|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101c765d|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101c816b|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x101c8d74|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102006c0|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1020138a|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10208a7a|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1020b076|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1020e976|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1020f0f1|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10212507|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10213714|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1021411d|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10216026|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10217f3c|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1022145c|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10223a01|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102243a9|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10229fe2|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1022ab5d|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1022d6f3|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10230a2b|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10232c4e|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10233080|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10235cb9|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10235f8d|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10236154|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1023630e|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10236aa6|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10238dbd|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10239491|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1023a65a|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1023c8dd|edx|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10249417|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1024aba6|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1024ac7f|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1024bf95|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10250838|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102510cb|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1025639e|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10258137|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1025cc10|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102651e5|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102665e3|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102677c1|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10267f1d|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1026d97c|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1026dbe3|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102729af|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102738a7|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1027fd32|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102801ca|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10282c40|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10282ed7|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10289920|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1028c544|edx|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1028dd50|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1029572d|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10298dba|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10298de6|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10299631|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1029adbd|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1029c365|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1029fe37|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102a0a82|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102a2da7|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102a312a|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102a4217|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102a6cd6|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102aa129|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102ad51b|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102b0a60|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102b2188|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102b2f12|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102b5168|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102b5a58|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102b9d82|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102b9e64|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102bb9f1|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102bba9f|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102bf353|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102c163c|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102c438a|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102c68d1|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102cc28a|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102ce790|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102ce7c2|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102d02f2|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102d5d66|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102d62a5|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102d62d9|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102ddfcd|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102e0049|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102e086c|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102e08a0|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102e25b6|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102e26ca|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102e2c28|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102e5b70|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102e9aab|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102ed153|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102efaf8|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102f3299|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102f4e1f|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102f7b3a|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102f89e6|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102fa840|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102fab80|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102fed8d|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x102ff4a1|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10300720|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10300f94|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1030465f|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10306179|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103062aa|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10307b37|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1030f188|edx|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1030f8b9|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1030fca6|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10312785|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10313262|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1031330a|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1031af67|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1031b1b4|edx|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1031bf97|edx|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1031deb1|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1032104e|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103237ec|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103284bd|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10328ee8|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1032cb74|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1032f928|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103309c7|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1033710a|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1033c5d7|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1033e0a5|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10340fa9|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1034addf|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1034ae03|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1034e48e|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1035010e|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10352039|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10357880|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10358e46|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1036150c|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103654b6|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1037042a|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10370ca8|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10375850|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103790dc|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103801c8|edx|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103801f7|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1038a89a|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1038a9bb|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1038ae58|edx|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10392f23|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103931fb|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10395436|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1039d68a|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103a0489|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103a6a51|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103aa5f9|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103ad2f5|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103ae1ae|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103b2c17|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103b45cb|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103b699b|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103ba6ce|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103bb210|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103e1529|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103e2f19|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103e72bc|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103ea040|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103ea23a|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103ea26d|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103ecc5a|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103f025b|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103f33bf|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103f411f|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103f7032|edx|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103f8441|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103f8b21|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x103fb1cd|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10400fc0|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10404979|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104049a4|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10405c51|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10406782|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1040f17e|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1040f6e6|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1041220a|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1041d385|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10423a15|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1042492d|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10424953|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1042695a|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10426b90|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10427ba7|edx|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1042887d|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1042a5b0|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1042b5a4|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1042b95e|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1042f293|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104330f0|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1043418e|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10434476|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104357dd|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1043580f|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10435ae4|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10435d5a|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1043c1ca|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1043c7eb|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1043e695|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1043e6eb|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104428e3|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104475b5|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10451183|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10452f10|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10454a9d|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10454ac2|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1045701f|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104590ab|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1045ae3c|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1045f51b|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104608d0|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10464460|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104644d8|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104645f7|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104647cb|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10466ea0|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10467935|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1046f665|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104718ba|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10474d7b|edx|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10474db4|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10477b81|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10477c02|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10477c6c|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1047b8fa|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1047b947|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1047ba24|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1047bcd2|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1047bd72|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1047e052|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1047e7c0|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1047e987|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1047ef66|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1047f3da|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10481f3f|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10481fef|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104827a7|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104832aa|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10483f6f|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104853ec|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10485974|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10485a01|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104870e0|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104887a5|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10488ece|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10488f81|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1048ac0f|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1048b1b0|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10497d86|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10497d9f|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x10498c3c|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1049bd0b|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1049c6b8|edx|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1049d6dc|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x1049df75|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104a305c|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104a4afb|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104a57ce|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104a835b|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104a853a|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104a86b2|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104ad22d|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104ae4c6|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104af64e|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104b69be|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104b7e13|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104b8254|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104bc362|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104c12df|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104c2e0e|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104c3c5e|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104c6535|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104c66eb|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104c83d6|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104cd138|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104cd407|eax|esi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104cd43a|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104cd4d6|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104ce026|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104ce0bb|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104ce82f|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104d158e|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104d272e|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104d4a4c|ecx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104d4bb0|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104da6da|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104da905|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104dc669|eax|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104e11ff|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104e3bcc|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104e6148|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104e9d60|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 8,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ },
+ "0x104ec1bc|edx|edi": {
+  "durum": "cozuldu",
+  "kuyruk_tip": "push-ebp-ret",
+  "kuyruk_eip": 273014035,
+  "sabitler": [],
+  "sabit_toplam": 0,
+  "ic_ice": [],
+  "esi_net": 0,
+  "ebp_sinif": "const",
+  "adim": 9,
+  "jcc": 1,
+  "kararlar": [
+   [
+    "0x103977e3",
+    "ja",
+    "kesin-alindi"
+   ]
+  ]
+ }
+}

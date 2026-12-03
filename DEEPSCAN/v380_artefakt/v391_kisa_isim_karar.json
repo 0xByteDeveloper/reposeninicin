@@ -1,0 +1,16 @@
+{
+ "v391_karar": {
+  "toplam": 521,
+  "gercek_uzun": 354,
+  "gercek_kisa": 2,
+  "gurultu": 165,
+  "kanitlar": [
+   "E1 gürültü kalibrasyonu 1.9σ (20 SEED)",
+   "E2 mekânsal dağılım gürültü profili",
+   "E3 00-önek yapısı: uzun %36% vs kısa %4%",
+   "E4 runtime KDF-okuma: 0/165 gürültü kaydı okunmadı",
+   "E5 KDF döngüsü tek katman (V376)"
+  ],
+  "hukum": "H2 doğru: kısa kayıtlar tarama gürültüsü; ikinci şifre katmanı YOK"
+ }
+}

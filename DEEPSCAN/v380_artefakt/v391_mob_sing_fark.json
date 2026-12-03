@@ -1,0 +1,542 @@
+{
+ "istatistik": {
+  "envanter": {
+   "aday_yukleme": 5611,
+   "dispatch_site": 2106,
+   "mutasyon_site": 1283,
+   "kuyruk": {
+    "push-ebp-ret": 1224,
+    "uzak-zincir": 316,
+    "jmp-ebp": 566
+   },
+   "tekil_boru": 212,
+   "boru_uzunluk_dagilim": {
+    "0": 2,
+    "1": 1,
+    "2": 3,
+    "3": 4,
+    "4": 994,
+    "5": 513,
+    "6": 269,
+    "7": 111,
+    "8": 109,
+    "9": 79,
+    "10": 21
+   },
+   "R_dagilim": {
+    "ecx": 712,
+    "eax": 692,
+    "edx": 702
+   },
+   "kaynak_dagilim": {
+    "esi": 821,
+    "edi": 1285
+   },
+   "en_sik_boru": [
+    [
+     [
+      [
+       "rol",
+       16
+      ],
+      [
+       "xor",
+       907282451
+      ],
+      [
+       "inc",
+       null
+      ],
+      [
+       "ror",
+       20
+      ],
+      [
+       "sub",
+       692397738
+      ]
+     ],
+     23
+    ],
+    [
+     [
+      [
+       "xor",
+       945827814
+      ],
+      [
+       "rol",
+       18
+      ],
+      [
+       "neg",
+       null
+      ],
+      [
+       "rol",
+       14
+      ]
+     ],
+     22
+    ],
+    [
+     [
+      [
+       "ror",
+       29
+      ],
+      [
+       "dec",
+       null
+      ],
+      [
+       "not",
+       null
+      ],
+      [
+       "dec",
+       null
+      ]
+     ],
+     22
+    ],
+    [
+     [
+      [
+       "dec",
+       null
+      ],
+      [
+       "ror",
+       5
+      ],
+      [
+       "bswap",
+       null
+      ],
+      [
+       "inc",
+       null
+      ]
+     ],
+     22
+    ],
+    [
+     [
+      [
+       "inc",
+       null
+      ],
+      [
+       "xor",
+       615611036
+      ],
+      [
+       "sub",
+       619908761
+      ],
+      [
+       "not",
+       null
+      ],
+      [
+       "ror",
+       4
+      ],
+      [
+       "bswap",
+       null
+      ]
+     ],
+     22
+    ],
+    [
+     [
+      [
+       "neg",
+       null
+      ],
+      [
+       "ror",
+       17
+      ],
+      [
+       "inc",
+       null
+      ],
+      [
+       "xor",
+       57488491
+      ],
+      [
+       "dec",
+       null
+      ],
+      [
+       "xor",
+       518610058
+      ],
+      [
+       "neg",
+       null
+      ],
+      [
+       "ror",
+       18
+      ],
+      [
+       "inc",
+       null
+      ]
+     ],
+     22
+    ],
+    [
+     [
+      [
+       "ror",
+       8
+      ],
+      [
+       "add",
+       1033966097
+      ],
+      [
+       "neg",
+       null
+      ],
+      [
+       "xor",
+       1330056606
+      ]
+     ],
+     22
+    ],
+    [
+     [
+      [
+       "ror",
+       22
+      ],
+      [
+       "not",
+       null
+      ],
+      [
+       "dec",
+       null
+      ],
+      [
+       "bswap",
+       null
+      ]
+     ],
+     22
+    ],
+    [
+     [
+      [
+       "ror",
+       9
+      ],
+      [
+       "neg",
+       null
+      ],
+      [
+       "add",
+       561973140
+      ],
+      [
+       "rol",
+       21
+      ]
+     ],
+     21
+    ],
+    [
+     [
+      [
+       "rol",
+       29
+      ],
+      [
+       "bswap",
+       null
+      ],
+      [
+       "not",
+       null
+      ],
+      [
+       "sub",
+       1733510135
+      ]
+     ],
+     21
+    ]
+   ]
+  },
+  "uzak_zincir": {
+   "site": 316,
+   "cozuldu": 316,
+   "durumlar": {
+    "cozuldu": 316
+   },
+   "terminal_en_sik": [
+    [
+     "push-ebp-ret",
+     "0x1045dd13",
+     316
+    ]
+   ],
+   "sabitli": 0,
+   "ic_ice_toplam": 0,
+   "ebp_dinamik_sinif": 0,
+   "kesin_jcc_kararli": 316,
+   "ebp_sinif_dagilim": {
+    "const": 316
+   }
+  },
+  "capalar": {
+   "lea_ebp_imm": 21,
+   "kendi_adresine": 3,
+   "kendi_adresler": [
+    "0x1021c1b7",
+    "0x10269e1a",
+    "0x1040ec87"
+   ],
+   "mov_ebp_esp_aday": 301
+  },
+  "idiom_16bit": {
+   "sing": {
+    "mov R16,[esi/edi]": 677,
+    "mov [esi/edi],R geri-yazma (D4)": 1312,
+    "xor R16,bx (keymix)": 131,
+    "xor bx,R16 (anahtar evrimi D1)": 112,
+    "movzx R16,[esi/edi]": 72,
+    "add/sub bx,R16 (D1)": 6
+   },
+   "mob": {
+    "mov R16,[esi/edi]": 592,
+    "xor bx,R16 (anahtar evrimi D1)": 116,
+    "mov [esi/edi],R geri-yazma (D4)": 1901,
+    "xor R16,bx (keymix)": 130,
+    "movzx R16,[esi/edi]": 82,
+    "add/sub bx,R16 (D1)": 9
+   }
+  },
+  "fark_boru_alfabe": {
+   "mob": {
+    "toplam": {
+     "dec": 1088,
+     "neg": 1637,
+     "add": 1424,
+     "ror": 1306,
+     "inc": 1164,
+     "xor": 1452,
+     "sub": 1177,
+     "rol": 1694,
+     "not": 1773,
+     "bswap": 1452,
+     "and": 2
+    },
+    "site": {
+     "add": 1276,
+     "neg": 1386,
+     "ror": 1102,
+     "dec": 974,
+     "xor": 1290,
+     "inc": 1004,
+     "rol": 1503,
+     "not": 1441,
+     "sub": 1016,
+     "bswap": 1267,
+     "and": 2
+    }
+   },
+   "sing": {
+    "toplam": {
+     "xor": 1520,
+     "neg": 1118,
+     "add": 857,
+     "rol": 1128,
+     "dec": 805,
+     "not": 1039,
+     "ror": 1352,
+     "bswap": 1130,
+     "sub": 881,
+     "inc": 914
+    },
+    "site": {
+     "add": 710,
+     "xor": 1196,
+     "rol": 965,
+     "neg": 951,
+     "ror": 1101,
+     "not": 911,
+     "dec": 703,
+     "bswap": 997,
+     "sub": 793,
+     "inc": 739
+    }
+   }
+  }
+ },
+ "fark_tablosu": {
+  "boyut": {
+   "MOB": {
+    "vm_bolum": ".retard1",
+    "bayt": 7013152,
+    "dispatch_site": 2822,
+    "aday_yukleme": 6882,
+    "tekil_boru": 299
+   },
+   "SING": {
+    "vm_bolum": ".UzA0",
+    "bayt": 3467395,
+    "dispatch_site": 2106,
+    "aday_yukleme": 5611,
+    "tekil_boru": 212
+   }
+  },
+  "kuyruk_tip_dagilim": {
+   "MOB": {
+    "push-ebp-ret": 1373,
+    "uzak-zincir": 633,
+    "jmp-ebp": 816
+   },
+   "SING": {
+    "push-ebp-ret": 1224,
+    "uzak-zincir": 316,
+    "jmp-ebp": 566
+   }
+  },
+  "mutasyon_site": {
+   "MOB": "runtime ayrımı: 49 mutasyon-evrimi (SafVM V390/V391-1 gözlemi)",
+   "SING": 1283
+  },
+  "boru_alfabe_sirasi": {
+   "MOB": [
+    "not",
+    "rol",
+    "neg",
+    "xor",
+    "bswap",
+    "add",
+    "ror",
+    "sub",
+    "inc",
+    "dec",
+    "and"
+   ],
+   "SING": [
+    "xor",
+    "ror",
+    "bswap",
+    "rol",
+    "neg",
+    "not",
+    "inc",
+    "sub",
+    "add",
+    "dec"
+   ],
+   "ortak_alfabe": [
+    "add",
+    "bswap",
+    "dec",
+    "inc",
+    "neg",
+    "not",
+    "rol",
+    "ror",
+    "sub",
+    "xor"
+   ],
+   "yalniz_MOB": [
+    "and"
+   ],
+   "yalniz_SING": []
+  },
+  "tramplen_yakinsama": {
+   "MOB": [
+    [
+     "push-ebp-ret",
+     "0x1070aab2",
+     329
+    ],
+    [
+     "push-ebp-ret",
+     "0x10bc5cd8",
+     304
+    ]
+   ],
+   "SING": [
+    [
+     "push-ebp-ret",
+     "0x1045dd13",
+     316
+    ]
+   ],
+   "MOB_ortak_tramplen_payi": 1.0,
+   "SING_ortak_tramplen_payi": 1.0
+  },
+  "capalar": {
+   "MOB": {
+    "lea_ebp_imm": 48,
+    "not": "V390 (dump .retard1 süpürmesi)"
+   },
+   "SING": {
+    "lea_ebp_imm": 21,
+    "kendi_adresine": 3,
+    "kendi_adresler": [
+     "0x1021c1b7",
+     "0x10269e1a",
+     "0x1040ec87"
+    ],
+    "mov_ebp_esp_aday": 301
+   }
+  },
+  "idiom_16bit": {
+   "sing": {
+    "mov R16,[esi/edi]": 677,
+    "mov [esi/edi],R geri-yazma (D4)": 1312,
+    "xor R16,bx (keymix)": 131,
+    "xor bx,R16 (anahtar evrimi D1)": 112,
+    "movzx R16,[esi/edi]": 72,
+    "add/sub bx,R16 (D1)": 6
+   },
+   "mob": {
+    "mov R16,[esi/edi]": 592,
+    "xor bx,R16 (anahtar evrimi D1)": 116,
+    "mov [esi/edi],R geri-yazma (D4)": 1901,
+    "xor R16,bx (keymix)": 130,
+    "movzx R16,[esi/edi]": 82,
+    "add/sub bx,R16 (D1)": 9
+   }
+  },
+  "R_dagilim": {
+   "MOB": {
+    "ecx": 831,
+    "eax": 1077,
+    "edx": 914
+   },
+   "SING": {
+    "ecx": 712,
+    "eax": 692,
+    "edx": 702
+   }
+  },
+  "kaynak_dagilim": {
+   "MOB": {
+    "esi": 1429,
+    "edi": 1393
+   },
+   "SING": {
+    "esi": 821,
+    "edi": 1285
+   }
+  }
+ }
+}

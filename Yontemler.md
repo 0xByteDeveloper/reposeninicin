@@ -2183,3 +2183,64 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   kalibre et; büyük tek-parça yüksek-entropi + sıfır tablo yapısı = akış
   haznesi, dağınık orta-boy site-yoğun bölgeler = handler havuzları —
   payload kodu ile akışı coğrafi olarak AYIR.
+
+## YÖNTEM Y164 — GÜRÜLTÜ KALİBRASYONLU KISA-KAYIT SINIFLAMASI (V391)
+- Sorun: şifreli-isim taramasının regex'e uyan KISA kayıtları (KkW65, Y1I.,
+  BYi9...) gerçek ikinci katman mı, tarama gürültüsü mü belirsizdi.
+- Çare: beş bağımsız kanıt birlikte: (1) YANLIŞ-SEED kontrol taraması — aynı
+  tarayıcıyı 20 sahte SEED ile çalıştır, isabet yoğunluğunun dağılımını taban
+  al (doğru SEED'in fazlası σ cinsinden); (2) mekânsal dağılım karşılaştırması
+  (gerçek bloklara uzaklık); (3) yapısal imza — gerçek dizeleri önlerinde ham
+  00 sonlandırıcı taşır (%36 vs %4 → 9×); (4) runtime okuma çaprazı — KDF
+  döngüsü gürültü kaydını HİÇ okumaz; (5) katman sayısı (KDF tek geçişli).
+- Kanıt: 20 kontrol SEED ort 130.3 sd 19.3, doğru SEED 167 → 1.9σ (bir kontrol
+  174 üretti); runtime KDF-okuma 0/165; 521 kayıt = 354 uzun + 2 kısa
+  (Sleep×2) + 165 gürültü.
+- Ders: 'şifreli görünüyor' itirafı değildir — gürültü taban çizgisini
+  KALİBRE et; yanlış-anahtar taraması istatistiği olmadan isabet sayısı
+  kanıt değildir.
+
+## YÖNTEM Y165 — 16-BİT MİNİ-DISPATCH IDIOM KATALOĞU + SERİ-KIRILIM KÖK-NEDEN ANALİZİ (V391)
+- Sorun: SafVM'in motor'suz serisi 93'te kırılıyordu; kalan 183 iniş-farklı.
+- Çare: ilk sapma noktasındaki (ring #780) talimat penceresini model
+  talimatlarıyla karşılaştır → eksik idiom sınıfını OKU (16-bit akış yükleme
+  + keymix + anahtar evrimi); yeni sınıfları D1-D5 olarak kataloğala;
+  gizli regex bug'larını (hiç tetiklenmemiş kod yolları) aynı anda düzelt.
+- Kanıt: D1-D5 eklentisiyle 381/385 iniş-birebir (farklı 183→0); seri
+  [93,36,227,25] — 227'lik seri name-fazının TAMAMI; k-zinciri 381/381;
+  kalan tek adım VM-çıkışı (ret → native KDF SEED görünür).
+- Ders: seri-kırılım noktası eksik-idiom İTİRAFIDIR — kırıldığı yerdeki
+  gerçek talimat penceresi, eksik sınıfın doğrudan tarifesidir; hiç
+  çalışmamış kod yollarındaki bug'lar ancak yeni faz açılınca görünür.
+
+## YÖNTEM Y166 — EİPS-LOG ÇAPALI TAM-YAZMAÇ SEGMENTİNDEN ALGORİTMA TÜRETİMİ (V391)
+- Sorun: el-sıkışma sözleşme değerleri (V379) gözlemdi — üreten mekanizma
+  bilinmiyordu; SafVM köprü-3 (SBOX döngüsü) context kaybediyordu.
+- Çare: tam-yazmaç eips-log kanalını (EAX..ESP dahil) döngü talimatına göre
+  filtrele → her yinelemenin (bayt, hash-öncesi) çiftini kayıtlardan çıkar →
+  kapalı formu türet (CRC-tipi: h=((h>>8)^SBOX[(b^h)&0xFF])^SBOX[0]) →
+  statik imaj baytlarıyla BAĞIMSIZ yeniden-üret → statik≡runtime kanıtla →
+  döngü-sonrası talimatlarla (not edx; mov [edi],edx) sözleşmeye bağla.
+- Kanıt: 1652/1652 geçiş birebir; statik hesap = runtime = 0xd7c7e520;
+  ~hash = 0x28381adf = V379 EDX; 4/4 sözleşme bileşeni (EAX/ECX/EDX/EDI)
+  mekanik türetildi.
+- Ders: tam-yazmaç döküm kanalı, kaybedilen VM bağlamının YEDİDİR — kayıt
+  sırasındaki ara-değerler kapalı formu tek başına belirler; 'farklı çıktı'
+  sanılan karşılaştırma iki farklı noktayı kıyaslıyor olabilir (son kayıt
+  EDX'i SON yineleme ÖNCESİ değerdir).
+
+## YÖNTEM Y167 — AİLE-DEVRİ: MOB YÖNTEMİNİN İKİNCİ ÖRNEĞE STATİK AKTARIMI + FARK TABLOSU (V391)
+- Sorun: MOB'da olgunlaşan yöntemler (site→boru envanteri, uzak-zincir
+  kataloğu, çapa süpürmesi, 16-bit idiom sayımı) ikinci örnekta
+  (Singularity_final) hiç uygulanmamıştı.
+- Çare: yöntemleri parametrik tut (bölüm adı/limit dışında tek fark) → SING
+  .UzA0'a uygula → sonuçları MOB kataloglarıyla AYNI ölçümler üzerinden
+  yan-yana koy (boru alfabesi, tramplen yoğunlaşması, kuyruk dağılımı,
+  çapalar, 16-bit idiom sayıları).
+- Kanıt: SING 2.106 dispatch site + 1.283 mutasyon-site; uzak-zincir
+  316/316 → TEK tramplen 0x1045dd13 (%100); boru alfabesi SING ⊂ MOB
+  (10 ortak op); D1-D5 ailesi SING'de de mevcut.
+- Ders: tek örnek üzerinde 'aile özelliği' kanıtlanamaz — yöntemi ikinci
+  örneğe devret, ORTAK olanı (çekirdek VM) örnek-özeline (tramplen sayısı,
+  boru çoklluğu) ayır; statik-devir meşruiyeti 'statik≡runtime' kanıtına
+  dayanır.

@@ -1,0 +1,60 @@
+{
+ "saf_adim": 385,
+ "istatistik": {
+  "iniş-birebir": 381,
+  "kopru-resync": 3,
+  "hata": 1
+ },
+ "seriler": [
+  93,
+  36,
+  227,
+  25
+ ],
+ "en_uzun_seri": 227,
+ "sapmalar": [
+  [
+   94,
+   700,
+   [
+    "KÖPRÜ-RESYNC",
+    "esi←0x10b88107 k←0x10b88107",
+    "site 0x1061a31c"
+   ]
+  ],
+  [
+   131,
+   736,
+   [
+    "KÖPRÜ-RESYNC",
+    "esi←0x10615fdc k←0x10615fe0",
+    "site 0x10bb22a0"
+   ]
+  ],
+  [
+   359,
+   963,
+   [
+    "KÖPRÜ-RESYNC",
+    "esi←0x10615b63 k←0xf3faa6e0",
+    "site 0x1060b378"
+   ]
+  ],
+  [
+   385,
+   988,
+   [
+    "hata",
+    "ret 0x106c8023"
+   ]
+  ]
+ ],
+ "idiomlar": [
+  "D1 xor/add/sub bx,{ax|cx|dx|si|di} 16-bit anahtar evrimi (regex düzeltildi)",
+  "D2 xor/add/sub {rg16},bx 16-bit keymix",
+  "D3 16-bit neg/inc/dec/not",
+  "D4 mov word/byte ptr [esi|edi],{16-bit} geri-yazma overlay",
+  "D5 mov {16-bit},word ptr [esi|edi] yükleme (regex düzeltildi)"
+ ],
+ "kok_neden": "#780: 16-bit mini-dispatch (xor cx,bx keymix + xor bx,cx evrimi) eksikti"
+}

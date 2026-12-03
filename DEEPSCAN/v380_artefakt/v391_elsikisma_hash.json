@@ -1,0 +1,19 @@
+{
+ "sbox_adres": "0x10572628",
+ "sbox0": "0x6426319e",
+ "algoritma": "hash_{n+1} = ((hash_n >> 8) ^ SBOX[(bayt ^ hash_n) & 0xFF]) ^ SBOX[0]",
+ "dogrulama": {
+  "cift": 1652,
+  "edx_birebir": 1652,
+  "eax_birebir": 1652,
+  "ecx_birebir": 1652
+ },
+ "oturumlar": [
+  {
+   "insn_bas": 128066682,
+   "insn_son": 128096418,
+   "iterasyon": 1653,
+   "hash_son": "0xca37cee1"
+  }
+ ]
+}

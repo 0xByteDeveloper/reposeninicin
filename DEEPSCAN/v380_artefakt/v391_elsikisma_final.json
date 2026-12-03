@@ -1,0 +1,33 @@
+{
+ "algoritma": "h_{n+1} = ((h_n >> 8) ^ SBOX[(bayt_n ^ h_n) & 0xFF]) ^ SBOX[0]",
+ "sbox": {
+  "adres": "0x10572628",
+  "tur": "256-dword bire-bir perm\u00fctasyon",
+  "s0": "0x6426319e"
+ },
+ "akis": {
+  "adres": "0x10719ff1",
+  "uzunluk": 1653,
+  "kaynak": "statik baytlar (UNPACKED imaj)"
+ },
+ "final_hash": "0xd7c7e520",
+ "runtime_birebir": "1653/1653 kay\u0131t + 1652/1652 ge\u00e7i\u015f",
+ "statik_runtime_ayni": true,
+ "sozlesme_turetim": {
+  "EAX": "0x0",
+  "EDX": "0x28381adf",
+  "ECX": "0xf36f0eea",
+  "EDI(yuva)": "0x2f7104"
+ },
+ "sozlesme_v379": {
+  "EAX": "0x0",
+  "EBX": "0x8ab6b572",
+  "ECX": "0xf36f0eea",
+  "EDX": "0x28381adf",
+  "ESI": "0x10615b63",
+  "EDI": "0x2f7104",
+  "EBP": "0x42bb869",
+  "ESP": "0x2f705c"
+ },
+ "hukum": "el-s\u0131k\u0131\u015fma protokol\u00fc mekanik olarak kapand\u0131: hash=giri\u015ften t\u00fcretilir, s\u00f6zle\u015fme EDX=~hash, EAX=0, ECX=\u03b4(pipe), EDI=hash yuvas\u0131"
+}
