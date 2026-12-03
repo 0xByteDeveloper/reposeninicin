@@ -1,0 +1,53 @@
+{
+ "tablo": {
+  "bas": "0x3f424",
+  "son": "0x239fc2",
+  "bayt": 2075550,
+  "giris": 345925,
+  "text": 345377,
+  "sifir": 506,
+  "qwo_ici": 0,
+  "tekil_rva": 1565
+ },
+ "kumeler": [
+  [
+   "0x80000",
+   144371
+  ],
+  [
+   "0x100000",
+   97178
+  ],
+  [
+   "0x180000",
+   53482
+  ],
+  [
+   "0x200000",
+   27085
+  ],
+  [
+   "0x280000",
+   12759
+  ],
+  [
+   "0x300000",
+   5613
+  ],
+  [
+   "0x380000",
+   2488
+  ],
+  [
+   "0x400000",
+   1079
+  ]
+ ],
+ "u16": {
+  "tekil_cift": 344637,
+  "tek_gecis": 343855
+ },
+ "rapor": [
+  "temiz tablo 0x3f424-0x239eb8; ~345K giriş; küme başına ~122-128 adres; giriş sayısı kümeler arasında ~yarılarak azalıyor (144K→97K→53K→27K→12.7K→5.6K); aynı-RVA koşuları (kısa 1-3 + dev 1668); u16 RVA/index türevi DEĞİL, giriş-başı seçici; hedefler fonksiyon gövdesi içi (mov/add/and/lea); sıcak blok 0x802xx-0x803xx (~864B, 122 adres)"
+ ]
+}

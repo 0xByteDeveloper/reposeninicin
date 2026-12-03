@@ -1,0 +1,68 @@
+{
+ "surum": "V395",
+ "tarih": "2026-12-04",
+ "onceki": "V394",
+ "ozet": "SING delta-uretimi 3.559 olayda uretildi+dogrulandi (ring 1.343 + ters-capa EDI zinciri 2.216 — MOB V389-1b eslenigi SING'de kapatildi). 0x10aa fazinin img-ring'li yeniden kosusu 12.253.598 okuma degeri yakaladi: tablo %100 STATIK, faz-içi okuma 25.436 (T4 sayac-birebir), mesaj imaj-disinda cozuluyor (T8 deger-duzeyi dogrulama). VMP394 .qWo tablosunun gercek anatomisi cozuldu: 345.925 giris, 512KB aralikli kumelerde AYNI goreli 121-BAYT pencere (düzeltildi: V394-3'un 358.399/8.196 sayilari gecis-bolgesi yanlis-hizalamasi iceriyordu). 790 jmp-reg kiriginin 27'si dinamik hedefle cozuldu (kalanin %94'u gozlenen pencerelerde hic yurutulmemis).",
+ "gorev1_delta_uretimi": {
+  "kaynaklar": ["work/v380/v395_uza2_tablo.json", "work/v380/v395_sing_delta.json", "work/v380/v395_sing_delta_keylog_uzanti.json", "work/v380/v395_sing_delta_edi_zincir.json"],
+  "uza2_supurme": {
+   "aday": 5816, "dispatch": 2133, "mutasyon": 1283, "kirildi": 2400,
+   "canli_bolge": {"dispatch": 527, "mutasyon": 292},
+   "alfabe_uza0_ile_ozdes": true,
+   "imza_ortusmesi": ".UzA0↔.UzA2 %98,5/%97,8 — ayni handler ciftliginin IKI KOPYASI (mutasyon sayisi her ikisinde TAM 1.283)"
+  },
+  "ring_emulasyon": {
+   "v392b": {"olay": 747, "sinif": "747 mutasyon (EDI-kaynakli)", "birebir": "747/747 (7 capa + 740 ileri-dogrulama)", "statik_uyum": "747/747"},
+   "v392c": {"olay": 596, "sinif": "518 dispatch + 78 mutasyon (ESI-kaynakli)", "birebir": "595/596", "statik_uyum": "588/588 kayitli sitede boru birebir"}
+  },
+  "keylog_uzantisi": "586 ESI olayi ring-icinde FARKLI yontemle capraz-dogrulandi (statik-tablo boru + keylog ESI/EBX, ring metni YOK)",
+  "edi_zincir": {"v392b": "709/709", "v392c": "1507/1507", "zincir": "22 capa, uzunluk 20-168, adim kumesu olculmus {0,±4,±8,+5,+6,±12}"},
+  "toplam": "3.559 delta olayi uretildi+dogrulandi (ring 1.343 + zincir 2.216) — gozlenen tum keylog penceresi (140,55M-140,70M + 141,0M-141,31M)",
+  "hukum": "delta akisi artik emulasyonsuz statik uretilebilir: statik boru tablolari + imaj akis dword'lari + b-kanal anahtar girisi; el-sikisma-turevli ilk anahtar yapisal sinir olarak korunuyor (hash-as-key)"
+ },
+ "gorev2_10aa_img_ring": {
+  "kaynak": "work/v380/v395_10aa_degerler.json",
+  "kosu": "v395a — 562,4 sn, deterministik (ayni crash #141.315.897, ayni keylog 7.659, ayni faz yapisi)",
+  "img_ring": "12.253.598 kayit (insn 25,7M-141,3M, .UzA2 filtreli; array-tabanli kanal — 3GB RAM uyumu)",
+  "bulgular": {
+   "0x10aa_okuma": "82.876 (faz-oncesi 57.440 #67,6M-140,36M + faz-ici 25.436 — T4 sayac-birebir)",
+   "deger_sabitligi": "0/888 coklu-okunan bayt degisiyor → tablo %100 STATIK (yerinde anahtar-evrimi YOK)",
+   "imaj_yazma": "5 yazmanin TAMAMI kosu-sonu savrulmada (PE-stub EIP'ler) — faz boyunca imaj YAZMASIZ",
+   "mesaj": "'File corrupted' runtime dökümünde VE statik dosyada YOK (UTF-16+ASCII) — imaj-disi bellekte cozuluyor",
+   "xor_aileleri": "5 basit b-kanal modeli 0 isabet — T8'in negatif siniri deger-duzeyinde DOGRULANDI",
+   "uza2_tuketim_bayt": 0.8078
+  }
+ },
+ "gorev3_vmp394_tablo": {
+  "kaynak": "work/v380/v395_vmp394_tablo.json",
+  "duzeltme": "V394-3 sayilari gecis-bolgesi (0x2c000-0x3f424: thunk ciftligi + sisli gecis) yanlis-hizalamasi iceriyordu; gercek tablo .qWo+0x3f424-0x239fc2",
+  "anatomi": {
+   "giris": 345925, "text_orani": 0.9984, "tekil_rva": 1565, "ortalama_tekrar": 221,
+   "kume_yapisi": "26 kume, 512KB aralikli sayfalarda (0x80000, 0x100000, 0x180000...); her kume AYNI goreli 121-BAYT pencereye (ofset 744-864) isaret ediyor",
+   "kume_giris_sayilari": [144371, 97178, 53482, 27085, 12759, 5613, 2488, 1079],
+   "u16": "giris-basi secici; RVA/index/turev DEGIL (tum testler negatif); (RVA,u16) ciftleri %99,8 tek-gecis",
+   "hedef_121bayt": "her blokta FARKLI gercek kod parcasi (fonksiyon govdesi ici)"
+  },
+  "hukum": "bayt-dereceli isaret tablosu: 121-bayt kod parcasi basina yuzlerce (secici,deger) eslesmesi — ucuncu orneg'in tablo-etkin tasariminin motor-tarafi karsiligi; kesin semantik motor tuketim-kodu analizi gerektirir (dürüst sinir)"
+ },
+ "gorev4_jmpreg": {
+  "kaynak": "work/v380/v395_jmpreg_cozum.json",
+  "dinamik_harita": "796 yurutme · 135 tekil jmp-site · 60 coklu-hedefli",
+  "kirik_aday": "1.565 (790 .UzA0 + 775 .UzA2 — V394-1'in 790'i birebir dogrulandi)",
+  "cozum": "27 site tamamlandi (21 mutasyon + 6 dispatch) · 60 hedeften-de-kirildi · 1.478 gozlenen pencerelerde hic yurutulmemis (%94,4)",
+  "farm": "0 cozulen site farm bolgesinde · 0 dinamik jmp-reg hedefi farm'a — V394-4 'fail-path only' hukmu korundu"
+ },
+ "sistem_guncelleme": {
+  "sing_statik_devirt": "site envanteri 6.832 girise cikti (.UzA0 3.389 + .UzA2 3.416 + jmp-reg cozumlu 27)",
+  "sing_delta": "3.559 olay statik uretim+dogrulama — V389-1b eslenigi SING'de tamam",
+  "aile_genellemesi": "ucuncu ornek tablo anatomisi duzeltildi ve derinlesti (121-bayt pencere kesfi)"
+ },
+ "teslimatlar": ["DURUM_RAPORU_V395.md", "v395_kritik_bulgular.json", "Yontemler.md (Y180-Y183)"],
+ "yontem_katalogu": "Y183 (Y180 ring-emulasyon delta uretimi, Y181 ters-capa EDI zinciri, Y182 img-ring deger kanali, Y183 tablo-anatomi hiyerarsisi)",
+ "v396_onerisi": [
+  "SING delta-uretiminin .UzA1 katmanina genisletilmesi (120 bayt runtime farki — IAT bolgesi)",
+  "VMP394 tablosunun motor tuketim-kodu analizi (121-bayt pencere semantigi)",
+  "MOB yapisal rezerv 3.845KB bolgesinin SING karsiligi arama",
+  "0x10aa faz-indan hesaplanan anahtar-akisi ile .UzA2 sifre-cozme derinlastirme (heap yazma kanali eklentisi)"
+ ]
+}

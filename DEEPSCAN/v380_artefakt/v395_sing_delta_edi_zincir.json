@@ -1,0 +1,55 @@
+{
+ "v392b": {
+  "olay": 709,
+  "dogrulanan": 709,
+  "capa": 7,
+  "zincirler": [
+   24,
+   130,
+   130,
+   130,
+   130,
+   130,
+   35
+  ],
+  "atlanan": {}
+ },
+ "v392c": {
+  "olay": 1507,
+  "dogrulanan": 1507,
+  "capa": 15,
+  "zincirler": [
+   86,
+   130,
+   130,
+   130,
+   130,
+   130,
+   130,
+   130,
+   168,
+   39,
+   66,
+   72,
+   93,
+   20,
+   53
+  ],
+  "atlanan": {
+   "çoklu-aday": 5
+  }
+ },
+ "rapor": [
+  "",
+  "=== V392B EDI ZİNCİR-OTURTMA (ring-dışı) ===",
+  "   ring-dışı xor-kayıt: 709 olay (atlanan: {})",
+  "   zincirler: 7 · toplam olay: 709/709 · zincir uzunlukları: [24, 130, 130, 130, 130, 130, 35]",
+  "",
+  "=== V392C EDI ZİNCİR-OTURTMA (ring-dışı) ===",
+  "   ring-dışı xor-kayıt: 1507 olay (atlanan: {'çoklu-aday': 5})",
+  "   zincirler: 15 · toplam olay: 1507/1507 · zincir uzunlukları: [86, 130, 130, 130, 130, 130, 130, 130, 168, 39, 66, 72, 93, 20, 53]",
+  "",
+  "======================================================================",
+  "EDI ZİNCİR TOPLAM: 2216/2216 ring-dışı olay zincirlendi"
+ ]
+}

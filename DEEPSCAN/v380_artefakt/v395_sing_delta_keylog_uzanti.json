@@ -1,0 +1,40 @@
+{
+ "v392b": {
+  "sonuc": {
+   "edi-kaynaklı (keylogda EDI yok)": 1450,
+   "FARK": 8
+  },
+  "ilerleme": {},
+  "ring_ic": 0,
+  "ring_dis": 0
+ },
+ "v392c": {
+  "sonuc": {
+   "edi-kaynaklı (keylogda EDI yok)": 1492,
+   "FARK": 2,
+   "adres-imaj-dışı": 21,
+   "çoklu-aday-boru-farklı": 3,
+   "BİREBİR": 586
+  },
+  "ilerleme": {
+   "4": 586
+  },
+  "ring_ic": 586,
+  "ring_dis": 0
+ },
+ "rapor": [
+  "",
+  "=== V392B KEYLOG UZANTISI ===",
+  "   {'edi-kaynaklı (keylogda EDI yok)': 1450, 'FARK': 8}",
+  "   ilerleme dağılımı: {}",
+  "   BİREBİR: ring-içi 0 (çapraz-doğrulama) · ring-DIŞI 0 (YENİ kapsam)",
+  "",
+  "=== V392C KEYLOG UZANTISI ===",
+  "   {'edi-kaynaklı (keylogda EDI yok)': 1492, 'FARK': 2, 'adres-imaj-dışı': 21, 'çoklu-aday-boru-farklı': 3, 'BİREBİR': 586}",
+  "   ilerleme dağılımı: {4: 586}",
+  "   BİREBİR: ring-içi 586 (çapraz-doğrulama) · ring-DIŞI 0 (YENİ kapsam)",
+  "",
+  "======================================================================",
+  "KEYLOG UZANTISI TOPLAM: 586 BİREBİR (ring-içi 586 çapraz · ring-dışı 0 yeni)"
+ ]
+}

@@ -1,0 +1,1648 @@
+{
+ "dinamik_jmpreg": {
+  "toplam_yurutme": 796,
+  "tekil_site": 135,
+  "coklu_hedefli_site": 60,
+  "hedef_bolum": {
+   ".UzA2": 273,
+   ".UzA0": 162
+  }
+ },
+ "kirik_aday": 1565,
+ "kirik_dagilim": {
+  "esi": 596,
+  "edi": 432,
+  "ebp": 507,
+  "ebx": 28,
+  "ecx": 2
+ },
+ "cozum": {
+  "dinamik-yürütülmedi": 1478,
+  "hedeften-de-kırıldı": 60,
+  "ÇÖZÜLDÜ→mutasyon": 21,
+  "ÇÖZÜLDÜ→dispatch": 6
+ },
+ "coklu_hedef_jmpreg": 50,
+ "cozulen_tablo_say": 27,
+ "farm_icinde_cozulen": 0,
+ "farm_hedef_sayisi": 0,
+ "tablo": {
+  "0x1020a2a2|edx|edi": {
+   "load_eip": "0x1020a2a2",
+   "R": "edx",
+   "kaynak": "edi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x102b7c1c",
+   "jmp_eip": "0x1042414a",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x102b7bef",
+    "0x1033cdcc",
+    "0x1038e4b1",
+    "0x1033392b",
+    "0x101b6aaa",
+    "0x104de052",
+    "0x10338584",
+    "0x103fb7fb",
+    "0x1024f222",
+    "0x104995cb",
+    "0x1049f4c0",
+    "0x103e777c",
+    "0x104f1aeb",
+    "0x102d3644",
+    "0x104a7882",
+    "0x1020dfaf",
+    "0x1020b8ba",
+    "0x103ba72e",
+    "0x1025aab3",
+    "0x1036605a",
+    "0x1020db59",
+    "0x1042473a",
+    "0x104d4bcd",
+    "0x10266eab",
+    "0x104198dc",
+    "0x10441c0c",
+    "0x1043ee78",
+    "0x10454530",
+    "0x101c373a",
+    "0x10212664",
+    "0x103ebc7e",
+    "0x103f67a4",
+    "0x10457314",
+    "0x1049d3fd",
+    "0x102d7675",
+    "0x104577c1",
+    "0x102509be",
+    "0x10444ddd",
+    "0x103ecd1f",
+    "0x101c1ab0",
+    "0x101b7c82",
+    "0x104e3af4"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x10253e39|edx|esi": {
+   "load_eip": "0x10253e39",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x102b7c1c",
+   "jmp_eip": "0x1042414a",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x102b7bef",
+    "0x1033cdcc",
+    "0x1038e4b1",
+    "0x1033392b",
+    "0x101b6aaa",
+    "0x104de052",
+    "0x10338584",
+    "0x103fb7fb",
+    "0x1024f222",
+    "0x104995cb",
+    "0x1049f4c0",
+    "0x103e777c",
+    "0x104f1aeb",
+    "0x102d3644",
+    "0x104a7882",
+    "0x1020dfaf",
+    "0x1020b8ba",
+    "0x103ba72e",
+    "0x1025aab3",
+    "0x1036605a",
+    "0x1020db59",
+    "0x1042473a",
+    "0x104d4bcd",
+    "0x10266eab",
+    "0x104198dc",
+    "0x10441c0c",
+    "0x1043ee78",
+    "0x10454530",
+    "0x101c373a",
+    "0x10212664",
+    "0x103ebc7e",
+    "0x103f67a4",
+    "0x10457314",
+    "0x1049d3fd",
+    "0x102d7675",
+    "0x104577c1",
+    "0x102509be",
+    "0x10444ddd",
+    "0x103ecd1f",
+    "0x101c1ab0",
+    "0x101b7c82",
+    "0x104e3af4"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x1028811d|edx|esi": {
+   "load_eip": "0x1028811d",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x102b7c1c",
+   "jmp_eip": "0x1042414a",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x102b7bef",
+    "0x1033cdcc",
+    "0x1038e4b1",
+    "0x1033392b",
+    "0x101b6aaa",
+    "0x104de052",
+    "0x10338584",
+    "0x103fb7fb",
+    "0x1024f222",
+    "0x104995cb",
+    "0x1049f4c0",
+    "0x103e777c",
+    "0x104f1aeb",
+    "0x102d3644",
+    "0x104a7882",
+    "0x1020dfaf",
+    "0x1020b8ba",
+    "0x103ba72e",
+    "0x1025aab3",
+    "0x1036605a",
+    "0x1020db59",
+    "0x1042473a",
+    "0x104d4bcd",
+    "0x10266eab",
+    "0x104198dc",
+    "0x10441c0c",
+    "0x1043ee78",
+    "0x10454530",
+    "0x101c373a",
+    "0x10212664",
+    "0x103ebc7e",
+    "0x103f67a4",
+    "0x10457314",
+    "0x1049d3fd",
+    "0x102d7675",
+    "0x104577c1",
+    "0x102509be",
+    "0x10444ddd",
+    "0x103ecd1f",
+    "0x101c1ab0",
+    "0x101b7c82",
+    "0x104e3af4"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x10297ed9|edx|edi": {
+   "load_eip": "0x10297ed9",
+   "R": "edx",
+   "kaynak": "edi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x102b7c1c",
+   "jmp_eip": "0x1042414a",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x102b7bef",
+    "0x1033cdcc",
+    "0x1038e4b1",
+    "0x1033392b",
+    "0x101b6aaa",
+    "0x104de052",
+    "0x10338584",
+    "0x103fb7fb",
+    "0x1024f222",
+    "0x104995cb",
+    "0x1049f4c0",
+    "0x103e777c",
+    "0x104f1aeb",
+    "0x102d3644",
+    "0x104a7882",
+    "0x1020dfaf",
+    "0x1020b8ba",
+    "0x103ba72e",
+    "0x1025aab3",
+    "0x1036605a",
+    "0x1020db59",
+    "0x1042473a",
+    "0x104d4bcd",
+    "0x10266eab",
+    "0x104198dc",
+    "0x10441c0c",
+    "0x1043ee78",
+    "0x10454530",
+    "0x101c373a",
+    "0x10212664",
+    "0x103ebc7e",
+    "0x103f67a4",
+    "0x10457314",
+    "0x1049d3fd",
+    "0x102d7675",
+    "0x104577c1",
+    "0x102509be",
+    "0x10444ddd",
+    "0x103ecd1f",
+    "0x101c1ab0",
+    "0x101b7c82",
+    "0x104e3af4"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x102dae06|edx|esi": {
+   "load_eip": "0x102dae06",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x102b7c1c",
+   "jmp_eip": "0x1042414a",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x102b7bef",
+    "0x1033cdcc",
+    "0x1038e4b1",
+    "0x1033392b",
+    "0x101b6aaa",
+    "0x104de052",
+    "0x10338584",
+    "0x103fb7fb",
+    "0x1024f222",
+    "0x104995cb",
+    "0x1049f4c0",
+    "0x103e777c",
+    "0x104f1aeb",
+    "0x102d3644",
+    "0x104a7882",
+    "0x1020dfaf",
+    "0x1020b8ba",
+    "0x103ba72e",
+    "0x1025aab3",
+    "0x1036605a",
+    "0x1020db59",
+    "0x1042473a",
+    "0x104d4bcd",
+    "0x10266eab",
+    "0x104198dc",
+    "0x10441c0c",
+    "0x1043ee78",
+    "0x10454530",
+    "0x101c373a",
+    "0x10212664",
+    "0x103ebc7e",
+    "0x103f67a4",
+    "0x10457314",
+    "0x1049d3fd",
+    "0x102d7675",
+    "0x104577c1",
+    "0x102509be",
+    "0x10444ddd",
+    "0x103ecd1f",
+    "0x101c1ab0",
+    "0x101b7c82",
+    "0x104e3af4"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x102f898d|edx|esi": {
+   "load_eip": "0x102f898d",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x102b7c1c",
+   "jmp_eip": "0x1042414a",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x102b7bef",
+    "0x1033cdcc",
+    "0x1038e4b1",
+    "0x1033392b",
+    "0x101b6aaa",
+    "0x104de052",
+    "0x10338584",
+    "0x103fb7fb",
+    "0x1024f222",
+    "0x104995cb",
+    "0x1049f4c0",
+    "0x103e777c",
+    "0x104f1aeb",
+    "0x102d3644",
+    "0x104a7882",
+    "0x1020dfaf",
+    "0x1020b8ba",
+    "0x103ba72e",
+    "0x1025aab3",
+    "0x1036605a",
+    "0x1020db59",
+    "0x1042473a",
+    "0x104d4bcd",
+    "0x10266eab",
+    "0x104198dc",
+    "0x10441c0c",
+    "0x1043ee78",
+    "0x10454530",
+    "0x101c373a",
+    "0x10212664",
+    "0x103ebc7e",
+    "0x103f67a4",
+    "0x10457314",
+    "0x1049d3fd",
+    "0x102d7675",
+    "0x104577c1",
+    "0x102509be",
+    "0x10444ddd",
+    "0x103ecd1f",
+    "0x101c1ab0",
+    "0x101b7c82",
+    "0x104e3af4"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x1030d75d|edx|esi": {
+   "load_eip": "0x1030d75d",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x102b7c1c",
+   "jmp_eip": "0x1042414a",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x102b7bef",
+    "0x1033cdcc",
+    "0x1038e4b1",
+    "0x1033392b",
+    "0x101b6aaa",
+    "0x104de052",
+    "0x10338584",
+    "0x103fb7fb",
+    "0x1024f222",
+    "0x104995cb",
+    "0x1049f4c0",
+    "0x103e777c",
+    "0x104f1aeb",
+    "0x102d3644",
+    "0x104a7882",
+    "0x1020dfaf",
+    "0x1020b8ba",
+    "0x103ba72e",
+    "0x1025aab3",
+    "0x1036605a",
+    "0x1020db59",
+    "0x1042473a",
+    "0x104d4bcd",
+    "0x10266eab",
+    "0x104198dc",
+    "0x10441c0c",
+    "0x1043ee78",
+    "0x10454530",
+    "0x101c373a",
+    "0x10212664",
+    "0x103ebc7e",
+    "0x103f67a4",
+    "0x10457314",
+    "0x1049d3fd",
+    "0x102d7675",
+    "0x104577c1",
+    "0x102509be",
+    "0x10444ddd",
+    "0x103ecd1f",
+    "0x101c1ab0",
+    "0x101b7c82",
+    "0x104e3af4"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x10381215|edx|esi": {
+   "load_eip": "0x10381215",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x102b7c1c",
+   "jmp_eip": "0x1042414a",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x102b7bef",
+    "0x1033cdcc",
+    "0x1038e4b1",
+    "0x1033392b",
+    "0x101b6aaa",
+    "0x104de052",
+    "0x10338584",
+    "0x103fb7fb",
+    "0x1024f222",
+    "0x104995cb",
+    "0x1049f4c0",
+    "0x103e777c",
+    "0x104f1aeb",
+    "0x102d3644",
+    "0x104a7882",
+    "0x1020dfaf",
+    "0x1020b8ba",
+    "0x103ba72e",
+    "0x1025aab3",
+    "0x1036605a",
+    "0x1020db59",
+    "0x1042473a",
+    "0x104d4bcd",
+    "0x10266eab",
+    "0x104198dc",
+    "0x10441c0c",
+    "0x1043ee78",
+    "0x10454530",
+    "0x101c373a",
+    "0x10212664",
+    "0x103ebc7e",
+    "0x103f67a4",
+    "0x10457314",
+    "0x1049d3fd",
+    "0x102d7675",
+    "0x104577c1",
+    "0x102509be",
+    "0x10444ddd",
+    "0x103ecd1f",
+    "0x101c1ab0",
+    "0x101b7c82",
+    "0x104e3af4"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x103b4509|edx|edi": {
+   "load_eip": "0x103b4509",
+   "R": "edx",
+   "kaynak": "edi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x102b7c1c",
+   "jmp_eip": "0x1042414a",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x102b7bef",
+    "0x1033cdcc",
+    "0x1038e4b1",
+    "0x1033392b",
+    "0x101b6aaa",
+    "0x104de052",
+    "0x10338584",
+    "0x103fb7fb",
+    "0x1024f222",
+    "0x104995cb",
+    "0x1049f4c0",
+    "0x103e777c",
+    "0x104f1aeb",
+    "0x102d3644",
+    "0x104a7882",
+    "0x1020dfaf",
+    "0x1020b8ba",
+    "0x103ba72e",
+    "0x1025aab3",
+    "0x1036605a",
+    "0x1020db59",
+    "0x1042473a",
+    "0x104d4bcd",
+    "0x10266eab",
+    "0x104198dc",
+    "0x10441c0c",
+    "0x1043ee78",
+    "0x10454530",
+    "0x101c373a",
+    "0x10212664",
+    "0x103ebc7e",
+    "0x103f67a4",
+    "0x10457314",
+    "0x1049d3fd",
+    "0x102d7675",
+    "0x104577c1",
+    "0x102509be",
+    "0x10444ddd",
+    "0x103ecd1f",
+    "0x101c1ab0",
+    "0x101b7c82",
+    "0x104e3af4"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x10485e8a|edx|esi": {
+   "load_eip": "0x10485e8a",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x102b7c1c",
+   "jmp_eip": "0x1042414a",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x102b7bef",
+    "0x1033cdcc",
+    "0x1038e4b1",
+    "0x1033392b",
+    "0x101b6aaa",
+    "0x104de052",
+    "0x10338584",
+    "0x103fb7fb",
+    "0x1024f222",
+    "0x104995cb",
+    "0x1049f4c0",
+    "0x103e777c",
+    "0x104f1aeb",
+    "0x102d3644",
+    "0x104a7882",
+    "0x1020dfaf",
+    "0x1020b8ba",
+    "0x103ba72e",
+    "0x1025aab3",
+    "0x1036605a",
+    "0x1020db59",
+    "0x1042473a",
+    "0x104d4bcd",
+    "0x10266eab",
+    "0x104198dc",
+    "0x10441c0c",
+    "0x1043ee78",
+    "0x10454530",
+    "0x101c373a",
+    "0x10212664",
+    "0x103ebc7e",
+    "0x103f67a4",
+    "0x10457314",
+    "0x1049d3fd",
+    "0x102d7675",
+    "0x104577c1",
+    "0x102509be",
+    "0x10444ddd",
+    "0x103ecd1f",
+    "0x101c1ab0",
+    "0x101b7c82",
+    "0x104e3af4"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x104a497e|eax|edi": {
+   "load_eip": "0x104a497e",
+   "R": "eax",
+   "kaynak": "edi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "not",
+     null
+    ],
+    [
+     "sub",
+     163659277
+    ],
+    [
+     "rol",
+     18
+    ],
+    [
+     "sub",
+     1164409835
+    ]
+   ],
+   "xor_eip": "0x1041bd65",
+   "jmp_eip": "0x10298d9e",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x104e9558"
+   ],
+   "coklu_hedef": false,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x105ad309|edx|esi": {
+   "load_eip": "0x105ad309",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x10aaccf9",
+   "jmp_eip": "0x105b31df",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x1058664c",
+    "0x1059981b",
+    "0x10760871",
+    "0x1056858c",
+    "0x10aa4852",
+    "0x1062c493",
+    "0x10b9309b",
+    "0x10b458a4",
+    "0x10be7e9b",
+    "0x1061305d",
+    "0x10b5f9cb",
+    "0x10516e69",
+    "0x10b3e09d",
+    "0x10bde4b7",
+    "0x1064042b",
+    "0x105d69aa",
+    "0x10538fb6",
+    "0x105bdd99",
+    "0x10b4e263",
+    "0x1051ffa9",
+    "0x105c4b54",
+    "0x1059eef8",
+    "0x1077b859",
+    "0x105e7c61",
+    "0x1072ba1e",
+    "0x10b55dc5",
+    "0x1061c86d",
+    "0x105d5223",
+    "0x10762ac2",
+    "0x10aa0d57",
+    "0x10bd5e35",
+    "0x10acfc17",
+    "0x10b4d59f",
+    "0x10585f84",
+    "0x10be9e91",
+    "0x10ac2f4b",
+    "0x10573f51"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x105bd4f9|edx|edi": {
+   "load_eip": "0x105bd4f9",
+   "R": "edx",
+   "kaynak": "edi",
+   "sinif": "dispatch",
+   "boru": [
+    [
+     "add",
+     1043937710
+    ],
+    [
+     "xor",
+     469786399
+    ],
+    [
+     "add",
+     1774609769
+    ],
+    [
+     "rol",
+     24
+    ]
+   ],
+   "xor_eip": "0x10bc9b32",
+   "jmp_eip": "0x10764c54",
+   "jmp_reg": "ebp",
+   "dinamik_hedef": [
+    "0x10ab0929",
+    "0x1055c363",
+    "0x105d5a79",
+    "0x1059bf20",
+    "0x105229b9"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 280795903,
+   "coklu_yukleme": 4
+  },
+  "0x105dda63|edx|edi": {
+   "load_eip": "0x105dda63",
+   "R": "edx",
+   "kaynak": "edi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x10aaccf9",
+   "jmp_eip": "0x105b31df",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x1058664c",
+    "0x1059981b",
+    "0x10760871",
+    "0x1056858c",
+    "0x10aa4852",
+    "0x1062c493",
+    "0x10b9309b",
+    "0x10b458a4",
+    "0x10be7e9b",
+    "0x1061305d",
+    "0x10b5f9cb",
+    "0x10516e69",
+    "0x10b3e09d",
+    "0x10bde4b7",
+    "0x1064042b",
+    "0x105d69aa",
+    "0x10538fb6",
+    "0x105bdd99",
+    "0x10b4e263",
+    "0x1051ffa9",
+    "0x105c4b54",
+    "0x1059eef8",
+    "0x1077b859",
+    "0x105e7c61",
+    "0x1072ba1e",
+    "0x10b55dc5",
+    "0x1061c86d",
+    "0x105d5223",
+    "0x10762ac2",
+    "0x10aa0d57",
+    "0x10bd5e35",
+    "0x10acfc17",
+    "0x10b4d59f",
+    "0x10585f84",
+    "0x10be9e91",
+    "0x10ac2f4b",
+    "0x10573f51"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x105e3998|edx|edi": {
+   "load_eip": "0x105e3998",
+   "R": "edx",
+   "kaynak": "edi",
+   "sinif": "dispatch",
+   "boru": [
+    [
+     "add",
+     1043937710
+    ],
+    [
+     "xor",
+     469786399
+    ],
+    [
+     "add",
+     1774609769
+    ],
+    [
+     "rol",
+     24
+    ]
+   ],
+   "xor_eip": "0x105622b3",
+   "jmp_eip": "0x10615d01",
+   "jmp_reg": "ebp",
+   "dinamik_hedef": [
+    "0x10610835",
+    "0x1072be7c",
+    "0x10b739a4",
+    "0x1059964e",
+    "0x1055c363"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 274794616,
+   "coklu_yukleme": 4
+  },
+  "0x10614ede|eax|edi": {
+   "load_eip": "0x10614ede",
+   "R": "eax",
+   "kaynak": "edi",
+   "sinif": "dispatch",
+   "boru": [
+    [
+     "add",
+     273286967
+    ],
+    [
+     "ror",
+     6
+    ],
+    [
+     "sub",
+     137369332
+    ],
+    [
+     "rol",
+     1
+    ],
+    [
+     "xor",
+     1213533944
+    ],
+    [
+     "add",
+     1978010380
+    ]
+   ],
+   "xor_eip": "0x10bbcbea",
+   "jmp_eip": "0x105d49e3",
+   "jmp_reg": "ebp",
+   "dinamik_hedef": [
+    "0x10701971"
+   ],
+   "coklu_hedef": false,
+   "kaynak_ilerleme": 280927460,
+   "coklu_yukleme": 4
+  },
+  "0x10635bc4|edx|esi": {
+   "load_eip": "0x10635bc4",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x10aaccf9",
+   "jmp_eip": "0x105b31df",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x1058664c",
+    "0x1059981b",
+    "0x10760871",
+    "0x1056858c",
+    "0x10aa4852",
+    "0x1062c493",
+    "0x10b9309b",
+    "0x10b458a4",
+    "0x10be7e9b",
+    "0x1061305d",
+    "0x10b5f9cb",
+    "0x10516e69",
+    "0x10b3e09d",
+    "0x10bde4b7",
+    "0x1064042b",
+    "0x105d69aa",
+    "0x10538fb6",
+    "0x105bdd99",
+    "0x10b4e263",
+    "0x1051ffa9",
+    "0x105c4b54",
+    "0x1059eef8",
+    "0x1077b859",
+    "0x105e7c61",
+    "0x1072ba1e",
+    "0x10b55dc5",
+    "0x1061c86d",
+    "0x105d5223",
+    "0x10762ac2",
+    "0x10aa0d57",
+    "0x10bd5e35",
+    "0x10acfc17",
+    "0x10b4d59f",
+    "0x10585f84",
+    "0x10be9e91",
+    "0x10ac2f4b",
+    "0x10573f51"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x1063a03d|edx|esi": {
+   "load_eip": "0x1063a03d",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "rol",
+     20
+    ],
+    [
+     "dec",
+     null
+    ],
+    [
+     "not",
+     null
+    ]
+   ],
+   "xor_eip": "0x10aba9cf",
+   "jmp_eip": "0x105cf64b",
+   "jmp_reg": "edi",
+   "dinamik_hedef": [
+    "0x10526456",
+    "0x107071c6"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": false
+  },
+  "0x10700cde|ecx|edi": {
+   "load_eip": "0x10700cde",
+   "R": "ecx",
+   "kaynak": "edi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "not",
+     null
+    ],
+    [
+     "ror",
+     23
+    ],
+    [
+     "add",
+     1670268134
+    ],
+    [
+     "xor",
+     785973438
+    ],
+    [
+     "bswap",
+     null
+    ],
+    [
+     "sub",
+     1932468495
+    ],
+    [
+     "neg",
+     null
+    ]
+   ],
+   "xor_eip": "0x10577ff6",
+   "jmp_eip": "0x10bd3a5f",
+   "jmp_reg": "ebp",
+   "dinamik_hedef": [
+    "0x105e8cbd"
+   ],
+   "coklu_hedef": false,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": false
+  },
+  "0x10720761|edx|esi": {
+   "load_eip": "0x10720761",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x10aaccf9",
+   "jmp_eip": "0x105b31df",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x1058664c",
+    "0x1059981b",
+    "0x10760871",
+    "0x1056858c",
+    "0x10aa4852",
+    "0x1062c493",
+    "0x10b9309b",
+    "0x10b458a4",
+    "0x10be7e9b",
+    "0x1061305d",
+    "0x10b5f9cb",
+    "0x10516e69",
+    "0x10b3e09d",
+    "0x10bde4b7",
+    "0x1064042b",
+    "0x105d69aa",
+    "0x10538fb6",
+    "0x105bdd99",
+    "0x10b4e263",
+    "0x1051ffa9",
+    "0x105c4b54",
+    "0x1059eef8",
+    "0x1077b859",
+    "0x105e7c61",
+    "0x1072ba1e",
+    "0x10b55dc5",
+    "0x1061c86d",
+    "0x105d5223",
+    "0x10762ac2",
+    "0x10aa0d57",
+    "0x10bd5e35",
+    "0x10acfc17",
+    "0x10b4d59f",
+    "0x10585f84",
+    "0x10be9e91",
+    "0x10ac2f4b",
+    "0x10573f51"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x10723e82|edx|edi": {
+   "load_eip": "0x10723e82",
+   "R": "edx",
+   "kaynak": "edi",
+   "sinif": "dispatch",
+   "boru": [
+    [
+     "add",
+     1043937710
+    ],
+    [
+     "xor",
+     469786399
+    ],
+    [
+     "add",
+     1774609769
+    ],
+    [
+     "rol",
+     24
+    ]
+   ],
+   "xor_eip": "0x10b980e3",
+   "jmp_eip": "0x105268a8",
+   "jmp_reg": "ebp",
+   "dinamik_hedef": [
+    "0x1059bf20",
+    "0x10ab0929",
+    "0x10bbae01",
+    "0x1059964e",
+    "0x105229b9",
+    "0x10720789"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 280592576,
+   "coklu_yukleme": 4
+  },
+  "0x10776f43|edx|esi": {
+   "load_eip": "0x10776f43",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x10aaccf9",
+   "jmp_eip": "0x105b31df",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x1058664c",
+    "0x1059981b",
+    "0x10760871",
+    "0x1056858c",
+    "0x10aa4852",
+    "0x1062c493",
+    "0x10b9309b",
+    "0x10b458a4",
+    "0x10be7e9b",
+    "0x1061305d",
+    "0x10b5f9cb",
+    "0x10516e69",
+    "0x10b3e09d",
+    "0x10bde4b7",
+    "0x1064042b",
+    "0x105d69aa",
+    "0x10538fb6",
+    "0x105bdd99",
+    "0x10b4e263",
+    "0x1051ffa9",
+    "0x105c4b54",
+    "0x1059eef8",
+    "0x1077b859",
+    "0x105e7c61",
+    "0x1072ba1e",
+    "0x10b55dc5",
+    "0x1061c86d",
+    "0x105d5223",
+    "0x10762ac2",
+    "0x10aa0d57",
+    "0x10bd5e35",
+    "0x10acfc17",
+    "0x10b4d59f",
+    "0x10585f84",
+    "0x10be9e91",
+    "0x10ac2f4b",
+    "0x10573f51"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x10a977aa|edx|esi": {
+   "load_eip": "0x10a977aa",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x10aaccf9",
+   "jmp_eip": "0x105b31df",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x1058664c",
+    "0x1059981b",
+    "0x10760871",
+    "0x1056858c",
+    "0x10aa4852",
+    "0x1062c493",
+    "0x10b9309b",
+    "0x10b458a4",
+    "0x10be7e9b",
+    "0x1061305d",
+    "0x10b5f9cb",
+    "0x10516e69",
+    "0x10b3e09d",
+    "0x10bde4b7",
+    "0x1064042b",
+    "0x105d69aa",
+    "0x10538fb6",
+    "0x105bdd99",
+    "0x10b4e263",
+    "0x1051ffa9",
+    "0x105c4b54",
+    "0x1059eef8",
+    "0x1077b859",
+    "0x105e7c61",
+    "0x1072ba1e",
+    "0x10b55dc5",
+    "0x1061c86d",
+    "0x105d5223",
+    "0x10762ac2",
+    "0x10aa0d57",
+    "0x10bd5e35",
+    "0x10acfc17",
+    "0x10b4d59f",
+    "0x10585f84",
+    "0x10be9e91",
+    "0x10ac2f4b",
+    "0x10573f51"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x10aa1c51|edx|esi": {
+   "load_eip": "0x10aa1c51",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "neg",
+     null
+    ],
+    [
+     "inc",
+     null
+    ],
+    [
+     "not",
+     null
+    ],
+    [
+     "inc",
+     null
+    ]
+   ],
+   "xor_eip": "0x10aaccf9",
+   "jmp_eip": "0x105b31df",
+   "jmp_reg": "esi",
+   "dinamik_hedef": [
+    "0x1058664c",
+    "0x1059981b",
+    "0x10760871",
+    "0x1056858c",
+    "0x10aa4852",
+    "0x1062c493",
+    "0x10b9309b",
+    "0x10b458a4",
+    "0x10be7e9b",
+    "0x1061305d",
+    "0x10b5f9cb",
+    "0x10516e69",
+    "0x10b3e09d",
+    "0x10bde4b7",
+    "0x1064042b",
+    "0x105d69aa",
+    "0x10538fb6",
+    "0x105bdd99",
+    "0x10b4e263",
+    "0x1051ffa9",
+    "0x105c4b54",
+    "0x1059eef8",
+    "0x1077b859",
+    "0x105e7c61",
+    "0x1072ba1e",
+    "0x10b55dc5",
+    "0x1061c86d",
+    "0x105d5223",
+    "0x10762ac2",
+    "0x10aa0d57",
+    "0x10bd5e35",
+    "0x10acfc17",
+    "0x10b4d59f",
+    "0x10585f84",
+    "0x10be9e91",
+    "0x10ac2f4b",
+    "0x10573f51"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": true
+  },
+  "0x10aba9db|edx|esi": {
+   "load_eip": "0x10aba9db",
+   "R": "edx",
+   "kaynak": "esi",
+   "sinif": "mutasyon",
+   "boru": [
+    [
+     "rol",
+     19
+    ],
+    [
+     "bswap",
+     null
+    ],
+    [
+     "ror",
+     31
+    ],
+    [
+     "not",
+     null
+    ]
+   ],
+   "xor_eip": "0x10775441",
+   "jmp_eip": "0x10b722ad",
+   "jmp_reg": "edi",
+   "dinamik_hedef": [
+    "0x105c8b2a",
+    "0x10526456"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 4,
+   "coklu_yukleme": false
+  },
+  "0x10ba0523|eax|edi": {
+   "load_eip": "0x10ba0523",
+   "R": "eax",
+   "kaynak": "edi",
+   "sinif": "dispatch",
+   "boru": [
+    [
+     "add",
+     273286967
+    ],
+    [
+     "ror",
+     6
+    ],
+    [
+     "sub",
+     137369332
+    ],
+    [
+     "rol",
+     1
+    ],
+    [
+     "xor",
+     1213533944
+    ],
+    [
+     "add",
+     1978010380
+    ]
+   ],
+   "xor_eip": "0x1058afba",
+   "jmp_eip": "0x10b68a95",
+   "jmp_reg": "ebp",
+   "dinamik_hedef": [
+    "0x1051d9aa"
+   ],
+   "coklu_hedef": false,
+   "kaynak_ilerleme": 273799628,
+   "coklu_yukleme": 4
+  },
+  "0x10bc8888|edx|edi": {
+   "load_eip": "0x10bc8888",
+   "R": "edx",
+   "kaynak": "edi",
+   "sinif": "dispatch",
+   "boru": [
+    [
+     "add",
+     1043937710
+    ],
+    [
+     "xor",
+     469786399
+    ],
+    [
+     "add",
+     1774609769
+    ],
+    [
+     "rol",
+     24
+    ]
+   ],
+   "xor_eip": "0x105c00c6",
+   "jmp_eip": "0x105951fa",
+   "jmp_reg": "ebp",
+   "dinamik_hedef": [
+    "0x10b739a4",
+    "0x105229b9",
+    "0x10b77666",
+    "0x10610835",
+    "0x1059964e",
+    "0x10720789",
+    "0x10ab0929"
+   ],
+   "coklu_hedef": true,
+   "kaynak_ilerleme": 279564138,
+   "coklu_yukleme": 4
+  }
+ },
+ "rapor": [
+  "1) RING'DEN DİNAMİK JMP-REG HEDEF HARİTASI:",
+  "   yürütülen jmp-reg: 796 kez · tekil jmp-site: 135 · çoklu-hedefli: 60",
+  "   hedef (site×yol) bölüm dağılımı: {'.UzA2': 273, '.UzA0': 162}",
+  "",
+  "2) STATİK SÜPÜRME — jmp-reg kırık adayları (.UzA0 + .UzA2):",
+  "   .UzA0: 5,611 aday · jmp-reg kırığı: 790 · diğer: {'Rg-ezildi': 1139, 'adim-limiti': 87, 'dispatch': 2106, 'insn-yok': 105, 'mutasyon': 1283, 'xchg': 86, 'jmp-disari': 14, 'jmp-dword ptr [edi - 0x7f8e383e]': 1}",
+  "   .UzA2: 5,816 aday · jmp-reg kırığı: 775 · diğer: {'mutasyon': 1283, 'Rg-ezildi': 1072, 'dispatch': 2133, 'jmp-disari': 55, 'insn-yok': 235, 'adim-limiti': 96, 'xchg': 157, 'jmp-ptr [edi]': 1, 'jmp-ptr [ecx]': 1, 'jmp-dword ptr [ebp + 0x1c44766c]': 1, 'jmp-ptr [esi - 0x4d23c989]': 1, 'jmp-dword ptr [ebx - 0x3e6d9110]': 1, 'jmp-ptr [edx + 0x3e3d1c1a]': 1, 'jmp-dword ptr [0x343a003]': 1, 'jmp-ptr [eax - 0x3f]': 1, 'jmp-dword ptr [esi - 0xd]': 1, 'jmp-ptr [eax + 0x660ec8c7]': 1}",
+  "   TOPLAM jmp-reg kırık aday: 1565",
+  "   kırık dağılımı: Counter({'esi': 596, 'ebp': 507, 'edi': 432, 'ebx': 28, 'ecx': 2})",
+  "",
+  "3) DİNAMİK HEDEFLE YÜRÜYÜŞE DEVAM:",
+  "   {'dinamik-yürütülmedi': 1478, 'hedeften-de-kırıldı': 60, 'ÇÖZÜLDÜ→mutasyon': 21, 'ÇÖZÜLDÜ→dispatch': 6}",
+  "   çoklu-hedefli jmp-reg: 50",
+  "",
+  "4) FARM/ENVANTER GÜNCELLEMESİ:",
+  "   çözülen sitelerden farm bölgesinde: 0",
+  "   dinamik jmp-reg hedeflerinden farm bölgesine: 0"
+ ]
+}

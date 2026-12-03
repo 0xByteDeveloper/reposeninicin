@@ -1,0 +1,78 @@
+{
+ "v392b": {
+  "olay": 747,
+  "birebir": 747,
+  "esi": {},
+  "edi": {
+   "BİREBİR (çapa-olayı)": 7,
+   "BİREBİR (ileri-doğrulama)": 740
+  },
+  "edi_capa": 7,
+  "drift": {
+   "esi": 2,
+   "ebx": 25,
+   "ebp": 1
+  },
+  "kirilma": {
+   "Rg-ezildi": 102,
+   "ring-sonu": 0
+  },
+  "statik_uyum": [
+   747,
+   747
+  ],
+  "bolum": {
+   ".UzA2": 492,
+   ".UzA0": 255
+  }
+ },
+ "v392c": {
+  "olay": 596,
+  "birebir": 595,
+  "esi": {
+   "BİREBİR": 595,
+   "ESI-adres-bilinmiyor": 1
+  },
+  "edi": {},
+  "edi_capa": 0,
+  "drift": {
+   "esi": 6,
+   "ebx": 291,
+   "ebp": 1
+  },
+  "kirilma": {
+   "Rg-ezildi": 182,
+   "ring-sonu": 0
+  },
+  "statik_uyum": [
+   588,
+   588
+  ],
+  "bolum": {
+   ".UzA2": 596
+  }
+ },
+ "rapor": [
+  "",
+  "=== V392B — ring emülasyon + ters-çapa + δ üretimi ===",
+  "   ring: 120,000 · keylog: 2,519 · olay: 747 (Counter({'mutasyon': 747}))",
+  "   kaynaklar: Counter({'edi': 747}) · sürükleme: {'esi': 2, 'ebx': 25, 'ebp': 1} · kırılma: {'Rg-ezildi': 102, 'ring-sonu': 0}",
+  "   keymix'li olay: 747/747",
+  "   ESI olayları: {}",
+  "   EDI olayları (7 çapa): {'BİREBİR (çapa-olayı)': 7, 'BİREBİR (ileri-doğrulama)': 740}",
+  "   statik tablo: 747/747 olay sitede kayıtlı · boru uyumu 747/747",
+  "   olay bölüm dağılımı: {'.UzA2': 492, '.UzA0': 255}",
+  "",
+  "=== V392C — ring emülasyon + ters-çapa + δ üretimi ===",
+  "   ring: 120,000 · keylog: 7,659 · olay: 596 (Counter({'dispatch': 518, 'mutasyon': 78}))",
+  "   kaynaklar: Counter({'esi': 596}) · sürükleme: {'esi': 6, 'ebx': 291, 'ebp': 1} · kırılma: {'Rg-ezildi': 182, 'ring-sonu': 0}",
+  "   keymix'li olay: 596/596",
+  "   ESI olayları: {'BİREBİR': 595, 'ESI-adres-bilinmiyor': 1}",
+  "   EDI olayları (0 çapa): {}",
+  "   statik tablo: 588/596 olay sitede kayıtlı · boru uyumu 588/588",
+  "   olay bölüm dağılımı: {'.UzA2': 596}",
+  "",
+  "======================================================================",
+  "BİRLEŞİK: 1342/1343 δ üretildi+doğrulandı (%99.9)"
+ ]
+}

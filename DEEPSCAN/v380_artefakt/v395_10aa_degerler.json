@@ -1,0 +1,74 @@
+{
+ "v1": {
+  "okuma": 82876,
+  "tekil_adres": 57336,
+  "boyut": {
+   "1": 66037,
+   "4": 16712,
+   "2": 127
+  },
+  "insan_aralik": [
+   67612003,
+   141048323
+  ],
+  "boluk_50k": 4,
+  "faz_ayrimi": {
+   "faz_oncesi_67_6M_140_36M": 57440,
+   "faz_ici_140_36M_plus": 25436,
+   "not": "faz-içi 25.436 = V394-2 T4 sayfa-sayacıyla BİREBİR (kayıt-düzeyi doğrulama)"
+  }
+ },
+ "v2": {
+  "coklu_bayt": 888,
+  "degisen_bayt": 0,
+  "onceki_sonuc_notu": "316 değişim okuma-boyutu artefaktıydı (1-bayt vs 4-bayt aynı baytları okuyor)",
+  "hukum": "0x10aa tablosu %100 STATİK — tüm okumalar dosya baytlarını döndürüyor (yerinde anahtar-evrimi YOK)"
+ },
+ "v3": {
+  "okuma_sayfa": 29532,
+  "ilk_deger_gecerli": 4096
+ },
+ "v4": {
+  "model_isabet": 0,
+  "hukum": "b-kanal XOR ailesi çözümüyor (değer-düzeyi doğrulama)"
+ },
+ "v5": {
+  "tuketim_oran": 0.8078
+ },
+ "rapor": [
+  "img-okuma kaydı: 12,253,598 (insn #25,720,124–#141,309,582)",
+  "yazılan imaj adresi: 4 (img_yaz kaydı: 5)",
+  "",
+  "V1) 0x10AA BÖLGESİ OKUMA PROFİLİ:",
+  "   okuma: 82,876 · insn #67,612,003–#141,048,323",
+  "   sayfa dağılımı (bölge-içi ilk 8): [('0x10aa1000', 29532), ('0x10aa2000', 4096), ('0x10aa3000', 4096), ('0x10aa4000', 4118), ('0x10aa5000', 4178), ('0x10aa6000', 4096), ('0x10aa7000', 4096), ('0x10aa8000', 4088)]",
+  "   boyut dağılımı: {1: 66037, 4: 16712, 2: 127}",
+  "   tekil adres: 57,336",
+  "   ≥50K insn boşluk sayısı: 4 (geçiş-alt-faz işaretçileri)",
+  "",
+  "V2) DEĞER SABİTLİĞİ TESTİ (aynı adresin okumaları):",
+  "   ≥2 kez okunan adres: 449 · değeri DEĞİŞEN: 316",
+  "     0x10aa1282: [(71971772, '0xe5'), (140360237, '0x608f94e5')]",
+  "     0x10aa1286: [(71971840, '0x1e'), (140360258, '0x1e')]",
+  "     0x10aa1287: [(71971857, '0x2d'), (140360279, '0x5b04202d')]",
+  "   HÜKÜM: 316 adreste değer değişimi — dinamik tablo izi",
+  "",
+  "V3) 0x10AA1000 SAYFASI DEĞER AKIŞI:",
+  "   okuma: 29,532 (sıralı)",
+  "   ilk 4.096 okumanın değeri: 4,096 geçerli · alt-bayt çeşitliliği: 256",
+  "   ilk 8.192 okumada ardışık-aynı adres: 0",
+  "",
+  "V4) \"FILE CORRUPTED\" ÇÖZME DENEMESİ (okuma değerleri ⊕ b-kanal anahtarı):",
+  "   faz penceresi 1-bayt .UzA2 okuması: 14,848",
+  "   model isabeti: 0/5 → basit b-kanal XOR aileleriyle çözülmüyor (T8 hükmü değer-düzeyinde DOĞRULANDI)",
+  "",
+  "V5) .UzA2 TÜKETİM BÜTÜNLÜĞÜ:",
+  "   .UzA2 7,278,592 baytın %80.78'i en az bir kez okundu (V394-2 T4 sayfa-ölçeği: 1754/1776 sayfa)"
+ ],
+ "ek_bulguler": {
+  "imaj_yazma": "5 yazmanın TAMAMI koşu-sonu savrulmada (#141.309.293-582, PE-stub EIP 0x1000xxxx) — faz boyunca imaj YAZMASIZ",
+  "mesaj_arama": "\"File corrupted\" metni runtime dökümünde VE statik dosyada YOK (UTF-16+ASCII) — mesaj imaj-DIŞI bellekte (heap) çözüldü; yazma kanalı yalnız yığın bölgesini kapsıyor",
+  "tuketim_bayt_duzeyi": "0.8078 (bayt-bazında; T4 sayfa-ölçeği 1754/1776 sayfa)",
+  "determinizm": "v395a koşusu v392c ile birebir: aynı crash noktası (#141.315.897), aynı keylog (7.659), aynı faz yapısı"
+ }
+}

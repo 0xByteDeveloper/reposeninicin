@@ -2432,3 +2432,72 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: envanterde 'yok' bulgusu iki anlamlıdır — ya tarayıcı görememiştir
   (kırılma sınıfıyla kanıtlanır) ya yapı oralara statik-yürüyüşle ULAŞMAZ;
   ayırım, kırılma-nedenleri × canlı-yürütme çaprazıyla yapılır.
+
+## YÖNTEM Y180 — RING-EMÜLASYONU ile δ ÜRETİMİ (iz-üzeri yazmaç zinciri)
+- Sorun: SING δ'larını statik üretmek için akış dword'unun ADRESİ gerekir
+  (imajdan okunacak) — ama akış işaretçisi (ESI/EDI) yalnızca İZDE yürürlükte.
+- Çare: iz (ring) metnini talimat-talimat emüle eden HAFİF YAZMAÇ
+  EMÜLATÖRÜ: (a) bilinmeyen değerler None olarak YAYILIR (bellek-okumalar
+  imaj düşerse çözülür); (b) keylog her EBX-yazımında EBX/ESI/EBP'yi
+  YENİDEN SENKRONLAR ve sürüklenmeyi sayar (v392c: ebx 291, esi 6 — anahtar
+  doğrulaması keylogdan, adres zinciri emülatörden); (c) olay makinesi:
+  mov R,[esi|edi] → keymix (xor R,ebx) → boru → commit (xor ebx,R)
+  [+ add ebp,R = dispatch]. δ_stat = boru(imaj[ESI@load] ⊕ EBX@keymix).
+- Kanıt: v392c 596 olayın 595'i birebir (%99,8); statik tablo borularıyla
+  588/588 uyum; v392b EDI-kaynaklı 747 olay ters-çapayla %100.
+- Ders: iz + keylog + statik imaj üçlüsü emülatörün parçalarıdır: keylog
+  YAZMAÇLARI bağlar, imaj DEĞERLERİ bağlar, iz AKIŞI bağlar — üçü birleşince
+  δ emülasyonsuz üretilir.
+
+## YÖNTEM Y181 — TERS-ÇAPA (inverse-anchoring): izi olmayan akışın konumu
+- Sorun: EDI keylogda YOK; ring yalnız son 120K talimatı tutar — ring
+  dışındaki ~2.900 δ olayının akış adresi hiçbir kanaldan doğrudan gelmez.
+- Çare: boru alfabesinin 32-bit BİJEKSİYON olmasından: flow_calc =
+  boru⁻¹(δ_obs) ⊕ k (δ_obs keylogdan GERİ hesaplanır) → imajda bu değerin
+  konumları (genelde 0-2) → halkalar arası ADIM kümesi izerden ölçülüp
+  {0,±4,±8,+5,+6,±12} aday adımlarıyla zincir İLERİ uzatılır → ≥8 olaylı
+  zincir = çapa geçerli; zincirdeki kalan olaylar İLERİ doğrulanır.
+- Kanıt: 2.216/2.216 ring-dışı olay zincirlendi (22 çapa, uzunluk 20-168);
+  168-olaylı zincirin rastgele doğma olasılığı ~(2⁻³²)¹⁶⁷ — kanıt gücü
+  zincir UZUNLUĞUNDANDIR, dairesellik yalnız çapa olaylarındadır (ayrı
+  işaretlenir).
+- Ders: 'adresi bilinmeyen veri' sorunu 'değeri bilinen veri + bijektif
+  dönüşüm + adım kısıtı' üçlüsüne çevrilirse konum TÜRETİLEBİLİR; iz
+  kısmolsa bile ölçülmüş adım dağılımı eksik halkaları kapatır.
+
+## YÖNTEM Y182 — İMG-RING DEĞER KANALI (kayıt-düzeyi imaj-okuma yeniden koşu)
+- Sorun: sayfa-sayaçları OKUMANIN VARLIĞINI bilir, DEĞERİNİ bilmez; değer
+  kanalı 12M+ kayıtta tuple-deque 3GB RAM'i aşar.
+- Çare: koşucuya (a) array('q') üçlüsü + parça-parça öne-kesme (deque
+  maxlen taklidi), (b) V373_IMGFILTLO/HI bölge filtresi (.UzA2 → kayıt
+  12,25M'de sınırlı), (c) değer doldurma KOŞU-SONUNA ertelenir (imaja yazma
+  yoksa döküm=okuma; yazma istisnaları img_yaz kanalından insn-karşılaştırmalı
+  işlenir). Yeniden koşu determinizmiyle doğrulanır (aynı crash noktası +
+  aynı keylog = koşular karşılaştırılabilir).
+- Kanıt: 0x10aa tablosu %100 statik (0/888 bayt değişimi — okuma-boyutu
+  artefaktı ayrıca ayıklanmalı: 1-bayt vs 4-bayt aynı baytları okur);
+  faz-içi 25.436 okuma sayfa-sayacıyla birebir; 'mesaj imajda yok' bulgusu
+  çözmenin imaj-dışı olduğunu KANITLAR (negatif sonuç kanıt olarak kullanma).
+- Ders: değer kanalı isteniyorsa önce YAZMA haritasını çıkar — yazılmayan
+  bölge için koşu-sonu toplu okuma ucuzdur; yazılan adreslerde okuma-ZAMANI
+  değerini insn karşılaştırmasıyla seç.
+
+## YÖNTEM Y183 — TABLO-ANATOMİ HİYERARŞİSİ (yanlış-hizalama ve sarma dersleri)
+- Sorun: 2MB periyodik bölge 'tablo' sanıldı; sayılar (358.399 giriş, 8.196
+  tekil RVA) geçiş-bölgesi yanlış-hizalamasından şişmişti.
+- Çare: hiyerarşik eleme: (1) bölge ÖNECİNİ kimliklendir (thunk imzası:
+  push rbp; sub rsp,0x20; ...; int3-dolgu — yalnız call hedefi değişir);
+  (2) geçiş bölgesini entropiyle sınıfla (5,93 = obfuscation); (3) tablo
+  başını 'kesintisiz geçerli giriş' taramasıyla bul (0x3f424); (4) kümeleri
+  4KB-sayfa histogramıyla çıkar; (5) küme-içi ÖRÜNTÜYÜ küme-arası
+  karşılaştır (121 baytlık pencere kümelerde BİREBİR aynı → şablon);
+  (6) uint64 diff SARMASINA dikkat: np.diff azalmayı sarmalayıp 'sıralı'
+  sanılır — int64'e çevir.
+- Kanıt: gerçek tablo 345.925 giriş / %99,84 .text / 1.565 tekil RVA;
+  işaretler BAYT-dereceli (121 ardışık bayt), kümeler 512KB aralıklı ve
+  geometrik sönümlü (144K→97K→53K→27K→12.7K→5.6K); u16 tüm türetme
+  testlerinden negatif (RVA-türevi değil, sayaç değil) → giriş-başı seçici.
+- Ders: 'periyodik = tablo' hipotezi hizalama kanıtını (geçerlilik oranı
+  ≥%95 kesintisiz) istemezse ön-bölge kodunu/yanılsamayı içeri alır;
+  tablo iddiası her zaman (a) kesin başlangıç, (b) kesin son, (c) hedef
+  doğası (talimat mı bayt mı) üçlüsüyle raporlanır.
