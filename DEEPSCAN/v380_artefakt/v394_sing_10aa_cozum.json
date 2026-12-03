@@ -1,0 +1,314 @@
+{
+ "T1": {
+  "entropi": 7.865,
+  "dword_tekil": 14027,
+  "dword_toplam": 14336,
+  "isaretci": 47,
+  "kucuk": 141,
+  "hukum": "şifreli akış yığını (SBOX/işaretçi tablosu değil)"
+ },
+ "T2": {
+  "tekil_eip": 44,
+  "idiom": {
+   "akım-yükle mov R,[esi|edi]": 12,
+   "VM-yığın okuma mov R,[ebp]": 5,
+   "VM-yığın okuma mov R,[esp+..]": 4,
+   "diğer/ara-op": 23
+  },
+  "katalog": {
+   "0x10aaa12a": {
+    "olay": 510,
+    "insn": "mov ecx, dword ptr [esi]"
+   },
+   "0x10aa4852": {
+    "olay": 447,
+    "insn": "mov ecx, dword ptr [ebp]"
+   },
+   "0x10aae0aa": {
+    "olay": 345,
+    "insn": "mov edx, dword ptr [esp + ecx]"
+   },
+   "0x10aab976": {
+    "olay": 309,
+    "insn": "mov edx, dword ptr [esp + ecx]"
+   },
+   "0x10aa58fa": {
+    "olay": 261,
+    "insn": "mov edx, dword ptr [esp + ecx]"
+   },
+   "0x10aabaf7": {
+    "olay": 170,
+    "insn": "mov eax, dword ptr [esi]"
+   },
+   "0x10aabafb": {
+    "olay": 170,
+    "insn": "mov ecx, dword ptr [esi + 4]"
+   },
+   "0x10aabb19": {
+    "olay": 170,
+    "insn": "pop dword ptr [esi]"
+   },
+   "0x10aa5a53": {
+    "olay": 170,
+    "insn": "mov eax, dword ptr [esi]"
+   },
+   "0x10aa5a5e": {
+    "olay": 170,
+    "insn": "mov ecx, dword ptr [esi + 4]"
+   },
+   "0x10aa5a73": {
+    "olay": 170,
+    "insn": "pop dword ptr [esi]"
+   },
+   "0x10aad23d": {
+    "olay": 119,
+    "insn": "mov ecx, dword ptr [edi]"
+   },
+   "0x10aadb4f": {
+    "olay": 110,
+    "insn": "ret "
+   },
+   "0x10aa9a86": {
+    "olay": 85,
+    "insn": "mov ecx, dword ptr [esi]"
+   },
+   "0x10aa5b24": {
+    "olay": 81,
+    "insn": "mov eax, dword ptr [edi]"
+   },
+   "0x10aadb3a": {
+    "olay": 80,
+    "insn": "pop dword ptr [edi]"
+   },
+   "0x10aaea97": {
+    "olay": 79,
+    "insn": "ret "
+   },
+   "0x10aa53c8": {
+    "olay": 79,
+    "insn": "mov edx, dword ptr [esi]"
+   },
+   "0x10aa53d3": {
+    "olay": 79,
+    "insn": "mov eax, dword ptr ss:[edx]"
+   },
+   "0x10aa6d29": {
+    "olay": 79,
+    "insn": "mov edx, dword ptr [ebp]"
+   },
+   "0x10aa6d2f": {
+    "olay": 79,
+    "insn": "mov eax, dword ptr ss:[edx]"
+   },
+   "0x10aaebba": {
+    "olay": 54,
+    "insn": "ret "
+   },
+   "0x10aa2a4d": {
+    "olay": 43,
+    "insn": "mov eax, dword ptr [esp + edx]"
+   },
+   "0x10aa6e50": {
+    "olay": 30,
+    "insn": "ret "
+   },
+   "0x10aa599e": {
+    "olay": 24,
+    "insn": "mov edx, dword ptr [edi]"
+   },
+   "0x10aa59a3": {
+    "olay": 24,
+    "insn": "mov eax, dword ptr [edi + 4]"
+   },
+   "0x10aa59c2": {
+    "olay": 24,
+    "insn": "pop dword ptr [edi]"
+   },
+   "0x10aaa679": {
+    "olay": 22,
+    "insn": "pop dword ptr [edi]"
+   },
+   "0x10aa47f8": {
+    "olay": 12,
+    "insn": "ret "
+   },
+   "0x10aa3706": {
+    "olay": 9,
+    "insn": "mov eax, dword ptr [ebp]"
+   },
+   "0x10aac50e": {
+    "olay": 6,
+    "insn": "pop dword ptr [esi]"
+   },
+   "0x10aab7e1": {
+    "olay": 6,
+    "insn": "mov eax, dword ptr [ebp]"
+   },
+   "0x10aa9aeb": {
+    "olay": 1,
+    "insn": "mov ecx, dword ptr [esi]"
+   },
+   "0x10aaa658": {
+    "olay": 1,
+    "insn": "mov eax, dword ptr [edi + 4]"
+   },
+   "0x10aaa663": {
+    "olay": 1,
+    "insn": "mov edx, dword ptr [edi]"
+   },
+   "0x10aaa66b": {
+    "olay": 1,
+    "insn": "mov ecx, dword ptr [edi + 8]"
+   },
+   "0x10aaad69": {
+    "olay": 1,
+    "insn": "mov edx, dword ptr [edi]"
+   },
+   "0x10aaad74": {
+    "olay": 1,
+    "insn": "mov eax, dword ptr ss:[edx]"
+   },
+   "0x10aa6e2a": {
+    "olay": 1,
+    "insn": "mov edx, dword ptr [ebp]"
+   },
+   "0x10aa8c23": {
+    "olay": 1,
+    "insn": "ret "
+   },
+   "0x10aa2988": {
+    "olay": 1,
+    "insn": "ret "
+   },
+   "0x10aa2ed2": {
+    "olay": 1,
+    "insn": "mov ecx, dword ptr [edi]"
+   },
+   "0x10aa2edc": {
+    "olay": 1,
+    "insn": "mov eax, dword ptr [edi + 4]"
+   },
+   "0x10aa2f09": {
+    "olay": 1,
+    "insn": "pop dword ptr [edi]"
+   }
+  }
+ },
+ "T3": {
+  "dispatch_ic": 0,
+  "mutasyon_ic": 0,
+  "hukum": "ayrı handler ailesi (çekirdek anlamsal katman)"
+ },
+ "T4": {
+  "tam_sayfa": 1755,
+  "uz2_icinde": 1754,
+  "uz2_sayfa": 1776,
+  "sayfa_10aa1000": 29532,
+  "ekstra": 25436
+ },
+ "T5": {
+  "gecis_tum": 482,
+  "fark_en_sik": [
+   [
+    12854,
+    79
+   ],
+   [
+    2628,
+    79
+   ],
+   [
+    2128,
+    79
+   ],
+   [
+    2613,
+    79
+   ],
+   [
+    13711,
+    78
+   ],
+   [
+    2310,
+    6
+   ]
+  ],
+  "v392_pencere_gecis": 5,
+  "duzenli_desen": [
+   12854,
+   2628,
+   2128,
+   2613,
+   13711
+  ]
+ },
+ "T6": {
+  "sing_cevrim": 33934.0,
+  "tekrar": 78,
+  "mob_cevrim": 33488,
+  "benzerlik_yuzde": 101.3,
+  "hukum": "gözlem-düzeyi aile benzerliği"
+ },
+ "T7": {
+  "degisim": 7658,
+  "dordun_kati": 3861,
+  "kucuk_delta": [
+   [
+    40,
+    283
+   ],
+   [
+    12,
+    243
+   ],
+   [
+    36,
+    232
+   ],
+   [
+    24,
+    178
+   ],
+   [
+    52,
+    171
+   ],
+   [
+    56,
+    163
+   ],
+   [
+    32,
+    154
+   ],
+   [
+    28,
+    148
+   ],
+   [
+    4,
+    141
+   ],
+   [
+    20,
+    140
+   ]
+  ],
+  "hukum": "dword-hizalı VIP adımları"
+ },
+ "T8": {
+  "isabet": 0,
+  "denenen": [
+   "KDF-2SEED",
+   "tek-bayt-XOR",
+   "MOB-blob-kopya"
+  ],
+  "hukum": "basit aile şifresi değil; hash-as-key türevli"
+ },
+ "T9": {
+  "son_eip": "0x100001d7 (PE başlık sıfırları)",
+  "okunan_dis_adres": "0x15900000 (imaj dışı)",
+  "hukum": "Y157-sınıfı veri-dışı sınır"
+ }
+}

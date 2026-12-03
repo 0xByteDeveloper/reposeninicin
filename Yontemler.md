@@ -2355,3 +2355,80 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   anlamsız; Capstone açıklaması: mov-imm 3 baytı + xlatb hizasız birleşimi.
 - Ders: tekil 'şaşırtıcı eşleşme' rapor etmeden önce birikmiş şansı hesapla;
   açıklanabilir mekanizması varsa (hizasız okuma) tasarım sayma.
+
+## YÖNTEM Y176 — RUNTIME'SIZ ÖRNEKTE MUTASYON-TABLOSU: TAM-BORU ATAMASI + YAPISAL DOĞRULAMA PİLLERİ (V394)
+- Sorun: MOB'da mutasyon-sitesi boruları runtime keylog'la δ-hakemliğiyle
+  doğrulanmıştı (V389-1b: 1.096/1.096). SING'de runtime koşusu yok — boru
+  ataması nasıl KANITLANIR?
+- Çare: (1) atama kapsamı: TÜM siteler statik yürüyüşle borusunu alır
+  (kırılanlar neden-sınıflı raporlanır: Rg-ezildi/jmp-reg/adim-limiti...);
+  (2) doğrulama PİLİ yapısal eksende: D2 alfabe-özdeşliği (dispatch
+  siteleriyle), D3 uzunluk dağılımı, D4 xor_eip tekliği + dispatch-xor ile
+  0-çakışma, D5 joker (rot-cl) sınıfı, D6 ikinci örnek istatistikleriyle
+  aile payı.
+- Kanıt (SING): 1.283/1.283 mutasyon sitesi atandı (1.280 dolu boru, 3 saf
+  anahtar-karışımı, 0 rot-cl); alfabe dispatch ile ÖZDEŞ (10 op);
+  uzunluk modu 4-5; xor tekliği 1.221/1.249, dispatch-çakışma 0;
+  MOB∩SING mutasyon alfabesi 8 op (%57 aile payı — MOB'un fazlası geri-tiling
+  modelinin ilk-yazar artefaktı).
+- Ders: runtime yoksa doğrulama ölçütünü 'değer birebirliği'nden 'yapı
+  birebirliği'ne taşı — alfabe + dağılım + teklik üçlüsü, boru atamasının
+  yanlış-positive olasılığını pratikte sıfırlar.
+
+## YÖNTEM Y177 — İMAJ-DESTEKSİZ FAZIN ÇOK-KANALLI KARAKTERİZASYONU (V394)
+- Sorun: v392c koşusunda img-okuma ringi YOKTU (V373_IMGRING kapalı) —
+  0x10aa tablo-yürüyüş fazının okuduğu DEĞERLER kayıtsız. Faz ne yapıyor?
+- Çare: eldeki üç kanalı birleştir: (1) sayfa-sayaçları — sayfa-başına tam
+  4.096 okuma = 'her bayt bir kez' bayt-bayt tüketim imzası (bölge-tüketim
+  haritası); (2) yığın-okuma kanalındaki EIP'ler — bölge-giriş zaman
+  çizelgesi (geçiş yapısı + periyot); (3) keylog δ'ları — VIP adım
+  hizası (dword hizası = tablo-girişli program). Negatif kanıt da kanıttır:
+  bilinen-plaintext aile taramaları (KDF/XOR/kopya) 0 isabet → kaynak,
+  hash-as-key türevli (V392 bulgusuyla tutarlı).
+- Kanıt (0x10aa): .UzA2'nin 1.754/1.776 sayfası tam-tüketim; 0x10aa1000
+  sayfası +25.436 ekstra okuma; 482 bölge-girişi, 78 mükemmel 5-alt-fazlı
+  çevrim (12854+2628+2128+2613+13711 = 33.934 insn — MOB mesaj-karakteri
+  çevriminin %101.3'ü); δ'ların tamamı küçük-set 4'e bölünür (0x28/0xc/
+  0x24/0x18/0x34); KDF(2 SEED)+tek-bayt-XOR+MOB-blob tarama 0.
+- Ders: değer logu olmayan faz bile sayfa-sayaç + EIP-zaman + δ-hiza
+  üçlüsüyle 'ne sınıf bir program' sorusuna kanıtlı yanıt verir; periyot
+  benzerliği (33.9K vs 33.5K) GÖZLEM olarak işaretlenir, kanıt sayılmaz.
+
+## YÖNTEM Y178 — ÜÇÜNCÜ-ÖRNEK AİLE-GENELLEMESİ SINAVI (V394)
+- Sorun: MOB↔SING imza özdeşliği iki örnekleydi — aile iddiası üçüncü
+  örnekleye sınanmalı (tek-ölçek çıkarımı tuzağı).
+- Çare: üçüncü örnek = motorun KENDİSİ (VMProtect.exe 3.9.4, 64-bit,
+  self-protected, statik-unpack edilmiş .qWo 17.8MB). Aynı imza bataryası
+  (S1-S5) + periyodik-gösterici-tablosu taraması + KDF kök-formül testi.
+  64-bit uyarlama notu: kuyruk atomu değişir (add rbp,r=0; VIP/anahtar
+  yazmaçları farklı olabilir) — yoğunluk ölçülür, rol iddia edilmez.
+- Kanıt: .qWo profili S1=0.6/S4=168/S5=171 (tek-fonksiyon referanslarına
+  yakın, MOB/SING'in yoğun-S1 sınıfından farklı — motor kendini korurken
+  dispatch-yoğun sanallaştırma kullanmıyor); BUNA KARŞIN aile tasarım
+  imzaları taşıyor: 2.028KB periyodik bölge = ~358.399 girişli 6-bayt
+  {RVA,u16} gösterici tablosu (%96.6'sı .text-RVA) — MOB 0x105cd000
+  tablosunun (V390) motor-tarafı karşılığı; Y17 (motor EncryptString) ≡
+  Y66 (loader isim-KDF) formül-özdeşliği kök aile bağlantısı; 16-bit
+  D-ailesi (S3=39.8) ve bswap/notneg alfabesi (S4/S5) üç örnekte de mevcut.
+- Ders: aile-genellemesi 'tüm imzalar aynen taşınır' beklentisiyle değil
+  'tasarım-desenleri taşınır, ölçek/klasör farklı olabilir' gerçeğiyle
+  yapılır; üçüncü örnek ÖZDEŞLİK değil, TASARIM SÜREKLİLİĞİ kanıtlar.
+
+## YÖNTEM Y179 — ÇİFTLİK-HANDLER'ların DİNAMİK-ULAŞILABİLİRLİK SINIFI (V394)
+- Sorun: terminal-çiftlik handler'ları statik envanterde NEDEN yok (0 site)?
+  Bu, envanterin eksikliği mi, yapının özelliği mi?
+- Çare: (1) statik yürüyüşçünün kırılma sınıflarını say (jmp-reg ile kırılan
+  adaylar = dinamik-ulaşılan sınıfın üst sınırı); (2) canlı koşuda bölge
+  EIP'lerini tara (yürütme kanıtı); (3) handler gövdelerinin idiom kataloğu
+  (anahtar-evrimi/geri-yazma/16-bit) ile SINIF ver.
+- Kanıt (SING farm 0x10bee200-0x10bf6200): süpürmede jmp-reg kırılması 790
+  (jmp-esi 302 + jmp-edi 224 + jmp-ebp 254 + jmp-ebx 10); v392c'de farm'da
+  46 talimat YÜRÜTÜLDÜ (#141.193.137-141.195.269, 23 tekil EIP) — gövdeler:
+  anahtar-evrimi (xor ebx,ecx) + akım-geri-yazma (mov [esi],ecx) + 16-bit
+  D-ailesi karşılaştırmaları (22) + VM-yığın [ebp] (10); sayfa-okuma
+  ekstrası +4.185 (MOB'da 0). Farm = DİNAMİK-ULAŞILIR YAZAR-HANDLER AİLESİ
+  (MOB'daki kod-fetch salt-okunur çiftlikten farklı varyant; ikisi de
+  'anahtar deposu' DEĞİL).
+- Ders: envanterde 'yok' bulgusu iki anlamlıdır — ya tarayıcı görememiştir
+  (kırılma sınıfıyla kanıtlanır) ya yapı oralara statik-yürüyüşle ULAŞMAZ;
+  ayırım, kırılma-nedenleri × canlı-yürütme çaprazıyla yapılır.

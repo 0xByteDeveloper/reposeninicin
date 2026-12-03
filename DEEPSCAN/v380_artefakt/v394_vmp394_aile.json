@@ -1,0 +1,138 @@
+{
+ "A1_qwo": {
+  "boyut": 17763840,
+  "S1_push_ebp_ret": 105,
+  "S2_jmp_reg": 2275,
+  "S3_16bit_boru": 7076,
+  "S4_bswap": 29916,
+  "S5_notneg_boru": 30339,
+  "yogun": {
+   "S1_push_ebp_ret": 0.6,
+   "S2_jmp_reg": 12.8,
+   "S3_16bit_boru": 39.8,
+   "S4_bswap": 168.4,
+   "S5_notneg_boru": 170.8
+  }
+ },
+ "A2_gosterge_tablosu": {
+  "bolge": ".qWo+0x2c000-0x239000",
+  "hizalama": 2,
+  "giris_sayisi": 358399,
+  "text_rva": 346068
+ },
+ "A2_ciftlik": {
+  "qwo_ozdizilim": 8.96,
+  "mob_farm": 27.4,
+  "sing_farm": 27.9,
+  "qwo_periyodik_blok": 509,
+  "sifir_blok": 2
+ },
+ "A3_64bit": {
+  "mov_rsi_rdi": 1116,
+  "xor_rbx_r": {
+   "3": 84,
+   "6": 80,
+   "7": 109,
+   "5": 98,
+   "0": 86,
+   "2": 99,
+   "1": 90
+  },
+  "add_rbp_r": 0
+ },
+ "A4_.rdata_MOB": 38,
+ "A4_.rdata_SING": 60,
+ "A4_.rdata_Y17-motor": 51,
+ "A4_.qWo_MOB": 1197,
+ "A4_.qWo_SING": 411,
+ "A4_.qWo_Y17-motor": 1258,
+ "A4_.text_MOB": 225,
+ "A4_.text_SING": 79,
+ "A4_.text_Y17-motor": 1045,
+ "A5_karsilastirma": [
+  [
+   "S1_push_ebp_ret",
+   0.6,
+   10.1,
+   7.9
+  ],
+  [
+   "S2_jmp_reg",
+   12.8,
+   24.5,
+   22.1
+  ],
+  [
+   "S3_16bit_boru",
+   39.8,
+   15.0,
+   14.4
+  ],
+  [
+   "S4_bswap",
+   168.4,
+   84.6,
+   86.1
+  ],
+  [
+   "S5_notneg_boru",
+   170.8,
+   61.3,
+   51.4
+  ]
+ ],
+ "rapor": [
+  "A1) S1-S5 İMZA PROFİLİ — .qWo (VMP394 VM bölümü) vs aile:",
+  "   örnek                    bölüm           boyut      S1      S2      S3      S4      S5  (yoğunluk/100KB)",
+  "   Virtualization           .JuH        2,518,016     0.1    39.6    55.6   315.7   266.0",
+  "   ULTRA (V+M)              .spI        2,519,040     0.3    33.4    55.9   312.1   254.4",
+  "   ULTRA_COMPLEXITY1        .i|N        2,599,424     0.0    24.3    51.3   308.2   314.1",
+  "   ULTRA_COMPLEXITY100      .\"iZ        2,870,784     0.1    26.3    44.0   285.5   311.8",
+  "   packtheoutputfile        .?&+        7,902,720     0.7    11.8    22.1   142.2   140.4",
+  "   memoryprotection         .FPa        6,558,720     0.7    21.5    26.9   175.8   170.4",
+  "   importprotection         .f+!        4,875,776     0.8    29.1    31.9   225.0   180.9",
+  "   MOB (mobware v3)         .retard1    7,013,376    10.1    24.5    15.0    84.6    61.3",
+  "   SING (Singularity)       .UzA2       7,275,008     7.9    22.1    14.4    86.1    51.4",
+  "   VMP394 (ORJ motor)       .qWo       17,763,840     0.6    12.8    39.8   168.4   170.8",
+  "",
+  "A2) TERMİNAL-ÇİFTLİK İMZASI (12-bayt periodlu handler yoğunluğu):",
+  "   .qWo genel 12-bayt öz-dizilim oranı: %8.96 (rastgele ≈ %0.39 — 1/256)",
+  "   MOB farm (28.9KB) 12-bayt öz-dizilim: %27.4",
+  "   SING farm (32KB) 12-bayt öz-dizilim: %27.9",
+  "   sıfır-dolu bloklar: 2 · 12-bayt-periyodik (skor>0.5) blok: 509",
+  "     blok 44-44: .qWo+0x2c000 (4KB) ort skor 0.52",
+  "     blok 55-55: .qWo+0x37000 (4KB) ort skor 0.61",
+  "     blok 63-569: .qWo+0x3f000 (2,028KB) ort skor 0.63",
+  "     hizalama +2 · yapı örneği: 48 83 ec 20 48 8b ea 48 8d 4d 30 e8 9e 35 fe ff 48 83 c4 20 5d c3 cc cc cc cc cc cc cc cc 40 55 48 83 ec 20",
+  "     6-bayt-giriş sayısı: 358,399 · .text-RVA işaret eden: 346,068 (%96.6)",
+  "     HÜKÜM: 6-bayt-girişli gösterici tablosu {RVA,u16} — MOB 0x105cd000",
+  "     gösterici tablosunun (V390) motor-tarafı karşılığı; aile tasarım imzası.",
+  "",
+  "A3) 64-BİT DISPATCH-QUEUE PROBLARI (.qWo):",
+  "   mov r,[rsi|rdi] (48 8B /06-/07): 1,116",
+  "   xor rbx,r (48 33 D8-ailesi): 646 · register dağılımı: {'0x3': 84, '0x6': 80, '0x7': 109, '0x5': 98, '0x0': 86, '0x2': 99, '0x1': 90}",
+  "   add rbp,r (48 03 C5-ailesi): 0",
+  "   NOT: 64-bit motor kendi VM'inde VIP/anahtar yazmaçları farklı olabilir (reu araştırması: 3.8.4'te VIP=r8, rolling-key=rbp) — prob yalnız YOGUNLUK ölçer.",
+  "",
+  "A4) SEED-KDF AİLESİ:",
+  "   (a) Formül-özdeşlik: Y17 (motor EncryptString) ≡ Y66 (loader isim-KDF)",
+  "       enc[i] = pt[i] ^ uint8(rotl32(key,i)+i) — tek kök formül, iki katman",
+  "   (b) .rdata + SEED MOB: 38 aday · ilk 5: ['Xo1D[_qs', 'q2uJ46lN,', '^3RwKc[D', 'YljHGAc`', 's84888m[G:']",
+  "   (b) .rdata + SEED SING: 60 aday · ilk 5: ['d2KAC9g6', 'zlCbAXqw', '[jLD^yTIJ', 'CryVo1Me', 'LdxP3F6I']",
+  "   (b) .rdata + SEED Y17-motor: 51 aday · ilk 5: ['vNHF2RP6', 'hfZ3Q_]Y', 'tvI29`Gm', 'bmJLxrVy', 'LyuMTVIn']",
+  "   (b) .qWo + SEED MOB: 1197 aday · ilk 5: ['kakrbhQn', 'mMyjvKlV', 'mCrloKlV', 'msCrf`hD{w', 'mALQVKlV']",
+  "   (b) .qWo + SEED SING: 411 aday · ilk 5: ['^mJ_wKRM', 'b6Rrb`wi', 'Em3LXKTe', '_8c1mHNi', 'ezKCj`Zd']",
+  "   (b) .qWo + SEED Y17-motor: 1258 aday · ilk 5: ['F9lZ38Nu', 'nbdQyhEG;', 'hmHvyjcY9', 'FbSOAR\\\\w', 's]XVjVbKih']",
+  "   (b) .text + SEED MOB: 225 aday · ilk 5: ['mPHrbHAD~', 'bAJ`axAj', 'rFr0RdTf', 'mrKrfhDD', 'bAJa4ySj']",
+  "   (b) .text + SEED SING: 79 aday · ilk 5: ['G^txfpK][B', 'IJBwLOUa', 'GWtbbxZi', 'GEtacpQ\\\\L8', 'GatGfpLU{9Q']",
+  "   (b) .text + SEED Y17-motor: 1045 aday · ilk 5: ['rbmwddrw', 'rm_vdGaw', 'um_vdGaw', 'rbmwddrw', 'wbmqddZY']",
+  "",
+  "A5) AİLE HÜKMÜ:",
+  "   S1_push_ebp_ret    VMP394=    0.6 MOB=   10.1 SING=    7.9",
+  "   S2_jmp_reg         VMP394=   12.8 MOB=   24.5 SING=   22.1",
+  "   S3_16bit_boru      VMP394=   39.8 MOB=   15.0 SING=   14.4",
+  "   S4_bswap           VMP394=  168.4 MOB=   84.6 SING=   86.1",
+  "   S5_notneg_boru     VMP394=  170.8 MOB=   61.3 SING=   51.4",
+  "   HÜKÜM: imza profilleri yan yana okunur — üç örnek aynı KORUMA AİLESİ; VMP394 .qWosu motorun kendi VM bölgesi (ölçek farklı, profil sınıfı benzer)."
+ ]
+}

@@ -1,0 +1,368 @@
+# TotalGuided.md — MOBWARE ÇÖZÜMÜ: SIFIRDAN V394'E KRONOLOJİK TOPLAM REHBER
+
+**Tarih:** 4 Aralık 2026 · **Kapsam:** `metin2-mobware-v3.dll` (MOB) %100 çözüm sürecinin
+tamamı + SING (Singularity_final.dll) bölümüne geçiş (V394 başlangıcı).
+**Amaç:** Bu süreci yaşarken atılan HER adımı — keşif aşamaları, vakit kayıpları,
+gereksiz görünen ama zorunlu olan testler dahil — kronolojik olarak kaydetmek.
+**Okuma kuralı:** Bu belge "nasıl geldik" hikâyesidir. Nokta-atışı formüller için
+`Algo.md`'ye bakın. İkisi birlikte okunur: Algo = harita, TotalGuided = yolculuk günlüğü.
+
+**Önemli not (kullanıcının kendi cümlesi):** "vakit kaybetmek gerekiyor, keşif aşaması
+gerekiyor ve gereksiz diyeceğimiz testler her zaman gerekiyor çünkü onlar olmasa sonraki
+basamağa basamazdık." Bu belgedeki her 'başarısız' tur, bir sonraki turun zorunlu
+ön-koşuludur. Hiçbiri silinmedi, hepsi ders olarak kataloğa işlendi (Yontemler.md Y1-Y175).
+
+---
+
+## FAZ 0 — ORTAM VE HEDEF TANIMI (başlangıç koşulları)
+
+**Ortam:** Linux sandbox (root yok, Windows process YOK, seccomp kısıtlı).
+Çalıştırılabilir tek RE ortamı: **Unicorn x86/x64 emülasyonu + saf-Python analiz**.
+32-bit PE bu sandbox'ta koşmaz (WOW64 yok) → Windows davranışı EMÜLE edilmek zorunda.
+
+**Hedef ikililer:**
+- `metin2-mobware-v3.dll` — 32-bit, VMProtect 3.9.4 korumalı (Metin2 hile DLL'i, "MOB")
+- `Singularity_final.dll` — 32-bit, aynı koruma ailesi ("SING")
+- Kullanıcının derlediği referans varyantlar (`test641.*.vmp.exe`: Mutation /
+  Virtualization / ULTRA / complexity 1-100 / debugger) — BİLİNEN kontrol grubu
+- VMProtect 3.5.1 tam kaynağı (universalAllver.rar içinden kurtarıldı) — formatların
+  KAYNAKTAN okunmasını sağlayan en değerli varlık
+
+**Başlangıçta bilinen:** hiçbir şey — yalnızca "bu DLL'ler VMP ile korulu" teşhisi.
+
+---
+
+## FAZ 1 — VMProtect'ın KENDİSİNİN ÇÖZÜLMESİ (V301-V346, 23-29 Kasım 2026)
+
+MOB'a dokunmadan ÖNCE koruma motorunun kendisi çözüldü. Bu faz olmadan FAZ 2+
+imkânsızdı: formatlar tahminle değil kaynak-okumayla çözüldü.
+
+### V301-V311 — Sürüm envanteri ve UI madenciliği
+- VMProtect GUI'lerinin (kendisi de self-protected + Qt-statik) canlı RAM analizi:
+  vtable → metaObject() thunk → QMetaObject zinciri + `/proc/PID/mem` UTF-8/16 tarama.
+- 11 sürümün menü/özellik envanteri çıkarıldı (Y1).
+- **Ders:** tespit kodu negatif sonuç veriyorsa ARACI yamala, hedefi suçlama.
+
+### V308-V309 — 15+ varyasyon matrisi
+- Test_64.exe, 15+ koruma kombinasyonunda derlendi; 11 sürümde 140/165 ölçüm (Y2).
+- fn-virt=2.539.008 B, fn-mutation=14.848 B — koruma sınıfının bölüm boyutu imzası.
+
+### V312-V316 — Kaynak kurtarma + formatların kaynaktan okunması
+- 3.5.1 tam kaynağı (1.338 dosya) arşivden çıkarıldı; `packer.cc/loader.cc/intel.cc/
+  crypto.cc` satır satır okundu (Y4). LZMA props formatı, PACKER_INFO yapısı,
+  EncryptString algoritması, determinizm hatası, cpEncryptBytecode lisans kapısı —
+  hepsi bu okumadan geldi.
+- 3.5.1 ↔ 3.9.4 özellik farkı: en.lng anahtar-diff + Qt Help .qch madenciliği (Y5).
+- MyRepo kaza: `git add -A && push --force` 83 commit silmiş → reflog forensics ile
+  TAMAMI kurtarıldı (Y6 — askeri kurallar kataloğa girdi).
+- Yeni komut (BMI2/AVX2) sanallaştırma ölçümü; **V313 yanlış kanıt geri çekmesi**:
+  test şablonu komutu fonksiyon dışında bırakıyordu → 185/185 "tamam" yanlıştı (Y7).
+  **Ders: testin kendisi test edilmeden ölçüm yok.**
+
+### V320-V323 — Unicorn kaldırıcı zinciri + doğru VM girişi
+- Emülatör kurulum reçetesi: dönüş adresi YIĞINA yazılır, TÜM GP yazmaçlarına geçerli
+  işaretçi, düşük bellek önceden eşlenir (Y9).
+- Sahte-Windows çevre (TEB/PEB/Ldr/KUSER gerçek değerlerle) → PEB-tabanlı anti-debug
+  YOK kanıtı (Y10).
+- **İki yanlış VM girişi dersi (Y11):** gövde-içi kripto köprüsü = anti-emülasyon tuzağı;
+  56.870 adım "anlamlı" döngü SAHTE yoldaydı. KRİTER: **0 bellek olayı = aldatmaca
+  akış; ≥olay = doğru yol.**
+- Doğal oracle doğrulaması: emülatör koşusu ↔ wine'daki orijinalin olay dizisi
+  birebir (111.170 adım, 51 dispatch, 12/12 olay — Y12).
+
+### V324-V327 — Mutasyon devirt + komut semantiği
+- **Y13 mutasyon statik devirt:** VMP mutasyonu orijinal baytları TAŞIMAZ, arasına junk
+  gömer → her-hiza çözümleme + opkod+ÇÖZÜLMÜŞ-hedef imzası + derleyici eşdeğerleri →
+  42/42 talimat birebir. Junk sınıflaması: ölü-yazmaç / ölü-bayrak / akış-jmp.
+- **Y14:** 941/941 komut 42-tip semantiğe etiketlendi (4 varyant C++↔Python birebir).
+- **Y15 süperoperatör füzyonu keşfi:** aynı fonksiyon 4 farklı komut sayısına derleniyor
+  (51/8/859/23) — complexity = işleyici-birleştirme olasılığı; ultra'da ~49× katman.
+
+### V328-V334 — Statik ALL unpack (serinin taçı)
+- LZMA formatı kaynaktan: props `5D 00 00 00 01` AYRI 5 bayt; akış BAŞLIKSIZ ve
+  boyutsuz (end-marker'lı) → S1-S4 imza taramalarının neden boş çıktığı anlaşıldı (Y16).
+- **Y17 known-plaintext import kırma:** `enc[i] = pt[i] ^ uint8(rotl32(key,i)+i)`;
+  bilinen DLL adının 4 dilimi key'i tek geçişte verir (3.9.4: 5.617 string, 13 DLL —
+  sbiedll Sandboxie tespiti, sice.sys SoftICE ailesi, wine_get_version tespiti).
+- Y18 OEP: EP taşınır ama OEP baytları silinmez → 32/32 birebir doğrulama.
+- **Y21 pivot dersi:** ALL'u emülatörde açmak 3 kez denendi (43+64 dk, RIP 1,3GB
+  yürüdü, .text'e yazma 0) → "RIP ilerliyor" başarı DEĞİL; 3 başarısızlık = yaklaşım
+  değiştir → **Y22 5-adımlı statik unpack:** RSZ=0 bölüm desenini bul → props imzası →
+  PACKER_INFO (0xFACE0100) → LZMA FORMAT_RAW → import+OEP. SIFIR bilinmeyen fark.
+
+### V335-V346 — Kapalı döngü + motor 3.9.4'e yükseltme
+- Y25 kapalı döngü: yamalı motorun ürettiği pack'li dosyayı kendi unpacker'ımız çözdü
+  (üretim ve çözüm iki uçta da kontrolümüzde).
+- Y27 Windows PE çapraz derleme (root'suz MinGW + Qt 5.15 statik) → kontrol edilebilir
+  referans üretimi.
+- Y28-Y29: ORJ 3.9.4 ile %100 boyut/parite: vm_count Instances=1 düzeltmesi, cryptor
+  tip eksikleri (or/adc/sbb), junk profili (%47 kısa 2-bayt ALU), runtime segment
+  gömme → MovePlayer ULTRA 2.531.840 B = ORJ ile TAM AYNI.
+- **Bu fazın çıktıları (MOB'da kullanılacak aletler):** TersineCevirici (teşhis+unpack),
+  GOD_SSS_TIER yamalı motor (referans üretimi), Unicorn kaldırıcı şablonu, mutasyon
+  devirt imza yöntemi, LZMA/PACKER_INFO/import/OEP reçeteleri.
+
+---
+
+## FAZ 2 — MOB DLL'İN AÇILMASI (V365-V369, 30 Kasım-1 Aralık 2026)
+
+### V365 — 32-bit statik unpack
+- FAZ 1'in 5-adım reçetesi 32-bit MOB'ya uygulandı: `.text/.rdata/.data` RSZ=0,
+  paket `.UzA2` (entropi 7.85), PACKER_INFO 32 giriş → statik unpack
+  (`metin2-mobware-v3.UNPACKED.dll`, OEP 0x10009EB0) + rebuild üretim-doğrulaması (Y29-Y31).
+- Aynı akşam SING de açıldı (OEP 0x1005F070; TLS-VA tuzağı + thread-spawner tırmanışı — Y63).
+
+### V366 — VM census + blob teşhisi
+- Sanallaştırılmış fonksiyon sayımı (Y32); şifreli blob tanıma: histogram + lag-özilinti
+  + float64 tuzağı (Y33). `.retard1` (7MB) = şifreli VM akış bölgesi teşhis edildi.
+
+### V367 — Unicorn 32-bit Win32 ortamı (k-zinciri)
+- **Y34-Y35:** 32-bit k-zinciri emülasyonu kuruldu; **VM giriş protokolü çözüldü:
+  VIP = RETADDR+1** (dispatch dönüş adresi = sonraki baytkod işaretçisi), bytecode
+  `.text` içinde değil VM bölgesinde.
+- Y36 loader davranış haritası; sahte-modül altyapısı (gerçek export tablolarıyla).
+
+### V369 — Kapı savaşı + gerçek-dünya bellek modeli
+- **Y37:** WTSSendMessageW = 3.9.4 bütünlük kapısı kanalı; nokta-atış şablonu.
+- Y38-Y39: bayrak-TERS-flip tuzakları; açık→yaz→kapa muhasebesi (hangi API hangi
+  bölgeye dokunuyor). 6 host-gate (HG) karakterize edilmeye başlandı.
+
+---
+
+## FAZ 3 — KOŞU ALTYAPISI + BÜTÜNLÜK MİMARİSİ (V370-V374)
+
+### V370-V371 — Ortam sadakati
+- Y41 gerçek-dünya API semantiği (küçük yanlışlar büyük kapılar kapatır);
+  Y42 string-KDF öğütmesi (hata merdiveni); Y43 ortam-pertürbasyon matrisi;
+  Y44 Heaven's Gate çift-mod; Y45 "File corrupted" hükmünün kanıt zinciri.
+
+### V372 — İstisna motoru
+- Y46 istisna sevkiyat mühendisliği; Y47 .UzA0 enjeksiyonu; **Y48 VMP istisna-tabanlı
+  VM mimarisi keşfi** (AV-tuzağı → VEH → LUT → gerçek kızak).
+
+### V373-V374 — Diferansiyel av enstrümantasyonu + bütünlük çözümü
+- Ring-buffer loglar (keylog/olay/EIP/EIPS), snapshot, sayfa sayaçları, MEMPATCH/
+  REGPATCH enjektörü — sonraki FAZ'ların ana aleti (tool: `v373_diff.py` altyapısı).
+- **Y49 bütünlük mimarisi TAM:** CRC-32 + segment sistemi; Y50 E-dizisi+X-decode;
+  Y51 TSC gerçek ortam-bağımlılığı KANITLANDI; Y52 komutlu-difflü bypass döngüsü
+  (hipotez → yama → koş → fark sınıfı → düzelt); Y53 emülatör-dışı araç notları;
+  Y54 iz-tabanlı handler kataloğu.
+
+---
+
+## FAZ 4 — VERDICT + OEP + İSİM-KDF (V375-V377) — ANA KAPILAR AÇILIYOR
+
+### V375 — Verdict anatomisi + ÇİFT OEP
+- **Y55 verdict TAM:** "cmp aldatmacası" (verdict cmp'sinin bayrakları HİÇBİR dalca
+  tüketilmiyor); gerçek karar `transform(w,k)` zincirinde; Y56 keylog rolling anahtar
+  zinciri; Y57 ortam-duyarlılık matrisi (verdict üçlüsü invaryant); Y59 cerrahi
+  verdict-force.
+- **Y60 MOB OEP statik kurtarma:** çağıran-zinciri tırmanması; Y61 .rdata thunk
+  tablosu (CFG-guard ayrımı Y68 ile düzeltildi); **Y63 SING OEP** (TLS-VA tuzağı);
+  Y65 üçlü eliminasyon: crack hükmünün deneysel kanıt zinciri.
+
+### V376 — İSİM-KDF ÇÖZÜLDÜ (ilk büyük veri madenisi)
+- **Y66:** isim-KDF emülatör izinden çözüldü: `dec[i] = ((rol32(SEED,i%32)&0xFF)+i) ^ enc[i]`
+  — MOB SEED=0x37A93A62. **Y67 tam-blob statik tarama:** her ofsetten çöz + kelime
+  filtresi → **521 isimlik import manifestosu** (21 modül; MoveWindow, VirtualAlloc,
+  NtOpenFile, ...). Bu tablo MOB'un içeriğinin ilk %100 bilinen parçası oldu.
+
+### V377 — 4 koşu + arkeoloji dalgası
+- **Y74 verdict formülü tam doğrulama:** `transform(w,k) = ~rol1((w^k)−0x4b994f98)`,
+  w=0xe4af1223 STATİK imaj sabiti → verdict = saf anahtar testi, k_req=0x79d9bb98.
+- **Y75 hash2 tam rekonstrüksiyonu** (bölge+SBOX+formül+init); Y76 Δk çapraz
+  doğrulama; Y77 zehir doğuş-anı avı; **Y78 SING app-check keyed-CRC çözümü**
+  (SBOX@0x1048c704, K=0x71847985, 4.017 bayt, sentinel 0x6a8864dd); Y79 savrulma
+  analizi; Y80 CRT runtime-error imzası; Y81 vtable dispatch doğası; Y82-Y87 koşu
+  disiplinleri. Arşiv: v377a/b/c/d koşuları (4 kanlı koşu).
+
+---
+
+## FAZ 5 — ZEHİR LOKALİZASYONU + STATİK DEVİRT KANITI (V378-V379)
+
+### V378 — Zehir kaynağı + OK-yolu
+- **Görev-1:** anahtar formülü TAM: `mov ebx,esi` @0x10bb2276 reset; ~297 saf-XOR →
+  `k@verdict = 0x10615fe0 ⊕ Σ(mutate(D_i))` → **zehir walk akışının KENDİSİNDE**
+  (0x10615b63-0x10615fe0, ~1.2KB statik anahtar-malzeme akışı). Kör pencere kanıtı:
+  167.423 okumanın 167.419'u statik — anahtara ÇEVRESEL girdi yok.
+- **Görev-2:** **tek-yazmaç yamasıyla verdict DOĞAL GEÇTİ** (EBX ⊕= Δk=0x8a231d78
+  @#128,066,700) → post-verdict dispatch **0x042bb869 = DLL-DIŞI (host/loader EXE
+  bölgesi)** — el-sıkışma hedefi kanıtlandı (Y92). Tembel-import modeli kanıtı (Y95):
+  kalıcı IAT YOK, çözümleme çağrı-başına.
+- Y88 PE-eşleme düzeltmesi (dosya-ofset ≠ RVA — SBOX orak kanıtı); Y90 flip-diferansiyeli;
+  Y91 doğal anahtar düzeltmesi; Y93-Y96 devirt modeli + bölge karakterizasyonu.
+
+### V379 — Site-site mutasyon tablosu + statik devirt motoru
+- **Y97-Y99:** geriye-tiling disassembly, iz-tabanlı geri-veriakışı, birleşik zincir
+  değerlendiricisi = statik devirt çekirdeği; **575/575 adım birebir** — slot fazı VE
+  bytecode fazı TAMAMEN statik hesaplanabilir. Y100 üç-kanallı model doğrulama
+  (dairesellik yakalandı!); Y101 çift-akış keşfi; Y103 sentinel flip-taraması;
+  **Y104 minihost ret-sondı** (tek-yönlü sözleşme karakterizasyonu).
+- SING çatlağı ≥2 bayt matematiksel kanıt (bu turda başladı, V385-V387'de 3-bayta uzandı).
+
+---
+
+## FAZ 6 — SAF-PYTHON MOTORU: DEVİRT SON KATMANI (V380-V383)
+
+### V380 — Motor'un doğuşu
+- **Y111 SAF-PYTHON YÜRÜYÜŞ MOTORU** (`v380_motor.py`): statik imaj + 5 yazmaç IV +
+  112 bayt yığın tohumu → TAM kuyruk yürüyüşü RING'SİZ üretildi; 576/576 keylog kaydı
+  insn-SAYISI dahil birebir; REGPATCH uygulanınca **el-sıkışma dispatch'i 0x042bb869
+  motor tarafından üretildi**. Y112 kronolojik bayt-tohumu (çakışan hücre tuzağı);
+  Y113 geriye-dönük bulgu-denetim protokolü.
+- **Kör pencere (#123.2M-#128.05M, ~4.8M talimat) çözüldü:** sabit faz = VMProtect
+  uyarı dizesinin çalışma-zamanı çözümü — *"File corrupted! This program has been
+  manipulated and maybe it's infected by a Virus or cracked. This file won't work
+  anymore."* (126 UTF-16 karakter; karakter başına 33.488 talimatlık VM çevrimi).
+
+### V381 (redo) — Kurulum IV üretimi + ölüm yolu
+- İlk deneme #128,029,181'de yarıda kalmıştı → kök neden: **RCR sayı-maskesi &0x1F**
+  (Y119). Redo: kör pencere kl 42,739/42,739 (%100); kuyruk 299/299; **el-sıkışma
+  kontratı 5/5 (EDX=0x28381adf motorun kendi üretimi)**; hash2 tam 1.653 okuma;
+  **ölüm üretimi** (Y121): doğal koşunun crash'i motorla üretildi (0x50bc3f64 birebir);
+  Y120 çatallanma-ikili koşu; Y122 TSC-tohum; Y123 yazma-değer ikili arama.
+
+### V382 — IV türetim zinciri
+- Y124 çevrim-delta geri sarma; Y125 kaynak-farklı orak katmanları; Y126 kayıt-geri
+  yazmaç türetimi; Y127 junk-API adres emülasyonu; Y128 UB-semantik envanter büyümesi;
+  Y129 EIPS tek-nokta kanıtı.
+
+### V383 — Post-handshake + imgdump
+- Kurulum+C(-106) iz-iterasyonu %100; **Y132 İMGDUP:** canlı koşuda retard bölgesi
+  anlık dökümü (motorun imaj girdisi); Y133 RDTSC-değer kancası; Y134 gerçek-iz tersine
+  EDI/ESP türetimi; Y135 motor-gerçek EIP hizalama (ilk sapma = kök neden);
+  Y136 sahte-modül stub_map doğrulaması.
+
+---
+
+## FAZ 7 — DOKUZ KANALDA BİREBİRLİK KANITI (V384-V387)
+
+- **V384:** kurulum 910 kayıt %100 (EIP-hizalamalı iz-iterasyon); 1.492 yazma fark
+  sınıfı bulundu → çözüm yolu tanımlandı. Y137 ret-okuma adresinden ESP0; Y138 kanca
+  sayaç-kayması tohumu; Y139 REP-string sayaç hizalaması; Y140 ring-buffer sınırı =
+  fark sınıfı teşhisi; Y141 kanal-kol ayrımının yazma-birebir kanıtı.
+- **V385:** **üç kanal tek koşuda** (a=ölüm/b=verdict-geçiş/c=doğal, aynı IV);
+  **kanal seçici çözüldü:** [0x10615f1e] bit-0 (0xfc yaşam / 0xfd ölüm) + tohum-kanalı
+  (Y142); yazma kanıtı TAM 176,272/176,272; **motor 14 düzeltme** (bsr, SHLD/SHRD,
+  **Y146 QEMU kesin bayrak modeli** 840/840 diferansiyel); Y147 CRC anahtar-iptali +
+  cebirsel MITM çatlak taraması; SING "keyed-CRC" aslında düz CRC-32 düzeltmesi.
+- **V386:** okuma kanıtı TAM 193,770/193,770 (Y150 koşu-sonu okuma dökümü — olay-anı
+  ring'inin kör bölgesi); miss sınıfı 0; Y148 anlamsal süzgeç; Y149 şans-yoğunluğu
+  kanıt testi; Y151 tohum-miss sınıflaması; SING iki-bayt çatlak sınıfı DIŞLANDI.
+- **V387:** **imaj-okuma kanıtı** 175,452/175,452 (Y152 img_read modeli + Y153
+  lazy-değer); SING üç-bayt sınıfı DIŞLANDI (Y154 kapalı-biçim + empirik); MOB
+  Birebir Çalışma Rehberi teslim edildi. **MOB anlayış ~%99.9.**
+
+---
+
+## FAZ 8 — MİNİ-HOST + STATİK DEVİRT TAMAMLAMA (V388-V390)
+
+### V388 — Mini-host sürücüsü + protokol eliminasyonu
+- **Y155 mini-host sürücüsü:** 0x042bb869'ya sayfa eşleyip el-sıkışmayı canlı izleme
+  girişimi → **43 canlı senaryo** süpürüldü; **Y157 protokol eliminasyonu:** dönüş-yok
+  + zincir-devamsız + tek-giriş-yetersiz + native-yok/anti-dump → payload YALNIZ host
+  EXE'nin üreteceği taze VM bağlamıyla giriyor; **host EXE arşivlerde YOK** (önemli
+  negatif bulgu). Y156 δ-boru yeniden üretimi (imaj-içi iniş filtresi).
+
+### V389 — Site→boru tablosu + δ'nın statik şifre çözümü
+- **Y158 site→boru tablosunun statik çıkarımı:** hizalı yürüyüş + süpürme envanteri →
+  .retard1'de TÜM dispatch kuyruk siteleri (push-ebp-ret / jmp-ebp varyantları)
+  tarandı: **1.096/1.096 delta akışı statik çözüldü** (Y159 anahtar-evrimi hakemliğiyle).
+  Y160 yapısal rezerv haritası (hiç-yürütülmemiş kod × hiç-okunmamış veri).
+- Statik devirt üretim tablosu %45'e ulaştı; %45→%100 yolu tanımlandı (motor bu tabloya
+  ihtiyaç duymaz — imgdump+IV ile çalışır; tablo saf-statik devirt içindir).
+
+### V390 — Motor'suz VIP zinciri + rezerv sınıflaması
+- **Y161 uzak-zincir tramplen kataloğu:** kararlanabilir jcc ile statik kuyruk izleme;
+  **Y162 motor'suz VIP zinciri:** baytkod+mutasyon+köprü durum-yürütücüsü — 93'lük
+  kesintisiz seri üretildi; 0x105cd000 gösterici tablosunun çözümleme sırası statikleşti.
+  Y163 rezerv sınıflaması (4KB ızgara). Rehber PDF teslim edildi.
+
+---
+
+## FAZ 9 — MOB %100 KAPANIŞ (V391-V393)
+
+### V391 — Name-fazı motor'suz + el-sıkışma hash + SING'e devir
+- Name-fazı 385 adımın TAMAMI motor'suz (227'lik kesintisiz seri); **Y166 EIPS-log
+  çapalı algoritma türetimi:** el-sıkışma hesap döngüsünün tam-yazmaç izinden
+  algoritma türetildi (kullanıcının "hash-as-key" sezgisinin MOB kanıtı);
+  **Y164 gürültü kalibrasyonlu kısa-kayıt sınıflaması:** 20-SEED kalibrasyonu,
+  00-önek %36 vs %4, runtime KDF-okuma 0/165 → kısa kayıtlar GÜRÜLTÜ;
+  Y165 16-bit mini-dispatch idiom kataloğu (D1-D5 ailesi);
+  **Y167 aile-devri:** MOB yöntemlerinin SING'e statik aktarımı — SING 2.106 dispatch
+  site + 1.283 mutasyon-site envanteri, uzak-zincir 316/316, TEK tramplen
+  (push ebp;ret @0x1045dd13), boru alfabesi SING ⊂ MOB, SING SEED=0x343c3dc2,
+  444 isimlik manifest.
+
+### V392 — Sözlük inversiyonu + SING canlı koşusu
+- **Y168 sözlük inversiyonu:** 165 kısa kayıt × 852 isimlik sözlük × tüm ofsetler =
+  0/165 isabet → kısa kayıtlar HİÇBİR SEED altında isim değil (mekanik kanıt);
+  GetDC sınıf düzeltmesi (gerçek user32 API — gürültü sayısı 165→164);
+  **Y169 kod-veri ayrımı dersi** (terminal çiftliği 12-bayt periodlu KOD'dur, veri
+  tablosu sanma); Y170 V373_PATCH sabit-yama + TB önbellek temizliği; Y171 sandbox
+  arka-plan kısıtı ölçümü; **Y172 çöp-karşılaştırma teşhisi:** SING sentinel
+  `cmp edx,0x6a8864dd` @0x1042f14b ardındaki `and esi,0xff` ZF'yi yıkıyor → çöp-
+  obfuscation; gerçek tasarım **hash-as-key**. SING canlı koşusu (v392c): doğal akış
+  isim-çözümlemeye 140.337M'de ulaştı, NtRaiseHardError çözüldü (fail-yolu), 141.3M'de
+  savrulma — tembel-isim fazı bu kopyada yapısal olarak erişilemez.
+
+### V393 — %100 kapanış turu (kullanıcı x1-x4)
+- **x1:** 3 GÜRÜLTÜ kaydı (KkW65/Y1I./BYi9) 4 mekanik kanıtla kapatıldı (KDF-inversiyon
+  0, 21 kanalda runtime-okuma 0, 00-ayraç yok, beklenti matematiği L4=113.8/L5=31.1).
+- **x2 liste tamlığı 3 eksen:** yapısal yeniden-tarama 1.978 yeni çözümleme → 0 anlamlı;
+  runtime 28 tekil API → 0 eksik; **Y173 kapalı-form SEED avı:** 33 kanonik atom ×
+  kapalı-form türevler = 2.837 aday-SEED, vektörel tarama 74 sn → ≥5 gerçek isim üreten
+  TEK aday bilinen SEED → **İKİNCİ TABLO/SEED YOK; 521 kayıtlık TEK tablo.**
+- **x3 koruma sınıfı:** ÜÇÜ BİRDEN = **Ultra (V+M)**: virtualization (2.822 statik
+  dispatch sitesi: 1.373 push-ebp-ret + 816 jmp-ebp + 633 uzak-zincir; 299 tekil boru)
+  + mutation (49 runtime evrim, 1.346 kopyalı VIP decoder Y73, 16-bit D1-D5 aile-geneli).
+  İmza deneyi: MOB↔SING profilleri 5 imzada özdeş; referans Virtualization varyantı
+  3 mutlak push-ebp;ret vs MOB 705 → MOB tüm iş mantığını VM'e çevirmiş.
+- **x4 yapısal sınır:** farm'ın 21 runtime okuması ANAHTAR DEĞİL KOD-FETCH (Y174;
+  "hash+1" koinidansı hizasız-okuma artefaktı, Y175 çoklu-karşılaştırma düzeltmesiyle
+  p≈0.08 anlamsız); imgui/runtime-inject'e GEREK YOK (kanıtlanmış giriş-verisi yokluğu;
+  43 canlı senaryo + host EXE arşivlerde yok).
+- **Hüküm: MOB bu kopyada elde-edilebilir TÜM bilginin %100'üne ulaştı.**
+- Yöntem kataloğu Y175'e ulaştı; MOB kanıt zinciri 9 kanalda %100 birebirlik üzerine
+  oturuyor.
+
+**Geriye-dönük sağlama (V394-0a, bu belge yazılırken yeniden koşuldu):** KDF formülü
+6 gerçek isimde yeniden üretildi (birebir); envanter 521 = 354 uzun + 3 kısa gerçek
+(GetDC + Sleep×2) + 164 gürültü — dosya VE veri tutarlı; tek bulgu: V393 rapor
+metnindeki "165 gürültü" ifadesi V391 döneminden kalan eski sayımdı (V392 GetDC
+düzeltmesi sonrası doğrusu 164) — metin düzeltildi, veri hatası yok.
+
+---
+
+## SÜRECİN BÜTÜNÜNDEN ÇIKAN 12 SÜREÇ DERSİ (tur sayılarıyla)
+
+1. **Formatı tahminle değil KAYNAKTAN oku** (Y4) — 10 satırlık saldırı, 10 günlük
+   brute-force yerine geçer.
+2. **3 başarısızlık = yaklaşım değiştir** (Y21) — koşu-yaklaşımı 3 kez düştü, statik
+   pivot 1 saatte çözdü.
+3. **"RIP ilerliyor" başarı değil** — hedef bölgeye YAZMA olmadan koşu kızaktır (Y11/Y21).
+4. **0 bellek olayı = aldatmaca akış** (Y11) — emülatör hatasız koşuyor olmak kanıt değil.
+5. **Testin kendisi test edilmeden ölçüm yok** (Y7) — 185/185 yanlış kanıt geri çekildi.
+6. **Dairesellik yakala:** model, doğrulama verisinin nereden geldiğini bilmeli (Y100).
+7. **Kanıt arşivle:** her tur JSON + rapor + 3 kopya; geriye-dönük denetim protokolü (Y113).
+8. **Kod-veri karışımı tuzağı:** periyodik desen görününce önce kod mu veri mi sor (Y169).
+9. **Çoklu-karşılaştırma düzeltmesi:** koinidans bulunca p-değerini düzelt (Y175).
+10. **Negatif sonuç da sonuçtur** — envanter tamlığının kanıtı çoğunlukla "yok" kanıtıdır.
+11. **Aile-devri:** ikinci örnek, birinci örneğin yöntem kataloğuyla saatler içinde
+    açılır (Y167) — her yeni örnek kataloğu zenginleştirir, sıfırdan başlatmaz.
+12. **Keşif aşaması zorunludur:** her 'vakit kaybı', sonraki basamağın ön-koşuluydu —
+    bu belge tam olarak bunu kanıtlar.
+
+---
+
+## SIRADA: V394 — SING BÖLÜMÜ (geçiş onaylı)
+
+MOB %100'ün sağladığı aktarılabilir aletlerle SING'in kalan işleri:
+1. SING statik devirt tamamlama: 1.283 mutasyon sitesinin δ-boru atama tablosu
+   (V389-1b yönteminin SING aktarımı; %45→%100 modeli).
+2. SING 0x10aa tablosunun statik çözümlemesi (.UzA2 0x10aa1000-0x10aaf000, v392c).
+3. VMP394'te aile-imzası taraması (üçüncü örnek = aile-genellemesinin sınavı).
+4. MOB'un farm kapanış dersinin SING'e taşınması (doğal akış çiftliğe girmiyor —
+   statik envanterle karşılık aranacak).
+
+Aynı disiplinle devam: her iddia kanıtla, her tur arşivle, her ders kataloğa işle.

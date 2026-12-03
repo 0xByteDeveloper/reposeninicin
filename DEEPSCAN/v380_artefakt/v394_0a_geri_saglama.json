@@ -1,0 +1,165 @@
+{
+ "dll": "work/binaries/metin2-mobware-v3.UNPACKED.dll",
+ "image_base": "0x10000000",
+ "bolumler": [
+  {
+   "ad": ".text",
+   "va": "0x10001000",
+   "vsz": 1088033,
+   "rsz": 1088512
+  },
+  {
+   "ad": ".rdata",
+   "va": "0x1010b000",
+   "vsz": 161346,
+   "rsz": 161792
+  },
+  {
+   "ad": ".data",
+   "va": "0x10133000",
+   "vsz": 132916,
+   "rsz": 125440
+  },
+  {
+   "ad": ".retard0",
+   "va": "0x10154000",
+   "vsz": 4177421,
+   "rsz": 4177920
+  },
+  {
+   "ad": ".retard1",
+   "va": "0x10550000",
+   "vsz": 7013152,
+   "rsz": 7013376
+  },
+  {
+   "ad": ".reloc",
+   "va": "0x10c01000",
+   "vsz": 1484,
+   "rsz": 1536
+  },
+  {
+   "ad": ".rsrc",
+   "va": "0x10c02000",
+   "vsz": 233,
+   "rsz": 512
+  }
+ ],
+ "dosya_kayit": 521,
+ "gurultu_isaretli": 164,
+ "S1_kdf_yeniden_cozum": [
+  {
+   "va": "0x1055e27f",
+   "beklenen": "MoveWindow",
+   "kdf_cikti": "MoveWindow",
+   "birebir": true,
+   "isim_bolumu": ".retard1"
+  },
+  {
+   "va": "0x10560232",
+   "beklenen": "EnumSystemLocalesW",
+   "kdf_cikti": "EnumSystemLocalesW",
+   "birebir": true,
+   "isim_bolumu": ".retard1"
+  },
+  {
+   "va": "0x105602c1",
+   "beklenen": "LocalFree",
+   "kdf_cikti": "LocalFree",
+   "birebir": true,
+   "isim_bolumu": ".retard1"
+  },
+  {
+   "va": "0x105621c1",
+   "beklenen": "FindFirstFileA",
+   "kdf_cikti": "FindFirstFileA",
+   "birebir": true,
+   "isim_bolumu": ".retard1"
+  },
+  {
+   "va": "0x10562486",
+   "beklenen": "IsIconic",
+   "kdf_cikti": "IsIconic",
+   "birebir": true,
+   "isim_bolumu": ".retard1"
+  },
+  {
+   "va": "0x1056263c",
+   "beklenen": "EnumSystemFirmwareTables",
+   "kdf_cikti": "EnumSystemFirmwareTables",
+   "birebir": true,
+   "isim_bolumu": ".retard1"
+  },
+  {
+   "va": "0x1055068b",
+   "beklenen": "KkW65",
+   "kdf_cikti": "KkW65",
+   "birebir": true,
+   "isim_bolumu": ".retard1"
+  },
+  {
+   "va": "0x105585e2",
+   "beklenen": "Y1I.",
+   "kdf_cikti": "Y1I.",
+   "birebir": true,
+   "isim_bolumu": ".retard1"
+  },
+  {
+   "va": "0x1055bc9e",
+   "beklenen": "BYi9",
+   "kdf_cikti": "BYi9",
+   "birebir": true,
+   "isim_bolumu": ".retard1"
+  }
+ ],
+ "S3_gurultu_yeniden": [
+  {
+   "va": "0x1055068b",
+   "gurultu_kelime": "KkW65",
+   "en_uzun_cozumleme": "KkW65",
+   "anlamli_mi": false
+  },
+  {
+   "va": "0x105585e2",
+   "gurultu_kelime": "Y1I.",
+   "en_uzun_cozumleme": "Y1I.",
+   "anlamli_mi": false
+  },
+  {
+   "va": "0x1055bc9e",
+   "gurultu_kelime": "BYi9",
+   "en_uzun_cozumleme": "BYi9",
+   "anlamli_mi": false
+  }
+ ],
+ "S4_on_ek": [
+  {
+   "va": "0x1055068b",
+   "on_ek_bayt": "0xa3",
+   "ayirici_00_var": false
+  },
+  {
+   "va": "0x105585e2",
+   "on_ek_bayt": "0x27",
+   "ayirici_00_var": false
+  },
+  {
+   "va": "0x1055bc9e",
+   "on_ek_bayt": "0x1d",
+   "ayirici_00_var": false
+  }
+ ],
+ "S2_envanter": {
+  "toplam": 521,
+  "gurultu": 164,
+  "uzun_gercek": 357,
+  "kisa_gercek": 0
+ },
+ "HUKUM": {
+  "S1_kdf_formulu": true,
+  "S2_envanter_521": true,
+  "S3_gurultu_anlamsiz": true,
+  "S4_ayirici_yok": true,
+  "geriye_donuk_bug_yok": true
+ }
+}
