@@ -221,7 +221,7 @@ olumsuz kapandı — bu, envanterin TAMLIĞININ kanıtıdır). Düzeltme yok.
   `v393_2a_seed_avi.py` (vektörel SEED avı) · `v393_3_farm_semantik.py` ·
   `v393_3b_farm_hash_kesisim.py` · `v393_4_koruma_sinifi.py`
 - Çıktılar: `work/v380/v393_1a…1b…2a…3…3b…4…json` (altı kanıt dosyası)
-- `Yontemler.md` → Y173-Y175 (145 → 148 yöntem)
+- `Yontemler.md` → Y173-Y175 eklendi (yöntem kataloğu Y175'e ulaştı)
 
 ---
 
