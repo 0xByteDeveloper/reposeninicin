@@ -1,0 +1,77 @@
+{
+ "surum": "V393",
+ "tarih": "2026-12-04",
+ "kapsam": "MOB %100 kapanış turu — kullanıcı x1-x4 soruları",
+ "x1_gurultu_3kayit": {
+  "kayitlar": [
+   {"va": "0x1055068b", "kelime": "KkW65", "on_ek": "0xa3"},
+   {"va": "0x105585e2", "kelime": "Y1I.", "on_ek": "0x27"},
+   {"va": "0x1055bc9e", "kelime": "BYi9", "on_ek": "0x1d"}
+  ],
+  "yanitlar": {
+   "x1.1_windows_api_mi": "HAYIR",
+   "x1.2_mobware_fonksiyonu_mu": "HAYIR",
+   "x1.2.1_virtualize_mutasyon_string_mi": "HAYIR",
+   "x1.3_gurultu_hatali_tespit_mi": "EVET — deterministik tarama yanlış-pozitifi",
+   "x1.3.1_yeniden_taramada_bulunur_mu": "EVET aynen bulunurlar (deterministik tarayıcı aynı ham baytlardan aynı adayları üretir) ama 4 mekanik kanıtla YİNE gürültü olarak sınıflanırlar"
+  },
+  "kanit_zinciri": [
+   "KDF-inversiyon 0 isabet (hiçbir SEED altında isim değil — v392_1a 0/165 + v393_1a)",
+   "runtime_okuma 0/165 (21 emülatör kanalında gürültü ofsetleri hiç okunmadı; gerçeklerden 2'si okundu)",
+   "önek baytları 0xa3/0x27/0x1d — gerçek blobların %36'sındaki 00-ayraç yapısı yok (E3 ayırıcısı)",
+   "beklenti matematiği: ≥4 karakter yazdırılabilir dizilim beklentisi L4=113.8, L5=31.1 — gözlemlenen gürültü profiliyle uyumlu (kontrol-SEED kalibrasyonu E1: 167 vs 130±19)"
+  ],
+  "envanter_521": {"gercek_uzun": 354, "gercek_kisa": 2, "gurultu": 165, "deterministik": true}
+ },
+ "x2_liste_tamligi": {
+  "eksen1_yapisal": {"yeni_isabet": 1978, "anlamli_aday": 0,
+   "ayrıntı": {"kisa_4ten_az": 1256, "sembol_disi": 352, "harf_disi_baslangic": 370}},
+  "eksen2_runtime": {"tekil_api": 28, "eksik_api": 0, "eksik_modul": 0},
+  "eksen3_seed_avi": {
+   "aday_seed": 2837,
+   "atom_kaynak": "33 kanonik değer (el-sıkışma hash/tilde/EBX/δ-ECX/verdict/SEED×2/SBOX-K×3/VIP/anchor/trampolin/mini-IAT/hash-run×2/SING cmp + 5 bölge-SBOX-CRC)",
+   "kapali_form": "atom × {kendisi, ~, bswap, rol1..rol31} + tüm çiftler {xor,+,-}",
+   "kalibrasyon": {"dogru_seed_0x37a93a62": 341, "seed_arti_1": 3, "seed_xor_55": 0, "sifir": 1, "bir": 2},
+   "sonuc": "≥5 gerçek-isim üreten TEK aday = SEED_mob; 12 güçlü-görünen sahte adayın tamamı rastgele diziler",
+   "hukum": "İKİNCİ TABLO / İKİNCİ SEED YOK — 521 kayıtlık TEK tablo; ~516 tembel isim AYNI tablodan talep-üzerine çözülür (Y95 kantitatif kapanış)",
+   "sur": "74 sn (vektörel iki-aşamalı süzgeç)"
+  }
+ },
+ "x3_koruma_sinifi": {
+  "virtualization": {"statik_dispatch_site": 2822, "kuyruk": {"push-ebp-ret": 1373, "jmp-ebp": 816, "uzak-zincir": 633}, "tekil_boru": 299,
+   "kanit": "iş mantığı (verdict/el-sıkışma/isim-KDF/keylog) VM bytecode'unda yürütüldü — devirt edilmiş"},
+  "mutation": {"runtime_mutasyon_evrimi": 49, "mutasyon_only_dispatch": "165/1839 (v379a) + 419/1870 (v378m)",
+   "vip_decoder_kopya": 1346, "not": "16-bit D1-D5 ailesi aile-geneli (SING: xor bx,R16 ×112, keymix ×131)"},
+  "ultra": "V+M aynı ikilide birlikte → VMP Ultra profili KANITLI",
+  "imza_deneyi": {
+   "mob_sing_profil": "S1 10.1/7.9 · S2 24.5/22.1 · S3 15.0/14.4 · S4 84.6/86.1 · S5 61.3/51.4 (adet/100KB) — MOB↔SING özdeş → aynı aile ayarları",
+   "referans_karsilastirma": "MOB S1 yoğunluğu referans Virtualization varyantının ~150×'ı (705 vs 3 mutlak push-ebp;ret) — MOB tüm iş mantığını VM'e çevirmiş",
+   "referans_siniri": "test varyantları tek küçük fonksiyonu (MovePlayer) korur → ölçek-uyumsuz; Mutation varyantı ayrı VM bölümü AÇMAZ (yerinde obfuske, 1.5KB bölüm) — MOB'un 7.013.376 baytlık .retard1 bölümü virtualization'ın doğrudan yapısal kanıtı",
+   "string_katmani": "521 isim tek-katman KDF (rol32(SEED,i)+i)^enc — ikinci katman mekanik olarak dışlandı"
+  }
+ },
+ "x4_yapisal_sinir": {
+  "bugun_kapananlar": [
+   "ikinci-tablo/ikinci-SEED hipotezi (SEED avı — kapalı)",
+   "terminal-farm 21 okumanın semantiği (kod-fetch; anahtar malzemesi DEĞİL)",
+   "isim listesi tamlığı (3 eksen — yapısal, runtime, SEED-uzayı)"
+  ],
+  "farm_21_okuma": {
+   "istatistik": {"toplam": 21, "tekil_konum": 9, "statik_esit": "21/21", "eip_bolge": "isim-blob (0x10550000-0x10bf9700)",
+    "isim_fazi_penceresi": "21/21 içinde", "seed_turevi": "0/21", "mod12": {"2": 9, "6": 6, "10": 6}},
+   "hash_kesisimi": {"ara_hash_cap_farm": "anlamlı 0 (yalnız h0=0 sıfır-dolgu)", "final_turev": "yalnız 'final+1' tek konum @0x10bfa056"},
+   "koinidans_aciklama": "0xd7c7e521 = hizasız okuma artefaktı: mov esi,0xc7e52152 imm'sinin 3 baytı + xlatb baytı (0x10bfa056 = 2 mod 4); çoklu-karşılaştırma düzeltmeli p≈0.08 → istatistiksel olarak anlamsız, tasarlanmış sabit değil",
+   "okuyan_talimat": "mov ecx,[eax] → mov [edi],ecx — VM register-yönlendirme transferi (dispatch boru hattı)"
+  },
+  "kalan_tek_kalem": "host-fazı (~516 tembel çözümleme OLAYI + payload girişi) — Y157 dört-sınıf eliminasyonla kanıtlanmış VERİ-DIŞI: dönüş-yok + zincir-devamsızlık + tek-giriş-yetersizliği (43 canlı senaryo) + native-yok (anti-dump)",
+  "imgui_karar": "GEREK YOK — sorun izleme donanımı değil giriş VERİSİ; ortamda Windows process yok (Unicorn emülasyonu, v388a mini-host zaten 43 senaryo koştu); inject edilecek host EXE arşivlerde yok; host bulunursa mevcut altyapı hazır",
+  "yuzde_hesabi": {
+   "formul_mekanizma_kapsami": "%100 — KDF/δ-boru/verdict/SBOX-CRC/VIP-decoder/mini-IAT/tramplen-envanteri/gürültü-sınıflaması/farm-semantiği/ikinci-tablo/liste-tamlığı TAMAMI kapalı",
+   "uretim_ciktilari": "statik devirt tablosu %45→%100 (model ölçüm-doğrulanmış; mekanik uygulama)",
+   "veri_disi_sinir": "host fazı — boşluk değil, kanıtlanmış ikincil-kanıt-yokluğu"
+  }
+ },
+ "scriptler": ["v393_1a_gurultu_kanit.py", "v393_1b_yapisal_runtime.py", "v393_2a_seed_avi.py", "v393_3_farm_semantik.py", "v393_3b_farm_hash_kesisim.py", "v393_4_koruma_sinifi.py"],
+ "ciktilar": ["work/v380/v393_1a_gurultu_kanit.json", "work/v380/v393_1b_yapisel_runtime.json", "work/v380/v393_2a_seed_avi.json", "work/v380/v393_3_farm_semantik.json", "work/v380/v393_3b_farm_hash_kesisim.json", "work/v380/v393_4_koruma_sinifi.json"],
+ "hukum": "MOB bu kopyada elde-edilebilir tüm bilginin %100'üne ulaştı — SING bölümüne (V391-3 statik devirt + V392 canlı koşu) geçiş onayı"
+}

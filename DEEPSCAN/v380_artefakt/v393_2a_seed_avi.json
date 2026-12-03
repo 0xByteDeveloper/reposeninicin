@@ -1,0 +1,4404 @@
+{
+ "aday_sayisi": 2837,
+ "kalibrasyon": {
+  "DOĞRU SEED": 341,
+  "SEED+1": 3,
+  "SEED^0x55": 0,
+  "sifir": 1,
+  "bir": 2
+ },
+ "esik": {
+  "guclu": 5,
+  "zayif": 2
+ },
+ "guclu_isabetler": [
+  {
+   "aday": "SEED_mob",
+   "seed": "0x37a93a62",
+   "sayi": 341,
+   "ornek": [
+    "MoveWindow",
+    "EnumSystemLocalesW",
+    "LocalFree",
+    "FindFirstFileA",
+    "IsIconic",
+    "EnumSystemFirmwareTables",
+    "GetUserDefaultLCID",
+    "GetModuleHandleA"
+   ]
+  },
+  {
+   "aday": "rol3(SEED_sing)",
+   "seed": "0xa1e1ee11",
+   "sayi": 8,
+   "ornek": [
+    "vf@oUvtP",
+    "daofhndZ",
+    "VfmgqceL",
+    "ufmghndZ",
+    "VfmgqceL",
+    "qz@oUvtP",
+    "AbwfzidR",
+    "QjnfzidR"
+   ]
+  },
+  {
+   "aday": "rol26(sbox_k3)",
+   "seed": "0x434d01b1",
+   "sayi": 5,
+   "ornek": [
+    "ly_YVf_g",
+    "NGpbiOsM",
+    "NQcsdYiI",
+    "NE1COepK",
+    "NGpbiOsM"
+   ]
+  },
+  {
+   "aday": "rol2(hash2_bolge)",
+   "seed": "0x41c67fc4",
+   "sayi": 6,
+   "ornek": [
+    "owbpoqWsT",
+    "owbpoqWsT",
+    "owbpoqWsT",
+    "y3tkMo2w",
+    "owbpoqWsT",
+    "dpsplgcq_"
+   ]
+  },
+  {
+   "aday": "rol3(hash2_bolge)",
+   "seed": "0x838cff88",
+   "sayi": 13,
+   "ornek": [
+    "lbQilXlB",
+    "wkQilXlB",
+    "wkQilXlB",
+    "wkQilXlB",
+    "cbQilXlB",
+    "wkQilXlB",
+    "lbQilXlB",
+    "AtfmkRJU"
+   ]
+  },
+  {
+   "aday": "rol3(anchor1)",
+   "seed": "0x830d18b0",
+   "sayi": 6,
+   "ornek": [
+    "ia-nfQxH",
+    "Ha5n1y0H",
+    "Ia4nM6bH",
+    "Ia5n4FfH",
+    "Ha5nlNbH",
+    "kYBEFop#"
+   ]
+  },
+  {
+   "aday": "delta_ecx-SEED_mob",
+   "seed": "0xbbc5d488",
+   "sayi": 20,
+   "ornek": [
+    "cb@vnMdnjH",
+    "v@joyjrlNH",
+    "K1glL8wA",
+    "K6gmL9wB",
+    "K8gcL7wH",
+    "K9gdL0wI",
+    "K#gzL.wW",
+    "K1glL8wA"
+   ]
+  },
+  {
+   "aday": "delta_ecx+hash_run2",
+   "seed": "0xfc1677ca",
+   "sayi": 5,
+   "ornek": [
+    "KmYp8jH3",
+    "KwUw8jH3",
+    "hY67tSfa",
+    "ARiXw-Di",
+    "ARlam-Di"
+   ]
+  },
+  {
+   "aday": "SEED_mob+mini_iat",
+   "seed": "0x48060a62",
+   "sayi": 15,
+   "ornek": [
+    "MowdXlem",
+    "ChdbdWnd",
+    "EntlXlem",
+    "MerrnbnK",
+    "MerrnbnK",
+    "SeuGfinY",
+    "z9t6TOp4q",
+    "GeuB_Leo"
+   ]
+  },
+  {
+   "aday": "SEED_sing+hash_run3",
+   "seed": "0x7ce9fa88",
+   "sayi": 8,
+   "ornek": [
+    "kqaNwXiR",
+    "kqaNwXiR",
+    "vVpiPWtY",
+    "kqaNwXiR",
+    "njgNwXiR",
+    "vVpiPWtY",
+    "vVpiPWtY",
+    "vVpiPWtY"
+   ]
+  },
+  {
+   "aday": "akis_fail^crc_term_ciftlik_512",
+   "seed": "0x499878b1",
+   "sayi": 5,
+   "ornek": [
+    "NQgbgDvK",
+    "NRgsJfpM",
+    "KHVW8K89-",
+    "NGkihOzJ",
+    "NQmtxDvK"
+   ]
+  },
+  {
+   "aday": "anchor1^anchor4",
+   "seed": "0xdcaf62",
+   "sayi": 20,
+   "ornek": [
+    "LoacOgwWV",
+    "FincQkfJB",
+    "EnujQkfJB",
+    "LoacOgwWV",
+    "EnujQkfJB",
+    "EnujQkfJB",
+    "LoacQkfJB",
+    "UnrbdgfQR"
+   ]
+  },
+  {
+   "aday": "anchor1-hash_run2",
+   "seed": "0x7ba3a36",
+   "sayi": 7,
+   "ornek": [
+    "PbdY$3RJ",
+    "PbiykxS@",
+    "sbmPkziG",
+    "ci-akzQl",
+    "PbdpkzCl",
+    "PbgrkzEl",
+    "PbvCtEFf"
+   ]
+  }
+ ],
+ "zayif_isabetler": [
+  {
+   "aday": "rol4(hash_el_sikisma)",
+   "seed": "0x7c7e520d",
+   "sayi": 2,
+   "ornek": [
+    "VFQamgjfv_z",
+    "qInbX_HE"
+   ]
+  },
+  {
+   "aday": "rol6(hash_el_sikisma)",
+   "seed": "0xf1f94835",
+   "sayi": 2,
+   "ornek": [
+    "w110LzwJ",
+    "NPErAUOs"
+   ]
+  },
+  {
+   "aday": "rol26(hash_el_sikisma)",
+   "seed": "0x835f1f94",
+   "sayi": 2,
+   "ornek": [
+    "iiTNiyeH",
+    "jwajwey.-"
+   ]
+  },
+  {
+   "aday": "rol28(hash_el_sikisma)",
+   "seed": "0xd7c7e52",
+   "sayi": 2,
+   "ornek": [
+    "Eu.xu.vGE",
+    "Ux3TdRp9"
+   ]
+  },
+  {
+   "aday": "bswap(hash_tilde)",
+   "seed": "0xdf1a3828",
+   "sayi": 2,
+   "ornek": [
+    "C5$ktrVk",
+    "Jd$RWccpK"
+   ]
+  },
+  {
+   "aday": "rol2(hash_tilde)",
+   "seed": "0xa0e06b7c",
+   "sayi": 2,
+   "ornek": [
+    "hKUoSiYO",
+    "w$#OoOvG"
+   ]
+  },
+  {
+   "aday": "rol4(hash_tilde)",
+   "seed": "0x8381adf2",
+   "sayi": 2,
+   "ornek": [
+    "M.G_nZl.",
+    "LKI81mGy"
+   ]
+  },
+  {
+   "aday": "rol6(hash_tilde)",
+   "seed": "0xe06b7ca",
+   "sayi": 2,
+   "ornek": [
+    "QdoKsiPi",
+    "zs-JLA1oiQ"
+   ]
+  },
+  {
+   "aday": "rol13(hash_tilde)",
+   "seed": "0x35be507",
+   "sayi": 2,
+   "ornek": [
+    "F3pMzr2o",
+    "MfkUgi$C"
+   ]
+  },
+  {
+   "aday": "rol14(hash_tilde)",
+   "seed": "0x6b7ca0e",
+   "sayi": 2,
+   "ornek": [
+    "jX14KDTBh",
+    "gV5jEuqQ"
+   ]
+  },
+  {
+   "aday": "rol16(hash_tilde)",
+   "seed": "0x1adf2838",
+   "sayi": 2,
+   "ornek": [
+    "dcPj_BvI",
+    "O1-x8uv-"
+   ]
+  },
+  {
+   "aday": "rol27(hash_tilde)",
+   "seed": "0xf941c0d6",
+   "sayi": 2,
+   "ornek": [
+    "m.MmfGWP",
+    "knR2XjL8"
+   ]
+  },
+  {
+   "aday": "rol28(hash_tilde)",
+   "seed": "0xf28381ad",
+   "sayi": 2,
+   "ornek": [
+    "s_fQlxGn",
+    "G1YtN##o"
+   ]
+  },
+  {
+   "aday": "rol3(ebx_hs)",
+   "seed": "0x55b5ab94",
+   "sayi": 2,
+   "ornek": [
+    "XvayEgd_Q",
+    "hzCXjd0Jb"
+   ]
+  },
+  {
+   "aday": "rol7(ebx_hs)",
+   "seed": "0x5b5ab945",
+   "sayi": 2,
+   "ornek": [
+    "rEVBe3Ah",
+    "uhrNujjS"
+   ]
+  },
+  {
+   "aday": "rol8(ebx_hs)",
+   "seed": "0xb6b5728a",
+   "sayi": 2,
+   "ornek": [
+    "spJOkgd7",
+    "ZOuc8MMy"
+   ]
+  },
+  {
+   "aday": "rol11(ebx_hs)",
+   "seed": "0xb5ab9455",
+   "sayi": 2,
+   "ornek": [
+    "UYcJy2c2mV",
+    "pDrZFUWH"
+   ]
+  },
+  {
+   "aday": "rol12(ebx_hs)",
+   "seed": "0x6b5728ab",
+   "sayi": 3,
+   "ornek": [
+    "SNU5XYse",
+    "aGE2ifo.",
+    "d127v99e"
+   ]
+  },
+  {
+   "aday": "rol22(ebx_hs)",
+   "seed": "0x5ca2adad",
+   "sayi": 3,
+   "ornek": [
+    "tvG5FGO_",
+    "nnghwyGq",
+    "Fh2R@Le2"
+   ]
+  },
+  {
+   "aday": "rol26(ebx_hs)",
+   "seed": "0xca2adad5",
+   "sayi": 2,
+   "ornek": [
+    "QP@Rrrfxz",
+    "MN1#8L.by"
+   ]
+  },
+  {
+   "aday": "rol29(ebx_hs)",
+   "seed": "0x5156d6ae",
+   "sayi": 2,
+   "ornek": [
+    "fRqzS-lIV",
+    "ilrRn_bl2."
+   ]
+  },
+  {
+   "aday": "rol10(delta_ecx)",
+   "seed": "0xbc3babcd",
+   "sayi": 2,
+   "ornek": [
+    "qtlYTl94",
+    "QszKpiVc"
+   ]
+  },
+  {
+   "aday": "rol18(delta_ecx)",
+   "seed": "0x3babcdbc",
+   "sayi": 2,
+   "ornek": [
+    "CAh8-xeMA",
+    "aHXnPf4W"
+   ]
+  },
+  {
+   "aday": "rol27(delta_ecx)",
+   "seed": "0x579b7877",
+   "sayi": 3,
+   "ornek": [
+    "HogJxz1j",
+    "CbbS2L@9",
+    "zLsVbmsSW"
+   ]
+  },
+  {
+   "aday": "rol30(delta_ecx)",
+   "seed": "0xbcdbc3ba",
+   "sayi": 4,
+   "ornek": [
+    "lD-nGT@H",
+    "H55klRPE",
+    "KLnxpbIC",
+    "OVT#P4.E"
+   ]
+  },
+  {
+   "aday": "rol1(k_keymix)",
+   "seed": "0xf3b37730",
+   "sayi": 2,
+   "ornek": [
+    "aDiwcU1z_",
+    "tmzrufM6"
+   ]
+  },
+  {
+   "aday": "rol3(k_keymix)",
+   "seed": "0xcecddcc3",
+   "sayi": 2,
+   "ornek": [
+    "EmMd1gcT",
+    "iWMw-71G"
+   ]
+  },
+  {
+   "aday": "rol5(k_keymix)",
+   "seed": "0x3b37730f",
+   "sayi": 2,
+   "ornek": [
+    "q@k#prDt$b",
+    "mvSI4dvr"
+   ]
+  },
+  {
+   "aday": "rol7(k_keymix)",
+   "seed": "0xecddcc3c",
+   "sayi": 2,
+   "ornek": [
+    "wKweyUZ1",
+    "ARH9lbTc"
+   ]
+  },
+  {
+   "aday": "rol20(k_keymix)",
+   "seed": "0xb9879d9b",
+   "sayi": 2,
+   "ornek": [
+    "N752#sH5",
+    "vGQk-76C"
+   ]
+  },
+  {
+   "aday": "rol23(k_keymix)",
+   "seed": "0xcc3cecdd",
+   "sayi": 2,
+   "ornek": [
+    "ZnvL75nh",
+    "CoAPWtY-"
+   ]
+  },
+  {
+   "aday": "rol25(k_keymix)",
+   "seed": "0x30f3b377",
+   "sayi": 2,
+   "ornek": [
+    "uHWYwfxDV",
+    "p$dJdiqfF"
+   ]
+  },
+  {
+   "aday": "rol26(k_keymix)",
+   "seed": "0x61e766ee",
+   "sayi": 2,
+   "ornek": [
+    "PU@55vcz",
+    "AHuIA.tEe"
+   ]
+  },
+  {
+   "aday": "rol31(k_keymix)",
+   "seed": "0x3cecddcc",
+   "sayi": 2,
+   "ornek": [
+    "seTkkCeC",
+    "rIp_$XJT"
+   ]
+  },
+  {
+   "aday": "rol8(SEED_mob)",
+   "seed": "0xa93a6237",
+   "sayi": 2,
+   "ornek": [
+    "JXpz9CNcYW",
+    "Mp$yjP6S"
+   ]
+  },
+  {
+   "aday": "rol14(SEED_mob)",
+   "seed": "0x4e988dea",
+   "sayi": 2,
+   "ornek": [
+    "RCV3gb5A",
+    "jpEXONds"
+   ]
+  },
+  {
+   "aday": "rol26(SEED_mob)",
+   "seed": "0x88dea4e9",
+   "sayi": 2,
+   "ornek": [
+    "UTx5Pq6Q",
+    "rtxUKpR5"
+   ]
+  },
+  {
+   "aday": "rol31(SEED_mob)",
+   "seed": "0x1bd49d31",
+   "sayi": 2,
+   "ornek": [
+    "g-tyFr0B",
+    "AcADQR5u"
+   ]
+  },
+  {
+   "aday": "bswap(SEED_sing)",
+   "seed": "0xc23d3c34",
+   "sayi": 3,
+   "ornek": [
+    "lrzrsBm@D",
+    "ReixsNPg",
+    "SY33E2tdK"
+   ]
+  },
+  {
+   "aday": "rol20(SEED_sing)",
+   "seed": "0xdc2343c3",
+   "sayi": 2,
+   "ornek": [
+    "zbKVfiCP",
+    "AS_S.hwN"
+   ]
+  },
+  {
+   "aday": "bswap(k_verdict)",
+   "seed": "0xe0a6faf3",
+   "sayi": 3,
+   "ornek": [
+    "bQIlnpQkb",
+    "Tq7DO$BqV",
+    "AMta4xjqQ"
+   ]
+  },
+  {
+   "aday": "rol10(k_verdict)",
+   "seed": "0xea9b83cf",
+   "sayi": 2,
+   "ornek": [
+    "V5tcAFlp",
+    "XzfZPgjW5P"
+   ]
+  },
+  {
+   "aday": "rol26(k_verdict)",
+   "seed": "0x83cfea9b",
+   "sayi": 2,
+   "ornek": [
+    "WgMHtmkU",
+    "rDqQ.0uS"
+   ]
+  },
+  {
+   "aday": "bswap(sbox_k3)",
+   "seed": "0x506c40d3",
+   "sayi": 2,
+   "ornek": [
+    "KpDWhpOc",
+    "DOjt_GizL"
+   ]
+  },
+  {
+   "aday": "rol24(sbox_k3)",
+   "seed": "0x50d3406c",
+   "sayi": 2,
+   "ornek": [
+    "X5LAekjZvJ",
+    "zlOi9ElL"
+   ]
+  },
+  {
+   "aday": "rol10(sbox_k2)",
+   "seed": "0xd3c9f3e5",
+   "sayi": 2,
+   "ornek": [
+    "aySBceLn5",
+    "FXMDY6eM"
+   ]
+  },
+  {
+   "aday": "rol13(sbox_k2)",
+   "seed": "0x9e4f9f2e",
+   "sayi": 2,
+   "ornek": [
+    "XJFJdNf9",
+    "fO0n3Vjc-"
+   ]
+  },
+  {
+   "aday": "rol15(sbox_k2)",
+   "seed": "0x793e7cba",
+   "sayi": 2,
+   "ornek": [
+    "Fg6t3$Y-",
+    "rvfVoJgb"
+   ]
+  },
+  {
+   "aday": "rol19(sbox_k2)",
+   "seed": "0x93e7cba7",
+   "sayi": 3,
+   "ornek": [
+    "Oqgb0O_1",
+    "qHFkn7r3",
+    "k@S-BEJm"
+   ]
+  },
+  {
+   "aday": "rol20(sbox_k2)",
+   "seed": "0x27cf974f",
+   "sayi": 2,
+   "ornek": [
+    "yMk$9Rnt",
+    "Th_fOdu@"
+   ]
+  },
+  {
+   "aday": "rol23(sbox_k2)",
+   "seed": "0x3e7cba79",
+   "sayi": 3,
+   "ornek": [
+    "eB.XqT9N",
+    "FEIV#O$g",
+    "ebEiyzcLE"
+   ]
+  },
+  {
+   "aday": "rol24(sbox_k2)",
+   "seed": "0x7cf974f2",
+   "sayi": 3,
+   "ornek": [
+    "rA2qMXKL",
+    "jM8Mx7G7L",
+    "CPOPyVel"
+   ]
+  },
+  {
+   "aday": "rol26(sbox_k2)",
+   "seed": "0xf3e5d3c9",
+   "sayi": 2,
+   "ornek": [
+    "PL@8Kx4P0",
+    "LoqxA$ji_"
+   ]
+  },
+  {
+   "aday": "rol28(sbox_k2)",
+   "seed": "0xcf974f27",
+   "sayi": 2,
+   "ornek": [
+    "X#NuPOAY",
+    "RS4-ELK8"
+   ]
+  },
+  {
+   "aday": "rol30(sbox_k2)",
+   "seed": "0x3e5d3c9f",
+   "sayi": 2,
+   "ornek": [
+    "RCDUTJik",
+    "tsF_PlO_T"
+   ]
+  },
+  {
+   "aday": "rol2(sbox_k_sing)",
+   "seed": "0xc611e615",
+   "sayi": 3,
+   "ornek": [
+    "y4SW_wlCS",
+    "Ap_U05R@8",
+    "LEFCoThO"
+   ]
+  },
+  {
+   "aday": "rol4(sbox_k_sing)",
+   "seed": "0x18479857",
+   "sayi": 2,
+   "ornek": [
+    "ssopwS9p",
+    "lv#3.rcj"
+   ]
+  },
+  {
+   "aday": "rol18(sbox_k_sing)",
+   "seed": "0xe615c611",
+   "sayi": 2,
+   "ornek": [
+    "hB3NDZ@g",
+    "vzjLeX$w"
+   ]
+  },
+  {
+   "aday": "rol6(tsc_depo)",
+   "seed": "0xee9f36bf",
+   "sayi": 2,
+   "ornek": [
+    "RH9LXPkh",
+    "IMZUzMUw"
+   ]
+  },
+  {
+   "aday": "rol9(tsc_depo)",
+   "seed": "0x74f9b5ff",
+   "sayi": 2,
+   "ornek": [
+    "lac7u4K#",
+    "ZwHvfyuNu"
+   ]
+  },
+  {
+   "aday": "rol11(tsc_depo)",
+   "seed": "0xd3e6d7fd",
+   "sayi": 2,
+   "ornek": [
+    "yJpUD$RD",
+    "L6-mDrz3"
+   ]
+  },
+  {
+   "aday": "rol13(tsc_depo)",
+   "seed": "0x4f9b5ff7",
+   "sayi": 3,
+   "ornek": [
+    "HXesyT7u",
+    "wG0D._WT",
+    "FmpzEUf5"
+   ]
+  },
+  {
+   "aday": "rol19(tsc_depo)",
+   "seed": "0xe6d7fdd3",
+   "sayi": 2,
+   "ornek": [
+    "Zi6Ccf9i",
+    "zafmBXiO"
+   ]
+  },
+  {
+   "aday": "rol1(akis_hs)",
+   "seed": "0x20c2b6c6",
+   "sayi": 2,
+   "ornek": [
+    "T_RzJGF8",
+    "WOXo9yPR"
+   ]
+  },
+  {
+   "aday": "rol3(akis_hs)",
+   "seed": "0x830adb18",
+   "sayi": 3,
+   "ornek": [
+    "G2kCq#GH",
+    "T2kC5CmH",
+    "Ctd.8qdH"
+   ]
+  },
+  {
+   "aday": "rol11(akis_hs)",
+   "seed": "0xadb1883",
+   "sayi": 2,
+   "ornek": [
+    "uiff2KH9",
+    "tU0n2Ayk"
+   ]
+  },
+  {
+   "aday": "rol12(akis_hs)",
+   "seed": "0x15b63106",
+   "sayi": 2,
+   "ornek": [
+    "i8JDNxDK",
+    "BUcJdae5"
+   ]
+  },
+  {
+   "aday": "rol17(akis_hs)",
+   "seed": "0xb6c620c2",
+   "sayi": 2,
+   "ornek": [
+    "C7JyMGVh",
+    "ebc_69ww"
+   ]
+  },
+  {
+   "aday": "rol18(akis_hs)",
+   "seed": "0x6d8c4185",
+   "sayi": 2,
+   "ornek": [
+    "NsBRtA3f",
+    "QPrp@8N5"
+   ]
+  },
+  {
+   "aday": "rol21(akis_hs)",
+   "seed": "0x6c620c2b",
+   "sayi": 2,
+   "ornek": [
+    "k4YHkXE@",
+    "d4E2bUjVi"
+   ]
+  },
+  {
+   "aday": "rol22(akis_hs)",
+   "seed": "0xd8c41856",
+   "sayi": 2,
+   "ornek": [
+    "puK09pHEH",
+    "QWfdB#Uj"
+   ]
+  },
+  {
+   "aday": "rol31(akis_hs)",
+   "seed": "0x8830adb1",
+   "sayi": 2,
+   "ornek": [
+    "Ok_OEn2Vy",
+    "AOmmEczM"
+   ]
+  },
+  {
+   "aday": "~akis_fail",
+   "seed": "0xef4780bd",
+   "sayi": 3,
+   "ornek": [
+    "LFv1g_Yq",
+    "a1i9dlqr",
+    "PtDTOnuC2"
+   ]
+  },
+  {
+   "aday": "rol12(akis_fail)",
+   "seed": "0x87f4210b",
+   "sayi": 2,
+   "ornek": [
+    "YMduzNQc",
+    "jqsD#Jd-7"
+   ]
+  },
+  {
+   "aday": "rol16(akis_fail)",
+   "seed": "0x7f4210b8",
+   "sayi": 2,
+   "ornek": [
+    "thlioi$#5",
+    "RZtI1aMX"
+   ]
+  },
+  {
+   "aday": "rol22(akis_fail)",
+   "seed": "0xd0842e1f",
+   "sayi": 2,
+   "ornek": [
+    "H@pblkMT",
+    "AigGPB9u5"
+   ]
+  },
+  {
+   "aday": "rol25(akis_fail)",
+   "seed": "0x842170fe",
+   "sayi": 2,
+   "ornek": [
+    "lWZ.dCK9",
+    "sGVCJvAF"
+   ]
+  },
+  {
+   "aday": "rol29(akis_fail)",
+   "seed": "0x42170fe8",
+   "sayi": 2,
+   "ornek": [
+    "mjwi8bRi",
+    "m2N4Oxil"
+   ]
+  },
+  {
+   "aday": "vip_fail",
+   "seed": "0x106da258",
+   "sayi": 2,
+   "ornek": [
+    "vl@ODH7d",
+    "RXg_6fV3"
+   ]
+  },
+  {
+   "aday": "bswap(vip_fail)",
+   "seed": "0x58a26d10",
+   "sayi": 2,
+   "ornek": [
+    "Ag38BzNg",
+    "xGQQbyFp"
+   ]
+  },
+  {
+   "aday": "rol2(vip_fail)",
+   "seed": "0x41b68960",
+   "sayi": 2,
+   "ornek": [
+    "B.T$oz.So",
+    "DP0C@pub"
+   ]
+  },
+  {
+   "aday": "rol4(vip_fail)",
+   "seed": "0x6da2581",
+   "sayi": 2,
+   "ornek": [
+    "C-mF@z2J",
+    "jy2wNa7M"
+   ]
+  },
+  {
+   "aday": "rol7(vip_fail)",
+   "seed": "0x36d12c08",
+   "sayi": 2,
+   "ornek": [
+    "zY5Wid6k",
+    "k9KwLgiKw"
+   ]
+  },
+  {
+   "aday": "rol17(vip_fail)",
+   "seed": "0x44b020db",
+   "sayi": 2,
+   "ornek": [
+    "HF$.52jpO",
+    "Z4Zr4WX9"
+   ]
+  },
+  {
+   "aday": "rol31(vip_fail)",
+   "seed": "0x836d12c",
+   "sayi": 2,
+   "ornek": [
+    "ajFYgBXw",
+    "fpHuxLhi"
+   ]
+  },
+  {
+   "aday": "rol10(vip_host)",
+   "seed": "0xaee1a410",
+   "sayi": 2,
+   "ornek": [
+    "dFxPa$LC",
+    "vcKCU@WQy"
+   ]
+  },
+  {
+   "aday": "rol12(vip_host)",
+   "seed": "0xbb869042",
+   "sayi": 2,
+   "ornek": [
+    "IcrLf62g",
+    "iFG4DNhU5a"
+   ]
+  },
+  {
+   "aday": "rol16(vip_host)",
+   "seed": "0xb869042b",
+   "sayi": 2,
+   "ornek": [
+    "VTmnFpzk",
+    "K.sxrWW6z"
+   ]
+  },
+  {
+   "aday": "rol26(vip_host)",
+   "seed": "0xa410aee1",
+   "sayi": 2,
+   "ornek": [
+    "opOJ5L-A",
+    "kMNBVa.b."
+   ]
+  },
+  {
+   "aday": "bswap(hash_slot)",
+   "seed": "0x4712f00",
+   "sayi": 3,
+   "ornek": [
+    "S#a0W1dL_Wxv",
+    "S5aFWCdQ_HxC",
+    "augGasnjiPuJ"
+   ]
+  },
+  {
+   "aday": "rol6(hash_slot)",
+   "seed": "0xbdc4100",
+   "sayi": 4,
+   "ornek": [
+    "euVkvcihRF_",
+    "TipfebIjuIW",
+    "rnafwuIjuIW",
+    "rnafwuIjuIW"
+   ]
+  },
+  {
+   "aday": "rol8(hash_slot)",
+   "seed": "0x2f710400",
+   "sayi": 3,
+   "ornek": [
+    "Z8@rEq0Y",
+    "k#6zgQ4T",
+    "qrnlQA0v"
+   ]
+  },
+  {
+   "aday": "rol9(hash_slot)",
+   "seed": "0x5ee20800",
+   "sayi": 3,
+   "ornek": [
+    "tUkwlqyw",
+    "Pslflcnw",
+    "Pslflcnw"
+   ]
+  },
+  {
+   "aday": "rol16(hash_slot)",
+   "seed": "0x7104002f",
+   "sayi": 2,
+   "ornek": [
+    "n5l3gEHo",
+    "xFxWPr#S"
+   ]
+  },
+  {
+   "aday": "rol20(hash_slot)",
+   "seed": "0x104002f7",
+   "sayi": 2,
+   "ornek": [
+    "gDWcZgJG.",
+    "wx@aVf#T"
+   ]
+  },
+  {
+   "aday": "~hash2_bolge",
+   "seed": "0xef8e600e",
+   "sayi": 2,
+   "ornek": [
+    "vtnrbnq7",
+    "SqUpt18ke"
+   ]
+  },
+  {
+   "aday": "rol16(hash2_bolge)",
+   "seed": "0x9ff11071",
+   "sayi": 4,
+   "ornek": [
+    "f02-_cEl",
+    "P@G-F0fS",
+    "by$h._Whl",
+    "jVMQhk46"
+   ]
+  },
+  {
+   "aday": "rol17(hash2_bolge)",
+   "seed": "0x3fe220e3",
+   "sayi": 2,
+   "ornek": [
+    "Y5nzvcqd",
+    "nN_T_nTX"
+   ]
+  },
+  {
+   "aday": "rol9(ebp_hs)",
+   "seed": "0x7952fe21",
+   "sayi": 4,
+   "ornek": [
+    "uoD7ofVt",
+    "wly@lH8Wf",
+    "Py9BOw16",
+    "Bez$c@#h"
+   ]
+  },
+  {
+   "aday": "rol22(ebp_hs)",
+   "seed": "0x5fc42f2a",
+   "sayi": 4,
+   "ornek": [
+    "PEZ@v68XR",
+    "WIOUdAhG",
+    "xFzSmsKG",
+    "xfznmSKz"
+   ]
+  },
+  {
+   "aday": "rol25(ebp_hs)",
+   "seed": "0xfe217952",
+   "sayi": 2,
+   "ornek": [
+    "RONyodH0",
+    "h3J_5ia5"
+   ]
+  },
+  {
+   "aday": "rol26(ebp_hs)",
+   "seed": "0xfc42f2a5",
+   "sayi": 2,
+   "ornek": [
+    "Y_.Sy8GV",
+    "mcR_zbygZ"
+   ]
+  },
+  {
+   "aday": "bswap(trampolin1)",
+   "seed": "0xb2aa7010",
+   "sayi": 2,
+   "ornek": [
+    "EdhuzcLa",
+    "VQXBvHZ@"
+   ]
+  },
+  {
+   "aday": "rol10(trampolin1)",
+   "seed": "0xc2aac841",
+   "sayi": 3,
+   "ornek": [
+    "c.CMX9wP",
+    "WbIE.wYpo",
+    "I0--1W8Z"
+   ]
+  },
+  {
+   "aday": "rol20(trampolin1)",
+   "seed": "0xab21070a",
+   "sayi": 2,
+   "ornek": [
+    "o5Jclzu8",
+    "iRbDPyEZBf"
+   ]
+  },
+  {
+   "aday": "rol21(trampolin1)",
+   "seed": "0x56420e15",
+   "sayi": 2,
+   "ornek": [
+    "M0#KWeFDtt",
+    "tEn@rgXl"
+   ]
+  },
+  {
+   "aday": "rol24(trampolin1)",
+   "seed": "0xb21070aa",
+   "sayi": 2,
+   "ornek": [
+    "jYdbyvc6U",
+    "jYdcsvc6U"
+   ]
+  },
+  {
+   "aday": "rol30(trampolin1)",
+   "seed": "0x841c2aac",
+   "sayi": 3,
+   "ornek": [
+    "zI8eP_$C",
+    "L97E67@z",
+    "uIX79LsQ"
+   ]
+  },
+  {
+   "aday": "rol2(trampolin2)",
+   "seed": "0x42f17360",
+   "sayi": 2,
+   "ornek": [
+    "DMggkMRKu",
+    "DPc8ymTdX"
+   ]
+  },
+  {
+   "aday": "rol8(trampolin2)",
+   "seed": "0xbc5cd810",
+   "sayi": 2,
+   "ornek": [
+    "bPVHufYg",
+    "DvhK6hgWs"
+   ]
+  },
+  {
+   "aday": "rol11(trampolin2)",
+   "seed": "0xe2e6c085",
+   "sayi": 2,
+   "ornek": [
+    "FCnuatHM",
+    "xP1zu0wz"
+   ]
+  },
+  {
+   "aday": "rol15(trampolin2)",
+   "seed": "0x2e6c085e",
+   "sayi": 4,
+   "ornek": [
+    "qol9yIw6",
+    "quhI0t-pxW",
+    "WV2o-0I-",
+    "eRI7g5LL"
+   ]
+  },
+  {
+   "aday": "rol17(trampolin2)",
+   "seed": "0xb9b02178",
+   "sayi": 2,
+   "ornek": [
+    "tFe45p4U",
+    "ch_Av1vB"
+   ]
+  },
+  {
+   "aday": "rol18(trampolin2)",
+   "seed": "0x736042f1",
+   "sayi": 2,
+   "ornek": [
+    "IQIUL7ab",
+    "X$R68b3G"
+   ]
+  },
+  {
+   "aday": "rol1(mini_iat)",
+   "seed": "0x20b9a000",
+   "sayi": 2,
+   "ornek": [
+    "ii5tpZh_",
+    "CCA@EOM_k"
+   ]
+  },
+  {
+   "aday": "rol2(mini_iat)",
+   "seed": "0x41734000",
+   "sayi": 3,
+   "ornek": [
+    "rnnCaasfI",
+    "esLgbhuS",
+    "MdpvijspI"
+   ]
+  },
+  {
+   "aday": "rol4(mini_iat)",
+   "seed": "0x5cd0001",
+   "sayi": 2,
+   "ornek": [
+    "meX0QmKVI",
+    "Wnrd1-EW"
+   ]
+  },
+  {
+   "aday": "rol9(mini_iat)",
+   "seed": "0xb9a00020",
+   "sayi": 2,
+   "ornek": [
+    "EpuvpPYZ",
+    "hrUxcH-O"
+   ]
+  },
+  {
+   "aday": "rol10(mini_iat)",
+   "seed": "0x73400041",
+   "sayi": 2,
+   "ornek": [
+    "Nb16FB69",
+    "yiPfKYWe"
+   ]
+  },
+  {
+   "aday": "rol16(mini_iat)",
+   "seed": "0xd000105c",
+   "sayi": 2,
+   "ornek": [
+    "rfb889bI",
+    "ZFSSW4d_"
+   ]
+  },
+  {
+   "aday": "rol19(mini_iat)",
+   "seed": "0x800082e6",
+   "sayi": 3,
+   "ornek": [
+    "INeDDhvF",
+    "l-RNY65x",
+    "MW$pU2Mr"
+   ]
+  },
+  {
+   "aday": "rol29(mini_iat)",
+   "seed": "0x20b9a00",
+   "sayi": 3,
+   "ornek": [
+    "u.@14H@Cg",
+    "e4ik1B3c",
+    "CCAGGCE@IGQWo"
+   ]
+  },
+  {
+   "aday": "anchor1",
+   "seed": "0x1061a316",
+   "sayi": 2,
+   "ornek": [
+    "piaF$Fdj",
+    "tV$kPFPi"
+   ]
+  },
+  {
+   "aday": "rol1(anchor1)",
+   "seed": "0x20c3462c",
+   "sayi": 2,
+   "ornek": [
+    "hW9qZHNa5",
+    "ky_9-fSM"
+   ]
+  },
+  {
+   "aday": "rol6(anchor1)",
+   "seed": "0x1868c584",
+   "sayi": 3,
+   "ornek": [
+    "BjYRLafq",
+    "khJHBOUB",
+    "vKhcS.5SS6FDb"
+   ]
+  },
+  {
+   "aday": "rol8(anchor1)",
+   "seed": "0x61a31610",
+   "sayi": 2,
+   "ornek": [
+    "ONC8W$9r#",
+    "GR#ukRv$"
+   ]
+  },
+  {
+   "aday": "rol12(anchor1)",
+   "seed": "0x1a316106",
+   "sayi": 2,
+   "ornek": [
+    "d$QjLeZB",
+    "mMmAh74I"
+   ]
+  },
+  {
+   "aday": "rol14(anchor1)",
+   "seed": "0x68c58418",
+   "sayi": 3,
+   "ornek": [
+    "QxcGHIdF",
+    "yi9Zo1eLz",
+    "fSVFW_crm"
+   ]
+  },
+  {
+   "aday": "rol17(anchor1)",
+   "seed": "0x462c20c3",
+   "sayi": 2,
+   "ornek": [
+    "zY.ObpcT",
+    "Drr.Ehi$"
+   ]
+  },
+  {
+   "aday": "rol18(anchor1)",
+   "seed": "0x8c584186",
+   "sayi": 2,
+   "ornek": [
+    "oXdnlBaZ",
+    "pf7V#HeBT"
+   ]
+  },
+  {
+   "aday": "rol19(anchor1)",
+   "seed": "0x18b0830d",
+   "sayi": 2,
+   "ornek": [
+    "eYDQ4bYZ",
+    "uHq__u2D"
+   ]
+  },
+  {
+   "aday": "rol27(anchor1)",
+   "seed": "0xb0830d18",
+   "sayi": 2,
+   "ornek": [
+    "BO.H4$uY",
+    "DNLqJY9zfc"
+   ]
+  },
+  {
+   "aday": "rol29(anchor1)",
+   "seed": "0xc20c3462",
+   "sayi": 2,
+   "ornek": [
+    "TotKes@J3",
+    "l4@dljbT"
+   ]
+  },
+  {
+   "aday": "rol8(anchor4)",
+   "seed": "0xbd0c7410",
+   "sayi": 2,
+   "ornek": [
+    "z4G09$29Q",
+    "t#Da@bneH."
+   ]
+  },
+  {
+   "aday": "rol11(anchor4)",
+   "seed": "0xe863a085",
+   "sayi": 2,
+   "ornek": [
+    "L.hV$6Db",
+    "Y$TMRqHCb"
+   ]
+  },
+  {
+   "aday": "rol14(anchor4)",
+   "seed": "0x431d042f",
+   "sayi": 4,
+   "ornek": [
+    "f0d3dZ-#u",
+    "E6N1JDOu",
+    "lj4hvOwU",
+    "go..vFEA"
+   ]
+  },
+  {
+   "aday": "rol19(anchor4)",
+   "seed": "0x63a085e8",
+   "sayi": 2,
+   "ornek": [
+    "ZhKG$xoh",
+    "tPEf6Ikm1B"
+   ]
+  },
+  {
+   "aday": "rol21(anchor4)",
+   "seed": "0x8e8217a1",
+   "sayi": 2,
+   "ornek": [
+    "O-ZzeKSTjt",
+    "mi5KY-Cym"
+   ]
+  },
+  {
+   "aday": "rol28(anchor4)",
+   "seed": "0x410bd0c7",
+   "sayi": 2,
+   "ornek": [
+    "M7zBdLp$",
+    "GzJaVhxxVI"
+   ]
+  },
+  {
+   "aday": "rol1(hash_run2)",
+   "seed": "0x114ed1c0",
+   "sayi": 2,
+   "ornek": [
+    "pc1TH-rn9N",
+    "tXTzGEAq"
+   ]
+  },
+  {
+   "aday": "rol3(hash_run2)",
+   "seed": "0x453b4700",
+   "sayi": 4,
+   "ornek": [
+    "AgelfdcP",
+    "hU3MCrNNk",
+    "AgelfdcP",
+    "AgelfdcP"
+   ]
+  },
+  {
+   "aday": "rol5(hash_run2)",
+   "seed": "0x14ed1c01",
+   "sayi": 2,
+   "ornek": [
+    "GdQ0AVn$K",
+    "ncz83YWk"
+   ]
+  },
+  {
+   "aday": "rol18(hash_run2)",
+   "seed": "0xa380229d",
+   "sayi": 2,
+   "ornek": [
+    "ZpCMlmRQ",
+    "qX@QTwKih"
+   ]
+  },
+  {
+   "aday": "rol4(hash_run3)",
+   "seed": "0x8adbcc64",
+   "sayi": 2,
+   "ornek": [
+    "kyCfNThC",
+    "KkFud@Wr"
+   ]
+  },
+  {
+   "aday": "rol8(hash_run3)",
+   "seed": "0xadbcc648",
+   "sayi": 3,
+   "ornek": [
+    "cj2oRfmX",
+    "bf$o#oaN",
+    "Om3oNbjY"
+   ]
+  },
+  {
+   "aday": "rol12(hash_run3)",
+   "seed": "0xdbcc648a",
+   "sayi": 2,
+   "ornek": [
+    "hW$IxjA.",
+    "bpmBdSsX"
+   ]
+  },
+  {
+   "aday": "rol25(hash_run3)",
+   "seed": "0x8c915b79",
+   "sayi": 2,
+   "ornek": [
+    "t463kiQcY",
+    "npzU$y1s"
+   ]
+  },
+  {
+   "aday": "rol28(hash_run3)",
+   "seed": "0x648adbcc",
+   "sayi": 2,
+   "ornek": [
+    "oiUinYQg4",
+    "fC7Kfkye"
+   ]
+  },
+  {
+   "aday": "rol29(hash_run3)",
+   "seed": "0xc915b798",
+   "sayi": 2,
+   "ornek": [
+    "HfI@eAht",
+    "q54YxirF"
+   ]
+  },
+  {
+   "aday": "~cmp_sing",
+   "seed": "0x95779b22",
+   "sayi": 2,
+   "ornek": [
+    "VR#Ac2cI",
+    "jFF0ko-s"
+   ]
+  },
+  {
+   "aday": "rol1(cmp_sing)",
+   "seed": "0xd510c9ba",
+   "sayi": 3,
+   "ornek": [
+    "jI5I6mZ8",
+    "HPNjNbhA",
+    "nMI7znqW7"
+   ]
+  },
+  {
+   "aday": "rol5(cmp_sing)",
+   "seed": "0x510c9bad",
+   "sayi": 2,
+   "ornek": [
+    "Uhon1FGS",
+    "EM1dZKTh"
+   ]
+  },
+  {
+   "aday": "rol15(cmp_sing)",
+   "seed": "0x326eb544",
+   "sayi": 2,
+   "ornek": [
+    "jCjdn6WMuf",
+    "QSmF3_xTq"
+   ]
+  },
+  {
+   "aday": "rol20(cmp_sing)",
+   "seed": "0x4dd6a886",
+   "sayi": 4,
+   "ornek": [
+    "o7G0h1Smoj",
+    "hLFS-Kge6v",
+    "N1JPlqp#",
+    "GhjQUv.v"
+   ]
+  },
+  {
+   "aday": "rol23(cmp_sing)",
+   "seed": "0x6eb54432",
+   "sayi": 2,
+   "ornek": [
+    "TjqviAdXyP",
+    "nlqegtI@"
+   ]
+  },
+  {
+   "aday": "rol24(cmp_sing)",
+   "seed": "0xdd6a8864",
+   "sayi": 2,
+   "ornek": [
+    "cOoTtfs7yQ",
+    "eAymOgQJ"
+   ]
+  },
+  {
+   "aday": "rol30(cmp_sing)",
+   "seed": "0x5aa21937",
+   "sayi": 2,
+   "ornek": [
+    "Ucq7a#BR",
+    "v26r8I#tN"
+   ]
+  },
+  {
+   "aday": "rol12(hesaplanan_sing)",
+   "seed": "0x19f2621",
+   "sayi": 2,
+   "ornek": [
+    "EkCgSyyOp",
+    "koOmgjaU"
+   ]
+  },
+  {
+   "aday": "rol13(hesaplanan_sing)",
+   "seed": "0x33e4c42",
+   "sayi": 2,
+   "ornek": [
+    "M3F6$JLn",
+    "MNQIBJInN"
+   ]
+  },
+  {
+   "aday": "rol25(hesaplanan_sing)",
+   "seed": "0xe4c42033",
+   "sayi": 2,
+   "ornek": [
+    "M9oSEpf@",
+    "yWcl$RYG1"
+   ]
+  },
+  {
+   "aday": "rol27(hesaplanan_sing)",
+   "seed": "0x931080cf",
+   "sayi": 2,
+   "ornek": [
+    "QeT6dEsv",
+    "w8ObCcpm"
+   ]
+  },
+  {
+   "aday": "rol4(crc_hash2_1653)",
+   "seed": "0x7c7e520d",
+   "sayi": 2,
+   "ornek": [
+    "VFQamgjfv_z",
+    "qInbX_HE"
+   ]
+  },
+  {
+   "aday": "rol6(crc_hash2_1653)",
+   "seed": "0xf1f94835",
+   "sayi": 2,
+   "ornek": [
+    "w110LzwJ",
+    "NPErAUOs"
+   ]
+  },
+  {
+   "aday": "rol26(crc_hash2_1653)",
+   "seed": "0x835f1f94",
+   "sayi": 2,
+   "ornek": [
+    "iiTNiyeH",
+    "jwajwey.-"
+   ]
+  },
+  {
+   "aday": "rol28(crc_hash2_1653)",
+   "seed": "0xd7c7e52",
+   "sayi": 2,
+   "ornek": [
+    "Eu.xu.vGE",
+    "Ux3TdRp9"
+   ]
+  },
+  {
+   "aday": "crc_hs_akis_512",
+   "seed": "0x19727030",
+   "sayi": 2,
+   "ornek": [
+    "wtBdb9Ah",
+    "i$R8i.Ze"
+   ]
+  },
+  {
+   "aday": "bswap(crc_hs_akis_512)",
+   "seed": "0x30707219",
+   "sayi": 2,
+   "ornek": [
+    "eIGu3Zam",
+    "BOkoZgXK"
+   ]
+  },
+  {
+   "aday": "rol6(crc_hs_akis_512)",
+   "seed": "0x5c9c0c06",
+   "sayi": 2,
+   "ornek": [
+    "VMz5CpvQ",
+    "SNsgNgy0"
+   ]
+  },
+  {
+   "aday": "rol8(crc_hs_akis_512)",
+   "seed": "0x72703019",
+   "sayi": 2,
+   "ornek": [
+    "MkHB6Vps",
+    "L7gOr_jg"
+   ]
+  },
+  {
+   "aday": "rol10(crc_hs_akis_512)",
+   "seed": "0xc9c0c065",
+   "sayi": 2,
+   "ornek": [
+    "eMXU8EM8",
+    "j32KdIG1"
+   ]
+  },
+  {
+   "aday": "rol15(crc_hs_akis_512)",
+   "seed": "0x38180cb9",
+   "sayi": 2,
+   "ornek": [
+    "A3f9Dinv",
+    "HdqGvgeV"
+   ]
+  },
+  {
+   "aday": "rol19(crc_hs_akis_512)",
+   "seed": "0x8180cb93",
+   "sayi": 3,
+   "ornek": [
+    "la_VZN3J",
+    "A$L2.UgA",
+    "oBSY1f0a"
+   ]
+  },
+  {
+   "aday": "crc_rezerv_bas_512",
+   "seed": "0x265205d7",
+   "sayi": 2,
+   "ornek": [
+    "trTsTFMV",
+    "dmldyS-$HZ"
+   ]
+  },
+  {
+   "aday": "rol2(crc_rezerv_bas_512)",
+   "seed": "0x9948175c",
+   "sayi": 2,
+   "ornek": [
+    "PvTBHkt9",
+    "g1@R9AsCY"
+   ]
+  },
+  {
+   "aday": "rol3(crc_rezerv_bas_512)",
+   "seed": "0x32902eb9",
+   "sayi": 2,
+   "ornek": [
+    "a.aQmcEH",
+    "g1jK.rYr"
+   ]
+  },
+  {
+   "aday": "rol6(crc_rezerv_bas_512)",
+   "seed": "0x948175c9",
+   "sayi": 3,
+   "ornek": [
+    "NP$WVqbf",
+    "LGkuFUT4",
+    "Nyi@Qsdnbs"
+   ]
+  },
+  {
+   "aday": "rol23(crc_rezerv_bas_512)",
+   "seed": "0xeb932902",
+   "sayi": 2,
+   "ornek": [
+    "STTtqwTm",
+    "a0N-Q_CB"
+   ]
+  },
+  {
+   "aday": "rol24(crc_rezerv_bas_512)",
+   "seed": "0xd7265205",
+   "sayi": 2,
+   "ornek": [
+    "NACuehi6",
+    "YQUrQD9C"
+   ]
+  },
+  {
+   "aday": "rol25(crc_rezerv_bas_512)",
+   "seed": "0xae4ca40b",
+   "sayi": 2,
+   "ornek": [
+    "JmfgoaLAG",
+    "uGFsACL6"
+   ]
+  },
+  {
+   "aday": "rol30(crc_rezerv_bas_512)",
+   "seed": "0xc9948175",
+   "sayi": 4,
+   "ornek": [
+    "I$du7CJP",
+    "coMfYVyA9",
+    "ywBRvptFS",
+    "BBVScj-E"
+   ]
+  },
+  {
+   "aday": "rol1(crc_term_ciftlik_512)",
+   "seed": "0xb2400fe6",
+   "sayi": 3,
+   "ornek": [
+    "pfzaoCSN",
+    "pec_o@Jp",
+    "G$ihddG2"
+   ]
+  },
+  {
+   "aday": "rol2(crc_term_ciftlik_512)",
+   "seed": "0x64801fcd",
+   "sayi": 2,
+   "ornek": [
+    "P5$X1kRv",
+    "AayJPpuV"
+   ]
+  },
+  {
+   "aday": "rol4(crc_term_ciftlik_512)",
+   "seed": "0x92007f35",
+   "sayi": 2,
+   "ornek": [
+    "P--UX.Pe",
+    "xkWDHCOp"
+   ]
+  },
+  {
+   "aday": "rol5(crc_term_ciftlik_512)",
+   "seed": "0x2400fe6b",
+   "sayi": 2,
+   "ornek": [
+    "MqfVdBrv",
+    "ZPzT_1Pr"
+   ]
+  },
+  {
+   "aday": "rol7(crc_term_ciftlik_512)",
+   "seed": "0x9003f9ac",
+   "sayi": 2,
+   "ornek": [
+    "ONEBtFuk#kN",
+    "s.PWkleac"
+   ]
+  },
+  {
+   "aday": "rol8(crc_term_ciftlik_512)",
+   "seed": "0x2007f359",
+   "sayi": 2,
+   "ornek": [
+    "QTv2$WjRH",
+    "x7KS@p.6"
+   ]
+  },
+  {
+   "aday": "rol10(crc_term_ciftlik_512)",
+   "seed": "0x801fcd64",
+   "sayi": 2,
+   "ornek": [
+    "uHIqvvut",
+    "brFDJKUM"
+   ]
+  },
+  {
+   "aday": "rol25(crc_term_ciftlik_512)",
+   "seed": "0xe6b2400f",
+   "sayi": 2,
+   "ornek": [
+    "sGFcw_dFx",
+    "oJhaCp6d"
+   ]
+  },
+  {
+   "aday": "rol28(crc_term_ciftlik_512)",
+   "seed": "0x3592007f",
+   "sayi": 2,
+   "ornek": [
+    "W6itL8EM",
+    "rcMm#pjQn"
+   ]
+  },
+  {
+   "aday": "rol30(crc_term_ciftlik_512)",
+   "seed": "0xd64801fc",
+   "sayi": 2,
+   "ornek": [
+    "J$nYh0mh",
+    "mv97e6SL"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma^hash_tilde",
+   "seed": "0xffffffff",
+   "sayi": 2,
+   "ornek": [
+    "GYkx2czuX",
+    "ARyPngdX"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma+hash_tilde",
+   "seed": "0xffffffff",
+   "sayi": 2,
+   "ornek": [
+    "GYkx2czuX",
+    "ARyPngdX"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma^delta_ecx",
+   "seed": "0x24a8ebca",
+   "sayi": 2,
+   "ornek": [
+    "F_GBu9EG",
+    "AOK7c1em"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma^k_verdict",
+   "seed": "0x243d43c0",
+   "sayi": 2,
+   "ornek": [
+    "Gud6SVaw",
+    "wRPHG0#@7"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma+k_verdict",
+   "seed": "0xcbc28c00",
+   "sayi": 2,
+   "ornek": [
+    "EFaDzjEe",
+    "S4f0s$KP"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma-sbox_k2",
+   "seed": "0xde52f2a4",
+   "sayi": 2,
+   "ornek": [
+    "ttSgZ_va",
+    "nLGMW3dG"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma-akis_hs",
+   "seed": "0xc76689bd",
+   "sayi": 3,
+   "ornek": [
+    "itw-MIi#",
+    "f0tNZTMF",
+    "AMFbtZma"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma+vip_fail",
+   "seed": "0xe8358778",
+   "sayi": 2,
+   "ornek": [
+    "IqZ7nFRI",
+    "B3S_4ppg"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma-hash_slot",
+   "seed": "0xd798741c",
+   "sayi": 3,
+   "ornek": [
+    "CIMmyFRu",
+    "F9o41bsP",
+    "kssIht2E"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma-hash2_bolge",
+   "seed": "0xc756452f",
+   "sayi": 2,
+   "ornek": [
+    "ggxzZygq",
+    "n1#QilQf@"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma+trampolin1",
+   "seed": "0xe8388fd2",
+   "sayi": 2,
+   "ornek": [
+    "OhvS$Dku",
+    "eGTApcVc"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma-trampolin1",
+   "seed": "0xc7573a6e",
+   "sayi": 2,
+   "ornek": [
+    "hHFLPn8m",
+    "llwNp-yj"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma^anchor1",
+   "seed": "0xc7a64636",
+   "sayi": 2,
+   "ornek": [
+    "bLdjLChQ",
+    "K7e0l@Vr"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma-hash_run2",
+   "seed": "0xcf207c40",
+   "sayi": 2,
+   "ornek": [
+    "bwogb7mEyk",
+    "NlHvd8pI_"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma+cmp_sing",
+   "seed": "0x425049fd",
+   "sayi": 3,
+   "ornek": [
+    "cd451$mx",
+    "DQ-5VcXa",
+    "GlixcLGi"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma+hesaplanan_sing",
+   "seed": "0x39d7ff12",
+   "sayi": 2,
+   "ornek": [
+    "Bo-E$RJH",
+    "Iy3g9sli"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma^crc_fail_akis_512",
+   "seed": "0x1a224d09",
+   "sayi": 2,
+   "ornek": [
+    "GWJxONqu",
+    "lWvxLNwHD"
+   ]
+  },
+  {
+   "aday": "hash_el_sikisma-crc_fail_akis_512",
+   "seed": "0x9e23cf7",
+   "sayi": 2,
+   "ornek": [
+    "YcxFM5Vz",
+    "pEyounv4V"
+   ]
+  },
+  {
+   "aday": "hash_tilde+k_keymix",
+   "seed": "0xa211d677",
+   "sayi": 2,
+   "ornek": [
+    "mr2#bn8PrP",
+    "IXPXd-n8"
+   ]
+  },
+  {
+   "aday": "hash_tilde-sbox_k2",
+   "seed": "0x2ec32863",
+   "sayi": 4,
+   "ornek": [
+    "lktkPeklW",
+    "lpPDhenRi",
+    "lkOBPebo",
+    "OvUioXff"
+   ]
+  },
+  {
+   "aday": "hash_tilde^tsc_depo",
+   "seed": "0xd7826605",
+   "sayi": 2,
+   "ornek": [
+    "NACuehi6",
+    "YQUrQD9C"
+   ]
+  },
+  {
+   "aday": "hash_tilde-akis_hs",
+   "seed": "0x17d6bf7c",
+   "sayi": 2,
+   "ornek": [
+    "dw3ldtZ-Pi",
+    "ep30c#U46v"
+   ]
+  },
+  {
+   "aday": "hash_tilde+akis_fail",
+   "seed": "0x38f09a21",
+   "sayi": 2,
+   "ornek": [
+    "rqRvntZL",
+    "YXRXR5Zx"
+   ]
+  },
+  {
+   "aday": "hash_tilde-trampolin1",
+   "seed": "0x17c7702d",
+   "sayi": 3,
+   "ornek": [
+    "N1gLyzNW",
+    "jnLYBlVP",
+    "fHZk4Q4o"
+   ]
+  },
+  {
+   "aday": "hash_tilde^anchor4",
+   "seed": "0x388516ab",
+   "sayi": 2,
+   "ornek": [
+    "RXfooo$J",
+    "BIOQX.CK"
+   ]
+  },
+  {
+   "aday": "hash_tilde-hash_run3",
+   "seed": "0xdf8a5e19",
+   "sayi": 2,
+   "ornek": [
+    "Wjdk4Bfeh",
+    "D5sjw2if"
+   ]
+  },
+  {
+   "aday": "hash_tilde^cmp_sing",
+   "seed": "0x42b07e02",
+   "sayi": 3,
+   "ornek": [
+    "pr5FdTqma",
+    "sIdBu.ZR",
+    "Y27bhLY9C"
+   ]
+  },
+  {
+   "aday": "hash_tilde^crc_hash2_1653",
+   "seed": "0xffffffff",
+   "sayi": 2,
+   "ornek": [
+    "GYkx2czuX",
+    "ARyPngdX"
+   ]
+  },
+  {
+   "aday": "hash_tilde+crc_hash2_1653",
+   "seed": "0xffffffff",
+   "sayi": 2,
+   "ornek": [
+    "GYkx2czuX",
+    "ARyPngdX"
+   ]
+  },
+  {
+   "aday": "hash_tilde^crc_fail_akis_512",
+   "seed": "0xe5ddb2f6",
+   "sayi": 2,
+   "ornek": [
+    "x8dS$A0dH",
+    "a3GaObpJ"
+   ]
+  },
+  {
+   "aday": "ebx_hs+delta_ecx",
+   "seed": "0x7e25c45c",
+   "sayi": 2,
+   "ornek": [
+    "zw51911XM",
+    "NNv#R9HN"
+   ]
+  },
+  {
+   "aday": "ebx_hs^SEED_mob",
+   "seed": "0xbd1f8f10",
+   "sayi": 2,
+   "ornek": [
+    "z4G09$29Q",
+    "t#Da@bneH."
+   ]
+  },
+  {
+   "aday": "ebx_hs-vip_fail",
+   "seed": "0x7a49131a",
+   "sayi": 2,
+   "ornek": [
+    "VN0AtXUj",
+    "DGJFw#1p"
+   ]
+  },
+  {
+   "aday": "ebx_hs-trampolin1",
+   "seed": "0x7a460ac0",
+   "sayi": 2,
+   "ornek": [
+    "AdJzdymK8",
+    "MAinHfr$B"
+   ]
+  },
+  {
+   "aday": "ebx_hs-trampolin2",
+   "seed": "0x79fa589a",
+   "sayi": 3,
+   "ornek": [
+    "BPdmC0-R",
+    "c_237Blt",
+    "SSdlJq-T"
+   ]
+  },
+  {
+   "aday": "ebx_hs^anchor1",
+   "seed": "0x9ad71664",
+   "sayi": 2,
+   "ornek": [
+    "JYNplIDh",
+    "PUTgR2dK"
+   ]
+  },
+  {
+   "aday": "ebx_hs+anchor4",
+   "seed": "0x9b73c1e6",
+   "sayi": 3,
+   "ornek": [
+    "U3ZIlTT5",
+    "iDFftbqr",
+    "F.7$_ojht"
+   ]
+  },
+  {
+   "aday": "ebx_hs^hash_run2",
+   "seed": "0x8211dd92",
+   "sayi": 2,
+   "ornek": [
+    "vgtHQ@8_",
+    "zj2@zHBt"
+   ]
+  },
+  {
+   "aday": "ebx_hs+hash_run2",
+   "seed": "0x935e1e52",
+   "sayi": 3,
+   "ornek": [
+    "Nc_Lad6-",
+    "hk@RkGM2",
+    "sVnXOM4j"
+   ]
+  },
+  {
+   "aday": "ebx_hs-hash_run2",
+   "seed": "0x820f4c92",
+   "sayi": 2,
+   "ornek": [
+    "vgtHQ@8_",
+    "zj2@zHBt"
+   ]
+  },
+  {
+   "aday": "ebx_hs^hesaplanan_sing",
+   "seed": "0xe8a6ac80",
+   "sayi": 2,
+   "ornek": [
+    "Z9RpTg_.",
+    "q8n9ebeY"
+   ]
+  },
+  {
+   "aday": "ebx_hs+hesaplanan_sing",
+   "seed": "0xecc6cf64",
+   "sayi": 2,
+   "ornek": [
+    "LT3256HE",
+    "aUiRQKWR"
+   ]
+  },
+  {
+   "aday": "delta_ecx+verdict_sabit",
+   "seed": "0x4fb45aa3",
+   "sayi": 2,
+   "ornek": [
+    "JmzG8KyP",
+    "JDtV8KyP"
+   ]
+  },
+  {
+   "aday": "delta_ecx+k_verdict",
+   "seed": "0xe769b5ca",
+   "sayi": 2,
+   "ornek": [
+    "KTPs@wVV",
+    "JgkJR09Mp"
+   ]
+  },
+  {
+   "aday": "delta_ecx-sbox_k2",
+   "seed": "0xf9fa1c6e",
+   "sayi": 3,
+   "ornek": [
+    "ejwG5NoF",
+    "O@2e4kO#",
+    "Ix8m8RqM"
+   ]
+  },
+  {
+   "aday": "delta_ecx^sbox_k_sing",
+   "seed": "0x82eb776f",
+   "sayi": 2,
+   "ornek": [
+    "wiElVJWj",
+    "xkTubespN"
+   ]
+  },
+  {
+   "aday": "delta_ecx+tsc_depo",
+   "seed": "0xf3298bc4",
+   "sayi": 2,
+   "ornek": [
+    "v_Xw.S1ah",
+    "lntnDKGy"
+   ]
+  },
+  {
+   "aday": "delta_ecx^akis_fail",
+   "seed": "0xe3d771a8",
+   "sayi": 2,
+   "ornek": [
+    "M7t6p3UU",
+    "D3PE$.Xw@"
+   ]
+  },
+  {
+   "aday": "delta_ecx-akis_fail",
+   "seed": "0xe2b68fa8",
+   "sayi": 2,
+   "ornek": [
+    "LDFNq@g-",
+    "UWVdtaF2"
+   ]
+  },
+  {
+   "aday": "delta_ecx^hash_slot",
+   "seed": "0xf3407fee",
+   "sayi": 2,
+   "ornek": [
+    "eg4-pW$R",
+    "krJadaEN"
+   ]
+  },
+  {
+   "aday": "delta_ecx+hash_slot",
+   "seed": "0xf39e7fee",
+   "sayi": 2,
+   "ornek": [
+    "eg4-pW$R",
+    "krJadaEN"
+   ]
+  },
+  {
+   "aday": "delta_ecx^trampolin2",
+   "seed": "0xe3d35232",
+   "sayi": 2,
+   "ornek": [
+    "xNPFWNut",
+    "TiptlZqwV"
+   ]
+  },
+  {
+   "aday": "delta_ecx-trampolin2",
+   "seed": "0xe2b2b212",
+   "sayi": 3,
+   "ornek": [
+    "rU.pIdQZn",
+    "CFsxmxvz",
+    "U-m@2GmW"
+   ]
+  },
+  {
+   "aday": "delta_ecx-mini_iat",
+   "seed": "0xe3123eea",
+   "sayi": 2,
+   "ornek": [
+    "x7@Vk20d_lP",
+    "H8yFWR8O"
+   ]
+  },
+  {
+   "aday": "delta_ecx^anchor1",
+   "seed": "0xe30eadfc",
+   "sayi": 2,
+   "ornek": [
+    "mEHdaAh-",
+    "uyKa8guz"
+   ]
+  },
+  {
+   "aday": "delta_ecx^hash_run2",
+   "seed": "0xfbc8660a",
+   "sayi": 2,
+   "ornek": [
+    "limUOzOD",
+    "XrRUgsTVQ"
+   ]
+  },
+  {
+   "aday": "delta_ecx^hesaplanan_sing",
+   "seed": "0x917f1718",
+   "sayi": 3,
+   "ornek": [
+    "RKII@e#K",
+    "BzkxwNk@",
+    "W2GpbEdhoH"
+   ]
+  },
+  {
+   "aday": "delta_ecx^crc_hash2_1653",
+   "seed": "0x24a8ebca",
+   "sayi": 2,
+   "ornek": [
+    "F_GBu9EG",
+    "AOK7c1em"
+   ]
+  },
+  {
+   "aday": "delta_ecx^crc_fail_akis_512",
+   "seed": "0x3e8aa6c3",
+   "sayi": 3,
+   "ornek": [
+    "scQVUle7",
+    "E6VscCjJc",
+    "xT5rM5cG"
+   ]
+  },
+  {
+   "aday": "delta_ecx+crc_fail_akis_512",
+   "seed": "0xc154b713",
+   "sayi": 2,
+   "ornek": [
+    "M8.UqTuW",
+    "xjHfOFI0."
+   ]
+  },
+  {
+   "aday": "delta_ecx-crc_hs_akis_512",
+   "seed": "0xd9fc9eba",
+   "sayi": 2,
+   "ornek": [
+    "ZG3BQK.9",
+    "gu3Zo#c0"
+   ]
+  },
+  {
+   "aday": "k_keymix+SEED_mob",
+   "seed": "0xb182f5fa",
+   "sayi": 2,
+   "ornek": [
+    "Vx57QZs9_",
+    "EF#QhMg9"
+   ]
+  },
+  {
+   "aday": "k_keymix-SEED_sing",
+   "seed": "0x459d7dd6",
+   "sayi": 2,
+   "ornek": [
+    "Gf8qyN8l",
+    "Xz_wOeYR"
+   ]
+  },
+  {
+   "aday": "k_keymix-k_verdict",
+   "seed": "0x85df14b8",
+   "sayi": 3,
+   "ornek": [
+    "TV7b18mz",
+    "AI3nbFW8",
+    "inMqFlQb5b"
+   ]
+  },
+  {
+   "aday": "k_keymix^tsc_depo",
+   "seed": "0x8663c742",
+   "sayi": 2,
+   "ornek": [
+    "f@.OiGJIoJ_",
+    "DrAEXWpy"
+   ]
+  },
+  {
+   "aday": "k_keymix-akis_hs",
+   "seed": "0x69786035",
+   "sayi": 4,
+   "ornek": [
+    "nnj5wAv.",
+    "B8l8tmsl",
+    "k_OxsfSOH",
+    "rEn4RVb7c"
+   ]
+  },
+  {
+   "aday": "k_keymix-akis_fail",
+   "seed": "0x69213c56",
+   "sayi": 2,
+   "ornek": [
+    "DqsF_PFK",
+    "mcXJNCHYbA1"
+   ]
+  },
+  {
+   "aday": "k_keymix-vip_host",
+   "seed": "0x75ae032f",
+   "sayi": 2,
+   "ornek": [
+    "C7ZH69ab",
+    "uziw8oJDX"
+   ]
+  },
+  {
+   "aday": "k_keymix+hesaplanan_sing",
+   "seed": "0xdbe9d58a",
+   "sayi": 2,
+   "ornek": [
+    "hW$IxjA.",
+    "bpmBdSsX"
+   ]
+  },
+  {
+   "aday": "k_keymix-hesaplanan_sing",
+   "seed": "0x17c9a1a6",
+   "sayi": 3,
+   "ornek": [
+    "s_aQ_YDA3",
+    "OFsVD1I5",
+    "qpR6tAbl"
+   ]
+  },
+  {
+   "aday": "k_keymix+crc_fail_akis_512",
+   "seed": "0x47bf63c1",
+   "sayi": 2,
+   "ornek": [
+    "zziCvjG3",
+    "RgrcY-wL"
+   ]
+  },
+  {
+   "aday": "k_keymix^crc_term_ciftlik_512",
+   "seed": "0x20f9bc6b",
+   "sayi": 2,
+   "ornek": [
+    "ycCocJ7i",
+    "oJ9$b..7"
+   ]
+  },
+  {
+   "aday": "SEED_mob^verdict_sabit",
+   "seed": "0x6bec71db",
+   "sayi": 3,
+   "ornek": [
+    "R@kWOHve",
+    "h9I_3AqUd",
+    "G_naL7DU"
+   ]
+  },
+  {
+   "aday": "SEED_mob+verdict_sabit",
+   "seed": "0x93ee861b",
+   "sayi": 2,
+   "ornek": [
+    "on999FM-",
+    "SSgffs4_"
+   ]
+  },
+  {
+   "aday": "SEED_mob^sbox_k2",
+   "seed": "0xceddc81e",
+   "sayi": 3,
+   "ornek": [
+    "LXrO6B6hI-B",
+    "jVcKuYNv",
+    "b0hV#EFM"
+   ]
+  },
+  {
+   "aday": "SEED_mob+akis_fail",
+   "seed": "0x4861b9a4",
+   "sayi": 2,
+   "ornek": [
+    "I$Noy8TO",
+    "KMybR7_U"
+   ]
+  },
+  {
+   "aday": "SEED_mob^vip_host",
+   "seed": "0x3382820b",
+   "sayi": 3,
+   "ornek": [
+    "Dpq4gyO7O9",
+    "hltsRb#i",
+    "MoJTURh0Q"
+   ]
+  },
+  {
+   "aday": "SEED_mob-hash2_bolge",
+   "seed": "0x27379a71",
+   "sayi": 3,
+   "ornek": [
+    "Ja7ZdLOC",
+    "k16.e#2i",
+    "uxXJ$Ofvl"
+   ]
+  },
+  {
+   "aday": "SEED_mob^trampolin2",
+   "seed": "0x271566ba",
+   "sayi": 2,
+   "ornek": [
+    "Ji9JWX5V",
+    "a.eBlv_y"
+   ]
+  },
+  {
+   "aday": "SEED_mob+hash_run2",
+   "seed": "0x4050a342",
+   "sayi": 2,
+   "ornek": [
+    "k8NxgFEz",
+    "S7.3g$@x"
+   ]
+  },
+  {
+   "aday": "SEED_mob-hesaplanan_sing",
+   "seed": "0xd5992070",
+   "sayi": 2,
+   "ornek": [
+    "wj9awy63",
+    "C6MKyjzGI7"
+   ]
+  },
+  {
+   "aday": "SEED_mob-crc_fail_akis_512",
+   "seed": "0x69c39239",
+   "sayi": 2,
+   "ornek": [
+    "udccK06x",
+    "o0V9MmZ2"
+   ]
+  },
+  {
+   "aday": "SEED_mob-crc_hs_akis_512",
+   "seed": "0x1e36ca32",
+   "sayi": 2,
+   "ornek": [
+    "uGumRmER",
+    "yz7q8oad"
+   ]
+  },
+  {
+   "aday": "SEED_mob-crc_term_ciftlik_512",
+   "seed": "0xde89326f",
+   "sayi": 3,
+   "ornek": [
+    "zNV-XhP3",
+    "A3Izo.vf",
+    "ss4QxWtt"
+   ]
+  },
+  {
+   "aday": "SEED_sing+sbox_k3",
+   "seed": "0x77caa12",
+   "sayi": 2,
+   "ornek": [
+    "EBJS.HJ7M",
+    "tdqqavrK"
+   ]
+  },
+  {
+   "aday": "SEED_sing-sbox_k3",
+   "seed": "0x60fbd172",
+   "sayi": 2,
+   "ornek": [
+    "A6JT6eFog",
+    "PQFk.KBo@"
+   ]
+  },
+  {
+   "aday": "SEED_sing+sbox_k2",
+   "seed": "0x2db1303e",
+   "sayi": 2,
+   "ornek": [
+    "rGm@EYG5",
+    "sfmwAMC4"
+   ]
+  },
+  {
+   "aday": "SEED_sing^sbox_k_sing",
+   "seed": "0x45b84447",
+   "sayi": 4,
+   "ornek": [
+    "uoIgmIpL.",
+    "cnnknbsJ",
+    "cnnknbsJ",
+    "HwdnjjUW"
+   ]
+  },
+  {
+   "aday": "SEED_sing^hash2_bolge",
+   "seed": "0x244da233",
+   "sayi": 3,
+   "ornek": [
+    "UhtfJfdS",
+    "c5o@bwpD",
+    "azmTj_Sy"
+   ]
+  },
+  {
+   "aday": "SEED_sing^cmp_sing",
+   "seed": "0x5eb4591f",
+   "sayi": 2,
+   "ornek": [
+    "WnJ9JlT2",
+    "t8N2B-Vg"
+   ]
+  },
+  {
+   "aday": "SEED_sing-cmp_sing",
+   "seed": "0xc9b3d8e5",
+   "sayi": 3,
+   "ornek": [
+    "WL@LN43v",
+    "ogYnSZRrN",
+    "rHY6.ZSHJ"
+   ]
+  },
+  {
+   "aday": "SEED_sing-crc_fail_akis_512",
+   "seed": "0x66569599",
+   "sayi": 3,
+   "ornek": [
+    "HBNF1mt_8",
+    "llMH_mll1",
+    "ICOzySIU"
+   ]
+  },
+  {
+   "aday": "SEED_sing^crc_hs_akis_512",
+   "seed": "0x2d4e4df2",
+   "sayi": 2,
+   "ornek": [
+    "Rbp6LBvw",
+    "SZVpSA5wP"
+   ]
+  },
+  {
+   "aday": "SEED_sing^crc_term_ciftlik_512",
+   "seed": "0x6d1c3a31",
+   "sayi": 2,
+   "ornek": [
+    "DgM6y5zc",
+    "j5MalP9M"
+   ]
+  },
+  {
+   "aday": "SEED_sing+crc_term_ciftlik_512",
+   "seed": "0x8d5c45b5",
+   "sayi": 2,
+   "ornek": [
+    "MfrzYR05",
+    "A6fUM286"
+   ]
+  },
+  {
+   "aday": "verdict_sabit+sbox_k_sing",
+   "seed": "0xcdc9c53e",
+   "sayi": 2,
+   "ornek": [
+    "S20c#-O3",
+    "isNtympN"
+   ]
+  },
+  {
+   "aday": "verdict_sabit^tsc_depo",
+   "seed": "0xa3ff3763",
+   "sayi": 2,
+   "ornek": [
+    "fTRBjYa0x",
+    "IsOH4@M3"
+   ]
+  },
+  {
+   "aday": "verdict_sabit+akis_hs",
+   "seed": "0x6ca6a71c",
+   "sayi": 2,
+   "ornek": [
+    "BsgFzykH",
+    "zptieCe4"
+   ]
+  },
+  {
+   "aday": "verdict_sabit-akis_fail",
+   "seed": "0x4b8ccc77",
+   "sayi": 3,
+   "ornek": [
+    "efxAHlJZ2G",
+    "MQ7.svxt",
+    "ex#ItRhx"
+   ]
+  },
+  {
+   "aday": "verdict_sabit^vip_fail",
+   "seed": "0x4c28e9e1",
+   "sayi": 4,
+   "ornek": [
+    "MVLGbbVn",
+    "ZF#BDay5W",
+    "tLYHarwO",
+    "E.ka976@0"
+   ]
+  },
+  {
+   "aday": "verdict_sabit+hash2_bolge",
+   "seed": "0x6cb6ebaa",
+   "sayi": 2,
+   "ornek": [
+    "K@ecP#O@",
+    "A2fecItE"
+   ]
+  },
+  {
+   "aday": "verdict_sabit^hesaplanan_sing",
+   "seed": "0x3e55524b",
+   "sayi": 2,
+   "ornek": [
+    "hugd5t4Q",
+    "h_qIX_tR"
+   ]
+  },
+  {
+   "aday": "verdict_sabit-hesaplanan_sing",
+   "seed": "0xfa3531c7",
+   "sayi": 3,
+   "ornek": [
+    "sbrHhkfF",
+    "wCiQI7LjT",
+    "loiMKb9O"
+   ]
+  },
+  {
+   "aday": "verdict_sabit-crc_term_ciftlik_512",
+   "seed": "0x32543c6",
+   "sayi": 2,
+   "ornek": [
+    "qSBmkzJWm",
+    "AQEvkrcnJ"
+   ]
+  },
+  {
+   "aday": "k_verdict+sbox_k_sing",
+   "seed": "0x657f2065",
+   "sayi": 3,
+   "ornek": [
+    "lOgbJHO2",
+    "MVKKuzSR",
+    "f05Ukd68"
+   ]
+  },
+  {
+   "aday": "k_verdict^tsc_depo",
+   "seed": "0xc40da3a",
+   "sayi": 2,
+   "ornek": [
+    "DtLKvHvQ",
+    "Lez6BqiRG"
+   ]
+  },
+  {
+   "aday": "k_verdict-vip_fail",
+   "seed": "0xe38d0488",
+   "sayi": 2,
+   "ornek": [
+    "pKMAC8Mo",
+    "Y6is.dDMv3"
+   ]
+  },
+  {
+   "aday": "k_verdict+vip_host",
+   "seed": "0xf8265f49",
+   "sayi": 2,
+   "ornek": [
+    "lxG2oZ8lD",
+    "IgVQ9D$K"
+   ]
+  },
+  {
+   "aday": "k_verdict^hash_slot",
+   "seed": "0xf3d5d7e4",
+   "sayi": 2,
+   "ornek": [
+    "gmvHk4k4",
+    "ui@4u2cm"
+   ]
+  },
+  {
+   "aday": "k_verdict-anchor1",
+   "seed": "0xe39903ca",
+   "sayi": 3,
+   "ornek": [
+    "NPKaQRfB",
+    "OWdWR5r8",
+    "QEy2iJh3"
+   ]
+  },
+  {
+   "aday": "k_verdict-hash_run2",
+   "seed": "0xeb533e00",
+   "sayi": 2,
+   "ornek": [
+    "TBqLjsyAj",
+    "sEvBAk36"
+   ]
+  },
+  {
+   "aday": "k_verdict+hesaplanan_sing",
+   "seed": "0x560ac0d2",
+   "sayi": 2,
+   "ornek": [
+    "L@9kwN3YK",
+    "dsuBZuDc"
+   ]
+  },
+  {
+   "aday": "k_verdict^crc_hash2_1653",
+   "seed": "0x243d43c0",
+   "sayi": 2,
+   "ornek": [
+    "Gud6SVaw",
+    "wRPHG0#@7"
+   ]
+  },
+  {
+   "aday": "k_verdict+crc_hash2_1653",
+   "seed": "0xcbc28c00",
+   "sayi": 2,
+   "ornek": [
+    "EFaDzjEe",
+    "S4f0s$KP"
+   ]
+  },
+  {
+   "aday": "sbox_k3+sbox_k2",
+   "seed": "0xccb55ecc",
+   "sayi": 3,
+   "ornek": [
+    "qUL29DF6",
+    "GISffL_v",
+    "Eok1pLsRs"
+   ]
+  },
+  {
+   "aday": "sbox_k3^akis_fail",
+   "seed": "0xc3f81312",
+   "sayi": 2,
+   "ornek": [
+    "qEvV2a9HKe",
+    "MPVt_ojE"
+   ]
+  },
+  {
+   "aday": "sbox_k3+vip_fail",
+   "seed": "0xe3ae0ea8",
+   "sayi": 2,
+   "ornek": [
+    "M7t6p3UU",
+    "D3PE$.Xw@"
+   ]
+  },
+  {
+   "aday": "sbox_k3+hash2_bolge",
+   "seed": "0xe3b20c41",
+   "sayi": 2,
+   "ornek": [
+    "kmYRCATX",
+    "AmE15AHO"
+   ]
+  },
+  {
+   "aday": "sbox_k3-hash2_bolge",
+   "seed": "0xc2cecc5f",
+   "sayi": 2,
+   "ornek": [
+    "Oaronp$NL",
+    "ET$t#frz"
+   ]
+  },
+  {
+   "aday": "sbox_k3+trampolin2",
+   "seed": "0xe3fcc928",
+   "sayi": 2,
+   "ornek": [
+    "J@l8X6YZ",
+    "Ms81T3uJ"
+   ]
+  },
+  {
+   "aday": "sbox_k3+mini_iat",
+   "seed": "0xe39d3c50",
+   "sayi": 2,
+   "ornek": [
+    "IM_s8kCV",
+    "rmMa_#zJx_I"
+   ]
+  },
+  {
+   "aday": "sbox_k3^anchor1",
+   "seed": "0xc321cf46",
+   "sayi": 2,
+   "ornek": [
+    "ts$Xz6Fs",
+    "VC@c6fJ9"
+   ]
+  },
+  {
+   "aday": "sbox_k3-anchor1",
+   "seed": "0xc2dec93a",
+   "sayi": 2,
+   "ornek": [
+    "yY4Ht92H",
+    "M#myg3lJ"
+   ]
+  },
+  {
+   "aday": "sbox_k3-cmp_sing",
+   "seed": "0x68b80773",
+   "sayi": 2,
+   "ornek": [
+    "yqSbIRQb5",
+    "T2GcyKm$m"
+   ]
+  },
+  {
+   "aday": "sbox_k3-crc_hs_akis_512",
+   "seed": "0xb9cdfc20",
+   "sayi": 2,
+   "ornek": [
+    "EpuvpPYZ",
+    "hrUxcH-O"
+   ]
+  },
+  {
+   "aday": "sbox_k2^sbox_k_sing",
+   "seed": "0x88f08bf9",
+   "sayi": 4,
+   "ornek": [
+    "LhXxOOLM",
+    "hnhH1Fm@5",
+    "Te-rPZ6@",
+    "H3fSvrHM"
+   ]
+  },
+  {
+   "aday": "sbox_k2-akis_hs",
+   "seed": "0xe9139719",
+   "sayi": 2,
+   "ornek": [
+    "lP-BnRm57",
+    "YKrND10W"
+   ]
+  },
+  {
+   "aday": "sbox_k2-ebp_hs",
+   "seed": "0xe8b848fd",
+   "sayi": 3,
+   "ornek": [
+    "qSD1670d",
+    "tpIzBJVJH",
+    "ea3YnkA3"
+   ]
+  },
+  {
+   "aday": "sbox_k2^mini_iat",
+   "seed": "0xe928227c",
+   "sayi": 2,
+   "ornek": [
+    "GNK2wgkp",
+    "PHne.o7_"
+   ]
+  },
+  {
+   "aday": "sbox_k2-mini_iat",
+   "seed": "0xe918227c",
+   "sayi": 2,
+   "ornek": [
+    "GNK2wgkp",
+    "PHne.o7_"
+   ]
+  },
+  {
+   "aday": "sbox_k2^anchor1",
+   "seed": "0xe915516a",
+   "sayi": 2,
+   "ornek": [
+    "pBlNpytE",
+    "dou-eG8M"
+   ]
+  },
+  {
+   "aday": "sbox_k2-hash_run2",
+   "seed": "0xf0cd899c",
+   "sayi": 2,
+   "ornek": [
+    "npfLX1Il",
+    "jR0C0.9lX"
+   ]
+  },
+  {
+   "aday": "sbox_k2+hash_run3",
+   "seed": "0x4222af42",
+   "sayi": 3,
+   "ornek": [
+    "keQ_e3ZR",
+    "Tpxx-awq",
+    "qUtx_7Ev"
+   ]
+  },
+  {
+   "aday": "sbox_k2-crc_rezerv_bas_512",
+   "seed": "0xd322eca5",
+   "sayi": 3,
+   "ornek": [
+    "LZZ3a4t@I$",
+    "jOTFENm@",
+    "rUh4j$6Q"
+   ]
+  },
+  {
+   "aday": "sbox_k2^crc_term_ciftlik_512",
+   "seed": "0xa054f58f",
+   "sayi": 2,
+   "ornek": [
+    "powwvAGp",
+    "ulqBqZgU"
+   ]
+  },
+  {
+   "aday": "sbox_k_sing-akis_fail",
+   "seed": "0x60cbfa43",
+   "sayi": 2,
+   "ornek": [
+    "uexPkd0@",
+    "j@yOroirM"
+   ]
+  },
+  {
+   "aday": "sbox_k_sing+ebp_hs",
+   "seed": "0x82412304",
+   "sayi": 3,
+   "ornek": [
+    "yP#6PH#LkS",
+    "Fod$qRfV",
+    "JYlAC#cJ"
+   ]
+  },
+  {
+   "aday": "sbox_k_sing+anchor4",
+   "seed": "0x824185f9",
+   "sayi": 2,
+   "ornek": [
+    "rDWTMzup7#",
+    "nrLaezeu"
+   ]
+  },
+  {
+   "aday": "sbox_k_sing-hash_run2",
+   "seed": "0x68dd10a5",
+   "sayi": 2,
+   "ornek": [
+    "Clpjuj63",
+    "gHbHaeoqC"
+   ]
+  },
+  {
+   "aday": "sbox_k_sing^hash_run3",
+   "seed": "0x3929c543",
+   "sayi": 4,
+   "ornek": [
+    "hSOFzcw_",
+    "XXOFvccW",
+    "LIOGwcDe",
+    "Cn4W5l#r"
+   ]
+  },
+  {
+   "aday": "sbox_k_sing-cmp_sing",
+   "seed": "0x6fc14a8",
+   "sayi": 2,
+   "ornek": [
+    "kWfKEDxQ",
+    "JK8b#GIN"
+   ]
+  },
+  {
+   "aday": "sbox_k_sing+hesaplanan_sing",
+   "seed": "0xd3949377",
+   "sayi": 2,
+   "ornek": [
+    "inal540k",
+    "dWBkRQy_H"
+   ]
+  },
+  {
+   "aday": "sbox_k_sing-crc_hash2_1653",
+   "seed": "0x99bc9465",
+   "sayi": 2,
+   "ornek": [
+    "nJ$NlPkG",
+    "J4y8Qcwar"
+   ]
+  },
+  {
+   "aday": "sbox_k_sing-crc_fail_akis_512",
+   "seed": "0xa39ed15c",
+   "sayi": 2,
+   "ornek": [
+    "RkVpcYhc",
+    "sswYSKY7-"
+   ]
+  },
+  {
+   "aday": "sbox_k_sing+crc_rezerv_bas_512",
+   "seed": "0x97d67f5c",
+   "sayi": 3,
+   "ornek": [
+    "ma08mmhm",
+    "JuuhRRGS",
+    "whLx9gAh"
+   ]
+  },
+  {
+   "aday": "tsc_depo^vip_fail",
+   "seed": "0xefd7de82",
+   "sayi": 2,
+   "ornek": [
+    "No$HtUc7",
+    "yKE$oCGw"
+   ]
+  },
+  {
+   "aday": "tsc_depo+vip_fail",
+   "seed": "0x10281f32",
+   "sayi": 4,
+   "ornek": [
+    "deKn.4Nx5",
+    "KmuKlHBm",
+    "Ses_iG_46",
+    "ol70tBDR"
+   ]
+  },
+  {
+   "aday": "tsc_depo-vip_fail",
+   "seed": "0xef4cda82",
+   "sayi": 2,
+   "ornek": [
+    "No$HtUc7",
+    "yKE$oCGw"
+   ]
+  },
+  {
+   "aday": "tsc_depo+vip_host",
+   "seed": "0x3e63543",
+   "sayi": 2,
+   "ornek": [
+    "WzwWRI0nl",
+    "AfQVyUXJ"
+   ]
+  },
+  {
+   "aday": "tsc_depo+hash2_bolge",
+   "seed": "0x102c1ccb",
+   "sayi": 2,
+   "ornek": [
+    "DbdqvmojE",
+    "CtwoN77MW"
+   ]
+  },
+  {
+   "aday": "tsc_depo+trampolin1",
+   "seed": "0x102b278c",
+   "sayi": 2,
+   "ornek": [
+    "zN14DjXQ",
+    "Xpr6XFf@"
+   ]
+  },
+  {
+   "aday": "tsc_depo^trampolin2",
+   "seed": "0xef062002",
+   "sayi": 2,
+   "ornek": [
+    "bQbIhRcE",
+    "Mzm4zi0M"
+   ]
+  },
+  {
+   "aday": "tsc_depo^mini_iat",
+   "seed": "0xefe6acda",
+   "sayi": 2,
+   "ornek": [
+    "zGCH-GKn",
+    "Tr2bsSGz"
+   ]
+  },
+  {
+   "aday": "tsc_depo-mini_iat",
+   "seed": "0xef5dacda",
+   "sayi": 2,
+   "ornek": [
+    "zGCH-GKn",
+    "Tr2bsSGz"
+   ]
+  },
+  {
+   "aday": "tsc_depo+hash_run3",
+   "seed": "0x486839a0",
+   "sayi": 2,
+   "ornek": [
+    "s9A$gFAPk8",
+    "l93wmtJj"
+   ]
+  },
+  {
+   "aday": "tsc_depo-crc_hash2_1653",
+   "seed": "0x27f297ba",
+   "sayi": 2,
+   "ornek": [
+    "Ji9JWX5V",
+    "a.eBlv_y"
+   ]
+  },
+  {
+   "aday": "akis_hs+vip_host",
+   "seed": "0x148d13cc",
+   "sayi": 2,
+   "ornek": [
+    "FYTliGDw1T",
+    "pWsdhfq_"
+   ]
+  },
+  {
+   "aday": "akis_hs-ebp_hs",
+   "seed": "0xffa4b1e4",
+   "sayi": 4,
+   "ornek": [
+    "G4bbbNjrs",
+    "EVkYKGsz",
+    "EeMurzXT",
+    "sFdcf1Ic"
+   ]
+  },
+  {
+   "aday": "akis_hs-trampolin1",
+   "seed": "0xfff0b0b1",
+   "sayi": 2,
+   "ornek": [
+    "GR4vFs2h",
+    "A.Sj3LQc"
+   ]
+  },
+  {
+   "aday": "akis_hs^hash_run2",
+   "seed": "0x18c63383",
+   "sayi": 2,
+   "ornek": [
+    "EVfizJ0p",
+    "T.FIikI@c"
+   ]
+  },
+  {
+   "aday": "akis_hs-hash_run2",
+   "seed": "0x7b9f283",
+   "sayi": 3,
+   "ornek": [
+    "RTOKuj_N",
+    "TFQEujxe",
+    "SYTBRjqJ"
+   ]
+  },
+  {
+   "aday": "akis_hs^hesaplanan_sing",
+   "seed": "0x72714291",
+   "sayi": 2,
+   "ornek": [
+    "JVq80y7#",
+    "dn3LG2Dby"
+   ]
+  },
+  {
+   "aday": "akis_fail^hash2_bolge",
+   "seed": "0xc9e0b3",
+   "sayi": 2,
+   "ornek": [
+    "KS3FevcSr",
+    "ivkqO1lh"
+   ]
+  },
+  {
+   "aday": "akis_fail+hash2_bolge",
+   "seed": "0x212a1f33",
+   "sayi": 3,
+   "ornek": [
+    "b8L$v5DR",
+    "UhtnKfju",
+    "Mrdq15#e9"
+   ]
+  },
+  {
+   "aday": "akis_fail-trampolin2",
+   "seed": "0xfffc226a",
+   "sayi": 3,
+   "ornek": [
+    "bi-1_i$N",
+    "njCXzN7z",
+    "OB__fu#gG"
+   ]
+  },
+  {
+   "aday": "akis_fail^anchor1",
+   "seed": "0xd9dc54",
+   "sayi": 2,
+   "ornek": [
+    "aueQAA#1Z",
+    "tWUEOxML"
+   ]
+  },
+  {
+   "aday": "akis_fail+anchor4",
+   "seed": "0x21758bb6",
+   "sayi": 2,
+   "ornek": [
+    "ZhPVfT#w",
+    "EQQoXnoKt"
+   ]
+  },
+  {
+   "aday": "akis_fail^hash_run2",
+   "seed": "0x181f17a2",
+   "sayi": 2,
+   "ornek": [
+    "zI#ANylyc",
+    "n4$sna4f"
+   ]
+  },
+  {
+   "aday": "akis_fail-hash_run2",
+   "seed": "0x8111662",
+   "sayi": 3,
+   "ornek": [
+    "SetDodkK@",
+    "EnujGdhYC",
+    "GetDodkK@"
+   ]
+  },
+  {
+   "aday": "akis_fail-hash_run3",
+   "seed": "0xc80ac27c",
+   "sayi": 2,
+   "ornek": [
+    "BZujwQapw",
+    "SX-YFf7_A"
+   ]
+  },
+  {
+   "aday": "akis_fail-hesaplanan_sing",
+   "seed": "0xaea86550",
+   "sayi": 3,
+   "ornek": [
+    "kQMlrFGm#",
+    "mv13-p8i",
+    "lqLEQ88sm"
+   ]
+  },
+  {
+   "aday": "akis_fail+crc_hs_akis_512",
+   "seed": "0x2a2aef72",
+   "sayi": 3,
+   "ornek": [
+    "C5Ej56Iw9",
+    "XguxXlNx",
+    "itIFZOA3$"
+   ]
+  },
+  {
+   "aday": "akis_fail-crc_hs_akis_512",
+   "seed": "0xf7460f12",
+   "sayi": 3,
+   "ornek": [
+    "zZ2Rqwu5",
+    "tgBTrlSD",
+    "l$IBzE8o"
+   ]
+  },
+  {
+   "aday": "akis_fail+crc_term_ciftlik_512",
+   "seed": "0x69d88735",
+   "sayi": 3,
+   "ornek": [
+    "SdmV29gNJ",
+    "nnj5wAv.",
+    "B8l8tmsl"
+   ]
+  },
+  {
+   "aday": "vip_fail-trampolin2",
+   "seed": "0xffb14580",
+   "sayi": 3,
+   "ornek": [
+    "iwL_E6gW",
+    "hRxbgPWq",
+    "b956cMC3"
+   ]
+  },
+  {
+   "aday": "vip_fail+anchor1",
+   "seed": "0x20cf456e",
+   "sayi": 2,
+   "ornek": [
+    "DhEdqyVh",
+    "staL93rt"
+   ]
+  },
+  {
+   "aday": "vip_fail-anchor4",
+   "seed": "0xffb095e4",
+   "sayi": 4,
+   "ornek": [
+    "G4bbbNjrs",
+    "EVkYKGsz",
+    "EeMurzXT",
+    "sFdcf1Ic"
+   ]
+  },
+  {
+   "aday": "vip_fail-hash_run2",
+   "seed": "0x7c63978",
+   "sayi": 2,
+   "ornek": [
+    "K2oCeDcs",
+    "K2oCeDcs"
+   ]
+  },
+  {
+   "aday": "vip_fail^hash_run3",
+   "seed": "0x58c01e9e",
+   "sayi": 2,
+   "ornek": [
+    "x6yg6tZR",
+    "bBYQAiaY1"
+   ]
+  },
+  {
+   "aday": "vip_fail+hesaplanan_sing",
+   "seed": "0x727dbc4a",
+   "sayi": 2,
+   "ornek": [
+    "FEuiaXENK",
+    "L5nM3cY2"
+   ]
+  },
+  {
+   "aday": "vip_fail-hesaplanan_sing",
+   "seed": "0xae5d8866",
+   "sayi": 3,
+   "ornek": [
+    "e7unzENQ",
+    "e7ucN#NQ",
+    "jYcnaqOQ"
+   ]
+  },
+  {
+   "aday": "vip_fail+crc_hash2_1653",
+   "seed": "0xe8358778",
+   "sayi": 2,
+   "ornek": [
+    "IqZ7nFRI",
+    "B3S_4ppg"
+   ]
+  },
+  {
+   "aday": "vip_fail-crc_term_ciftlik_512",
+   "seed": "0xb74d9a65",
+   "sayi": 2,
+   "ornek": [
+    "mIaMhjmRT",
+    "eLbOi3ro"
+   ]
+  },
+  {
+   "aday": "vip_host+hash_slot",
+   "seed": "0x45b296d",
+   "sayi": 2,
+   "ornek": [
+    "T3u1Fpt0S",
+    "FwzlZzAPkEQ"
+   ]
+  },
+  {
+   "aday": "vip_host^hash2_bolge",
+   "seed": "0x145a2798",
+   "sayi": 3,
+   "ornek": [
+    "RxZgCWJ7",
+    "kp4jTa5c",
+    "gW#4GuLPI"
+   ]
+  },
+  {
+   "aday": "vip_host^trampolin1",
+   "seed": "0x145b12db",
+   "sayi": 2,
+   "ornek": [
+    "t_Z44NyI",
+    "vDXMPF5#"
+   ]
+  },
+  {
+   "aday": "vip_host+trampolin2",
+   "seed": "0x14e81541",
+   "sayi": 2,
+   "ornek": [
+    "KYSYLKpZ",
+    "LEDTKn_Ds"
+   ]
+  },
+  {
+   "aday": "vip_host+anchor4",
+   "seed": "0x14e8c4dd",
+   "sayi": 2,
+   "ornek": [
+    "c.krXI4LyX",
+    "ht91Dhfa"
+   ]
+  },
+  {
+   "aday": "vip_host+hash_run3",
+   "seed": "0x4cd9752f",
+   "sayi": 3,
+   "ornek": [
+    "pC16MTG4",
+    "NkM6gv7TK",
+    "ka55yvt_$"
+   ]
+  },
+  {
+   "aday": "vip_host-hash_run3",
+   "seed": "0xbb7dfba3",
+   "sayi": 2,
+   "ornek": [
+    "k6Yz3Keo",
+    "Qse1bswb"
+   ]
+  },
+  {
+   "aday": "vip_host-hesaplanan_sing",
+   "seed": "0xa21b9e77",
+   "sayi": 2,
+   "ornek": [
+    "mr2#bn8PrP",
+    "IXPXd-n8"
+   ]
+  },
+  {
+   "aday": "vip_host+crc_fail_akis_512",
+   "seed": "0xd2116092",
+   "sayi": 2,
+   "ornek": [
+    "f@BPWlqB",
+    "nL09zM$@"
+   ]
+  },
+  {
+   "aday": "vip_host-crc_fail_akis_512",
+   "seed": "0x36461040",
+   "sayi": 2,
+   "ornek": [
+    "DjGywWA-L",
+    "nQmtfRSR"
+   ]
+  },
+  {
+   "aday": "vip_host^crc_rezerv_bas_512",
+   "seed": "0x2279bdbe",
+   "sayi": 3,
+   "ornek": [
+    "FN9q6HwI",
+    "XQ2O$WUC",
+    "e0Nqhf_d"
+   ]
+  },
+  {
+   "aday": "hash_slot^ebp_hs",
+   "seed": "0x1093d87b",
+   "sayi": 2,
+   "ornek": [
+    "nxCMcE9U",
+    "xZP.yp94"
+   ]
+  },
+  {
+   "aday": "hash_slot-ebp_hs",
+   "seed": "0xef72c785",
+   "sayi": 3,
+   "ornek": [
+    "ldFub7P4",
+    "NHA5zNeWOZ",
+    "kx#mmQbb"
+   ]
+  },
+  {
+   "aday": "hash_slot+trampolin1",
+   "seed": "0x10a01bb6",
+   "sayi": 2,
+   "ornek": [
+    "Np5EY2.j",
+    "Byxb7MokZ"
+   ]
+  },
+  {
+   "aday": "hash_slot+anchor4",
+   "seed": "0x10ec7d78",
+   "sayi": 3,
+   "ornek": [
+    "w1mkT6YU.",
+    "zgH9nF.F-",
+    "qQjlITA_3"
+   ]
+  },
+  {
+   "aday": "hash_slot-hash_run2",
+   "seed": "0xf7880824",
+   "sayi": 2,
+   "ornek": [
+    "OVMEPpOz6P",
+    "WSMf#n5o"
+   ]
+  },
+  {
+   "aday": "hash_slot^hesaplanan_sing",
+   "seed": "0x623f68f6",
+   "sayi": 2,
+   "ornek": [
+    "MY.XMPLzr4X",
+    "k8g5mtg1"
+   ]
+  },
+  {
+   "aday": "hash_slot+hesaplanan_sing",
+   "seed": "0x623f8af6",
+   "sayi": 2,
+   "ornek": [
+    "MY.XMPLzr4X",
+    "k8g5mtg1"
+   ]
+  },
+  {
+   "aday": "hash_slot-hesaplanan_sing",
+   "seed": "0x9e1f5712",
+   "sayi": 3,
+   "ornek": [
+    "Dk2ZvZSH",
+    "kBPUJJNW",
+    "eFt#vwIN"
+   ]
+  },
+  {
+   "aday": "hash_slot-crc_hash2_1653",
+   "seed": "0x28678be4",
+   "sayi": 2,
+   "ornek": [
+    "Cn1.P3Q@",
+    "F4kPLq7W"
+   ]
+  },
+  {
+   "aday": "hash_slot^crc_rezerv_bas_512",
+   "seed": "0x267d74d3",
+   "sayi": 2,
+   "ornek": [
+    "vje1pLZD",
+    "XaemmH83"
+   ]
+  },
+  {
+   "aday": "hash2_bolge^trampolin1",
+   "seed": "0x13543",
+   "sayi": 2,
+   "ornek": [
+    "Ne@RQ8rc",
+    "yX@bbp5v"
+   ]
+  },
+  {
+   "aday": "hash2_bolge+mini_iat",
+   "seed": "0x20ce6ff1",
+   "sayi": 2,
+   "ornek": [
+    "dV8VtfON",
+    "pwjmr6oVk"
+   ]
+  },
+  {
+   "aday": "hash2_bolge+anchor1",
+   "seed": "0x20d34307",
+   "sayi": 2,
+   "ornek": [
+    "bwSsCJ-.",
+    "EFhw$EmHa"
+   ]
+  },
+  {
+   "aday": "hash2_bolge^cmp_sing",
+   "seed": "0x7af9fb2c",
+   "sayi": 2,
+   "ornek": [
+    "IkpitGBKH",
+    "Is3BLI8@"
+   ]
+  },
+  {
+   "aday": "hash2_bolge+cmp_sing",
+   "seed": "0x7afa04ce",
+   "sayi": 2,
+   "ornek": [
+    "k3MdbsXt",
+    "g.ShpKEp"
+   ]
+  },
+  {
+   "aday": "hash2_bolge-cmp_sing",
+   "seed": "0xa5e93b14",
+   "sayi": 2,
+   "ornek": [
+    "cEZYX_Bi",
+    "URzg#ac6"
+   ]
+  },
+  {
+   "aday": "hash2_bolge-crc_hash2_1653",
+   "seed": "0x38a9bad1",
+   "sayi": 2,
+   "ornek": [
+    "sUIFDRNM",
+    "BbJoP0_1"
+   ]
+  },
+  {
+   "aday": "hash2_bolge^crc_hs_akis_512",
+   "seed": "0x903efc1",
+   "sayi": 2,
+   "ornek": [
+    "v0jimTr2E",
+    "wdDDgy49"
+   ]
+  },
+  {
+   "aday": "ebp_hs^hash_run2",
+   "seed": "0x181bc19f",
+   "sayi": 2,
+   "ornek": [
+    "VCyCAtxESk",
+    "DaJriIoe"
+   ]
+  },
+  {
+   "aday": "ebp_hs-cmp_sing",
+   "seed": "0xa63444a2",
+   "sayi": 2,
+   "ornek": [
+    "hD645YE_",
+    "am_tHEau"
+   ]
+  },
+  {
+   "aday": "trampolin1-anchor4",
+   "seed": "0xffb39e3e",
+   "sayi": 2,
+   "ornek": [
+    "tO_MkpIk",
+    "GA-Qv6ghO"
+   ]
+  },
+  {
+   "aday": "trampolin1+crc_hash2_1653",
+   "seed": "0xe8388fd2",
+   "sayi": 2,
+   "ornek": [
+    "OhvS$Dku",
+    "eGTApcVc"
+   ]
+  },
+  {
+   "aday": "trampolin1-crc_hash2_1653",
+   "seed": "0x38a8c592",
+   "sayi": 2,
+   "ornek": [
+    "mDcwr0ky",
+    "eiQX4bcK"
+   ]
+  },
+  {
+   "aday": "trampolin1^crc_fail_akis_512",
+   "seed": "0xdd95029b",
+   "sayi": 2,
+   "ornek": [
+    "dEbBdvB.",
+    "om_PM448"
+   ]
+  },
+  {
+   "aday": "trampolin2+anchor4",
+   "seed": "0x2179694c",
+   "sayi": 2,
+   "ornek": [
+    "IBnFUbUB",
+    "t1FS9Jas"
+   ]
+  },
+  {
+   "aday": "trampolin2+hash_run2",
+   "seed": "0x1963c5b8",
+   "sayi": 2,
+   "ornek": [
+    "MB1BwXZpj",
+    "MB1BwXZpj"
+   ]
+  },
+  {
+   "aday": "trampolin2^hash_run3",
+   "seed": "0x5811e01e",
+   "sayi": 2,
+   "ornek": [
+    "gSwEKgcL",
+    "UUU0z@D-"
+   ]
+  },
+  {
+   "aday": "trampolin2-hash_run3",
+   "seed": "0xc80ea012",
+   "sayi": 2,
+   "ornek": [
+    "JXJ1b.4r",
+    "JEf-qIW_"
+   ]
+  },
+  {
+   "aday": "trampolin2^cmp_sing",
+   "seed": "0x7a343805",
+   "sayi": 2,
+   "ornek": [
+    "n24YMJPdX",
+    "A8H1wpxJ"
+   ]
+  },
+  {
+   "aday": "trampolin2-hesaplanan_sing",
+   "seed": "0xaeac42e6",
+   "sayi": 2,
+   "ornek": [
+    "emcnaeDQ",
+    "lvcnae@Q"
+   ]
+  },
+  {
+   "aday": "trampolin2+crc_hs_akis_512",
+   "seed": "0x2a2ecd08",
+   "sayi": 3,
+   "ornek": [
+    "REvhE3dN",
+    "MwvtzYe3",
+    "xruzLZyh"
+   ]
+  },
+  {
+   "aday": "trampolin2^crc_rezerv_bas_512",
+   "seed": "0x36ee590f",
+   "sayi": 2,
+   "ornek": [
+    "B8b8lp5O",
+    "oAMvE4uM"
+   ]
+  },
+  {
+   "aday": "trampolin2-crc_term_ciftlik_512",
+   "seed": "0xb79c54e5",
+   "sayi": 3,
+   "ornek": [
+    "TiIY2Ypa",
+    "At22o-2P",
+    "dHFghJou"
+   ]
+  },
+  {
+   "aday": "mini_iat+hash_run2",
+   "seed": "0x190438e0",
+   "sayi": 2,
+   "ornek": [
+    "OG#iD#Rv",
+    "BHkUotPC"
+   ]
+  },
+  {
+   "aday": "mini_iat^hesaplanan_sing",
+   "seed": "0x724cc9f2",
+   "sayi": 2,
+   "ornek": [
+    "hGs.0#$#",
+    "H93y$8L3"
+   ]
+  },
+  {
+   "aday": "mini_iat+hesaplanan_sing",
+   "seed": "0x726ce9f2",
+   "sayi": 2,
+   "ornek": [
+    "hGs.0#$#",
+    "H93y$8L3"
+   ]
+  },
+  {
+   "aday": "anchor1^crc_hash2_1653",
+   "seed": "0xc7a64636",
+   "sayi": 2,
+   "ornek": [
+    "bLdjLChQ",
+    "K7e0l@Vr"
+   ]
+  },
+  {
+   "aday": "anchor1-crc_hash2_1653",
+   "seed": "0x3899bdf6",
+   "sayi": 2,
+   "ornek": [
+    "rB50.d2$",
+    "Z@VHlDtF"
+   ]
+  },
+  {
+   "aday": "anchor1+crc_rezerv_bas_512",
+   "seed": "0x36b3a8ed",
+   "sayi": 2,
+   "ornek": [
+    "f7ox@B3t",
+    "W_0txgZ4"
+   ]
+  },
+  {
+   "aday": "anchor1-crc_rezerv_bas_512",
+   "seed": "0xea0f9d3f",
+   "sayi": 2,
+   "ornek": [
+    "P8Anu5sj",
+    "eKqoZIHO2"
+   ]
+  },
+  {
+   "aday": "anchor1-crc_term_ciftlik_512",
+   "seed": "0xb7419b23",
+   "sayi": 3,
+   "ornek": [
+    "kwfatUrXM",
+    "FwafjUf9",
+    "N9o7pltQf"
+   ]
+  },
+  {
+   "aday": "anchor4+hash_run2",
+   "seed": "0x19647554",
+   "sayi": 2,
+   "ornek": [
+    "RvvPFZLT",
+    "Vnwv2Koj"
+   ]
+  },
+  {
+   "aday": "anchor4-hesaplanan_sing",
+   "seed": "0xaeacf282",
+   "sayi": 2,
+   "ornek": [
+    "k3qz.Uymn",
+    "uQXTQAiar"
+   ]
+  },
+  {
+   "aday": "anchor4-crc_hash2_1653",
+   "seed": "0x38f52754",
+   "sayi": 2,
+   "ornek": [
+    "r_S-5ESp",
+    "Nlxmzk4g"
+   ]
+  },
+  {
+   "aday": "anchor4-crc_rezerv_bas_512",
+   "seed": "0xea6b069d",
+   "sayi": 3,
+   "ornek": [
+    "OJTzM26o",
+    "ESRRqYPk",
+    "EIxqg8NUY"
+   ]
+  },
+  {
+   "aday": "anchor4-crc_term_ciftlik_512",
+   "seed": "0xb79d0481",
+   "sayi": 2,
+   "ornek": [
+    "z94-y6RL",
+    "EsbP6QpK"
+   ]
+  },
+  {
+   "aday": "hash_run2^hash_run3",
+   "seed": "0x400ad426",
+   "sayi": 4,
+   "ornek": [
+    "U9#Qmg8O",
+    "omaMjM1c",
+    "p3X9p4wDYT",
+    "X@p9$coc"
+   ]
+  },
+  {
+   "aday": "hash_run2+hash_run3",
+   "seed": "0x515525a6",
+   "sayi": 2,
+   "ornek": [
+    "RtQLXtYmND",
+    "kjEovwdTB"
+   ]
+  },
+  {
+   "aday": "hash_run2+hesaplanan_sing",
+   "seed": "0x6ab782d2",
+   "sayi": 2,
+   "ornek": [
+    "CT6S$cI2",
+    "DiVUV9mP"
+   ]
+  },
+  {
+   "aday": "hash_run2-crc_fail_akis_512",
+   "seed": "0x3ac1c0b7",
+   "sayi": 4,
+   "ornek": [
+    "DAG8vB@y",
+    "JljZMgxA",
+    "zBokDD8_",
+    "KKRRrwOA"
+   ]
+  },
+  {
+   "aday": "hash_run2^crc_hs_akis_512",
+   "seed": "0x11d518d0",
+   "sayi": 2,
+   "ornek": [
+    "q0WMmMX$",
+    "zYxdDhJw"
+   ]
+  },
+  {
+   "aday": "hash_run2-crc_hs_akis_512",
+   "seed": "0xef34f8b0",
+   "sayi": 2,
+   "ornek": [
+    "zaDxdX#R",
+    "y#2Ld4wt"
+   ]
+  },
+  {
+   "aday": "hash_run3+hesaplanan_sing",
+   "seed": "0xaabdd6b8",
+   "sayi": 2,
+   "ornek": [
+    "u31Fo9@3m",
+    "tkkgjg19"
+   ]
+  },
+  {
+   "aday": "hash_run3+crc_hs_akis_512",
+   "seed": "0x62202cf6",
+   "sayi": 2,
+   "ornek": [
+    "MY.XMPLzr4X",
+    "k8g5mtg1"
+   ]
+  },
+  {
+   "aday": "hash_run3-crc_hs_akis_512",
+   "seed": "0x2f3b4c96",
+   "sayi": 4,
+   "ornek": [
+    "zKame0xT",
+    "OKaXe3xL",
+    "aaiXO0tS",
+    "O76izRdI"
+   ]
+  },
+  {
+   "aday": "cmp_sing+crc_hash2_1653",
+   "seed": "0x425049fd",
+   "sayi": 3,
+   "ornek": [
+    "cd451$mx",
+    "DQ-5VcXa",
+    "GlixcLGi"
+   ]
+  },
+  {
+   "aday": "cmp_sing-crc_hs_akis_512",
+   "seed": "0x5115f4ad",
+   "sayi": 2,
+   "ornek": [
+    "Uhon1FGS",
+    "EM1dZKTh"
+   ]
+  },
+  {
+   "aday": "hesaplanan_sing+crc_hash2_1653",
+   "seed": "0x39d7ff12",
+   "sayi": 2,
+   "ornek": [
+    "Bo-E$RJH",
+    "Iy3g9sli"
+   ]
+  },
+  {
+   "aday": "hesaplanan_sing-crc_hash2_1653",
+   "seed": "0x8a4834d2",
+   "sayi": 2,
+   "ornek": [
+    "fSWD3VmV",
+    "IU5NO_I4"
+   ]
+  },
+  {
+   "aday": "hesaplanan_sing-crc_fail_akis_512",
+   "seed": "0x942a71c9",
+   "sayi": 3,
+   "ornek": [
+    "X39vQaBxr",
+    "NP$WVqbf",
+    "LGkuFUT4"
+   ]
+  },
+  {
+   "aday": "hesaplanan_sing+crc_hs_akis_512",
+   "seed": "0x7b828a22",
+   "sayi": 3,
+   "ornek": [
+    "FIHDamGtk",
+    "Ach0HsGc",
+    "ajH9hdgt"
+   ]
+  },
+  {
+   "aday": "crc_hash2_1653^crc_fail_akis_512",
+   "seed": "0x1a224d09",
+   "sayi": 2,
+   "ornek": [
+    "GWJxONqu",
+    "lWvxLNwHD"
+   ]
+  },
+  {
+   "aday": "crc_hash2_1653-crc_fail_akis_512",
+   "seed": "0x9e23cf7",
+   "sayi": 2,
+   "ornek": [
+    "YcxFM5Vz",
+    "pEyounv4V"
+   ]
+  },
+  {
+   "aday": "crc_fail_akis_512^crc_hs_akis_512",
+   "seed": "0xd497d819",
+   "sayi": 3,
+   "ornek": [
+    "NSsH74O_",
+    "Ifeof78t",
+    "s-_nIGgJ"
+   ]
+  },
+  {
+   "aday": "crc_fail_akis_512+crc_hs_akis_512",
+   "seed": "0xe7581859",
+   "sayi": 3,
+   "ornek": [
+    "ruMUMBEB",
+    "DPW8FIdo",
+    "jNstJXhNd"
+   ]
+  },
+  {
+   "aday": "crc_fail_akis_512-crc_hs_akis_512",
+   "seed": "0xb47337f9",
+   "sayi": 2,
+   "ornek": [
+    "Efxy.nig",
+    "eH6csPED"
+   ]
+  },
+  {
+   "aday": "crc_fail_akis_512+crc_rezerv_bas_512",
+   "seed": "0xf437ae00",
+   "sayi": 2,
+   "ornek": [
+    "ZA4Mw1EYe",
+    "qGegGOPiHN"
+   ]
+  },
+  {
+   "aday": "crc_hs_akis_512+crc_rezerv_bas_512",
+   "seed": "0x3fc47607",
+   "sayi": 2,
+   "ornek": [
+    "io1Id9d#",
+    "GLHbmWig"
+   ]
+  },
+  {
+   "aday": "crc_rezerv_bas_512-crc_term_ciftlik_512",
+   "seed": "0xcd31fde4",
+   "sayi": 2,
+   "ornek": [
+    "UbaA6qsH",
+    "V$4WEuGNRN"
+   ]
+  }
+ ]
+}

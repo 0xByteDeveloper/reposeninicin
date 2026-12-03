@@ -1,0 +1,20 @@
+{
+ "final_hash": "0xd7c7e520",
+ "farm_tekil_dword": 24255,
+ "ara_hash_kesisim": {
+  "0x0": [
+   "0x10c00252",
+   "0x10c00253",
+   "0x10c00254",
+   "0x10c00255",
+   "0x10c00256"
+  ]
+ },
+ "turev_kesisim": {
+  "final+1": [
+   "0x10bfa056"
+  ]
+ },
+ "kontrol_isabet": 2,
+ "kontrol_beklenti": 2.823653630912304
+}

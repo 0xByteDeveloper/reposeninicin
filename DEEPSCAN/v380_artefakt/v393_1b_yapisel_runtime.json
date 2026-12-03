@@ -1,0 +1,17 @@
+{
+ "eksen1": {
+  "yeni_isabet": 1978,
+  "neden": {
+   "<4 karakter": 1256,
+   "sembol kümesi dışı karakter": 352,
+   "harf dışı başlangıç": 370
+  },
+  "anlamli_aday": 0,
+  "dogrulanan_gercek": []
+ },
+ "eksen2": {
+  "cagrilan_tekil": 28,
+  "eksik_api": [],
+  "eksik_modul": []
+ }
+}

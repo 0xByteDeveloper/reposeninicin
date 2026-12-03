@@ -2312,3 +2312,46 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: VM obfuscation'ında anlamlı sabitler (sentinel gibi) BİLE çöp
   talimatlara gömülür; 'sabit anlamlı → karar noktası' çıkarımı disasm
   doğrulaması olmadan yazılamaz.
+
+## YÖNTEM Y173 — KAPALI-FORM ADAY-SEED UZAYI TARAMASI (V393)
+- Sorun: 'kalan şifreli veri başka bir anahtarla mı duruyor?' hipotezi tek
+  SEED testiyle kapanmaz — yanlış anahtar uzayı sonsuz görünüyor.
+- Çare: anahtar, protokol değerlerinden TÜRETİLMİŞSE kapalı-form yakalanır:
+  (1) kanonik atom topla (el-sıkışma hash'i, sözleşme yazmaçları, verdict
+  sabiti, SBOX-K'ları, VIP/anchor/tramplen adresleri, bölge-hash'leri);
+  (2) kapalı-form türet: atom × {kendisi, ~, bswap, rol1..31} + tüm çiftler
+  {xor, +, −}; (3) vektörel iki-aşamalı süzgeçle tara (k-bayt yazdırılabilir
+  önsüzgeç numpy AND → kalan ofsetlerde tam çözümleme); (4) KALİBRASYON
+  şart: doğru SEED yüzlerce GERÇEK isim, yanlış SEED 0-3 SAHTE üretmeli.
+- Kanıt: MOB 2.837 aday-SEED'de yalnız 0x37a93a62 gerçek isim üretti →
+  ikinci tablo yok; 'güçlü' görünen 12 sahte adayın ürettikleri anlamsız
+  rastgele dizilerdi.
+- Ders: eşik sayısına değil İÇERİĞE bak — ayırt edici, isim sayısı değil,
+  üretilen string'lerin gerçekliği (sözlük/API bilinenliği).
+
+## YÖNTEM Y174 — KOD-FETCH ↔ ANAHTAR-MALZEMESİ AYIRIMI (V393)
+- Sorun: korumalı bölgeden runtime okunan değer 'anahtar malzemesi' mi,
+  sıradan kod erişimi mi? Yanlış atıf, var olmayan şifre katmanı avına sürükler.
+- Çare (beş-test kuralı): (1) değer statik imajla birebir mi? (evet →
+  kod-fetch, runtime üretimi değil); (2) SEED-ailesi/isim-anahtar eşleşmesi
+  (rastgele-beklentiyle karşılaştır); (3) hash-zinciri kesişimi (tüm ara
+  durumlar ∩ bölge dword envanteri); (4) okuyan EIP bölgesi + insn zaman
+  penceresi (hangi faz); (5) HİZASIZ-OKUMA artefakt kontrolü — dword talimat
+  sınırına denk geliyor mu (Capstone çözümle).
+- Kanıt: farm'ın 21 okuması 21/21 statik-eşit, 0/21 SEED-türevi, kesişim 0,
+  hepsi isim-fazı içinde, adresler 12-bayt period hizalı → handler kod-fetch.
+- Ders: 'ilginç değere benziyor' bulgusunda önce beş testi koş; değerin
+  kaynağı iki talimatın hizasız baytlarıysa sabit değil artefakttır.
+
+## YÖNTEM Y175 — ÇOKLU-KARŞILAŞTIRMA DÜZELTMELİ KOİNSİDANS DEĞERLENDİRMESİ (V393)
+- Sorun: korumalı ikilide 'X değeri tam Y'nin komşusu!' bulgusu tasarım
+  kanıtı gibi görünür — ama test edilen değer ve konum sayısı arttıkça
+  çarpışma şansı birikir.
+- Çare: p ≈ (test-edilen değer sayısı) × (konum sayısı) × (tek-değer
+  çarpışma olasılığı); p > 0.05 ise 'koinidans' de, mekanik açıklama ara.
+  Kontrol deneyi: aynı sayıda rastgele değerle çarpışma ölç.
+- Kanıt: 0xd7c7e521 (farm) vs el-sıkışma 0xd7c7e520: tek başına 2⁻³² gibi
+  görünür ama 1.654 ara-hash × 9 konum × 24.255 dword/2³² ile p≈0.08 →
+  anlamsız; Capstone açıklaması: mov-imm 3 baytı + xlatb hizasız birleşimi.
+- Ders: tekil 'şaşırtıcı eşleşme' rapor etmeden önce birikmiş şansı hesapla;
+  açıklanabilir mekanizması varsa (hizasız okuma) tasarım sayma.

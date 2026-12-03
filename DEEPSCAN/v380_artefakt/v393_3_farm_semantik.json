@@ -1,0 +1,22 @@
+{
+ "okuma_sayisi": 21,
+ "statik_esit": 21,
+ "kod_fetch": true,
+ "eip_bolge": {
+  "İSİM-BLOB": 21
+ },
+ "isim_fazi_icide": 21,
+ "seed_turevi": 0,
+ "isim_anahtar_eslesme": 5,
+ "mod12": {
+  "10": 6,
+  "6": 6,
+  "2": 9
+ },
+ "kaynak_dosyalar": [
+  "v377b_kdf_reads.json",
+  "v378k_kdf_reads.json",
+  "v378l_kdf_reads.json",
+  "v378m_kdf_reads.json"
+ ]
+}

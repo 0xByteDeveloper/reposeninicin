@@ -1,0 +1,44 @@
+{
+ "hedef_rapor": [
+  {
+   "va": "0x1055068b",
+   "kelime": "KkW65",
+   "ham_bayt": "29aedd22124bd4057a17e48473223d69",
+   "yanlis_seed_cikti": null,
+   "inversiyon_isabet": 0,
+   "runtime_okuma": 0,
+   "on_ek_bayt": "0xa3"
+  },
+  {
+   "va": "0x105585e2",
+   "kelime": "Y1I.",
+   "ham_bayt": "3bf4c33a2775783f3ac4c059e114c23a",
+   "yanlis_seed_cikti": null,
+   "inversiyon_isabet": 0,
+   "runtime_okuma": 0,
+   "on_ek_bayt": "0x27"
+  },
+  {
+   "va": "0x1055bc9e",
+   "kelime": "BYi9",
+   "ham_bayt": "209ce32d27eb597c2e72cf4c29056cd9",
+   "yanlis_seed_cikti": null,
+   "inversiyon_isabet": 0,
+   "runtime_okuma": 0,
+   "on_ek_bayt": "0x1d"
+  }
+ ],
+ "toplam": {
+  "envanter": 521,
+  "gercek_uzun": 354,
+  "gercek_kisa": 2,
+  "gurultu": 165,
+  "gurultu_00onek": 7,
+  "gercek_00onek": 128,
+  "gurultu_okunan": 0,
+  "gercek_okunan": 2,
+  "beklenti_L4": 113.8,
+  "beklenti_L5": 31.1,
+  "deterministik": true
+ }
+}
