@@ -1,0 +1,533 @@
+{
+ "delta_akisi": [
+  "0xe4af1223",
+  "0x2521ef12",
+  "0x7d8d040c",
+  "0xa81766f0",
+  "0xe7b256e1",
+  "0xcca10834",
+  "0xde6265e6",
+  "0xc7a7deb1",
+  "0xf9aa25d9",
+  "0x62e17372",
+  "0x727b8fde",
+  "0xb223f44f",
+  "0x2699adf7",
+  "0x4b5fb291",
+  "0x6e19762b",
+  "0x8e8265b0",
+  "0xe3b4f02e"
+ ],
+ "handshake_dogrulama": {
+  "uretilen_delta": "0xf36f0eea",
+  "verdict_sabiti": "0x5c454bb9"
+ },
+ "boru_katalogu": {
+  "tekil": 67,
+  "ornekler": [
+   [
+    [
+     [
+      "add",
+      1631017495
+     ],
+     [
+      "xor",
+      2018731242
+     ],
+     [
+      "rol",
+      3
+     ],
+     [
+      "not",
+      null
+     ]
+    ],
+    126
+   ],
+   [
+    [
+     [
+      "sub",
+      885873622
+     ],
+     [
+      "not",
+      null
+     ],
+     [
+      "rol",
+      2
+     ],
+     [
+      "add",
+      526126889
+     ]
+    ],
+    96
+   ],
+   [
+    [
+     [
+      "sub",
+      418019427
+     ],
+     [
+      "not",
+      null
+     ],
+     [
+      "inc",
+      null
+     ],
+     [
+      "neg",
+      null
+     ]
+    ],
+    91
+   ],
+   [
+    [
+     [
+      "xor",
+      1264801360
+     ],
+     [
+      "sub",
+      1695832420
+     ],
+     [
+      "xor",
+      1539449646
+     ],
+     [
+      "rol",
+      1
+     ],
+     [
+      "add",
+      1150101371
+     ]
+    ],
+    83
+   ],
+   [
+    [
+     [
+      "add",
+      759575476
+     ],
+     [
+      "xor",
+      2066762607
+     ],
+     [
+      "dec",
+      null
+     ],
+     [
+      "neg",
+      null
+     ],
+     [
+      "sub",
+      332889106
+     ]
+    ],
+    80
+   ],
+   [
+    [
+     [
+      "inc",
+      null
+     ],
+     [
+      "xor",
+      871197480
+     ],
+     [
+      "rol",
+      1
+     ],
+     [
+      "inc",
+      null
+     ],
+     [
+      "xor",
+      1362915442
+     ],
+     [
+      "not",
+      null
+     ],
+     [
+      "xor",
+      596381319
+     ]
+    ],
+    52
+   ],
+   [
+    [
+     [
+      "rol",
+      1
+     ],
+     [
+      "xor",
+      1624785128
+     ],
+     [
+      "neg",
+      null
+     ],
+     [
+      "add",
+      175704553
+     ]
+    ],
+    52
+   ],
+   [
+    [
+     [
+      "not",
+      null
+     ],
+     [
+      "add",
+      1929268635
+     ],
+     [
+      "xor",
+      987190177
+     ],
+     [
+      "neg",
+      null
+     ]
+    ],
+    48
+   ],
+   [
+    [
+     [
+      "ror",
+      1
+     ],
+     [
+      "inc",
+      null
+     ],
+     [
+      "neg",
+      null
+     ],
+     [
+      "inc",
+      null
+     ],
+     [
+      "xor",
+      1089498206
+     ],
+     [
+      "sub",
+      2141199802
+     ]
+    ],
+    45
+   ],
+   [
+    [
+     [
+      "rol",
+      1
+     ],
+     [
+      "sub",
+      1345728823
+     ],
+     [
+      "ror",
+      1
+     ],
+     [
+      "dec",
+      null
+     ]
+    ],
+    43
+   ]
+  ]
+ },
+ "devam_adaylari": [
+  {
+   "ad": "katalog-x2",
+   "vip": "0x104aa207",
+   "delta": "0xc1ee99e",
+   "anahtar_sonraki": "0x86a85cec",
+   "not": "boru=[('sub', 236158253), ('rol', 3), ('not', None), ('neg', None)]"
+  }
+ ],
+ "handler_girisleri": [
+  {
+   "ad": "referans-0x106da258",
+   "vip": "0x106da258",
+   "not": "fail-kolu handler / verdict handler — kontrol"
+  },
+  {
+   "ad": "referans-0x10bca97f",
+   "vip": "0x10bca97f",
+   "not": "fail-kolu handler / verdict handler — kontrol"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824db",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824de",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824df",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824e1",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824e4",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824ea",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824ed",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824ee",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824f5",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824fa",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824fd",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x105824fe",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x10582500",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x10582502",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x1060b347",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x1060b348",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x1060b34e",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x3306",
+   "vip": "0x1060b34f",
+   "not": "ringde 3306 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x391",
+   "vip": "0x10bc73e7",
+   "not": "ringde 391 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x391",
+   "vip": "0x10bc73eb",
+   "not": "ringde 391 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x391",
+   "vip": "0x10bc73ed",
+   "not": "ringde 391 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x391",
+   "vip": "0x106db84c",
+   "not": "ringde 391 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x391",
+   "vip": "0x106db84d",
+   "not": "ringde 391 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x378",
+   "vip": "0x10be9670",
+   "not": "ringde 378 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x378",
+   "vip": "0x10be9674",
+   "not": "ringde 378 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x378",
+   "vip": "0x10be9676",
+   "not": "ringde 378 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x378",
+   "vip": "0x10613cd9",
+   "not": "ringde 378 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x378",
+   "vip": "0x10613cda",
+   "not": "ringde 378 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b24",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b27",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b2a",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b2c",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b32",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b33",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b3a",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b3b",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b41",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b44",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b49",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  },
+  {
+   "ad": "handler-x291",
+   "vip": "0x10b77b4a",
+   "not": "ringde 291 kez ziyaret — doğrudan giriş"
+  }
+ ],
+ "ozet": {
+  "devam": 1,
+  "handler_girisi": 42
+ },
+ "rapor": [
+  "imaj sınırları (gerçek SizeOfImage): [0x10000000, 0x10c03000) — 0xc03000",
+  "1) DELTA AKIŞI (runtime dump — .retard1 VM yığını):",
+  "   [ESI-0] = 0xe4af1223   ← tüketilen (verdict) delta",
+  "   [ESI-4] = 0x2521ef12",
+  "   [ESI-8] = 0x7d8d040c",
+  "   [ESI-12] = 0xa81766f0",
+  "   [ESI-16] = 0xe7b256e1",
+  "   [ESI-20] = 0xcca10834",
+  "   [ESI-24] = 0xde6265e6",
+  "   [ESI-28] = 0xc7a7deb1",
+  "",
+  "2) HANDSHAKE δ YENİDEN ÜRETİMİ:",
+  "   [ESI] ⊕ EBX_before = 0x9d76a9bb → boru → 0xf36f0eea (beklenen 0xf36f0eea) ✓",
+  "   boru içi ara değer (cmp ecx,0x5c454bb9 konumunda) = 0x5c454bb9 ✓ verdict sabiti",
+  "   EBX evrimi: 0x79d9bb98 ⊕ 0xf36f0eea = 0x8ab6b572 ✓",
+  "",
+  "3) v379a-b: 120,000 ring satırı → 517 [esi/edi]-dispatch · 61 tekil boru",
+  "",
+  "3) v378m-c: 120,000 ring satırı → 530 [esi/edi]-dispatch · 58 tekil boru",
+  "   KATALOG: 67 tekil boru-hattı (iki ring birleşimi) · kaynaklar: {'esi': 543, 'edi': 504}",
+  "     ×126: (('add', 1631017495), ('xor', 2018731242), ('rol', 3), ('not', None))",
+  "     ×96: (('sub', 885873622), ('not', None), ('rol', 2), ('add', 526126889))",
+  "     ×91: (('sub', 418019427), ('not', None), ('inc', None), ('neg', None))",
+  "     ×83: (('xor', 1264801360), ('sub', 1695832420), ('xor', 1539449646), ('rol', 1), ('add', 1150101371))",
+  "     ×80: (('add', 759575476), ('xor', 2066762607), ('dec', None), ('neg', None), ('sub', 332889106))",
+  "     ×52: (('inc', None), ('xor', 871197480), ('rol', 1), ('inc', None), ('xor', 1362915442), ('not', None), ('xor', 596381319))",
+  "     ×52: (('rol', 1), ('xor', 1624785128), ('neg', None), ('add', 175704553))",
+  "     ×48: (('not', None), ('add', 1929268635), ('xor', 987190177), ('neg', None))",
+  "     ×45: (('ror', 1), ('inc', None), ('neg', None), ('inc', None), ('xor', 1089498206), ('sub', 2141199802))",
+  "     ×43: (('rol', 1), ('sub', 1345728823), ('ror', 1), ('dec', None))",
+  "",
+  "4) ADAY SENARYOLAR ([ESI-4] ⊕ 0x8ab6b572 → boru → EBP+δ imaj-içi?):",
+  "   [ESI-4] = 0x2521ef12 · ⊕EBX → ham 0xaf975a60",
+  "   ✓ katalog-x2                   δ=0x0c1ee99e → VIP 0x104aa207 (EBX→0x86a85cec)",
+  "   imaj-içi aday: 1",
+  "   handler-girişi senaryosu: 42 (2 referans + 40 frekans)",
+  "",
+  "ÖZET: 1 devam adayı + 42 handler-girişi = 43 senaryo"
+ ]
+}

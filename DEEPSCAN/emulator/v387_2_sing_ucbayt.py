@@ -102,6 +102,7 @@ for line in open(f'{WORK}/v377/v377c_olay_ring.txt'):
         i, a = int(mm.group(1)), int(mm.group(2), 16)
         if BOLGE <= a < BOLGE + UZUN:
             girisler.add((i, a))
+ayrik_adres = {a for (_, a) in girisler}   # V388-0b: ayrık talimat adresleri
 kapsam_talimat = {}
 for i, a in sorted(girisler):
     insn = coz(sing.oku(a, 16), a)
@@ -136,9 +137,13 @@ notr_say = {kon: sum(1 for d in range(1, 256) if profil_kat[kon][d] == 'notr')
 no_say = {kon: sum(1 for d in range(1, 256)
                    if profil_kat[kon][d] in ('notr', 'operand'))
           for kon in yurutulen}
-kat_top = {k: sum(profil_kat[kon].count(k) for kon in yurutulen)
+kat_top = {k: sum(1 for kon in yurutulen for d in range(1, 256)
+                  if profil_kat[kon][d] == k)
            for k in ('kirici', 'akis', 'operand', 'notr')}
-R(f'yürütme kapsaması: {len(girisler)} talimat / {len(yurutulen)} bayt · '
+# V388-0b düzeltmesi: kat[0] (δ=0) asla güncellenmez — kat_top yalnız δ∈[1,255]
+# sayar (önceki sürüm 90 hayalet 'kirici' sayıyordu: 13,104 → 13,014)
+R(f'yürütme kapsaması: {len(ayrik_adres)} ayrık talimat ({len(girisler)} yürütme '
+  f'olayı) / {len(yurutulen)} bayt · '
   f'profil (90 bayt × 255 delta): {kat_top}')
 
 # ---- temel durumlar + yayılım tablosu ----

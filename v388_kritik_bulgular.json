@@ -1,0 +1,86 @@
+{
+  "surum": "V388",
+  "tarih": "3 Aralık 2025",
+  "onceki": "V387",
+  "hedef": [
+    "x1: V387 turünün bağımsız sağlaması (hata bul, bir şey çöz)",
+    "x2: mobware DLL'de neler gizliydi/çözüldü özeti",
+    "x3: V388-1 mini-host el-sıkışma simülasyonu (0x042bb869 sürücü + kalan ~516 isim canlı izleme)"
+  ],
+  "gorev0_v387_saglama": {
+    "img_kanali": {
+      "birebir": "175,452/175,452 (bağımsız sıralı-iki-işaretçili algoritma)",
+      "sifir_yazma": "3 kaynak: sayfa_sayaçları 0 + son_yazma 0 + olay_yazma 0",
+      "deger_doldurma": "döküm-içi 399,767 kayıt 0 uyuşmazlık + 233 .rsrc kaydı motor-kanalıyla",
+      "yeni_bulgu": "canlı ring IV-öncesi kesiminde 233 .rsrc okuması (motor penceresi .retard1 — çelişki yok)",
+      "ring_butunluk": "400,000 kayıt · uçlar birebir · monotonik",
+      "boyut_dagilimi": "4:113,464 · 1:60,200 · 2:1,788 (iki taraf aynı)",
+      "determinizm": "v378m↔v378l 5/5 + v378m↔v378m-run1 5/5 (yeniden)"
+    },
+    "sing_ucbayt": {
+      "kapali_bicim": "6 sayı birebir yeniden",
+      "ayna_mitm": "464 ↔ 464 ((j,k)+i, dict-tabanlı)",
+      "tum_vuruslar_uclar_arasi": "464/464 keyed + 464/464 düz-CRC = sentinel (V387 yalnız 20/20 yapmıştı)",
+      "etab_dogrulama": "6/6 — yamalı bölge tam-CRC ↔ MODEL_FINAL⊕Etab birebir",
+      "profil_duzeltmesi": "kirici 13,104→13,014 (90 hayalet δ=0; kozmetik — hüküm değişmedi)",
+      "kapsam_etiketi": "60=yürütme olayı, 30=ayrık talimat, 90 bayt (V386 ile tutarlı)"
+    },
+    "bulunan_hatalar": [
+      "v387_2 profil δ=0 hayalet girdileri (kozmetik; betik düzeltildi)",
+      "v387_2 kapsam etiketi '60 talimat' → 60 olay/30 talimat (etiket)",
+      "v373_diff mem_invalid ÖLÜ KOD (hook_add bağlı-metot; V378'den beri IAT-TEMBEL FETCH hiç tetiklenmemiş — hook_del+hook_add ile düzeltildi)",
+      "aday VIP filtresi BASE+0xC100000 → gerçek SizeOfImage 0xC03000 + VIP ön-doğrulama"
+    ],
+    "hukum": "V387 iddialarının TAMAMI bağımsız doğrulandı; 4 hata kozmetik/altyapı — hüküm değişmedi"
+  },
+  "gorev1_minihost": {
+    "kosu": "v388a — yedinci canlı koşu: 526 sn, b-kanal (REGPATCH), el-sıkışma #128,096,464, koşu-sonu crash yok",
+    "sozlesme": {
+      "EAX": "0x0", "EBX": "0x8ab6b572", "ECX": "0xf36f0eea", "EDX": "0x28381adf",
+      "ESI": "0x10615b63", "EDI": "0x2f7104", "EBP": "0x042bb869", "ESP": "0x2f705c",
+      "yigin": ["0x0", "0x1058d892", "0x2f7218", "0x2f7b48"],
+      "v379a_ile_birebir": true
+    },
+    "mekanizma": {
+      "formul": "δ = T_site([ESI] ⊕ EBX) → EBX ⊕= δ; EBP += δ; jmp EBP",
+      "delta_yeniden_uretimi": "[ESI] 0xe4af1223 ⊕ k 0x79d9bb98 → boru → 0xf36f0eea birebir",
+      "boru_ici_verdict_sabiti": "0x5c454bb9 (cmp konumu — V375 cmp-aldatmacasının mekanizması)",
+      "ebx_evrimi": "0x79d9bb98 ⊕ 0xf36f0eea = 0x8ab6b572",
+      "iki_kanal": "doğal anahtar → VIP 0x106da258 (fail/MessageBoxW); düzeltilmiş → VIP 0x042bb869 (host)",
+      "boru_katalogu": "67 tekil (1,047 [esi/edi]-dispatch'ten, iki ring)"
+    },
+    "supurme": {
+      "senaryo": 43, "toplam_insn": 1188437,
+      "neden": {"butce": 39, "minihost-donus": 4},
+      "isim_yuvasi_okuma": 0, "modul_okuma": 0, "api_cagrisi": 0, "stub_yazma": 0,
+      "eip_cesit": "2-6126 (girişler dispatch'siz 10-talimat döngülerinde)",
+      "unicorn_teknigi": "FETCH-UNMAPPED'ta reg_write(EIP)+True ÇALIŞMAZ (UC_ERR_MAP); map+jmp-rel32+True ÇALIŞIR"
+    },
+    "eliminasyon": {
+      "donus_yok": "yığın VM artıkları: [ESP]=0 @#128,059,478; [ESP+4]=0x1058d892 çöp 'pop ss' kodu @#128,064,618",
+      "zincir_devam_yok": "[ESI-4/-8/-12]⊕EBX × 67 boru → tek imaj-içi aday 0x104aa207 → canlı null-yürüyüş",
+      "tek_giris_yetersiz": "43 senaryo → 0 çözümleme olayı",
+      "native_payload_yok": ".text/.rdata/.data tüm kanallarda SIFIR (anti-dump bölüm düzeyi)"
+    },
+    "hukum": "kalan ~516 tembel isim YAPISAL olarak kilitli — el-sıkışma tek-yönlü devir; payload yalnız host'un bildiği taze VM bağlamıyla (VIP+anahtar+akış) girilen ayrı program; bu kopyada giriş verisi yok. Protokol mekanistik olarak TAM karakterize."
+  },
+  "re_durum": {
+    "anlayis": "~%99.9 (kalite arttı — protokol mekanizmaya taşındı)",
+    "tam_yeniden_insa": "~%99.85 (değişmedi)",
+    "kalanlar": [
+      "host/payload girişi — yapısal, bu kopyada veri yok (artık KANITLANMIŞ sınır)",
+      "SING ≥4-bayt sınıfı (orijinal imaj gerekir)",
+      "1.346 sitenin statik mutasyon tablosu → tam devirt (V389 ana adayı)"
+    ]
+  },
+  "yontemler": {"yeni": ["Y155", "Y156", "Y157"], "toplam": 110},
+  "kosu_envanteri": {
+    "canli_kosular_toplam": "v378a,b,c,d,e,f,g,h,i,j,k,l,m(×2),v388a",
+    "v388_eklenen": "v388a — yedinci+sekizinci koşu sayısı: b-kanal mini-host sürücülü, 526 sn, 43 senaryo süpürmesi"
+  },
+  "sonraki_adim_onerisi": [
+    "statik devirt: δ-boru kataloğu (67, canlı doğrulanmış) + V379 mutasyon tablosu → .retard1 delta akışlarının statik şifre çözümü (fail-path akış haritası → payload akış yapısına aynı yöntem)",
+    "imaj-içi tüm dispatch kuyruğu sitelerinin (push ebp;ret/jmp ebp) taranması → site→boru tablosu",
+    "(isteğe bağlı) MOB rehberinin PDF/e-kitap haline getirilmesi"
+  ]
+}

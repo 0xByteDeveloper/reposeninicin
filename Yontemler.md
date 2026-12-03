@@ -2002,3 +2002,65 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: 'aranamayan uzay' için yoğunluk matematiği + 'aranabilen ankra
   alt-aile' tam sayımı İKİSİ BİRLİKTE hüküm verir; tek başına ankra, aile
   dışı hacmi temsil etmez, tek başına matematik empirik doğrulama taşımaz.
+
+## YÖNTEM Y155 — MİNİ-HOST SÜRÜCÜSÜ (el-sıkışma yakalama + anlık görüntü geri-yükleme senaryo süpürmesi) (V388)
+- Sorun: DLL karar geçince akışı DLL-dışı adrese (0x042bb869) devrediyor —
+  host ikilisi elimizde yok; 'host oradaysa DLL ne yapardı' sorusu canlı
+  test edilemiyor.
+- Çare: harness kod kancasına SÜRÜCÜ modu: (1) hedef EIP ilk kez görülünce
+  SÖZLEŞME yakalanır (tüm yazmaçlar + yığın tepe 4 dword) + TÜM eşlenmiş
+  bölgelerin anlık görüntüsü (bolgeler() listesi + yazmaçlar + EFLAGS);
+  (2) her senaryo: anlık görüntü GERİ YÜKLENİR (mem_write yazmaları kancayı
+  tetiklemez — API yazması), VIP'e dispatch edilir (devam-tipi: anahtar da
+  evrimleştirilir; giriş-tipi: ham giriş), talimat-butçesi + duvar-saati
+  korumasıyla çalışır; (3) olaylar insn-ARALIĞIYLA senaryoya atfedilir
+  (isim-yuvası okuma sayfa-indeksli aralık tablosuyla — 521 yuva × okuma
+  kancası O(1)); (4) rapor her senaryo sonunda ARTIMLI yazılır (süreç
+  ölürse veri kalır).
+- Kanıt: v388a — sözleşme v379a ile birebir; 43 senaryo/1.19M talimat;
+  FETCH hatası sayfayı eşle+içine jmp-rel32 yaz tekniğiyle senaryo-sonuna
+  yönlendirilir (unicorn'da reg_write(EIP)+return True FETCH'te ÇALIŞMAZ —
+  UC_ERR_MAP; map+jmp ÇALIŞIR — mikro-testle kanıtlandı).
+- Ders: kanca bağlı-metodu yakalar — ATTRIBUTE ataması kancayı DEĞİŞTİRMEZ
+  (hook_del+hook_add gerek; v373_diff'in eski IAT-TEMBEL FETCH yolu bu
+  yüzden V378'den beri ÖLÜ KODDU — V388'de bulundu ve düzeltildi).
+
+## YÖNTEM Y156 — VM DISPATCH ÇEKİRDEĞİNİN YENİDEN ÜRETİMİ (δ-boru + imaj-içi iniş filtresi) (V388)
+- Sorun: el-sıkışmanın TASARIM mi tesadüf mü olduğu; host'un zinciri
+  sürdürüp sürdürmediği sayısal olarak test edilmeli.
+- Çare: (1) ring'lerden [esi]/[edi]-kaynaklı dispatch boru-hattı KATALOGU
+  çıkarılır (mov R,[esi|edi] → R-operasyonları (sub/add/xor/rol/ror/not/neg/
+  dec/inc/lea[R±imm]) → xor ebx,R → add ebp,R; 1,047 dispatch → 67 tekil
+  boru); (2) delta akışı runtime dump'tan okunur ([ESI], [ESI-4], ...);
+  (3) δ = boru([ESI] ⊕ k) TAM YENİDEN ÜRETİLİR — el-sıkışma δ'sı
+  (0xf36f0eea) k=0x79d9bb98 ile birebir üretildi, borunun İÇİNDE verdict
+  sabiti 0x5c454bb9 (cmp konumu) görüldü → mekanizma uçtan uca kanıtlandı;
+  (4) aday üretimi: [ESI-4k] ⊕ EBX_el-sıkışma × katalog → EBP+δ imaj-içi
+  (GERÇEK SizeOfImage ile — bölge sabiti değil!) iniş filtresi.
+- Kanıt: c-kanal/b-kanal ayrımı aynı dispatch'te: doğal anahtar VIP=
+  0x106da258 (fail, imaj içi), düzeltilmiş anahtar VIP=0x042bb869 (host) —
+  anahtar → delta → VIP zinciri mekanizmanın kendisi.
+- Ders: 'çatal noktası' bir veri değil bir FORMÜLDÜR; formülü yeniden
+  üretebiliyorsan çatalın her kolunu sentetik olarak da üretebilirsin.
+
+## YÖNTEM Y157 — PROTOKOL ELİMİNASYONU (canlı senaryolarla hipotez sınıfı eleme) (V388)
+- Sorun: 'host ne yapar' sorusu bilinmez; ama YAPMADIĞI şeyler canlı
+  senaryolarla elenebilir — negatif sonuçlar da karakterizasyondur.
+- Çare: hipotez sınıfları tek tek canlı test edilir:
+  (a) DÖNÜŞ: yığın yazma geçmişi (son_yazma) ile el-sıkışma anındaki yığın
+      değerlerinin KÖKENİ araştırılır — [ESP]=0 @#128,059,478, [ESP+4]=
+      0x1058d892 (çöp 'pop ss' kodu, doğal koşulda hiç yürütülmedi)
+      @#128,064,618 → VM artıkları, protokol değil → dönüşsüz;
+  (b) ZİNCİR-DEVAM: [ESI-4/-8/-12] × 67 boru → imaj-içi aday canlı
+      denenir (null-yürüyüş çıktı) → host zinciri sürdürmüyor;
+  (c) TEK-GİRİŞ: sıcak handler'lar + referans handler'lar 43 senaryo →
+      0 isim-okuma/0 modül-okuma/0 API; girişler dispatch'siz dar döngülerde;
+  (d) NATIVE PAYLOAD: .text/.rdata/.data tüm kanallarda sıfır-bayt
+      (anti-dump bölüm düzeyi) → çağrılacak kod yok.
+- Kanıt: v388a süpürmesi + v388_1b eliminasyon zinciri → 'kalan ~516 tembel
+  isim yalnız host'un taze VM bağlamıyla (VIP+anahtar+akış) çözülür' hükmü
+  gözlemlerle kapatıldı.
+- Ders: eksik ikilinin DAVRANIŞINI taklit edemiyorsan, davranış UZAYINI
+  ele — her elenen sınıf, protokolün karakterizasyonuna bir satır ekler;
+  'yapısal olarak imkânsız' hükmü ancak dört bağımsız sınıfın canlı
+  eliminasyonuyla söylenebilir.

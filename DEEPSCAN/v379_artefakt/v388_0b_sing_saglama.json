@@ -1,0 +1,137 @@
+{
+ "kapsam": {
+  "yurutme_olayi": 60,
+  "ayrik_talimat": 30,
+  "kapli_bayt": 90
+ },
+ "profil": {
+  "duzeltilmis": {
+   "kirici": 13014,
+   "akis": 3060,
+   "operand": 6874,
+   "notr": 2
+  },
+  "v387_hatali": {
+   "kirici": 13104,
+   "akis": 3060,
+   "operand": 6874,
+   "notr": 2
+  },
+  "etki": "kozmetik — hüküm değişmiyor"
+ },
+ "kapali_bicim": {
+  "final_tamami": 41676430.5,
+  "final_3/3_yurutulen": 453.5,
+  "final_2/3_yurutulen": 60718.9,
+  "final_1/3_yurutulen": 2678455.2,
+  "final_0/3_yurutulen": 38936802.8,
+  "ara_durum_toplam": 41863974407.7
+ },
+ "etab_dogrulama": "6/6",
+ "ayna_mitm": {
+  "gozlenen": 464,
+  "v387": 464,
+  "beklenen": 453.5
+ },
+ "uclari_arasi": {
+  "keyed": "464/464",
+  "duz_crc": "464/464"
+ },
+ "suzgec": {
+  "tam_notr": 0,
+  "beklenen_tam_notr": 0.0,
+  "notr_veya_operand": 10,
+  "beklenen_notr_veya_operand": 11.4,
+  "sinif_dagilimi": {
+   "kirici → kirici → operand": 59,
+   "kirici → kirici → kirici": 67,
+   "kirici → operand → operand": 42,
+   "operand → kirici → kirici": 36,
+   "kirici → kirici → akis": 49,
+   "operand → operand → akis": 9,
+   "kirici → operand → kirici": 48,
+   "operand → operand → kirici": 22,
+   "kirici → operand → akis": 20,
+   "operand → kirici → operand": 13,
+   "operand → operand → operand": 10,
+   "kirici → akis → operand": 15,
+   "kirici → akis → kirici": 17,
+   "operand → akis → operand": 8,
+   "kirici → akis → akis": 9,
+   "operand → akis → kirici": 7,
+   "akis → operand → operand": 3,
+   "akis → operand → kirici": 5,
+   "akis → kirici → kirici": 2,
+   "akis → kirici → akis": 3,
+   "operand → kirici → akis": 14,
+   "akis → kirici → operand": 1,
+   "operand → akis → akis": 3,
+   "akis → akis → akis": 1,
+   "akis → operand → akis": 1
+  }
+ },
+ "ara_durum_beklenti": [
+  {
+   "adim": 4000,
+   "m_k": 90,
+   "beklenen": 453.5
+  },
+  {
+   "adim": 3900,
+   "m_k": 74,
+   "beklenen": 250.3
+  },
+  {
+   "adim": 3800,
+   "m_k": 74,
+   "beklenen": 250.3
+  },
+  {
+   "adim": 3600,
+   "m_k": 74,
+   "beklenen": 250.3
+  }
+ ],
+ "hukum": "V387 GÖREV-2 BAĞIMSIZ SAĞLAMA: DOĞRULANDI — ayna-MITM 464↔464, tüm 464 vuruş uçtan-uca (keyed+düz-CRC), ETAB yayılım matematiği doğrudan doğrulandı, kapalı-form sayıları birebir. İKİ DÜZELTME: (1) profil özeti δ=0 hayalet girdileri içeriyordu (kirici 13,104→13,014; kozmetik), (2) kapsam etiketi \"60 talimat\" aslında 60 yürütme-olayı / 30 ayrık talimat. Hüküm DEĞİŞMEDİ: üç-bayt sınıfı DIŞLANDI — fark ≥4-bayt/yapısal.",
+ "rapor": [
+  "bölge düz-CRC = MODEL_FINAL 0x1ab8c464 ✓ (taban sağlam)",
+  "",
+  "B) KAPSAM: yürütme-OLAYLARI (insn,addr çiftleri) = 60 · AYRIK talimat adresi = 30 · kaplı bayt = 90",
+  "   → V386 \"30 talimat/90 bayt\" ile V387 log \"60 talimat/90 bayt\" çelişkisi ÇÖZÜLDÜ: 60 = yürütme olayı, 30 = ayrık talimat — v387_2 log satırındaki \"talimat\" etiketi \"olay\" olmalıydı (rapor sayılarını etkilemiyor: EX=90 bayt her iki tarafta aynı)",
+  "",
+  "C) PROFİL (δ=0 DÜZELTİLMİŞ — yalnız δ∈[1,255]):",
+  "   düzeltilmiş: {'kirici': 13014, 'akis': 3060, 'operand': 6874, 'notr': 2} (toplam 22,950 = 90×255 ✓)",
+  "   V387 değeri: {'kirici': 13104, 'akis': 3060, 'operand': 6874, 'notr': 2} (toplam 23,040 = 90×256 — HATA: δ=0 girdileri \"kirici\" olarak sayılmış)",
+  "   → kirici farkı: 90 = tam olarak 90 hayalet δ=0 — KOZMETİK hata; sınıflama/beklentiler δ∈[1,255] kullandığından hüküm DEĞİŞMİYOR",
+  "yayılım tablosu (0 sn) — TARGET=0x7030a0b9",
+  "",
+  "A) KAPALI-BİÇİM yeniden hesap ↔ V387 JSON:",
+  "   final_tamami          :     41,676,430.5 ↔     41,676,430.5 ✓",
+  "   final_3/3_yurutulen   :            453.5 ↔            453.5 ✓",
+  "   final_2/3_yurutulen   :         60,718.9 ↔         60,718.9 ✓",
+  "   final_1/3_yurutulen   :      2,678,455.2 ↔      2,678,455.2 ✓",
+  "   final_0/3_yurutulen   :     38,936,802.8 ↔     38,936,802.8 ✓",
+  "   ara_durum_toplam      : 41,863,974,407.7 ↔ 41,863,974,407.7 ✓",
+  "",
+  "D) ETAB DOĞRUDAN DOĞRULAMA (yamalı bölge tam-CRC ↔ yayılım):",
+  "   p=2544 δ=1: tam-CRC 0xf84a1e3f ↔ MODEL_FINAL⊕E 0xf84a1e3f ✓",
+  "   p=2544 δ=255: tam-CRC 0xcba64ad5 ↔ MODEL_FINAL⊕E 0xcba64ad5 ✓",
+  "   p=2589 δ=77: tam-CRC 0x9709ad25 ↔ MODEL_FINAL⊕E 0x9709ad25 ✓",
+  "   p=3976 δ=1: tam-CRC 0xf2af54c5 ↔ MODEL_FINAL⊕E 0xf2af54c5 ✓",
+  "   p=3976 δ=254: tam-CRC 0xcf9e5567 ↔ MODEL_FINAL⊕E 0xcf9e5567 ✓",
+  "   p=2549 δ=200: tam-CRC 0x29265ac9 ↔ MODEL_FINAL⊕E 0x29265ac9 ✓",
+  "",
+  "E) AYNA-MITM ((j,k)+i): 464 çözüm (6 sn) — v387 değeri 464 · beklenti 453.5 (1.023×)",
+  "F) TÜM vuruşlar uçtan-uca (464): keyed 464/464 · düz-CRC 464/464 (1 sn)",
+  "",
+  "G) SÜZGEÇ + beklentiler (yeniden):",
+  "   tam-NÖTR 0 (beklenen ≈ 0.00) · nötr+operand 10 (beklenen ≈ 11.4)",
+  "   V387: tam-NÖTR 0 (≈0.00) · nötr+operand 10 (≈11.4) — TUTARLI ✓",
+  "   ara-durum adım 4000: m_k=90 → beklenti 453.5 (V387: {\"adim\": 4000, \"m_k\": 90} ile tutarlı)",
+  "   ara-durum adım 3900: m_k=74 → beklenti 250.3 (V387: {\"adim\": 3900, \"m_k\": 74} ile tutarlı)",
+  "   ara-durum adım 3800: m_k=74 → beklenti 250.3 (V387: {\"adim\": 3800, \"m_k\": 74} ile tutarlı)",
+  "   ara-durum adım 3600: m_k=74 → beklenti 250.3 (V387: {\"adim\": 3600, \"m_k\": 74} ile tutarlı)",
+  "",
+  "HÜKÜM: V387 GÖREV-2 BAĞIMSIZ SAĞLAMA: DOĞRULANDI — ayna-MITM 464↔464, tüm 464 vuruş uçtan-uca (keyed+düz-CRC), ETAB yayılım matematiği doğrudan doğrulandı, kapalı-form sayıları birebir. İKİ DÜZELTME: (1) profil özeti δ=0 hayalet girdileri içeriyordu (kirici 13,104→13,014; kozmetik), (2) kapsam etiketi \"60 talimat\" aslında 60 yürütme-olayı / 30 ayrık talimat. Hüküm DEĞİŞMEDİ: üç-bayt sınıfı DIŞLANDI — fark ≥4-bayt/yapısal."
+ ]
+}

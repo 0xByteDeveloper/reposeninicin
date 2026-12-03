@@ -1,0 +1,120 @@
+{
+ "ring_butunluk": {
+  "kayit": 400000,
+  "ilk": 118564339,
+  "son": 128178766,
+  "monotonik": true,
+  "pencere_motor": 175452,
+  "pencere_canli": 175452
+ },
+ "birebir": {
+  "es_kayit": 175452,
+  "toplam_motor": 175452,
+  "toplam_canli": 175452,
+  "yalniz_motor": 0,
+  "yalniz_canli": 0,
+  "icerik_farki": 0
+ },
+ "sifir_yazma": {
+  "sayfa_sayaci": 0,
+  "son_yazma": 0,
+  "olay_yazma": 0
+ },
+ "deger_doldurma": {
+  "dump_ici": 399767,
+  "dump_disi": 233,
+  "hata": 0,
+  "bolum_dagilimi": {
+   ".retard1": 399767,
+   ".rsrc": 233
+  }
+ },
+ "boyut_dagilimi": {
+  "motor": {
+   "4": 113464,
+   "1": 60200,
+   "2": 1788
+  },
+  "canli": {
+   "4": 113464,
+   "1": 60200,
+   "2": 1788
+  },
+  "rapor_iddia_ok": true
+ },
+ "mbw_bolge": {
+  "motor": 1379,
+  "canli": 1379,
+  "birebir": true
+ },
+ "determinizm": {
+  "keylog": {
+   "m_vs_l": true,
+   "m_vs_m1": true,
+   "bayt": 179141
+  },
+  "son_yazma": {
+   "m_vs_l": true,
+   "m_vs_m1": true,
+   "bayt": 10615478
+  },
+  "son_okuma": {
+   "m_vs_l": true,
+   "m_vs_m1": true,
+   "bayt": 10079804
+  },
+  "eips": {
+   "m_vs_l": true,
+   "m_vs_m1": true,
+   "bayt": 161728
+  },
+  "api": {
+   "m_vs_l": true,
+   "m_vs_m1": true,
+   "bayt": 1007
+  }
+ },
+ "hukum": "V387 GÖREV-1 BAĞIMSIZ SAĞLAMA: TAM DOĞRULANDI — 175,452/175,452 birebir (bağımsız algoritma), 0-yazma değişmezliği üç kaynaktan, değer-doldurma 400k/400k bayt-düzeyi, ring bütünlüğü, boyut dağılımı, MBW bölgesi, determinizm 5/5 + koşu-çapraz 5/5 — V387 img-kanıtı iddiaları geçerli.",
+ "rapor": [
+  "yüklendi: motor 175,452 · canlı 400,000",
+  "",
+  "S4) RİNG BÜTÜNLÜĞİ:",
+  "   canlı kayıt: 400,000 (beklenen 400,000) ✓",
+  "   ilk insn #118,564,339 (beklenen #118,564,339) · son #128,178,766 (beklenen #128,178,766)",
+  "   uçlar: ✓",
+  "   insn monotonik (sarmasız): ✓",
+  "   pencere #123,200,030-#128,178,817: motor 175,452 · canlı 175,452 ✓",
+  "",
+  "S1) BAĞIMSIZ BİREBİR KARŞILAŞTIRMA (sıralı iki-işaretçili birleştirme):",
+  "   kayıt-düzeyi: 175,452/175,452 birebir · yalnız-motor 0 · yalnız-canlı 0 · içerik-farkı 0",
+  "",
+  "S2) 0-YAZMA DEĞİŞMEZLİĞİ (lazy-değerin temeli) — üç kaynak:",
+  "   a) sayfa_yazma sayaçları: imaj bölgesinde 0 sayfa ✓ 0-yazma",
+  "   b) son_yazma (200k): imaj bölgesine 0 yazma ✓",
+  "   c) olay_yazma (olay anı): imaj bölgesine 0 yazma ✓",
+  "",
+  "S3) DEĞER-DOLDURMA DOĞRULAMASI (img_okuma değerleri ↔ koşu-sonu bellek):",
+  "   dump uzunluğu: 0xc00000 bayt (imaj 0xc020e9 — .reloc/.rsrc döküm dışı)",
+  "   döküm-içi 399,767 kayıt: 0 değer-uyuşmazlığı ✓",
+  "   döküm-dışı (.reloc/.rsrc) 233 kayıt — bu kayıtlar motor-birebir karşılaştırmasıyla (0 değer-farkı) kanıtlı; dump kesikliği denetim kısıtıdır",
+  "   bölüm dağılımı (400k): {'.retard1': 399767, '.rsrc': 233}",
+  "",
+  "S5) BOYUT DAĞILIMI (pencere içi):",
+  "   motor: {1: 60200, 2: 1788, 4: 113464}",
+  "   canlı: {1: 60200, 2: 1788, 4: 113464}",
+  "   motor toplam: 175,452 · 4-bayt 113,464 · 1-bayt 60,200 · 2-bayt 1,788",
+  "   dağılımlar aynı: ✓",
+  "   V387 rapor iddiasıyla (113,464/60,200/1,788): ✓",
+  "",
+  "MBW/FL/MAGIC_RET bölgesi (#128,141,565+): motor 1,379 · canlı 1,379 · birebir True",
+  "",
+  "S6) DETERMİNİZM + KOŞU-ÇAPRAZ (yeniden dosya karşılaştırması):",
+  "   keylog    : m↔l ✓ · m↔m₁ ✓ (179,141 bayt)",
+  "   son_yazma : m↔l ✓ · m↔m₁ ✓ (10,615,478 bayt)",
+  "   son_okuma : m↔l ✓ · m↔m₁ ✓ (10,079,804 bayt)",
+  "   eips      : m↔l ✓ · m↔m₁ ✓ (161,728 bayt)",
+  "   api       : m↔l ✓ · m↔m₁ ✓ (1,007 bayt)",
+  "",
+  "HÜKÜM: V387 GÖREV-1 BAĞIMSIZ SAĞLAMA: TAM DOĞRULANDI — 175,452/175,452 birebir (bağımsız algoritma), 0-yazma değişmezliği üç kaynaktan, değer-doldurma 400k/400k bayt-düzeyi, ring bütünlüğü, boyut dağılımı, MBW bölgesi, determinizm 5/5 + koşu-çapraz 5/5 — V387 img-kanıtı iddiaları geçerli."
+ ]
+}

@@ -988,11 +988,15 @@ def main():
             stack16 = b''
         with open(os.path.join(OUTDIR, f'{TAG}_olay_yigin.bin'), 'wb') as f:
             f.write(stack16)
-        # ring → disasm dök (son 120k talimat)
+        # ring → dök (son 120k talimat) — V388 RAWRING: disasm yerine ham (insn,addr)
+        RAWRING = os.environ.get('V373_RAWRING', '0') == '1'
         with open(os.path.join(OUTDIR, f'{TAG}_olay_ring.txt'), 'w') as f:
             f.write(f"# OLAY: {tipi} insn={h.insn:,} metin={metin!r}\n")
             f.write(f"# regs: {r}\n")
             for n, a in list(V3['ring_eip'])[-120000:]:
+                if RAWRING:
+                    f.write(f"#{n} 0x{a:08x}\n")
+                    continue
                 try:
                     i2 = next(md32.disasm(bytes(uc.mem_read(a, 12)), a))
                     f.write(f"#{n} 0x{a:08x}: {i2.mnemonic} {i2.op_str}\n")
@@ -1077,6 +1081,16 @@ def main():
     oncelikli_dokum = dict(ongate=False, songate=False)
 
     def on_rd(uc, access, address, size, value, ud):
+        # V388: senaryo içi isim-yuvası + modül-okuma izleme (el-sıkışma sonrası)
+        if HOST['aktif'] and HOST['anlik'] is not None:
+            if 0x74000000 <= address < 0x7C000000:
+                HOST['anlik']['mod_okuma'] += 1
+            _ls = ISIM_SAYFA.get(address >> 12)
+            if _ls:
+                for (_lo, _hi, _ad) in _ls:
+                    if _lo <= address < _hi:
+                        HOST['anlik']['isim_okuma'].append((h.insn, hex(address), _ad))
+                        break
         # V387: İMAJ-BÖLGESİ KAYIT-DÜZEYİ OKUMA — motor img_read modelinin canlı karşıtı
         # (UC_HOOK_MEM_READ talimat-fetch'te tetiklenmez → yalnız VERİ okumaları;
         #  motor tarafında da fetch'ler img_read_kur'dan geçer, mem_read'a girmez)
@@ -1250,6 +1264,47 @@ def main():
     orig_mem_invalid = h._on_mem_invalid
 
     def mem_invalid(uc, access, address, size, value, ud):
+        # V388: senaryo modunda FETCH hatası = sayfayı eşle + içine jmp yaz
+        # (TEST: reg_write(EIP)+return True FETCH'te ÇALIŞMAZ — UC_ERR_MAP;
+        #  sayfa eşle + jmp rel32 yaz + return True ÇALIŞIR)
+        if HOST['aktif']:
+            if access in (UC_MEM_FETCH_UNMAPPED, UC_MEM_FETCH_PROT):
+                eip = uc.reg_read(UC_X86_REG_EIP)
+                hedef = None
+                if eip in getattr(h, 'iat_ters', {}):
+                    slot = h.iat_ters[eip]
+                    deger, dll, fname = h.iat_dosya[slot]
+                    hedef = h._make_shim(dll, fname)
+                    uc.mem_write(slot, struct.pack('<I', hedef))
+                    log_yaz(f"[V388][IAT-TEMBEL] senaryo FETCH: {dll}!{fname} → shim 0x{hedef:08x}")
+                if hedef is None:
+                    hedef = HOST['sayfa'][0]     # mini-host sayfa-başı = senaryo-son işaretçisi
+                pg = address & ~0xFFF
+                try:
+                    uc.mem_map(pg, 0x1000)
+                    HOST['harita'].append(pg)
+                except Exception:
+                    pass
+                try:
+                    rel = (hedef - (address + 5)) & 0xFFFFFFFF
+                    uc.mem_write(address, b'\xE9' + struct.pack('<I', rel))
+                    log_yaz(f"[V388] senaryo FETCH-hatası 0x{address:08x} → jmp 0x{hedef:08x} "
+                            f"(senaryo{' sonlanıyor' if hedef == HOST['sayfa'][0] else ' IAT-shim'})")
+                except Exception as _e:
+                    log_yaz(f"[V388] jmp yazma hatası: {_e} — emu durduruluyor")
+                    uc.emu_stop()
+                return True
+            # veri hatası: sayfayı BİZ eşleyelim (izlenebilir — senaryo sonunda kaldırılır)
+            # akış butce/süre korumasıyla sınırlı kalır
+            pg = address & ~0xFFF
+            try:
+                uc.mem_map(pg, 0x1000)
+                HOST['harita'].append(pg)
+            except Exception:
+                pass
+            log_yaz(f"[V388] senaryo veri-hatası 0x{address:08x} (access={access}) — "
+                    f"sayfa eşlendi (izlenebilir)")
+            return True
         if access in (UC_MEM_FETCH_UNMAPPED, UC_MEM_FETCH_PROT):
             eip = uc.reg_read(UC_X86_REG_EIP)
             if eip in getattr(h, 'iat_ters', {}):
@@ -1263,7 +1318,13 @@ def main():
         if h.insn > 139_000_000 and len(iz['map_olay']) < 200:
             iz['map_olay'].append((h.insn, address, access))
         return orig_mem_invalid(uc, access, address, size, value, ud)
-    h._on_mem_invalid = mem_invalid
+    # V388 düzeltmesi: kanca bağlı-metodu yakalar — ATTRIBUTE ataması yetmez!
+    # (eski IAT-TEMBEL FETCH kodu bu yüzden hiç tetiklenmemişti — ölü koddu)
+    try:
+        h.uc.hook_del(h.hook_mem)
+    except Exception:
+        pass
+    h.hook_mem = h.uc.hook_add(UC_HOOK_MEM_INVALID, mem_invalid)
 
     # --- sysenter + int kancaları ---
     if exc_acik:
@@ -1388,10 +1449,173 @@ def main():
     # --- kod kancası: MAGIC + HG köprüsü + orijinal ---
     orig = h._on_code
 
+    # ================= V388: MİNİ-HOST SÜRÜCÜSÜ =================
+    # El-sıkışma (EIP=0x042bb869) yakalanır → sözleşme + tam anlık görüntü →
+    # senaryo süpürmesi: her senaryo anlık görüntüden geri yüklenir, VIP'e
+    # dispatch edilir, butce kadar talimat çalışır; isim-çözümleme olayları
+    # (isim-yuvası okuma, modül-ihracat yürüyüşü, stub-yazma, API çağrısı)
+    # insn-aralığıyla senaryoya atfedilir.
+    V388_HOST = os.environ.get('V388_HOST', '0') == '1'
+    V388_BUTCE = int(os.environ.get('V388_HOSTBUTCE', '80000'))
+    V388_SURE = float(os.environ.get('V388_SURE', '4'))   # senaryo başına duvar-saati koruması (sn)
+    _mh_env = os.environ.get('V373_MINIHOST', '')
+    MH_ADDR = int(_mh_env, 16) if _mh_env else 0
+    HOST = dict(aktif=False, basladi=False, bitti=False, idx=-1, insn=0,
+                senaryolar=[], kayitlar=[], anlik=None, snapshot=None,
+                sozlesme=None, eip_set=None, harita=[],
+                sayfa=(MH_ADDR & ~0xFFF, (MH_ADDR & ~0xFFF) + 0x2000))
+    ISIM_SAYFA = {}      # sayfa → [(lo, hi, ad), ...] — 521 isim yuvası
+    if V388_HOST:
+        try:
+            _env = json.load(open('/home/z/my-project/download/mob_isim_envanteri.json'))
+            for (_a, _bolum, _ad, _uz) in _env:
+                _lo, _hi = int(_a, 16), int(_a, 16) + _uz
+                ISIM_SAYFA.setdefault(_lo >> 12, []).append((_lo, _hi, _ad))
+            log_yaz(f"[V388] isim envanteri: {len(_env)} yuva / {len(ISIM_SAYFA)} sayfa izlemeye alındı")
+        except Exception as _e:
+            log_yaz(f"[V388] isim envanteri hatası: {_e}")
+        try:
+            _sen = json.load(open(os.environ.get(
+                'V388_SENARYOLAR', '/home/z/my-project/scripts/v388_host_senaryolar.json')))
+            HOST['senaryolar'] = ([dict(tip='devam', **s) for s in _sen.get('devam_adaylari', [])]
+                                  + [dict(tip='giris', **s) for s in _sen.get('handler_girisleri', [])])
+            log_yaz(f"[V388] MİNİ-HOST SÜRÜCÜSÜ: {len(HOST['senaryolar'])} senaryo · "
+                    f"butce {V388_BUTCE:,} insn/senaryo · el-sıkışma 0x{MH_ADDR:08x}")
+        except Exception as _e:
+            log_yaz(f"[V388] senaryo yükleme hatası: {_e}")
+            V388_HOST = False
+
+    _REGMAP32 = {r: getattr(sys.modules['unicorn.x86_const'], f'UC_X86_REG_{r}')
+                 for r in ['EAX', 'EBX', 'ECX', 'EDX', 'ESI', 'EDI', 'EBP', 'ESP', 'EIP']}
+
+    def host_snapshot_al(uc):
+        bol = [(b, bytes(uc.mem_read(b, s))) for (b, s) in bolgeler(h)]
+        regs = {r: uc.reg_read(k) for r, k in _REGMAP32.items()}
+        return (bol, regs, uc.reg_read(UC_X86_REG_EFLAGS))
+
+    def host_geri_yukle(uc):
+        bol, regs, efl = HOST['snapshot']
+        for (b, data) in bol:
+            try:
+                uc.mem_write(b, data)
+            except Exception:
+                pass
+        for r, k in _REGMAP32.items():
+            uc.reg_write(k, regs[r])
+        uc.reg_write(UC_X86_REG_EFLAGS, efl)
+
+    def host_senaryo_baslat(uc, idx):
+        host_geri_yukle(uc)
+        s = HOST['senaryolar'][idx]
+        vip = int(s['vip'], 16)
+        # VIP eşlenmiş mi? (eslenmemiş aday = atla, kaydet)
+        try:
+            uc.mem_read(vip, 1)
+        except Exception:
+            kayit = dict(idx=idx, ad=s.get('ad'), tip=s.get('tip'), vip=s.get('vip'),
+                         neden='eslenmemis-vip', insn=0, bas_insn=h.insn, son_insn=h.insn,
+                         isim_okuma_say=0, isimler=[], mod_okuma=0, eip_cesit=0,
+                         son_eip=s.get('vip'), son_ebx='-', son_esi='-')
+            HOST['kayitlar'].append(kayit)
+            log_yaz(f"[V388] ▶ senaryo {idx+1}/{len(HOST['senaryolar'])}: {s['ad']} "
+                    f"VIP 0x{vip:08x} — EŞLENMEMİŞ, atlandı")
+            host_rapor_yaz()
+            if idx + 1 >= len(HOST['senaryolar']):
+                HOST['bitti'] = True
+                log_yaz("[V388] SÜPÜRME TAMAM (tümü atlandı)")
+                uc.emu_stop()
+            else:
+                host_senaryo_baslat(uc, idx + 1)
+            return
+        if s['tip'] == 'devam':
+            uc.reg_write(UC_X86_REG_EBX, int(s['anahtar_sonraki'], 16))
+        uc.reg_write(UC_X86_REG_EBP, vip)
+        uc.reg_write(UC_X86_REG_EIP, vip)
+        HOST.update(aktif=True, idx=idx, insn=0, eip_set=set(), harita=[],
+                    anlik=dict(bas_insn=h.insn, bas_t=time.time(), isim_okuma=[],
+                               mod_okuma=0, eip_ornek=[]))
+        log_yaz(f"[V388] ▶ senaryo {idx+1}/{len(HOST['senaryolar'])}: {s['tip']} {s['ad']} "
+                f"VIP 0x{vip:08x} @insn#{h.insn:,}")
+
+    def host_rapor_yaz():
+        try:
+            _hs = HOST['sozlesme']['insn'] if HOST['sozlesme'] else 0
+            json.dump(dict(sozlesme=HOST['sozlesme'], senaryolar=HOST['kayitlar'],
+                           api_insn=[(n, f, d, [hex(x) for x in a])
+                                     for (n, f, d, a) in V3['api_insn'] if n >= _hs],
+                           shim_yaz=[(n, hex(a), hex(v), hex(e))
+                                     for (n, a, v, e) in V3.get('shim_yaz', []) if n >= _hs],
+                           mod_okuma=[(n, hex(a), v, hex(e))
+                                      for (n, a, v, e) in V3.get('mod_reads', [])[:200000] if n >= _hs]),
+                      open(os.path.join(OUTDIR, f'{TAG}_host_rapor.json'), 'w'), indent=1)
+        except Exception as _e:
+            log_yaz(f"[V388] host raporu yazma hatası: {_e}")
+
+    def host_senaryo_bitir(uc, neden):
+        a = HOST['anlik'] or {}
+        s = HOST['senaryolar'][HOST['idx']] if HOST['idx'] >= 0 else {}
+        # senaryo sırasında eşlenen hata sayfalarını geri kaldır (çapraz bulaşma olmasın)
+        for pg in HOST.get('harita', []):
+            try:
+                uc.mem_unmap(pg, 0x1000)
+            except Exception:
+                pass
+        HOST['harita'] = []
+        kayit = dict(idx=HOST['idx'], ad=s.get('ad'), tip=s.get('tip'), vip=s.get('vip'),
+                     neden=neden, insn=HOST['insn'], bas_insn=a.get('bas_insn'),
+                     son_insn=h.insn,
+                     isim_okuma_say=len(a.get('isim_okuma', [])),
+                     isimler=sorted({x[2] for x in a.get('isim_okuma', [])})[:40],
+                     mod_okuma=a.get('mod_okuma', 0),
+                     eip_cesit=len(HOST['eip_set']) if HOST['eip_set'] else 0,
+                     son_eip=hex(uc.reg_read(UC_X86_REG_EIP)),
+                     son_ebx=hex(uc.reg_read(UC_X86_REG_EBX)),
+                     son_esi=hex(uc.reg_read(UC_X86_REG_ESI)))
+        HOST['kayitlar'].append(kayit)
+        log_yaz(f"[V388] ■ bitti: {s.get('ad')} · {neden} · {HOST['insn']:,} insn · "
+                f"isim-oku {kayit['isim_okuma_say']} · mod-oku {kayit['mod_okuma']} · "
+                f"EIP çeşit {kayit['eip_cesit']}")
+        host_rapor_yaz()          # artımlı — süreç ölürse veri kalır
+        HOST['aktif'] = False
+        if HOST['idx'] + 1 >= len(HOST['senaryolar']):
+            HOST['bitti'] = True
+            log_yaz(f"[V388] SÜPÜRME TAMAM: {len(HOST['kayitlar'])} senaryo — durduruluyor")
+            uc.emu_stop()
+        else:
+            host_senaryo_baslat(uc, HOST['idx'] + 1)
+
     def cb(uc, addr, size, ud):
         iz['ring'].append((h.insn, addr))
         if len(iz['ring']) > 400:
             iz['ring'].pop(0)
+        # ---- V388: mini-host sürücüsü ----
+        if V388_HOST and not HOST['bitti']:
+            if not HOST['basladi'] and addr == MH_ADDR:
+                regs = {r: uc.reg_read(k) for r, k in _REGMAP32.items() if r != 'EIP'}
+                try:
+                    _top = struct.unpack('<IIII', bytes(uc.mem_read(regs['ESP'], 16)))
+                except Exception:
+                    _top = (0, 0, 0, 0)
+                HOST['sozlesme'] = dict(insn=h.insn, **{k: hex(v) for k, v in regs.items()},
+                                        yigin=[hex(x) for x in _top])
+                HOST['snapshot'] = host_snapshot_al(uc)
+                HOST['basladi'] = True
+                log_yaz(f"[V388] ★ EL-SIKIŞMA YAKALANDI @insn#{h.insn:,}: "
+                        + ' '.join(f'{k}={v:#010x}' for k, v in regs.items())
+                        + f" · [ESP]=[{' '.join(hex(x) for x in _top[:2])}] — anlık görüntü alındı")
+                host_senaryo_baslat(uc, 0)
+                return
+            if HOST['aktif']:
+                pg0, pg1 = HOST['sayfa']
+                if pg0 <= addr < pg1:
+                    host_senaryo_bitir(uc, f'minihost-donus-0x{addr:08x}')
+                    return
+                HOST['insn'] += 1
+                if HOST['eip_set'] is not None:
+                    HOST['eip_set'].add(addr)
+                if HOST['insn'] >= V388_BUTCE or (time.time() - HOST['anlik']['bas_t']) > V388_SURE:
+                    host_senaryo_bitir(uc, 'butce' if HOST['insn'] >= V388_BUTCE else 'sure')
+                    return
         # V383: rdtsc-değer kancası (32-bit taraf) — önceki talimat rdtsc ise EAX/EDX yakala
         if IMGDUMP and h.insn in IMGDUMP and h.insn not in V3.get('imgdump_yapildi', set()):
             V3.setdefault('imgdump_yapildi', set()).add(h.insn)
@@ -1748,6 +1972,13 @@ def main():
     h.run(h.pe.entry_rva, max_insn=bütçe)
     log_yaz(f"\n[V372] bitti: insn={h.insn:,} ({time.time()-t0:.0f}s) crash={h.crash} "
             f"geçiş={st['gecis']} atlanan-seg={st['atlanan_seg']}")
+
+    # ---------- V388: MİNİ-HOST final raporu ----------
+    if V388_HOST:
+        host_rapor_yaz()
+        _sz = HOST['sozlesme']['insn'] if HOST['sozlesme'] else 0
+        log_yaz(f"[V388] MİNİ-HOST RAPORU: {len(HOST['kayitlar'])} senaryo · "
+                f"sözleşme insn #{_sz:,} → {TAG}_host_rapor.json")
 
     # ---------- V373: OLAY OLMADIYSA DA TAM DÖKÜM ----------
     if not V3['olay_oldu']:

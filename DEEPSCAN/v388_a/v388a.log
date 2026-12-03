@@ -1,0 +1,306 @@
+[V372] DLL=metin2-mobware-v3.dll BUILD=7601 yeni-ntdll=True istisna=True bütçe=140,000,000
+[K] IAT dolduruldu: 27 slot
+    0x105cd000 d3d11.dll                      D3D11CreateDeviceAndSwapChain
+    0x105cd008 SHLWAPI.dll                    PathStripPathA
+    0x105cd010 KERNEL32.dll                   GlobalFree
+    0x105cd018 USER32.dll                     GetWindowLongA
+    0x105cd020 GDI32.dll                      GetDeviceCaps
+    0x105cd028 SHELL32.dll                    Shell_NotifyIconA
+    0x105cd030 d3dx11_43.dll                  D3DX11CreateShaderResourceViewFromFileA
+    0x105cd038 IMM32.dll                      ImmAssociateContextEx
+    0x105cd040 D3DCOMPILER_43.dll             D3DCompile
+    0x105cd048 dwmapi.dll                     DwmExtendFrameIntoClientArea
+    0x105cd050 WTSAPI32.dll                   WTSSendMessageW
+    0x105cd058 KERNEL32.dll                   VirtualQuery
+    0x105cd060 USER32.dll                     GetProcessWindowStation
+    0x105cd068 KERNEL32.dll                   LocalAlloc
+    0x105cd06c KERNEL32.dll                   LocalFree
+    0x105cd070 KERNEL32.dll                   GetModuleFileNameW
+    0x105cd074 KERNEL32.dll                   GetProcessAffinityMask
+    0x105cd078 KERNEL32.dll                   SetProcessAffinityMask
+    0x105cd07c KERNEL32.dll                   SetThreadAffinityMask
+    0x105cd080 KERNEL32.dll                   Sleep
+    0x105cd084 KERNEL32.dll                   ExitProcess
+    0x105cd088 KERNEL32.dll                   FreeLibrary
+    0x105cd08c KERNEL32.dll                   LoadLibraryA
+    0x105cd090 KERNEL32.dll                   GetModuleHandleA
+    0x105cd094 KERNEL32.dll                   GetProcAddress
+    0x105cd09c USER32.dll                     GetProcessWindowStation
+    0x105cd0a0 USER32.dll                     GetUserObjectInformationW
+[V372] LDR girdileri taşındı: 22 modül → 0x7ffe2000+
+[V372] ntdll değişti: 1149 isim / 1729 fonksiyon, KiFastSystemCall=0x77c166b0, syscall stub=644
+[V372h] .UzA0 ENJEKSİYONU: 0x154000 RVA'ya 4,177,421 bayt (ilk 64KB'de 61,814 sıfır-olmayan) — SEH handler artık CANLI
+[V373] motor=V373Motor TAG=v388a SNAP=118000000+250000
+[V372] syscall tablosu: 322 SSN, 28 impl
+[V375] EIPS: 1 EIP kancalandı, pencere=[128,000,000,999,999,999]
+[V378] REGPATCH hazır: @#128,066,700 EBX ^= 0x8a231d78
+[V378] MODREAD: 0x75000000-0x7A000000 okumaları kaydediliyor (cap 150k)
+[V378] SHIMLOG: 1219 stub adresi izlenecek (değer=yazma)
+[V375] KEYLOG: EBX zinciri [128,090,000,999,999,999] + rdtsc siteleri
+[V373] HardError olay kancası kuruldu (SSN=0xd8)
+[V376] NAMELOG açık — modül/API isim string'leri çağrı anında dökülecek
+[V388] isim envanteri: 521 yuva / 385 sayfa izlemeye alındı
+[V388] MİNİ-HOST SÜRÜCÜSÜ: 43 senaryo · butce 30,000 insn/senaryo · el-sıkışma 0x042bb869
+[V379] MINIHOST: 0x042bb000+0x2000 eşlendi, ret (0xC3) dolduruldu — el-sıkışma 0x042bb869 artık yakalanabilir
+[K] EP: 0x1078777d, talimat bütçesi: 140,000,000
+[SEH] fs:[0] → 0x002f7fb4 @insn#17,284 (Next=0xffffffff, Handler=0x10172580)
+[V376-NAME] #87,853 GetModuleHandleA s0='kernel32.dll' s1=None arg0=0x2f7a50
+[V376-NAME] #106,239 GetModuleHandleA s0='ntdll.dll' s1=None arg0=0x2f7a50
+[V372g] BAĞLAM DÖKÜMÜ 'önce-kapı1' @insn#120,400,001: EAX=0x1060519e EBX=0xef340745 ECX=0x7c779fbc EDX=0x00000c1b ESI=0x00000083 EDI=0x106f10dc EBP=0x002f7b58 ESP=0x002f7a60 EIP=0x10721d70
+[HG1] geçiş: ESP=0x002f7a5c EAX=0x06008030 → 0x105617b0
+[HG1] RETF → 0x1074e9be (490,443 64-bit talimat)
+[HG1] geri: EIP=0x1074e9be ESP=0x002f7a64 EAX=0x00000030 (1.0s)
+[HG2] geçiş: ESP=0x002f7a5c EAX=0x00000007 → 0x10570956
+[HG2] RETF → 0x1057fa50 (541,052 64-bit talimat)
+[HG2] geri: EIP=0x1057fa50 ESP=0x002f7a64 EAX=0x00000047 (1.1s)
+[HG3] geçiş: ESP=0x002f7a5c EAX=0x002f7ac4 → 0x105eef62
+[HG3] RETF → 0x106b3586 (666,553 64-bit talimat)
+[HG3] geri: EIP=0x106b3586 ESP=0x002f7a64 EAX=0x00000025 (1.3s)
+[HG4] geçiş: ESP=0x002f7a5c EAX=0x00000028 → 0x10b746c1
+[HG4] RETF → 0x10bc6d50 (237,397 64-bit talimat)
+[HG4] geri: EIP=0x10bc6d50 ESP=0x002f7a64 EAX=0x00000027 (0.5s)
+[HG5] geçiş: ESP=0x002f7a5c EAX=0x0000000c → 0x10b746c1
+[HG5] RETF → 0x10bc6d50 (89,731 64-bit talimat)
+[HG5] geri: EIP=0x10bc6d50 ESP=0x002f7a64 EAX=0x0000000c (0.2s)
+[HG6] geçiş: ESP=0x002f7a5c EAX=0x00000001 → 0x10be5b50
+[HG6] RETF → 0x106fa116 (90,351 64-bit talimat)
+[HG6] geri: EIP=0x106fa116 ESP=0x002f7a64 EAX=0x0000000c (0.2s)
+[V372g] BAĞLAM DÖKÜMÜ 'sonra-kapı6' @insn#123,176,074: EAX=0x0000000c EBX=0x89bfb144 ECX=0x00000002 EDX=0x00000004 ESI=0x002f7b58 EDI=0x1056ed29 EBP=0x10b821da ESP=0x002f7a64 EIP=0x106fa116
+[V378] ★REGPATCH uygulandı @#128,066,700: EBX 0xf3faa6e0→0x79d9bb98
+[V388] ★ EL-SIKIŞMA YAKALANDI @insn#128,096,464: EAX=0x00000000 EBX=0x8ab6b572 ECX=0xf36f0eea EDX=0x28381adf ESI=0x10615b63 EDI=0x002f7104 EBP=0x042bb869 ESP=0x002f705c · [ESP]=[0x0 0x1058d892] — anlık görüntü alındı
+[V388] ▶ senaryo 1/43: devam katalog-x2 VIP 0x104aa207 @insn#128,096,464
+[V388] senaryo veri-hatası 0x00007f00 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo FETCH-hatası 0x00003000 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: katalog-x2 · minihost-donus-0x042bb000 · 6,126 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 6126
+[V388] ▶ senaryo 2/43: giris referans-0x106da258 VIP 0x106da258 @insn#128,102,590
+[V388] senaryo FETCH-hatası 0x0dedfbdd → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: referans-0x106da258 · minihost-donus-0x042bb000 · 65 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 65
+[V388] ▶ senaryo 3/43: giris referans-0x10bca97f VIP 0x10bca97f @insn#128,102,655
+[V388] senaryo veri-hatası 0x28381adf (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0x28382000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: referans-0x10bca97f · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 34
+[V388] ▶ senaryo 4/43: giris handler-x3306 VIP 0x105824db @insn#128,132,654
+[V388] senaryo veri-hatası 0xf36f0eea (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 5/43: giris handler-x3306 VIP 0x105824de @insn#128,162,653
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 6/43: giris handler-x3306 VIP 0x105824df @insn#128,192,652
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 7/43: giris handler-x3306 VIP 0x105824e1 @insn#128,222,651
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 8/43: giris handler-x3306 VIP 0x105824e4 @insn#128,252,650
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 9/43: giris handler-x3306 VIP 0x105824ea @insn#128,282,649
+[V388] senaryo veri-hatası 0x51dc93b4 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 10/43: giris handler-x3306 VIP 0x105824ed @insn#128,312,648
+[V388] senaryo veri-hatası 0x51dc93b4 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 11/43: giris handler-x3306 VIP 0x105824ee @insn#128,342,647
+[V388] senaryo veri-hatası 0x51dc93b4 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 12/43: giris handler-x3306 VIP 0x105824f5 @insn#128,372,646
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 13/43: giris handler-x3306 VIP 0x105824fa @insn#128,402,645
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 14/43: giris handler-x3306 VIP 0x105824fd @insn#128,432,644
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 15/43: giris handler-x3306 VIP 0x105824fe @insn#128,462,643
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 16/43: giris handler-x3306 VIP 0x10582500 @insn#128,492,642
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 17/43: giris handler-x3306 VIP 0x10582502 @insn#128,522,641
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 18/43: giris handler-x3306 VIP 0x1060b347 @insn#128,552,640
+[V388] senaryo veri-hatası 0xf36f0eeb (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 19/43: giris handler-x3306 VIP 0x1060b348 @insn#128,582,639
+[V388] senaryo veri-hatası 0xf36f0eea (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 20/43: giris handler-x3306 VIP 0x1060b34e @insn#128,612,638
+[V388] senaryo veri-hatası 0xf36f0eea (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 21/43: giris handler-x3306 VIP 0x1060b34f @insn#128,642,637
+[V388] senaryo veri-hatası 0xf36f0eea (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo veri-hatası 0xf36f1000 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x3306 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 18
+[V388] ▶ senaryo 22/43: giris handler-x391 VIP 0x10bc73e7 @insn#128,672,636
+[V388] ■ bitti: handler-x391 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 5
+[V388] ▶ senaryo 23/43: giris handler-x391 VIP 0x10bc73eb @insn#128,702,635
+[V388] ■ bitti: handler-x391 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 4
+[V388] ▶ senaryo 24/43: giris handler-x391 VIP 0x10bc73ed @insn#128,732,634
+[V388] ■ bitti: handler-x391 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 34
+[V388] ▶ senaryo 25/43: giris handler-x391 VIP 0x106db84c @insn#128,762,633
+[V388] ■ bitti: handler-x391 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 2
+[V388] ▶ senaryo 26/43: giris handler-x391 VIP 0x106db84d @insn#128,792,632
+[V388] senaryo veri-hatası 0x00007f9a (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo FETCH-hatası 0x00003000 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: handler-x391 · minihost-donus-0x042bb000 · 6,123 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 6123
+[V388] ▶ senaryo 27/43: giris handler-x378 VIP 0x10be9670 @insn#128,798,755
+[V388] ■ bitti: handler-x378 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 5
+[V388] ▶ senaryo 28/43: giris handler-x378 VIP 0x10be9674 @insn#128,828,754
+[V388] ■ bitti: handler-x378 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 38
+[V388] ▶ senaryo 29/43: giris handler-x378 VIP 0x10be9676 @insn#128,858,753
+[V388] ■ bitti: handler-x378 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 37
+[V388] ▶ senaryo 30/43: giris handler-x378 VIP 0x10613cd9 @insn#128,888,752
+[V388] ■ bitti: handler-x378 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 2
+[V388] ▶ senaryo 31/43: giris handler-x378 VIP 0x10613cda @insn#128,918,751
+[V388] senaryo veri-hatası 0x00007f9a (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo FETCH-hatası 0x00003000 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: handler-x378 · minihost-donus-0x042bb000 · 6,123 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 6123
+[V388] ▶ senaryo 32/43: giris handler-x291 VIP 0x10b77b24 @insn#128,924,874
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] ▶ senaryo 33/43: giris handler-x291 VIP 0x10b77b27 @insn#128,954,873
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] ▶ senaryo 34/43: giris handler-x291 VIP 0x10b77b2a @insn#128,984,872
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] ▶ senaryo 35/43: giris handler-x291 VIP 0x10b77b2c @insn#129,014,871
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] ▶ senaryo 36/43: giris handler-x291 VIP 0x10b77b32 @insn#129,044,870
+[V388] senaryo veri-hatası 0x51fd7828 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] ▶ senaryo 37/43: giris handler-x291 VIP 0x10b77b33 @insn#129,074,869
+[V388] senaryo veri-hatası 0x51fd7828 (access=19) — sayfa eşlendi (izlenebilir)
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] ▶ senaryo 38/43: giris handler-x291 VIP 0x10b77b3a @insn#129,104,868
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] ▶ senaryo 39/43: giris handler-x291 VIP 0x10b77b3b @insn#129,134,867
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] ▶ senaryo 40/43: giris handler-x291 VIP 0x10b77b41 @insn#129,164,866
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] ▶ senaryo 41/43: giris handler-x291 VIP 0x10b77b44 @insn#129,194,865
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] ▶ senaryo 42/43: giris handler-x291 VIP 0x10b77b49 @insn#129,224,864
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] ▶ senaryo 43/43: giris handler-x291 VIP 0x10b77b4a @insn#129,254,863
+[V388] ■ bitti: handler-x291 · butce · 30,000 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 20
+[V388] SÜPÜRME TAMAM: 43 senaryo — durduruluyor
+[K] Bitti: 129,284,862 talimat, 523.5s, crash=None
+[K] Son EIP: 0x10b77b49
+[K] Son 25 talimat:
+    0x10b77b33 [.UzA2] mov esi, dword ptr [esi*4 + 0x10780a9c]
+    0x10b77b3a [.UzA2] stc 
+    0x10b77b3b [.UzA2] cmp ebp, 0x5b7b21f2
+    0x10b77b41 [.UzA2] shr edx, 8
+    0x10b77b44 [.UzA2] cmp si, 0xb5d
+    0x10b77b49 [.UzA2] stc 
+    0x10b77b4a [.UzA2] xor edx, esi
+    0x10b77b4c [.UzA2] jmp 0x10758678
+    0x10758678 [.UzA2] inc eax
+    0x10758679 [.UzA2] test edx, 0x6b5b47e5
+    0x1075867f [.UzA2] clc 
+    0x10758680 [.UzA2] xor edx, 0x3c791347
+    0x10758686 [.UzA2] dec ecx
+    0x10758687 [.UzA2] jmp 0x10700575
+    0x10700575 [.UzA2] jne 0x10b77b24
+    0x10b77b24 [.UzA2] movzx esi, byte ptr [eax]
+    0x10b77b27 [.UzA2] test ah, 0xcd
+    0x10b77b2a [.UzA2] xor esi, edx
+    0x10b77b2c [.UzA2] and esi, 0xff
+    0x10b77b32 [.UzA2] stc 
+    0x10b77b33 [.UzA2] mov esi, dword ptr [esi*4 + 0x10780a9c]
+    0x10b77b3a [.UzA2] stc 
+    0x10b77b3b [.UzA2] cmp ebp, 0x5b7b21f2
+    0x10b77b41 [.UzA2] shr edx, 8
+    0x10b77b44 [.UzA2] cmp si, 0xb5d
+[K] Geçmiş bölüm dağılımı: {'.UzA2': 25}
+
+[V372] bitti: insn=129,284,862 (524s) crash=None geçiş=6 atlanan-seg=6
+[V388] MİNİ-HOST RAPORU: 43 senaryo · sözleşme insn #128,096,464 → v388a_host_rapor.json
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#129,284,862 metin='' — yığın+ring+yazma döküldü (EIP=0x10b77b49 ESP=0x002f705c) ***
+[V385] KOŞU-SONU yazma dökümü: 100,000 kayıt (son insn #128,918,751) → v388a_son_yazma.json
+[V386] KOŞU-SONU okuma dökümü: 100,000 kayıt (son insn #128,918,752) → v388a_son_okuma.json
+[V378] MODREAD: 77 modül okuması → v388a_mod_reads.json
+[V378] SHIMLOG: 26 stub-değerli yazma → v388a_shim_yaz.json
+[V373] snapshot: 46 adet → v388a_snap.bin (376,832 bayt)
+[V373] sayfa sayaçları: 1718 okunan / 2 yazılan sayfa → v388a_sayfa_okuma.json
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=129284862 metin=''
+[V373] OEP AVI: olay sonrası .text'e giriş YOK (deşifre tetiklenmedi)
+[V375] KEYLOG: 6 EBX değişimi → v388a_keylog.json
+[V375] API-INSN: 8 çağrı → v388a_api_insn.json
+[V376] NAMELOG: 2 isim çağrısı → v388a_namelog.json
+[V372] EAX (DllMain dönüş) = 0x000005dc
+[V372] İSTİSNA: dispatch=0 VEH=0 syscall=0
+[V372] BÖLÜM YAZMALARI (DEŞİFRE TESPİTİ): {'.retard0': (1, 1), '.retard1': (39948, 1)}
+[V372] son API'ler: ['kernel32.dll!LocalAlloc', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!IsWow64Process', 'kernel32.dll!GetModuleFileNameW', 'kernel32.dll!GetModuleFileNameW', 'user32.dll!GetProcessWindowStation', 'user32.dll!GetUserObjectInformationW']
+[V372g] KARAR PENCERESİ (100M-141.5M) imaj okumaları: {'.retard1': ('2,533,793 okuma', '354 sayfa'), '.retard0': ('1 okuma', '1 sayfa')}
+[V372g] en çok okunan 15 sayfa: [('0x1075d000', '1,083,123'), ('0x10b86000', '41,076'), ('0x106f0000', '39,616'), ('0x10703000', '36,388'), ('0x10572000', '33,757'), ('0x106f1000', '33,018'), ('0x10bcb000', '28,477'), ('0x1057d000', '28,350'), ('0x10780000', '17,997'), ('0x10607000', '15,688'), ('0x10615000', '14,436'), ('0x10702000', '13,594'), ('0x105d1000', '12,496'), ('0x1057c000', '11,844'), ('0x10741000', '10,800')]
+[V372f] IAT okuma/hijack olayları (31): [('#58,888', '0x105cd068'), ('#87,850', '0x105cd090'), ('#106,236', '0x105cd090'), ('#110,163,172', '0x105cd0a8'), ('#110,163,188', '0x105cd0a9'), ('#110,163,204', '0x105cd0aa'), ('#110,163,220', '0x105cd0ab'), ('#110,163,236', '0x105cd0ac'), ('#110,163,252', '0x105cd0ad'), ('#110,163,268', '0x105cd0ae'), ('#110,163,284', '0x105cd0af'), ('#110,163,300', '0x105cd0b0'), ('#110,163,316', '0x105cd0b1'), ('#110,163,332', '0x105cd0b2'), ('#110,163,348', '0x105cd0b3'), ('#110,163,364', '0x105cd0b4'), ('#110,163,380', '0x105cd0b5'), ('#110,163,396', '0x105cd0b6'), ('#110,163,412', '0x105cd0b7'), ('#110,163,428', '0x105cd0b8'), ('#110,163,444', '0x105cd0b9'), ('#110,163,460', '0x105cd0ba'), ('#110,163,476', '0x105cd0bb'), ('#110,163,492', '0x105cd0bc'), ('#110,163,508', '0x105cd0bd'), ('#110,163,524', '0x105cd0be'), ('#110,163,540', '0x105cd0bf'), ('#120,550,757', '0x105cd070'), ('#127,477,172', '0x105cd070'), ('#128,029,024', '0x105cd09c')]
+[V372f] İMAJ YAZMALARI (200) — ilk 20:
+    #128,096,465 0x104aa26d sz=1 v=0x000000af yazan EIP=0x104aa207
+    #128,732,647 0x10615a9c sz=4 v=0x002f7104 yazan EIP=0x1056862f
+    #128,732,650 0x10615a98 sz=4 v=0x10615b63 yazan EIP=0x10568635
+    #128,732,652 0x10615a94 sz=4 v=0x00000006 yazan EIP=0x10568638
+    #128,732,659 0x10615aa0 sz=1 v=0x00000000 yazan EIP=0x106db83a
+    #128,732,660 0x10615aa1 sz=1 v=0x00000000 yazan EIP=0x106db83a
+    #128,732,661 0x10615aa2 sz=1 v=0x00000000 yazan EIP=0x106db83a
+    #128,732,662 0x10615aa3 sz=1 v=0x00000000 yazan EIP=0x106db83a
+    #128,732,663 0x10615aa4 sz=1 v=0x00000092 yazan EIP=0x106db83a
+    #128,732,664 0x10615aa5 sz=1 v=0x000000d8 yazan EIP=0x106db83a
+    #128,732,665 0x10615aa6 sz=1 v=0x00000058 yazan EIP=0x106db83a
+    #128,732,666 0x10615aa7 sz=1 v=0x00000010 yazan EIP=0x106db83a
+    #128,732,667 0x10615aa8 sz=1 v=0x00000018 yazan EIP=0x106db83a
+    #128,732,668 0x10615aa9 sz=1 v=0x00000072 yazan EIP=0x106db83a
+    #128,732,669 0x10615aaa sz=1 v=0x0000002f yazan EIP=0x106db83a
+    #128,732,670 0x10615aab sz=1 v=0x00000000 yazan EIP=0x106db83a
+    #128,732,671 0x10615aac sz=1 v=0x00000048 yazan EIP=0x106db83a
+    #128,732,672 0x10615aad sz=1 v=0x0000007b yazan EIP=0x106db83a
+    #128,732,673 0x10615aae sz=1 v=0x0000002f yazan EIP=0x106db83a
+    #128,732,674 0x10615aaf sz=1 v=0x00000000 yazan EIP=0x106db83a
+[V372] otomatik-MAP olayları (139M+): 0 — []
+[V372] KSD okumaları: 0
+[V372] SEH/null-TEB yazmaları: 1 — ilk 15: [('#17,284', '0x0', '0x2f7fb4')]
+[V372] SON 20 talimat:
+    #129,284,843 10b77b4a: xor edx, esi
+    #129,284,844 10b77b4c: jmp 0x10758678
+    #129,284,845 10758678: inc eax
+    #129,284,846 10758679: test edx, 0x6b5b47e5
+    #129,284,847 1075867f: clc 
+    #129,284,848 10758680: xor edx, 0x3c791347
+    #129,284,849 10758686: dec ecx
+    #129,284,850 10758687: jmp 0x10700575
+    #129,284,851 10700575: jne 0x10b77b24
+    #129,284,852 10b77b24: movzx esi, byte ptr [eax]
+    #129,284,853 10b77b27: test ah, 0xcd
+    #129,284,854 10b77b2a: xor esi, edx
+    #129,284,855 10b77b2c: and esi, 0xff
+    #129,284,856 10b77b32: stc 
+    #129,284,857 10b77b33: mov esi, dword ptr [esi*4 + 0x10780a9c]
+    #129,284,858 10b77b3a: stc 
+    #129,284,859 10b77b3b: cmp ebp, 0x5b7b21f2
+    #129,284,860 10b77b41: shr edx, 8
+    #129,284,861 10b77b44: cmp si, 0xb5d
+    #129,284,862 10b77b49: stc 
+[V372] DllMain dönüşü (MAGIC_RET): HAYIR
+[V372] imaj durumu (RSZ=0 bölümleri için sıfırdan-farklı bayt): {'.text': 0, '.rdata': 0, '.data': 0, '.retard0': 4074806, '.retard1': 107, '.reloc': 0, '.rsrc': 0}
+[V372] sonuç: /home/z/my-project/work/v378/v372a_sonuc.json
