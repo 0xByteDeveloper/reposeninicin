@@ -823,6 +823,7 @@ def main():
         olay_oldu=False,                 # mesaj olayı tetiklendi mi
         olay_insn=None, olay_tipi=None,  # olay anı bilgileri
         olay_metin='',
+        patch_yapildi=set(),             # V392: uygulanan sabit-yamalar (insn,addr)
         snapshots={},                    # insn → 8KB stack bytes
         snap_sonraki=SNAPFROM,
         page_reads=Counter(),            # imaj sayfası → okuma sayısı (TÜM koşu)
@@ -971,6 +972,22 @@ def main():
             log_yaz(f"[V373] SYNC kayıtlı: [0x{int(dst_s,16):08x}] = [0x{int(src_s,16):08x}] @insn#{int(insn_s):,}")
         except Exception as e:
             log_yaz(f"[V373] SYNC çözümleme hatası ({cfg!r}): {e}")
+
+    # V392: PATCH — "addr:value@insn" (SABİT yazma + TB önbellek temizliği).
+    # SYNC'in bellek-kaynaklı kardeşi: hesaplanan değerin bellekte kopyası yoksa
+    # (SING app-check cmp edx,imm32 gibi) kod içi imm32'yi doğrudan yamalar.
+    PATCH_LIST = []
+    for _pcfg in (os.environ.get('V373_PATCH', ''), os.environ.get('V373_PATCH2', '')):
+        if not _pcfg:
+            continue
+        try:
+            _pa, _rest = _pcfg.split(':')
+            _pv, _pi = _rest.split('@')
+            PATCH_LIST.append((int(_pi), int(_pa, 16), int(_pv, 16), _pcfg))
+            log_yaz(f"[V392] PATCH kayıtlı: [0x{int(_pa,16):08x}] = 0x{int(_pv,16):08x} "
+                    f"@insn#{int(_pi):,}")
+        except Exception as _pe:
+            log_yaz(f"[V392] PATCH çözümleme hatası ({_pcfg!r}): {_pe}")
 
     def v3_olay(uc, tipi, metin=''):
         """MESAJ OLAYI — 'File corrupted' anı. Tam saha dökümü."""
@@ -1702,6 +1719,26 @@ def main():
                             f"(kaynak 0x{_src:08x}, cfg={_cfg})")
                 except Exception as e:
                     log_yaz(f"[V373] SYNC HATA: {e}")
+        # V392: SABİT PATCH — kod/veri adresine dword yaz + ilgili sayfanın
+        # Unicorn TB önbelleğini temizle (öz-değiştiren kod güvenliği için).
+        if PATCH_LIST and h.insn >= PATCH_LIST[0][0]:
+            for _pinsn, _padr, _pdeg, _pcfg in PATCH_LIST:
+                if h.insn >= _pinsn and (_pinsn, _padr) not in V3['patch_yapildi']:
+                    V3['patch_yapildi'].add((_pinsn, _padr))
+                    try:
+                        uc.mem_write(_padr, struct.pack('<I', _pdeg))
+                        try:
+                            _pg = _padr & ~0xFFF
+                            uc.ctl_remove_cache(_pg, _pg + 0x1000)
+                        except Exception:
+                            try:
+                                uc.ctl_flush_tb()
+                            except Exception:
+                                pass
+                        log_yaz(f"[V392] PATCH UYGULANDI @#{h.insn:,}: [0x{_padr:08x}] = "
+                                f"0x{_pdeg:08x} (TB temizlendi, cfg={_pcfg})")
+                    except Exception as _pe2:
+                        log_yaz(f"[V392] PATCH HATA: {_pe2}")
         if (V3['olay_oldu'] or (OEPFROM and h.insn >= OEPFROM)) and len(V3['text_eip']) < 400:
             _r = addr - BASE
             for _n, _lo, _hi in SECS[:3]:          # .text/.rdata/.data = OEP bölgesi

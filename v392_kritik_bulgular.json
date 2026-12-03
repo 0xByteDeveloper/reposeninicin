@@ -1,0 +1,85 @@
+{
+  "v392_kritik_bulgular": {
+    "tarih": "2026-12-03",
+    "gorev1_denetim": {
+      "sozluk_inversiyonu": {
+        "yontem": "KDF tersine çevirme: rol32(S,i%32)&0xFF == ((plain[i]^enc[i])-i)&0xFF — bit kısıt zinciri SEED'i geri kazanır",
+        "kontrol": "EnumSystemFirmwareTables → SEED=0x37a93a62 (0 serbest bit) — 10 gerçek isimde tutarlı",
+        "bit_esleme_duzeltmesi": "rol32(S,r) düşük baytının j. biti = S'nin ((j-r) mod 32). biti (ilk denemede (r+j) kullanılmıştı — kontrol testi yakaladı)",
+        "sonuc": "165/165 kısa kayıt: HİÇBİR SEED altında sözlükteki 852 gerçek isimden birine ÇÖZÜLMÜYOR (0 isabet)",
+        "yanlis_pozitif_orani": "~2^-7(L-1) — L=8 için 2^-49",
+        "hukum": "V391-H2 mekanik kanıta terfi etti: ikinci şifre katmanı YOK"
+      },
+      "formul_hipotezleri_dislandi": {
+        "adres_bagimli_seed": ["SEED^VA", "SEED+VA", "SEED^RVA", "SEED^(VA>>2)", "SEED^(VA>>4)", "~SEED^VA", "byteswap(SEED)^VA"],
+        "sira_bagimli_seed": ["SEED^idx", "SEED+idx", "rol32(SEED,idx)"],
+        "sira_kaymasi": "akış indeksi i+o, o=0..2047 — yalnız o≡0 (mod 256) anlamlı (=özgün tarama)",
+        "sabit_adaylar": ["0x343c3dc2 (SING SEED)", "0xd7c7e520", "0x28381adf", "~SEED", "byteswap", "SEED±1", "SEED^SING_SEED"],
+        "hepsi": "0 anlamlı isabet"
+      },
+      "getdc_duzeltmesi": {
+        "va": "0x1069cbbf",
+        "isim": "GetDC",
+        "eski_sinif": "GÜRÜLTÜ (V391)",
+        "yeni_sinif": "GERÇEK kısa isim (user32 API — Sleep sınıfı)",
+        "tablo_guncelleme": "521 = 356 uzun + 3 gerçek kısa (Sleep×2 + GetDC) + 162 gürültü"
+      },
+      "terminal_kod_ciftligi": {
+        "mob": {"bolge": "0x10bf9709-0x10c00320", "boyut": 27424, "period_bayt": 12, "otokorelasyon": 0.274,
+                "yapi": "push edx / mov esi,0x??????52 şablonlu obfuscation handler kodu",
+                "runtime_okuma": "21 doğrudan dword (v377b+v378k kdf_reads): 0x10bfa04e/52/56, 0x10bfbc7a/7e/82, 0x10bfcfbe/c2/c6"},
+        "sing": {"bolge": "0x10bee200-0x10bf6200", "boyut": 32768, "period_bayt": 12, "otokorelasyon": 0.145,
+                 "yapi": "jo(0x70)/shift(0xD1)/mov şablonlu handler kodu — sabitler MOB'dan farklı (yapım-zamanına bağlı)"},
+        "ilk_yorum_hatasi": "kayıtlar u32 okununca '0x52BExxxx = Aralık 2013 UNIX zaman damgası' sanıldı — kod-veri karışması; capstone ile düzeltildi",
+        "dump_sonu_960_bayt": "dump 12MB sınırında kırpıyor; içerik statik dosyada birebir (0/960 fark), runtime yazması yok — VERİ EKSİĞİ YOK"
+      },
+      "bosluk_inversiyonu": {
+        "pencereler": ["0x10615620", "0x10747430", "0x10ba7fc0"],
+        "mob_seed_tarama": "0 aday",
+        "sozluk_inversiyonu": "0 isabet",
+        "hukum": "boşluklar şifreli akış verisi; gizli isim deposu değil"
+      }
+    },
+    "gorev2_sing_canli": {
+      "v373_patch_mekanizmasi": {
+        "format": "V373_PATCH=adres:değer@insn",
+        "ozellikler": ["sabit dword yazma", "sayfa TB önbellek temizliği (ctl_remove_cache, yedek: ctl_flush_tb)", "çoklu yama desteği (V373_PATCH2)"]
+      },
+      "sandbox_kesfi": "arka plan süreçleri araç-çağrısı bitiminde öldürülüyor (işaretleyici testi) — uzun koşular yalnız önalanda tek çağrıda (≤595 sn)",
+      "kosu_v392b": {
+        "sure_sn": 576.3, "insn_son": 140699577,
+        "yama": "0x1042f14d = 0x621019f2 @#140,615,000 (TB temizlendi, uygulandı)",
+        "sonuc": "karar değişmedi — sentinel dönüşü v377c ile birebir",
+        "kok_neden": "cmp edx,0x6a8864dd @0x1042f14b'nin bayrakları hemen ardından gelen 'and esi,0xff' ile eziliyor — cmp ÇÖP-OBFUŞKASYON, sonucu kullanılmıyor",
+        "gercek_tasarim": "hash-as-key: keyed-CRC hash (SBOX@0x1048c704, K=0x71847985) sonraki aşama anahtarına karışıyor; karşılaştırma yok, yama ile geçirilemez"
+      },
+      "kosu_v392c_dogal_akis": {
+        "sure_sn": 560.7, "insn_son": 141315897, "crash": "FETCH-UNMAPPED 0x00003000 (EIP 0x00002f3f)",
+        "ilkkez": "140.6M sonrası doğal akış gözlemlendi (tüm önceki koşular pivotla kesmişti)",
+        "zaman_cizelgesi": [
+          {"insn": 101195, "olay": "GetModuleHandleA('kernel32.dll') — erken isim çözümleme"},
+          {"insn": 114611, "olay": "GetModuleHandleA('ntdll.dll')"},
+          {"insn": 140330027, "olay": "VM akış-yürüyüşü başlar (0x106030xx alçalan)"},
+          {"insn": 140337335, "olay": "ntdll.dll isim-blob okuması (0x10be0184) — isim-çözümleme DOĞAL akışta AKTİF"},
+          {"insn": 140350988, "olay": "NtRaiseHardError isim-blob okuması (0x10b7ebe0, 7×) — FAIL-YOLU API çözümlemesi"},
+          {"insn": 140360237, "olay": "0x10aa1000-0x10aaf000 tablo yürüyüşü başlar (25,437 okuma, 127 geçiş, ~950K talimat)"},
+          {"insn": 141000012, "olay": "EBX k-zinciri penceresi: 7,659 değişim, xor-δ 0x28/0xc/0x24/0x18/0x34"},
+          {"insn": 141309623, "olay": "poll-döngüsü: 0x100001d7 stub 0x15900000'ı 6,245× okur (hep 0)"},
+          {"insn": 141315897, "olay": "savrulma — koşu sonu"}
+        ],
+        "hukum": "SING bütünlük fiili ~140.33-140.35M'de; tembel-isim fazı bu kopyada YAPISAL olarak erişilemez (orijinal .UzA0 baytları gerekir)"
+      }
+    },
+    "sistem_durumu": {
+      "mob_anlayis": "~%99.96",
+      "sing_anlayis": "statik %90 + doğal-akış karakterizasyonu",
+      "kalan_yapisal_eksik": ["host bağlamı — MOB ~516 tembel isim", "SING tembel faz (orijinal dosya yok)", "MOB terminal çiftliği 21 okumasının işlevi (V393)"]
+    },
+    "yeni_yontemler": [
+      "Y121 sözlük inversiyonu (KDF bit-kısıt zinciriyle SEED geri kazanımı, kontrol-doğrulalı)",
+      "Y122 kod-veri ayrımı için capstone doğrulaması (periyodik yapı iddialarında zorunlu)",
+      "Y123 V373_PATCH sabit-yama mekanizması (TB temizliğiyle)",
+      "Y124 sandbox arka-plan kısıtının belirlenmesi (işaretleyici testi) ve önalan koşu disiplini"
+    ]
+  }
+}

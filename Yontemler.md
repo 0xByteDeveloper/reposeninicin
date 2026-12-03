@@ -2244,3 +2244,71 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   örneğe devret, ORTAK olanı (çekirdek VM) örnek-özeline (tramplen sayısı,
   boru çoklluğu) ayır; statik-devir meşruiyeti 'statik≡runtime' kanıtına
   dayanır.
+
+## YÖNTEM Y168 — SÖZLÜK İNVERSİYONU: KDF'NİN BİT-KISIT ZİNCİRİYLE GERİ KAZANIMI (V392)
+- Sorun: 'bu kayıtlar başka SEED ile şifreli olabilir' hipotezi, 2³² tohumluk
+  uzayda taranamaz görünüyordu; V391'in kanıtı istatistiksel (E1-E5) kalıyor,
+  mekanik değildi.
+- Çare: KDF'yi TERSİNE çevir — bilinen düz-metin adayı P ve şifreli baytlar
+  E için k[i] = ((P[i]^E[i]) - i) & 0xFF kısıtı, rol32(S,i%32)'nin düşük
+  baytını belirler; düşük baytın j. biti S'nin ((j-i) mod 32). bitidir
+  (DİKKAT: (i+j) değil — kontrol testi bu hatayı yakalar). Örtüşen kısıt
+  bitleri çelişkisiz olmalı: yanlış-pozitif olasılığı ~2^-7(L-1).
+- Kanıt: kontrol — EnumSystemFirmwareTables SEED=0x37a93a62'yi 0 serbest
+  bitla geri kazandı; 165 kısa kayıt × 852 isim × tüm başlangıç ofsetleri =
+  0 isabet → 'ikinci katman' mekanik olarak KAPALI.
+- Ders: 'hiçbir anahtarla çözülmez' iddiası, anahtar uzayını taramadan —
+  anahtarı TERSİNE çözerek kanıtlanır; kontrol grubu (bilinen örnek) olmadan
+  inversiyon koduna güvenilmez.
+
+## YÖNTEM Y169 — PERİYODİK YAPI İDDİALARINDA KOD-VERİ AYRIMI ZORUNLULUĞU (V392)
+- Sorun: terminal bölgedeki 12-bayt periodlu kayıtlar u32 olarak okununca
+  '0x52BExxxx = Aralık 2013 UNIX zaman damgası' gibi YANILTICI anlamlar
+  çıkıyor (u32, talimat sınırlarını kesiyor: be 52 = mov esi,imm32).
+- Çare: periyodik bölgede yapısal iddiadan ÖNCE capstone ile çözümle;
+  sabit görünen baytların opkod (52=push, 5a=pop, be=mov esi, 70=jo,
+  d1=shift-grup) olup olmadığını kontrol et; otokorelasyon spike'ı kod
+  şablonlarında da oluşur.
+- Kanıt: MOB terminali = push/mov-esi şablonlu obfuscation handler çiftliği;
+  SING terminali = jo/shift şablonlu — ikisi de VERİ tablosu değil.
+- Ders: ikili veride 'anlamlı değer' bulma eğilimi (apofeni) — disassembler
+  olmadan yazılamaz rapor; bu ders bu projede en az bir kez kanıtlanmış
+  hatayı (zaman damgası) geri aldı.
+
+## YÖNTEM Y170 — V373_PATCH: SABİT-YAMA + TB ÖNBELLEK TEMİZLİĞİ (V392)
+- Sorun: SYNC mekanizması bellek-kaynaklı kopya ([dst]=[src]); hesaplanan
+  değerin bellekte kopyası yoksa (imm32 ile cmp gibi) yama uygulanamaz.
+- Çare: 'adres:değer@insn' biçimli sabit-yama; yazma sonrası sayfanın
+  Unicorn TB önbelleği ctl_remove_cache ile temizlenir (yedek: ctl_flush_tb);
+  yama anı, hedef kodun ÇALIŞMADIĞI bir ana alınır (aktif blok sayfasında
+  önbellek temizliği riskli).
+- Kanıt: yama uygulandı+loglandı; işe yaramaması ayrı bulgu (cmp çıktı) —
+  mekanizma doğru, hedef yanlış seçilmişti (bkz. Y171'nin dersi).
+- Ders: yamanın 'uygulandı' logu ≠ 'etkili oldu'; akışın yama sonrası
+  birebir karşılaştırması (referans koşuyla insn-sayısı farkı) etkinliğin
+  kanıtıdır.
+
+## YÖNTEM Y171 — SANDBOX ARKA-PLAN KISITININ İŞARETLEYİCİYLE ÖLÇÜMÜ (V392)
+- Sorun: uzun koşular (≥560 sn) arka planda sessizce ölüyordu; log
+  tamponlaması ölüm anını gizliyordu; üç koşu kaybedildi.
+- Çare: 'her 10 sn tarih damgası yaz' işaretleyicisini arka planda başlat,
+  sonraki araç çağrısında dosyaya bak — tek damga = süreç çağrı bitiminde
+  öldürülmüş. Sonuç: koşular tek araç çağrısında ÖNALANDA (timeout 595 sn)
+  çalıştırılır; python3 -u ile log anlık yazılır.
+- Kanıt: işaretleyici testi (1 damga, süreç yok); önalan koşuları 576 sn ve
+  561 sn ile tamamlanan iki koşu.
+- Ders: 'arka planda çalıştır, sonra bak' deseni bu ortamda YANLIŞ;
+  altyapı varsayımları (arka plan sürekliliği) her yeni oturumda ucuz bir
+  işaretleyiciyle yeniden doğrulanmalı.
+
+## YÖNTEM Y172 — ÇÖP-KARŞILAŞTIRMA TEŞHİSİ: BAYRAK-YIKIM ZİNCİRİ ANALİZİ (V392)
+- Sorun: 'cmp edx, sabit' talimatı anlamlı bir karar gibi okunuyor; yamaya
+  rağmen akış değişmeyince cmp'nin sonucu GERÇEKTEN kullanılmıyor olabilir.
+- Çare: cmp'den sonraki talimat zincirini çözümle — bayrak yenileyen her
+  talimat (and/test/shr/stc) cmp'nin ZF/CF'sini EDER; bayrak tüketen koşullu
+  dal cmp'den önce geliyorsa cmp ÇÖP-obfuscation'dır.
+- Kanıt: 0x1042f14b cmp → 0x1042f151 'and esi,0xff' ZF'yi anında yıktı →
+  sentinelli cmp kullanılmıyor; gerçek mekanizma hash-as-key.
+- Ders: VM obfuscation'ında anlamlı sabitler (sentinel gibi) BİLE çöp
+  talimatlara gömülür; 'sabit anlamlı → karar noktası' çıkarımı disasm
+  doğrulaması olmadan yazılamaz.

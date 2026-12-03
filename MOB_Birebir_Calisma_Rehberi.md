@@ -269,3 +269,36 @@ python3 scripts/v386_3_v378l_dogrula.py   # okuma-tamamı
 - `download/mob_iat_rebuild.def` + `mob_iat_rebuild.json` — IAT rebuild malzemesi
 - `work/v379/v387_2_sing_ucbayt.json` — üç-bayt dışlama kanıtı
 - `work/v380/v387_1_c_imgread*.json` + `v387_3_img_dogrula.json` — imaj-okuma kanıtı
+
+---
+
+## 6. SING BÖLÜMÜ (V391-3 statik devir + V392 canlı koşu)
+
+Ailenin ikinci örneği Singularity_final (.UzA0 = VM kodu, .UzA2 = 7MB şifreli
+akış). MOB yöntemlerinin doğrudan aktarımıyla elde edilenler:
+
+- **Aynı VM çekirdeği** (statik site-boru envanteri): 2.106 dispatch site +
+  1.283 mutasyon-site; uzak-zincir 316/316 çözüldü, hepsi TEK tramplene
+  (push ebp; ret, 0x1045dd13 — MOB'da 2 tramplen vardı) %100 yoğunlaşıyor.
+- **Boru alfabesi**: SING ⊂ MOB (10 ortak op; yalnız and×2 MOB'a özgü).
+- **16-bit D1-D5 ailesi** SING'de de mevcut (xor bx,R16 ×112, keymix ×131) —
+  aile-geneli mekanizma.
+- **İsim-KDF**: SEED=0x343c3dc2 (MOB: 0x37a93a62), aynı rol32 formülü;
+  444 isimlik statik manifest (sing_import_manifesti.json).
+- **Uygulama-check (V392 düzeltmesi)**: SBOX@0x1048c704 (CRC^K, K=0x71847985)
+  ile 4.017 baytın keyed-CRC hash'i hesaplanıyor; sentinel'li
+  `cmp edx,0x6a8864dd` @0x1042f14b ÇÖP-obfuscation (ardındaki `and esi,0xff`
+  ZF'yi yıkıyor) — gerçek tasarım **hash-as-key** (hash sonraki aşamanın
+  anahtarına karışıyor). Çatlak .UzA0 → yanlış anahtar → çözülemeyen faz.
+- **Doğal akış (v392c, ilk 140.6M-sonrası gözlem)**: isim-çözümleme
+  140.337M'de AKTİF (ntdll.dll blob okundu), 140.351M'de NtRaiseHardError
+  ismi çözüldü (fail-yolu), 141.3M'de savrulma. Tembel-isim fazı bu kopyada
+  yapısal olarak erişilemez — orijinal .UzA0 baytları gerekir.
+- **Terminal kod-çiftliği** (aile ortak): MOB 0x10bf9709-0x10c00320 ve SING
+  0x10bee200-0x10bf6200 — 12-bayt periodlu obfuscation handler çiftlikleri;
+  veri tablosu değil (kod-veri karışması hatasına dikkat — Y169).
+
+**Karşılıklı ders:** iki örnek aynı çekirdeği paylaşıyor; örnek-özeli
+farklar (tramplen sayısı, K sabiti, SEED, bölüm adları) yapılandırma
+düzeyinde. Yöntem kataloğu üçüncü örneğe (VMP394 adayı) doğrudan
+taşınabilir durumda.

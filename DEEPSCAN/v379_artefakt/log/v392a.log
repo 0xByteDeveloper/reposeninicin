@@ -1,0 +1,48 @@
+[V372] DLL=Singularity_final.dll BUILD=7601 yeni-ntdll=True istisna=True bütçe=145,000,000
+[K] IAT dolduruldu: 30 slot
+    0x10505000 d3dx9_43.dll                   D3DXVec4Transform
+    0x10505008 KERNEL32.dll                   MultiByteToWideChar
+    0x10505010 USER32.dll                     GetClientRect
+    0x10505018 SHELL32.dll                    ShellExecuteA
+    0x10505020 ole32.dll                      CoCreateGuid
+    0x10505028 IMM32.dll                      ImmReleaseContext
+    0x10505030 MSVCP140.dll                   ?_Gettrue@_Locinfo@std@@QBEPBDXZ
+    0x10505038 VCRUNTIME140.dll               memmove
+    0x10505040 api-ms-win-crt-stdio-l1-1-0.dll fseek
+    0x10505048 api-ms-win-crt-utility-l1-1-0.dll qsort
+    0x10505050 api-ms-win-crt-string-l1-1-0.dll tolower
+    0x10505058 api-ms-win-crt-heap-l1-1-0.dll free
+    0x10505060 api-ms-win-crt-convert-l1-1-0.dll strtod
+    0x10505068 api-ms-win-crt-runtime-l1-1-0.dll _errno
+    0x10505070 api-ms-win-crt-math-l1-1-0.dll _dsign
+    0x10505078 api-ms-win-crt-filesystem-l1-1-0.dll _unlock_file
+    0x10505080 api-ms-win-crt-locale-l1-1-0.dll localeconv
+    0x10505088 KERNEL32.dll                   GetSystemTimeAsFileTime
+    0x10505090 USER32.dll                     CharUpperBuffW
+    0x10505098 KERNEL32.dll                   LocalAlloc
+    0x1050509c KERNEL32.dll                   LocalFree
+    0x105050a0 KERNEL32.dll                   GetModuleFileNameW
+    0x105050a4 KERNEL32.dll                   GetProcessAffinityMask
+    0x105050a8 KERNEL32.dll                   SetProcessAffinityMask
+    0x105050ac KERNEL32.dll                   SetThreadAffinityMask
+    0x105050b0 KERNEL32.dll                   Sleep
+    0x105050b4 KERNEL32.dll                   ExitProcess
+    0x105050b8 KERNEL32.dll                   LoadLibraryA
+    0x105050bc KERNEL32.dll                   GetModuleHandleA
+    0x105050c0 KERNEL32.dll                   GetProcAddress
+[V372] LDR girdileri taşındı: 22 modül → 0x7ffe2000+
+[V372] ntdll değişti: 1149 isim / 1729 fonksiyon, KiFastSystemCall=0x77c166b0, syscall stub=644
+[V372h] .UzA0 ENJEKSİYONU: 0x1b6000 RVA'ya 3,467,395 bayt (ilk 64KB'de 61,609 sıfır-olmayan) — SEH handler artık CANLI
+[V373] motor=V373Motor TAG=v392a SNAP=118000000+250000
+[V372] syscall tablosu: 322 SSN, 28 impl
+[V375] EIPS: 8 EIP kancalandı, pencere=[140,400,000,145,000,000]
+[V375] KEYLOG: EBX zinciri [140,550,000,141,500,000] + rdtsc siteleri
+[V392] PATCH kayıtlı: [0x1042f14d] = 0x621019f2 @insn#140,615,000
+[V373] HardError olay kancası kuruldu (SSN=0xd8)
+[V376] KDF penceresi [140,700,000,145,000,000] — imaj okumaları kaydediliyor
+[V376] PIVOT: @#140,600,000 EIP←0x1022c354 (yapay çağrı — dönüşte EAX yakalanır)
+[V376] NAMELOG açık — modül/API isim string'leri çağrı anında dökülecek
+[K] EP: 0x105408d3, talimat bütçesi: 145,000,000
+[SEH] fs:[0] → 0x002f7fb4 @insn#16,710 (Next=0xffffffff, Handler=0x101d51a0)
+[V376-NAME] #101,195 GetModuleHandleA s0='kernel32.dll' s1=None arg0=0x2f77e8
+[V376-NAME] #114,611 GetModuleHandleA s0='ntdll.dll' s1=None arg0=0x2f77e8
