@@ -19,7 +19,7 @@
   "hukum": "SING'DE DE TAM ÖZET-SÜPÜRMESİ VAR — aile paraleli sayfa+kimlik+gövde düzeyinde kanıtlandı",
   "supurme": {
    "tam_4096_sayfa": 1449,
-   "hepsi_1x": True,
+   "hepsi_1x": true,
    "bolge": ".UzA2 (tamamı)",
    "zaman": "#607.745 → #131.909.877",
    "okuyucu_eip": "0x106ff6a6 (1.449/1.449 sayfanın hem ilk hem son okuyucusu)",
