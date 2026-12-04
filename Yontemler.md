@@ -3031,3 +3031,81 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: yazmaç-davranışını "adlandırarak" yorumlama (geri-sayım/çizik/temizlik) —
   gövdeyi OKU; sayfa-sayaç desenleri çağrı-ABI'lerinin parçası olabilir. Her eski
   "adlandırma" yeni kanalla yeniden sınanmalı (bu turda 3 eski okuma düzeltildi).
+
+## YÖNTEM Y216 — GENİŞ-KEYLOG SOY-İZİ (EBX'in rolü yanlış biliniyordu)
+- Sorun: V402, süpürme-anahtarı 0xef340745'ün zincir-başı 0xefe87a30'a "evrildiğini"
+  varsayıyordu; Δk'in "zincir-öncesi girişi" bu yanlış çerçevede arandı.
+- Çare: mevcut geniş keylog'u (v400b, 185K kayıt) segment-yürüyüş dedektörüyle
+  yeniden oku: ESI ±1/±4 adımlı ardışık kayıtlar = yürüyüş; segment başlangıçlarında
+  EBX==ESI (adres-tohum) ara; tohum anındaki yazıcı talimatını çözümle (mov ebx,esi
+  mi, mov ebx,[esi] mi — ADRES mi İÇERİK mi kritik ayrım).
+- Kanıt: süpürme-sonu ile zincir-başı arasında EBX 181.477 kez değişti (çoğu ÇİZİK
+  kullanım!) — anahtar soyu zincir-başından 1.038 talimat önce YENİDEN doğuyor:
+  tohum = 0x10615fe0 (mov ebx,esi = ADRES-tohum, iş-listesi okumasından). Öncül
+  yürüyüşlerin EBX soyları zincire AKMAZ.
+- Ders: "anahtar" sabit bir yazmaç-soyu değildir — VM yazmaçları görev-göre
+  yeniden atanır; soy-izleme her tohum-anında yeniden başlamalı. Yanlış soy-
+  varsayımı Δk arayışını yanlış pencereye kilitler.
+
+## YÖNTEM Y217 — TOHUM-KÖKENİ HOP ANALİZİ (iş-listesi akümülatörü)
+- Sorun: adres-tohum (0x10615fe0) "nereden geliyor" sorusu açık kaldı — hesap mı,
+  sabit mi, çevresel mi?
+- Çare: tohum değerinin TÜM yazmalarını yazma-ringinde bul → ilk yazanın
+  REGRING çevresini oku → hesabın girdilerini sınıflandır (imaj-okuması? yığın?
+  API?) → her girdi için bir üst-hopa geç. Sınıflandırma durumu: tohum =
+  imaj_dword + akümülatör (MOB: [0x106d4d51]+0xc69fde07; SING: [0x1072d428]
+  +0x01f9bee7) — şablon-imleci bir TOPLAMA akümülatörü.
+- Kanıt: MOB #128,055,310 `add ecx,edx` = 0x49c181d9+0xc69fde07=0x10615fe0;
+  işaretçi 0x106d4d51 iş-listesinden, değer [0x106d4d51] imajdan (tek okuma);
+  akümülatör 0xc69fde07 = pipe(imaj_okuma⊕yürüyüş-anahtarı). SING aynı desen.
+- Ders: VM "imleçleri" register-değil İŞ-LİSTESİ durumudur; konumlar okuma-
+  ayır-yaz-back döngüsüyle birikir. Soy-izleme iş-listesi yuvalarından geçer.
+
+## YÖNTEM Y218 — ÇEVRE-KANALI TAM-KAPAMA PROTOKOLÜ (tampon vs dönüş değeri)
+- Sorun: "API sonuçları anahtara giriyor mu" (V378'in dar pencere-önetestinden)
+  kesin yanıtsızdı; GMFNW yolun SAHTE olması çevre-hipotezini besliyordu.
+- Çare: tam-koşu okuma-yazma ringleriyle (ring sınırına düşmeden — kayıt sayısı
+  < ring kapasitesi) ÜÇ kanalı ayrı kapat: (1) tampon İÇERİĞİ: API'nin yazdığı
+  tampon aralığındaki TÜM sonraki okumaları say (0 = içerik ölü); (2) DÖNÜŞ
+  DEĞERİ: dönüşün yazıldığı yuvanın ilk okumasındaki değeri doğrula (yazılan
+  değer okunmuşsa CANLI); (3) dönüş-yuvası çakışması: aynı yuvaya sonraki
+  yazmaların zamanını kontrol et (üzerine-yazma ≠ tüketilme).
+- Kanıt: MOB'da GMFNW-1/2 tamponları HİÇ okunmadı (563.399 okuma kaydında 0);
+  ama DÖNÜŞ DEĞERLERİ (29, 1, 1) üçünde de yuvadan OKUNDU (GMFNW-2'nin 29'u
+  #127,477,386'da VM'ye girdi, [ESP+0x34]'e yazıldı) — içerik ölü, UZUNLUK canlı.
+- Ders: API-emülasyon duyarlılık testinde tampon-içeriği ile dönüş-değerini
+  AYIR; "path değişti, hiçbir şey olmadı" sonucu dönüş-kanalını kapatmaz.
+  Yanlış-okuma-dizini (değer↔eip karışması) iki kez zıt sonuca götürdü —
+  kanal formatını yazmadan önce kod kaynağından doğrula.
+
+## YÖNTEM Y219 — FARK-KOŞUSU MATRİSİ (tek-değişkenli çevre-testi)
+- Sorun: hangi çevresel girdi Δk'i taşıyor belirsizdi; tek koşu ile ayrılamaz.
+- Çare: BAZ koşunun tam aynısını (kanal-konfig birebir) tek değişkenle tekrarla
+  ve keylog+REGRING'i kayıt-kayıt farkla: (a) içerik-testi: yol 1-bayt farklı,
+  uzunluk AYNI; (b) uzunluk-testi: V370_GMFN dönüşü 29→30, içerik AYNI;
+  (c) tanıtıcı-testi: GPWS dönüşü 1→gerçek-benzeri (V403_GPWSRET).
+  Farkın İLK kaydı = kanalın giriş noktası; doğum penceresindeki EBX farkı =
+  Δzehir; yakınsama analizi = etkinin sınırlı pencerede mi kaldığı.
+- Kanıt: ÜÇ fark-koşusu da NULL — v403b (içerik): 13.602-talimat pencere
+  (#127,916,483-#127,930,085, word-kopya döngüsü), sonra TAM yakınsama; v403c
+  (uzunluk): 7.640-talimat pencere, yakınsama; v403e (tanıtıcı): 13.508-talimat
+  pencere, yakınsama. Keylog ÜÇÜNDE de 185.488/185.488 BİREBİR — EBX hiç
+  fark etmedi. Çevre-hipotezi verdict anahtarı için kapandı.
+- Ders: duyarlılık testinde "değişmeyen şey"i garanti et: içerik-testi aynı
+  uzunlukta olmalı (dönüş değeri len(path)'e bağlı!); dönüş-testi aynı içerikte
+  olmalı. İki serbestlik derecesini tek koşuda birden değiştirme. İşlenen-değer
+  ≠ etkili-değer: tüketilen her çevresel değer sınırlı bir pencerede işlenir ve
+  ölebilir — anahtara girişi ancak fark-koşusu gösterir.
+
+## YÖNTEM Y220 — İŞ-LİSTESİ İŞARETÇİ SENARYOLARI (v388'in test-etmediği köşe)
+- Sorun: mini-host 43 senaryosu ring-frekans handler girişlerini denedi; el-
+  sıkışma anında İŞ-LİSTESİNDE bekleyen imaj-içi işaretçiler hiç denenmedi.
+- Çare: olay-anı yığın dökümünden iş-listesi içeriğini oku ([EDI], [EDI+4], ...)
+  → imaj-içi işaretçileri çözümle (prologue deseni, çerçeve boyutu) → mini-host
+  sürücüsüne senaryo olarak ekle (senaryo-bazlı yazmaç override: eax/esi/edi/edx).
+- Kanıt: MOB el-sıkışmasında [EDI+4]=0x106c4817 (0x104=260 bayt çerçeveli doğal
+  fonksiyon — GMFNW nSize ile aynı), [EDI+8]=0x106e4c96 (call içerikli) — ikisi
+  de hiç yürütülmemiş, v388 listesinde YOK.
+- Ders: "devam edilebilir mi" sorusunun hipotez uzayı yalnız kod-bölgeleri değil
+  VERİ'dir: el-sıkışma anının veri-yapıları (iş-listesi, yığın) kendi devamlarının
+  işaretçilerini taşır — durum-dökümünden aday üret.

@@ -612,6 +612,13 @@ class KHarness:
                         _ret = int(_ov)
                     except ValueError:
                         pass
+            # V403: çağrı-bazlı dönüş override — tampon İÇERİĞİNİ DE değiştir
+            # (V370_GMFNP<k>=yol: n. çağrının tamponuna farklı yol yaz)
+            for _k in (1, 2, 3, 4):
+                _ovp = os.environ.get(f'V370_GMFNP{_k}')
+                if _ovp is not None and _cn == _k:
+                    path = _ovp
+                    _ret = len(_ovp)
             if fn.endswith('w'):
                 b = path.encode('utf-16-le')+b'\0\0'
             else:
@@ -751,6 +758,11 @@ class KHarness:
             retv(0)
         elif fn == 'ntsetinformationthread':
             retv(0)  # ThreadHideFromDebugger başarı
+        elif fn == 'getprocesswindowstation':
+            # V403: GPWS dönüş override — gerçek süreçte HWINSTA tanıtıcısı
+            # döner (genel shim 1 döndürüyordu; gerçek değer ≠ 1 → Δk adayı)
+            _gp = os.environ.get('V403_GPWSRET', '')
+            retv(int(_gp, 16) if _gp else 1)
         elif fn in ('getuserobjectinformationw','getuserobjectinformationa'):
             # (hObj, nIndex, pvInfo, cbInfo, pcchOut)
             nindex, pv, cb, pco = args[1], args[2], args[3], args[4]

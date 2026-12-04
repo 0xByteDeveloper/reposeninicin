@@ -592,3 +592,62 @@ MOB ~%99,99 (kalan: Δk'in zincir-öncesi giriş noktası) · SING ~%98 (kalan: 
 k_design (OK-hedef hipotez tükenimi / hash2'den geri-türetim); (3) çevre-hipotezi testi
 (başlangıç-bağlamı varyasyonları — Δk bağlam parmak izi mi?); (4) mini-host T-tablosu sondası
 (0x042bb869'da 67-boru kataloğu).
+
+---
+
+## V403 — TOHUM-SOYU + ÇEVRE-KANALLARI + İŞ-LİSTESİ İŞARETÇİLERİ
+
+### Turun açılışı
+
+V402'nin açık uçları: (1) Δk nereden giriyor?; (2) SING k_design; (3) Δk çevresel mi?;
+(4) host devamı hangi boruyla? — Beş koşu (v403a/b/c/d/s) + statik dalgalar.
+
+### Kesinleşen bilgi durumu
+
+1. **Δk'in giriş mekanizması (Görev 1):** V402'nin "zincir-öncesi evrim" çerçevesi yanlıştı
+   — süpürme-sonu→zincir-başı arasında EBX 181.477 kez değişir (çoğu çizik); **anahtar soyu
+   zincir-başından 1.038 talimat önce ADRES-TOHUM'la yeniden doğar**: #128,056,235
+   `mov ebx,esi` → EBX=ESI=0x10615fe0 (iş-listesi okumasından). Tohumun kendisi hesap:
+   **0x10615fe0 = [0x106d4d51] + 0xc69fde07** (imaj-okuması + iş-listesi akümülatörü;
+   akümülatör = pipe(imaj⊕anahtar)). SING aynı desen (0x1070e1ff = [0x1072d428]+0x01f9bee7).
+   **Verdict anahtarı = F(dosya baytları) — Δk dosyada pişmiş; öncül yürüyüş soyları ve
+   süpürme anahtarı zincire AKMAZ.**
+2. **Çevre-kanalları KAPANDI — ÜÇ FARK KOŞUSU DA NULL (Görev 3):** yol İÇERİĞİ word-okuma
+   döngüsüyle okunur-işlenir (~13.6K talimat) ama anahtara girmez (v403b: keylog
+   185.488/185.488 BİREBİR, tam yakınsama); GMFNW dönüşü (UZUNLUK 29) tüketilir ama
+   29→30 da null (v403c, 7.640-talimat pencere); GPWS tanıtıcısı 1→0x66 da null
+   (v403e, 13.508-talimat pencere); GWOI dönüşü gerçek süreçte de 1 (Δ yok).
+   **Verdict anahtarı = F(dosya baytları) — çevre-hipotezi ÖLÜ; Δk %100 dosyada pişmiş.**
+   (V378'in "API girmiyor" hükmü tamponlar için doğru, dönüşler için eksikti; bu turun
+   kendi hatası — stack_rd yalnız 4-bayt okuma logluyordu, word-okuma görünmezdi —
+   fark-koşusu düzeltti.)
+3. **SING boru tersinir + k_design dürüst sınırı (Görev 2):** gömülü tasarım sabiti YOK
+   (ara-değer denetimsiz); host-bölge taraması şans-düzeyi; en yapısal aday aynı-istemci
+   host-VIP: **T=0x042bb869 → EBX_req=0x0702c7c1 → Δk_sing=0x862a063d** — v403s ÖNGÖRÜ
+   BİREBİR: FETCH-UNMAPPED 0x042bb869 @#141,307,707 (adres+talimat-no; NtRaiseHardError 0).
+   Verdict anahtarının son adımı dosya baytından ([0x1070ec38]=0x93 → cl=0x3c → bl⊕=0x3c).
+4. **Mini-host T-tablosu + iş-listesi işaretçileri (Görev 4):** 20× genişletilmiş matris
+   (299 boru × 18 kaynak × 3 anahtar × 5 taban ≈ 80K) → 654 imaj-içi iniş, site-evrenine
+   isabet 0 — **host devamı DLL boru-cebiriyle ifade edilemez**. YENİ köşe: iş-listesinde
+   [EDI+4]=0x106c4817 (260-bayt çerçeve = GMFNW nSize!) ve [EDI+8]=0x106e4c96 — v403d'de
+   8 senaryo KOŞULDU: fonksiyonlar GERÇEK BÜYÜK kod (6.175 tekil EIP — v388'in tipik
+   senaryolarından 200× büyük!) ama çözümleme olayı 0 (hesap-yalnız); devir yalnız
+   host-bağlamıyla. T-tablo zayıf isabetleri 10-34 talimatta çöktü.
+
+### Anlayış payı
+
+MOB ~%99,99+ · SING ~%98+.
+
+### Turun dersleri (Yontemler'e işlendi)
+
+Y216 geniş-keylog soy-izi (EBX'in rolü yanlış biliniyordu) · Y217 tohum-kökeni hop analizi ·
+Y218 çevre-kanalı tam-kapama protokolü (tampon vs dönüş değeri ayrımı) · Y219 fark-koşusu
+matrisi (tek-değişkenli çevre testi) · Y220 iş-listesi işaretçi senaryoları (veri-buradan
+aday üret).
+
+### SIRADA: V404
+
+(1) çatlak-yerelleştirme (tohum-girdi zinciri [0x106d4d51] vs akış — PATCH tohum-kayması
+testi); (2) iş-listesi işaretçi fonksiyonlarının haritası (0x106c4817'nin 6.175-EIP
+yürüyüşü — OK-yol payload'ının ilk doğal gövdesi?); (3) SING iş-listesi dökümü;
+(4) orijinal dosya elde etme yolları (Δk'in tam çözümü için).

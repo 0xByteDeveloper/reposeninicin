@@ -1,0 +1,20 @@
+{
+ "MOB host-VIP (ayn\u0131 istemci hipotezi)": {
+  "T": "0x042bb869",
+  "delta": "0xf3d98eb0",
+  "ebx_req": "0x0702c7c1",
+  "dk_sing": "0x862a063d"
+ },
+ "fail-ba\u015flat\u0131c\u0131 (do\u011fal)": {
+  "T": "0x10a9ce68",
+  "delta": "0x0057a4af",
+  "ebx_req": "0x8128c1fc",
+  "dk_sing": "0x00000000"
+ },
+ "SING s\u00fcp\u00fcrme anahtar\u0131 0x2175a4ab hedefi": {
+  "T": "0x2175a4ab",
+  "delta": "0x11237af2",
+  "ebx_req": "0x55f7872f",
+  "dk_sing": "0xd4df46d3"
+ }
+}

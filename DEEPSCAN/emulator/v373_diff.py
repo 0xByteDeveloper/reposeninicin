@@ -1651,6 +1651,12 @@ def main():
             return
         if s['tip'] == 'devam':
             uc.reg_write(UC_X86_REG_EBX, int(s['anahtar_sonraki'], 16))
+        # V403: senaryo-bazlı yazmaç override (eax/esi/edi/edx) — iş-listesi
+        # işaretçisi senaryoları host-çağrı sözleşmesi varyantlarıyla sınanır
+        for _r, _k in (('eax', UC_X86_REG_EAX), ('esi', UC_X86_REG_ESI),
+                       ('edi', UC_X86_REG_EDI), ('edx', UC_X86_REG_EDX)):
+            if s.get(_r):
+                uc.reg_write(_k, int(s[_r], 16))
         uc.reg_write(UC_X86_REG_EBP, vip)
         uc.reg_write(UC_X86_REG_EIP, vip)
         HOST.update(aktif=True, idx=idx, insn=0, eip_set=set(), harita=[],

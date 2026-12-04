@@ -1,0 +1,23 @@
+{
+ "kaynak": "V403-4d — iş-listesi işaretçileri + T-tablosu zayıf isabetler",
+ "aciklama": "El-sıkışma anında iş-listesinde bekleyen 0x106c4817/0x106e4c96 (imaj-içi, HİÇ yürütülmemiş doğal fonksiyonlar — v388'in 43 senaryosunda YOK) + T-tablosu sondasının 2 zayıf isabeti",
+ "devam_adaylari": [],
+ "handler_girisleri": [
+  {"ad": "islistesi-fn1-eax0", "vip": "0x106c4817",
+   "not": "[EDI+4] iş-listesi işaretçisi; doğal sözleşme (EAX=0); push ebp/mov ebp,esp/lea esp-0x104 — 260-bayt çerçeve (GMFNW nSize!)"},
+  {"ad": "islistesi-fn1-eax-edi", "vip": "0x106c4817", "eax": "0x2f7104",
+   "not": "aynı fonksiyon; EAX=iş-listesi (mov edi,eax ile iş-listesi işlenir hipotezi)"},
+  {"ad": "islistesi-fn1-eax-akis", "vip": "0x106c4817", "eax": "0x10615b63",
+   "not": "aynı fonksiyon; EAX=akış konumu (host akışı işler hipotezi)"},
+  {"ad": "islistesi-fn1-eax-hash2", "vip": "0x106c4817", "eax": "0x28381adf",
+   "not": "aynı fonksiyon; EAX=hash2 (iş-listesi 1. öğesi)"},
+  {"ad": "islistesi-fn2", "vip": "0x106e4c96",
+   "not": "[EDI+8] işaretçisi; push 0x6cce46ee/call 0x105590ba — kod-benzeri doğal giriş"},
+  {"ad": "islistesi-fn2-eax-edi", "vip": "0x106e4c96", "eax": "0x2f7104",
+   "not": "fn2 + EAX=iş-listesi varyantı"},
+  {"ad": "ttablo-zayif1", "vip": "0x1059f36b",
+   "not": "T-tablosu 2. dalga ★1 isabet: [ESI+12]⊕(EBX^δ) × boru, mutlak taban"},
+  {"ad": "ttablo-zayif2", "vip": "0x105ccbf3",
+   "not": "T-tablosu 2. dalga ★1 isabet: [EDI+16]⊕EBX × boru, EDX tabanı"}
+ ]
+}

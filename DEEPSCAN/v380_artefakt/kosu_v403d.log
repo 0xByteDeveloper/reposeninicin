@@ -1,0 +1,196 @@
+[V372] DLL=metin2-mobware-v3.dll BUILD=7601 yeni-ntdll=True istisna=True bütçe=140,000,000
+[K] IAT dolduruldu: 27 slot
+    0x105cd000 d3d11.dll                      D3D11CreateDeviceAndSwapChain
+    0x105cd008 SHLWAPI.dll                    PathStripPathA
+    0x105cd010 KERNEL32.dll                   GlobalFree
+    0x105cd018 USER32.dll                     GetWindowLongA
+    0x105cd020 GDI32.dll                      GetDeviceCaps
+    0x105cd028 SHELL32.dll                    Shell_NotifyIconA
+    0x105cd030 d3dx11_43.dll                  D3DX11CreateShaderResourceViewFromFileA
+    0x105cd038 IMM32.dll                      ImmAssociateContextEx
+    0x105cd040 D3DCOMPILER_43.dll             D3DCompile
+    0x105cd048 dwmapi.dll                     DwmExtendFrameIntoClientArea
+    0x105cd050 WTSAPI32.dll                   WTSSendMessageW
+    0x105cd058 KERNEL32.dll                   VirtualQuery
+    0x105cd060 USER32.dll                     GetProcessWindowStation
+    0x105cd068 KERNEL32.dll                   LocalAlloc
+    0x105cd06c KERNEL32.dll                   LocalFree
+    0x105cd070 KERNEL32.dll                   GetModuleFileNameW
+    0x105cd074 KERNEL32.dll                   GetProcessAffinityMask
+    0x105cd078 KERNEL32.dll                   SetProcessAffinityMask
+    0x105cd07c KERNEL32.dll                   SetThreadAffinityMask
+    0x105cd080 KERNEL32.dll                   Sleep
+    0x105cd084 KERNEL32.dll                   ExitProcess
+    0x105cd088 KERNEL32.dll                   FreeLibrary
+    0x105cd08c KERNEL32.dll                   LoadLibraryA
+    0x105cd090 KERNEL32.dll                   GetModuleHandleA
+    0x105cd094 KERNEL32.dll                   GetProcAddress
+    0x105cd09c USER32.dll                     GetProcessWindowStation
+    0x105cd0a0 USER32.dll                     GetUserObjectInformationW
+[V372] LDR girdileri taşındı: 22 modül → 0x7ffe2000+
+[V372] ntdll değişti: 1149 isim / 1729 fonksiyon, KiFastSystemCall=0x77c166b0, syscall stub=644
+[V372h] enjeksiyon hatası: No module named 'pefile'
+[V373] motor=V373Motor TAG=v403d SNAP=118000000+250000
+[V372] syscall tablosu: 322 SSN, 28 impl
+[V375] EIPS: 3 EIP kancalandı, pencere=[128,000,000,999,999,999]
+[V378] REGPATCH hazır: @#128,066,700 EBX ^= 0x8a231d78
+[V378] MODREAD: 0x75000000-0x7A000000 okumaları kaydediliyor (cap 150k)
+[V378] SHIMLOG: 1219 stub adresi izlenecek (değer=yazma)
+[V375] KEYLOG: EBX zinciri [128,090,000,999,999,999] + rdtsc siteleri
+[V373] HardError olay kancası kuruldu (SSN=0xd8)
+[V388] isim envanteri: 521 yuva / 385 sayfa izlemeye alındı
+[V388] MİNİ-HOST SÜRÜCÜSÜ: 8 senaryo · butce 60,000 insn/senaryo · el-sıkışma 0x042bb869
+[V379] MINIHOST: 0x042bb000+0x2000 eşlendi, ret (0xC3) dolduruldu — el-sıkışma 0x042bb869 artık yakalanabilir
+[K] EP: 0x1078777d, talimat bütçesi: 140,000,000
+[SEH] fs:[0] → 0x002f7fb4 @insn#17,284 (Next=0xffffffff, Handler=0x10172580)
+[V372g] BAĞLAM DÖKÜMÜ 'önce-kapı1' @insn#120,400,001: EAX=0x1060519e EBX=0xef340745 ECX=0x7c779fbc EDX=0x00000c1b ESI=0x00000083 EDI=0x106f10dc EBP=0x002f7b58 ESP=0x002f7a60 EIP=0x10721d70
+[HG1] geçiş: ESP=0x002f7a5c EAX=0x06008030 → 0x105617b0
+[HG1] RETF → 0x1074e9be (490,443 64-bit talimat)
+[HG1] geri: EIP=0x1074e9be ESP=0x002f7a64 EAX=0x00000030 (1.4s)
+[HG2] geçiş: ESP=0x002f7a5c EAX=0x00000007 → 0x10570956
+[HG2] RETF → 0x1057fa50 (541,052 64-bit talimat)
+[HG2] geri: EIP=0x1057fa50 ESP=0x002f7a64 EAX=0x00000047 (1.5s)
+[HG3] geçiş: ESP=0x002f7a5c EAX=0x002f7ac4 → 0x105eef62
+[HG3] RETF → 0x106b3586 (666,553 64-bit talimat)
+[HG3] geri: EIP=0x106b3586 ESP=0x002f7a64 EAX=0x00000025 (1.8s)
+[HG4] geçiş: ESP=0x002f7a5c EAX=0x00000028 → 0x10b746c1
+[HG4] RETF → 0x10bc6d50 (237,397 64-bit talimat)
+[HG4] geri: EIP=0x10bc6d50 ESP=0x002f7a64 EAX=0x00000027 (0.7s)
+[HG5] geçiş: ESP=0x002f7a5c EAX=0x0000000c → 0x10b746c1
+[HG5] RETF → 0x10bc6d50 (89,731 64-bit talimat)
+[HG5] geri: EIP=0x10bc6d50 ESP=0x002f7a64 EAX=0x0000000c (0.3s)
+[HG6] geçiş: ESP=0x002f7a5c EAX=0x00000001 → 0x10be5b50
+[HG6] RETF → 0x106fa116 (90,351 64-bit talimat)
+[HG6] geri: EIP=0x106fa116 ESP=0x002f7a64 EAX=0x0000000c (0.3s)
+[V372g] BAĞLAM DÖKÜMÜ 'sonra-kapı6' @insn#123,176,074: EAX=0x0000000c EBX=0x89bfb144 ECX=0x00000002 EDX=0x00000004 ESI=0x002f7b58 EDI=0x1056ed29 EBP=0x10b821da ESP=0x002f7a64 EIP=0x106fa116
+[V378] ★REGPATCH uygulandı @#128,066,700: EBX 0xf3faa6e0→0x79d9bb98
+[V388] ★ EL-SIKIŞMA YAKALANDI @insn#128,096,464: EAX=0x00000000 EBX=0x8ab6b572 ECX=0xf36f0eea EDX=0x28381adf ESI=0x10615b63 EDI=0x002f7104 EBP=0x042bb869 ESP=0x002f705c · [ESP]=[0x0 0x1058d892] — anlık görüntü alındı
+[V388] ▶ senaryo 1/8: giris islistesi-fn1-eax0 VIP 0x106c4817 @insn#128,096,464
+[V388] senaryo FETCH-hatası 0x00003000 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: islistesi-fn1-eax0 · minihost-donus-0x042bb000 · 11,355 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 6175
+[V388] ▶ senaryo 2/8: giris islistesi-fn1-eax-edi VIP 0x106c4817 @insn#128,107,819
+[V388] senaryo FETCH-hatası 0x00003000 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: islistesi-fn1-eax-edi · minihost-donus-0x042bb000 · 9,130 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 6175
+[V388] ▶ senaryo 3/8: giris islistesi-fn1-eax-akis VIP 0x106c4817 @insn#128,116,949
+[V388] senaryo FETCH-hatası 0x00003000 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: islistesi-fn1-eax-akis · minihost-donus-0x042bb000 · 9,010 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 6175
+[V388] ▶ senaryo 4/8: giris islistesi-fn1-eax-hash2 VIP 0x106c4817 @insn#128,125,959
+[V388] senaryo veri-hatası 0x28381adf (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo FETCH-hatası 0x00003000 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: islistesi-fn1-eax-hash2 · minihost-donus-0x042bb000 · 11,355 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 6175
+[V388] ▶ senaryo 5/8: giris islistesi-fn2 VIP 0x106e4c96 @insn#128,137,314
+[V388] senaryo veri-hatası 0x441ae86c (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo FETCH-hatası 0xe3b28e86 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: islistesi-fn2 · minihost-donus-0x042bb000 · 10,591 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 4342
+[V388] ▶ senaryo 6/8: giris islistesi-fn2-eax-edi VIP 0x106e4c96 @insn#128,147,905
+[V388] senaryo veri-hatası 0x441ae86c (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo FETCH-hatası 0xe3b28e86 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: islistesi-fn2-eax-edi · minihost-donus-0x042bb000 · 40,374 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 9565
+[V388] ▶ senaryo 7/8: giris ttablo-zayif1 VIP 0x1059f36b @insn#128,188,279
+[V388] senaryo FETCH-hatası 0xef742b93 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: ttablo-zayif1 · minihost-donus-0x042bb000 · 10 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 10
+[V388] ▶ senaryo 8/8: giris ttablo-zayif2 VIP 0x105ccbf3 @insn#128,188,289
+[V388] senaryo veri-hatası 0x28678a7c (access=20) — sayfa eşlendi (izlenebilir)
+[V388] senaryo FETCH-hatası 0x2983c2cf → jmp 0x042bb000 (senaryo sonlanıyor)
+[V388] ■ bitti: ttablo-zayif2 · minihost-donus-0x042bb000 · 34 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 34
+[V388] SÜPÜRME TAMAM: 8 senaryo — durduruluyor
+[K] Bitti: 128,188,323 talimat, 636.9s, crash=None
+[K] Son EIP: 0x042bb000
+[K] Son 25 talimat:
+    0x105ccc0d [.UzA2] sub ebp, 4
+    0x105ccc13 [.UzA2] movzx ecx, bx
+    0x105ccc16 [.UzA2] mov ecx, dword ptr [ebp]
+    0x105ccc1a [.UzA2] xor ecx, ebx
+    0x105ccc1c [.UzA2] stc 
+    0x105ccc1d [.UzA2] cmp dx, 0x404
+    0x105ccc22 [.UzA2] xor ecx, 0x4bfd5cbf
+    0x105ccc28 [.UzA2] cmc 
+    0x105ccc29 [.UzA2] clc 
+    0x105ccc2a [.UzA2] ror ecx, 3
+    0x105ccc2d [.UzA2] jmp 0x1056f97e
+    0x1056f97e [.UzA2] dec ecx
+    0x1056f97f [.UzA2] stc 
+    0x1056f980 [.UzA2] cmp si, 0x4124
+    0x1056f985 [.UzA2] clc 
+    0x1056f986 [.UzA2] xor ecx, 0x1b336a7d
+    0x1056f98c [.UzA2] add ecx, 0x312f764c
+    0x1056f992 [.UzA2] stc 
+    0x1056f993 [.UzA2] xor ebx, ecx
+    0x1056f995 [.UzA2] cmp eax, 0x2466794e
+    0x1056f99a [.UzA2] add edi, ecx
+    0x1056f99c [.UzA2] jmp 0x10bf7aec
+    0x10bf7aec [?] push edi
+    0x10bf7aed [?] ret 
+    0x2983c2cf [?] (okunamadı)
+[K] Geçmiş bölüm dağılımı: {'.UzA2': 22, '?': 3}
+
+[V372] bitti: insn=128,188,323 (637s) crash=None geçiş=6 atlanan-seg=6
+[V388] MİNİ-HOST RAPORU: 8 senaryo · sözleşme insn #128,096,464 → v403d_host_rapor.json
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#128,188,323 metin='' — yığın+ring+yazma döküldü (EIP=0x042bb000 ESP=0x002f705c) ***
+[V385] KOŞU-SONU yazma dökümü: 100,000 kayıt (son insn #128,188,321) → v403d_son_yazma.json
+[V386] KOŞU-SONU okuma dökümü: 100,000 kayıt (son insn #128,188,322) → v403d_son_okuma.json
+[V378] MODREAD: 77 modül okuması → v403d_mod_reads.json
+[V378] SHIMLOG: 29 stub-değerli yazma → v403d_shim_yaz.json
+[V373] snapshot: 41 adet → v403d_snap.bin (335,872 bayt)
+[V373] sayfa sayaçları: 1717 okunan / 1 yazılan sayfa → v403d_sayfa_okuma.json
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=128188323 metin=''
+[V373] OEP AVI: olay sonrası .text'e giriş YOK (deşifre tetiklenmedi)
+[V375] EIPS: 6 kayıt → v403d_eips_log.json
+[V375] KEYLOG: 1474 EBX değişimi → v403d_keylog.json
+[V375] RDTSC: 10 okuma → v403d_rdtsc.json
+[V375] API-INSN: 13 çağrı → v403d_api_insn.json
+[V372] EAX (DllMain dönüş) = 0x00000000
+[V372] İSTİSNA: dispatch=0 VEH=0 syscall=0
+[V372] BÖLÜM YAZMALARI (DEŞİFRE TESPİTİ): {'.retard1': (96, 1)}
+[V372] son API'ler: ['kernel32.dll!LocalAlloc', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!IsWow64Process', 'kernel32.dll!GetModuleFileNameW', 'kernel32.dll!GetModuleFileNameW', 'user32.dll!GetProcessWindowStation', 'user32.dll!GetUserObjectInformationW', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!FreeLibrary']
+[V372g] KARAR PENCERESİ (100M-141.5M) imaj okumaları: {'.retard1': ('2,476,654 okuma', '362 sayfa')}
+[V372g] en çok okunan 15 sayfa: [('0x1075d000', '1,083,123'), ('0x10b86000', '41,076'), ('0x106f0000', '39,616'), ('0x10703000', '36,388'), ('0x106f1000', '33,018'), ('0x10bcb000', '28,477'), ('0x1057d000', '28,350'), ('0x10607000', '15,688'), ('0x10702000', '13,594'), ('0x105d1000', '12,496'), ('0x1057c000', '11,844'), ('0x10741000', '10,800'), ('0x10bca000', '9,280'), ('0x10782000', '8,834'), ('0x10704000', '5,970')]
+[V372f] IAT okuma/hijack olayları (36): [('#58,888', '0x105cd068'), ('#87,850', '0x105cd090'), ('#106,236', '0x105cd090'), ('#110,163,172', '0x105cd0a8'), ('#110,163,188', '0x105cd0a9'), ('#110,163,204', '0x105cd0aa'), ('#110,163,220', '0x105cd0ab'), ('#110,163,236', '0x105cd0ac'), ('#110,163,252', '0x105cd0ad'), ('#110,163,268', '0x105cd0ae'), ('#110,163,284', '0x105cd0af'), ('#110,163,300', '0x105cd0b0'), ('#110,163,316', '0x105cd0b1'), ('#110,163,332', '0x105cd0b2'), ('#110,163,348', '0x105cd0b3'), ('#110,163,364', '0x105cd0b4'), ('#110,163,380', '0x105cd0b5'), ('#110,163,396', '0x105cd0b6'), ('#110,163,412', '0x105cd0b7'), ('#110,163,428', '0x105cd0b8'), ('#110,163,444', '0x105cd0b9'), ('#110,163,460', '0x105cd0ba'), ('#110,163,476', '0x105cd0bb'), ('#110,163,492', '0x105cd0bc'), ('#110,163,508', '0x105cd0bd'), ('#110,163,524', '0x105cd0be'), ('#110,163,540', '0x105cd0bf'), ('#120,550,757', '0x105cd070'), ('#127,477,172', '0x105cd070'), ('#128,029,024', '0x105cd09c')]
+[V372f] İMAJ YAZMALARI (24) — ilk 20:
+    #128,147,251 0x106e4c9a sz=4 v=0x00000046 yazan EIP=0x10b7442b
+    #128,147,304 0x106e4c96 sz=4 v=0x106e4c96 yazan EIP=0x10be0c03
+    #128,147,359 0x106e4c92 sz=4 v=0x00000000 yazan EIP=0x10bf939d
+    #128,147,419 0x106e4c8e sz=4 v=0x00000046 yazan EIP=0x1074f28d
+    #128,147,466 0x106e4c8a sz=4 v=0xce46ee68 yazan EIP=0x1071c456
+    #128,147,519 0x106e4c86 sz=4 v=0x00000000 yazan EIP=0x105d6303
+    #128,147,573 0x106e4c82 sz=4 v=0x1058d892 yazan EIP=0x1055f45f
+    #128,147,633 0x106e4c7e sz=4 v=0x28381adf yazan EIP=0x105a913e
+    #128,147,683 0x106e4c7a sz=4 v=0x002f7218 yazan EIP=0x1075966c
+    #128,147,736 0x106e4c76 sz=4 v=0xf36f0eea yazan EIP=0x106b6135
+    #128,147,795 0x106e4c72 sz=4 v=0x00000000 yazan EIP=0x10bf92be
+    #128,147,845 0x106e4c6e sz=4 v=0x441ae86c yazan EIP=0x10b7442b
+    #128,187,626 0x106e4c9a sz=4 v=0x00000002 yazan EIP=0x1075966c
+    #128,187,679 0x106e4c96 sz=4 v=0x1058d892 yazan EIP=0x106b6135
+    #128,187,738 0x106e4c92 sz=4 v=0x00000000 yazan EIP=0x10bf92be
+    #128,187,788 0x106e4c8e sz=4 v=0x00000046 yazan EIP=0x10b7442b
+    #128,187,841 0x106e4c8a sz=4 v=0xce46ee68 yazan EIP=0x10be0c03
+    #128,187,896 0x106e4c86 sz=4 v=0x00000001 yazan EIP=0x10bf939d
+    #128,187,956 0x106e4c82 sz=4 v=0x1058d892 yazan EIP=0x1074f28d
+    #128,188,003 0x106e4c7e sz=4 v=0x28381adf yazan EIP=0x1071c456
+[V372] otomatik-MAP olayları (139M+): 0 — []
+[V372] KSD okumaları: 0
+[V372] SEH/null-TEB yazmaları: 1 — ilk 15: [('#17,284', '0x0', '0x2f7fb4')]
+[V372] SON 20 talimat:
+    #128,188,304 105ccc22: xor ecx, 0x4bfd5cbf
+    #128,188,305 105ccc28: cmc 
+    #128,188,306 105ccc29: clc 
+    #128,188,307 105ccc2a: ror ecx, 3
+    #128,188,308 105ccc2d: jmp 0x1056f97e
+    #128,188,309 1056f97e: dec ecx
+    #128,188,310 1056f97f: stc 
+    #128,188,311 1056f980: cmp si, 0x4124
+    #128,188,312 1056f985: clc 
+    #128,188,313 1056f986: xor ecx, 0x1b336a7d
+    #128,188,314 1056f98c: add ecx, 0x312f764c
+    #128,188,315 1056f992: stc 
+    #128,188,316 1056f993: xor ebx, ecx
+    #128,188,317 1056f995: cmp eax, 0x2466794e
+    #128,188,318 1056f99a: add edi, ecx
+    #128,188,319 1056f99c: jmp 0x10bf7aec
+    #128,188,320 10bf7aec: push edi
+    #128,188,321 10bf7aed: ret 
+    #128,188,322 2983c2cf: ?
+    #128,188,323 042bb000: ret 
+[V372] DllMain dönüşü (MAGIC_RET): HAYIR
+[V372] imaj durumu (RSZ=0 bölümleri için sıfırdan-farklı bayt): {'.text': 0, '.rdata': 0, '.data': 0, '.retard0': 0, '.retard1': 107, '.reloc': 0, '.rsrc': 0}
+[V372] sonuç: /home/z/my-project/work/v378/v372a_sonuc.json

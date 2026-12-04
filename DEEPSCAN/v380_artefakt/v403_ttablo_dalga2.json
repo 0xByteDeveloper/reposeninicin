@@ -1,0 +1,3942 @@
+{
+ "dalga": 2,
+ "kaynaklar": {
+  "[ESI+4](dosya)": "0x33bfb47d",
+  "[ESI+8](dosya)": "0x7ec59127",
+  "[ESI+12](dosya)": "0x4f59a834",
+  "[ESI+16](dosya)": "0x670df88c",
+  "[ESI+20](dosya)": "0xff0ca19f",
+  "[ESI+24](dosya)": "0x7fc97c10",
+  "[ESI+28](dosya)": "0x2e0c37fa",
+  "[ESI+32](dosya)": "0x5e19ab14",
+  "[EDI+0]": "0x28381adf",
+  "[EDI+4]": "0x106c4817",
+  "[EDI+8]": "0x106e4c96",
+  "[EDI+12]": "0x10000000",
+  "[EDI+16]": "0x00000000",
+  "[EDI+20]": "0x0000800c",
+  "[ESP+4]": "0x1058d892",
+  "[ESP+8]": "0x002f7218",
+  "[ESP+12]": "0x002f7b48",
+  "[ESP+16]": "0x10bfa04e"
+ },
+ "toplam": 435,
+ "puanli": 2,
+ "adaylar": [
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('rol', 1), ('bswap', None), ('sub', 1948478161), ('xor', 166559521), ('bswap', None), ('neg', None)]",
+   "taban": "EBP",
+   "inis": "0x1027cffa",
+   "delta": "0x0bfc1791",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('not', None), ('sub', 1397185185), ('neg', None), ('bswap', None)]",
+   "taban": "EBP",
+   "inis": "0x107c141a",
+   "delta": "0x0c505bb1",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('rol', 1), ('not', None), ('inc', None), ('not', None), ('sub', 1908754682)]",
+   "taban": "ESI",
+   "inis": "0x10ae1487",
+   "delta": "0x004cb924",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('inc', None), ('not', None), ('dec', None), ('xor', 1187402061)]",
+   "taban": "ESI",
+   "inis": "0x10920b06",
+   "delta": "0x0030afa3",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('sub', 1251304616), ('neg', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10c004e9",
+   "delta": "0x005ea986",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('xor', 451028075), ('dec', None), ('rol', 2), ('bswap', None), ('rol', 3)]",
+   "taban": "mutlak",
+   "inis": "0x108571aa",
+   "delta": "0x108571aa",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 29716884), ('ror', 1), ('add', 1908236317), ('neg', None)]",
+   "taban": "EDX",
+   "inis": "0x1064fa06",
+   "delta": "0xe82cdf27",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('inc', None), ('rol', 1), ('add', 875306886), ('xor', 924909581)]",
+   "taban": "ESI",
+   "inis": "0x103a9ac2",
+   "delta": "0xffd93f5f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('bswap', None), ('inc', None), ('not', None), ('sub', 1586457204), ('ror', 1), ('add', 270942891), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x104ee330",
+   "delta": "0x0c232ac7",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('sub', 2139898940), ('rol', 2), ('bswap', None), ('not', None), ('sub', 1326582613)]",
+   "taban": "EBX",
+   "inis": "0x103d7b75",
+   "delta": "0x8586c603",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 1964469694), ('rol', 1), ('xor', 1374295151), ('dec', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x10a5ab7a",
+   "delta": "0x00445017",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('rol', 1), ('sub', 408568048), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10ae0792",
+   "delta": "0x004cac2f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 2), ('bswap', None), ('neg', None), ('xor', 320230382), ('rol', 3)]",
+   "taban": "mutlak",
+   "inis": "0x10bbef11",
+   "delta": "0x10bbef11",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+4](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 710294420), ('neg', None), ('rol', 1), ('sub', 1140619539)]",
+   "taban": "ESI",
+   "inis": "0x1039022f",
+   "delta": "0xffd7a6cc",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+8](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('dec', None), ('ror', 1), ('bswap', None), ('not', None)]",
+   "taban": "EBX",
+   "inis": "0x107d2347",
+   "delta": "0x85c66dd5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+8](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('dec', None), ('neg', None), ('xor', 279318594)]",
+   "taban": "EDX",
+   "inis": "0x107ddfdf",
+   "delta": "0xe845c500",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+8](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('rol', 3), ('xor', 802032477), ('inc', None), ('ror', 2), ('xor', 1647539718), ('bswap', None)]",
+   "taban": "EDX",
+   "inis": "0x1030bc8e",
+   "delta": "0xe7f8a1af",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+8](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('xor', 1965383228), ('not', None), ('bswap', None)]",
+   "taban": "EBP",
+   "inis": "0x100c8784",
+   "delta": "0x0be0cf1b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+8](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 1058235306), ('add', 1486044513), ('not', None), ('ror', 3), ('add', 1498362184)]",
+   "taban": "EBX",
+   "inis": "0x10b8a0bc",
+   "delta": "0x8601eb4a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+8](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('sub', 236158253), ('rol', 3), ('not', None), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x10475546",
+   "delta": "0x85909fd4",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+8](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 1), ('neg', None), ('not', None), ('add', 1294752993)]",
+   "taban": "EBP",
+   "inis": "0x10badddc",
+   "delta": "0x0c8f2573",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+8](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('ror', 1), ('bswap', None), ('sub', 661790112), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x10476fea",
+   "delta": "0xe80f550b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('inc', None), ('rol', 2), ('dec', None), ('ror', 1)]",
+   "taban": "EBP",
+   "inis": "0x1009f2f8",
+   "delta": "0x0bde3a8f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('xor', 708847298), ('dec', None), ('bswap', None), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x1050c47d",
+   "delta": "0x1050c47d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('bswap', None), ('neg', None), ('inc', None), ('rol', 2)]",
+   "taban": "EDX",
+   "inis": "0x107ba5cb",
+   "delta": "0xe8438aec",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('sub', 512841273), ('neg', None), ('dec', None), ('not', None), ('inc', None), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x10495d6a",
+   "delta": "0xe811428b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('xor', 1797867329), ('inc', None), ('rol', 3), ('add', 39544098), ('not', None)]",
+   "taban": "mutlak",
+   "inis": "0x1059f36b",
+   "delta": "0x1059f36b",
+   "puan": 1
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 1), ('add', 1690517073), ('neg', None), ('rol', 3)]",
+   "taban": "ESI",
+   "inis": "0x10471a2e",
+   "delta": "0xffe5becb",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('rol', 2), ('add', 2107459649), ('xor', 1540704403)]",
+   "taban": "EBP",
+   "inis": "0x107496e7",
+   "delta": "0x0c48de7e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('inc', None), ('ror', 2), ('sub', 496917867), ('ror', 1), ('neg', None)]",
+   "taban": "EDX",
+   "inis": "0x1037471f",
+   "delta": "0xe7ff2c40",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('rol', 2), ('add', 2107459649), ('xor', 1540704403)]",
+   "taban": "EBP",
+   "inis": "0x107496cb",
+   "delta": "0x0c48de62",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('xor', 1624785128), ('neg', None), ('add', 175704553)]",
+   "taban": "EBP",
+   "inis": "0x1039b1d2",
+   "delta": "0x0c0df969",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('xor', 817116789), ('neg', None), ('rol', 2)]",
+   "taban": "ESI",
+   "inis": "0x10aae265",
+   "delta": "0x00498702",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 621378778), ('add', 1946569018), ('xor', 563415847), ('not', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x109f4653",
+   "delta": "0x003deaf0",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 2033192315), ('xor', 1296106180), ('neg', None), ('sub', 1646211430), ('neg', None), ('ror', 2), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x10bcbb3e",
+   "delta": "0x860605cc",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+12](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None), ('xor', 991584217), ('inc', None), ('rol', 1)]",
+   "taban": "EDX",
+   "inis": "0x10c00ab5",
+   "delta": "0xe887efd6",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+16](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('ror', 2), ('dec', None), ('bswap', None), ('add', 1144869951), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x100d8320",
+   "delta": "0xffac27bd",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+16](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('inc', None), ('not', None), ('sub', 585399126), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x109fc956",
+   "delta": "0x109fc956",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+16](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('bswap', None), ('neg', None), ('add', 1843011826), ('rol', 1), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x1023b57a",
+   "delta": "0xffc25a17",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+16](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('sub', 512841273), ('neg', None), ('dec', None), ('not', None), ('inc', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x101e6e86",
+   "delta": "0xffbd1323",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+16](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('sub', 236158253), ('rol', 3), ('not', None), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x10bce4ab",
+   "delta": "0x86062f39",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+16](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('sub', 1542083131), ('ror', 3), ('xor', 1114061810), ('not', None)]",
+   "taban": "EBX",
+   "inis": "0x107caf88",
+   "delta": "0x85c5fa16",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+16](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('bswap', None), ('inc', None), ('rol', 2), ('inc', None), ('xor', 1793397171), ('add', 301735129)]",
+   "taban": "ESI",
+   "inis": "0x10a95a43",
+   "delta": "0x0047fee0",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+16](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('add', 534716408), ('rol', 1), ('inc', None), ('rol', 3)]",
+   "taban": "mutlak",
+   "inis": "0x10adce48",
+   "delta": "0x10adce48",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+16](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('dec', None), ('neg', None), ('rol', 2), ('sub', 657224639), ('bswap', None), ('rol', 1), ('add', 2135303373), ('xor', 1695691954)]",
+   "taban": "EBP",
+   "inis": "0x107aed74",
+   "delta": "0x0c4f350b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+20](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('sub', 9590194), ('rol', 2), ('add', 728916213), ('bswap', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x104ffd80",
+   "delta": "0xffeea21d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+20](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('neg', None), ('rol', 3), ('not', None), ('xor', 560882344), ('dec', None), ('neg', None)]",
+   "taban": "EDX",
+   "inis": "0x10716844",
+   "delta": "0xe8394d65",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+20](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 1), ('neg', None), ('not', None), ('add', 1294752993)]",
+   "taban": "mutlak",
+   "inis": "0x1096e9e3",
+   "delta": "0x1096e9e3",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+20](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('xor', 2058093097), ('ror', 1), ('bswap', None), ('ror', 3), ('bswap', None), ('inc', None)]",
+   "taban": "mutlak",
+   "inis": "0x10386e7e",
+   "delta": "0x10386e7e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+20](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('sub', 2035375530), ('rol', 1), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x10146bff",
+   "delta": "0xffb3109c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+20](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 2), ('inc', None), ('rol', 2), ('not', None), ('ror', 2)]",
+   "taban": "ESI",
+   "inis": "0x109e32fa",
+   "delta": "0x003cd797",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+20](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('ror', 2), ('dec', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x109e32fd",
+   "delta": "0x003cd79a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+20](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('dec', None), ('neg', None), ('xor', 279318594)]",
+   "taban": "mutlak",
+   "inis": "0x10554e20",
+   "delta": "0x10554e20",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+20](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('ror', 3), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x1042ef97",
+   "delta": "0xffe19434",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+20](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('ror', 2)]",
+   "taban": "ESI",
+   "inis": "0x109e32fb",
+   "delta": "0x003cd798",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+20](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('xor', 31729902), ('not', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1063ef90",
+   "delta": "0x0002942d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('bswap', None), ('add', 40388817), ('neg', None), ('rol', 1)]",
+   "taban": "mutlak",
+   "inis": "0x102fdb9a",
+   "delta": "0x102fdb9a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('inc', None), ('ror', 2), ('sub', 496917867), ('ror', 1), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x101f358a",
+   "delta": "0x101f358a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 703406748), ('ror', 1), ('neg', None), ('inc', None)]",
+   "taban": "EDX",
+   "inis": "0x103925ce",
+   "delta": "0xe8010aef",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('rol', 1), ('neg', None), ('not', None), ('dec', None)]",
+   "taban": "EBP",
+   "inis": "0x104d4777",
+   "delta": "0x0c218f0e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 2), ('bswap', None), ('rol', 3), ('dec', None), ('xor', 1656545)]",
+   "taban": "EBP",
+   "inis": "0x10648257",
+   "delta": "0x0c38c9ee",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('xor', 2058093097), ('ror', 1), ('bswap', None), ('ror', 3), ('bswap', None), ('inc', None)]",
+   "taban": "EDX",
+   "inis": "0x106c4e85",
+   "delta": "0xe83433a6",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('xor', 1834312409), ('neg', None), ('ror', 1), ('not', None), ('sub', 930877321), ('ror', 3), ('bswap', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x109c8300",
+   "delta": "0x003b279d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 1705910930), ('bswap', None), ('xor', 1617445887), ('bswap', None)]",
+   "taban": "EBP",
+   "inis": "0x1002624e",
+   "delta": "0x0bd6a9e5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 3), ('not', None), ('add', 411203976), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x1077ba48",
+   "delta": "0xe83f9f69",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None), ('dec', None), ('and', 4294967280), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('inc', None), ('dec', None), ('inc', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x104d476f",
+   "delta": "0x0c218f06",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('rol', 1), ('dec', None), ('not', None), ('neg', None)]",
+   "taban": "EBP",
+   "inis": "0x104d4779",
+   "delta": "0x0c218f10",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('inc', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x104d477b",
+   "delta": "0x0c218f12",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 3), ('dec', None), ('ror', 1), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x10004eeb",
+   "delta": "0xff9ef388",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 1119363683), ('xor', 1358711937), ('ror', 2), ('inc', None), ('rol', 1), ('bswap', None)]",
+   "taban": "EBP",
+   "inis": "0x10460b20",
+   "delta": "0x0c1a52b7",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('inc', None), ('bswap', None), ('sub', 532708036), ('not', None), ('xor', 899250334), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x10483ad4",
+   "delta": "0x10483ad4",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 1834312409), ('neg', None), ('ror', 1), ('not', None), ('sub', 930877321), ('ror', 3), ('bswap', None), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x107c7577",
+   "delta": "0x85c5c005",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 621378778), ('add', 1946569018), ('xor', 563415847), ('not', None), ('bswap', None)]",
+   "taban": "mutlak",
+   "inis": "0x10acbedc",
+   "delta": "0x10acbedc",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('sub', 36267784), ('not', None), ('sub', 176574333), ('rol', 1), ('not', None)]",
+   "taban": "mutlak",
+   "inis": "0x104cc90b",
+   "delta": "0x104cc90b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('sub', 2146858213), ('not', None), ('dec', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x1034628f",
+   "delta": "0xffd3072c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('sub', 1733980835), ('bswap', None), ('ror', 2), ('sub', 1083788407), ('rol', 1), ('sub', 185940846), ('not', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1071ab07",
+   "delta": "0x00104fa4",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+24](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None), ('ror', 3), ('dec', None), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x1006d080",
+   "delta": "0x1006d080",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+28](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('rol', 1), ('xor', 1624443348), ('add', 817235104), ('bswap', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x103345b2",
+   "delta": "0xffd1ea4f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+28](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('sub', 1689746796), ('bswap', None), ('rol', 1), ('sub', 2054638193)]",
+   "taban": "EBP",
+   "inis": "0x109a5a5c",
+   "delta": "0x0c6ea1f3",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+28](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('sub', 236158253), ('rol', 3), ('not', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x102731cc",
+   "delta": "0xffc5d669",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+28](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('sub', 1345728823), ('bswap', None), ('ror', 1), ('dec', None)]",
+   "taban": "EBX",
+   "inis": "0x10a7d4cf",
+   "delta": "0x85f11f5d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+28](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 1119363683), ('xor', 1358711937), ('ror', 2), ('inc', None), ('rol', 1), ('bswap', None)]",
+   "taban": "mutlak",
+   "inis": "0x101c0b70",
+   "delta": "0x101c0b70",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1539714961), ('bswap', None), ('inc', None), ('ror', 2)]",
+   "taban": "EBP",
+   "inis": "0x10490be7",
+   "delta": "0x0c1d537e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('inc', None), ('not', None), ('ror', 1), ('xor', 362558895)]",
+   "taban": "ESI",
+   "inis": "0x1095a0c6",
+   "delta": "0x00344563",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('dec', None), ('neg', None), ('rol', 2), ('sub', 657224639), ('bswap', None), ('rol', 1), ('add', 2135303373), ('xor', 1695691954)]",
+   "taban": "EBP",
+   "inis": "0x102bad6e",
+   "delta": "0x0bfff505",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('ror', 2), ('xor', 1964863821), ('rol', 2)]",
+   "taban": "EBP",
+   "inis": "0x1075e2aa",
+   "delta": "0x0c4a2a41",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('sub', 1234198086), ('bswap', None), ('inc', None), ('bswap', None), ('neg', None), ('not', None), ('add', 357696564), ('neg', None)]",
+   "taban": "EBP",
+   "inis": "0x10aa01ef",
+   "delta": "0x0c7e4986",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('rol', 1), ('sub', 1345728823), ('bswap', None), ('ror', 1), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x10065352",
+   "delta": "0xffa4f7ef",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 1570386015), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "EBX",
+   "inis": "0x1010f65e",
+   "delta": "0x855a40ec",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('sub', 2139898940), ('rol', 2), ('bswap', None), ('not', None), ('sub', 1326582613)]",
+   "taban": "mutlak",
+   "inis": "0x101ec368",
+   "delta": "0x101ec368",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 2), ('inc', None), ('rol', 2), ('not', None), ('ror', 2)]",
+   "taban": "EDX",
+   "inis": "0x10b1b018",
+   "delta": "0xe8799539",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 474158664), ('bswap', None), ('ror', 2), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x1096af56",
+   "delta": "0x1096af56",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('sub', 1689746796), ('bswap', None), ('rol', 1), ('sub', 2054638193)]",
+   "taban": "ESI",
+   "inis": "0x1047bff2",
+   "delta": "0xffe6648f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('ror', 2), ('dec', None), ('neg', None)]",
+   "taban": "EDX",
+   "inis": "0x10b1b01b",
+   "delta": "0xe879953c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 1), ('inc', None), ('neg', None), ('inc', None), ('xor', 1089498206), ('sub', 2141199802)]",
+   "taban": "mutlak",
+   "inis": "0x1063286e",
+   "delta": "0x1063286e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESI+32](dosya)",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('ror', 2)]",
+   "taban": "EDX",
+   "inis": "0x10b1b019",
+   "delta": "0xe879953a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('neg', None), ('rol', 1), ('not', None), ('xor', 1437218736)]",
+   "taban": "mutlak",
+   "inis": "0x10b768e9",
+   "delta": "0x10b768e9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1570386015), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x108a3b70",
+   "delta": "0x0028e00d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 810626410), ('xor', 217425), ('sub', 1475218426), ('rol', 1), ('sub', 1886196395)]",
+   "taban": "EBX",
+   "inis": "0x1026a35f",
+   "delta": "0x856feded",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('bswap', None), ('not', None), ('xor', 1735472668), ('rol', 2)]",
+   "taban": "EDX",
+   "inis": "0x1039b417",
+   "delta": "0xe8019938",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('ror', 1), ('xor', 1527776651), ('neg', None)]",
+   "taban": "EBP",
+   "inis": "0x104ae341",
+   "delta": "0x0c1f2ad8",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 759575476), ('xor', 2066762607), ('dec', None), ('neg', None), ('sub', 332889106), ('bswap', None)]",
+   "taban": "EDX",
+   "inis": "0x1048ff3a",
+   "delta": "0xe810e45b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('rol', 1), ('xor', 1624443348), ('add', 817235104), ('bswap', None), ('not', None)]",
+   "taban": "EBP",
+   "inis": "0x1065686e",
+   "delta": "0x0c39b005",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 3), ('add', 566435524), ('not', None), ('neg', None)]",
+   "taban": "EBP",
+   "inis": "0x102b0b56",
+   "delta": "0x0bff52ed",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 211955557), ('neg', None), ('bswap', None), ('add', 1771777485), ('ror', 1), ('bswap', None)]",
+   "taban": "EBX",
+   "inis": "0x10426402",
+   "delta": "0x858bae90",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('sub', 1332743359), ('not', None), ('ror', 3), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x10af8df5",
+   "delta": "0x004e3292",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('xor', 593046659), ('neg', None), ('ror', 1)]",
+   "taban": "EBX",
+   "inis": "0x106750a0",
+   "delta": "0x85b09b2e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "duz",
+   "boru": "[('sub', 1234198086), ('bswap', None), ('inc', None), ('bswap', None), ('neg', None), ('not', None), ('add', 357696564), ('neg', None)]",
+   "taban": "EBP",
+   "inis": "0x1031f79c",
+   "delta": "0x0c063f33",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('xor', 1386707379), ('neg', None), ('dec', None)]",
+   "taban": "EBX",
+   "inis": "0x1017521e",
+   "delta": "0x85609cac",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 1570386015), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "EBX",
+   "inis": "0x108900b1",
+   "delta": "0x85d24b3f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+0]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('not', None), ('bswap', None), ('xor', 1068837884), ('inc', None)]",
+   "taban": "EDX",
+   "inis": "0x10aae9c3",
+   "delta": "0xe872cee4",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('rol', 2), ('xor', 1862679276), ('ror', 3), ('inc', None), ('ror', 2)]",
+   "taban": "mutlak",
+   "inis": "0x10236e7c",
+   "delta": "0x10236e7c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('sub', 863781793), ('neg', None), ('not', None), ('sub', 2003586744), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x100d94f5",
+   "delta": "0x100d94f5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1490564124), ('bswap', None), ('not', None), ('dec', None)]",
+   "taban": "EBP",
+   "inis": "0x107886e6",
+   "delta": "0x0c4cce7d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('neg', None), ('add', 1107242412), ('xor', 1378095025), ('ror', 1), ('inc', None), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x10369576",
+   "delta": "0x857fe004",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('not', None), ('bswap', None), ('inc', None), ('rol', 2), ('inc', None), ('xor', 1793397171), ('add', 301735129)]",
+   "taban": "mutlak",
+   "inis": "0x106d38b6",
+   "delta": "0x106d38b6",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('xor', 347683586), ('rol', 1), ('add', 620656184), ('ror', 3)]",
+   "taban": "EDX",
+   "inis": "0x1070db3f",
+   "delta": "0xe838c060",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('ror', 1), ('sub', 2048334108), ('bswap', None), ('ror', 3), ('sub', 1563568301), ('xor', 2098793234)]",
+   "taban": "mutlak",
+   "inis": "0x1021af17",
+   "delta": "0x1021af17",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1094073190), ('neg', None), ('xor', 598178607), ('ror', 1)]",
+   "taban": "ESI",
+   "inis": "0x10863970",
+   "delta": "0x0024de0d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('ror', 1), ('xor', 1527776651), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x103503b4",
+   "delta": "0x103503b4",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('neg', None), ('xor', 1777089499), ('not', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x10bb23b7",
+   "delta": "0x0059c854",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('xor', 1264801360), ('bswap', None), ('sub', 1695832420), ('xor', 1539449646), ('rol', 1), ('add', 1150101371)]",
+   "taban": "mutlak",
+   "inis": "0x108e0626",
+   "delta": "0x108e0626",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 1868122603), ('not', None), ('rol', 3), ('sub', 929181169), ('ror', 2), ('neg', None), ('rol', 1), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x104f6848",
+   "delta": "0xffee0ce5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "duz",
+   "boru": "yok",
+   "taban": "mutlak",
+   "inis": "0x106c4817",
+   "delta": "0x106c4817",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 1), ('neg', None), ('bswap', None), ('sub', 2109735392), ('not', None), ('rol', 3), ('not', None), ('add', 1070627940)]",
+   "taban": "mutlak",
+   "inis": "0x101f4d13",
+   "delta": "0x101f4d13",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('ror', 1), ('inc', None), ('rol', 1)]",
+   "taban": "mutlak",
+   "inis": "0x106c481a",
+   "delta": "0x106c481a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 348670248), ('ror', 1), ('add', 1760303724), ('not', None), ('neg', None), ('add', 550465497), ('ror', 1), ('bswap', None)]",
+   "taban": "EBX",
+   "inis": "0x10bd7ae4",
+   "delta": "0x8606c572",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('inc', None), ('rol', 1), ('sub', 1500648051)]",
+   "taban": "EBX",
+   "inis": "0x106c12d2",
+   "delta": "0x85b55d60",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('sub', 1345728823), ('bswap', None), ('ror', 1), ('dec', None)]",
+   "taban": "EDX",
+   "inis": "0x10894a59",
+   "delta": "0xe8512f7a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None), ('not', None), ('rol', 1), ('neg', None), ('not', None), ('xor', 1533888194), ('ror', 3)]",
+   "taban": "mutlak",
+   "inis": "0x10894522",
+   "delta": "0x10894522",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('add', 1385127083), ('rol', 3), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x105af4cb",
+   "delta": "0xe822d9ec",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x106c4816",
+   "delta": "0x106c4816",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x106c481f",
+   "delta": "0x106c481f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None)]",
+   "taban": "mutlak",
+   "inis": "0x106c4818",
+   "delta": "0x106c4818",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('sub', 1465130764), ('not', None), ('ror', 3), ('sub', 2102550545), ('not', None)]",
+   "taban": "EBX",
+   "inis": "0x1079b0de",
+   "delta": "0x85c2fb6c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('sub', 863781793), ('neg', None), ('not', None), ('sub', 2003586744), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x100f9876",
+   "delta": "0x100f9876",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('bswap', None), ('neg', None), ('bswap', None), ('add', 1342857442), ('ror', 1), ('not', None), ('add', 9914758), ('xor', 548498719)]",
+   "taban": "EBX",
+   "inis": "0x1006b08b",
+   "delta": "0x854ffb19",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1490564124), ('bswap', None), ('not', None), ('dec', None)]",
+   "taban": "EBP",
+   "inis": "0x107a8a67",
+   "delta": "0x0c4ed1fe",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('not', None), ('bswap', None), ('inc', None), ('rol', 2), ('inc', None), ('xor', 1793397171), ('add', 301735129)]",
+   "taban": "mutlak",
+   "inis": "0x1075269a",
+   "delta": "0x1075269a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('sub', 997392712), ('bswap', None), ('ror', 2), ('bswap', None), ('neg', None)]",
+   "taban": "EDX",
+   "inis": "0x105e9cb8",
+   "delta": "0xe82681d9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('ror', 1), ('sub', 2048334108), ('bswap', None), ('ror', 3), ('sub', 1563568301), ('xor', 2098793234)]",
+   "taban": "ESI",
+   "inis": "0x1082e442",
+   "delta": "0x002188df",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 2), ('xor', 1753033694), ('add', 633757987), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x1060e39e",
+   "delta": "0xe828c8bf",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('neg', None), ('xor', 1777089499), ('not', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x10bd2838",
+   "delta": "0x005bccd5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('xor', 1264801360), ('bswap', None), ('sub', 1695832420), ('xor', 1539449646), ('rol', 1), ('add', 1150101371)]",
+   "taban": "mutlak",
+   "inis": "0x1091f124",
+   "delta": "0x1091f124",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 1868122603), ('not', None), ('rol', 3), ('sub', 929181169), ('ror', 2), ('neg', None), ('rol', 1), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x10577644",
+   "delta": "0xfff61ae1",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 1), ('inc', None), ('neg', None), ('inc', None), ('xor', 1089498206), ('sub', 2141199802)]",
+   "taban": "EBP",
+   "inis": "0x106002d6",
+   "delta": "0x0c344a6d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "duz",
+   "boru": "yok",
+   "taban": "mutlak",
+   "inis": "0x106e4c96",
+   "delta": "0x106e4c96",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 1), ('neg', None), ('bswap', None), ('sub', 2109735392), ('not', None), ('rol', 3), ('not', None), ('add', 1070627940)]",
+   "taban": "mutlak",
+   "inis": "0x10173b0f",
+   "delta": "0x10173b0f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('ror', 1), ('inc', None), ('rol', 1)]",
+   "taban": "mutlak",
+   "inis": "0x106e4c99",
+   "delta": "0x106e4c99",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('inc', None), ('rol', 1), ('sub', 1500648051)]",
+   "taban": "EBX",
+   "inis": "0x106809d4",
+   "delta": "0x85b15462",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('sub', 1345728823), ('bswap', None), ('ror', 1), ('dec', None)]",
+   "taban": "EDX",
+   "inis": "0x108b4ed8",
+   "delta": "0xe85333f9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('add', 1385127083), ('rol', 3), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x104ad0d3",
+   "delta": "0xe812b5f4",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x106e4c95",
+   "delta": "0x106e4c95",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('rol', 1), ('neg', None), ('not', None), ('xor', 1533888194), ('ror', 3)]",
+   "taban": "mutlak",
+   "inis": "0x1089c402",
+   "delta": "0x1089c402",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x106e4c9e",
+   "delta": "0x106e4c9e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None)]",
+   "taban": "mutlak",
+   "inis": "0x106e4c97",
+   "delta": "0x106e4c97",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('ror', 3), ('not', None), ('rol', 1), ('neg', None), ('add', 1492280108)]",
+   "taban": "ESI",
+   "inis": "0x10016bec",
+   "delta": "0xffa01089",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('sub', 863781793), ('neg', None), ('not', None), ('sub', 2003586744), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x1031dce8",
+   "delta": "0x1031dce8",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('xor', 348670248), ('ror', 1), ('add', 1760303724), ('not', None), ('neg', None), ('add', 550465497), ('ror', 1), ('bswap', None)]",
+   "taban": "EDX",
+   "inis": "0x10b59f18",
+   "delta": "0xe87d8439",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('bswap', None), ('neg', None), ('bswap', None), ('add', 1342857442), ('ror', 1), ('not', None), ('add', 9914758), ('xor', 548498719)]",
+   "taban": "EBX",
+   "inis": "0x1012d444",
+   "delta": "0x855c1ed2",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1490564124), ('bswap', None), ('not', None), ('dec', None)]",
+   "taban": "EBP",
+   "inis": "0x109cced9",
+   "delta": "0x0c711670",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('not', None), ('sub', 695234618), ('neg', None), ('rol', 2)]",
+   "taban": "mutlak",
+   "inis": "0x109c96b7",
+   "delta": "0x109c96b7",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('ror', 1), ('dec', None), ('ror', 2), ('xor', 65559283)]",
+   "taban": "mutlak",
+   "inis": "0x10be8c5d",
+   "delta": "0x10be8c5d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('dec', None), ('neg', None), ('bswap', None), ('xor', 1833376407), ('rol', 1), ('bswap', None)]",
+   "taban": "mutlak",
+   "inis": "0x101ca030",
+   "delta": "0x101ca030",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('sub', 1465130764), ('not', None), ('ror', 3), ('sub', 2102550545), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10046f05",
+   "delta": "0xffa313a2",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 759575476), ('xor', 2066762607), ('dec', None), ('neg', None), ('sub', 332889106), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x105a3b2f",
+   "delta": "0xfff8dfcc",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('neg', None), ('xor', 1777089499), ('not', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1096dbae",
+   "delta": "0x0035804b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('sub', 1689746796), ('bswap', None), ('rol', 1), ('sub', 2054638193)]",
+   "taban": "EDX",
+   "inis": "0x109e5e66",
+   "delta": "0xe8664387",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 610748135), ('rol', 1), ('bswap', None), ('xor', 486047589), ('ror', 1)]",
+   "taban": "ESI",
+   "inis": "0x109e9930",
+   "delta": "0x003d3dcd",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 1), ('inc', None), ('neg', None), ('inc', None), ('xor', 1089498206), ('sub', 2141199802)]",
+   "taban": "EBP",
+   "inis": "0x106ee919",
+   "delta": "0x0c4330b0",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('add', 332411943), ('not', None), ('bswap', None), ('ror', 3)]",
+   "taban": "mutlak",
+   "inis": "0x104ac208",
+   "delta": "0x104ac208",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "duz",
+   "boru": "yok",
+   "taban": "mutlak",
+   "inis": "0x10000000",
+   "delta": "0x10000000",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('neg', None), ('sub', 1318588039), ('rol', 2)]",
+   "taban": "EBX",
+   "inis": "0x10567b58",
+   "delta": "0x859fc5e6",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 1058235306), ('add', 1486044513), ('not', None), ('ror', 3), ('add', 1498362184)]",
+   "taban": "EDX",
+   "inis": "0x10927805",
+   "delta": "0xe85a5d26",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 29716884), ('ror', 1), ('add', 1908236317), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x10169c8b",
+   "delta": "0x855fe719",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('ror', 1), ('inc', None), ('rol', 1)]",
+   "taban": "mutlak",
+   "inis": "0x10000003",
+   "delta": "0x10000003",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('sub', 1345728823), ('bswap', None), ('ror', 1), ('dec', None)]",
+   "taban": "EDX",
+   "inis": "0x101d0242",
+   "delta": "0xe7e4e763",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 347683586), ('rol', 1), ('add', 620656184), ('ror', 3)]",
+   "taban": "EBX",
+   "inis": "0x1084d2f9",
+   "delta": "0x85ce1d87",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x10000008",
+   "delta": "0x10000008",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None)]",
+   "taban": "mutlak",
+   "inis": "0x10000001",
+   "delta": "0x10000001",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 1747976573), ('rol', 1), ('add', 452618849), ('ror', 1)]",
+   "taban": "EBX",
+   "inis": "0x1063ec1f",
+   "delta": "0x85ad36ad",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('dec', None), ('neg', None), ('add', 2047889543), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x10a664ea",
+   "delta": "0x10a664ea",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('inc', None), ('xor', 871197480), ('rol', 1), ('inc', None), ('xor', 1362915442), ('not', None), ('xor', 596381319)]",
+   "taban": "ESI",
+   "inis": "0x10599915",
+   "delta": "0xfff83db2",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 420681769), ('ror', 1), ('add', 1173776414), ('bswap', None), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x105ccbf3",
+   "delta": "0xe824b114",
+   "puan": 1
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1570386015), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "EDX",
+   "inis": "0x108900b1",
+   "delta": "0xe850e5d2",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('rol', 2), ('neg', None), ('add', 447360188), ('neg', None), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x1030a90d",
+   "delta": "0x1030a90d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('xor', 996221521), ('inc', None), ('rol', 1), ('add', 1503467203), ('neg', None), ('sub', 740172754)]",
+   "taban": "ESI",
+   "inis": "0x1017545f",
+   "delta": "0xffb5f8fc",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('neg', None), ('add', 2047889543), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x102ac673",
+   "delta": "0xffc96b10",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 176117470), ('not', None), ('neg', None), ('rol', 1), ('xor', 244933735), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x10823979",
+   "delta": "0x0c568110",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('neg', None), ('rol', 3), ('not', None), ('xor', 560882344), ('dec', None), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x105c41ee",
+   "delta": "0x105c41ee",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('neg', None), ('xor', 1777089499), ('not', None), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x1035804b",
+   "delta": "0x1035804b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 975059442), ('neg', None), ('add', 975336041), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x1080b228",
+   "delta": "0x0c54f9bf",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('sub', 103703665), ('rol', 2), ('dec', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x1081db8b",
+   "delta": "0x00208028",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('rol', 1), ('sub', 408568048), ('rol', 1)]",
+   "taban": "EDX",
+   "inis": "0x101caaa2",
+   "delta": "0xe7e48fc3",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('rol', 1), ('inc', None), ('not', None), ('bswap', None)]",
+   "taban": "EBP",
+   "inis": "0x10784139",
+   "delta": "0x0c4c88d0",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 610748135), ('rol', 1), ('bswap', None), ('xor', 486047589), ('ror', 1)]",
+   "taban": "mutlak",
+   "inis": "0x103d3dcd",
+   "delta": "0x103d3dcd",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('bswap', None), ('inc', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x1078413c",
+   "delta": "0x0c4c88d3",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('not', None), ('neg', None), ('dec', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x1078413a",
+   "delta": "0x0c4c88d1",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('xor', 991584217), ('inc', None), ('rol', 1)]",
+   "taban": "EBX",
+   "inis": "0x103e7e10",
+   "delta": "0x8587c89e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x10784138",
+   "delta": "0x0c4c88cf",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None), ('dec', None), ('and', 4294967280), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('inc', None), ('dec', None), ('inc', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x1078412e",
+   "delta": "0x0c4c88c5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('inc', None), ('not', None), ('xor', 489686826), ('bswap', None), ('neg', None), ('xor', 1950637984)]",
+   "taban": "mutlak",
+   "inis": "0x10ade314",
+   "delta": "0x10ade314",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('not', None), ('xor', 1735472668), ('rol', 2)]",
+   "taban": "EBX",
+   "inis": "0x10147f61",
+   "delta": "0x855dc9ef",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "yok",
+   "taban": "ESI",
+   "inis": "0x10615b63",
+   "delta": "0x00000000",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None), ('neg', None), ('add', 2047889543), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x10a664ea",
+   "delta": "0x85efaf78",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('neg', None), ('inc', None), ('rol', 2)]",
+   "taban": "ESI",
+   "inis": "0x10615b67",
+   "delta": "0x00000004",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('neg', None), ('not', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x10615b61",
+   "delta": "0xfffffffe",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 975059442), ('neg', None), ('add', 975336041), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x1069cc51",
+   "delta": "0x000870ee",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 2), ('bswap', None), ('rol', 3), ('dec', None), ('xor', 1656545)]",
+   "taban": "ESI",
+   "inis": "0x10481481",
+   "delta": "0xffe6b91e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('neg', None), ('inc', None), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x10615b64",
+   "delta": "0x00000001",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('ror', 1), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10615b66",
+   "delta": "0x00000003",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('inc', None), ('rol', 1), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10615b62",
+   "delta": "0xffffffff",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('sub', 36267784), ('not', None), ('sub', 176574333), ('rol', 1), ('not', None)]",
+   "taban": "mutlak",
+   "inis": "0x10b9d0ea",
+   "delta": "0x10b9d0ea",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('sub', 1072785512), ('rol', 1), ('dec', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x109bb9c4",
+   "delta": "0x003a5e61",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('dec', None), ('neg', None), ('xor', 279318594)]",
+   "taban": "mutlak",
+   "inis": "0x10a61043",
+   "delta": "0x10a61043",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 2052657946), ('dec', None), ('not', None), ('dec', None)]",
+   "taban": "EBX",
+   "inis": "0x105da257",
+   "delta": "0x85a6ece5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('bswap', None), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10615b65",
+   "delta": "0x00000002",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('not', None), ('dec', None), ('not', None), ('rol', 3)]",
+   "taban": "ESI",
+   "inis": "0x10615b73",
+   "delta": "0x00000010",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None), ('dec', None), ('and', 4294967280), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('inc', None), ('dec', None), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10615b5a",
+   "delta": "0xfffffff7",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 3), ('inc', None), ('rol', 1), ('inc', None), ('bswap', None), ('ror', 1), ('bswap', None), ('rol', 2), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10615b5c",
+   "delta": "0xfffffff9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None), ('dec', None), ('and', 4294967280), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('inc', None), ('dec', None), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10615b58",
+   "delta": "0xfffffff5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x10615b6b",
+   "delta": "0x00000008",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('dec', None), ('neg', None), ('add', 2047889543), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x10a5e4f6",
+   "delta": "0x10a5e4f6",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('inc', None), ('xor', 871197480), ('rol', 1), ('inc', None), ('xor', 1362915442), ('not', None), ('xor', 596381319)]",
+   "taban": "ESI",
+   "inis": "0x105a991d",
+   "delta": "0xfff93dba",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 420681769), ('ror', 1), ('add', 1173776414), ('bswap', None), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x105d0bed",
+   "delta": "0xe824f10e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1570386015), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "EDX",
+   "inis": "0x108880bd",
+   "delta": "0xe85065de",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('rol', 2), ('neg', None), ('add', 447360188), ('neg', None), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x102ea93d",
+   "delta": "0x102ea93d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('xor', 996221521), ('inc', None), ('rol', 1), ('add', 1503467203), ('neg', None), ('sub', 740172754)]",
+   "taban": "ESI",
+   "inis": "0x10165457",
+   "delta": "0xffb4f8f4",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('neg', None), ('add', 2047889543), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x102a466f",
+   "delta": "0xffc8eb0c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 176117470), ('not', None), ('neg', None), ('rol', 1), ('xor', 244933735), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x107c3969",
+   "delta": "0x0c508100",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('neg', None), ('rol', 3), ('not', None), ('xor', 560882344), ('dec', None), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x105841ce",
+   "delta": "0x105841ce",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('neg', None), ('xor', 1777089499), ('not', None), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x10350047",
+   "delta": "0x10350047",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 975059442), ('neg', None), ('add', 975336041), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x1081b230",
+   "delta": "0x0c55f9c7",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('sub', 103703665), ('rol', 2), ('dec', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x107fdb7b",
+   "delta": "0x001e8018",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('rol', 1), ('sub', 408568048), ('rol', 1)]",
+   "taban": "EDX",
+   "inis": "0x101eaab2",
+   "delta": "0xe7e68fd3",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('rol', 1), ('inc', None), ('not', None), ('bswap', None)]",
+   "taban": "EBP",
+   "inis": "0x10794141",
+   "delta": "0x0c4d88d8",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 610748135), ('rol', 1), ('bswap', None), ('xor', 486047589), ('ror', 1)]",
+   "taban": "mutlak",
+   "inis": "0x103cbdc9",
+   "delta": "0x103cbdc9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('bswap', None), ('inc', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x10794144",
+   "delta": "0x0c4d88db",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('not', None), ('neg', None), ('dec', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x10794142",
+   "delta": "0x0c4d88d9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('xor', 991584217), ('inc', None), ('rol', 1)]",
+   "taban": "EBX",
+   "inis": "0x103d7e08",
+   "delta": "0x8586c896",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x10794140",
+   "delta": "0x0c4d88d7",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None), ('dec', None), ('and', 4294967280), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('inc', None), ('dec', None), ('inc', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x10794136",
+   "delta": "0x0c4d88cd",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('inc', None), ('not', None), ('xor', 489686826), ('bswap', None), ('neg', None), ('xor', 1950637984)]",
+   "taban": "mutlak",
+   "inis": "0x10ad6360",
+   "delta": "0x10ad6360",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('not', None), ('xor', 1735472668), ('rol', 2)]",
+   "taban": "EBX",
+   "inis": "0x10167f51",
+   "delta": "0x855fc9df",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "yok",
+   "taban": "ESI",
+   "inis": "0x1061db6f",
+   "delta": "0x0000800c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None), ('neg', None), ('add', 2047889543), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x10a6e4f6",
+   "delta": "0x85f02f84",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('neg', None), ('inc', None), ('rol', 2)]",
+   "taban": "ESI",
+   "inis": "0x105f5b3a",
+   "delta": "0xfffdffd7",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('neg', None), ('not', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x10625b79",
+   "delta": "0x00010016",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 975059442), ('neg', None), ('add', 975336041), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x1068cc39",
+   "delta": "0x000770d6",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 1), ('dec', None), ('not', None), ('dec', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10619b69",
+   "delta": "0x00004006",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 2), ('bswap', None), ('rol', 3), ('dec', None), ('xor', 1656545)]",
+   "taban": "ESI",
+   "inis": "0x1079a259",
+   "delta": "0x001846f6",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 2), ('inc', None), ('rol', 2), ('not', None), ('ror', 2)]",
+   "taban": "ESI",
+   "inis": "0x10613b5e",
+   "delta": "0xffffdffb",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('neg', None), ('inc', None), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x1060db58",
+   "delta": "0xffff7ff5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('bswap', None), ('neg', None), ('dec', None), ('rol', 2), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10655bc3",
+   "delta": "0x00040060",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('ror', 1), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x1061db72",
+   "delta": "0x0000800f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('ror', 2), ('dec', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x10613b61",
+   "delta": "0xffffdffe",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None), ('rol', 1), ('inc', None), ('not', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x10605b4b",
+   "delta": "0xfffeffe8",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('sub', 36267784), ('not', None), ('sub', 176574333), ('rol', 1), ('not', None)]",
+   "taban": "mutlak",
+   "inis": "0x10bad102",
+   "delta": "0x10bad102",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('sub', 1072785512), ('rol', 1), ('dec', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x109db9f4",
+   "delta": "0x003c5e91",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('dec', None), ('rol', 3), ('inc', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10655bc2",
+   "delta": "0x0004005f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 2052657946), ('dec', None), ('not', None), ('dec', None)]",
+   "taban": "EBX",
+   "inis": "0x105d225b",
+   "delta": "0x85a66ce9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 2), ('not', None), ('dec', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10635b94",
+   "delta": "0x00020031",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('bswap', None), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10605b4e",
+   "delta": "0xfffeffeb",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('not', None), ('neg', None), ('dec', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10605b4c",
+   "delta": "0xfffeffe9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('not', None), ('inc', None), ('ror', 1), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10611b5c",
+   "delta": "0xffffbff9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('not', None), ('dec', None), ('not', None), ('rol', 3)]",
+   "taban": "ESI",
+   "inis": "0x10655bd3",
+   "delta": "0x00040070",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 1), ('dec', None), ('bswap', None), ('neg', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x10611b5d",
+   "delta": "0xffffbffa",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1060db55",
+   "delta": "0xffff7ff2",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('neg', None), ('dec', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x1060db57",
+   "delta": "0xffff7ff4",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None), ('dec', None), ('and', 4294967280), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('inc', None), ('dec', None), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10625b71",
+   "delta": "0x0001000e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 3), ('inc', None), ('rol', 1), ('inc', None), ('bswap', None), ('ror', 1), ('bswap', None), ('rol', 2), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10611b56",
+   "delta": "0xffffbff3",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1061db6e",
+   "delta": "0x0000800b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('dec', None), ('not', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x10625b7b",
+   "delta": "0x00010018",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10605b4a",
+   "delta": "0xfffeffe7",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10625b7d",
+   "delta": "0x0001001a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 2)]",
+   "taban": "ESI",
+   "inis": "0x10635b93",
+   "delta": "0x00020030",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 3), ('not', None), ('bswap', None), ('inc', None)]",
+   "taban": "ESI",
+   "inis": "0x105d5b03",
+   "delta": "0xfffbffa0",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('ror', 2)]",
+   "taban": "ESI",
+   "inis": "0x10613b5f",
+   "delta": "0xffffdffc",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('neg', None), ('dec', None), ('rol', 3)]",
+   "taban": "ESI",
+   "inis": "0x105d5b02",
+   "delta": "0xfffbff9f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None), ('dec', None), ('and', 4294967280), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('inc', None), ('dec', None), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10605b40",
+   "delta": "0xfffeffdd",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1061db77",
+   "delta": "0x00008014",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None)]",
+   "taban": "ESI",
+   "inis": "0x1061db70",
+   "delta": "0x0000800d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None), ('not', None), ('neg', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x1060db56",
+   "delta": "0xffff7ff3",
+   "puan": 0
+  },
+  {
+   "kaynak": "[EDI+20]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('inc', None), ('rol', 1), ('xor', 404979280)]",
+   "taban": "EDX",
+   "inis": "0x10159c98",
+   "delta": "0xe7dd81b9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 311632126), ('neg', None), ('bswap', None), ('xor', 1068717118), ('sub', 2050956893), ('neg', None)]",
+   "taban": "EBP",
+   "inis": "0x109db1aa",
+   "delta": "0x0c71f941",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1490564124), ('bswap', None), ('not', None), ('dec', None)]",
+   "taban": "EBP",
+   "inis": "0x1065166b",
+   "delta": "0x0c395e02",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('not', None), ('bswap', None), ('inc', None), ('rol', 2), ('inc', None), ('xor', 1793397171), ('add', 301735129)]",
+   "taban": "mutlak",
+   "inis": "0x109f760a",
+   "delta": "0x109f760a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('sub', 997392712), ('bswap', None), ('ror', 2), ('bswap', None), ('neg', None)]",
+   "taban": "EDX",
+   "inis": "0x10593fb9",
+   "delta": "0xe82124da",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('dec', None), ('neg', None), ('bswap', None), ('xor', 1833376407), ('rol', 1), ('bswap', None)]",
+   "taban": "mutlak",
+   "inis": "0x10ad116c",
+   "delta": "0x10ad116c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 2), ('xor', 1753033694), ('add', 633757987), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x1054469f",
+   "delta": "0xe81c2bc0",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('xor', 1797867329), ('inc', None), ('rol', 3), ('add', 39544098), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x109b935c",
+   "delta": "0xe863787d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 1383862552), ('rol', 2), ('inc', None), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x100a2f75",
+   "delta": "0x100a2f75",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('xor', 1264801360), ('bswap', None), ('sub', 1695832420), ('xor', 1539449646), ('rol', 1), ('add', 1150101371)]",
+   "taban": "mutlak",
+   "inis": "0x10ad192c",
+   "delta": "0x10ad192c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 1), ('inc', None), ('neg', None), ('inc', None), ('xor', 1089498206), ('sub', 2141199802)]",
+   "taban": "EBP",
+   "inis": "0x105abcd4",
+   "delta": "0x0c2f046b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 901925105), ('neg', None), ('sub', 1214610937), ('rol', 1), ('add', 1419659417)]",
+   "taban": "EBX",
+   "inis": "0x1002aa23",
+   "delta": "0x854bf4b1",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "duz",
+   "boru": "yok",
+   "taban": "mutlak",
+   "inis": "0x1058d892",
+   "delta": "0x1058d892",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 1), ('neg', None), ('bswap', None), ('sub', 2109735392), ('not', None), ('rol', 3), ('not', None), ('add', 1070627940)]",
+   "taban": "mutlak",
+   "inis": "0x106d0b1f",
+   "delta": "0x106d0b1f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('ror', 1), ('inc', None), ('rol', 1)]",
+   "taban": "mutlak",
+   "inis": "0x1058d895",
+   "delta": "0x1058d895",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('sub', 1952197291), ('rol', 1), ('add', 1667182688), ('rol', 3), ('xor', 1602971167)]",
+   "taban": "EBX",
+   "inis": "0x1005bcd5",
+   "delta": "0x854f0763",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('inc', None), ('rol', 1), ('sub', 1500648051)]",
+   "taban": "EBX",
+   "inis": "0x1092f1dc",
+   "delta": "0x85dc3c6a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('sub', 1345728823), ('bswap', None), ('ror', 1), ('dec', None)]",
+   "taban": "EDX",
+   "inis": "0x1075dad4",
+   "delta": "0xe83dbff5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x1058d891",
+   "delta": "0x1058d891",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('rol', 1), ('neg', None), ('not', None), ('xor', 1533888194), ('ror', 3)]",
+   "taban": "mutlak",
+   "inis": "0x10846103",
+   "delta": "0x10846103",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x1058d89a",
+   "delta": "0x1058d89a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None)]",
+   "taban": "mutlak",
+   "inis": "0x1058d893",
+   "delta": "0x1058d893",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+4]",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 1747976573), ('rol', 1), ('add', 452618849), ('ror', 1)]",
+   "taban": "EBX",
+   "inis": "0x10bcc4b1",
+   "delta": "0x86060f3f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('not', None), ('xor', 1965383228), ('not', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x101df4b9",
+   "delta": "0xffbc9956",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('dec', None), ('neg', None), ('add', 2047889543), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x108976e2",
+   "delta": "0x108976e2",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('inc', None), ('xor', 871197480), ('rol', 1), ('inc', None), ('xor', 1362915442), ('not', None), ('xor', 596381319)]",
+   "taban": "ESI",
+   "inis": "0x100834e5",
+   "delta": "0xffa6d982",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('dec', None), ('ror', 3), ('dec', None), ('ror', 2)]",
+   "taban": "EBP",
+   "inis": "0x108086a4",
+   "delta": "0x0c54ce3b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 420681769), ('ror', 1), ('add', 1173776414), ('bswap', None), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x106b42f7",
+   "delta": "0xe8332818",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1570386015), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "EDX",
+   "inis": "0x106c12a9",
+   "delta": "0xe833f7ca",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1747976573), ('rol', 1), ('add', 452618849), ('ror', 1)]",
+   "taban": "ESI",
+   "inis": "0x10a8597b",
+   "delta": "0x0046fe18",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('neg', None), ('add', 2047889543), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x1047d45b",
+   "delta": "0xffe678f8",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 759575476), ('xor', 2066762607), ('dec', None), ('neg', None), ('sub', 332889106), ('bswap', None)]",
+   "taban": "mutlak",
+   "inis": "0x101bcd94",
+   "delta": "0x101bcd94",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('neg', None), ('xor', 1777089499), ('not', None), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x101af2a3",
+   "delta": "0x101af2a3",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 975059442), ('neg', None), ('add', 975336041), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x10469658",
+   "delta": "0x0c1addef",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('inc', None), ('neg', None), ('inc', None), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "EBX",
+   "inis": "0x10bfebf3",
+   "delta": "0x86093681",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('xor', 1834312409), ('neg', None), ('ror', 1), ('not', None), ('sub', 930877321), ('ror', 3), ('bswap', None), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x105bfcae",
+   "delta": "0x85a5473c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('rol', 1), ('inc', None), ('not', None), ('bswap', None)]",
+   "taban": "EBP",
+   "inis": "0x103e2569",
+   "delta": "0x0c126d00",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 610748135), ('rol', 1), ('bswap', None), ('xor', 486047589), ('ror', 1)]",
+   "taban": "mutlak",
+   "inis": "0x10222fd5",
+   "delta": "0x10222fd5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('sub', 1072785512), ('rol', 1), ('dec', None), ('rol', 1)]",
+   "taban": "EDX",
+   "inis": "0x104d9f3d",
+   "delta": "0xe815845e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('rol', 2), ('not', None), ('dec', None), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x101340e1",
+   "delta": "0xe7db2602",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('bswap', None), ('inc', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x103e256c",
+   "delta": "0x0c126d03",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('not', None), ('neg', None), ('dec', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x103e256a",
+   "delta": "0x0c126d01",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('dec', None)]",
+   "taban": "EBX",
+   "inis": "0x10bfebf0",
+   "delta": "0x8609367e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('neg', None), ('dec', None), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x10bfebf2",
+   "delta": "0x86093680",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('xor', 991584217), ('inc', None), ('rol', 1)]",
+   "taban": "EBX",
+   "inis": "0x108fe2c0",
+   "delta": "0x85d92d4e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x103e2568",
+   "delta": "0x0c126cff",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('rol', 2)]",
+   "taban": "EDX",
+   "inis": "0x101340e0",
+   "delta": "0xe7db2601",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None), ('dec', None), ('and', 4294967280), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('inc', None), ('dec', None), ('inc', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x103e255e",
+   "delta": "0x0c126cf5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('inc', None), ('not', None), ('xor', 489686826), ('bswap', None), ('neg', None), ('xor', 1950637984)]",
+   "taban": "mutlak",
+   "inis": "0x1082910c",
+   "delta": "0x1082910c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('not', None), ('neg', None), ('not', None)]",
+   "taban": "EBX",
+   "inis": "0x10bfebf1",
+   "delta": "0x8609367f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('not', None), ('xor', 1735472668), ('rol', 2)]",
+   "taban": "EBX",
+   "inis": "0x1096b701",
+   "delta": "0x85e0018f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "yok",
+   "taban": "ESI",
+   "inis": "0x1090cd7b",
+   "delta": "0x002f7218",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 975059442), ('neg', None), ('add', 975336041), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x100ae822",
+   "delta": "0xffa98cbf",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 1), ('dec', None), ('not', None), ('dec', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x1079146f",
+   "delta": "0x0017b90c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 2), ('bswap', None), ('rol', 3), ('dec', None), ('xor', 1656545)]",
+   "taban": "ESI",
+   "inis": "0x10a8fe31",
+   "delta": "0x0047a2ce",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 2), ('inc', None), ('rol', 2), ('not', None), ('ror', 2)]",
+   "taban": "ESI",
+   "inis": "0x10557edb",
+   "delta": "0xfff42378",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('xor', 2058093097), ('ror', 1), ('bswap', None), ('ror', 3), ('bswap', None), ('inc', None)]",
+   "taban": "EDX",
+   "inis": "0x108fe3dc",
+   "delta": "0xe857c8fd",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('neg', None), ('inc', None), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x1031e94c",
+   "delta": "0xffd08de9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('ror', 1), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x1090cd7e",
+   "delta": "0x002f721b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 1834312409), ('neg', None), ('ror', 1), ('not', None), ('sub', 930877321), ('ror', 3), ('bswap', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x10793c49",
+   "delta": "0x0017e0e6",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('ror', 2), ('dec', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x10557ede",
+   "delta": "0xfff4237b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None), ('rol', 1), ('inc', None), ('not', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x10027733",
+   "delta": "0xffa11bd0",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 2052657946), ('dec', None), ('not', None), ('dec', None)]",
+   "taban": "EBX",
+   "inis": "0x1040546f",
+   "delta": "0x85899efd",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('bswap', None), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10027736",
+   "delta": "0xffa11bd3",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('not', None), ('neg', None), ('dec', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10027734",
+   "delta": "0xffa11bd1",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('not', None), ('inc', None), ('ror', 1), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x1049a256",
+   "delta": "0xffe846f3",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 1), ('dec', None), ('bswap', None), ('neg', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1049a257",
+   "delta": "0xffe846f4",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1031e949",
+   "delta": "0xffd08de6",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('neg', None), ('dec', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x1031e94b",
+   "delta": "0xffd08de8",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 3), ('inc', None), ('rol', 1), ('inc', None), ('bswap', None), ('ror', 1), ('bswap', None), ('rol', 2), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x1049a250",
+   "delta": "0xffe846ed",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('ror', 3), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x106749a7",
+   "delta": "0x0005ee44",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1090cd7a",
+   "delta": "0x002f7217",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10027732",
+   "delta": "0xffa11bcf",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('ror', 2)]",
+   "taban": "ESI",
+   "inis": "0x10557edc",
+   "delta": "0xfff42379",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None), ('dec', None), ('and', 4294967280), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('inc', None), ('dec', None), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x10027728",
+   "delta": "0xffa11bc5",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1090cd83",
+   "delta": "0x002f7220",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 3), ('dec', None), ('ror', 1), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x105e6442",
+   "delta": "0xfffd08df",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None)]",
+   "taban": "ESI",
+   "inis": "0x1090cd7c",
+   "delta": "0x002f7219",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+8]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None), ('not', None), ('neg', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x1031e94a",
+   "delta": "0xffd08de7",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('not', None), ('xor', 1965383228), ('not', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x101deb69",
+   "delta": "0xffbc9006",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('dec', None), ('neg', None), ('add', 2047889543), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x10897db2",
+   "delta": "0x10897db2",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('inc', None), ('xor', 871197480), ('rol', 1), ('inc', None), ('xor', 1362915442), ('not', None), ('xor', 596381319)]",
+   "taban": "ESI",
+   "inis": "0x10082685",
+   "delta": "0xffa6cb22",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 420681769), ('ror', 1), ('add', 1173776414), ('bswap', None), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x106b3f8f",
+   "delta": "0xe83324b0",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1570386015), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "EDX",
+   "inis": "0x106c1979",
+   "delta": "0xe833fe9a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1747976573), ('rol', 1), ('add', 452618849), ('ror', 1)]",
+   "taban": "ESI",
+   "inis": "0x10a8604b",
+   "delta": "0x004704e8",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('neg', None), ('add', 2047889543), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x1047cbab",
+   "delta": "0xffe67048",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 759575476), ('xor', 2066762607), ('dec', None), ('neg', None), ('sub', 332889106), ('bswap', None)]",
+   "taban": "mutlak",
+   "inis": "0x101bc404",
+   "delta": "0x101bc404",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('neg', None), ('xor', 1777089499), ('not', None), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x101afb13",
+   "delta": "0x101afb13",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 975059442), ('neg', None), ('add', 975336041), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x1046a7b8",
+   "delta": "0x0c1aef4f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('inc', None), ('neg', None), ('inc', None), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "EBX",
+   "inis": "0x10bff4a3",
+   "delta": "0x86093f31",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('xor', 1834312409), ('neg', None), ('ror', 1), ('not', None), ('sub', 930877321), ('ror', 3), ('bswap', None), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x105bfd43",
+   "delta": "0x85a547d1",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('rol', 1), ('inc', None), ('not', None), ('bswap', None)]",
+   "taban": "EBP",
+   "inis": "0x103e36c9",
+   "delta": "0x0c127e60",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 610748135), ('rol', 1), ('bswap', None), ('xor', 486047589), ('ror', 1)]",
+   "taban": "mutlak",
+   "inis": "0x10223805",
+   "delta": "0x10223805",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('sub', 1072785512), ('rol', 1), ('dec', None), ('rol', 1)]",
+   "taban": "EDX",
+   "inis": "0x104d7c7d",
+   "delta": "0xe815619e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('rol', 2), ('not', None), ('dec', None), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x10131e21",
+   "delta": "0xe7db0342",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('bswap', None), ('inc', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x103e36cc",
+   "delta": "0x0c127e63",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('neg', None), ('not', None), ('neg', None), ('dec', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x103e36ca",
+   "delta": "0x0c127e61",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('dec', None)]",
+   "taban": "EBX",
+   "inis": "0x10bff4a0",
+   "delta": "0x86093f2e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('neg', None), ('dec', None), ('neg', None)]",
+   "taban": "EBX",
+   "inis": "0x10bff4a2",
+   "delta": "0x86093f30",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('xor', 991584217), ('inc', None), ('rol', 1)]",
+   "taban": "EBX",
+   "inis": "0x108ff3a0",
+   "delta": "0x85d93e2e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x103e36c8",
+   "delta": "0x0c127e5f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('rol', 2)]",
+   "taban": "EDX",
+   "inis": "0x10131e20",
+   "delta": "0xe7db0341",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('not', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None), ('dec', None), ('and', 4294967280), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('inc', None), ('dec', None), ('inc', None), ('rol', 1)]",
+   "taban": "EBP",
+   "inis": "0x103e36be",
+   "delta": "0x0c127e55",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('inc', None), ('not', None), ('xor', 489686826), ('bswap', None), ('neg', None), ('xor', 1950637984)]",
+   "taban": "mutlak",
+   "inis": "0x1082985c",
+   "delta": "0x1082985c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('dec', None), ('not', None), ('neg', None), ('not', None)]",
+   "taban": "EBX",
+   "inis": "0x10bff4a1",
+   "delta": "0x86093f2f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('bswap', None), ('not', None), ('xor', 1735472668), ('rol', 2)]",
+   "taban": "EBX",
+   "inis": "0x1096da41",
+   "delta": "0x85e024cf",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "yok",
+   "taban": "ESI",
+   "inis": "0x1090d6ab",
+   "delta": "0x002f7b48",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('add', 975059442), ('neg', None), ('add', 975336041), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x100ad5c2",
+   "delta": "0xffa97a5f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 1), ('dec', None), ('not', None), ('dec', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10791907",
+   "delta": "0x0017bda4",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 2), ('bswap', None), ('rol', 3), ('dec', None), ('xor', 1656545)]",
+   "taban": "ESI",
+   "inis": "0x10a90bd1",
+   "delta": "0x0047b06e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 2), ('inc', None), ('rol', 2), ('not', None), ('ror', 2)]",
+   "taban": "ESI",
+   "inis": "0x10557c8f",
+   "delta": "0xfff4212c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('xor', 2058093097), ('ror', 1), ('bswap', None), ('ror', 3), ('bswap', None), ('inc', None)]",
+   "taban": "EDX",
+   "inis": "0x108fe349",
+   "delta": "0xe857c86a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('neg', None), ('inc', None), ('bswap', None), ('inc', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x1031e01c",
+   "delta": "0xffd084b9",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('ror', 1), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x1090d6ae",
+   "delta": "0x002f7b4b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 1834312409), ('neg', None), ('ror', 1), ('not', None), ('sub', 930877321), ('ror', 3), ('bswap', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x10793bbc",
+   "delta": "0x0017e059",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('ror', 2), ('dec', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x10557c92",
+   "delta": "0xfff4212f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None), ('rol', 1), ('inc', None), ('not', None), ('bswap', None)]",
+   "taban": "ESI",
+   "inis": "0x100264d3",
+   "delta": "0xffa10970",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('xor', 2052657946), ('dec', None), ('not', None), ('dec', None)]",
+   "taban": "EBX",
+   "inis": "0x10404d1f",
+   "delta": "0x858997ad",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('bswap', None), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x100264d6",
+   "delta": "0xffa10973",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('not', None), ('neg', None), ('dec', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x100264d4",
+   "delta": "0xffa10971",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('not', None), ('inc', None), ('ror', 1), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10499dbe",
+   "delta": "0xffe8425b",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 1), ('dec', None), ('bswap', None), ('neg', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x10499dbf",
+   "delta": "0xffe8425c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1031e019",
+   "delta": "0xffd084b6",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('neg', None), ('dec', None), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x1031e01b",
+   "delta": "0xffd084b8",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 3), ('inc', None), ('rol', 1), ('inc', None), ('bswap', None), ('ror', 1), ('bswap', None), ('rol', 2), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x10499db8",
+   "delta": "0xffe84255",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('ror', 3), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x10674acd",
+   "delta": "0x0005ef6a",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1090d6aa",
+   "delta": "0x002f7b47",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x100264d2",
+   "delta": "0xffa1096f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('ror', 2)]",
+   "taban": "ESI",
+   "inis": "0x10557c90",
+   "delta": "0xfff4212d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None), ('dec', None), ('and', 4294967280), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('dec', None), ('inc', None), ('dec', None), ('inc', None), ('rol', 1)]",
+   "taban": "ESI",
+   "inis": "0x100264c8",
+   "delta": "0xffa10965",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None)]",
+   "taban": "ESI",
+   "inis": "0x1090d6b3",
+   "delta": "0x002f7b50",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('ror', 3), ('dec', None), ('ror', 1), ('neg', None)]",
+   "taban": "ESI",
+   "inis": "0x105e63af",
+   "delta": "0xfffd084c",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None)]",
+   "taban": "ESI",
+   "inis": "0x1090d6ac",
+   "delta": "0x002f7b49",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+12]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None), ('not', None), ('neg', None), ('not', None)]",
+   "taban": "ESI",
+   "inis": "0x1031e01a",
+   "delta": "0xffd084b7",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('sub', 1465130764), ('not', None), ('ror', 3), ('sub', 2102550545), ('not', None)]",
+   "taban": "EBX",
+   "inis": "0x105fb449",
+   "delta": "0x85a8fed7",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('sub', 997392712), ('bswap', None), ('ror', 2), ('bswap', None), ('neg', None)]",
+   "taban": "EDX",
+   "inis": "0x109295e2",
+   "delta": "0xe85a7b03",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "xor_EBX",
+   "boru": "[('add', 1810633694), ('bswap', None), ('not', None), ('rol', 1), ('not', None), ('bswap', None)]",
+   "taban": "EBP",
+   "inis": "0x10160a9d",
+   "delta": "0x0bea5234",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 2), ('xor', 1753033694), ('add', 633757987), ('not', None)]",
+   "taban": "EDX",
+   "inis": "0x104d0c90",
+   "delta": "0xe814f1b1",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 1383862552), ('rol', 2), ('inc', None), ('neg', None)]",
+   "taban": "mutlak",
+   "inis": "0x10774c45",
+   "delta": "0x10774c45",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('ror', 1), ('inc', None), ('neg', None), ('inc', None), ('xor', 1089498206), ('sub', 2141199802)]",
+   "taban": "EBP",
+   "inis": "0x104838fa",
+   "delta": "0x0c1c8091",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('add', 901925105), ('neg', None), ('sub', 1214610937), ('rol', 1), ('add', 1419659417)]",
+   "taban": "EBX",
+   "inis": "0x1039388b",
+   "delta": "0x85828319",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "xor_EBX_xor_d",
+   "boru": "[('inc', None), ('not', None), ('xor', 489686826), ('bswap', None), ('neg', None), ('xor', 1950637984)]",
+   "taban": "ESI",
+   "inis": "0x10739ec1",
+   "delta": "0x0012435e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "duz",
+   "boru": "yok",
+   "taban": "mutlak",
+   "inis": "0x10bfa04e",
+   "delta": "0x10bfa04e",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('rol', 1), ('bswap', None), ('neg', None), ('dec', None), ('rol', 2), ('not', None)]",
+   "taban": "EBX",
+   "inis": "0x10b3b7e2",
+   "delta": "0x85fd0270",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('ror', 1), ('inc', None), ('rol', 1)]",
+   "taban": "mutlak",
+   "inis": "0x10bfa051",
+   "delta": "0x10bfa051",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('bswap', None), ('dec', None), ('neg', None), ('xor', 279318594)]",
+   "taban": "ESI",
+   "inis": "0x1047ab54",
+   "delta": "0xffe64ff1",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('neg', None), ('dec', None), ('rol', 3), ('inc', None), ('not', None)]",
+   "taban": "EBX",
+   "inis": "0x10b3b7e1",
+   "delta": "0x85fd026f",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('not', None), ('dec', None), ('not', None), ('rol', 3)]",
+   "taban": "EBX",
+   "inis": "0x10b3b7f2",
+   "delta": "0x85fd0280",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x10bfa04d",
+   "delta": "0x10bfa04d",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('not', None), ('rol', 1), ('neg', None), ('not', None), ('xor', 1533888194), ('ror', 3)]",
+   "taban": "mutlak",
+   "inis": "0x10bdbf34",
+   "delta": "0x10bdbf34",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('inc', None), ('dec', None), ('dec', None)]",
+   "taban": "mutlak",
+   "inis": "0x10bfa056",
+   "delta": "0x10bfa056",
+   "puan": 0
+  },
+  {
+   "kaynak": "[ESP+16]",
+   "anahtar_mod": "duz",
+   "boru": "[('inc', None)]",
+   "taban": "mutlak",
+   "inis": "0x10bfa04f",
+   "delta": "0x10bfa04f",
+   "puan": 0
+  }
+ ]
+}
