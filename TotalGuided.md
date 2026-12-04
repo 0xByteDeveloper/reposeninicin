@@ -490,3 +490,51 @@ CRC32 ile yeniden-test) → Δk=0x8a231d78'nin kaynağı ("kaynağın kaynağı"
 değer-akışı (EIPS'li koşu).
 
 Aynı disiplinle devam: her iddia kanıtla, her tur arşivle, her ders kataloğa işle.
+
+## FAZ 11 — V401 (segment tablosu + karışım cebiri + verdict-geçiş sınırı)
+
+### Turun özeti (kanıt zincirleriyle)
+
+1. **Koşu ailesi (5 koşu, ~55 dk):** v401a (MOB tam: EIPS 6 site + IMGSZ=1 img-ring 7,19M
+   bayt-okuma + 3 İMGDUMPFULL + RETARDLOG) · v401b (SING tam: EIPS + keylog 232K + cmp-log 202K +
+   img-ring + 2 döküm) · v401c (MOB nedensellik sondası: seg137 4-bayt yama) · v401e (MOB faz-A
+   yakalama: filtresiz halka) · v401f (MOB verdict-geçiş içerik-yaması). Determinizm: v401a/b/e
+   crash/olay birebir; v401c akış 2,7M kısaldı (anahtar aynı); v401f doğum+5'te savrulma (tasarım).
+2. **Kesin segment tablosu:** MOB 197 segment / 7.011.961 B — 197/197 paketli-dosya CRC (seg137
+   UNPACKED-başlık analiz hatasıydı); SING 191 segment (202 mağaza = 191 CRC + 10 durum +
+   1 tohum). Delik haritası 1.859 B: IAT deliği TAM 168 B [0x105cd000,0x105cd0a8) — 27 slotun
+   tamamı (V400'ün 159'u düzeltildi); PE-checksum @0xd8 delik; 4-bayt tanımlayıcı boşlukları.
+3. **Y70 düzeltmesi (turnuva bulgusu):** segment CRC'leri verdict anahtarına GİRMİYOR — v401c
+   sondası (CRC öngörü-birebir değişti, anahtar değişmedi) + sabit-EBX (0xef340745 süpürme
+   boyunca; SING 0x2175a4ab). Anahtar = slot-yürüyüşü + ön-çözme zinciri.
+4. **Zehir doğum formülü (üç-kanal üçlemesi):** zehir = EBX ⊕ (rol2([0x10615b67]⊕EBX)+1);
+   ara değer 0x00514218 = V377'nin X'i (24 tur sonra açıklandı). "Kaynağın kaynağı" son halkası
+   = [0x10615b67]=0x33bfb47d + slot zinciri [0x10615b52-0x10615b82].
+5. **E-tabloları:** özel-CRC tabloları (TAB[σ]^K3 / TAB[τ]^K2 — blok permütasyonlu), beklenen-hash
+   tablosu DEĞİL (197 gerçek CRC ile 0 eşleşme — Y70 bulgusu düz-CRC32 ile de doğrulandı).
+6. **İçerik = dosya (tam-imaj kanıtı):** 3 döküm birebir; kapılar (6 HG, 2,1M 64-bit) imaja
+   yazmıyor; süpürme-öncesi bellek ↔ paketli dosya CRC-kapsamında 0 fark.
+7. **Verdict-geçiş içerik-yaması (v401f):** anahtar tarafı MÜKEMMEL (eax=0x8a725f60 EIPS-birebir →
+   EBX=0x79d9bb98) ama eax VIP imlecini de ilerletiyor (add ebp,eax → +2,3GB → savrulma) —
+   **çifte-görev bağlaşımı → içerik-düzeyi geçiş yapısal imkânsız; kapı tasarımdan zırhlı.**
+   Yazmaç-düzeyi geçiş (V378 REGPATCH) geçiyor; OK-yolu host el-sıkışmasında tavan.
+8. **SING değer-akışı:** 191 segment + CRC'ler + anahtar ölçüldü; verdict cmp'si bulunamadı
+   (aile-C + tüm-imaj w-havuzu + adres-işaret → 0 güçlü aday — dürüst sınır); zehir-k_sing
+   belirlenemedi (EBX fail-yolunda çizik).
+9. **Düzeltmeler bu tur:** Y70 (segment-hash→anahtar), V400 (IAT 159→168 B), V377-Y77 (291-döngü
+   = verdict-sonrası temizlik, son karıştırıcı = slot-yürüyüşü), V377 (hash2 bölgesi "runtime
+   yazılan" → imaj değişmiyor), seg137 (analiz hatası → 197/197).
+10. **Arşiv:** Y205-Y209; v401_kritik_bulgular.json; bu rapor.
+
+### Turun dersleri (Yontemler'e işlendi)
+
+- Y205 mağaza-aralığı kümelemesi · Y206 tam-imaj anlık-döküm farkı · Y207 tek-değişkenli
+  nedensellik sondası (negatif sonuç = eleme) · Y208 doğum-ani tam-zincir üçlemesi (eski turların
+  ara-değerleri çapraz-kanıt) · Y209 çifte-görev bağlaşım testi (tek-değer-çok-tüketici zırhı).
+
+### SIRADA: V402
+
+(1) slot-yürüyüşü 9 adımının tam transfer cebiri (anahtar+imleç ikilisini birlikte koruyan tek-slot
+yaması var mı?); (2) ön-çözme zinciri [0x10615faf→] tam çözümleme — tasarım-taban türetimi;
+(3) SING verdict deseni (cmp-dışı tarama) + zehir-k_sing; (4) REGPATCH OK-yolu izleme (host
+el-sıkışma tavanının haritası).

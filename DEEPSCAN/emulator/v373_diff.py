@@ -77,6 +77,10 @@ RETARD_OKU = []
 # V383: İMGDUMP — belirli insn anında retard0+retard1 bölgesinin TAM dökümü
 # (C(-106) IV anındaki gerçek imaj baytları → motor tohumu)
 IMGDUMP = [int(x) for x in os.environ.get('V373_IMGDUMP', '').split(',') if x.strip()]
+# V401: TAM-İMAJ DÖKÜMÜ — belirli insn anlarında [BASE, BASE+0xC03000) tamamı
+# (PE başlık + tüm bölümler; eşlenmemiş sayfalar atlanır). İçerik-farkı testi:
+# süpürme-öncesi bellek ↔ dosya baytları → zehir-aday baytlar.
+IMGDUMPFULL = [int(x) for x in os.environ.get('V373_IMGDUMPFULL', '').split(',') if x.strip()]
 # V383: TRACE_MAX — {TAG}_tamiz.txt satır limiti (TRACE_FROM sonrası erken faz izi)
 TRACE_MAX = int(os.environ.get('V373_TRACE_MAX', '0'))   # 0 = limitsiz
 
@@ -848,7 +852,8 @@ def main():
             'n': array('q'), 'a': array('q'), 's': array('q'),
             'max': int(os.environ.get('V373_IMGRING', '0')),
             'lo': int(os.environ.get('V373_IMGFILTLO', '0'), 16),
-            'hi': int(os.environ.get('V373_IMGFILTHI', '0'), 16)}),  # (insn, addr, size) İMAJ bölgesi — V387 kayıt-düzeyi veri-okuma; V395: array-tabanlı (12M+ kayıt / 3GB RAM) + V373_IMGFILTLO/HI bölge filtresi
+            'hi': int(os.environ.get('V373_IMGFILTHI', '0'), 16),
+            'sz': int(os.environ.get('V373_IMGSZ', '0'))}),  # (insn, addr, size) İMAJ bölgesi — V387 kayıt-düzeyi veri-okuma; V395: array-tabanlı (12M+ kayıt / 3GB RAM) + V373_IMGFILTLO/HI bölge filtresi; V401: V373_IMGSZ>0 → yalnız o boyuttaki okumalar (süpürme bayt-okuma ayrımı — S-kutusu dword'larını dışlar)
         # V399: İKİNCİ img-ring — ayrı bölge filtresiyle (retard0 ↔ ana-rezerv eş-zamanlı
         # tam-koşu kanıtı; tek menzil sınırlamasını aşar, kayıt pasif = determinizm korunur)
         img_rd2=(None if int(os.environ.get('V373_IMGRING2', '0')) <= 0 else {
@@ -1013,7 +1018,8 @@ def main():
     # SYNC'in bellek-kaynaklı kardeşi: hesaplanan değerin bellekte kopyası yoksa
     # (SING app-check cmp edx,imm32 gibi) kod içi imm32'yi doğrudan yamalar.
     PATCH_LIST = []
-    for _pcfg in (os.environ.get('V373_PATCH', ''), os.environ.get('V373_PATCH2', '')):
+    for _pcfg in (os.environ.get('V373_PATCH', ''), os.environ.get('V373_PATCH2', ''),
+                  os.environ.get('V373_PATCH3', ''), os.environ.get('V373_PATCH4', '')):
         if not _pcfg:
             continue
         try:
@@ -1152,7 +1158,8 @@ def main():
         # sabit; koşu sonunda TEK toplu okumadan doldurulur (doğrulama: 0 yazılan sayfa).
         if V3['img_rd'] is not None and BASE <= address < BASE + 0xC100000:
             _irr = V3['img_rd']
-            if _irr['lo'] <= 0 or _irr['lo'] <= address < _irr['hi']:
+            if (_irr['lo'] <= 0 or _irr['lo'] <= address < _irr['hi']) \
+                    and (not _irr['sz'] or size == _irr['sz']):
                 _irr['n'].append(h.insn)
                 _irr['a'].append(address)
                 _irr['s'].append(size)
@@ -1729,6 +1736,19 @@ def main():
                 log_yaz(f"[V383] İMGDUMP @#{h.insn:,}: retard0+1 → {TAG}_imgdump_{h.insn}.bin")
             except Exception as _e:
                 log_yaz(f"[V383] İMGDUMP hata: {_e}")
+        # V401: TAM-İMAJ DÖKÜMÜ (sayfa-sayfa — eşlenmemiş sayfa atlanır, konumu 0xCC işaretle)
+        if IMGDUMPFULL and h.insn in IMGDUMPFULL and h.insn not in V3.get('imgdf_yapildi', set()):
+            V3.setdefault('imgdf_yapildi', set()).add(h.insn)
+            _okunan = 0
+            with open(os.path.join(OUTDIR, f'{TAG}_imgfull_{h.insn}.bin'), 'wb') as _f:
+                for _pg in range(BASE, BASE + 0xC03000, 0x1000):
+                    try:
+                        _f.write(bytes(uc.mem_read(_pg, 0x1000)))
+                        _okunan += 0x1000
+                    except Exception:
+                        _f.write(b'\xcc' * 0x1000)
+            log_yaz(f"[V401] İMGDUMPFULL @#{h.insn:,}: {_okunan:,}/{0xC03000:,} bayt "
+                    f"→ {TAG}_imgfull_{h.insn}.bin (0xCC=sayfa-eşlenmedi)")
         if TSCLOG:
             if RDTSC_BEKLE[0] is not None:
                 RDTSC_DEGER.append(('m32', RDTSC_BEKLE[0], h.insn, addr,

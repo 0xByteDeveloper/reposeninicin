@@ -2866,3 +2866,83 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   aritmetiğiyle ucuz kapatılır: süpürme tabanı (bölüm boyutu/4096 sayfa × 4.096)
   biliniyorsa, üzerindeki HER ek okuma aktif tüketimdir; sabit talimat-aralığı imleç
   makinesinin parmak izidir.
+
+## YÖNTEM Y205 — MAĞAZA-ARALIĞI KÜMELEMESİ (kesin segment tablosu)
+- Sorun: img-ring kayıt-akışından segment çıkarmak için ardışık-adres koşu kümelemesi
+  yanıltıcı: bitişik segmentler tek koşuda birleşir, stray okumalar koşuyu böler,
+  aynı mağaza-sitesi hem CRC hem durum değeri yazar (SING: 202 mağaza = 191 CRC +
+  10 durum(0xbf20f499) + 1 tohum).
+- Çare: İKİ segment-mağazası ARASINDAKİ bayt-okumalar = bir segmentin baytları.
+  Zaman-penceresi (mağaza insn'leri) kümeleyici olarak kullanılır; en uzun sıralı-
+  artan zincir = segment; artıklar stray olarak raporlanır. Durum/tohum mağazaları
+  değer-sıklığıyla (0xbf20f499 tekrarı) ve süpürme-başlangıcı öncesi zaman damgasıyla
+  ayıklanır.
+- Kanıt: MOB 197/197 (EIPS kafa+mağaza çaprazı), SING 191 segment 190/191 statik
+  doğrulama (seg0 aralığı süpürme-başı stray'ları içerir — artefakt, makine hatası
+  değil).
+- Ders: segment listesi "nereden-nereye okundu"dan değil "hangi mağaza hangi okumayı
+  kapatıyor"tan türetilirse bayt-düzeyi kesin olur; tekrarlayan mağaza-değerleri
+  durum-yazması sinyalidir — önce değer-sıklığı histogramına bak.
+
+## YÖNTEM Y206 — TAM-İMAJ ANLIK-DÖKÜM FARKI (içerik-farkı testi)
+- Sorun: "süpürme girdisi dosyanın kendisi mi" sorusu sayfa-yazma sayaçlarıyla
+  yanıtsızdı (32-bit kanca 64-bit HG yazmalarını GÖRMEZ; kurulum-önü yazmalar
+  hesaba girmez).
+- Çare: V373_IMGDUMPFULL — faz-sınırlarında (süpürme-öncesi / kapı-sonrası /
+  karıştırma-öncesi) [BASE, BASE+0xC03000) TAMAMINI sayfa-sayfa dök (eşlenmemiş
+  sayfa 0xCC). Beklenen imaj kur (PE+ham-bölümler=paketli, sanal-bölümler=enjeksiyon)
+  → fark-al → CRC-kapsamıyla KESİŞTİR: kesişimdeki tek bayt = zehir-adayı.
+- Kanıt: MOB 3 döküm birbirinin ve dosyanın AYNISI (kapılar 2,1M 64-bit talimatta
+  imaja yazmıyor); CRC kapsamında 0 farklı bayt; IAT shim'leri (107 B) 168-baytlık
+  deliğin içinde. SING 42.138 B runtime yazması TAMAMI kapsam dışı.
+- Ders: "0 sayfa yazma" iddiası kanca-körlüğü içerebilir; tek doğruluk kaynağı
+  faz-sınırı anlık-dökümleridir. Ayrıca iki dökümün birebirliği fazlar-arasında
+  YAZMA OLMADIĞININ da kanıtıdır (negatif-kanıt ucuzlanır).
+
+## YÖNTEM Y207 — TEK-DEĞİŞKENLİ NEDENSELLİK SONDASI (negatif sonuç = eleme)
+- Sorun: 197 segment CRC'si verdict anahtarına giriyor mu? (Y70 "karışıyor"
+  diyordu; keylog dolaylıydı).
+- Çare: TEK segmentin içeriğini değiştir (V373_PATCH, süpürme-öncesi) → makine
+  CRC'sinin öngörülen δ ile değiştiğini doğrula (statik hesap = kanıt zinciri) →
+  final anahtarı ölç. Anahtar değişmezse: o segmentin CRC'si anahtar-girdisi
+  DEĞİL. Diğer 196 CRC'nin değişmediği raporlanır (tek-değişken disiplini).
+- Kanıt: v401c — seg137 CRC 0x9f90bc71→0x3ed66be8 (öngörü birebir), anahtar
+  0xf3faa6e0 DEĞİŞMEDİ → segment-CRC'leri anahtara girmiyor (Y70 düzeltildi);
+  akışın 2,7M talimat kısaması ayrıca raporlandı (yan-etki = nitelik alanını
+  okuyan kod yolu).
+- Ders: nedensellik sorusu "nereden akıyor" yerine "tek-değişkenli yamayla
+  kesilir mi" ile test edilmeli; NEGATİF sonuç (değişmedi) eleme kanıtıdır ve
+  eski model hükümlerini düzeltir. Yan-etkiler (akış uzunluğu) ayrı işlenir.
+
+## YÖNTEM Y208 — DOĞUM-ANI TAM-ZİNCİR ÇÖZÜMÜ (üç-kanal üçlemesi)
+- Sorun: zehir 0xf3faa6e0 #128,066,654'te doğuyor (V377) ama hangi aritmetikle —
+  keylog tek başına talimat gövdesini vermez.
+- Çare: üç kanalı aynı pencerede birleştir: (1) talimat-halkası (olay-ring —
+  disassembly), (2) keylog (yazmaç değişim anları), (3) EIPS/img-ring (okunan
+  ADRESLER). Talimat gövdesinden aritmetik formül çıkar; keylog ara değerleriyle
+  adım-adım doğrula; ÖNCEKİ TURLARIN ara değerleriyle çapraz-kanıtla.
+- Kanıt: doğum zinciri tam çözüldü — bayt-adımı (bl d4→f8 keylog birebir) +
+  dword-adımı eax=rol2([0x10615b67]⊕EBX)+1=0x00514218 (V377'nin 24 tur önce
+  yakalayıp açıklayamadığı X değeri — formülün orta halkası çıktı!) →
+  zehir=0xf3abe4f8⊕0x00514218=0xf3faa6e0 ✓.
+- Ders: eski tur arşivlerindeki "açıklanamayan gözlenen değerler" daha sonra
+  çözülen formüllerin sabit-noktalarıdır — yeni formülünüz eski ara-değerlerle
+  ÇAPRAZ doğrulanabilir; o değer raporlarda aramaya değer.
+
+## YÖNTEM Y209 — ÇİFTE-GÖREV BAĞLAŞIM TESTİ (içerik-yaması yapısal sınırı)
+- Sorun: karışım formülü çözülünce verdict-geçiş yaması hesaplanabilir hale
+  geliyordu — ama kapı açılmadı (akış doğumdan 5 talimat sonra savruldu).
+- Çare: yamanın hedeflediği değerin TÜM tüketicilerini talimat-halkasında ara:
+  eax hem anahtara XOR'lanıyor (xor ebx,eax) hem VIP imlecine EKLENİYOR (add
+  ebp,eax; push ebp; ret). Anahtarı tasarım değerine zorlayan yama imleci +2,3GB
+  savurur → FETCH-UNMAPPED. Yama ANI da tasarla: süpürme-bittişi ile hedef-okuma
+  arasındaki pencere (akış korunur, yalnız hedef adım yamalı okur).
+- Kanıt: v401f — EIPS: eax=0x8a725f60 (hesap BİREBİR), EBX=0x79d9bb98 (tasarım
+  anahtarı ✓), imleç 0x9addc6c7'ye savruldu → içerik-düzeyi geçiş YAPISAL olarak
+  imkânsız; geçiş yalnız yazmaç-düzeyinde (V378 REGPATCH — imleç doğal ilerledikten
+  SONRA anahtar düzeltilir).
+- Ders: bir değeri yamalamadan önce "bu değer kimleri besliyor" sorusu
+  talimat-gövdesinde yanıtlanır; tek-değer-çok-tüketici (anahtar+imleç) yapıları
+  içerik-yamasına karşı TASARMDAN zırhlıdır — böylesi kapılar ancak yazmaç-safhasında
+  (tüketim-sonrası) düzeltilir. Yamanın "çalıştı" kanıtı iki yönlü verilmelidir:
+  hedef-yazmaç doğru DEĞİLSE çöker, doğrıysa bile yan-tüketici çökebilir.
