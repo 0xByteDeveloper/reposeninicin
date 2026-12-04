@@ -1,0 +1,9 @@
+{
+ "kaynak": "V404-3 — SING iş-listesi dökümü (el-sıkışma anı yakalama)",
+ "aciklama": "REGPATCH Δk_sing=0x862a063d ile verdict geçer → host-VIP 0x042bb869 el-sıkışması yakalanır → WLDUMP iş-listesini döker. Senaryo yalnızca sürücüyü tatmin etmek için (no-op: minihost sayfa-başı anında dönüş).",
+ "devam_adaylari": [],
+ "handler_girisleri": [
+  {"ad": "noop-sayfa-basi", "vip": "0x042bb000",
+   "not": "no-op — anında minihost-dönüş; asıl amaç el-sıkışma WLDUMP'u"}
+ ]
+}

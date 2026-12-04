@@ -3109,3 +3109,67 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: "devam edilebilir mi" sorusunun hipotez uzayı yalnız kod-bölgeleri değil
   VERİ'dir: el-sıkışma anının veri-yapıları (iş-listesi, yığın) kendi devamlarının
   işaretçilerini taşır — durum-dökümünden aday üret.
+
+## YÖNTEM Y221 — İLK-İNİŞ CETVELİ: KANAL KATILIĞININ ÖNGÖRÜ-DOĞRULAMALI KANITI
+- Sorun: "tohum-girdi zinciri çatlak olabilir mi?" sorusu koşusuz yanıtlanamaz;
+  ama her Δ için koşu pahalı.
+- Çare: transfer cebirinden İLK adımı yeniden-kur (pipe_1 = bswap(rol1(not(w⊕k))
+  − C); iniş = EBP_sabit + operand) → Δ taramasını OFFLINE hesapla (her Δ için
+  yeni tohum + yeni imleç + dosya baytı → yeni iniş) → inişin imaj içinde olma
+  oranını cetvelle → TEK doğrulama koşusu (adres+talimat-no öngörüsüyle).
+- Kanıt: v404_1c cetveli 13/13 Δ imaj-dışı (beklenti ~%99,97 — imaj 0xC03000/2³²);
+  v404a koşusu Δ=+1 → FETCH-UNMAPPED 0x4b5e8d5a @#128,056,268 — öngörü BİREBİR.
+- Ders: bir kanalın "katılığı" (her değişim crash) tek koşuyla kanıtlanabilir:
+  offline cetvel + tek doğrulama. Cetvel ayrıca DOĞAL adımın birebir yeniden-
+  üretimini içerir (formül yanlışsa doğal iniş tutmaz — kendi öz-doğrulaması).
+
+## YÖNTEM Y222 — SENARYO EIP KÜMESİ ÖNCE KÜMELENDİRİLİR, SONRA YORUMLANIR
+- Sorun: "6.175 tekil EIP yürüdü" bulgusu büyük bir kod yolu izlenimi verdi —
+  gerçekte %99,2'si null-sayfa artefaktıydı.
+- Çare: EIP kümesini sayfalara kümele → düşük sayfalar (<0x10000) KIRMIZI BAYRAK:
+  null-TEB bölgesi eşlenmişse sıfır baytlar `add [eax],al` olarak 2-bayt adımlı
+  lineer yürütülür (sayfa başına tam 2048 EIP = davetiyeye imza). Adım-aralık
+  histogramı {2: N} = sıfır-yürütme kanıtı.
+- Kanıt: v404b fn1 kümeleri: 6.121/6.175 EIP sayfa 0-2'de, giriş 0x0'dan (RET,
+  el-sıkışma [ESP]=0'a döndü), adımlar {2: 6118}; gerçek fn1 kodu 52 EIP.
+- Ders: senaryolar anlık-görüntüden başlar — RET hedefi el-sıkışma yığınıdır;
+  null-page eşlemesi + RET=0 kombinasyonu sahte "dev yol" üretir. Senaryo
+  sürücüsü VIP'e atlamadan ÖNCE sentinel dönüş adresi push etmeli.
+
+## YÖNTEM Y223 — SEED SABİTİNİ ARA: ÇÖZÜCÜLERİ BUL (statik→canlı köprüsü)
+- Sorun: statik çözülen KDF'nin (SEED + formül) çalışma-zamanı uygulaması nerede?
+- Çare: SEED'i literal olarak ara (mov eax, imm32 = B8 + LE) → her siteyi disasm
+  → prologue+KDF örüntüsüyle çözücü tanımla.
+- Kanıt: MOB 0x37a93a62 3 sitede (fn1 0x106c4840; 0x107180d9; 0x10b7fe35 —
+  birebir kopya), SING 0x343c3dc2 3 sitede (0x1058ed7e isim-bölgesinde!) —
+  üçlü-çözücü mimarisi aile-paylaşımlı. fn1 gövdesi: `mov eax,SEED; mov cl,dl;
+  rol eax,cl; add al,dl; xor al,[edi+esi]` — statik formülün birebir kodu.
+- Ders: statik tersine-mühendisliğin sonuçları (sabitler) canlı koda ANKRA
+  olur: sabiti aray, uygulamayı bul, argüman sözleşmesini oku. fn1(arg) =
+  LoadLibraryA(KDF_decrypt(arg, 0x104)) — "tembel-isim fazı"nın gövdesi böyle
+  bulundu.
+
+## YÖNTEM Y224 — WLDUMP: EL-SIKIŞMA ANINDA VERİ-KASASINI DÖK
+- Sorun: el-sıkışma sözleşmesi yazmaçlar + [ESP] ilk-4 ile sınırlıydı; iş-listesi
+  VE çevresi (mesajlar, işaretçiler) okunmuyordu.
+- Çare: el-sıkışma yakalanınca [EDI±0x100] kasa + [ESP+0..96] yığın + 24 dword
+  iş-listesi dökümü (V404_WLDUMP) — her dword'u UTF-16 olarak da yorumla.
+- Kanıt: MOB kasasında UTF-16 "File corrupted! This program has been manipulated
+  and maybe it's infected by a Virus or cracked..." — koruyucu uyarısı iş-listesine
+  gömülü; SING kasasında aynı mesaj + 0x800c + imaj-tabanı (aile kanıtı) AMA
+  fn1/fn2 yok (fail-path durumu).
+- Ders: VM'in veri-yapıları ÇİFTE AMAÇLIdır (görev + mesaj kuyruğu); el-sıkışma
+  anı yalnız sözleşme değil KONTEXT dökümüdür — dword'ları çoklu-yorumla (işaretçi/
+  tamsayı/UTF-16) oku.
+
+## YÖNTEM Y225 — İZLEYİCİ KANALI HEDEFİNİ İZLEMELİ (argüman ≠ sayfa)
+- Sorun: "isim-oku 0" sayacı fn1'in GERÇEK isim işlemini (LoadLibraryA) kaçırdı
+  — izleyici 521 envanter-sayfasını izliyordu, API argümanını değil.
+- Çare: API çağrı kancasında argüman string'ini VE ham baytları dök (NAMELOG +
+  hex0 eki) — sayfa-tabanlı izleyiciler yalnız bilinen hedefleri görür.
+- Kanıt: fn1'in 4 LoadLibraryA çağrısı arg0=0x2f6f54 (yığın!) — envanter-sayfası
+  değil; hex dökümü kaynağın sıfır/iş-listesi/akış olduğunu ayırt etti (KDF
+  keystream'i görünür oldu).
+- Ders: "olay sayacı 0" ≠ "olay yok" — izleyicinin kapsamını kanıtla; ham-bayt
+  dökümü yorum katmanı ekler (şifreli/çözülmemiş tamponlar yazdırılamaz ama
+  hex'ten tanınır).

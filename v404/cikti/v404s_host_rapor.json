@@ -1,0 +1,41 @@
+{
+ "sozlesme": {
+  "insn": 141307707,
+  "EAX": "0xffa7d01b",
+  "EBX": "0xf4db4971",
+  "ECX": "0x3c",
+  "EDX": "0xf3d98eb0",
+  "ESI": "0x1070ec3d",
+  "EDI": "0x2f6e84",
+  "EBP": "0x42bb869",
+  "ESP": "0x2f6da8",
+  "yigin": [
+   "0x2f78e0",
+   "0x2f76bc",
+   "0x10bef429",
+   "0x13"
+  ]
+ },
+ "senaryolar": [
+  {
+   "idx": 0,
+   "ad": "noop-sayfa-basi",
+   "tip": "giris",
+   "vip": "0x042bb000",
+   "neden": "minihost-donus-0x042bb000",
+   "insn": 0,
+   "bas_insn": 141307707,
+   "son_insn": 141307707,
+   "isim_okuma_say": 0,
+   "isimler": [],
+   "mod_okuma": 0,
+   "eip_cesit": 0,
+   "son_eip": "0x42bb000",
+   "son_ebx": "0xf4db4971",
+   "son_esi": "0x1070ec3d"
+  }
+ ],
+ "api_insn": [],
+ "shim_yaz": [],
+ "mod_okuma": []
+}

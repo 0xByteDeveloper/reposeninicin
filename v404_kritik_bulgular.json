@@ -1,0 +1,60 @@
+{
+ "tur": "V404",
+ "tarih": "5 Aralık 2026",
+ "onceki": "V403 (commit 266e617)",
+ "kosular": {
+  "v404a": "tohum-kayması öngörü-koşusu: PATCH [0x106d4d51]=0x49c181da (Δ=+1) → tohum 0x10615fe1 (keylog BİREBİR) → FETCH-UNMAPPED 0x4b5e8d5a @#128,056,268 — öngörüyle ADRES+TALİMAT-NO BİREBİR (offline cetvel 13/13 Δ imaj-dışı)",
+  "v404b": "MOB mini-host 8 senaryo + NAMELOG + EIPDUMP + WLDUMP: fn1'in 4 LoadLibraryA çağrısının arg-tamponu (0x2f6f54) hex-döküldü; 8 senaryonun EIP kümeleri dosyalandı; iş-listesi + UTF-16 mesaj döküldü",
+  "v404s": "SING el-sıkışma WLDUMP (REGPATCH Δk_sing=0x862a063d): handshake #141,307,707, EDX=0xf3d98eb0(δ_sing ✓), ESI=0x1070ec3d — iş-listesi yakalandı"
+ },
+ "gorev1_catlak_yerellestirme": {
+  "tohum_kanali_kati": "v404a: [0x106d4d51] Δ=+1 → ilk dispatch inişi 0x10bb2287+0x3aa36ad3=0x4b5e8d5a (eşlenmemiş) → crash; offline 13/13 Δ (±1,±4,±5,±8,±0x10,±0x20,+0x479) imaj-dışı — tohum-girdi dword'u ve digest bölgesi [0x10b87ebf,0x10b88142) (643 bayt) ÇATLAK OLAMAZ (dosya verdict'e kadar koşuyor, çatlak tohumu kaydırsaydı crash yapardı)",
+  "akumulator_borusu": "acc = not(neg(rol1(([0x10b88142] ⊕ EBX) + 0x50bc5051)) - 0x329031fc); tohum = [0x106d4d51] + acc = 0x10615fe0",
+  "ilk_adim_cebiri": "pipe_1 = bswap(rol1(not([cursor]⊕EBX_0)) - 0x3a081084); iniş_1 = 0x10bb2287 + operand_1 = 0x106de8dd (doğal, birebir); anahtar_1 = EBX_0 ⊕ operand_1",
+  "kuyruk_haritasi": "14 slot okuma-dispatch zaman çizelgesi çözüldü; son içerik dispatch'i #128,066,614 → 0x106b6767; sonrasında YALNIZ [0x10615b6b](bayt)+[0x10615b67](dword) — V402 teorem kapsamı TAM örtüşüyor",
+  "hukum": "çatlak YALNIZ kuyruk slot-zinciri [0x10615b52-0x10615b82] içinde çoklu-bayt değişiklik olarak yaşayabilir; tohum kanalı (tohum-girdi + digest + akümülatör) öngörü-doğrulamayla ELENDİ; tam atıf orijinal dosya gerektirir"
+ },
+ "gorev2_fn1_haritasi": {
+  "fn1_kimlik": "0x106c4817 = TEMBEL-İSİM YÜKLEYİCİSİ: gövdesinde mov eax,0x37a93a62 (İSİM-KDF SEED'İ KOD İÇİNDE!) + rol/+/xor döngüsü = Y66 formülünün ÇALIŞMA-ZAMANI UYGULAMASI; 260-bayt çerçeve (GMFNW nSize!) = isim tamponu; LoadLibraryA IAT [0x105cd08c] doğrudan çağrılır; argüman sözleşmesi: EAX = şifreli isim-blob işaretçisi",
+  "fn1_formulu": "fn1(arg) = LoadLibraryA(nameKDF_decrypt([arg..arg+0x104])); dec[i] = ((rol32(0x37a93a62,i%32)&0xFF)+i) ^ enc[i] — V376'nın statik tersine-mühendisliği koddan birebir doğrulandı",
+  "eip_duzeltmesi": "V403'ün '6.175-EIP büyük kod yolu' iddiası DÜZELTİLDİ: %99,2'si (6.121/6.175) NULL-SAYFA (0x0-0x3000) lineer gezinti — 2-bayt adımlı add [eax],al (sıfır-bayt yürütme); giriş 0x0'dan (fn1 RET'i el-sıkışma [ESP]=0'a döndü); GERÇEK fn1 kodu 52 EIP (26 kendi gövdesi + 26 yardımcı)",
+  "api_duzeltmesi": "V403 raporunun 'API çağrısı 0' ifadesi YANLIŞTI: fn1 senaryolarının HER birinde LoadLibraryA çağrısı var (#128,101,687/#128,110,817/#128,119,827/#128,131,182) + fn2-eax-edi'de FreeLibrary; 'isim-oku 0' sayacı yanıltıcıydı (envanter-sayfa izleyicisi null-sayfa kaynağını görmüyor)",
+  "fn1_isim_tamponu": "4 senaryonun LoadLibraryA arg-tamponu (0x2f6f54): s0=None (yazdırılamaz — şifreli); senaryo 0/3 (kaynak=sıfırlar) ve 1 (kaynak=iş-listesi) KDF akış-anahtarını (keystream) paylaşıyor; senaryo 2 (kaynak=akış 0x10615b63) tamamen farklı — kaynak-bağımlı şifre çözüm doğrulandı",
+  "fn2_kimlik": "0x106e4c96 = BAĞlam-KAYDI + İSİM-TABLOSU YÜRÜYÜCÜSÜ: el-sıkışma bağlamını imaja yazar (0x106e4c6e-9e: δ, hash2, user32.dll, yığın-işaretçi, 0x46×2, self-ptr) VE 0x1055xxxx isim-tablosu bölgesinde 4.342/9.565 tekil-EIP GERÇEK VM yürüyüşü (null-artefaktı YOK)",
+  "islistesi_mesaji": "MOB iş-listesi tam çözüldü: [hash2, fn1(yükleyici), fn2(kayıt+yürüyüş), imaj-tabanı, 0, 0x800c, UTF-16 'File corrupted! This program has been manipulated and maybe it's infected by a Virus or cracked. This file won't w...' mesajı] — koruyucu bütünlük uyarısı iş-listesinde gömülü"
+ },
+ "gorev3_sing_islistesi": {
+  "el_sikisma": "#141,307,707: EAX=0xffa7d01b EBX=0xf4db4971 ECX=0x3c EDX=0xf3d98eb0(δ_sing) ESI=0x1070ec3d(akış) EDI=0x2f6e84 EBP=0x042bb869 ESP=0x2f6da8 [ESP]=[0x2f78e0,0x2f76bc]",
+  "islistesi": "[ntdll-işaretçisi 0x77c0fbe0, 0x50000018, 4, 3, yığın-işaretçileri, 0, 0x800c, 0, imaj-tabanı, UTF-16 'File corrupted!...' mesajı]",
+  "aile_paylasimli": "0x800c bayrağı + imaj-tabanı 0x10000000 + aynı UTF-16 mesaj — MOB ile yapısal aile; fn1/fn2 eşdeğerleri YOK (SING'in yakalanan anı = fail-path durumu: ntdll-işaretçisi + mesaj; OK-yol devam-fonksiyonları doldurulmadı çünkü OK-yol bu kopyada hiç doğal yürümedi)",
+  "hukum": "MOB'un temiz el-sıkışma sözleşmesi ([ESP]=0+user32.dll, EBX=beklenen-anahtar) SING'de YOK — SING verdict-geçişi doğrudan host-VIP'ye atlıyor, iş-listesi fail-path verisiyle kalıyor"
+ },
+ "gorev4_orijinal_dosya": {
+  "mob_kaynaklari": [
+   "unknowncheats.me indirme id=40993 'mobware-metin2.dll' (kayıt gerekli)",
+   "elitepvpers.com konu 5149223 '[RELEASE] Mobware Multihack - GF' (106+ sayfa; ekler kayıt-gated)",
+   "metin2hub.com konu 3096 'MOBWARE UPDATED - ONLY GAMEFORGE'",
+   "4metin.ro/arhiva/mobware-multihack-t804.html (Romanya arşiv aynası; son değişiklik 2024-05-08)"
+  ],
+  "sing_kaynaklari": [
+   "elitepvpers.com konu 5248669 '[FREE][RELEASE][RODNIA] Singularity Multihack' (SING = RODNIA özel-sunucu multihack; Xenos enjektör + F12 menü)"
+  ],
+  "sinir": "TÜM kaynaklar Cloudflare/anti-bot + kayıt kapılı — bu kumboxtan otomatik erişim engelli (agent-browser headless tespit edildi); insan oturumuyla indirilebilir. Δk'in TAM bayt-atfı orijinal kopyaya bağlı — dürüst sınır"
+ },
+ "seed_mimarisi": {
+  "mob": "mov eax,0x37a93a62 3 yerde: 0x106c4840 (fn1), 0x107180d9, 0x10b7fe35 (birebir çözücü kopyası doğrulandı)",
+  "sing": "mov eax,0x343c3dc2 3 yerde: 0x1058ed7e (isim-tablosu bölgesinde!), 0x10b459c4, 0x10b920ea",
+  "hukum": "üçlü-çözücü mimarisi aile-paylaşımlı (3 site her iki dosyada) — V393'ün '1.346 kopyalı VIP decoder' bulgusuyla tutarlı"
+ },
+ "kullanici_sorulari": {
+  "retard1_sifreli_isimler": "ÇÖZÜLDÜ (V376-V393'ten beri): dec[i] = ((rol32(SEED,i%32)&0xFF)+i) ^ enc[i]; MOB SEED=0x37a93a62 → 521 isim; SING SEED=0x343c3dc2 → 444 isim; bu tur yeniden doğrulandı: MOB 8/8 birebir + SING 104 aday ilk 1.5MB'da; 164 kısa kayıt mekanik kanıtla gürültü (Y168 sözlük inversiyonu 0/165); ikinci tablo/SEED yok (Y173). YENİ: KDF'nin kendisi fn1 gövdesinde koddan bulundu — statik çözüm çalışma-zamanı uygulamasıyla birebir",
+  "unicorn_gerekliligi": "Koşular zaten Unicorn üzerinde (v373_diff.py); V404'ün üç canlı testi de Unicorn'la yapıldı ve birebir doğrulandı. Kalan iki dürüst sınır (host kodu 0x042bb869, orijinal dosya baytları) hiçbir emülatörle kapatılamaz — DLL dışındalar. Daha tam bir Windows ortamı (Qiling/gerçek sandbox) eklemez: çevre-hipotezi dört fark-koşusuyla ölü; host EXE arşivlerde yok",
+  "mob_formulleriyle_sing": "Yüründü: isim-KDF+SEED (3-site mimarisi SING'de de), boru alfabesi (SING ⊂ MOB), dispatch/mutasyon envanterleri, keyed-CRC, verdict δ-borusu, tohum deseni. Eksik kalanlar: (1) k_design_sing hedefinin kanıtı — host kodu gerektirir; (2) SING OK-yolu iş-listesi doldurulması — OK-yol bu kopyada yürümedi; (3) Δk bayt-atfı — orijinal dosya gerektirir; (4) SING tembel-isim fazı yapısal olarak erişilemez (v392c)"
+ },
+ "duzeltmeler": [
+  "V403 '6.175-EIP büyük kod yolu' → %99,2 null-sayfa gezintisi (emülatör artefaktı: null sayfa TEB olarak eşli + RET el-sıkışma [ESP]=0'a döndü); gerçek fn1 = 52 EIP",
+  "V403 'API çağrısı 0' (iş-listesi fonksiyonları) → fn1 her senaryoda LoadLibraryA çağırdı + fn2-eax-edi FreeLibrary; izleyici envanter-sayfalarını izliyordu, argümanları değil",
+  "V403 'hesap-yalnız kod' yorumu → fn1 = tembel-isim yükleyicisi (şifre çöz + LoadLibraryA); fn2 = bağlam-kaydı + isim-tablosu yürüyüşü"
+ ],
+ "anlayis_payi": "MOB ~%99,99+ (tohum kanalı elendi; tembel-isim mekanizması koddan çözüldü; kalan: çoklu-slot tasarım evreni — orijinal dosya) · SING ~%98+ (iş-listesi yakalandı; aile mimarisi doğrulandı; kalan: k_design hedef kanıtı + OK-yol doldurma — host kodu)"
+}

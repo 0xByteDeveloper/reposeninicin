@@ -1,0 +1,245 @@
+{
+ "sozlesme": {
+  "insn": 128096464,
+  "EAX": "0x0",
+  "EBX": "0x8ab6b572",
+  "ECX": "0xf36f0eea",
+  "EDX": "0x28381adf",
+  "ESI": "0x10615b63",
+  "EDI": "0x2f7104",
+  "EBP": "0x42bb869",
+  "ESP": "0x2f705c",
+  "yigin": [
+   "0x0",
+   "0x1058d892",
+   "0x2f7218",
+   "0x2f7b48"
+  ]
+ },
+ "senaryolar": [
+  {
+   "idx": 0,
+   "ad": "islistesi-fn1-eax0",
+   "tip": "giris",
+   "vip": "0x106c4817",
+   "neden": "minihost-donus-0x042bb000",
+   "insn": 11355,
+   "bas_insn": 128096464,
+   "son_insn": 128107819,
+   "isim_okuma_say": 0,
+   "isimler": [],
+   "mod_okuma": 0,
+   "eip_cesit": 6175,
+   "son_eip": "0x42bb000",
+   "son_ebx": "0x8ab6b572",
+   "son_esi": "0x10615b63"
+  },
+  {
+   "idx": 1,
+   "ad": "islistesi-fn1-eax-edi",
+   "tip": "giris",
+   "vip": "0x106c4817",
+   "neden": "minihost-donus-0x042bb000",
+   "insn": 9130,
+   "bas_insn": 128107819,
+   "son_insn": 128116949,
+   "isim_okuma_say": 0,
+   "isimler": [],
+   "mod_okuma": 0,
+   "eip_cesit": 6175,
+   "son_eip": "0x42bb000",
+   "son_ebx": "0x8ab6b572",
+   "son_esi": "0x10615b63"
+  },
+  {
+   "idx": 2,
+   "ad": "islistesi-fn1-eax-akis",
+   "tip": "giris",
+   "vip": "0x106c4817",
+   "neden": "minihost-donus-0x042bb000",
+   "insn": 9010,
+   "bas_insn": 128116949,
+   "son_insn": 128125959,
+   "isim_okuma_say": 0,
+   "isimler": [],
+   "mod_okuma": 0,
+   "eip_cesit": 6175,
+   "son_eip": "0x42bb000",
+   "son_ebx": "0x8ab6b572",
+   "son_esi": "0x10615b63"
+  },
+  {
+   "idx": 3,
+   "ad": "islistesi-fn1-eax-hash2",
+   "tip": "giris",
+   "vip": "0x106c4817",
+   "neden": "minihost-donus-0x042bb000",
+   "insn": 11355,
+   "bas_insn": 128125959,
+   "son_insn": 128137314,
+   "isim_okuma_say": 0,
+   "isimler": [],
+   "mod_okuma": 0,
+   "eip_cesit": 6175,
+   "son_eip": "0x42bb000",
+   "son_ebx": "0x8ab6b572",
+   "son_esi": "0x10615b63"
+  },
+  {
+   "idx": 4,
+   "ad": "islistesi-fn2",
+   "tip": "giris",
+   "vip": "0x106e4c96",
+   "neden": "minihost-donus-0x042bb000",
+   "insn": 10591,
+   "bas_insn": 128137314,
+   "son_insn": 128147905,
+   "isim_okuma_say": 0,
+   "isimler": [],
+   "mod_okuma": 0,
+   "eip_cesit": 4342,
+   "son_eip": "0x42bb000",
+   "son_ebx": "0x9727b583",
+   "son_esi": "0xe3b28e86"
+  },
+  {
+   "idx": 5,
+   "ad": "islistesi-fn2-eax-edi",
+   "tip": "giris",
+   "vip": "0x106e4c96",
+   "neden": "minihost-donus-0x042bb000",
+   "insn": 40374,
+   "bas_insn": 128147905,
+   "son_insn": 128188279,
+   "isim_okuma_say": 0,
+   "isimler": [],
+   "mod_okuma": 0,
+   "eip_cesit": 9565,
+   "son_eip": "0x42bb000",
+   "son_ebx": "0x9727b583",
+   "son_esi": "0xe3b28e86"
+  },
+  {
+   "idx": 6,
+   "ad": "ttablo-zayif1",
+   "tip": "giris",
+   "vip": "0x1059f36b",
+   "neden": "minihost-donus-0x042bb000",
+   "insn": 10,
+   "bas_insn": 128188279,
+   "son_insn": 128188289,
+   "isim_okuma_say": 0,
+   "isimler": [],
+   "mod_okuma": 0,
+   "eip_cesit": 10,
+   "son_eip": "0x42bb000",
+   "son_ebx": "0x55ac8d5a",
+   "son_esi": "0x10615b63"
+  },
+  {
+   "idx": 7,
+   "ad": "ttablo-zayif2",
+   "tip": "giris",
+   "vip": "0x105ccbf3",
+   "neden": "minihost-donus-0x042bb000",
+   "insn": 34,
+   "bas_insn": 128188289,
+   "son_insn": 128188323,
+   "isim_okuma_say": 0,
+   "isimler": [],
+   "mod_okuma": 0,
+   "eip_cesit": 34,
+   "son_eip": "0x42bb000",
+   "son_ebx": "0xa3e2e499",
+   "son_esi": "0x10615b63"
+  }
+ ],
+ "api_insn": [
+  [
+   128101687,
+   "LoadLibraryA",
+   1,
+   [
+    "0x2f6f54",
+    "0x2f7104",
+    "0x10615b63",
+    "0x14a5bad6",
+    "0x22b34b27",
+    "0xc8d8783f"
+   ]
+  ],
+  [
+   128110817,
+   "LoadLibraryA",
+   1,
+   [
+    "0x2f6f54",
+    "0x2f7104",
+    "0x10615b63",
+    "0x3cb2dfbd",
+    "0x32ff0330",
+    "0xd88634a9"
+   ]
+  ],
+  [
+   128119827,
+   "LoadLibraryA",
+   1,
+   [
+    "0x2f6f54",
+    "0x2f7104",
+    "0x10615b63",
+    "0xf025d741",
+    "0x112cff5a",
+    "0xb62de918"
+   ]
+  ],
+  [
+   128131182,
+   "LoadLibraryA",
+   1,
+   [
+    "0x2f6f54",
+    "0x2f7104",
+    "0x10615b63",
+    "0x148ac562",
+    "0x22934b27",
+    "0xc8e8783f"
+   ]
+  ],
+  [
+   128185616,
+   "FreeLibrary",
+   1,
+   [
+    "0x2f7104",
+    "0xf4647684",
+    "0x105dde89",
+    "0x1063121d",
+    "0x1073a2c9",
+    "0x778029b0"
+   ]
+  ]
+ ],
+ "shim_yaz": [
+  [
+   128185427,
+   "0x2f7054",
+   "0x778029b0",
+   "0x10561fd2"
+  ],
+  [
+   128185483,
+   "0x2f6f68",
+   "0x778029b0",
+   "0x10bb8d35"
+  ],
+  [
+   128185529,
+   "0x2f7054",
+   "0x778029b0",
+   "0x1055f45f"
+  ]
+ ],
+ "mod_okuma": []
+}

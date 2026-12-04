@@ -1,0 +1,163 @@
+{
+ "gorev": "V404-1 çatlak-yerelleştirme",
+ "tohum_kanali": {
+  "hukum": "KATI — elendi",
+  "kanit": "v404a öngörü-koşusu: PATCH [0x106d4d51]=0x49c181da (Δ=+1) → tohum 0x10615fe1 (keylog BİREBİR) → ilk dispatch iniş 0x10bb2287+0x3aa36ad3=0x4b5e8d5a → FETCH-UNMAPPED @#128,056,268 (adres+talimat-no öngörüyle BİREBİR); offline cetvel 13/13 Δ imaj-dışı",
+  "digest_bolgesi": "[0x10b87ebf, 0x10b88142) — 643 bayt byte-yürüyüşü; herhangi bir değişim akümülatörü → tohumu kaydırır → crash"
+ },
+ "kuyruk_yapisi": {
+  "son_icerik_dispatch": "#128,066,614 → 0x106b6767 (V402 tabanı-handler)",
+  "sonrasi_serbest_slotlar": [
+   "[0x10615b6b] (bayt, 0x27)",
+   "[0x10615b67] (dword, 0x33bfb47d)"
+  ],
+  "hukum": "serbest slotlar = V402 teorem kapsamı TAM: bayt 0/256 tasarım; dword tek-çözüm 0xdb0b1de0 → hedef 0xb33e0ddf eşlenmemiş"
+ },
+ "elemeler": [
+  {
+   "kanal": "[0x106d4d51] tohum-girdi (4B)",
+   "etki": "tohum kayması → 1. iniş imaj-dışı",
+   "kanit": "v404a öngörü-doğrulama BİREBİR + 13/13 offline"
+  },
+  {
+   "kanal": "digest [0x10b87ebf,0x10b88142) (643B)",
+   "etki": "akümülatör → tohum kayması",
+   "kanit": "tohum kanalı katı (v404a türevi)"
+  },
+  {
+   "kanal": "akış dword pozisyonları",
+   "etki": "dispatch kayması → crash",
+   "kanit": "V402 43/43 bağlaşım + v402a öngörü-koşu"
+  },
+  {
+   "kanal": "son dword slot [0x10615b67]",
+   "etki": "anahtar+iniş bağlaşık",
+   "kanit": "V402 teorem: tek çözüm eşlenmemiş hedef"
+  },
+  {
+   "kanal": "son bayt slot [0x10615b6b]",
+   "etki": "iniş imaj-içi ama anahtar tasarım ulaşmaz",
+   "kanit": "V402: 0/256"
+  },
+  {
+   "kanal": "kuyruk ortası slotları (dispatch-bağlı)",
+   "etki": "tek-yama crash riski; tasarım-evreni çoklu-yama",
+   "kanit": "V401 v401f + E-tablolar özel-CRC → dürüst sınır"
+  }
+ ],
+ "hukum": "ÇATLAK YALNIZ kuyruk slot-zincirinde çoklu-bayt değişiklik olarak yaşayabilir; tohum kanalı tamamen elendi. Tam atıf orijinal dosya gerektirir (UC id=40993; elitepvpers 5149223; metin2hub 3096; 4metin.ro t804; SING: elitepvpers 5248669 RODNIA).",
+ "kuyruk_slotlari": [
+  {
+   "insn": 128066270,
+   "adres": "0x10615b8f",
+   "boyut": 1,
+   "deger": "0xfd",
+   "eip": "0x10561da7",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066293,
+   "adres": "0x10615b8b",
+   "boyut": 4,
+   "deger": "0x4c529fbc",
+   "eip": "0x106b870e",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066319,
+   "adres": "0x10615b87",
+   "boyut": 4,
+   "deger": "0x29cc86e3",
+   "eip": "0x10b75026",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066351,
+   "adres": "0x10615b83",
+   "boyut": 4,
+   "deger": "0x5e19ab14",
+   "eip": "0x1078d650",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066384,
+   "adres": "0x10615b82",
+   "boyut": 1,
+   "deger": "0x2e",
+   "eip": "0x10bc3f87",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066407,
+   "adres": "0x10615b7e",
+   "boyut": 4,
+   "deger": "0xc37fa7f",
+   "eip": "0x1069f446",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066430,
+   "adres": "0x10615b7d",
+   "boyut": 1,
+   "deger": "0xc9",
+   "eip": "0x105811aa",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066454,
+   "adres": "0x10615b79",
+   "boyut": 4,
+   "deger": "0x7c10ff0c",
+   "eip": "0x105811f3",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066500,
+   "adres": "0x10615b75",
+   "boyut": 4,
+   "deger": "0xa19f670d",
+   "eip": "0x105eb924",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066531,
+   "adres": "0x10615b74",
+   "boyut": 1,
+   "deger": "0xf8",
+   "eip": "0x106130b8",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066561,
+   "adres": "0x10615b70",
+   "boyut": 4,
+   "deger": "0x8c4f59a8",
+   "eip": "0x10be9ebb",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066594,
+   "adres": "0x10615b6c",
+   "boyut": 4,
+   "deger": "0x347ec591",
+   "eip": "0x1069fd1b",
+   "dispatch_sonrasi": false
+  },
+  {
+   "insn": 128066624,
+   "adres": "0x10615b6b",
+   "boyut": 1,
+   "deger": "0x27",
+   "eip": "0x106b6780",
+   "dispatch_sonrasi": true
+  },
+  {
+   "insn": 128066646,
+   "adres": "0x10615b67",
+   "boyut": 4,
+   "deger": "0x33bfb47d",
+   "eip": "0x106b67b9",
+   "dispatch_sonrasi": true
+  }
+ ]
+}

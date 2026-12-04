@@ -1,0 +1,132 @@
+[
+ {
+  "delta": -32,
+  "tohum": "0x10615fc0",
+  "cursor1": "0x10615fbc",
+  "operand1": "0x9d0bbfbd",
+  "inis1": "0xadc6e244",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0x8d6ae07d"
+ },
+ {
+  "delta": -16,
+  "tohum": "0x10615fd0",
+  "cursor1": "0x10615fcc",
+  "operand1": "0xbd4ed150",
+  "inis1": "0xce09f3d7",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0xad2f8e80"
+ },
+ {
+  "delta": -8,
+  "tohum": "0x10615fd8",
+  "cursor1": "0x10615fd4",
+  "operand1": "0x10d0ba70",
+  "inis1": "0x218bdcf7",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0xb1e5a8"
+ },
+ {
+  "delta": -5,
+  "tohum": "0x10615fdb",
+  "cursor1": "0x10615fd7",
+  "operand1": "0xb852aa46",
+  "inis1": "0xc90dcccd",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0xa833f59d"
+ },
+ {
+  "delta": -4,
+  "tohum": "0x10615fdc",
+  "cursor1": "0x10615fd8",
+  "operand1": "0xe1be5a20",
+  "inis1": "0xf2797ca7",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0xf1df05fc"
+ },
+ {
+  "delta": -1,
+  "tohum": "0x10615fdf",
+  "cursor1": "0x10615fdb",
+  "operand1": "0x40ecb6f2",
+  "inis1": "0x51a7d979",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0x508de92d"
+ },
+ {
+  "delta": 1,
+  "tohum": "0x10615fe1",
+  "cursor1": "0x10615fdd",
+  "operand1": "0x3aa36ad3",
+  "inis1": "0x4b5e8d5a",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0x2ac23532"
+ },
+ {
+  "delta": 4,
+  "tohum": "0x10615fe4",
+  "cursor1": "0x10615fe0",
+  "operand1": "0x61e1ed8f",
+  "inis1": "0x729d1016",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0x7180b26b"
+ },
+ {
+  "delta": 5,
+  "tohum": "0x10615fe5",
+  "cursor1": "0x10615fe1",
+  "operand1": "0x17823a5",
+  "inis1": "0x1233462c",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0x11197c40"
+ },
+ {
+  "delta": 8,
+  "tohum": "0x10615fe8",
+  "cursor1": "0x10615fe4",
+  "operand1": "0xaa7b2fe0",
+  "inis1": "0xbb365267",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0xba1a7008"
+ },
+ {
+  "delta": 16,
+  "tohum": "0x10615ff0",
+  "cursor1": "0x10615fec",
+  "operand1": "0x6de5a0d9",
+  "inis1": "0x7ea0c360",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0x7d84ff29"
+ },
+ {
+  "delta": 32,
+  "tohum": "0x10616000",
+  "cursor1": "0x10615ffc",
+  "operand1": "0x65d66fa5",
+  "inis1": "0x7691922c",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0x75b70fa5"
+ },
+ {
+  "delta": 1145,
+  "tohum": "0x10616459",
+  "cursor1": "0x10616455",
+  "operand1": "0xd6073716",
+  "inis1": "0xe6c2599d",
+  "imaj": false,
+  "ring": false,
+  "anahtar1": "0xc666534f"
+ }
+]

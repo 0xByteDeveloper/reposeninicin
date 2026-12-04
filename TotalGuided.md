@@ -651,3 +651,69 @@ aday üret).
 testi); (2) iş-listesi işaretçi fonksiyonlarının haritası (0x106c4817'nin 6.175-EIP
 yürüyüşü — OK-yol payload'ının ilk doğal gövdesi?); (3) SING iş-listesi dökümü;
 (4) orijinal dosya elde etme yolları (Δk'in tam çözümü için).
+
+---
+
+## V404 — TOHUM KANALI ELİNDİ · fn1=İSİM-YÜKLEYİCİ (KDF KODDA) · İŞ-LİSTESİ=MESAJ KUYRUĞU
+
+**3 koşu (v404a/b/s) + statik dalgalar.**
+
+1. **Tohum kanalı kapandı — öngörü adres+talimat-no BİREBİR (Görev 1):** transfer
+   cebirinden ilk adım yeniden-kuruldu (pipe_1 = bswap(rol1(not(w⊕k))−0x3a081084); iniş =
+   0x10bb2287+operand; doğal 0x106de8dd birebir); **13/13 tohum-kayması offline imaj-dışı**;
+   v404a: PATCH [0x106d4d51]=0x49c181da (Δ=+1) → tohum 0x10615fe1 (keylog BİREBİR) →
+   **FETCH-UNMAPPED 0x4b5e8d5a @#128,056,268 — öngörü tam isabet**. Akümülatör soyu: digest
+   bölgesi **[0x10b87ebf,0x10b88142) 643 bayt** byte-yürüyüşü; boru: `not(neg(rol1((w⊕EBX)
+   +0x50bc5051))−0x329031fc)`. Kuyruk haritası: 14 slot zaman çizelgesi; son içerik
+   dispatch'i 0x106b6767; sonrası YALNIZ [0x10615b6b]+[0x10615b67] (=V402 teorem kapsamı).
+   **HÜKÜM: çatlak kuyruk slot-zincirine hapsoldu; tohum kanalı (tohum-girdi+digest+
+   akümülatör) elendi; tam atıf orijinal dosya gerektirir.**
+2. **fn1 çözüldü — KODDA KDF (Görev 2):** 0x106c4817 = **tembel-isim yükleyicisi**:
+   `mov eax,0x37a93a62` (SEED kodda!) + rol/add/xor döngüsü = Y66 formülünün birebir
+   uygulaması; 260-bayt çerçeve = isim tamponu; LoadLibraryA IAT'den; **EAX=şifreli
+   isim-blob işaretçisi** sözleşmesi. V403'ün "6.175-EIP büyük kod yolu" düzeltildi:
+   **%99,2 null-sayfa gezintisi** (0x0'dan 0x2ffe'ye 2-bayt adımlar — RET [ESP]=0'ya döndü);
+   gerçek fn1 = 52 EIP. "API çağrısı 0" da düzeltildi: fn1 her senaryoda LoadLibraryA
+   çağırdı (arg-tampon 0x2f6f54 hex-döküldü — KDF keystream'i görünür). **fn2 = bağlam-
+   kaydı + isim-tablosu yürüyüşü** (0x1055xxxx'te 4.342/9.565 tekil-EIP GERÇEK yürüyüş;
+   el-sıkışma bağlamını imaja yazar). **Üçlü-çözücü mimarisi:** SEED sabiti her dosyada 3
+   sitede (MOB: fn1/0x107180d9/0x10b7fe35-kopya; SING: 0x1058ed7e/0x10b459c4/0x10b920ea).
+3. **İş-listesi = mesaj kuyruğu + SING el-sıkışması (Görev 3):** MOB kasası: [hash2, fn1,
+   fn2, taban, 0, 0x800c, **UTF-16 "File corrupted! This program has been manipulated and
+   maybe it's infected by a Virus or cracked…"**]. SING (v404s, WLDUMP): [ntdll-işaretçisi,
+   0x50000018, …, **0x800c**, taban, **aynı mesaj**] — aile kanıtı; **fn1/fn2 YOK** (fail-path
+   durumu; SING OK-yolu hiç yürümedi → devam-fonksiyonları dolmadı); SING doğrudan
+   host-VIP'ye atlıyor (EDX=δ_sing 0xf3d98eb0 ✓, ESI=0x1070ec3d).
+4. **Orijinal dosya yolları (Görev 4):** MOB: UC indirme id=40993, elitepvpers 5149223
+   (106+ sayfa), metin2hub 3096, 4metin.ro t804; SING: elitepvpers 5248669
+   ("[RODNIA] Singularity Multihack" — özel-sunucu hilesi, Xenos+F12). **Hepsi CF/kayıt
+   kapılı — kumboxtan otomatik erişim engelli; insan oturumu gerekli.**
+
+**Kullanıcı soruları:** (1) retard1 şifreli isimler ÇÖZÜLDÜ — formül+SEED'ler (521/444
+isim), bu tur MOB 8/8 + SING 104-aday yeniden doğrulandı, KDF kodda bulundu; (2) Unicorn —
+koşular zaten Unicorn'da, üç canlı test birebir; kalan sınırlar DLL-dışı (emülatör
+çözemez); (3) MOB formülleri SING'de yürüdü (aile kanıtları); eksik 4 köşe: k_design hedef
+kanıtı, SING OK-yol iş-listesi, Δk bayt-atfı, SING tembel-isim fazı erişilemez.
+
+**Düzeltmeler:** V403 "6.175-EIP büyük yol" (null-artefakt) · "API çağrısı 0" (fn1
+LoadLibraryA çağırdı) · "hesap-yalnız kod" (fn1 yükleyici, fn2 kayıt+yürüyüş).
+
+### Anlayış payı
+
+MOB ~%99,99+ (kalan: çoklu-slot tasarım evreni — orijinal dosya) · SING ~%98+ (kalan:
+k_design hedef kanıtı + OK-yol doldurma — host kodu).
+
+### Turun dersleri (Yontemler'e işlendi)
+
+Y221 ilk-iniş cetveli (kanal katılığı: offline 13/13 + tek doğrulama koşusu) · Y222 senaryo
+EIP kümeleri önce kümelendirilir (null-sayfa kırmızı bayrak; 2048/sayfa=sıfır-yürütme
+imzası) · Y223 SEED sabitini ara → çözücüleri bul (statik→canlı köprüsü) · Y224 WLDUMP
+(el-sıkışmada veri-kasası; dword'ları çoklu-yorumla) · Y225 izleyici hedefini izlemeli
+(sayaç 0 ≠ olay yok; ham-bayt dökümü).
+
+### SIRADA: V405
+
+(1) fn2'nin isim-tablosu yürüyüşünün algoritması (4.342/9.565 EIP); (2) SING üçlü-
+çözücülerinin haritası (0x1058ed7e — isim-bölgesindeki site); (3) orijinal dosya temini
+(5 belgelenen kaynak — insan oturumu); (4) fn1'i 521 envanter adresiyle çağırma süpürmesi
+(tembel-isim fazının canlı doğrulaması).
