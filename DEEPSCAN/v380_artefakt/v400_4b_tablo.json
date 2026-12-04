@@ -1,0 +1,125 @@
+{
+ "rapor": [
+  "==============================================================================",
+  "B) \u0130\u015eARETLEY\u0130C\u0130 KONUMLARI (taban|ID) + ARDINDAN GE\u00c7ERL\u0130 BLOK \u2014 TAM ENVANTER",
+  "SING .UzA2: taban|ID aday konumu 3,210 (ID 0..31, iki parite)",
+  "  ard\u0131ndan \u22656 birim ge\u00e7erli blok: 6",
+  "    konum=0x0e9580 VA=0x105ef582 ID=22 ko\u015fu=79",
+  "    konum=0x11b770 VA=0x10621772 ID=22 ko\u015fu=65",
+  "    konum=0x5aa739 VA=0x10ab073b ID=17 ko\u015fu=58",
+  "    konum=0x5dbb48 VA=0x10ae1b4a ID= 4 ko\u015fu=125",
+  "    konum=0x686782 VA=0x10b8c784 ID=11 ko\u015fu=22",
+  "    konum=0x6d9b01 VA=0x10bdfb03 ID= 3 ko\u015fu=104",
+  "MOB .retard1: taban|ID aday konumu 3,114 (ID 0..31, iki parite)",
+  "  ard\u0131ndan \u22656 birim ge\u00e7erli blok: 6",
+  "    konum=0x01de17 VA=0x1056de19 ID=11 ko\u015fu=22",
+  "    konum=0x05c74c VA=0x105ac74e ID=22 ko\u015fu=65",
+  "    konum=0x20e61e VA=0x1075e620 ID= 3 ko\u015fu=104",
+  "    konum=0x218dfe VA=0x10768e00 ID=22 ko\u015fu=79",
+  "    konum=0x62be15 VA=0x10b7be17 ID=17 ko\u015fu=58",
+  "    konum=0x654c69 VA=0x10ba4c6b ID= 4 ko\u015fu=125",
+  "",
+  "C) ID UZAYI ANAL\u0130Z\u0130",
+  "SING: dolu ID=[3, 4, 11, 17, 22] \u00b7 toplam giri\u015f=6 \u00b7 bo\u015f ID=[0, 1, 2, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31]",
+  "   ID= 3 VA=0x10bdfb03 ko\u015fu=104 debugger",
+  "   ID= 4 VA=0x10ae1b4a ko\u015fu=125 file-corrupted",
+  "   ID=11 VA=0x10b8c784 ko\u015fu= 22 init",
+  "   ID=17 VA=0x10ab073b ko\u015fu= 58 vm",
+  "   ID=22 VA=0x105ef582 ko\u015fu= 79 procedure",
+  "   ID=22 VA=0x10621772 ko\u015fu= 65 ordinal",
+  "MOB: dolu ID=[3, 4, 11, 17, 22] \u00b7 toplam giri\u015f=6 \u00b7 bo\u015f ID=[0, 1, 2, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30, 31]",
+  "   ID= 3 VA=0x1075e620 ko\u015fu=104 debugger",
+  "   ID= 4 VA=0x10ba4c6b ko\u015fu=125 file-corrupted",
+  "   ID=11 VA=0x1056de19 ko\u015fu= 22 init",
+  "   ID=17 VA=0x10b7be17 ko\u015fu= 58 vm",
+  "   ID=22 VA=0x105ac74e ko\u015fu= 65 ordinal",
+  "   ID=22 VA=0x10768e00 ko\u015fu= 79 procedure",
+  "",
+  "D) \u0130\u015eARET\u00c7\u0130 TABLOSU ARAMASI \u2014 blok VA/u32 varyantlar\u0131 t\u00fcm dosyada",
+  "SING:",
+  "MOB:"
+ ],
+ "envanter": {
+  "SING": [
+   [
+    "0xe9580",
+    22,
+    "0x105ef582",
+    79
+   ],
+   [
+    "0x11b770",
+    22,
+    "0x10621772",
+    65
+   ],
+   [
+    "0x5aa739",
+    17,
+    "0x10ab073b",
+    58
+   ],
+   [
+    "0x5dbb48",
+    4,
+    "0x10ae1b4a",
+    125
+   ],
+   [
+    "0x686782",
+    11,
+    "0x10b8c784",
+    22
+   ],
+   [
+    "0x6d9b01",
+    3,
+    "0x10bdfb03",
+    104
+   ]
+  ],
+  "MOB": [
+   [
+    "0x1de17",
+    11,
+    "0x1056de19",
+    22
+   ],
+   [
+    "0x5c74c",
+    22,
+    "0x105ac74e",
+    65
+   ],
+   [
+    "0x20e61e",
+    3,
+    "0x1075e620",
+    104
+   ],
+   [
+    "0x218dfe",
+    22,
+    "0x10768e00",
+    79
+   ],
+   [
+    "0x62be15",
+    17,
+    "0x10b7be17",
+    58
+   ],
+   [
+    "0x654c69",
+    4,
+    "0x10ba4c6b",
+    125
+   ]
+  ]
+ },
+ "taban": {
+  "SING": "0x3d80",
+  "MOB": "0x3a20",
+  "formul": "(SEED & 0xFFFF) ^ 0x42"
+ }
+}

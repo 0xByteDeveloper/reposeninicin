@@ -2799,3 +2799,70 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   imzayı da çeşitlendirir) — yapısal özellikler (pushfq-oranı, junk-türü,
   çağrı-şekli) aileyi taşır; negatif sonuç da raporlanır: desen yokluğu,
   mimari farkın kanıtıdır.
+
+## YÖNTEM Y201 — İPTAL-ANAHTAR S-KUTUSU TESTİ ("anahtarlı-CRC" masalının çöküşü)
+- Sorun: V377'den beri aile bütünlük makineleri "anahtarlı-CRC" olarak modelleniyordu
+  (S@0x1075d7e0, T@0x10572628, T@0x1048c704 — her biri 'K ile karıştırılmış tablo +
+  formülde ^K'); anahtarın NE olduğu ve nasıl kırıldığı açık soruydu.
+- Çare: tabloyu standart CRC32 tablosuyla (poly 0xEDB88320) giriş-giriş XOR'la: K_i =
+  S[i]^TAB[i] — TÜM girişlerde AYNI K çıkıyorsa tablo = TAB^K demektir; makine her
+  adımda ^K yapıyorsa K KENDİNİ İPTAL EDER → makine düz CRC32'dir. Test tek satır:
+  `all(S[i]==TAB[i]^K for i in range(256))`.
+- Kanıt: DÖRT makine 256/256 doğrulandı: MOB süpürme (0x1075d7e0, K=0x23824eda) · MOB
+  hash2 (0x10572628, K=0x6426319e) · SING app-check (0x1048c704, K=0x71847985) · SING
+  süpürme (0x10563f3c, K=0x50b04c5c, V400'de çözüldü). MOB süpürmesi 49/49 runtime
+  geçişle + son saklamayla birebir; segment-başı init=0, çıkışta not (finalizer).
+  Statik tarama 227 (SING) + 207 (MOB) tablo çıkardı — her CRC kullanım-yeri kendi
+  yerel-K'siyle gizlenmiş kopya gömer; uyku katmanında AYNI K'lı ikiz.
+- Ders: "anahtarlı" görünen bir karma fonksiyonunda önce ANAHTAR-İPTAL testi yap:
+  tablo^K + formülde ^K = hiçbir şey. Kozmetik obfuscation matematiksel anlamı olmayan
+  güvenlik tiyatrosu olabilir — aynı zamanda tüm aile makinelerinin TEK formülle
+  (düz CRC32) çözülebilir olduğu anlamına gelir.
+
+## YÖNTEM Y202 — EIPS KUYRUK-BİREBİRİ MAKİNE DOĞRULAMASI (koşu kayıtlarından yeniden-oynatım)
+- Sorun: "süpürme makinesi CRC32" hipotezi gövde çözümlemesiyle kuruldu ama
+  çalışma-zamanında birebir doğrulanmamıştı; ayrıca init değeri (0 mı 0xFFFFFFFF mı)
+  ve segment-başı yeniden-başlama davranışı bilinmiyordu.
+- Çare: süpürme gövdesinin bir sitesini EIPS ile kancala (pencere = son ~7,5K bayt),
+  kayıtlardaki (imleç, durum) çiftlerini DOSYA baytlarıyla adım-adım yeniden-oynat:
+  beklenen = (s>>8)^TAB[(b^s)&0xFF]; ilk kayıt init'i verir (c2 girişi güncelleme
+  ÖNCESİ durumdur — off-by-one tuzağına dikkat); son adımın çıkışını saklama kaydıyla
+  (yaz-pencere, aynı EIP'li mağaza) eşleştir.
+- Kanıt: v400b: 49/49 geçiş birebir; init=0 gözlemlendi; son segment
+  [0x106c42cc-0x106c42fe] → 0x4a7237e9 = hücre 0x2f7b58'e yazılan değer (#120.489.889).
+  Verdict zinciri de aynı yöntemle değer-düzeyinde yakalandı (w^k=0x1755b4c3 → … →
+  0x688735a8 ≠ 0x5c454bb9).
+- Ders: bir kriptografik/bütünlük makinesi iddiası, kancalı-kayıt + dosya-baytı
+  yeniden-oynatımıyla UÇTAN-UCA doğrulanabilir; son değerin saklama kaydıyla eşleşmesi
+  zincirin eksiksizliğinin (init'den finalizer'a) kanıtıdır.
+
+## YÖNTEM Y203 — BAYT-HİZALI İŞARETLEYİCİ ÇIKARMA + SEED-TABANLI ETİKET FORMÜLÜ
+- Sorun: V399 mesaj bloğu öncesi u16'yı "taban|ID" olarak okudu ama (a) tek-parite
+  bloklarda işaretleyici u16-dizisinin elemanı değil (iki u16'ın yüksek/düşük baytları
+  arasına düşer), (b) tabanın ne olduğu (0x3d80/0x3a20) açıktı.
+- Çare: işaretleyiciyi BAYT akışından oku: u16 @blok_VA−2 (bayt-hizalı — pariteden
+  bağımsız). Taban adaylarını SEED'den türet: (SEED&0xFFFF)^0x42 her iki görüntüde
+  birebir taban verir; etiket = taban|ID (ID<32, tabanın alt-5 biti 0).
+- Kanıt: 12/12 blok (SING 6 + MOB 6) doğrulandı; tam envanter taraması (32 ID × iki
+  parite + ≥6 birim geçerli blok) 6+6 giriş — 27 boş slot, gizli mesaj yok; işaretçi
+  tablosu YOK (VA aramaları 0 hit) → blok VA'ları şifreli VM akışında ön-hesaplı.
+- Ders: veri-yapısı işaretleyicilerini daima HİZALAMA-BAĞIMSIZ (bayt-düzeyi) oku;
+  "taban" gibi görünen sabitler cipher'in tohumundan türetilmiş olabilir — önce
+  SEED-aritmetiğini dene (xor/ekle/kaydır küçük uzayı), isabet ederse formül
+  kanıtlanmış olur.
+
+## YÖNTEM Y204 — SAYFA-SAYAC TÜKETİM-AYRIMI (dormant yol kanıtı)
+- Sorun: "6 şifreli mesaj var — hangileri bu koşuda GERÇEKTEN kullanılıyor?" sorusu
+  kayıt-düzeyi izler olmadan yanıtlanamıyordu (imleç EIP'leri önceden bilinmiyordu).
+- Çare: sayfa-harita sayacını böl: 4.096 = tam-1× süpürme (bütünlük geçişi — tüketim
+  DEĞİL); 4.096+ek = süpürme + tüketim (ek kayıtların EIP'leri imleci verir). Tüketim
+  protokolü ring'den okunur: işaretleyici-ilk okuma, birim-başa sabit talimat-aralığı
+  (MOB: 33.488), çift-okuma deseni.
+- Kanıt: MOB'da yalnız file-corrupted sayfası 4.350 (254 tüketim okuması: işaretleyici
+  + 126 birim × çift); diğer 5 sayfa TAM 4.096 — debugger/vm/init/procedure/ordinal
+  mesajları bu koşuda HİÇ tüketilmedi (dormant yollar). Tüketim damlası #123.24M →
+  #127.46M (33.488 talimat/birim — anti-analiz yavaşlatma tasarımı).
+- Ders: "blok dosyada var" ile "blok koşuda kullanılıyor" ayrımı sayfa-sayaç
+  aritmetiğiyle ucuz kapatılır: süpürme tabanı (bölüm boyutu/4096 sayfa × 4.096)
+  biliniyorsa, üzerindeki HER ek okuma aktif tüketimdir; sabit talimat-aralığı imleç
+  makinesinin parmak izidir.

@@ -428,3 +428,65 @@ ID=4'ü seçti, diğer 5'in seçilme koşulları; (4) mesaj-tablosu yapısının
 çözümlemesi (işaretleyicilerden geriye tablo düzeni).
 
 Aynı disiplinle devam: her iddia kanıtla, her tur arşivle, her ders kataloğa işle.
+
+---
+
+## V400 — "ANAHTARLI-CRC" MASALININ ÇÖKÜŞÜ + AİLE ÖZET-PARALELİ (4 Aralık 2026)
+
+V399'un açtığı dört kapı da bu turda kapandı — ve turun en büyük dersi, önceki turların
+BİR YORUMUNU yıktı: ailenin tüm bütünlük makineleri "anahtarlı-CRC" DEĞİL, **düz CRC32**.
+
+### Turun akışı (nasıl geldik)
+
+1. **Hazırlık (veri yokken):** v396a'nın sayfa-sayaçları SING'de 1.449 tam-4096 sayfa
+   gösteriyordu (paralel izi) — ama okuyucunun kimliği ve .UzA0'un gerçek kaderi için
+   yeni kanal gerekiyordu. v399b'nin sayfa-haritasından MOB süpürmesinin ZAMAN eksenini
+   çıkardık: süpürme DOĞRUSAL değil — **segment-sıralı** (sayfalar dağınık sırada,
+   950 sayfalık dev blok #29,5-91,7M arası), hız TAM 16,0 talimat/bayt.
+2. **Statik tur (koşular beklerken):** Görev 4 için işaretleyicileri ham dosyadan
+   doğrularken iki hata yapıldı ve düzeltildi: (a) tek-parite bloklarda işaretleyici
+   u16-dizisi elemanı değil (bayt-hizalı @VA−2 okunmalı); (b) blok-birimleri bölüm-hizalı
+   değil BLOK-hizalı (parite kaydırması gereksizdi — 3 MOB bloğu düşüyordu). Düzeltilce
+   **etiket formülü çözüldü: ((SEED&0xFFFF)^0x42)|ID — 12/12**. Tam envanter: 6+6 giriş,
+   27 boş slot, işaretçi tablosu YOK (0 hit), ID-22 çift blok (procedure+ordinal, VA
+   sıraları iki görüntüde TERS → sıra semantiği yok).
+3. **CRC32 keşfi:** S-kutusunu standart CRC32 tablosuyla XOR'layınca K=0x23824eda sabiti
+   çıktı — 256/256. Komut zaten `xor ecx,0x23824eda` yapıyor → **K kendini iptal
+   ediyor**. Aynı test hash2'ye (K=0x6426319e), SING app-check'e (K=0x71847985), SING
+   süpürmesine (K=0x50b04c5c) uygulandı — HEPİSİ düz CRC32. Y75/Y78'in "anahtarlı-CRC"
+   yorumu düzeltildi. Statik tarama: **227+207 CRC^K tablosu** (her kullanım-yeri kendi
+   kopyasını gömer; uyku katmanında aynı K'lı ikizler).
+4. **Çift koşu (paralel):** v400a (SING: sayfa-harita + .UzA0 ring + soğuk-bant eip'li
+   ring) + v400b (MOB: süpürme-kuyruğu EIPS 9 site + geniş keylog + yaz-pencere).
+5. **Görev 1 kapandı:** SING süpürmesi TAM KANIT (1.449 sayfa × 4.096, okuyucu
+   0x106ff6a6, TAM 17 talimat/bayt, S-kutusu 0x10563f3c, çıkış MOB-özdeş: not+hücre+VIP).
+   .UzA0: 141,3M talimatta 3 okuma — ikiz-uyku kayıt-düzeyinde. V397-2'nin "0x10aa ilk
+   denetim" yürüyüşü = ana süpürmenin segment-ziyareti (düzeltme).
+6. **Görev 2 kapandı:** 49/49 geçiş dosya baytlarıyla birebir (init=0 gözlemlendi);
+   son segment [0x106c42cc-0x106c42fe] CRC=0x4a7237e9 = hücre 0x2f7b58'e yazılan değer.
+   Verdict zinciri runtime yakalandı: w(0xe4af1223)^zehir(0xf3faa6e0)→sub→rol→not→
+   0x688735a8≠0x5c454bb9 → FAIL. Zehir doğumu #128.066.654 birebir. MOB imaja 0 sayfa
+   yazıyor → zehir dosya-içeriği kaynaklı; kapsam-delikleri bulundu (IAT sayfası 159
+   bayt CRC-dışı).
+7. **Görev 3 kapandı:** işaretleyici İLK okunur (#123.235.734 — V399'un "ilk okuma"si
+   birim-0'ymış); birim-başa 33.488 talimat (damla); tarama YOK (VA ön-hesaplı); 5
+   mesaj sayfası TAM 4.096 = dormant kanıtı. SING de ID=4 ile düşüyor.
+8. **Arşiv:** Y201-Y204; v400_kritik_bulgular.json; bu rapor.
+
+### Turun dersleri (Yontemler'e işlendi)
+
+- Y201 iptal-anahtar testi · Y202 kuyruk-birebir makine doğrulaması · Y203 bayt-hizalı
+  işaretleyici + SEED-tabanlı etiket · Y204 sayfa-sayac tüketim-ayrımı.
+- En büyük ders: bir "anahtar" bulduğunda önce İPTAL testini yap — tablo^K + formülde
+  ^K = hiçbir şey; kozmetik obfuscation matematiksel anlam taşımıyor ama 227+207
+  tablonun HEPSİNİ tek formüle (düz CRC32) indirgedi.
+
+### SIRADA: V401 — SEGMENT TABLOSU + KARIŞIM CEBİRİ
+
+(1) tam-koşu .retard1 img-ring → kesin segment listesi + kapsam-deliği haritası;
+(2) her segmentin düz CRC32'si ↔ E-tablosu (Y70'un "hiçbiri eşleşmiyor" bulgusu düz
+CRC32 ile yeniden-test) → Δk=0x8a231d78'nin kaynağı ("kaynağın kaynağı" son halkası);
+(3) içerik-farkı/verdict-geçiş deneyi (süpürme-öncesi bayt yaması); (4) SING'in kendi
+değer-akışı (EIPS'li koşu).
+
+Aynı disiplinle devam: her iddia kanıtla, her tur arşivle, her ders kataloğa işle.
