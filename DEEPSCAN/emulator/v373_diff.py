@@ -863,6 +863,9 @@ def main():
         olay_buf=[],                 # HardError UNICODE_STRING buffer adresleri (V396-4)
     )
     TRACE_FROM = int(os.environ.get('V373_TRACE_FROM', '0'))   # 0 = kapalı
+    # V397: TRACEREG — tam iz satırına yazmaçları ekle (eax ebx ecx edx esi edi esp ebp)
+    # mesaj-fazı anahtar-evrimi yeniden-oynatımı için (Y188).
+    TRACE_REG = os.environ.get('V373_TRACEREG', '0') == '1'
     # KARAR ANI: string'in ilk yazılması = karar dalından hemen sonrası
     STR_LO = int(os.environ.get('V373_STRLO', '0'), 16)
     STR_HI = int(os.environ.get('V373_STRHI', '0'), 16)
@@ -1738,7 +1741,18 @@ def main():
             V3['trace_say'] = 0
             log_yaz(f"[V373] TAM İZ AÇIK @#{h.insn:,} → {TAG}_tamiz.txt")
         if V3['trace_aktif'] and V3['trace_fh'] is not None:
-            V3['trace_fh'].write(f"{h.insn} {addr:08x}\n")
+            if TRACE_REG:   # V397: yazmaçlı tam iz — 9 alan → analiz betiği değeri-yaralayıcı
+                try:
+                    V3['trace_fh'].write(
+                        f"{h.insn} {addr:08x}"
+                        f" {uc.reg_read(UC_X86_REG_EAX):08x} {uc.reg_read(UC_X86_REG_EBX):08x}"
+                        f" {uc.reg_read(UC_X86_REG_ECX):08x} {uc.reg_read(UC_X86_REG_EDX):08x}"
+                        f" {uc.reg_read(UC_X86_REG_ESI):08x} {uc.reg_read(UC_X86_REG_EDI):08x}"
+                        f" {uc.reg_read(UC_X86_REG_ESP):08x} {uc.reg_read(UC_X86_REG_EBP):08x}\n")
+                except Exception:
+                    V3['trace_fh'].write(f"{h.insn} {addr:08x}\n")
+            else:
+                V3['trace_fh'].write(f"{h.insn} {addr:08x}\n")
             if TRACE_MAX:
                 V3['trace_say'] = V3.get('trace_say', 0) + 1
                 if V3['trace_say'] >= TRACE_MAX:

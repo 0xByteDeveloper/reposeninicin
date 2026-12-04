@@ -1,0 +1,70 @@
+{
+ "surum": "V397",
+ "tarih": "2026-12-04",
+ "kosular": {
+  "v397t_trace": {
+   "sure_sn": 570,
+   "kanal": "TAM İZ yazmaçlı (Y188): #135.400.000'den 1.050.000 satır × 10 alan (insn eip eax ebx ecx edx esi edi esp ebp) ≈ 30,9 T-çevrimi",
+   "determinizm": "crash FETCH-UNMAPPED #141.315.897 birebir (v396a/v395a/v392c ile) · NtRaiseHardError #141.307.785 · keylog 202.104 birebir · yaz-pencere 30.320 birebir"
+  },
+  "v397e_early": {
+   "sure_sn": 236,
+   "bütçe": "73.000.000",
+   "kanal": "img yalnız tablo sayfası 0x10aa1000-0x10aa2000 (4.096 okuma)"
+  }
+ },
+ "gorev1_anahtar_evrimi": {
+  "hukum": "KAPANDI — formül değer-düzeyinde türetildi VE tam ileri-üretimle doğrulandı (124/124)",
+  "formul": {
+   "sifre": "pt[j+1] = XNOR(ct[j], K[j]) = NOT(ct[j] ⊕ K[j])",
+   "anahtar_evrimi": "K[j+1] = (2·K[j] + j + b_j) mod 65536",
+   "tohum": "K[0] = 0x847a",
+   "b_kaynagi": "b_j = (P >> (j mod 32)) & 1 · P = 0xDE21E1E9 (periyot-32 bit dizisi — 32-bit dönen durum)",
+   "gecikme": "1 karakter: çevrim j, ct[j]'yi okur (2 kez: +14.749 ve +15.787 talimat) ve pt[j+1]'i sahneliyor (+33.282)"
+  },
+  "dogrulama": "P-kuralıyla K[0]+ct'den 126 karakterlik mesajın pt[1..124] kümesi tam üretildi: 124/124 birebir",
+  "komut_yapisi": {
+   "sahneleme": "mov word ptr [edi], dx @0x10b8252a — kayıt tamponu 0x2f6e8e'de tek 6-bayt yuva {hedef lo/hi u16, değer u16} her çevrim yeniden kurulur",
+   "yazici": "mov ecx,[edi]; mov ax,[edi+4]; add edi,6; mov [ecx],ax @0x10781cf3-d01 — 126 kez, TAM 33.934 talimat arayla (28 çevrim izde)",
+   "XNOR_deseni": "dx=[ecx]=ct → not/or çiftleri: pt = NOT(A|NOT(ct)) | NOT(NOT(A)|ct), A=NOT(K) — De Morgan ile XNOR; AYNI EIP zinciri her çevrim (deterministik VM)",
+   "yazici_ani_yazmaclar": "TAMAMI SABİT (EBX=0x77568a8b · EDX=0xffbe9b0b · ESI=0x10781cf3 · EDI=0x2f6e94 · ESP/EBP sabit) — yalnız ECX (imleç 0x2f6eac+2j) ve EAX (pt) evrilir → anahtar bellekte (çevrim-diferansiyeliyle bulundu)"
+  },
+  "pt0_onyukleme": "pt[0]='F' ayrı önyükleme zinciriyle sahnelendi (#135.499.596, W_0'dan 653 talimat önce, movzx dx,al — bayt-yönelimli)",
+  "K0_kokeni": "mov dx,[edi] @0x10aa0a1e + not dx @0x1059f1bb — aynı not-çifti makinesi; tohum değeri öncesi-fazdan (V398: iz penceresi genişletilmeli)",
+  "yan_bulgu": "küçük parametre dizisi (0x2f6e24): [18,6,6,2,6,2,2,6,22,2,...] PERİYOT-16 — dönen durum görünümü; b_j dizisi PERİYOT-32 — V396'nın '32-bit boru zincirinin 16-bit görünümü' hipotezi yapısal olarak doğrulandı"
+ },
+ "gorev2_10aa_erken_dizi": {
+  "hukum": "KARAKTERİZE + V395-2 DÜZELTMESİ",
+  "bulgu": "erken dizi = DOĞRUSAL BAYT-YÜRÜYÜŞÜ: 1 bayt/17-talimat, sayfa 0x10aa1000'nin TAMAMI (4.096 okuma, her bayt tam 1 kez), #71.960.858 → #72.030.490",
+  "sayfa_uzlasmasi": "29.532 (v396a sayfa-sayacı) − 25.436 (geç faz) = 4.096 TAM — üç ölçüm birebir uzlaşıyor",
+  "duzeltme_v395_2": "tablo sayfasında #71.96M ÖNCESİ 0 okuma — '#67,6M'den 57.440' ataması yanlış; 57.440 erken okuma ≈ 14 sayfalık bölge-yürüyüşü (0x10aa1000-0x10aaf040)",
+  "makine_iliskisi": "17-talimat/bayt yürüyüşü mesaj-şablon taramasıyla (#106.47M, aynı 17-talimat aralık) AYNI ilkel — dosya-bütünlük geçidinin ilk denetimi = tam-bölge doğrusal tarama (hash geçişi); çevrim makinesinin bayt-yürüyüş alt-fazı"
+ },
+ "gorev3_vmp394_motor": {
+  "kimlik": "VMP394 = VMProtect.exe'nin KENDİSİ (38.277.544 bayt, x64, base 0x140000000, Qt uygulaması) — kendi korumasıyla korunmuş koruyucu",
+  "yerlesim": {
+   "motor_kutuphanesi": "0x0-0x29c81 (171 KB) — mini-thunk (mov rcx,[rcx]; jmp/call) + C++ destek: vektör/wchar {[obj+0]=ptr, [obj+8]=kapasite}; 0x1fbc8=ayrıcı (mul+cmovo taşma-korumalı), 0x25970=kopyalayıcı — VM yorumlayıcısı DEĞİL",
+   "sarmalayici": "0x29c81-0x2c775 (120 adet): push rbp; sub rsp,0x20; mov rbp,rdx; rcx←[rbp+off]/lea rcx,[rbp+off]; call motor",
+   "baglam_verisi": "0x2c775-0x3f424 (77 KB) — rip-göreli başlatılan global durum (121 tekil hedef), ent 5,4-6,4",
+   "tablo": "0x3f424-0x239fc2 — 345.925 giriş × 6-bayt {u32 RVA, u16} (V395-3 teyit)",
+   "tablo_sonrasi": "0x239fc2-0x10f0e00 (14,6 MB, ent 7,2-7,97) — sanallaştırılmış baytkod/şifreli akış"
+  },
+  "baglam_yapisi": "sarmalayıcı rcx kurulum ofsetleri: +0x28/+0x30/+0x38/+0x40/+0x48/+0x50 yoğun (vektör yuvaları) · +0x58/+0x88/+0x98/+0xa8/+0xb0/+0x1b8/+0x4e0/+0x500 derin bağlam (VM kayıt-blok göstericileri); kurulum 59 lea / 36 mov",
+  "tablo_rva_sentetik": "1.522 tekil .text-RVA'nın TAMAMI (0/1522) talimat-sınırlarına düşmüyor; 4KB-sayfa-içi 744-1412 bandı @512KB blok-aralığı = grid-üretimi adresler → tablo gerçek-kod konum-günlüğü DEĞİL, hesaplanmış hedef akışı (V395-3'ün pencere yapısı sayfa-göreli olarak netleşti)",
+  "tuketim_talimati": "canlı motorda 0 aday (imul×6 / +6 ilerleme / word[r+4] YOK) — dürüst sınır: tüketim bağlam-göstericileriyle çalışma-zamanında veya 14,6MB'lik bölgedeki kod adalarında",
+  "ada_kesfi": "0x7178fc kod adası: canlı mini-thunk 0x17300'den ÇAĞRILIYOR (push rcx/rbp/rsi/rdi prolojisi, 2^-32 rastgele) — motor→tablo-sonrası bölge İLK kanıtlanmış kenar; bölge ağırlıklı şifreli (sağlık ölçümü kontrolle örtüşüyor) — tam harita V398"
+ },
+ "gorev4_rezerv_delta": {
+  "hukum": "BÜYÜK DÜZELTME + POZİTİF İÇERİK KANITI — V396-3'ün '3.028 KB rezerv'inin %91'i okunmamış İKİZ ÇİFTLİK KODU",
+  "icerik_ikiz_testi": ".UzA0 okunmamış-yüksek-entropi blokları (769) ↔ .UzA2 tüketilmiş blokları (1.736): 292.550 TEKİL 32-mer çapraz-eşleşmesi (286.000'i >32 bayta UZUYOR; örnek içerik x86 çiftlik kodu: 8b d8 / 8b d7 / d3 f8 / c1 e2 02 / 0f b7 c1...)",
+  "ayristirma": {
+   "kod_ikiz": "693 blok = 2.772 KB (≥10 eşleşme) — .UzA2 ile bayt-bayt paylaşımlı okunmamış çiftlik kodu",
+   "gercek_rezerv": "77 blok = 308 KB / 21 bölge (0 eşleşme) — gerçek bekleyen şifreli akış; en büyük 0x103bd000-0x103de000 (136 KB) · 0x101ec000-0x101f9000 (56 KB)"
+  },
+  "ikiz_kanit_seviyesi": "V395-1'in %98,5 imza-örtüşmesi → V397'de TAM İÇERİK PAYLAŞIMI (bayt-düzeyi) — ikiz-çiftlik mimarisi üçüncü kanıt seviyesine ulaştı",
+  "tuketim_yolu": "769/769 rezerv-blok okuma sayacı 0 · .UzA0 çiftliği hiç yürütülmedi (3.559 olayın tamamı .UzA2) · 0x10aa kapısı BAŞARISIZ (NtRaiseHardError) → başarı-yolu hiç çalışmadı → rezerv = başarı-yolunun bekleyen akışı hipotezi güçlendi",
+  "kapasite": ".UzA2 akışı 6.928 KB ↔ 3.559 δ-olayı (1,95 KB/olay); 308 KB gerçek rezerv → ~158 olay potansiyeli",
+  "mob_uyarisi": "MOB'un 3.845 KB rezerv sayısı da kod-bulaşması içerebilir — içerik-ikiz testi MOB'da tekrarlanmalı (V398)"
+ },
+ "yontemler": ["Y188 yazmaçlı tam iz (TRACEREG)", "Y189 çevrim-diferansiyelli bellek ayrıştırması", "Y190 geri-dilimleme (değer-kökeni + kanal-birleştirme)", "Y191 içerik-ikizi ayrıştırması (32-mer çapraz-eşleşme)"]
+}

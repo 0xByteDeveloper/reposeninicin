@@ -2565,3 +2565,69 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   koşudaki bilinen-akış blokları eşikleri hem doğrular hem daraltır; 'rezerv'
   bulgusu her zaman (a) gerçek-akış doğrulaması (b) yazıcı-uzanım testi ile
   raporlanır.
+
+## YÖNTEM Y188 — YAZMAÇLI TAM İZ (TRACEREG kanalı)
+- Sorun: mesaj-fazının anahtar-evrimini çözmek için talimat-başına YAZMAÇ durumu
+  gerekiyordu; mevcut tam-iz kanalı yalnız {insn, eip} yazıyordu.
+- Çare: v373_diff.py iz-yaması — V373_TRACEREG=1 iken iz satırı 10 alana çıkar
+  (insn eip eax ebx ecx edx esi edi esp ebp); UC kod-kancası yürütme-ÖNCESİ
+  durumu yazar (talimat k'nın etkisi k+1 satırında görünür — üretici=k-1);
+  V373_TRACE_FROM/MAX ile pencerelenir (v397t: #135.4M'den 1.05M satır ≈ 30,9
+  T-çevrimi, ~92 MB).
+- Kanıt: yazıcı anında (eip=0x10781d01) tüm yazmaçlar SABİT çıktı (EBX
+  0x77568a8b ×28 çevrim — keylog periyodisi değer-düzeyinde); yalnız ECX (imleç)
+  ve EAX (pt) evrildi → anahtarın BELLEKTE olduğu çıkarımı bu kanaldan geldi.
+- Ders: 'yazmaçları hiçbir bellek yazmasına yansımıyor' gözlemlerini yazmaç
+  düzeyinde doğrulamak için iz-kanalı talimat-başı yazmaç dökümüyle genişletilir;
+  satır-öncesi/sonrası endeksi (off-by-one) açıkça belgelenmeden dilimleme yapılmaz.
+
+## YÖNTEM Y189 — ÇEVRİM-DİFERANSİYELİ BELLEK AYRIŞTIRMASI
+- Sorun: T-çevrimi boyunca bellek yazıları (1.372/çevrim) içinde hangileri
+  periyodik makine, hangileri evrilen durum (anahtar) ayırt edilemiyordu.
+- Çare: yaz-pencere kanalını çevrime hizala (W_j = W_0 + j×33.934); her adres
+  için çevrim-başı SON-yazma değerini topla → SABİT-DEĞER / EVRİLEN-DEĞER /
+  TEKİL-ÇEVRİM sınıflaması; evrilenlerden imleç/sayaç/pt-sahnelemesi/anahtar
+  ayrımı değer dizilerinin ks/ct/pt/j ilişkileriyle.
+- Kanıt: 37 her-çevrim-adres bulundu; 0x2f6e18/0x2f6e92 pt[j+1] sahneliyor,
+  0x2f6e0c/0x2f6e14/0x2f6e78 sayaç j+1, 0x2f6e00/0x2f6e84 tampon imleci,
+  0x2f6e24/0x2f6e86 küçük periyot-16 parametre dizisi [18,6,6,2,6,2,2,6,22,2...];
+  kayıt tamponu 0x2f6e8e'de tek 6-bayt yuva (hedef lo/hi + değer) her çevrim
+  yeniden kuruluyor.
+- Ders: periyodik bir makinede 'anahtar' ararken çevrim-hizalı değer dizileri
+  sabit/evrilen ayrımını kendiliğinden yapar; sayfa-istatistikleriyle görünmeyen
+  ince durum (sayaç fazı, parametre dizisi) bu hizalama ile ortaya çıkar.
+
+## YÖNTEM Y190 — GERİ-DİLİMLEME (değer-kökeni izleme + kanal-birleştirme)
+- Sorun: şifre çözme formülü talimat zincirinin içinde; 33.934 talimatlık
+  çevrimde hangi ops gerçek hesap?
+- Çare: sahneleme talimatından (mov [edi],dx — dx=pt) geriye değer-kökeni izle:
+  (yazmaç, değer16) için son-geçiş üreticisini izde bul (satır k'de değer var,
+  k-1'de yok → üretici talimat k-1); talimatı imaj-dökümünden capstone ile çöz;
+  girdileri iz-satırından al; bellek yükleri [esp+eax]/[ebp] adres-ifade
+  çözümleyicisiyle hesaplanıp yaz-pencere kanalından SON-YAZMA ile çözülür
+  (yazıcı talimatın kaynak yazmacı da çözülüp izleme sürer). Terminaller:
+  ct-okuma (img kanalı, ±1 talimat tolerans), sabit, iz-dışı.
+- Kanıt: zincir `dx=[ecx]=ct` → not/or/not/not/or desenini açtı: pt =
+  NOT(A|NOT(ct)) | NOT(NOT(A)|ct) = XNOR(ct,K) (De Morgan); iki çevrimde AYNI
+  EIP dizisi (0x10aa0a2f, 0x10acf7c2-e9...) — deterministik VM talimat zinciri.
+- Ders: iz+yaz-kanal+img-kanal üçlüsü birleştirilince VM'in yığın makinesi
+  (ebp-destekli) tam değer-düzeyinde yeniden-oynatılabilir; formül çıkarımı
+  sembolik yürütme gerektirmez — değer-kökeni zinciri yeterli.
+
+## YÖNTEM Y191 — İÇERİK-İKİZİ AYRIŞTIRMASI (32-mer çapraz-eşleşme)
+- Sorun: 'okunmamış yüksek-entropi blok' sınıflaması kod ile şifreli akışı
+  ayıramıyordu; .UzA0 rezervinin 3.028 KB'ı tek başına 'bekleyen akış' sanılıyordu.
+- Çare: iki bölgenin blokları arasında 32-bayt kesit (32-mer) çapraz-eşleşmesi:
+  karşı tarafın YALNIZ-1-kez-geçen (tekil) 32-mer sözlüğünü kur, taranan
+  bloktaki eşleşmeleri say; ≥10 eşleşme = içerik-ikizi (kod kopyası), <10 =
+  farklı içerik (şifreli akış). Eşleşmeleri iki yönde UZAT (>32 bayt koşular)
+  → gerçek uzun-koşu kanıtı.
+- Kanıt: .UzA0 'rezerv'inin 693/769 bloğu .UzA2 ile içerik-ikizi çıktı (292.550
+  tekil-32-mer eşleşme, 286.000'i >32 bayt uzuyor; örnek içerik x86 çiftlik
+  kodu: 8b d8/8b d7/d3 f8/c1 e2 02...) → V396-3 sayısının %91'i okunmamış
+  İKİZ ÇİFTLİK KODU; gerçek akış-rezervi 77 blok = 308 KB / 21 bölge.
+- Ders: 'şifreli akış rezervi' iddiasından önce içerik-ikiz testi yapılır —
+  mutasyonda dahi çiftlik kopyaları bayt-bayt paylaşılır ve entropi ölçümü
+  onları akıştan ayıramaz; tekil-32-mer filtresi jenerik kesimlerin
+  yanlış-pozitifini keser. MOB'un 3.845 KB rezerv sayısı da bu testle
+  yeniden sınanmalı (V398).
