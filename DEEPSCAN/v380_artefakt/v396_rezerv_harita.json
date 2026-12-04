@@ -1,0 +1,267 @@
+{
+ ".UzA0_rezerv_bolgeleri": [
+  [
+   "0x101e1000",
+   "0x1021e000"
+  ],
+  [
+   "0x10376000",
+   "0x103ae000"
+  ],
+  [
+   "0x103b9000",
+   "0x103ec000"
+  ],
+  [
+   "0x1030a000",
+   "0x1033c000"
+  ],
+  [
+   "0x104a9000",
+   "0x104d2000"
+  ],
+  [
+   "0x102bc000",
+   "0x102e2000"
+  ],
+  [
+   "0x1026b000",
+   "0x1028f000"
+  ],
+  [
+   "0x1034c000",
+   "0x10370000"
+  ],
+  [
+   "0x1021f000",
+   "0x10240000"
+  ],
+  [
+   "0x10241000",
+   "0x10261000"
+  ],
+  [
+   "0x1029d000",
+   "0x102bb000"
+  ],
+  [
+   "0x10452000",
+   "0x10470000"
+  ],
+  [
+   "0x10401000",
+   "0x1041b000"
+  ],
+  [
+   "0x102f0000",
+   "0x10309000"
+  ],
+  [
+   "0x104d3000",
+   "0x104e5000"
+  ],
+  [
+   "0x104e6000",
+   "0x104f8000"
+  ],
+  [
+   "0x1041c000",
+   "0x1042b000"
+  ],
+  [
+   "0x10436000",
+   "0x10444000"
+  ],
+  [
+   "0x1033d000",
+   "0x1034a000"
+  ],
+  [
+   "0x10490000",
+   "0x1049d000"
+  ],
+  [
+   "0x10290000",
+   "0x1029c000"
+  ],
+  [
+   "0x102e3000",
+   "0x102ef000"
+  ],
+  [
+   "0x10471000",
+   "0x1047b000"
+  ],
+  [
+   "0x103af000",
+   "0x103b8000"
+  ],
+  [
+   "0x1042c000",
+   "0x10435000"
+  ],
+  [
+   "0x10486000",
+   "0x1048f000"
+  ],
+  [
+   "0x1049e000",
+   "0x104a7000"
+  ],
+  [
+   "0x10262000",
+   "0x1026a000"
+  ],
+  [
+   "0x10445000",
+   "0x1044c000"
+  ],
+  [
+   "0x103ed000",
+   "0x103f3000"
+  ],
+  [
+   "0x1047f000",
+   "0x10485000"
+  ],
+  [
+   "0x10371000",
+   "0x10375000"
+  ],
+  [
+   "0x103fc000",
+   "0x10400000"
+  ],
+  [
+   "0x1044d000",
+   "0x10451000"
+  ],
+  [
+   "0x101c2000",
+   "0x101c5000"
+  ],
+  [
+   "0x101dc000",
+   "0x101de000"
+  ],
+  [
+   "0x103f6000",
+   "0x103f8000"
+  ],
+  [
+   "0x103f9000",
+   "0x103fb000"
+  ],
+  [
+   "0x101bf000",
+   "0x101c0000"
+  ],
+  [
+   "0x103f4000",
+   "0x103f5000"
+  ],
+  [
+   "0x1047d000",
+   "0x1047e000"
+  ]
+ ],
+ ".UzA0_rezerv_toplam_kb": 3028.0,
+ "blok_say": {
+  ".UzA0": 847,
+  ".UzA2": 1777
+ },
+ "sinif_dagilim": {
+  ".UzA0": {
+   "ara": 47,
+   "handler-havuzu": 41,
+   "okunmamış-rezerv (akış-adayı)": 757,
+   "dolgu/sıfır": 2
+  },
+  ".UzA2": {
+   "handler-havuzu": 338,
+   "akış-tüketilen": 1438,
+   "ara": 1
+  }
+ },
+ "kalibrasyon": {
+  "0x10ae1000": {
+   "va": 279842816,
+   "site": 11,
+   "ent": 7.596,
+   "sifir": 0.040771484375,
+   "okuma": 4350,
+   "img_kayit": 4350
+  },
+  "0x10aa1000": {
+   "va": 279580672,
+   "site": 8,
+   "ent": 7.758,
+   "sifir": 0.026123046875,
+   "okuma": 29532,
+   "img_kayit": 29532
+  },
+  "0x10591000": {
+   "va": 274272256,
+   "site": 4,
+   "ent": 7.794,
+   "sifir": 0.023193359375,
+   "okuma": 44286,
+   "img_kayit": 41739
+  },
+  "0x10b27000": {
+   "va": 280129536,
+   "site": 2,
+   "ent": 7.891,
+   "sifir": 0.010986328125,
+   "okuma": 60997,
+   "img_kayit": 60997
+  },
+  "0x10b9c000": {
+   "va": 280608768,
+   "site": 8,
+   "ent": 7.857,
+   "sifir": 0.0146484375,
+   "okuma": 45172,
+   "img_kayit": 45172
+  }
+ },
+ "mob_karsilastirma": {
+  "ana_rezerv_kb": 3845,
+  "akis_aday_blok": "949/961",
+  "entropi": 7.954,
+  "hic_yurutulmemis_site": 2360
+ },
+ "xor_yazan_rezerv_blok": 512,
+ "hukum": "SING rezervi MOB'un tek-parça 3.845 KB ana rezervinden FARKLI yapıda: parçalı ve daha küçük — .UzA2'nin %80,8'i zaten tüketilmiş (V395-2); kalan okunmamış-yüksek-entropi bloklar = şifreli akış haznesi, MOB dersi aktarıldı: kod (handler) ve akış (şifreli veri) coğrafi ayrışık",
+ "rapor": [
+  "site envanteri: .UzA0 1283 + .UzA2 3416 = 4699 · sınıf: {'mutasyon': 2566, 'dispatch': 2133}",
+  "\n4KB ızgara: .UzA0 847 blok · .UzA2 1777 blok",
+  "  kalibrasyon 0x10ae1000: site=11 ent=7.596 okuma=4,350",
+  "  kalibrasyon 0x10aa1000: site=8 ent=7.758 okuma=29,532",
+  "  kalibrasyon 0x10591000: site=4 ent=7.794 okuma=44,286",
+  "  kalibrasyon 0x10b27000: site=2 ent=7.891 okuma=60,997",
+  "  kalibrasyon 0x10b9c000: site=8 ent=7.857 okuma=45,172",
+  "\n.UzA0 sınıf dağılımı:",
+  "  okunmamış-rezerv (akış-adayı): 757 blok (3,028 KB)",
+  "  ara: 47 blok (188 KB)",
+  "  handler-havuzu: 41 blok (164 KB)",
+  "  dolgu/sıfır: 2 blok (8 KB)",
+  "  rezerv bölgeleri: 41 · en büyük 8:",
+  "    0x101e1000-0x1021e000 (244 KB · 7.87 ent)",
+  "    0x10376000-0x103ae000 (224 KB · 7.83 ent)",
+  "    0x103b9000-0x103ec000 (204 KB · 7.89 ent)",
+  "    0x1030a000-0x1033c000 (200 KB · 7.84 ent)",
+  "    0x104a9000-0x104d2000 (164 KB · 7.86 ent)",
+  "    0x102bc000-0x102e2000 (152 KB · 7.81 ent)",
+  "    0x1026b000-0x1028f000 (144 KB · 7.84 ent)",
+  "    0x1034c000-0x10370000 (144 KB · 7.81 ent)",
+  "\n.UzA2 sınıf dağılımı:",
+  "  akış-tüketilen: 1438 blok (5,752 KB)",
+  "  handler-havuzu: 338 blok (1,352 KB)",
+  "  ara: 1 blok (4 KB)",
+  "\nMOB ↔ SING rezerv karşılaştırması:",
+  "  MOB: ana rezerv 3.845 KB (tek parça) · 949/961 blok akış-adayı · ent 7,954",
+  "  SING: .UzA0 3028.0 KB + .UzA2 0 KB rezerv (parçalı) — ikiz-çiftlik kopyasıyla açıklanabilir (V395-1a: .UzA0↔.UzA2 %98,5 imza örtüşmesi)",
+  "\nrezerv bloklarında xor_eip (commit-yazarı) olan: 512 blok — handler yazarları rezerve UZANIYOR mu testi"
+ ]
+}

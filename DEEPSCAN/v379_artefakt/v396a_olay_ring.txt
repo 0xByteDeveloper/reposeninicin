@@ -1,0 +1,2 @@
+# OLAY: NtRaiseHardError(0x50000018) insn=141,307,785 metin="File corrupted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. This file won't work anymore. | Singularity_final.dll | "
+# regs: {'EAX': 216, 'EBX': 0, 'ECX': 60, 'EDX': 3108220, 'ESI': 275835966, 'EDI': 3108484, 'EBP': 3108484, 'ESP': 3108220, 'EIP': 2009163442}

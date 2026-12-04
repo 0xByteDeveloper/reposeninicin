@@ -1,0 +1,82 @@
+{
+ "görev": "V396-4: heap-yazma kanalı + 0x10aa fazından mesaja köprü",
+ "köşe_taşları": {
+  "mesaj_çözülme_yeri": "YIĞIN (0x2f6eac) — heap DEĞİL (img-dışı ama yığın)",
+  "olay": {
+   "api": "NtRaiseHardError(0x50000018)",
+   "insn": 141307785,
+   "unicode_string_1": {
+    "yapı": "0x2f6ea74",
+    "uzunluk_bayt": 252,
+    "tampon": "0x2f6eac"
+   },
+   "unicode_string_2": {
+    "yapı": "0x2f6ea6c",
+    "uzunluk_bayt": 42,
+    "tampon": "0x2f6dfc (modül adı — GetModuleFileNameW #2 çıktısı)"
+   }
+  },
+  "üretim_zamançizelgesi": {
+   "ilk_karakter": {
+    "insn": 135500250,
+    "karakter": "F",
+    "hedef": "0x2f6eac"
+   },
+   "adım_talimat": 33934,
+   "çevrim_sayısı": 126,
+   "son_karakter_tahmini": 139742000,
+   "çevrim_uzunluğu_kaynak": "V394-2 T-çevrimi (12854+2628+2128+2613+13711=33934) — 5-alt-fazlı yapı mesaj-karakteri başına BİR çevrim"
+  },
+  "yazıcı_handler": {
+   "adres": "0x10781cf3-0x10781d01",
+   "kod": "mov ecx,[edi]; mov ax,[edi+4]; add edi,6; mov [ecx],ax",
+   "anlam": "6-bayt {u32 hedef, u16 değer} yaz-kaydı tüketicisi — kayıt VM çalışma-belleğinde (yığın) kuruluyor"
+  },
+  "şifreli_şablon": {
+   "adres": "0x10ae1b4a",
+   "birim": "u16 × 126",
+   "statik_dosyada": true,
+   "imleç": "çevrim başına +2 bayt (0x10ae1b4a, +4c, +4e, ...)",
+   "ilk_16_birim": [
+    "0x7bec",
+    "0xf766",
+    "0xee71",
+    "0xdc07",
+    "0xb828",
+    "0x70fc",
+    "0xe153",
+    "0xc24e",
+    "0x8404",
+    "0x8aa",
+    "0x11d8",
+    "0x232a",
+    "0x46f0",
+    "0x8d3c",
+    "0x1a0d",
+    "0x3418"
+   ]
+  },
+  "anahtar": {
+   "keylog_ebx": "çevrimler-arası TAM PERİYODİK (1.157 kayıt/çevrim birebir) — fark şifreli-girdiden akar",
+   "ks_yapısı": "ks[k]=ct^pt: faz-yerel-monoton yapı + 8-çevrim-yakın-yineleme — 32-bit boru zincirinin 16-bit görünümü",
+   "basit_biçimler": "sabit-XOR, rotl-KDF ailesi, 8-bit şerit, tek-op dönüşümleri → TÜM RED"
+  },
+  "heap_yazma_kanalı": {
+   "toplam": 1080,
+   "bölge_dağılımı": "KSD 952 · null/TEB 115 · düşük-bellek 12 (0x401000-0x401024 VM defterleri) · sahte-DLL 1",
+   "mesaj_heap_yazması": 0,
+   "hüküm": "mesaj heap'te değil — yığın-üretim; heap kanalı çevre-yazımları kaydetti (mini-host/KSD/VM defterleri)"
+  },
+  "0x10aa_fazı ilişkisi": {
+   "tablo_okuma_evreleri": "#67-72M: 57.440 okuma · #140-141,3M: 25.436 okuma (V395-2 ile uyumlu)",
+   "mesaj_fazında_0x10aa_okuma": 0,
+   "yapı": "mesaj-fazı (135,5-139,75M, 126 çevrim) VE 0x10aa fazı (140-141,3M, ~78 çevrim) AYNI 33.934-çevrim makinesini farklı veri-kaynaklarıyla çalıştırıyor — 0x10aa fazı = dosya-bütünlük kapısı (denetim), mesaj-fazı = şifre çözme",
+   "köprü": "T8 HÜKMÜ TERSTEN KAPANDI: mesajın şifreli şablonu bu kopyada MEVCUT (statik!) — üretim tamamen bu kopyada yeniden üretilebilir; negatif sınır POZİTİF değer-düzeyi köprüsüne dönüştü"
+  }
+ },
+ "rapor_satırları": [
+  "yaz-pencere: 30,320 yazma (135,5-136,25M) · mesaj tamponuna 23 yazma (23 karakter görünür — pencere sınırı)",
+  "çevrim-1 ↔ çevrim-2 img-okuma farkı: 1.217 ortak adres + TAM OLARAK 1 ilerleyen imleç (0x10ae1b4a→0x10ae1b4c)",
+  "düz-metin: 126 karakter (olay metniyle birebir) · şifreli: 126 u16 (statik dosyada)"
+ ]
+}

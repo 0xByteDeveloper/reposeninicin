@@ -1,0 +1,93 @@
+{
+ "bolum": {
+  "rva": 5263360,
+  "vsize": 1892,
+  "entropi": 0.558,
+  "statik_nonzero": 89,
+  "runtime_nonzero": 108
+ },
+ "slot_yapisi": {
+  "slot_say": 236,
+  "adim": 8,
+  "statik_dolu": 25,
+  "runtime_dolu": 25
+ },
+ "runtime_fark": {
+  "bayt": 120,
+  "slot": 25,
+  "bolge_dagilim": {
+   "sahte-DLL stub (0x77xxxxxx)": 11,
+   "diğer": 5,
+   "API shim (0xF001xxx)": 9
+  }
+ },
+ "okuyucular": [
+  {
+   "insn": 54726,
+   "slot": "0x10505098",
+   "api": "KERNEL32!LocalAlloc",
+   "deger": "0x77802e80",
+   "eip": "0x10758912"
+  },
+  {
+   "insn": 101192,
+   "slot": "0x105050bc",
+   "api": "KERNEL32!GetModuleHandleA",
+   "deger": "0x77802b50",
+   "eip": "0x10775c0a"
+  },
+  {
+   "insn": 114608,
+   "slot": "0x105050bc",
+   "api": "KERNEL32!GetModuleHandleA",
+   "deger": "0x77802b50",
+   "eip": "0x10775c0a"
+  },
+  {
+   "insn": 132122789,
+   "slot": "0x105050a0",
+   "api": "KERNEL32!GetModuleFileNameW",
+   "deger": "0x77802b40",
+   "eip": "0x1063f5f3"
+  },
+  {
+   "insn": 139777970,
+   "slot": "0x105050a0",
+   "api": "KERNEL32!GetModuleFileNameW",
+   "deger": "0x77802b40",
+   "eip": "0x105b7719"
+  },
+  {
+   "insn": 140337532,
+   "slot": "0x105050bc",
+   "api": "KERNEL32!GetModuleHandleA",
+   "deger": "0x77802b50",
+   "eip": "0x10775c0a"
+  }
+ ],
+ "supurme": {
+  "aday": 0,
+  "dispatch": 0,
+  "mutasyon": 0,
+  "hukum": "δ-boru sitesi YOK — bölüm salt VERİ (tembel-çözümlemeli IAT)"
+ },
+ "hukum": ".UzA1 = SING IAT: 236 adet 8-bayt-adımlı slot; statik dolgular çözülmemiş gösterici-artığı; runtime 120-bayt fark = çözülen slotların stub/shim adresleriyle doldurulması; 6 okumanın tamamı .UzA2 VM kodu call-through; devirt katkısı 0 site (veri bölümü); üçüncü bölüm kapatıldı",
+ "rapor": [
+  ".UzA1: RVA 0x505000 · vsize 1,892 · raw 2,048",
+  "statik nonzero: 89/1,892 · runtime nonzero: 108/1,892",
+  "8-bayt slot: 236 · statik dolu 25 · runtime dolu 25",
+  "statik↔runtime fark: 120 bayt · ofset aralığı 0x0-0xc3",
+  "farklı slot sayısı: 25 (slot indeksleri [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]...)",
+  "runtime slot değerleri: {'sahte-DLL stub (0x77xxxxxx)': 11, 'diğer': 5, 'API shim (0xF001xxx)': 9}",
+  "\nruntime OKUYUCULAR (v396a oku_pencere — 6 okuma):",
+  "  #54,726 · slot 0x10505098 (KERNEL32!LocalAlloc) · değer 0x77802e80 · okuyan EIP 0x10758912",
+  "  #101,192 · slot 0x105050bc (KERNEL32!GetModuleHandleA) · değer 0x77802b50 · okuyan EIP 0x10775c0a",
+  "  #114,608 · slot 0x105050bc (KERNEL32!GetModuleHandleA) · değer 0x77802b50 · okuyan EIP 0x10775c0a",
+  "  #132,122,789 · slot 0x105050a0 (KERNEL32!GetModuleFileNameW) · değer 0x77802b40 · okuyan EIP 0x1063f5f3",
+  "  #139,777,970 · slot 0x105050a0 (KERNEL32!GetModuleFileNameW) · değer 0x77802b40 · okuyan EIP 0x105b7719",
+  "  #140,337,532 · slot 0x105050bc (KERNEL32!GetModuleHandleA) · değer 0x77802b50 · okuyan EIP 0x10775c0a",
+  "\nSÜPÜRME: mov R,[esi|edi] yükleme adayı: 0",
+  "  → δ-boru sitesi YOK (bölüm VERİ — IAT; kod çiftliği değil) — beklenen sonuç, ölçüldü",
+  "\nentropi: 0.558 (veri — işleyici çiftliği olsaydı ~6-8 olurdu)"
+ ]
+}

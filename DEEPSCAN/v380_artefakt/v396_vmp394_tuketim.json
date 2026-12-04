@@ -1,0 +1,536 @@
+{
+ "a_yapi": {
+  "giris": 345925,
+  "text_ici": 345377,
+  "kosu_say": 104529,
+  "kosu_dagilim": {
+   "1": 31449,
+   "2": 24249,
+   "3": 15287,
+   "4": 9087,
+   "5": 6840,
+   "6": 4940,
+   "7": 3682,
+   "8": 2669,
+   "9": 1830,
+   "10": 1270
+  },
+  "en_uzun_kosu": 506,
+  "rva_fark": {
+   "artan": 59085,
+   "azalan": 45443,
+   "esit": 241396
+  },
+  "u16_art1": 24,
+  "u16_index_mod": 9,
+  "blok_degisim": 72966,
+  "tekil_blok": 66,
+  "kumeler": [
+   [
+    "0x1",
+    144371
+   ],
+   [
+    "0x2",
+    97178
+   ],
+   [
+    "0x3",
+    53482
+   ],
+   [
+    "0x4",
+    27087
+   ],
+   [
+    "0x5",
+    12759
+   ],
+   [
+    "0x6",
+    5613
+   ],
+   [
+    "0x7",
+    2488
+   ],
+   [
+    "0x8",
+    1079
+   ],
+   [
+    "0x0",
+    507
+   ],
+   [
+    "0x9",
+    464
+   ],
+   [
+    "0xa",
+    275
+   ],
+   [
+    "0xb",
+    142
+   ],
+   [
+    "0xd",
+    96
+   ],
+   [
+    "0xc",
+    76
+   ],
+   [
+    "0xe",
+    62
+   ],
+   [
+    "0x10",
+    54
+   ],
+   [
+    "0xf",
+    50
+   ],
+   [
+    "0x11",
+    33
+   ],
+   [
+    "0x12",
+    25
+   ],
+   [
+    "0x13",
+    15
+   ],
+   [
+    "0x15",
+    12
+   ],
+   [
+    "0x14",
+    7
+   ],
+   [
+    "0x16",
+    6
+   ],
+   [
+    "0x17",
+    2
+   ],
+   [
+    "0x1158",
+    1
+   ],
+   [
+    "0x83f",
+    1
+   ],
+   [
+    "0x468",
+    1
+   ],
+   [
+    "0xadf",
+    1
+   ],
+   [
+    "0x18e0",
+    1
+   ],
+   [
+    "0x9cd",
+    1
+   ]
+  ],
+  "u16_tekil": 65224,
+  "en_sicak_rva": "0x802f9",
+  "en_sicak_giris": 1422,
+  "en_sicak_tekil_u16": 1418
+ },
+ "b_tuketici": {
+  "pdata_fn": {
+   "text": 0,
+   "qwo": 0,
+   "diger": 0
+  },
+  "qwo_fn_kapsam_bayt": 0,
+  "qwo_fn_ilk": [],
+  "rip_ref": {
+   "text": 0,
+   "qwo": 4,
+   "rdata": 0
+  },
+  "rip_ref_text": [],
+  "rip_ref_qwo": [
+   [
+    "0x25a1e5d",
+    "call",
+    "0x257c7ff"
+   ],
+   [
+    "0x269b1d8",
+    "call",
+    "0x261aeac"
+   ],
+   [
+    "0x264d819",
+    "jmp",
+    "0x25cd4fa"
+   ],
+   [
+    "0x26dd663",
+    "jmp",
+    "0x265d326"
+   ]
+  ],
+  "qword_isaret": {
+   "rdata": 1,
+   "data": 0,
+   "pdata": 0
+  },
+  "qword_ornek": [
+   [
+    "0x132ca20",
+    "0x142656e67"
+   ]
+  ],
+  "imm64": {
+   "text": 0,
+   "qwo": 0
+  }
+ },
+ "c_pencere": [
+  [
+   "0x802e8",
+   [
+    [
+     "mov",
+     16
+    ],
+    [
+     "int3",
+     8
+    ],
+    [
+     "lea",
+     2
+    ],
+    [
+     "call",
+     2
+    ],
+    [
+     "je",
+     2
+    ],
+    [
+     "push",
+     1
+    ]
+   ],
+   "cccccccccccccccc48894c2408574883"
+  ],
+  [
+   "0x1002e8",
+   [
+    [
+     "mov",
+     12
+    ],
+    [
+     "movsxd",
+     2
+    ],
+    [
+     "lea",
+     2
+    ],
+    [
+     "cmp",
+     2
+    ],
+    [
+     "movups",
+     2
+    ],
+    [
+     "call",
+     1
+    ]
+   ],
+   "8b4e08418bd7e85d54ffff4d630c2448"
+  ],
+  [
+   "0x1802e8",
+   [
+    [
+     "mov",
+     8
+    ],
+    [
+     "cmp",
+     6
+    ],
+    [
+     "lea",
+     4
+    ],
+    [
+     "jne",
+     3
+    ],
+    [
+     "and",
+     2
+    ],
+    [
+     "je",
+     2
+    ]
+   ],
+   "01ff50188d53ff488b9ea00500008954"
+  ],
+  [
+   "0x2002e8",
+   [
+    [
+     "mov",
+     8
+    ],
+    [
+     "lea",
+     5
+    ],
+    [
+     "call",
+     5
+    ],
+    [
+     "movd",
+     3
+    ],
+    [
+     "movsx",
+     2
+    ],
+    [
+     "jmp",
+     1
+    ]
+   ],
+   "8d55b0e8c0da2400488d542458488bce"
+  ],
+  [
+   "0x2802e8",
+   [
+    [
+     "mov",
+     18
+    ],
+    [
+     "je",
+     4
+    ],
+    [
+     "test",
+     3
+    ],
+    [
+     "cmp",
+     2
+    ],
+    [
+     "movups",
+     2
+    ],
+    [
+     "and",
+     1
+    ]
+   ],
+   "24104889742418574883ec20488b3a48"
+  ],
+  [
+   "0x3002e8",
+   [
+    [
+     "mov",
+     9
+    ],
+    [
+     "lea",
+     7
+    ],
+    [
+     "call",
+     5
+    ],
+    [
+     "test",
+     2
+    ],
+    [
+     "je",
+     2
+    ],
+    [
+     "cmp",
+     1
+    ]
+   ],
+   "488d1529dfda00488d4d68e808730e00"
+  ],
+  [
+   "0x3802e8",
+   [
+    [
+     "mov",
+     9
+    ],
+    [
+     "call",
+     3
+    ],
+    [
+     "test",
+     3
+    ],
+    [
+     "je",
+     3
+    ],
+    [
+     "inc",
+     3
+    ],
+    [
+     "movzx",
+     2
+    ]
+   ],
+   "b801000000488bd7488bcbe858c10200"
+  ],
+  [
+   "0x4002e8",
+   [
+    [
+     "mov",
+     14
+    ],
+    [
+     "add",
+     5
+    ],
+    [
+     "test",
+     3
+    ],
+    [
+     "movsxd",
+     3
+    ],
+    [
+     "je",
+     2
+    ],
+    [
+     "call",
+     2
+    ]
+   ],
+   "488bcb4883c3026689014883ea0175e8"
+  ]
+ ],
+ "rapor": [
+  "A) TABLO YENİDEN İNŞASI:",
+  "   bölge [0x3f424,0x239fc2) = 2,075,550 bayt · giriş 345,925",
+  "   (V395-3: 345.925 — UYUM)",
+  "   .text-içi: 345,377 · sıfır: 506 · .text-dışı sıfır-olmayan: 42",
+  "A1) aynı-RVA koşuları: 104,529 koşu · uzunluk dağılımı (ilk 8): {1: 31449, 2: 24249, 3: 15287, 4: 9087, 5: 6840, 6: 4940, 7: 3682, 8: 2669} · en uzun 506",
+  "A2) ardışık RVA farkı: artan 59,085 · azalan 45,443 · eşit 241,396",
+  "A3) u16 ardışık farkı == +1 (mod 2^16): 24/345,924 (%0.01) → sarılı sayaç hipotezi RED",
+  "    u16 == index mod 2^16: 9/345,925 (%0.00)",
+  "A4) 512KB-blok kimlik değişimi: 72,966 · tekil blok sayısı 66 → KARIŞIK (akış)",
+  "    kümeler (blok-RVA → giriş): [('0x1', 144371), ('0x2', 97178), ('0x3', 53482), ('0x4', 27087), ('0x5', 12759), ('0x6', 5613), ('0x7', 2488), ('0x8', 1079), ('0x0', 507), ('0x9', 464), ('0xa', 275), ('0xb', 142), ('0xd', 96), ('0xc', 76), ('0xe', 62), ('0x10', 54), ('0xf', 50), ('0x11', 33), ('0x12', 25), ('0x13', 15), ('0x15', 12), ('0x14', 7), ('0x16', 6), ('0x17', 2), ('0x1158', 1), ('0x83f', 1), ('0x468', 1), ('0xadf', 1), ('0x18e0', 1), ('0x9cd', 1)]",
+  "A5) u16 tekil değer: 65,224 / 65.536 · min 0 · max 65535",
+  "    en sıcak RVA 0x802f9 (1,422 giriş): 1418 tekil u16",
+  "    u16 boşlukları: ort 46.2 · min 1 · max 702 · tekrar(boşluk=1) oranı %1.0",
+  "",
+  "B) TÜKETİCİ ARANIŞI:",
+  "   hedef bölge RVA [0x2588424,0x2782fc2) VA [0x142578424, 0x142782fc2)",
+  "B1) .pdata işlevleri (geçerli): .text 0 · .qWo 0 · diğer 0 · geçersiz 79,934",
+  "B2) rip-göreli tablo başvuruları: .text 0 · .qWo 4 · .rdata 0",
+  "    .qWo  0x257c7ff: call → tablo+0x19a39",
+  "    .qWo  0x261aeac: call → tablo+0x112db4",
+  "    .qWo  0x25cd4fa: jmp → tablo+0xc53f5",
+  "    .qWo  0x265d326: jmp → tablo+0x15523f",
+  "B3) veri bölümlerinde tablo-içi qword gösterici: .rdata 1 · .data 0 · .pdata 0",
+  "    0x132ca20: → 0x142656e67 (tablo+0xcea43)",
+  "B4) movabs imm64 tablo-içi: .text 0 · .qWo 0",
+  "B5) tablo öncesi özek (0x3e000-0x3f424):",
+  "    0x3f3c4-0x3f424 son-96: b8e35cb841fa3fd5d3c4a3a4b3829493e23ec31d445ecdf8017ac08f2c6bdcb2a3a4968c36c6e3d60b6eb24b4051ba5cd38c7724bf356f9e6836ba16395bc1dd8ca94641caf2a5bcd3a6596ca0ecc1c327f124807e80f4de44d44f0b3daacbdb",
+  "    0x239fc2 sonrası ilk-96: 81bc74d83c0bfd84469d43480fbedb57488b9cdc78fdffff488b9c33649e85fe488bbc347c9e85fe488d347d06ea15080f80ffbdddff48814424389ed60300e8dc7306004c8b8c144f51f4c448f7c23eea0d010fca4c8d8c52c208dffb0f8731",
+  "B6) .text → .qWo rip-göreli başvuru (TÜM bölüm): 1",
+  "    .text 0x7d3185: jmp → .qWo+0x28a18a",
+  "B8) .qWo(tablo-dışı) → tablo rip-göreli: 1",
+  "    .qWo 0x257c7ff: call → tablo+0x19a39",
+  "",
+  "C) 121-BAYT PENCERE KARŞILAŞTIRMASI:",
+  "   0x802e8: [('mov', 16), ('int3', 8), ('lea', 2), ('call', 2), ('je', 2), ('push', 1)]",
+  "      ilk-16-bayt: cccccccccccccccc48894c2408574883",
+  "   0x1002e8: [('mov', 12), ('movsxd', 2), ('lea', 2), ('cmp', 2), ('movups', 2), ('call', 1)]",
+  "      ilk-16-bayt: 8b4e08418bd7e85d54ffff4d630c2448",
+  "   0x1802e8: [('mov', 8), ('cmp', 6), ('lea', 4), ('jne', 3), ('and', 2), ('je', 2)]",
+  "      ilk-16-bayt: 01ff50188d53ff488b9ea00500008954",
+  "   0x2002e8: [('mov', 8), ('lea', 5), ('call', 5), ('movd', 3), ('movsx', 2), ('jmp', 1)]",
+  "      ilk-16-bayt: 8d55b0e8c0da2400488d542458488bce",
+  "   0x2802e8: [('mov', 18), ('je', 4), ('test', 3), ('cmp', 2), ('movups', 2), ('and', 1)]",
+  "      ilk-16-bayt: 24104889742418574883ec20488b3a48",
+  "   0x3002e8: [('mov', 9), ('lea', 7), ('call', 5), ('test', 2), ('je', 2), ('cmp', 1)]",
+  "      ilk-16-bayt: 488d1529dfda00488d4d68e808730e00",
+  "   0x3802e8: [('mov', 9), ('call', 3), ('test', 3), ('je', 3), ('inc', 3), ('movzx', 2)]",
+  "      ilk-16-bayt: b801000000488bd7488bcbe858c10200",
+  "   0x4002e8: [('mov', 14), ('add', 5), ('test', 3), ('movsxd', 3), ('je', 2), ('call', 2)]",
+  "      ilk-16-bayt: 488bcb4883c3026689014883ea0175e8",
+  "   en sıcak 2 pencere bayt-örtüşmesi: 1/121 (%1) → FARKLI kod (öbek-başı im))"
+ ],
+ "v396_2_derin": {
+  "u16_yapi": {
+   "artan_oran": 90.1,
+   "faz_say": 48204,
+   "faz_uzunluk_ort": 7.2,
+   "faz_içi_blok_çeşitliliği": 1.8,
+   "hukum": "u16 = faz-yerel monoton sayaç (90,1% artan; 48.204 faz · ort 7,2 giriş) · aynı-bayt koşularında artan (adım ~4-25) · küme-arası aynı-göreli-ofset girişleri tablo-sırasında komşu · tur-atlamalı değil, sarılı-global-sayaç değil"
+  },
+  "hipotez_elemeleri": [
+   "sarılı konum-sayacı (u16[i+1]=u16[i]+1): %0,01 → RED",
+   "u16 = index mod 2^16: %0,00 → RED",
+   "tur-atlamalı geçiş (round-robin pencere taraması): fark dağılımı simetrik ±k → RED",
+   "küme ofset-histogram orantısı: Pearson 0,44-0,55 → şablon-ölçekli değil",
+   "SON-yazma u16 == .text son bayt: %0,00 (düşük bayt %0,85 = rastgele) → RED"
+  ],
+  "tüketici_araması": {
+   "pdata_geçerli_işlev": "0 — .pdata tamamen silinmiş (kendi-koruması)",
+   "text_rip_göreli_tablo_başvurusu": 0,
+   "qwo_rip_göreli_tablo_başvurusu": "4 (tamamen gürültü — tablo-içi bayt örüntüleri)",
+   "rdata_qword_gösterici": "1 → YANLIŞ-POZİTİF (UTF-8 isim dizesi)",
+   "imm32_sabit_taraması": "tablo-baş/RVA/giriş-sayısı sabitleri .text içinde 0",
+   "motor_işlev_düzeni": {
+    "thunk_bölgesi": ".qWo+0x2c000-0x3f424 (push rbp; sub rsp,0x20; call <motor>)",
+    "motor_işlevleri": ".qWo+0x0-0x2c000 (ör. +0xf5b0, +0x1fbd8, +0x17300 — thunk çağrı hedefleri)",
+    "bağlam_işaretçili_erişim": "motor işlevleri tabloya rip-göreli BAŞVURMUYOR — erişim bağlam-yapıları üzerinden ([rax+0xc0] sınıfı) çalışma-zamanı hesaplı göstericilerle"
+   },
+   "hukum": "tablo tüketimi STATİK-BAŞVURUSUZ: motor kodu mutasyon-obfuscation'lı, tablo tabanı bağlam yapısından akar → statik çözümleme dürüst sınırı"
+  },
+  "kayıt-biçimi_aile_sürekliliği": {
+   "sing_kanıt": "SING mesaj-yazıcı handler 0x10781cf3-0x10781d01: mov ecx,[edi]; mov ax,[edi+4]; add edi,6; mov [ecx],ax — 6-bayt {u32 hedef, u16 değer} YAZ-KAYDI tüketicisi",
+   "vmp394_tablo": "345.925 × 6-bayt {u32 RVA, u16} — AYNI kayıt biçimi",
+   "hukum": "{adres, u16} yaz-kaydı mimarisi AİLE-GENELİ (SING handler ↔ VMP394 tablo) — u16 değer-yazımı dönüşüm-altı (son-yazma testi negatif → yazım anında anahtarla dönüşüm uygulanıyor)"
+  }
+ }
+}

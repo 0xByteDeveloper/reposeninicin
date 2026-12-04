@@ -2501,3 +2501,67 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   ≥%95 kesintisiz) istemezse ön-bölge kodunu/yanılsamayı içeri alır;
   tablo iddiası her zaman (a) kesin başlangıç, (b) kesin son, (c) hedef
   doğası (talimat mı bayt mı) üçlüsüyle raporlanır.
+
+## YÖNTEM Y184 — İSN-PENCERELİ YAZ-KANALI (üretim anını yakalama)
+- Sorun: "Mesaj imaj-dışı çözülüyor" bulgusu yalnız NEREDE olmadığını söylüyordu;
+  NASIL ve NE ZAMAN üretildiği için yazma olayları insn-aralıklı yakalanmalıydı —
+  ama koşu-boyu yazma kaydı milyonlarca kayıt ve RAM sınırı demekti.
+- Çare: (a) anlık-görüntü ikamesiyle üretim penceresini daralt (8KB yığın
+  anlık-görüntüleri mesajın HANGİ 250K-talimat aralığında belirdiğini verir);
+  (b) koşucuya insn-pencereli TÜM-adres yazma kanalı ekle (V373_YAZPLO/HI —
+  pencere dışı maliyet 2 tamsayı karşılaştırması); (c) yazma DEĞERLERİNDEN metni
+  yeniden kur (son-yazma-kazanır bellek modeli) → hangi yazmalar mesaja ait
+  anlaşılır (2-bayt UTF-16 yazmaları, VM-yığını gürültüsünden ayrışır).
+- Kanıt: 'File corrupted' üretimi #135.500.250'den itibaren KARAKTER BAŞINA BİR
+  33.934-talimat çevrimi (126 karakter × 33.934 = mesaj-fazının tamamı); yazıcı
+  EIP sabit (0x10781d01) — VM yığınına 30.320 yazmanın 23'ü mesaj-dolgu.
+- Ders: 'veri X'te yok' bulgusundan sonra ilk soru 'X'e NE ZAMAN yazıldı'
+  olmalıdır; anlık-görüntü ikamesi pencereyi ucuzca daraltır, pencere-kanalı
+  daraltılmış pencerede ucuzca tam kayıt verir.
+
+## YÖNTEM Y185 — ÇEVRİM-DİFERANSİYELİ (periyodik sürecin akış-imleci avı)
+- Sorun: 33.934-talimatlık çevrimlerin okuduğu ~1.200 adresten hangisi şifreli
+  girdi-imleci? Kod/tablolar her çevrimde AYNI okunur; girdi ilerler.
+- Çare: deterministik koşuda çevrim-k ↔ çevrim-k+1 img-okuma KÜME differansiyeli:
+  ortak adresler = çevrim sabitleri (kod+tablo); fark kümesi = ilerleyen imleç.
+  Tek fark adresi varsa imleç ADIMI doğrudan okunur (burada +2 bayt).
+- Kanıt: çevrim-1/2: 1.217 ortak + TAM 1 farklı adres (0x10ae1b4a→0x10ae1b4c)
+  → şifreli şablon 0x10ae1b4a, birim u16, çevrim-başı +2 bayt; statik dosyayla
+  birebir (şablon bu kopyada hazır).
+- Ders: periyodik makinenin girdisi, periyodun kendisinden 'differansiyel
+  çıkarımıyla' bulunur — imleç adımı yapının birim-büyüklüğünü (u16) tek başına
+  verir; differansiyel boşsa makine girdisiz çalışıyordur (denetim çevrimi).
+
+## YÖNTEM Y186 — ÇAPRAZ-ÖRNEK KAYIT-BİÇİMİ SÜREKLİLİĞİ (biçimden mimari kanıtı)
+- Sorun: üçüncü örnekteki (VMP394) 345.925 × {RVA,u16} tablosunun tüketicisi
+  statik-başvurusuzdu (rip-göreli 0, imm 0, pdata silinmiş); semantik kilitli.
+- Çare: ikinci örnekte (SING) aynı biçimi TÜKETEN handler'ı canlı yakala
+  (yazıcı EIP çözümlemesi: mov ecx,[edi]; mov ax,[edi+4]; add edi,6; mov
+  [ecx],ax = 6-bayt {u32 hedef, u16 değer} yaz-kaydı) → üçüncü örneğin tablosunu
+  aynı mimarinin statik-örneği olarak oku; değer-hipotezini (u16=yazılan değer)
+  son-yazma testiyle SINA (son kayıt == dosyadaki son bayt?).
+- Kanıt: SING handler ↔ VMP394 tablo biçim-özdeş; son-yazma testi %0,00 (düşük
+  bayt %0,85 = rastgele) → değer yazım-anında anahtar-dönüşümünden geçiyor;
+  aile-yazı-kaydı mimarisi (MOB mini-IAT ↔ SING handler ↔ VMP394 345K tablo)
+  ölçekten bağımsız kanıtlandı.
+- Ders: bir örnekte tüketicini bulamadığın yapıyı, başka örnekte AYNI biçimi
+  tüketen kodu yakalayarak açıkla; biçim-özdeşliği + tek-örnek-değil-üç-örnek
+  triangülasyonu 'aile tasarımı' iddiasının kanıt standardıdır. Negatif
+  son-yazma testi de bilgidir: dönüşümün yazım-anında olduğunu gösterir.
+
+## YÖNTEM Y187 — AKTARILMIŞ REZERV HARİTASI (kalibre edilmiş sınıflama)
+- Sorun: MOB'un rezerv haritası (Y163) SING'e taşınacaktı ama SING'de kalibrasyon
+  noktaları yoktu; ayrıca 'akış-adayı' eşiği keyfi kalıyordu.
+- Çare: (a) aynı-koşunun yeni kanallarından GERÇEK akış blokları edin (v396a:
+  şifreli-şablon sayfası, 0x10aa tablosu, mesaj-fazı sayfaları) — hepsinin
+  okuma-sayısı ölçülür; (b) 4KB ızgara sınıflamasını (site/entropi/sıfır/okuma)
+  bu gerçek-bloklarla DOĞRULA; (c) rezerv bloklarında commit-yazarı (xor_eip)
+  ara — kod-akış ayrışımının ince-ölçeği.
+- Kanıt: kalibrasyon blokları 5/5 'akış-tüketilen' sınıfında; .UzA0'da 3.028 KB
+  parçalı rezerv (41 bölge, ent 7,81-7,89) + 512/757 blokta commit-yazarı;
+  .UzA2'de 0 rezerv (tüketilmiş) — MOB (3.845 KB tek-parça) ↔ SING (3.028 KB
+  parçalı) ölçek-benzer coğrafya-farklı.
+- Ders: sınıflama eşikleri başka örneğe taşınırken keyfi bırakılmaz — aynı
+  koşudaki bilinen-akış blokları eşikleri hem doğrular hem daraltır; 'rezerv'
+  bulgusu her zaman (a) gerçek-akış doğrulaması (b) yazıcı-uzanım testi ile
+  raporlanır.

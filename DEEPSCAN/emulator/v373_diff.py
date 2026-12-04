@@ -33,6 +33,7 @@ Ortam değişkenleri:
   V373_SYNC="src,dst@insn" (bypass yaması), V373_SYNC2=...
 """
 import sys, os, json, struct, time
+from array import array
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from unicorn import *
 from unicorn.x86_const import *
@@ -819,6 +820,18 @@ def main():
 
     # ------------------- V373: DİFERANSİYEL AV ENSTRÜMANTASYONU -------------------
     from collections import deque, Counter
+    # V396: YAZ-PENCERE — insn aralığında TÜM yazmalar (adres sınırsız, EIP'li)
+    # (mesaj-üretim anını yakalamak için: 'File corrupted' yığın yazımı #135.75-136.0M)
+    YAZP_LO = int(os.environ.get('V373_YAZPLO', '0'))
+    YAZP_HI = int(os.environ.get('V373_YAZPHI', '0'))
+    # V396: HEAP-RING — imaj + yığın DIŞI yazmalar (koşu-boyu, array tabanlı)
+    HEAPRING_MAX = int(os.environ.get('V373_HEAPRING', '0'))
+    # V396: OKU-PENCERE — adres aralığı okumaları (EIP'li; .UzA1 okuyucular için)
+    OKP_LO = int(os.environ.get('V373_OKPLO', '0'), 16)
+    OKP_HI = int(os.environ.get('V373_OKPHI', '0'), 16)
+    # V396: RING-EIP kapısı — V373_RINGEIP=0 → talimat-başı ring append atlanır
+    # (v396 kanal seti ring gerektirmiyor; v395a ring'le deterministik-aynı)
+    RINGEIP_ACIK = os.environ.get('V373_RINGEIP', '1') == '1'
     V3 = dict(
         olay_oldu=False,                 # mesaj olayı tetiklendi mi
         olay_insn=None, olay_tipi=None,  # olay anı bilgileri
@@ -828,16 +841,26 @@ def main():
         snap_sonraki=SNAPFROM,
         page_reads=Counter(),            # imaj sayfası → okuma sayısı (TÜM koşu)
         page_writes=Counter(),
-        ring_eip=deque(maxlen=400000),   # (insn, eip)
+        ring_eip=deque(maxlen=400000),   # (insn, eip) — V396: V373_RINGEIP=0 ile kapatılabilir (141M append tasarrufu)
         stack_wr=deque(maxlen=int(os.environ.get('V373_YAZRING', '100000'))),   # (insn, addr, size, value) 0x2f6000-0x2f8000 — V385: boyut env-configurable
         stack_rd=deque(maxlen=int(os.environ.get('V373_OKRING', '200000'))),   # (insn, addr, value, eip) 0x2f6000-0x2f8000 — V386: boyut env-configurable
-        img_rd=(deque(maxlen=int(os.environ.get('V373_IMGRING', '0')))
-                if int(os.environ.get('V373_IMGRING', '0')) > 0 else None),  # (insn, addr, size, value, eip) İMAJ bölgesi [BASE, BASE+0xC100000) — V387: kayıt-düzeyi veri-okuma (sayfa sayaçlarının kayıt karşılığı; fetch KANCAYA DÜŞMEZ)
+        img_rd=(None if int(os.environ.get('V373_IMGRING', '0')) <= 0 else {
+            'n': array('q'), 'a': array('q'), 's': array('q'),
+            'max': int(os.environ.get('V373_IMGRING', '0')),
+            'lo': int(os.environ.get('V373_IMGFILTLO', '0'), 16),
+            'hi': int(os.environ.get('V373_IMGFILTHI', '0'), 16)}),  # (insn, addr, size) İMAJ bölgesi — V387 kayıt-düzeyi veri-okuma; V395: array-tabanlı (12M+ kayıt / 3GB RAM) + V373_IMGFILTLO/HI bölge filtresi
         trace_fh=None, trace_aktif=False,
         blob_ilk_okuma={},            # örneklenmiş blob sayfası → ilk/son okuma insn'leri
         vw_reads=[],                      # karar penceresindeki imaj okumaları (beklenen-hash avı)
         text_eip=[],                     # olay SONRASI .text/.rdata/.data içindeki EIP'ler (OEP avı)
         sync_yapildi=set(),
+        # V396 kanalları
+        yaz_pencere=[],              # (insn, addr, size, value, eip) — insn-pencereli TÜM yazmalar
+        heap_wr=(None if HEAPRING_MAX <= 0 else {   # imaj+yığın dışı yazmalar (koşu-boyu ring)
+            'n': array('q'), 'a': array('q'), 's': array('q'), 'v': array('q'), 'e': array('q'),
+            'max': HEAPRING_MAX}),
+        oku_pencere=[],              # (insn, addr, size, value, eip) — adres-pencereli okumalar
+        olay_buf=[],                 # HardError UNICODE_STRING buffer adresleri (V396-4)
     )
     TRACE_FROM = int(os.environ.get('V373_TRACE_FROM', '0'))   # 0 = kapalı
     # KARAR ANI: string'in ilk yazılması = karar dalından hemen sonrası
@@ -1115,7 +1138,15 @@ def main():
         # imaj bölgesine koşu boyunca TEK YAZMA YOK (sayfa_yazma=0, v378k/l) ⟹ değerler
         # sabit; koşu sonunda TEK toplu okumadan doldurulur (doğrulama: 0 yazılan sayfa).
         if V3['img_rd'] is not None and BASE <= address < BASE + 0xC100000:
-            V3['img_rd'].append((h.insn, address, size))
+            _irr = V3['img_rd']
+            if _irr['lo'] <= 0 or _irr['lo'] <= address < _irr['hi']:
+                _irr['n'].append(h.insn)
+                _irr['a'].append(address)
+                _irr['s'].append(size)
+                if len(_irr['n']) > _irr['max'] + 262144:
+                    del _irr['n'][:262144]
+                    del _irr['a'][:262144]
+                    del _irr['s'][:262144]
         # V378c: MODREAD — sahte-modül bölgesi okumaları (ihracat yürüyüşleri)
         if MODREAD and 0x75000000 <= address < 0x7A000000 and len(V3['mod_reads']) < 150000:
             try:
@@ -1146,6 +1177,13 @@ def main():
             except Exception:
                 _vv = -1
             V3['vw_reads'].append((h.insn, address, _vv, uc.reg_read(UC_X86_REG_EIP)))
+        # V396: OKU-PENCERE (adres aralığı, EIP'li — .UzA1 okuyucular)
+        if OKP_LO and OKP_LO <= address < OKP_HI and len(V3['oku_pencere']) < 200_000:
+            try:
+                _ov = int.from_bytes(bytes(uc.mem_read(address, min(size, 4))), 'little')
+            except Exception:
+                _ov = -1
+            V3['oku_pencere'].append((h.insn, address, size, _ov, uc.reg_read(UC_X86_REG_EIP)))
         # V373: yığın 4-bayt okuma kaydı (rolling — karşılaştırma avı)
         if 0x2f6000 <= address < 0x2f8000 and size == 4:
             try:
@@ -1222,6 +1260,16 @@ def main():
                 ('.UzA1', 0x505000, 0x506000), ('.UzA2', 0x506000, 0xbf7000)]
 
     def on_wr(uc, access, address, size, value, ud):
+        # V396: YAZ-PENCERE (insn aralığı, adres sınırsız)
+        if YAZP_LO and YAZP_LO <= h.insn <= YAZP_HI and len(V3['yaz_pencere']) < 2_000_000:
+            V3['yaz_pencere'].append((h.insn, address, size, value & 0xFFFFFFFF,
+                                      uc.reg_read(UC_X86_REG_EIP)))
+        # V396: HEAP-RING (imaj + yığın dışı)
+        _hw = V3['heap_wr']
+        if _hw is not None and not (BASE <= address < BASE + 0xC100000) \
+           and not (0x2f6000 <= address < 0x2f8000) and len(_hw['n']) < _hw['max']:
+            _hw['n'].append(h.insn); _hw['a'].append(address); _hw['s'].append(size)
+            _hw['v'].append(value & 0xFFFFFFFF); _hw['e'].append(uc.reg_read(UC_X86_REG_EIP))
         # V378c: SHIMLOG — değeri stub-adresi olan yazma (çözümleme depoları)
         if SHIMLOG and size == 4 and (value & 0xFFFFFFFF) in V3['shim_map_ters'] \
            and len(V3['shim_yaz']) < 30000:
@@ -1373,6 +1421,7 @@ def main():
                                     _buf = eng._rd(_us + 4)
                                     if _ln and 0x1000 < _buf < 0xF0000000 and _ln < 512:
                                         metin += bytes(eng.uc.mem_read(_buf, _ln)).decode('utf-16-le', 'replace') + ' | '
+                                        V3['olay_buf'].append((h.insn, _bit, _us, _ln, _buf))
                     except Exception:
                         pass
                     v3_olay(eng.uc, 'NtRaiseHardError(0x50000018)', metin)
@@ -1681,7 +1730,8 @@ def main():
             uc.emu_stop()
             return
         # ---------- V373: ring + snapshot + SYNC + OEP avı ----------
-        V3['ring_eip'].append((h.insn, addr))
+        if RINGEIP_ACIK:
+            V3['ring_eip'].append((h.insn, addr))
         if TRACE_FROM and not V3['trace_aktif'] and h.insn >= TRACE_FROM:
             V3['trace_aktif'] = True
             V3['trace_fh'] = open(os.path.join(OUTDIR, f'{TAG}_tamiz.txt'), 'w', buffering=1 << 20)
@@ -2055,25 +2105,22 @@ def main():
     # (v387_1_c_imgread.py ↔ v387_3_img_dogrula.py karşılaştırması).
     if V3.get('img_rd') is not None:
         try:
-            _ir = list(V3['img_rd'])
-            # değerleri tek toplu okumadan doldur (imaj bölgesine yazma yok — doğrula)
+            import numpy as _np
+            _irr = V3['img_rd']
             _yazilan_img = [p for p in V3['page_writes'] if BASE <= p < BASE + 0xC100000]
-            _span = max((a + min(s, 8)) for (_, a, s) in _ir) - BASE
-            try:
-                _toplu = bytes(h.uc.mem_read(BASE, _span))     # kayıtları kapsayan blok
-            except Exception:
-                _toplu = bytes(h.uc.mem_read(BASE, 0xc01000))  # eşlenen imaj (~12 MB)
-            _kayitlar = []
-            for (n, a, s) in _ir:
-                d = a - BASE
-                v = int.from_bytes(_toplu[d:d + min(s, 8)], 'little')
-                _kayitlar.append((n, hex(a), s, hex(v & 0xFFFFFFFF)))
+            _n = _np.asarray(_irr['n'], dtype=_np.int64)
+            _a = _np.asarray(_irr['a'], dtype=_np.int64)
+            _s = _np.asarray(_irr['s'], dtype=_np.int64)
+            _np.savez(os.path.join(OUTDIR, f'{TAG}_img_okuma.npz'),
+                      n=_n, a=_a, s=_s)   # V395: değer doldurma ERTELENDİ — analiz
+                                           # betiği runtime dökümünden okur (hız)
             with open(os.path.join(OUTDIR, f'{TAG}_img_okuma.json'), 'w') as f:
-                json.dump(_kayitlar, f)
-            log_yaz(f"[V387] KOŞU-SONU imaj-okuma dökümü: {len(_ir):,} kayıt "
-                    f"(ilk insn #{_ir[0][0]:,} → son insn #{_ir[-1][0]:,}) — "
-                    f"imaj-bölge yazma sayfası: {len(_yazilan_img)} (değerler sabit ✓) "
-                    f"→ {TAG}_img_okuma.json")
+                json.dump([(int(_n[i]), hex(int(_a[i])), int(_s[i]))
+                           for i in range(min(2000, len(_n)))], f)
+            log_yaz(f"[V387/V395] KOŞU-SONU imaj-okuma dökümü: {len(_n):,} kayıt "
+                    f"(ilk insn #{int(_n[0]):,} → son insn #{int(_n[-1]):,}) — "
+                    f"imaj-bölge yazma sayfası: {len(_yazilan_img)} "
+                    f"→ {TAG}_img_okuma.npz (n,a,s — değerler analizde)")
         except Exception as _e:
             log_yaz(f"[V387] imaj-okuma dökümü hatası: {_e}")
     # cmp günlüğü olay tetiklenmediyse de dökülsün
@@ -2165,6 +2212,25 @@ def main():
         log_yaz(f"[V374] ZFPF: toplam {V3['zfpf_sayac']} pushfd bayrak-zorlaması uygulandı")
     if V3.get('zfacc_sayac'):
         log_yaz(f"[V374] ZFACC: toplam {V3['zfacc_sayac']} vAdd sıfır-sonuç zorlaması uygulandı")
+    # V396: yeni kanalların dökümü
+    if V3['yaz_pencere']:
+        json.dump([(n, hex(a), s, hex(v), hex(e)) for n, a, s, v, e in V3['yaz_pencere']],
+                  open(os.path.join(OUTDIR, f'{TAG}_yaz_pencere.json'), 'w'))
+        log_yaz(f"[V396] YAZ-PENCERE: {len(V3['yaz_pencere'])} yazma → {TAG}_yaz_pencere.json")
+    if V3['oku_pencere']:
+        json.dump([(n, hex(a), s, hex(v), hex(e)) for n, a, s, v, e in V3['oku_pencere']],
+                  open(os.path.join(OUTDIR, f'{TAG}_oku_pencere.json'), 'w'))
+        log_yaz(f"[V396] OKU-PENCERE: {len(V3['oku_pencere'])} okuma → {TAG}_oku_pencere.json")
+    if V3['olay_buf']:
+        json.dump(V3['olay_buf'], open(os.path.join(OUTDIR, f'{TAG}_olay_buf.json'), 'w'))
+        log_yaz(f"[V396] OLAY-BUF: {len(V3['olay_buf'])} UNICODE_STRING → {TAG}_olay_buf.json")
+    if V3['heap_wr'] is not None and len(V3['heap_wr']['n']):
+        _hw = V3['heap_wr']
+        import numpy as np
+        np.savez_compressed(os.path.join(OUTDIR, f'{TAG}_heap_yaz.npz'),
+                            n=np.array(_hw['n']), a=np.array(_hw['a']),
+                            s=np.array(_hw['s']), v=np.array(_hw['v']), e=np.array(_hw['e']))
+        log_yaz(f"[V396] HEAP-YAZ: {len(_hw['n'])} imaj-dışı yazma → {TAG}_heap_yaz.npz")
     json.dump(dict(tag=TAG, dll=os.path.basename(DLL), olay=V3['olay_tipi'],
                    olay_insn=V3['olay_insn'], olay_metin=V3['olay_metin'],
                    insn=h.insn, crash=str(h.crash),
