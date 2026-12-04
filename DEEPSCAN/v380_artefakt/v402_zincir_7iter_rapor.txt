@@ -1,0 +1,23 @@
+== ÖN-ÇÖME ZİNCİRİ: 7 İTERASYON TABLOSU ==
+iter          pencere [talimat] uzunluk  xor bayt-xor dword-disp             akış aralığı
+A  1 [#128,056,717→#128,058,556]   1,839   63       17         46  [0x10615ee9,0x10615faf)
+A  2 [#128,058,556→#128,060,072]   1,516   50       14         37  [0x10615e49,0x10615ee6)
+A  3 [#128,060,072→#128,061,680]   1,608   56       15         45  [0x10615d96,0x10615e46)
+A  4 [#128,061,680→#128,063,037]   1,357   49       15         35  [0x10615d02,0x10615d96)
+A  5 [#128,063,037→#128,064,781]   1,744   59       16         48  [0x10615c3d,0x10615cff)
+A  6 [#128,064,781→#128,066,654]   1,873   64       17         52  [0x10615b67,0x10615c3a)
+A  7 [#128,066,654→#128,066,654]       0    0        0          0                        -
+TOPLAM: xor=341 bayt-xor=94 dword-okuma=263
+
+zincir akışı (tüm okumalar): [0x10615b67, 0x10615fce) = 1127 bayt
+sürekli mi: False | eksik bayt: 769
+
+== MOB BÖLÜM LİSTESİ + .UzA0-EKVALENTİ OKUMALARI ==
+  .text      VA [0x10001000, 0x1010aa21)
+  .rdata     VA [0x1010b000, 0x10132642)
+  .data      VA [0x10133000, 0x10153734)
+  .retard0   VA [0x10154000, 0x1054fe0d)
+  .retard1   VA [0x10550000, 0x10c00320)
+  .reloc     VA [0x10c01000, 0x10c015cc)
+  .rsrc      VA [0x10c02000, 0x10c020e9)
+MOB'ta .UzA0 bölümü YOK

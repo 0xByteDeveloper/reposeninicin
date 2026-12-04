@@ -838,6 +838,7 @@ def main():
     RINGEIP_ACIK = os.environ.get('V373_RINGEIP', '1') == '1'
     V3 = dict(
         olay_oldu=False,                 # mesaj olayı tetiklendi mi
+        regring=[],                      # V402: REGRING — penceredeki talimat+ yazmaçlar
         olay_insn=None, olay_tipi=None,  # olay anı bilgileri
         olay_metin='',
         patch_yapildi=set(),             # V392: uygulanan sabit-yamalar (insn,addr)
@@ -889,6 +890,11 @@ def main():
     # KARŞILAŞTIRMA GÜNLÜKÇÜSÜ: dar pencerede her cmp/test yazmaç operandlarıyla
     CMP_LO = int(os.environ.get('V373_CMPLO', '0'))
     CMP_HI = int(os.environ.get('V373_CMPHI', '0'))
+    # V402: REGRING — penceredeki TÜM talimatlar tam yazmaçlarla (cmp-DIŞI verdict
+    # desenleri için: sub/test/bellek-karşılaştırma/sentinel — SING verdict avı)
+    RR_LO = int(os.environ.get('V373_RRLO', '0'))
+    RR_HI = int(os.environ.get('V373_RRHI', '0'))
+    RR_MAX = int(os.environ.get('V373_RRMAX', '400000'))
     # VERDICT-FORCE: penceredeki cmp/test'leri atla + ZF=1 (eşit) yaz
     ZF_LO = int(os.environ.get('V373_ZFLO', '0'))
     ZF_HI = int(os.environ.get('V373_ZFHI', '0'))
@@ -1109,6 +1115,11 @@ def main():
         with open(os.path.join(OUTDIR, f'{TAG}_vw_reads.json'), 'w') as f:
             json.dump([(n, hex(a), hex(v & 0xFFFFFFFF), hex(e)) for n, a, v, e in V3['vw_reads']], f)
         log_yaz(f"[V373] karar penceresi imaj okumaları: {len(V3['vw_reads']):,} kayıt → {TAG}_vw_reads.json")
+        # V402: REGRING dökümü (olay anı — kısmi pencere; koşu-sonunda üzerine yazılır)
+        if V3.get('regring'):
+            with open(os.path.join(OUTDIR, f'{TAG}_regring.json'), 'w') as f:
+                json.dump([(n, hex(a), s, list(r)) for n, a, s, r in V3['regring']], f)
+            log_yaz(f"[V402] REGRING (olay): {len(V3['regring']):,} kayıt → {TAG}_regring.json")
         # karşılaştırma günlüğü
         if V3.get('cmp_log'):
             with open(os.path.join(OUTDIR, f'{TAG}_cmp_log.json'), 'w') as f:
@@ -2051,6 +2062,17 @@ def main():
                         return
             except Exception:
                 pass
+        # V402: REGRING — pencerede her talimat (disasm + 8 yazmaç anlık görüntüsü)
+        if RR_LO and RR_LO <= h.insn <= RR_HI and len(V3['regring']) < RR_MAX:
+            try:
+                _rr_i = next(md32.disasm(bytes(uc.mem_read(addr, 12)), addr))
+                _rr_r = (uc.reg_read(UC_X86_REG_EAX), uc.reg_read(UC_X86_REG_EBX),
+                         uc.reg_read(UC_X86_REG_ECX), uc.reg_read(UC_X86_REG_EDX),
+                         uc.reg_read(UC_X86_REG_ESI), uc.reg_read(UC_X86_REG_EDI),
+                         uc.reg_read(UC_X86_REG_EBP), uc.reg_read(UC_X86_REG_ESP))
+                V3['regring'].append((h.insn, addr, f'{_rr_i.mnemonic} {_rr_i.op_str}', _rr_r))
+            except Exception:
+                pass
         # V373: KARŞILAŞTIRMA GÜNLÜKÇÜSÜ — dar pencerede cmp/test operandları
         if CMP_LO and CMP_LO <= h.insn <= CMP_HI:
             try:
@@ -2231,6 +2253,12 @@ def main():
         with open(os.path.join(OUTDIR, f'{TAG}_cmp_log.json'), 'w') as f:
             json.dump([(n, hex(a), s, r2) for n, a, s, r2 in V3['cmp_log']], f)
         log_yaz(f"[V373] cmp/test günlüğü (koşu sonu): {len(V3['cmp_log']):,} kayıt")
+    # V402: REGRING koşu-sonu tam dökümü (olay anındaki kısmi dökümün ÜZERİNE —
+    # olay-sonrası talimatlar da penceredeyse tam listeyi içerir)
+    if V3.get('regring'):
+        with open(os.path.join(OUTDIR, f'{TAG}_regring.json'), 'w') as f:
+            json.dump([(n, hex(a), s, list(r)) for n, a, s, r in V3['regring']], f)
+        log_yaz(f"[V402] REGRING (koşu sonu): {len(V3['regring']):,} kayıt → {TAG}_regring.json")
     # V378c: MODREAD + SHIMLOG dökümleri
     if V3.get('mod_reads'):
         json.dump(V3['mod_reads'], open(os.path.join(OUTDIR, f'{TAG}_mod_reads.json'), 'w'))

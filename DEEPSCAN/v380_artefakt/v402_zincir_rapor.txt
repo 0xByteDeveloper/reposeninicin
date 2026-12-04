@@ -1,0 +1,34 @@
+== EIPS 0x106abd42 ateşlemeleri: 41 (kümeler: 120.5M×2, 120.8M×8, 121.3M×7, 121.9M×7, 122.9M×4, 123.0M×4(TEKRAR), 123.2M×2, 128.05M×7 ==
+anahtar-zinciri ateşlemeleri (#128.05M+): 7
+  A1: #128,056,717 [0x10615faf]=501513e0 EBX=efe87a30 e(EAX)=fff5a743 hesap=fff5a743 ✓ → EBX'=101ddd73
+  A2: #128,058,556 [0x10615ee9]=09b3678a EBX=c9b3513c e(EAX)=0000dadc hesap=0000dadc ✓ → EBX'=c9b38be0
+  A3: #128,060,072 [0x10615e49]=9c691fe4 EBX=e395b870 e(EAX)=fff29e52 hesap=fff29e52 ✓ → EBX'=1c672622
+  A4: #128,061,680 [0x10615d96]=877ceab3 EBX=38818363 e(EAX)=fff5a743 hesap=fff5a743 ✓ → EBX'=c7742420
+  A5: #128,063,037 [0x10615d02]=cc7068a6 EBX=f38c9925 e(EAX)=fff3c60d hesap=fff3c60d ✓ → EBX'=0c7f5f28
+  A6: #128,064,781 [0x10615c3d]=8c47a293 EBX=f3bd615b e(EAX)=ffeb0f22 hesap=ffeb0f22 ✓ → EBX'=0c566e79
+  A7: #128,066,654 [0x10615b67]=33bfb47d EBX=f3abe4f8 e(EAX)=00514218 hesap=00514218 ✓ → EBX'=f3faa6e0
+
+== keylog penceresi [128,050,000,128,070,000]: 577 EBX değişimi ==
+yazan EIP'ler (ilk 12): 0x10bd058e×7, 0x105b7671×7, 0x10be09c1×7, 0x10572574×7, 0x10764ea5×7, 0x10587432×7, 0x10b44dce×7, 0x106bb731×7, 0x10561dcc×7, 0x106bab22×7, 0x1069f42c×7, 0x10be3d4c×7
+
+== img2 zincir-bölgesi okumaları: 364 ==
+
+== BİRLEŞİK ADIM TABLOSU (anahtar-zinciri #128.056M → doğum) ==
+adım sayıları: DWORD-EIPS=7 BAYT=7 DWORD-KL=7 DİĞER=563
+
+== FORMÜL DOĞRULAMASI ==
+sim başlangıcı: #128,050,021 EBX=e9103b4b (yazan 0x106ed90d)
+
+== DISPATCH HEDEFLERİ (EBP + e → push ebp; ret) ==
+  A1: #128,056,717 EBP=106b6767 + e=fff5a743 → hedef 0x10610eaa
+  A2: #128,058,556 EBP=106b6767 + e=0000dadc → hedef 0x106c4243
+  A3: #128,060,072 EBP=106b6767 + e=fff29e52 → hedef 0x105e05b9
+  A4: #128,061,680 EBP=106b6767 + e=fff5a743 → hedef 0x10610eaa
+  A5: #128,063,037 EBP=106b6767 + e=fff3c60d → hedef 0x105f2d74
+  A6: #128,064,781 EBP=106b6767 + e=ffeb0f22 → hedef 0x10567689
+  A7: #128,066,654 EBP=106b6767 + e=00514218 → hedef 0x10bca97f
+
+== img2 zincir-bölgesi DWORD okumaları (hangi EIP'li okuyucular) ==
+dword okuyucu EIP'ler: 0x10bd05aa×7, 0x105eea1c×7, 0x107800fa×7, 0x10587450×7, 0x105c768c×7, 0x106b870e×7, 0x1069f446×7, 0x10be9ebb×7, 0x106b67b9×7, 0x10610f01×6
+
+→ work/v380/v402_zincir_tablo.json yazıldı

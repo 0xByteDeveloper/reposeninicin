@@ -1,0 +1,25 @@
+== SABİTLER ==
+bayt slot [0x10615b6b] = 0x27, bl önce 0xd4
+dword slot [0x10615b67] = 0x33bfb47d, EBX_6=0xf3abe4f8
+e_7=0x00514218, BASE=0x106b6767, doğal hedef 0x10bca97f
+zehir=0xf3faa6e0, tasarım=0x79d9bb98, Δk=0x8a231d78
+
+== (1) BAYT SLOT [0x10615b6b] — 256 DEĞER ==
+doğal b=0x27: ebx6=f3abe4f8 e7=00514218 ebx7=f3faa6e0 hedef=10bca97f (kanıt ✓)
+256 yama → 256 tekil e7 değeri
+TASARIM anahtara ulaşan yama sayısı: 0
+doğal hedef 0x10bca97f'i KORUYAN yamalar: 1 → ['0x27']
+imaj-içi hedefe düşen yamalar: 256/256
+
+== (2) DOĞUM DENKLEMİ — EBX ⊕ (rol2(slot⊕EBX)+1) = TASARIM ==
+slot sabit 0x33bfb47d (yalnız EBX_6 serbest — bayt yamaları üst 3 baytı korur)
+çözüm sayısı: 1
+  EBX_6'=0xdb0b1de0 → e_7'=0xa2d2a678 hedef=0xb33e0ddf (EŞLENMEMİŞ)  
+
+== (3) HANDLER EVRENİ (v399b ring — dispatch inişleri) ==
+ring [#128,021,565-#128,141,564] içinde 338 tekil dispatch iniş adresi
+aralık: 0x105518ef - 0x10bf94e5
+iterasyon-7 doğal hedefleri evrende mi: False
+
+== (4) HÜKÜM ==
+EBX_6'=0xdb0b1de0 hedef 0xb33e0ddf: evren-üyesi=False, eşlenmiş=False

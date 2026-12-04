@@ -1,0 +1,65 @@
+[
+ {
+  "iter": 1,
+  "lo": 128056717,
+  "hi": 128058556,
+  "xor": 63,
+  "bayt_xor": 17,
+  "dword_okuma": 46,
+  "akis": "[0x10615ee9,0x10615faf)"
+ },
+ {
+  "iter": 2,
+  "lo": 128058556,
+  "hi": 128060072,
+  "xor": 50,
+  "bayt_xor": 14,
+  "dword_okuma": 37,
+  "akis": "[0x10615e49,0x10615ee6)"
+ },
+ {
+  "iter": 3,
+  "lo": 128060072,
+  "hi": 128061680,
+  "xor": 56,
+  "bayt_xor": 15,
+  "dword_okuma": 45,
+  "akis": "[0x10615d96,0x10615e46)"
+ },
+ {
+  "iter": 4,
+  "lo": 128061680,
+  "hi": 128063037,
+  "xor": 49,
+  "bayt_xor": 15,
+  "dword_okuma": 35,
+  "akis": "[0x10615d02,0x10615d96)"
+ },
+ {
+  "iter": 5,
+  "lo": 128063037,
+  "hi": 128064781,
+  "xor": 59,
+  "bayt_xor": 16,
+  "dword_okuma": 48,
+  "akis": "[0x10615c3d,0x10615cff)"
+ },
+ {
+  "iter": 6,
+  "lo": 128064781,
+  "hi": 128066654,
+  "xor": 64,
+  "bayt_xor": 17,
+  "dword_okuma": 52,
+  "akis": "[0x10615b67,0x10615c3a)"
+ },
+ {
+  "iter": 7,
+  "lo": 128066654,
+  "hi": 128066654,
+  "xor": 0,
+  "bayt_xor": 0,
+  "dword_okuma": 0,
+  "akis": "-"
+ }
+]

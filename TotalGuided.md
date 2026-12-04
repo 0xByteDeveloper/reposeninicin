@@ -538,3 +538,57 @@ Aynı disiplinle devam: her iddia kanıtla, her tur arşivle, her ders kataloğa
 yaması var mı?); (2) ön-çözme zinciri [0x10615faf→] tam çözümleme — tasarım-taban türetimi;
 (3) SING verdict deseni (cmp-dışı tarama) + zehir-k_sing; (4) REGPATCH OK-yolu izleme (host
 el-sıkışma tavanının haritası).
+
+---
+
+## V402 — TRANSFER CEBİRİ TAM KANIT + TEK-SLOT YAMA TEOREMİ + SING VERDICT (cmp-DIŞI) + OK-YOLU HARİTASI (5 Aralık 2026)
+
+**Koşular:** v402a (MOB orta-zincir yama doğrulaması — öngörü birebir: crash 0x111c3f64
+@#128,066,426) · v402b (SING REGRING 215.899 kayıt — akış v401b birebir) · v402c (MOB REGPATCH
+OK-yolu — verdict geçti, host 0x042bb869 tavanı) · v402d (SING Δk aile testi — öngörü birebir:
+crash 0xc927b0c2 @#141,307,707, NtRaiseHardError hiç tetiklenmedi).
+
+### Anahtar sonuçlar
+
+1. **Transfer cebiri TAM:** her dword adımında EBP=0x106b6767 (SABİT — handler girişi) →
+   dispatch = 0x106b6767+e (içerik-adresli). Son iterasyonun 64 xor'u + 44 dispatch'i: **43/43
+   iniş = EBP+operand birebir** — her anahtar-karıştırma xor'u AYNI operandla dispatch ediyor.
+   Anahtar ve akış AYNI sayılar (bağlaşım artık teorem).
+2. **Tek-slot yaması YOK (teorem, üç kanal):** bayt [0x10615b6b] 256 değer → tasarıma 0/256;
+   dword [0x10615b67] → hedef 0x9addc6c7 eşlenmemiş (v401f); doğum denklemi TÜM çözümleri
+   (O(1) bit-dilim, 20.000 brute-force doğrulama) → tek çözüm EBX_6'=0xdb0b1de0 → hedef
+   0xb33e0ddf eşlenmemiş. Erken slot: ilk değişen dispatch'te sapma (v402a birebir kanıt).
+3. **Ön-çözme zinciri tam tablo:** 7 iterasyon, 341 EBX-xor'u, 94 bayt-xor, 263 akış-dword'u;
+   akış [0x10615b67,0x10615fce); anahtar 0xefe87a30→0xf3abe4f8→0xf3faa6e0.
+4. **Tasarım-tabanı hükmü:** akış öz-tutarlı (doğal koşu çalışıyor + tek-bayt yaması kırıyor)
+   → dosya akışta çatılmış olamaz; Δk=0x8a231d78 zincir-öncesi/çevresel. MOB'ta .UzA0 yok;
+   SING .UzA0 anahtara girmiyor.
+5. **SING verdict BULUNDU:** cmp-DIŞI — karar dispatch'in kendisi (δ=rol24-boru(w⊕k), yazmaçlarla
+   birebir); **zehir-k_sing=0x8128c1fc**; w=[0x1070ec39]; fail-başlatıcı: bayt-adımından
+   argüman-sayısı (6) → itme döngüsü → NtRaiseHardError (V401'in "geri-sayım" okuması
+   düzeltildi). Uzun faz = 4.117-iterasyon hash [0x10bee415,+4117).
+6. **Δk aile testi NEGATİF:** Δk_sing ≠ Δk_MOB (v402d — öngörü birebir; iniş anlamsız bölge).
+   Δk dosya-özel.
+7. **OK-yolu tam harita:** 29.764 talimat, TEK dispatch (verdict), EBX dokunulmaz, hash2 =
+   3.303-iter CRC [0x10719ff3,0x1071a666)=1.651 B .retard1 → 0x28381adf; **0 API çağrısı**;
+   verdict w-slot = [0x10615b63] (doğum slotunun 4 bayt altı); host sözleşmesi: EBX=0x8ab6b572,
+   ESI=0x10615b63, EDX=hash2, [ESP]=0. **Beklenen API yok — devir ham VIP sıçraması** (0x042bb869,
+   DLL dışı → yapısal tavan).
+
+### Anlayış payı
+
+MOB ~%99,99 (kalan: Δk'in zincir-öncesi giriş noktası) · SING ~%98 (kalan: k_design_sing).
+
+### Turun dersleri (Yontemler'e işlendi)
+
+- Y210 mağaza-aralığı kümelemesi (paylaşılan epilog kümeleri) · Y211 REGRING yazmaçlı
+  talimat-izi (cmp-dışı desen avı) · Y212 öngörü-ve-doğrula (adres+talimat-no birebir) ·
+  Y213 doğum denkleminin O(1) bit-dilim tersinürliği · Y214 öz-tutarlılık argümanı (dosya
+  kendine karşı tanık) · Y215 fail-başlatıcı okuması (adlandırma yerine gövde okuma).
+
+### SIRADA: V403
+
+(1) Δk'in zincir-öncesi girişi (geniş-keylog koşusu + EIPS #1-34 küme analizi); (2) SING
+k_design (OK-hedef hipotez tükenimi / hash2'den geri-türetim); (3) çevre-hipotezi testi
+(başlangıç-bağlamı varyasyonları — Δk bağlam parmak izi mi?); (4) mini-host T-tablosu sondası
+(0x042bb869'da 67-boru kataloğu).

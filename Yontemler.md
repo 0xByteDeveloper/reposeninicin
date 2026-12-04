@@ -2946,3 +2946,88 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   içerik-yamasına karşı TASARMDAN zırhlıdır — böylesi kapılar ancak yazmaç-safhasında
   (tüketim-sonrası) düzeltilir. Yamanın "çalıştı" kanıtı iki yönlü verilmelidir:
   hedef-yazmaç doğru DEĞİLSE çöker, doğrıysa bile yan-tüketici çökebilir.
+
+## YÖNTEM Y210 — MAĞAZA-ARALIĞI KÜMELEMESİ (iterasyon tablosu — paylaşılan epilog kümeleri)
+- Sorun: EIPS tek sitede (paylaşılan epilog 0x106abd42) 41 ateşleme verdi ama bunlar
+  TEK zincir değil — farklı alt-sistemlerin delta-yürüyüşleri aynı epilogu paylaşıyor.
+- Çare: ateşlemeleri (1) insn-aralığındaki boşluklarla kümele, (2) her kümede ESI
+  yörüngesini çıkar (iniş-yükseliş yönü + adım yapısı), (3) kümeleri anahtar-evrim
+  sürekliliğiyle eşle (EBX_{i+1,önce} = EBX_{i,sonra} ⊕ ara-karışımlar). Zincir-dışı
+  kümeleri ayır (örn. tekrarlanan ESI = aynı işin iki geçişi).
+- Kanıt: 41 ateşleme → 8 küme; anahtar-zinciri = yalnız son 7 ateşleme (ESI
+  [0x10615faf→0x10615b67] iniş-yörüngesi); diğer 34 = zincir-dışı delta-yürüyüşleri.
+- Ders: paylaşılan kod-yolları (polimorfik VM'lerde standart) çoklu mantıksal akışı
+  tek sitede birleştirir — EIPS ateşlemelerini KÜMELEMEDEN zincir kurmak yanlış
+  adım-sayısı üretir (V401'in "9 adım" sayımı bu yüzden alt-taşmıştı).
+
+## YÖNTEM Y211 — REGRING: YAZMAÇLI TALİMAT-İZİ (cmp-dışı desen avı)
+- Sorun: verdict karşılaştırması cmp/test olmayabilir — cmp-günlüğü boş kalır ve
+  "verdict yok" sanılır (SING vakası).
+- Çare: emülatöre pencerelemeli TAM-İZ kanalı ekle (V373_RRLO/RRHI/RRMAX): penceredeki
+  HER talimat (disasm + 8 yazmaç anlık görüntüsü). Pencereyi olay-öncesi ~200K talimata
+  daralt (maliyet kontrollü, akış değişmez — determinizm korunur). Dispatch çekirdeğini
+  "add ebp,REG + jmp ebp/push-ret" deseniyle tarayıp operandı YAZMAÇLARDAN oku.
+- Kanıt: SING verdict'i REGRING ile bulundu: karşılaştırma talimatı HİÇ YOK — karar
+  anahtar-bağımlı dispatch'in kendisi (δ=rol24-boru(w⊕k) → fail/OK iniş). v402b:
+  215.899 kayıt; 343 dispatch çekirdeği; formüller yazmaçlarla birebir.
+- Ders: "karşılaştırma" aramadan önce "karar" mekanizmasının TÜRünü varsayma —
+  anahtar-bağımlı dispatch'te karşılaştırma YOKTUR; desen avını yazmaçlı tam-izle yap.
+
+## YÖNTEM Y212 — ÖNGÖRÜ-VE-DOĞRULA (transfer cebirinin canlı kanıtı)
+- Sorun: talimat-düzeyi cebir doğru görünüyor ama "model gerçek koşuda da böyle mi"
+  kanıtı eksikse iddia yarım kalır.
+- Çare: cebirden TİK İKİ ÖNGÖRİ üret ve koşuyla doğrula: (1) yamanın üreteceği
+  operand değeri, (2) kırılma ADRESİ + TALİMAT NUMARASI. Yama anını akış-koruyucu
+  pencereye koy (süpürme-sonrası / hedef-okuma-öncesi). Koşu sonucunu ikisiyle de
+  birebir karşılaştır.
+- Kanıt: v402a — [0x10615b7e] yaması: öngörü e'=0x00600000 (keylog birebir) + crash
+  0x111c3f64 @~#128,066,425 → koşu: 0x111c3f64 @#128,066,426 ✓. v402d (SING) —
+  Δk_MOB yaması: öngörü iniş 0xc927b0c2 @~#141,307,707 → koşu birebir ✓. İki aile
+  üyesinde de uçtan-uca cebir kanıtlandı.
+- Ders: bir modelin en güçlü kanıtı GERÇEKLEŞMEMİŞ olayın önceden sayısal
+  yazılmasıdır — adres VE talimat-numarası birlikte öngörüldüğünde "uyum" tesadüf
+  olamaz; her cebir çözümünü en az bir öngörü-koşusuyla mühürle.
+
+## YÖNTEM Y213 — DOĞUM DENKLEMİNİN O(1) TERSİNÜ ÇÖZÜMÜ (bit-dilim + carry yayılımı)
+- Sorun: x ⊕ (rol2(s⊕x)+1) = y denklemi (anahtar-adım transferi) 2^32 brute-force
+  gerektiriyor görünüyor; tek çözüm varsayımı kanıtsız kalıyor.
+- Çare: bit-dilim: u=s⊕x yerine çöz; rol2'nin bit-i = u_{(i-2) mod 32} bağıntısı +
+  +1'in carry zinciri (carry_{i+1} = r_i & carry_i) → u_30,u_31'i 4 durumda say,
+  u_0..u_29'u ardışık türet, 30/31. denklemle tutarlılık kontrolü → TÜM çözümler
+  O(1). Brute-force çapraz doğrulama: 20.000 rastgele örnekte 0 kaçırma, ort. 1,67
+  çözüm (fonksiyon neredeyse bire-bir).
+- Kanıt: tasarım-anahtarı denkleminin TEK çözümü EBX_6'=0xdb0b1de0 → hedef
+  0xb33e0ddf eşlenmemiş → "bayt yamasıyla ulaşılabilir tasarım-öncesi durum" YOK.
+- Ders: karışım fonksiyonları (rol+add+xor zincirleri) genellikle LSB-yayılımlı
+  biçimde tersinür — carry/borrow zincirini bit-dilimlemeyle takip et; her ters
+  çözücüyü rastgele örneklerle brute-force'a karşı doğrula.
+
+## YÖNTEM Y214 — ÖZ-TUTARLILIK ARGÜMANI (dosya çatılabilir mi? — akış-bütünlüğü)
+- Sorun: "dosya çatılmış, bu yüzden anahtar zehirli" hipotezi test edilemiyordu
+  (orijinal dosya yok).
+- Çare: akış-tutarlılık argümanı kur: (1) anahtar-bağımlı dispatch'in her adımı
+  içerik-adresli (hedef=BASE+e; e=akış⊕anahtar); (2) doğal koşu TÜM dispatch'leri
+  geçerli → akış baytları BU anahtar evrimiyle matematiksel olarak tutarlı; (3) tek
+  bayt yaması dispatch'i kırar (öngörü-kanıtıyla). → Akış bölgesinde ÇATILMA OLMAZ:
+  çatlak dosya akışı zaten çalıştırmazdı. Serbest yama noktalarını (akışı bozmayan
+  son-okumalar) ayrıca kapat (256-enumerasyon + ters-çözüm).
+- Kanıt: MOB akışı [0x10615b67,0x10615fce) öz-tutarlı; son-2 okuma tasarım
+  anahtarına ulaşamıyor → Δk zincir-öncesi/çevresel.
+- Ders: orijinal dosya olmadan da "çatılmış mı" sorusu yanıtlanabilir: anahtar-akış
+  bağlaşımı, dosyayı KENDİ kendine karşı tanık yapar. Kalan açık, giriş noktasının
+  konumudur (zincir-öncesi evrim / başlangıç-bağlamı) — hipotez uzayını daralt.
+
+## YÖNTEM Y215 — FAIL-BAŞLATICI MEKANİZMASI OKUMASI (yanlış-yorum düzeltmesi)
+- Sorun: V401, SING fail-yolundaki ebx azalmasını "geri-sayım 5..0" okudu; EBX'yi
+  "çizik-yazmaç" saydı — yanlış çerçeve, zehir-k arayışını saptırdı.
+- Çare: yazan sitedeki TAM gövdeyi REGRING'le oku: döngünün ne yaptığını (ne itiyor,
+  ne çağırıyor) talimat-tarafından çıkar — sayaç azalması HER ZAMAN geri-sayım değildir;
+  argüman-itme döngüleri, çözümleme sayaçları, temizleme sayaçları aynı deseni verir.
+  Kanıt işareti: döngü gövdesinde push var mı, döngü-sonrası call var mı, sayaç
+  hangi aralıkta?
+- Kanıt: 0x1070ddb4 = `sub ebx,1` argüman-itme döngüsünün gövdesi; ebx=6 = NtRaiseHardError
+  ARGÜMAN SAYISI; döngü-sonrası `call [ebp]` → fail-başlatıcının tam mekanizması:
+  bayt-adımından türetilen argüman-sayısı + yığın argüman-tablosu + ham syscall.
+- Ders: yazmaç-davranışını "adlandırarak" yorumlama (geri-sayım/çizik/temizlik) —
+  gövdeyi OKU; sayfa-sayaç desenleri çağrı-ABI'lerinin parçası olabilir. Her eski
+  "adlandırma" yeni kanalla yeniden sınanmalı (bu turda 3 eski okuma düzeltildi).

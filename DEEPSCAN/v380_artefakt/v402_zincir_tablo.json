@@ -1,0 +1,75 @@
+{
+ "anahtar_ateslemeleri": [
+  {
+   "insn": 128056717,
+   "slot": "0x10615faf",
+   "slot_deger": "0x501513e0",
+   "ebx_once": "0xefe87a30",
+   "e": "0xfff5a743",
+   "ebp": "0x106b6767",
+   "hedef": "0x10610eaa"
+  },
+  {
+   "insn": 128058556,
+   "slot": "0x10615ee9",
+   "slot_deger": "0x9b3678a",
+   "ebx_once": "0xc9b3513c",
+   "e": "0xdadc",
+   "ebp": "0x106b6767",
+   "hedef": "0x106c4243"
+  },
+  {
+   "insn": 128060072,
+   "slot": "0x10615e49",
+   "slot_deger": "0x9c691fe4",
+   "ebx_once": "0xe395b870",
+   "e": "0xfff29e52",
+   "ebp": "0x106b6767",
+   "hedef": "0x105e05b9"
+  },
+  {
+   "insn": 128061680,
+   "slot": "0x10615d96",
+   "slot_deger": "0x877ceab3",
+   "ebx_once": "0x38818363",
+   "e": "0xfff5a743",
+   "ebp": "0x106b6767",
+   "hedef": "0x10610eaa"
+  },
+  {
+   "insn": 128063037,
+   "slot": "0x10615d02",
+   "slot_deger": "0xcc7068a6",
+   "ebx_once": "0xf38c9925",
+   "e": "0xfff3c60d",
+   "ebp": "0x106b6767",
+   "hedef": "0x105f2d74"
+  },
+  {
+   "insn": 128064781,
+   "slot": "0x10615c3d",
+   "slot_deger": "0x8c47a293",
+   "ebx_once": "0xf3bd615b",
+   "e": "0xffeb0f22",
+   "ebp": "0x106b6767",
+   "hedef": "0x10567689"
+  },
+  {
+   "insn": 128066654,
+   "slot": "0x10615b67",
+   "slot_deger": "0x33bfb47d",
+   "ebx_once": "0xf3abe4f8",
+   "e": "0x514218",
+   "ebp": "0x106b6767",
+   "hedef": "0x10bca97f"
+  }
+ ],
+ "keylog_pencere": 577,
+ "img2_zincir_bolge": 364,
+ "adim_sayilari": {
+  "DWORD-KL": 7,
+  "BAYT": 7,
+  "DWORD-EIPS": 7,
+  "D\u0130\u011eER": 563
+ }
+}

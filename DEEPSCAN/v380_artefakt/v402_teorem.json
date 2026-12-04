@@ -1,0 +1,1885 @@
+{
+ "bayt_yama_256": {
+  "0x0": {
+   "ebx6": "0xf3abe47c",
+   "e7": "0x514008",
+   "ebx7": "0xf3faa474",
+   "hedef": "0x10bca76f"
+  },
+  "0x1": {
+   "ebx6": "0xf3abe470",
+   "e7": "0x514038",
+   "ebx7": "0xf3faa448",
+   "hedef": "0x10bca79f"
+  },
+  "0x2": {
+   "ebx6": "0xf3abe474",
+   "e7": "0x514028",
+   "ebx7": "0xf3faa45c",
+   "hedef": "0x10bca78f"
+  },
+  "0x3": {
+   "ebx6": "0xf3abe448",
+   "e7": "0x5140d8",
+   "ebx7": "0xf3faa490",
+   "hedef": "0x10bca83f"
+  },
+  "0x4": {
+   "ebx6": "0xf3abe46c",
+   "e7": "0x514048",
+   "ebx7": "0xf3faa424",
+   "hedef": "0x10bca7af"
+  },
+  "0x5": {
+   "ebx6": "0xf3abe460",
+   "e7": "0x514078",
+   "ebx7": "0xf3faa418",
+   "hedef": "0x10bca7df"
+  },
+  "0x6": {
+   "ebx6": "0xf3abe464",
+   "e7": "0x514068",
+   "ebx7": "0xf3faa40c",
+   "hedef": "0x10bca7cf"
+  },
+  "0x7": {
+   "ebx6": "0xf3abe478",
+   "e7": "0x514018",
+   "ebx7": "0xf3faa460",
+   "hedef": "0x10bca77f"
+  },
+  "0x8": {
+   "ebx6": "0xf3abe45c",
+   "e7": "0x514088",
+   "ebx7": "0xf3faa4d4",
+   "hedef": "0x10bca7ef"
+  },
+  "0x9": {
+   "ebx6": "0xf3abe450",
+   "e7": "0x5140b8",
+   "ebx7": "0xf3faa4e8",
+   "hedef": "0x10bca81f"
+  },
+  "0xa": {
+   "ebx6": "0xf3abe454",
+   "e7": "0x5140a8",
+   "ebx7": "0xf3faa4fc",
+   "hedef": "0x10bca80f"
+  },
+  "0xb": {
+   "ebx6": "0xf3abe4a8",
+   "e7": "0x514358",
+   "ebx7": "0xf3faa7f0",
+   "hedef": "0x10bcaabf"
+  },
+  "0xc": {
+   "ebx6": "0xf3abe44c",
+   "e7": "0x5140c8",
+   "ebx7": "0xf3faa484",
+   "hedef": "0x10bca82f"
+  },
+  "0xd": {
+   "ebx6": "0xf3abe440",
+   "e7": "0x5140f8",
+   "ebx7": "0xf3faa4b8",
+   "hedef": "0x10bca85f"
+  },
+  "0xe": {
+   "ebx6": "0xf3abe444",
+   "e7": "0x5140e8",
+   "ebx7": "0xf3faa4ac",
+   "hedef": "0x10bca84f"
+  },
+  "0xf": {
+   "ebx6": "0xf3abe458",
+   "e7": "0x514098",
+   "ebx7": "0xf3faa4c0",
+   "hedef": "0x10bca7ff"
+  },
+  "0x10": {
+   "ebx6": "0xf3abe43c",
+   "e7": "0x514108",
+   "ebx7": "0xf3faa534",
+   "hedef": "0x10bca86f"
+  },
+  "0x11": {
+   "ebx6": "0xf3abe430",
+   "e7": "0x514138",
+   "ebx7": "0xf3faa508",
+   "hedef": "0x10bca89f"
+  },
+  "0x12": {
+   "ebx6": "0xf3abe434",
+   "e7": "0x514128",
+   "ebx7": "0xf3faa51c",
+   "hedef": "0x10bca88f"
+  },
+  "0x13": {
+   "ebx6": "0xf3abe408",
+   "e7": "0x5141d8",
+   "ebx7": "0xf3faa5d0",
+   "hedef": "0x10bca93f"
+  },
+  "0x14": {
+   "ebx6": "0xf3abe42c",
+   "e7": "0x514148",
+   "ebx7": "0xf3faa564",
+   "hedef": "0x10bca8af"
+  },
+  "0x15": {
+   "ebx6": "0xf3abe420",
+   "e7": "0x514178",
+   "ebx7": "0xf3faa558",
+   "hedef": "0x10bca8df"
+  },
+  "0x16": {
+   "ebx6": "0xf3abe424",
+   "e7": "0x514168",
+   "ebx7": "0xf3faa54c",
+   "hedef": "0x10bca8cf"
+  },
+  "0x17": {
+   "ebx6": "0xf3abe438",
+   "e7": "0x514118",
+   "ebx7": "0xf3faa520",
+   "hedef": "0x10bca87f"
+  },
+  "0x18": {
+   "ebx6": "0xf3abe41c",
+   "e7": "0x514188",
+   "ebx7": "0xf3faa594",
+   "hedef": "0x10bca8ef"
+  },
+  "0x19": {
+   "ebx6": "0xf3abe410",
+   "e7": "0x5141b8",
+   "ebx7": "0xf3faa5a8",
+   "hedef": "0x10bca91f"
+  },
+  "0x1a": {
+   "ebx6": "0xf3abe414",
+   "e7": "0x5141a8",
+   "ebx7": "0xf3faa5bc",
+   "hedef": "0x10bca90f"
+  },
+  "0x1b": {
+   "ebx6": "0xf3abe468",
+   "e7": "0x514058",
+   "ebx7": "0xf3faa430",
+   "hedef": "0x10bca7bf"
+  },
+  "0x1c": {
+   "ebx6": "0xf3abe40c",
+   "e7": "0x5141c8",
+   "ebx7": "0xf3faa5c4",
+   "hedef": "0x10bca92f"
+  },
+  "0x1d": {
+   "ebx6": "0xf3abe400",
+   "e7": "0x5141f8",
+   "ebx7": "0xf3faa5f8",
+   "hedef": "0x10bca95f"
+  },
+  "0x1e": {
+   "ebx6": "0xf3abe404",
+   "e7": "0x5141e8",
+   "ebx7": "0xf3faa5ec",
+   "hedef": "0x10bca94f"
+  },
+  "0x1f": {
+   "ebx6": "0xf3abe418",
+   "e7": "0x514198",
+   "ebx7": "0xf3faa580",
+   "hedef": "0x10bca8ff"
+  },
+  "0x20": {
+   "ebx6": "0xf3abe4fc",
+   "e7": "0x514208",
+   "ebx7": "0xf3faa6f4",
+   "hedef": "0x10bca96f"
+  },
+  "0x21": {
+   "ebx6": "0xf3abe4f0",
+   "e7": "0x514238",
+   "ebx7": "0xf3faa6c8",
+   "hedef": "0x10bca99f"
+  },
+  "0x22": {
+   "ebx6": "0xf3abe4f4",
+   "e7": "0x514228",
+   "ebx7": "0xf3faa6dc",
+   "hedef": "0x10bca98f"
+  },
+  "0x23": {
+   "ebx6": "0xf3abe4c8",
+   "e7": "0x5142d8",
+   "ebx7": "0xf3faa610",
+   "hedef": "0x10bcaa3f"
+  },
+  "0x24": {
+   "ebx6": "0xf3abe4ec",
+   "e7": "0x514248",
+   "ebx7": "0xf3faa6a4",
+   "hedef": "0x10bca9af"
+  },
+  "0x25": {
+   "ebx6": "0xf3abe4e0",
+   "e7": "0x514278",
+   "ebx7": "0xf3faa698",
+   "hedef": "0x10bca9df"
+  },
+  "0x26": {
+   "ebx6": "0xf3abe4e4",
+   "e7": "0x514268",
+   "ebx7": "0xf3faa68c",
+   "hedef": "0x10bca9cf"
+  },
+  "0x27": {
+   "ebx6": "0xf3abe4f8",
+   "e7": "0x514218",
+   "ebx7": "0xf3faa6e0",
+   "hedef": "0x10bca97f"
+  },
+  "0x28": {
+   "ebx6": "0xf3abe4dc",
+   "e7": "0x514288",
+   "ebx7": "0xf3faa654",
+   "hedef": "0x10bca9ef"
+  },
+  "0x29": {
+   "ebx6": "0xf3abe4d0",
+   "e7": "0x5142b8",
+   "ebx7": "0xf3faa668",
+   "hedef": "0x10bcaa1f"
+  },
+  "0x2a": {
+   "ebx6": "0xf3abe4d4",
+   "e7": "0x5142a8",
+   "ebx7": "0xf3faa67c",
+   "hedef": "0x10bcaa0f"
+  },
+  "0x2b": {
+   "ebx6": "0xf3abe429",
+   "e7": "0x514154",
+   "ebx7": "0xf3faa57d",
+   "hedef": "0x10bca8bb"
+  },
+  "0x2c": {
+   "ebx6": "0xf3abe4cc",
+   "e7": "0x5142c8",
+   "ebx7": "0xf3faa604",
+   "hedef": "0x10bcaa2f"
+  },
+  "0x2d": {
+   "ebx6": "0xf3abe4c0",
+   "e7": "0x5142f8",
+   "ebx7": "0xf3faa638",
+   "hedef": "0x10bcaa5f"
+  },
+  "0x2e": {
+   "ebx6": "0xf3abe4c4",
+   "e7": "0x5142e8",
+   "ebx7": "0xf3faa62c",
+   "hedef": "0x10bcaa4f"
+  },
+  "0x2f": {
+   "ebx6": "0xf3abe4d8",
+   "e7": "0x514298",
+   "ebx7": "0xf3faa640",
+   "hedef": "0x10bca9ff"
+  },
+  "0x30": {
+   "ebx6": "0xf3abe4bc",
+   "e7": "0x514308",
+   "ebx7": "0xf3faa7b4",
+   "hedef": "0x10bcaa6f"
+  },
+  "0x31": {
+   "ebx6": "0xf3abe4b0",
+   "e7": "0x514338",
+   "ebx7": "0xf3faa788",
+   "hedef": "0x10bcaa9f"
+  },
+  "0x32": {
+   "ebx6": "0xf3abe4b4",
+   "e7": "0x514328",
+   "ebx7": "0xf3faa79c",
+   "hedef": "0x10bcaa8f"
+  },
+  "0x33": {
+   "ebx6": "0xf3abe488",
+   "e7": "0x5143d8",
+   "ebx7": "0xf3faa750",
+   "hedef": "0x10bcab3f"
+  },
+  "0x34": {
+   "ebx6": "0xf3abe4ac",
+   "e7": "0x514348",
+   "ebx7": "0xf3faa7e4",
+   "hedef": "0x10bcaaaf"
+  },
+  "0x35": {
+   "ebx6": "0xf3abe4a0",
+   "e7": "0x514378",
+   "ebx7": "0xf3faa7d8",
+   "hedef": "0x10bcaadf"
+  },
+  "0x36": {
+   "ebx6": "0xf3abe4a4",
+   "e7": "0x514368",
+   "ebx7": "0xf3faa7cc",
+   "hedef": "0x10bcaacf"
+  },
+  "0x37": {
+   "ebx6": "0xf3abe4b8",
+   "e7": "0x514318",
+   "ebx7": "0xf3faa7a0",
+   "hedef": "0x10bcaa7f"
+  },
+  "0x38": {
+   "ebx6": "0xf3abe49c",
+   "e7": "0x514388",
+   "ebx7": "0xf3faa714",
+   "hedef": "0x10bcaaef"
+  },
+  "0x39": {
+   "ebx6": "0xf3abe490",
+   "e7": "0x5143b8",
+   "ebx7": "0xf3faa728",
+   "hedef": "0x10bcab1f"
+  },
+  "0x3a": {
+   "ebx6": "0xf3abe494",
+   "e7": "0x5143a8",
+   "ebx7": "0xf3faa73c",
+   "hedef": "0x10bcab0f"
+  },
+  "0x3b": {
+   "ebx6": "0xf3abe4e8",
+   "e7": "0x514258",
+   "ebx7": "0xf3faa6b0",
+   "hedef": "0x10bca9bf"
+  },
+  "0x3c": {
+   "ebx6": "0xf3abe48c",
+   "e7": "0x5143c8",
+   "ebx7": "0xf3faa744",
+   "hedef": "0x10bcab2f"
+  },
+  "0x3d": {
+   "ebx6": "0xf3abe480",
+   "e7": "0x5143f8",
+   "ebx7": "0xf3faa778",
+   "hedef": "0x10bcab5f"
+  },
+  "0x3e": {
+   "ebx6": "0xf3abe484",
+   "e7": "0x5143e8",
+   "ebx7": "0xf3faa76c",
+   "hedef": "0x10bcab4f"
+  },
+  "0x3f": {
+   "ebx6": "0xf3abe498",
+   "e7": "0x514398",
+   "ebx7": "0xf3faa700",
+   "hedef": "0x10bcaaff"
+  },
+  "0x40": {
+   "ebx6": "0xf3abe47d",
+   "e7": "0x514004",
+   "ebx7": "0xf3faa479",
+   "hedef": "0x10bca76b"
+  },
+  "0x41": {
+   "ebx6": "0xf3abe471",
+   "e7": "0x514034",
+   "ebx7": "0xf3faa445",
+   "hedef": "0x10bca79b"
+  },
+  "0x42": {
+   "ebx6": "0xf3abe475",
+   "e7": "0x514024",
+   "ebx7": "0xf3faa451",
+   "hedef": "0x10bca78b"
+  },
+  "0x43": {
+   "ebx6": "0xf3abe449",
+   "e7": "0x5140d4",
+   "ebx7": "0xf3faa49d",
+   "hedef": "0x10bca83b"
+  },
+  "0x44": {
+   "ebx6": "0xf3abe46d",
+   "e7": "0x514044",
+   "ebx7": "0xf3faa429",
+   "hedef": "0x10bca7ab"
+  },
+  "0x45": {
+   "ebx6": "0xf3abe461",
+   "e7": "0x514074",
+   "ebx7": "0xf3faa415",
+   "hedef": "0x10bca7db"
+  },
+  "0x46": {
+   "ebx6": "0xf3abe465",
+   "e7": "0x514064",
+   "ebx7": "0xf3faa401",
+   "hedef": "0x10bca7cb"
+  },
+  "0x47": {
+   "ebx6": "0xf3abe479",
+   "e7": "0x514014",
+   "ebx7": "0xf3faa46d",
+   "hedef": "0x10bca77b"
+  },
+  "0x48": {
+   "ebx6": "0xf3abe45d",
+   "e7": "0x514084",
+   "ebx7": "0xf3faa4d9",
+   "hedef": "0x10bca7eb"
+  },
+  "0x49": {
+   "ebx6": "0xf3abe451",
+   "e7": "0x5140b4",
+   "ebx7": "0xf3faa4e5",
+   "hedef": "0x10bca81b"
+  },
+  "0x4a": {
+   "ebx6": "0xf3abe455",
+   "e7": "0x5140a4",
+   "ebx7": "0xf3faa4f1",
+   "hedef": "0x10bca80b"
+  },
+  "0x4b": {
+   "ebx6": "0xf3abe4a9",
+   "e7": "0x514354",
+   "ebx7": "0xf3faa7fd",
+   "hedef": "0x10bcaabb"
+  },
+  "0x4c": {
+   "ebx6": "0xf3abe44d",
+   "e7": "0x5140c4",
+   "ebx7": "0xf3faa489",
+   "hedef": "0x10bca82b"
+  },
+  "0x4d": {
+   "ebx6": "0xf3abe441",
+   "e7": "0x5140f4",
+   "ebx7": "0xf3faa4b5",
+   "hedef": "0x10bca85b"
+  },
+  "0x4e": {
+   "ebx6": "0xf3abe445",
+   "e7": "0x5140e4",
+   "ebx7": "0xf3faa4a1",
+   "hedef": "0x10bca84b"
+  },
+  "0x4f": {
+   "ebx6": "0xf3abe459",
+   "e7": "0x514094",
+   "ebx7": "0xf3faa4cd",
+   "hedef": "0x10bca7fb"
+  },
+  "0x50": {
+   "ebx6": "0xf3abe43d",
+   "e7": "0x514104",
+   "ebx7": "0xf3faa539",
+   "hedef": "0x10bca86b"
+  },
+  "0x51": {
+   "ebx6": "0xf3abe431",
+   "e7": "0x514134",
+   "ebx7": "0xf3faa505",
+   "hedef": "0x10bca89b"
+  },
+  "0x52": {
+   "ebx6": "0xf3abe435",
+   "e7": "0x514124",
+   "ebx7": "0xf3faa511",
+   "hedef": "0x10bca88b"
+  },
+  "0x53": {
+   "ebx6": "0xf3abe409",
+   "e7": "0x5141d4",
+   "ebx7": "0xf3faa5dd",
+   "hedef": "0x10bca93b"
+  },
+  "0x54": {
+   "ebx6": "0xf3abe42d",
+   "e7": "0x514144",
+   "ebx7": "0xf3faa569",
+   "hedef": "0x10bca8ab"
+  },
+  "0x55": {
+   "ebx6": "0xf3abe421",
+   "e7": "0x514174",
+   "ebx7": "0xf3faa555",
+   "hedef": "0x10bca8db"
+  },
+  "0x56": {
+   "ebx6": "0xf3abe425",
+   "e7": "0x514164",
+   "ebx7": "0xf3faa541",
+   "hedef": "0x10bca8cb"
+  },
+  "0x57": {
+   "ebx6": "0xf3abe439",
+   "e7": "0x514114",
+   "ebx7": "0xf3faa52d",
+   "hedef": "0x10bca87b"
+  },
+  "0x58": {
+   "ebx6": "0xf3abe41d",
+   "e7": "0x514184",
+   "ebx7": "0xf3faa599",
+   "hedef": "0x10bca8eb"
+  },
+  "0x59": {
+   "ebx6": "0xf3abe411",
+   "e7": "0x5141b4",
+   "ebx7": "0xf3faa5a5",
+   "hedef": "0x10bca91b"
+  },
+  "0x5a": {
+   "ebx6": "0xf3abe415",
+   "e7": "0x5141a4",
+   "ebx7": "0xf3faa5b1",
+   "hedef": "0x10bca90b"
+  },
+  "0x5b": {
+   "ebx6": "0xf3abe469",
+   "e7": "0x514054",
+   "ebx7": "0xf3faa43d",
+   "hedef": "0x10bca7bb"
+  },
+  "0x5c": {
+   "ebx6": "0xf3abe40d",
+   "e7": "0x5141c4",
+   "ebx7": "0xf3faa5c9",
+   "hedef": "0x10bca92b"
+  },
+  "0x5d": {
+   "ebx6": "0xf3abe401",
+   "e7": "0x5141f4",
+   "ebx7": "0xf3faa5f5",
+   "hedef": "0x10bca95b"
+  },
+  "0x5e": {
+   "ebx6": "0xf3abe405",
+   "e7": "0x5141e4",
+   "ebx7": "0xf3faa5e1",
+   "hedef": "0x10bca94b"
+  },
+  "0x5f": {
+   "ebx6": "0xf3abe419",
+   "e7": "0x514194",
+   "ebx7": "0xf3faa58d",
+   "hedef": "0x10bca8fb"
+  },
+  "0x60": {
+   "ebx6": "0xf3abe4fd",
+   "e7": "0x514204",
+   "ebx7": "0xf3faa6f9",
+   "hedef": "0x10bca96b"
+  },
+  "0x61": {
+   "ebx6": "0xf3abe4f1",
+   "e7": "0x514234",
+   "ebx7": "0xf3faa6c5",
+   "hedef": "0x10bca99b"
+  },
+  "0x62": {
+   "ebx6": "0xf3abe4f5",
+   "e7": "0x514224",
+   "ebx7": "0xf3faa6d1",
+   "hedef": "0x10bca98b"
+  },
+  "0x63": {
+   "ebx6": "0xf3abe4c9",
+   "e7": "0x5142d4",
+   "ebx7": "0xf3faa61d",
+   "hedef": "0x10bcaa3b"
+  },
+  "0x64": {
+   "ebx6": "0xf3abe4ed",
+   "e7": "0x514244",
+   "ebx7": "0xf3faa6a9",
+   "hedef": "0x10bca9ab"
+  },
+  "0x65": {
+   "ebx6": "0xf3abe4e1",
+   "e7": "0x514274",
+   "ebx7": "0xf3faa695",
+   "hedef": "0x10bca9db"
+  },
+  "0x66": {
+   "ebx6": "0xf3abe4e5",
+   "e7": "0x514264",
+   "ebx7": "0xf3faa681",
+   "hedef": "0x10bca9cb"
+  },
+  "0x67": {
+   "ebx6": "0xf3abe4f9",
+   "e7": "0x514214",
+   "ebx7": "0xf3faa6ed",
+   "hedef": "0x10bca97b"
+  },
+  "0x68": {
+   "ebx6": "0xf3abe4dd",
+   "e7": "0x514284",
+   "ebx7": "0xf3faa659",
+   "hedef": "0x10bca9eb"
+  },
+  "0x69": {
+   "ebx6": "0xf3abe4d1",
+   "e7": "0x5142b4",
+   "ebx7": "0xf3faa665",
+   "hedef": "0x10bcaa1b"
+  },
+  "0x6a": {
+   "ebx6": "0xf3abe4d5",
+   "e7": "0x5142a4",
+   "ebx7": "0xf3faa671",
+   "hedef": "0x10bcaa0b"
+  },
+  "0x6b": {
+   "ebx6": "0xf3abe428",
+   "e7": "0x514158",
+   "ebx7": "0xf3faa570",
+   "hedef": "0x10bca8bf"
+  },
+  "0x6c": {
+   "ebx6": "0xf3abe4cd",
+   "e7": "0x5142c4",
+   "ebx7": "0xf3faa609",
+   "hedef": "0x10bcaa2b"
+  },
+  "0x6d": {
+   "ebx6": "0xf3abe4c1",
+   "e7": "0x5142f4",
+   "ebx7": "0xf3faa635",
+   "hedef": "0x10bcaa5b"
+  },
+  "0x6e": {
+   "ebx6": "0xf3abe4c5",
+   "e7": "0x5142e4",
+   "ebx7": "0xf3faa621",
+   "hedef": "0x10bcaa4b"
+  },
+  "0x6f": {
+   "ebx6": "0xf3abe4d9",
+   "e7": "0x514294",
+   "ebx7": "0xf3faa64d",
+   "hedef": "0x10bca9fb"
+  },
+  "0x70": {
+   "ebx6": "0xf3abe4bd",
+   "e7": "0x514304",
+   "ebx7": "0xf3faa7b9",
+   "hedef": "0x10bcaa6b"
+  },
+  "0x71": {
+   "ebx6": "0xf3abe4b1",
+   "e7": "0x514334",
+   "ebx7": "0xf3faa785",
+   "hedef": "0x10bcaa9b"
+  },
+  "0x72": {
+   "ebx6": "0xf3abe4b5",
+   "e7": "0x514324",
+   "ebx7": "0xf3faa791",
+   "hedef": "0x10bcaa8b"
+  },
+  "0x73": {
+   "ebx6": "0xf3abe489",
+   "e7": "0x5143d4",
+   "ebx7": "0xf3faa75d",
+   "hedef": "0x10bcab3b"
+  },
+  "0x74": {
+   "ebx6": "0xf3abe4ad",
+   "e7": "0x514344",
+   "ebx7": "0xf3faa7e9",
+   "hedef": "0x10bcaaab"
+  },
+  "0x75": {
+   "ebx6": "0xf3abe4a1",
+   "e7": "0x514374",
+   "ebx7": "0xf3faa7d5",
+   "hedef": "0x10bcaadb"
+  },
+  "0x76": {
+   "ebx6": "0xf3abe4a5",
+   "e7": "0x514364",
+   "ebx7": "0xf3faa7c1",
+   "hedef": "0x10bcaacb"
+  },
+  "0x77": {
+   "ebx6": "0xf3abe4b9",
+   "e7": "0x514314",
+   "ebx7": "0xf3faa7ad",
+   "hedef": "0x10bcaa7b"
+  },
+  "0x78": {
+   "ebx6": "0xf3abe49d",
+   "e7": "0x514384",
+   "ebx7": "0xf3faa719",
+   "hedef": "0x10bcaaeb"
+  },
+  "0x79": {
+   "ebx6": "0xf3abe491",
+   "e7": "0x5143b4",
+   "ebx7": "0xf3faa725",
+   "hedef": "0x10bcab1b"
+  },
+  "0x7a": {
+   "ebx6": "0xf3abe495",
+   "e7": "0x5143a4",
+   "ebx7": "0xf3faa731",
+   "hedef": "0x10bcab0b"
+  },
+  "0x7b": {
+   "ebx6": "0xf3abe4e9",
+   "e7": "0x514254",
+   "ebx7": "0xf3faa6bd",
+   "hedef": "0x10bca9bb"
+  },
+  "0x7c": {
+   "ebx6": "0xf3abe48d",
+   "e7": "0x5143c4",
+   "ebx7": "0xf3faa749",
+   "hedef": "0x10bcab2b"
+  },
+  "0x7d": {
+   "ebx6": "0xf3abe481",
+   "e7": "0x5143f4",
+   "ebx7": "0xf3faa775",
+   "hedef": "0x10bcab5b"
+  },
+  "0x7e": {
+   "ebx6": "0xf3abe485",
+   "e7": "0x5143e4",
+   "ebx7": "0xf3faa761",
+   "hedef": "0x10bcab4b"
+  },
+  "0x7f": {
+   "ebx6": "0xf3abe499",
+   "e7": "0x514394",
+   "ebx7": "0xf3faa70d",
+   "hedef": "0x10bcaafb"
+  },
+  "0x80": {
+   "ebx6": "0xf3abe47e",
+   "e7": "0x514010",
+   "ebx7": "0xf3faa46e",
+   "hedef": "0x10bca777"
+  },
+  "0x81": {
+   "ebx6": "0xf3abe472",
+   "e7": "0x514040",
+   "ebx7": "0xf3faa432",
+   "hedef": "0x10bca7a7"
+  },
+  "0x82": {
+   "ebx6": "0xf3abe476",
+   "e7": "0x514030",
+   "ebx7": "0xf3faa446",
+   "hedef": "0x10bca797"
+  },
+  "0x83": {
+   "ebx6": "0xf3abe44a",
+   "e7": "0x5140e0",
+   "ebx7": "0xf3faa4aa",
+   "hedef": "0x10bca847"
+  },
+  "0x84": {
+   "ebx6": "0xf3abe46e",
+   "e7": "0x514050",
+   "ebx7": "0xf3faa43e",
+   "hedef": "0x10bca7b7"
+  },
+  "0x85": {
+   "ebx6": "0xf3abe462",
+   "e7": "0x514080",
+   "ebx7": "0xf3faa4e2",
+   "hedef": "0x10bca7e7"
+  },
+  "0x86": {
+   "ebx6": "0xf3abe466",
+   "e7": "0x514070",
+   "ebx7": "0xf3faa416",
+   "hedef": "0x10bca7d7"
+  },
+  "0x87": {
+   "ebx6": "0xf3abe47a",
+   "e7": "0x514020",
+   "ebx7": "0xf3faa45a",
+   "hedef": "0x10bca787"
+  },
+  "0x88": {
+   "ebx6": "0xf3abe45e",
+   "e7": "0x514090",
+   "ebx7": "0xf3faa4ce",
+   "hedef": "0x10bca7f7"
+  },
+  "0x89": {
+   "ebx6": "0xf3abe452",
+   "e7": "0x5140c0",
+   "ebx7": "0xf3faa492",
+   "hedef": "0x10bca827"
+  },
+  "0x8a": {
+   "ebx6": "0xf3abe456",
+   "e7": "0x5140b0",
+   "ebx7": "0xf3faa4e6",
+   "hedef": "0x10bca817"
+  },
+  "0x8b": {
+   "ebx6": "0xf3abe4aa",
+   "e7": "0x514360",
+   "ebx7": "0xf3faa7ca",
+   "hedef": "0x10bcaac7"
+  },
+  "0x8c": {
+   "ebx6": "0xf3abe44e",
+   "e7": "0x5140d0",
+   "ebx7": "0xf3faa49e",
+   "hedef": "0x10bca837"
+  },
+  "0x8d": {
+   "ebx6": "0xf3abe442",
+   "e7": "0x514100",
+   "ebx7": "0xf3faa542",
+   "hedef": "0x10bca867"
+  },
+  "0x8e": {
+   "ebx6": "0xf3abe446",
+   "e7": "0x5140f0",
+   "ebx7": "0xf3faa4b6",
+   "hedef": "0x10bca857"
+  },
+  "0x8f": {
+   "ebx6": "0xf3abe45a",
+   "e7": "0x5140a0",
+   "ebx7": "0xf3faa4fa",
+   "hedef": "0x10bca807"
+  },
+  "0x90": {
+   "ebx6": "0xf3abe43e",
+   "e7": "0x514110",
+   "ebx7": "0xf3faa52e",
+   "hedef": "0x10bca877"
+  },
+  "0x91": {
+   "ebx6": "0xf3abe432",
+   "e7": "0x514140",
+   "ebx7": "0xf3faa572",
+   "hedef": "0x10bca8a7"
+  },
+  "0x92": {
+   "ebx6": "0xf3abe436",
+   "e7": "0x514130",
+   "ebx7": "0xf3faa506",
+   "hedef": "0x10bca897"
+  },
+  "0x93": {
+   "ebx6": "0xf3abe40a",
+   "e7": "0x5141e0",
+   "ebx7": "0xf3faa5ea",
+   "hedef": "0x10bca947"
+  },
+  "0x94": {
+   "ebx6": "0xf3abe42e",
+   "e7": "0x514150",
+   "ebx7": "0xf3faa57e",
+   "hedef": "0x10bca8b7"
+  },
+  "0x95": {
+   "ebx6": "0xf3abe422",
+   "e7": "0x514180",
+   "ebx7": "0xf3faa5a2",
+   "hedef": "0x10bca8e7"
+  },
+  "0x96": {
+   "ebx6": "0xf3abe426",
+   "e7": "0x514170",
+   "ebx7": "0xf3faa556",
+   "hedef": "0x10bca8d7"
+  },
+  "0x97": {
+   "ebx6": "0xf3abe43a",
+   "e7": "0x514120",
+   "ebx7": "0xf3faa51a",
+   "hedef": "0x10bca887"
+  },
+  "0x98": {
+   "ebx6": "0xf3abe41e",
+   "e7": "0x514190",
+   "ebx7": "0xf3faa58e",
+   "hedef": "0x10bca8f7"
+  },
+  "0x99": {
+   "ebx6": "0xf3abe412",
+   "e7": "0x5141c0",
+   "ebx7": "0xf3faa5d2",
+   "hedef": "0x10bca927"
+  },
+  "0x9a": {
+   "ebx6": "0xf3abe416",
+   "e7": "0x5141b0",
+   "ebx7": "0xf3faa5a6",
+   "hedef": "0x10bca917"
+  },
+  "0x9b": {
+   "ebx6": "0xf3abe46a",
+   "e7": "0x514060",
+   "ebx7": "0xf3faa40a",
+   "hedef": "0x10bca7c7"
+  },
+  "0x9c": {
+   "ebx6": "0xf3abe40e",
+   "e7": "0x5141d0",
+   "ebx7": "0xf3faa5de",
+   "hedef": "0x10bca937"
+  },
+  "0x9d": {
+   "ebx6": "0xf3abe402",
+   "e7": "0x514200",
+   "ebx7": "0xf3faa602",
+   "hedef": "0x10bca967"
+  },
+  "0x9e": {
+   "ebx6": "0xf3abe406",
+   "e7": "0x5141f0",
+   "ebx7": "0xf3faa5f6",
+   "hedef": "0x10bca957"
+  },
+  "0x9f": {
+   "ebx6": "0xf3abe41a",
+   "e7": "0x5141a0",
+   "ebx7": "0xf3faa5ba",
+   "hedef": "0x10bca907"
+  },
+  "0xa0": {
+   "ebx6": "0xf3abe4fe",
+   "e7": "0x514210",
+   "ebx7": "0xf3faa6ee",
+   "hedef": "0x10bca977"
+  },
+  "0xa1": {
+   "ebx6": "0xf3abe4f2",
+   "e7": "0x514240",
+   "ebx7": "0xf3faa6b2",
+   "hedef": "0x10bca9a7"
+  },
+  "0xa2": {
+   "ebx6": "0xf3abe4f6",
+   "e7": "0x514230",
+   "ebx7": "0xf3faa6c6",
+   "hedef": "0x10bca997"
+  },
+  "0xa3": {
+   "ebx6": "0xf3abe4ca",
+   "e7": "0x5142e0",
+   "ebx7": "0xf3faa62a",
+   "hedef": "0x10bcaa47"
+  },
+  "0xa4": {
+   "ebx6": "0xf3abe4ee",
+   "e7": "0x514250",
+   "ebx7": "0xf3faa6be",
+   "hedef": "0x10bca9b7"
+  },
+  "0xa5": {
+   "ebx6": "0xf3abe4e2",
+   "e7": "0x514280",
+   "ebx7": "0xf3faa662",
+   "hedef": "0x10bca9e7"
+  },
+  "0xa6": {
+   "ebx6": "0xf3abe4e6",
+   "e7": "0x514270",
+   "ebx7": "0xf3faa696",
+   "hedef": "0x10bca9d7"
+  },
+  "0xa7": {
+   "ebx6": "0xf3abe4fa",
+   "e7": "0x514220",
+   "ebx7": "0xf3faa6da",
+   "hedef": "0x10bca987"
+  },
+  "0xa8": {
+   "ebx6": "0xf3abe4de",
+   "e7": "0x514290",
+   "ebx7": "0xf3faa64e",
+   "hedef": "0x10bca9f7"
+  },
+  "0xa9": {
+   "ebx6": "0xf3abe4d2",
+   "e7": "0x5142c0",
+   "ebx7": "0xf3faa612",
+   "hedef": "0x10bcaa27"
+  },
+  "0xaa": {
+   "ebx6": "0xf3abe4d6",
+   "e7": "0x5142b0",
+   "ebx7": "0xf3faa666",
+   "hedef": "0x10bcaa17"
+  },
+  "0xab": {
+   "ebx6": "0xf3abe42b",
+   "e7": "0x51415c",
+   "ebx7": "0xf3faa577",
+   "hedef": "0x10bca8c3"
+  },
+  "0xac": {
+   "ebx6": "0xf3abe4ce",
+   "e7": "0x5142d0",
+   "ebx7": "0xf3faa61e",
+   "hedef": "0x10bcaa37"
+  },
+  "0xad": {
+   "ebx6": "0xf3abe4c2",
+   "e7": "0x514300",
+   "ebx7": "0xf3faa7c2",
+   "hedef": "0x10bcaa67"
+  },
+  "0xae": {
+   "ebx6": "0xf3abe4c6",
+   "e7": "0x5142f0",
+   "ebx7": "0xf3faa636",
+   "hedef": "0x10bcaa57"
+  },
+  "0xaf": {
+   "ebx6": "0xf3abe4da",
+   "e7": "0x5142a0",
+   "ebx7": "0xf3faa67a",
+   "hedef": "0x10bcaa07"
+  },
+  "0xb0": {
+   "ebx6": "0xf3abe4be",
+   "e7": "0x514310",
+   "ebx7": "0xf3faa7ae",
+   "hedef": "0x10bcaa77"
+  },
+  "0xb1": {
+   "ebx6": "0xf3abe4b2",
+   "e7": "0x514340",
+   "ebx7": "0xf3faa7f2",
+   "hedef": "0x10bcaaa7"
+  },
+  "0xb2": {
+   "ebx6": "0xf3abe4b6",
+   "e7": "0x514330",
+   "ebx7": "0xf3faa786",
+   "hedef": "0x10bcaa97"
+  },
+  "0xb3": {
+   "ebx6": "0xf3abe48a",
+   "e7": "0x5143e0",
+   "ebx7": "0xf3faa76a",
+   "hedef": "0x10bcab47"
+  },
+  "0xb4": {
+   "ebx6": "0xf3abe4ae",
+   "e7": "0x514350",
+   "ebx7": "0xf3faa7fe",
+   "hedef": "0x10bcaab7"
+  },
+  "0xb5": {
+   "ebx6": "0xf3abe4a2",
+   "e7": "0x514380",
+   "ebx7": "0xf3faa722",
+   "hedef": "0x10bcaae7"
+  },
+  "0xb6": {
+   "ebx6": "0xf3abe4a6",
+   "e7": "0x514370",
+   "ebx7": "0xf3faa7d6",
+   "hedef": "0x10bcaad7"
+  },
+  "0xb7": {
+   "ebx6": "0xf3abe4ba",
+   "e7": "0x514320",
+   "ebx7": "0xf3faa79a",
+   "hedef": "0x10bcaa87"
+  },
+  "0xb8": {
+   "ebx6": "0xf3abe49e",
+   "e7": "0x514390",
+   "ebx7": "0xf3faa70e",
+   "hedef": "0x10bcaaf7"
+  },
+  "0xb9": {
+   "ebx6": "0xf3abe492",
+   "e7": "0x5143c0",
+   "ebx7": "0xf3faa752",
+   "hedef": "0x10bcab27"
+  },
+  "0xba": {
+   "ebx6": "0xf3abe496",
+   "e7": "0x5143b0",
+   "ebx7": "0xf3faa726",
+   "hedef": "0x10bcab17"
+  },
+  "0xbb": {
+   "ebx6": "0xf3abe4ea",
+   "e7": "0x514260",
+   "ebx7": "0xf3faa68a",
+   "hedef": "0x10bca9c7"
+  },
+  "0xbc": {
+   "ebx6": "0xf3abe48e",
+   "e7": "0x5143d0",
+   "ebx7": "0xf3faa75e",
+   "hedef": "0x10bcab37"
+  },
+  "0xbd": {
+   "ebx6": "0xf3abe482",
+   "e7": "0x514400",
+   "ebx7": "0xf3faa082",
+   "hedef": "0x10bcab67"
+  },
+  "0xbe": {
+   "ebx6": "0xf3abe486",
+   "e7": "0x5143f0",
+   "ebx7": "0xf3faa776",
+   "hedef": "0x10bcab57"
+  },
+  "0xbf": {
+   "ebx6": "0xf3abe49a",
+   "e7": "0x5143a0",
+   "ebx7": "0xf3faa73a",
+   "hedef": "0x10bcab07"
+  },
+  "0xc0": {
+   "ebx6": "0xf3abe47f",
+   "e7": "0x51400c",
+   "ebx7": "0xf3faa473",
+   "hedef": "0x10bca773"
+  },
+  "0xc1": {
+   "ebx6": "0xf3abe473",
+   "e7": "0x51403c",
+   "ebx7": "0xf3faa44f",
+   "hedef": "0x10bca7a3"
+  },
+  "0xc2": {
+   "ebx6": "0xf3abe477",
+   "e7": "0x51402c",
+   "ebx7": "0xf3faa45b",
+   "hedef": "0x10bca793"
+  },
+  "0xc3": {
+   "ebx6": "0xf3abe44b",
+   "e7": "0x5140dc",
+   "ebx7": "0xf3faa497",
+   "hedef": "0x10bca843"
+  },
+  "0xc4": {
+   "ebx6": "0xf3abe46f",
+   "e7": "0x51404c",
+   "ebx7": "0xf3faa423",
+   "hedef": "0x10bca7b3"
+  },
+  "0xc5": {
+   "ebx6": "0xf3abe463",
+   "e7": "0x51407c",
+   "ebx7": "0xf3faa41f",
+   "hedef": "0x10bca7e3"
+  },
+  "0xc6": {
+   "ebx6": "0xf3abe467",
+   "e7": "0x51406c",
+   "ebx7": "0xf3faa40b",
+   "hedef": "0x10bca7d3"
+  },
+  "0xc7": {
+   "ebx6": "0xf3abe47b",
+   "e7": "0x51401c",
+   "ebx7": "0xf3faa467",
+   "hedef": "0x10bca783"
+  },
+  "0xc8": {
+   "ebx6": "0xf3abe45f",
+   "e7": "0x51408c",
+   "ebx7": "0xf3faa4d3",
+   "hedef": "0x10bca7f3"
+  },
+  "0xc9": {
+   "ebx6": "0xf3abe453",
+   "e7": "0x5140bc",
+   "ebx7": "0xf3faa4ef",
+   "hedef": "0x10bca823"
+  },
+  "0xca": {
+   "ebx6": "0xf3abe457",
+   "e7": "0x5140ac",
+   "ebx7": "0xf3faa4fb",
+   "hedef": "0x10bca813"
+  },
+  "0xcb": {
+   "ebx6": "0xf3abe4ab",
+   "e7": "0x51435c",
+   "ebx7": "0xf3faa7f7",
+   "hedef": "0x10bcaac3"
+  },
+  "0xcc": {
+   "ebx6": "0xf3abe44f",
+   "e7": "0x5140cc",
+   "ebx7": "0xf3faa483",
+   "hedef": "0x10bca833"
+  },
+  "0xcd": {
+   "ebx6": "0xf3abe443",
+   "e7": "0x5140fc",
+   "ebx7": "0xf3faa4bf",
+   "hedef": "0x10bca863"
+  },
+  "0xce": {
+   "ebx6": "0xf3abe447",
+   "e7": "0x5140ec",
+   "ebx7": "0xf3faa4ab",
+   "hedef": "0x10bca853"
+  },
+  "0xcf": {
+   "ebx6": "0xf3abe45b",
+   "e7": "0x51409c",
+   "ebx7": "0xf3faa4c7",
+   "hedef": "0x10bca803"
+  },
+  "0xd0": {
+   "ebx6": "0xf3abe43f",
+   "e7": "0x51410c",
+   "ebx7": "0xf3faa533",
+   "hedef": "0x10bca873"
+  },
+  "0xd1": {
+   "ebx6": "0xf3abe433",
+   "e7": "0x51413c",
+   "ebx7": "0xf3faa50f",
+   "hedef": "0x10bca8a3"
+  },
+  "0xd2": {
+   "ebx6": "0xf3abe437",
+   "e7": "0x51412c",
+   "ebx7": "0xf3faa51b",
+   "hedef": "0x10bca893"
+  },
+  "0xd3": {
+   "ebx6": "0xf3abe40b",
+   "e7": "0x5141dc",
+   "ebx7": "0xf3faa5d7",
+   "hedef": "0x10bca943"
+  },
+  "0xd4": {
+   "ebx6": "0xf3abe42f",
+   "e7": "0x51414c",
+   "ebx7": "0xf3faa563",
+   "hedef": "0x10bca8b3"
+  },
+  "0xd5": {
+   "ebx6": "0xf3abe423",
+   "e7": "0x51417c",
+   "ebx7": "0xf3faa55f",
+   "hedef": "0x10bca8e3"
+  },
+  "0xd6": {
+   "ebx6": "0xf3abe427",
+   "e7": "0x51416c",
+   "ebx7": "0xf3faa54b",
+   "hedef": "0x10bca8d3"
+  },
+  "0xd7": {
+   "ebx6": "0xf3abe43b",
+   "e7": "0x51411c",
+   "ebx7": "0xf3faa527",
+   "hedef": "0x10bca883"
+  },
+  "0xd8": {
+   "ebx6": "0xf3abe41f",
+   "e7": "0x51418c",
+   "ebx7": "0xf3faa593",
+   "hedef": "0x10bca8f3"
+  },
+  "0xd9": {
+   "ebx6": "0xf3abe413",
+   "e7": "0x5141bc",
+   "ebx7": "0xf3faa5af",
+   "hedef": "0x10bca923"
+  },
+  "0xda": {
+   "ebx6": "0xf3abe417",
+   "e7": "0x5141ac",
+   "ebx7": "0xf3faa5bb",
+   "hedef": "0x10bca913"
+  },
+  "0xdb": {
+   "ebx6": "0xf3abe46b",
+   "e7": "0x51405c",
+   "ebx7": "0xf3faa437",
+   "hedef": "0x10bca7c3"
+  },
+  "0xdc": {
+   "ebx6": "0xf3abe40f",
+   "e7": "0x5141cc",
+   "ebx7": "0xf3faa5c3",
+   "hedef": "0x10bca933"
+  },
+  "0xdd": {
+   "ebx6": "0xf3abe403",
+   "e7": "0x5141fc",
+   "ebx7": "0xf3faa5ff",
+   "hedef": "0x10bca963"
+  },
+  "0xde": {
+   "ebx6": "0xf3abe407",
+   "e7": "0x5141ec",
+   "ebx7": "0xf3faa5eb",
+   "hedef": "0x10bca953"
+  },
+  "0xdf": {
+   "ebx6": "0xf3abe41b",
+   "e7": "0x51419c",
+   "ebx7": "0xf3faa587",
+   "hedef": "0x10bca903"
+  },
+  "0xe0": {
+   "ebx6": "0xf3abe4ff",
+   "e7": "0x51420c",
+   "ebx7": "0xf3faa6f3",
+   "hedef": "0x10bca973"
+  },
+  "0xe1": {
+   "ebx6": "0xf3abe4f3",
+   "e7": "0x51423c",
+   "ebx7": "0xf3faa6cf",
+   "hedef": "0x10bca9a3"
+  },
+  "0xe2": {
+   "ebx6": "0xf3abe4f7",
+   "e7": "0x51422c",
+   "ebx7": "0xf3faa6db",
+   "hedef": "0x10bca993"
+  },
+  "0xe3": {
+   "ebx6": "0xf3abe4cb",
+   "e7": "0x5142dc",
+   "ebx7": "0xf3faa617",
+   "hedef": "0x10bcaa43"
+  },
+  "0xe4": {
+   "ebx6": "0xf3abe4ef",
+   "e7": "0x51424c",
+   "ebx7": "0xf3faa6a3",
+   "hedef": "0x10bca9b3"
+  },
+  "0xe5": {
+   "ebx6": "0xf3abe4e3",
+   "e7": "0x51427c",
+   "ebx7": "0xf3faa69f",
+   "hedef": "0x10bca9e3"
+  },
+  "0xe6": {
+   "ebx6": "0xf3abe4e7",
+   "e7": "0x51426c",
+   "ebx7": "0xf3faa68b",
+   "hedef": "0x10bca9d3"
+  },
+  "0xe7": {
+   "ebx6": "0xf3abe4fb",
+   "e7": "0x51421c",
+   "ebx7": "0xf3faa6e7",
+   "hedef": "0x10bca983"
+  },
+  "0xe8": {
+   "ebx6": "0xf3abe4df",
+   "e7": "0x51428c",
+   "ebx7": "0xf3faa653",
+   "hedef": "0x10bca9f3"
+  },
+  "0xe9": {
+   "ebx6": "0xf3abe4d3",
+   "e7": "0x5142bc",
+   "ebx7": "0xf3faa66f",
+   "hedef": "0x10bcaa23"
+  },
+  "0xea": {
+   "ebx6": "0xf3abe4d7",
+   "e7": "0x5142ac",
+   "ebx7": "0xf3faa67b",
+   "hedef": "0x10bcaa13"
+  },
+  "0xeb": {
+   "ebx6": "0xf3abe42a",
+   "e7": "0x514160",
+   "ebx7": "0xf3faa54a",
+   "hedef": "0x10bca8c7"
+  },
+  "0xec": {
+   "ebx6": "0xf3abe4cf",
+   "e7": "0x5142cc",
+   "ebx7": "0xf3faa603",
+   "hedef": "0x10bcaa33"
+  },
+  "0xed": {
+   "ebx6": "0xf3abe4c3",
+   "e7": "0x5142fc",
+   "ebx7": "0xf3faa63f",
+   "hedef": "0x10bcaa63"
+  },
+  "0xee": {
+   "ebx6": "0xf3abe4c7",
+   "e7": "0x5142ec",
+   "ebx7": "0xf3faa62b",
+   "hedef": "0x10bcaa53"
+  },
+  "0xef": {
+   "ebx6": "0xf3abe4db",
+   "e7": "0x51429c",
+   "ebx7": "0xf3faa647",
+   "hedef": "0x10bcaa03"
+  },
+  "0xf0": {
+   "ebx6": "0xf3abe4bf",
+   "e7": "0x51430c",
+   "ebx7": "0xf3faa7b3",
+   "hedef": "0x10bcaa73"
+  },
+  "0xf1": {
+   "ebx6": "0xf3abe4b3",
+   "e7": "0x51433c",
+   "ebx7": "0xf3faa78f",
+   "hedef": "0x10bcaaa3"
+  },
+  "0xf2": {
+   "ebx6": "0xf3abe4b7",
+   "e7": "0x51432c",
+   "ebx7": "0xf3faa79b",
+   "hedef": "0x10bcaa93"
+  },
+  "0xf3": {
+   "ebx6": "0xf3abe48b",
+   "e7": "0x5143dc",
+   "ebx7": "0xf3faa757",
+   "hedef": "0x10bcab43"
+  },
+  "0xf4": {
+   "ebx6": "0xf3abe4af",
+   "e7": "0x51434c",
+   "ebx7": "0xf3faa7e3",
+   "hedef": "0x10bcaab3"
+  },
+  "0xf5": {
+   "ebx6": "0xf3abe4a3",
+   "e7": "0x51437c",
+   "ebx7": "0xf3faa7df",
+   "hedef": "0x10bcaae3"
+  },
+  "0xf6": {
+   "ebx6": "0xf3abe4a7",
+   "e7": "0x51436c",
+   "ebx7": "0xf3faa7cb",
+   "hedef": "0x10bcaad3"
+  },
+  "0xf7": {
+   "ebx6": "0xf3abe4bb",
+   "e7": "0x51431c",
+   "ebx7": "0xf3faa7a7",
+   "hedef": "0x10bcaa83"
+  },
+  "0xf8": {
+   "ebx6": "0xf3abe49f",
+   "e7": "0x51438c",
+   "ebx7": "0xf3faa713",
+   "hedef": "0x10bcaaf3"
+  },
+  "0xf9": {
+   "ebx6": "0xf3abe493",
+   "e7": "0x5143bc",
+   "ebx7": "0xf3faa72f",
+   "hedef": "0x10bcab23"
+  },
+  "0xfa": {
+   "ebx6": "0xf3abe497",
+   "e7": "0x5143ac",
+   "ebx7": "0xf3faa73b",
+   "hedef": "0x10bcab13"
+  },
+  "0xfb": {
+   "ebx6": "0xf3abe4eb",
+   "e7": "0x51425c",
+   "ebx7": "0xf3faa6b7",
+   "hedef": "0x10bca9c3"
+  },
+  "0xfc": {
+   "ebx6": "0xf3abe48f",
+   "e7": "0x5143cc",
+   "ebx7": "0xf3faa743",
+   "hedef": "0x10bcab33"
+  },
+  "0xfd": {
+   "ebx6": "0xf3abe483",
+   "e7": "0x5143fc",
+   "ebx7": "0xf3faa77f",
+   "hedef": "0x10bcab63"
+  },
+  "0xfe": {
+   "ebx6": "0xf3abe487",
+   "e7": "0x5143ec",
+   "ebx7": "0xf3faa76b",
+   "hedef": "0x10bcab53"
+  },
+  "0xff": {
+   "ebx6": "0xf3abe49b",
+   "e7": "0x51439c",
+   "ebx7": "0xf3faa707",
+   "hedef": "0x10bcab03"
+  }
+ },
+ "tasarima_ulasan_bayt_yamalari": [],
+ "dogum_denklemi_cozumleri": [
+  "0xdb0b1de0"
+ ],
+ "handler_evreni_sayi": 338,
+ "handler_evreni": [
+  "0x105518ef",
+  "0x10551aa2",
+  "0x10553d6f",
+  "0x10553e2d",
+  "0x10553fc1",
+  "0x105554c5",
+  "0x105562b9",
+  "0x105562f5",
+  "0x1055737e",
+  "0x10557d38",
+  "0x1055abe2",
+  "0x1055c9fc",
+  "0x1055ddf1",
+  "0x10561d88",
+  "0x10561e5a",
+  "0x1056361f",
+  "0x1056532c",
+  "0x10566732",
+  "0x1056a4ff",
+  "0x1056aaf1",
+  "0x1056cd45",
+  "0x1056ed7c",
+  "0x10571804",
+  "0x1057212f",
+  "0x1057257f",
+  "0x10572be3",
+  "0x10572ca9",
+  "0x105735e5",
+  "0x10573c23",
+  "0x10573d2c",
+  "0x1057442c",
+  "0x1057cc83",
+  "0x1057ce13",
+  "0x10580d1a",
+  "0x105811a0",
+  "0x10583b98",
+  "0x10584479",
+  "0x10584c67",
+  "0x1058724e",
+  "0x105874b2",
+  "0x10588528",
+  "0x10589582",
+  "0x1058a0e3",
+  "0x1058d4e1",
+  "0x1058d622",
+  "0x1058d958",
+  "0x10590607",
+  "0x105909aa",
+  "0x105914dd",
+  "0x105922dd",
+  "0x10592c59",
+  "0x1059368a",
+  "0x1059490e",
+  "0x10596238",
+  "0x1059b438",
+  "0x1059baab",
+  "0x1059bbb4",
+  "0x1059dccc",
+  "0x105a03cd",
+  "0x105a1523",
+  "0x105a38c3",
+  "0x105a4dff",
+  "0x105a5576",
+  "0x105a6423",
+  "0x105a9186",
+  "0x105abbba",
+  "0x105ae9e8",
+  "0x105aea50",
+  "0x105af6dc",
+  "0x105b0332",
+  "0x105b1057",
+  "0x105b1cb7",
+  "0x105b22c2",
+  "0x105b2f40",
+  "0x105b3b3e",
+  "0x105b5b0e",
+  "0x105b6297",
+  "0x105b898e",
+  "0x105b9d19",
+  "0x105bda27",
+  "0x105bf11e",
+  "0x105bf667",
+  "0x105c041c",
+  "0x105c05f6",
+  "0x105c18d6",
+  "0x105c4158",
+  "0x105c41ab",
+  "0x105c6c98",
+  "0x105c76bf",
+  "0x105c7c31",
+  "0x105c841a",
+  "0x105c9a36",
+  "0x105d1205",
+  "0x105d2b26",
+  "0x105d729e",
+  "0x105d9160",
+  "0x105d9af0",
+  "0x105db544",
+  "0x105df91f",
+  "0x105e2c0e",
+  "0x105e3092",
+  "0x105e4580",
+  "0x105e726e",
+  "0x105eae7a",
+  "0x105f0206",
+  "0x105f2dc5",
+  "0x105f4583",
+  "0x105f493f",
+  "0x105f5051",
+  "0x105f676b",
+  "0x105f8d92",
+  "0x105fb21a",
+  "0x105fb312",
+  "0x105fc1c8",
+  "0x105fcb06",
+  "0x105fcf6e",
+  "0x105ff4cc",
+  "0x106016f8",
+  "0x10602a0b",
+  "0x10607032",
+  "0x1060f090",
+  "0x1060f0fc",
+  "0x10610eaa",
+  "0x10612d67",
+  "0x10613095",
+  "0x10613cda",
+  "0x106196ec",
+  "0x10619cd3",
+  "0x1061b53e",
+  "0x1061bd18",
+  "0x1061d170",
+  "0x1061f7bb",
+  "0x1061fa3c",
+  "0x10620009",
+  "0x10620a24",
+  "0x10623a8d",
+  "0x1062765e",
+  "0x106284f8",
+  "0x106309f0",
+  "0x10630af0",
+  "0x106333ed",
+  "0x106a03b6",
+  "0x106a839f",
+  "0x106aafad",
+  "0x106ab831",
+  "0x106ab870",
+  "0x106af481",
+  "0x106b08c6",
+  "0x106b3bb0",
+  "0x106b4dc9",
+  "0x106b6f6e",
+  "0x106b7dde",
+  "0x106bb60b",
+  "0x106c35c2",
+  "0x106c89c6",
+  "0x106c94d9",
+  "0x106c97e3",
+  "0x106cca87",
+  "0x106cd1a5",
+  "0x106cd623",
+  "0x106cd62a",
+  "0x106ce56e",
+  "0x106d14e1",
+  "0x106d21ec",
+  "0x106d644d",
+  "0x106d6abe",
+  "0x106da258",
+  "0x106db34b",
+  "0x106db7a6",
+  "0x106db84d",
+  "0x106de3e6",
+  "0x106de8dd",
+  "0x106df3c6",
+  "0x106e32bd",
+  "0x106e7d41",
+  "0x106e7e9a",
+  "0x106ebb34",
+  "0x106ef665",
+  "0x106ef666",
+  "0x106ef845",
+  "0x106f735b",
+  "0x106fc17d",
+  "0x106fcfdf",
+  "0x106ff900",
+  "0x106ff95d",
+  "0x107017bb",
+  "0x107018a0",
+  "0x107019ba",
+  "0x1070447f",
+  "0x10705931",
+  "0x10708117",
+  "0x1070aab3",
+  "0x10718294",
+  "0x10718730",
+  "0x1071880f",
+  "0x1071b56c",
+  "0x10723e12",
+  "0x10727773",
+  "0x107282ff",
+  "0x1072becf",
+  "0x1072e33c",
+  "0x1072e604",
+  "0x1072e645",
+  "0x107305b4",
+  "0x10731cd0",
+  "0x107322b7",
+  "0x10733f27",
+  "0x10734ffa",
+  "0x10736f8d",
+  "0x1073c4e2",
+  "0x1073ddb8",
+  "0x1073e18b",
+  "0x10740855",
+  "0x10743509",
+  "0x10743743",
+  "0x107461af",
+  "0x10746a76",
+  "0x107498a2",
+  "0x1074ab6e",
+  "0x1074e34d",
+  "0x1074f714",
+  "0x10751b80",
+  "0x10753561",
+  "0x1075360a",
+  "0x1075461e",
+  "0x1075f2bc",
+  "0x10760233",
+  "0x10761f1e",
+  "0x1076b205",
+  "0x1076bc3e",
+  "0x1076bd2b",
+  "0x1076eed3",
+  "0x10773651",
+  "0x1077458d",
+  "0x10776730",
+  "0x107778ee",
+  "0x107784ae",
+  "0x1077a8e1",
+  "0x1077abc2",
+  "0x1077b08b",
+  "0x1077b3ff",
+  "0x1077bc20",
+  "0x1077bf49",
+  "0x1077e80e",
+  "0x107800ac",
+  "0x10781703",
+  "0x107818dc",
+  "0x10787f59",
+  "0x10789f6b",
+  "0x1078a972",
+  "0x10b46b59",
+  "0x10b46ce1",
+  "0x10b4b11a",
+  "0x10b4d457",
+  "0x10b4d985",
+  "0x10b4dabd",
+  "0x10b4ed4a",
+  "0x10b67c49",
+  "0x10b6cd49",
+  "0x10b6e51b",
+  "0x10b6e71c",
+  "0x10b6f229",
+  "0x10b6f989",
+  "0x10b70025",
+  "0x10b7037a",
+  "0x10b70c37",
+  "0x10b745cf",
+  "0x10b7500e",
+  "0x10b76ee4",
+  "0x10b78059",
+  "0x10b787c2",
+  "0x10b79d74",
+  "0x10b79fa9",
+  "0x10b7b6c9",
+  "0x10b7bb60",
+  "0x10b7bd6e",
+  "0x10b7cd6d",
+  "0x10b7cef4",
+  "0x10b7f010",
+  "0x10b81e93",
+  "0x10b8481e",
+  "0x10b85f83",
+  "0x10b8607b",
+  "0x10b897fb",
+  "0x10b8a23e",
+  "0x10b8d54e",
+  "0x10b8f40f",
+  "0x10b90b9f",
+  "0x10b931aa",
+  "0x10ba090f",
+  "0x10ba1191",
+  "0x10ba20ae",
+  "0x10ba920d",
+  "0x10bae0a2",
+  "0x10baf117",
+  "0x10bb153e",
+  "0x10bb1d76",
+  "0x10bb1e34",
+  "0x10bb4628",
+  "0x10bb4713",
+  "0x10bb53a2",
+  "0x10bb6fa7",
+  "0x10bba569",
+  "0x10bbbdfb",
+  "0x10bbdcbe",
+  "0x10bc1722",
+  "0x10bc3635",
+  "0x10bc3f64",
+  "0x10bc52a0",
+  "0x10bc5b28",
+  "0x10bc5cd9",
+  "0x10bc639c",
+  "0x10bc7002",
+  "0x10bc77eb",
+  "0x10bc78d8",
+  "0x10bc973b",
+  "0x10bca15a",
+  "0x10bcb46e",
+  "0x10bcbd78",
+  "0x10bcfe08",
+  "0x10bd0dac",
+  "0x10bd2aab",
+  "0x10bd4a66",
+  "0x10bd7e14",
+  "0x10bd9940",
+  "0x10bdaf6e",
+  "0x10be07a9",
+  "0x10be096f",
+  "0x10be0b22",
+  "0x10be18b5",
+  "0x10be2329",
+  "0x10be8032",
+  "0x10be8947",
+  "0x10beb87c",
+  "0x10bed4fb",
+  "0x10bf39d2",
+  "0x10bf9062",
+  "0x10bf94e5"
+ ]
+}
