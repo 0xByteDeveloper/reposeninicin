@@ -355,14 +355,44 @@ düzeltmesi sonrası doğrusu 164) — metin düzeltildi, veri hatası yok.
 
 ---
 
-## SIRADA: V394 — SING BÖLÜMÜ (geçiş onaylı)
+## FAZ 10 — SING DERİN TARAMA + AİLE FORMÜLÜ (V394-V398)
 
-MOB %100'ün sağladığı aktarılabilir aletlerle SING'in kalan işleri:
-1. SING statik devirt tamamlama: 1.283 mutasyon sitesinin δ-boru atama tablosu
-   (V389-1b yönteminin SING aktarımı; %45→%100 modeli).
-2. SING 0x10aa tablosunun statik çözümlemesi (.UzA2 0x10aa1000-0x10aaf000, v392c).
-3. VMP394'te aile-imzası taraması (üçüncü örnek = aile-genellemesinin sınavı).
-4. MOB'un farm kapanış dersinin SING'e taşınması (doğal akış çiftliğe girmiyor —
-   statik envanterle karşılık aranacak).
+### V394-V396 — SING üç örnekle aile kanıtı
+- SING static manifest (6.832 site) + SEED=0x343c3dc2; VMP394 = VMProtect.exe'nin
+  kendisi (üçüncü örnek): aile yaz-kayıt mimarisi (6-bayt {u32 hedef, u16 değer})
+  SING ↔ VMP394 tablo (345.925 giriş) arası doğrulandı; .UzA1 = IAT (devirt katkısı 0);
+  ikiz-çiftlik keşfi (.UzA0 ↔ .UzA2); mesaj köprüsü: yığın-üretimi + statik şifreli
+  şablon (0x10ae1b4a) + karakter başına 33.934-talimat T-çevrimi.
+
+### V397 — Mesaj şifresi değer-düzeyinde KAPANDI
+- pt[j+1] = XNOR(ct[j], K[j]) · K[j+1]=(2K[j]+j+b_j) · 124/124 ileri-üretim;
+  0x10aa erken-dizisi = doğrusal bayt-yürüyüşü (V395-2 düzeltmesi); VMP394 motor =
+  C++ kütüphanesi (yorumlayıcı değil), tablo RVA'ları sentetik grid; .UzA0 "3.028 KB
+  rezerv"in %91'i okunmamış İKİZ ÇİFTLİK KODU (292.550 32-mer) — gerçek 308 KB/21 bölge.
+
+### V398 — Tohum/P kökeni + iki-yarım harita + MOB ters profili + başarı-yolu sınırı
+- **KAPALI FORM:** K[j] = NOT((ROL(SEED,j+1)&0xFFFF)+(j+1)) — 125/125; P=0xDE21E1E9 =
+  NOT(ror(bitrev(SEED),1)) birebir TÜRETİLDİ (bağımsız sabit değil); **AİLE TESTİ: MOB
+  20/20 kendi SEED'iyle** — mesaj şifresi = isim-KDF SEED'inin rotasyonu (üç boru hattı
+  tek sabitte birleşti). shld @0x10571757 (EAX=EDX=SEED, CL=çevrim+1).
+- **VMP394 tablo-sonrası 14,6 MB = İKİ YARIM:** ~6,5 MB şifreli akış + ~7,5 MB mutasyon
+  kod çiftliği (964 ada, 8,09 MB, 1.578 giriş) — SING .UzA2'nin x64 büyük kardeşi;
+  tablo RVA'ları adalara da düşmüyor (0; 42 'diğer'den 41'i imaj dışı).
+- **MOB rezerv TERS PROFİL:** ana rezerv 3.845 KB %99,4 GERÇEK AKIŞ (3.824 KB) — ikiz
+  test 0 eşleşme (tek-çiftlik mimarisi içerik-düzeyinde); aile rezervleri SING 308 KB ↔
+  MOB 3.824 KB; .retard0 (4 MB) çalışma-zamanında hiç dokunulmamış.
+- **BAŞARI-YOLU ÜÇ DENEYLE YAPISAL SINIR:** v398c (kapı kararı yerel cmp'de değil —
+  hash-as-key), v398z (12 pushfd-zorlamada savrulma — bayrak-yuvaları taşıyıcı),
+  v398y (dar ZFLO bile çağrıdan 1.423 talimat önce savrulma — son-faz çöp cmp'leri de
+  bayrak besliyor); .UzA0 0 okuma — başarı-yolu ancak orijinal .UzA0 baytlarıyla.
+- Yöntem kataloğu Y195'e ulaştı (Y192 kalibre katografi · Y193 shld-aynalı türetim ·
+  Y194 sayfa/bayt-harita ikilisi · Y195 bayrak-zorlama yoklaması).
+
+## SIRADA: V399 — KALAN DERİN İŞLER
+
+V398 V399 önerisi: (1) VMP394 mutasyon-kod çiftliğinin sistematik çözümlemesi
+(sağlık-hizalı yeniden-hizalama; handler şablon sınıflaması; x64↔x86 aile
+karşılıkları); (2) MOB .retard0 4 MB hiç-dokunulmamış bölge; (3) MOB 3.824 KB
+rezervinin faz-eşleşme tablosu; (4) SING şablon komşuluğu (0x10ae1000).
 
 Aynı disiplinle devam: her iddia kanıtla, her tur arşivle, her ders kataloğa işle.

@@ -1,0 +1,101 @@
+{
+ "hukum": "KAPANDI — K[0] ve P, isim-KDF SEED'inden türetildi; aile çapında kapalı form",
+ "shld_makinesi": {
+  "eip": "0x10571757",
+  "talimat": "shld eax, edx, cl",
+  "olay_sayisi": 29,
+  "eax_her_zaman_seed": true,
+  "edx_her_zaman_seed": true,
+  "cl": "çevrim+1 (1,2,3,...) — ilk olay cl=0 başlatma",
+  "anlam": "shld(SEED,SEED,j+1) = ROL(SEED, j+1) — 32-bit SEED dönüşü çevrim başına 1 adım"
+ },
+ "tohum_zinciri": [
+  [
+   "#135.512.122",
+   "[0x2f6e98] = SEED (shld kaynak sözcüğü)"
+  ],
+  [
+   "#135.512.128",
+   "shld(SEED,SEED,1) = 0x68787b84"
+  ],
+  [
+   "#135.513.215",
+   "add @0x10bc3a8e: 0x68787b84 + sayaç(1) = 0x68787b85"
+  ],
+  [
+   "#135.516.193",
+   "mov dx,[edi] @0x105644f2: DX = 0x7b85 (düşük-16)"
+  ],
+  [
+   "#135.516.199",
+   "not dx @0x1059f1bb + not cx @0x106068c7 + or @0x10bb1287 (De Morgan)"
+  ],
+  [
+   "#135.516.205",
+   "K[0] = 0x847a sahneleme"
+  ]
+ ],
+ "kapali_form": {
+  "ifade": "K[j] = NOT((ROL(SEED, j+1) & 0xFFFF) + (j+1)) mod 65536",
+  "sifre": "pt[m+1] = XNOR(ct[m], K[m])",
+  "sing_dogrulama": "125/125",
+  "seed_sing": "0x343c3dc2"
+ },
+ "p_turetimi": {
+  "ifade": "P = NOT(ror(bitrev(SEED), 1))",
+  "sonuc": "0xde21e1e9",
+  "v397_p": "0xde21e1e9",
+  "birebir": true,
+  "anlam": "P bağımsız 32-bit durum DEĞİL — SEED bit-akışının özyineleme görünümü; V396 \"32-bit boru zinciri\" hipotezinin somut kimliği = isim-KDF SEED'i"
+ },
+ "b_j": {
+  "ifade": "b_j = NOT(SEED bit (30-j mod 32))",
+  "dogrulama": "124/124 birebir"
+ },
+ "aile_testi_mob": {
+  "seed_mob": "0x37a93a62",
+  "dogrulama": "20/20 birebir (gecikme=0, j0=105)",
+  "hizalama": "enc[0]=ct[j0], char[0]=pt[j0+1] — SING konvansiyonuyla özdeş",
+  "mesaj_parcasi": " won't work anymore."
+ },
+ "seed_statik": {
+  "sing": "0x343c3dc2 imajda 5 kez",
+  "mob": "0x37a93a62 imajda 5 kez"
+ },
+ "y181_caprazlama": "P/SEED değerleri δ-edi-zinciri verisinde YOK (v395_sing_delta_edi_zincir.json) — δ-boru zinciri ayrı anahtar (k-zinciri EBX) kullanır; köprü shld girişindedir (SEED doğrudan)",
+ "rapor": [
+  "A) shld MAKİNESİ @0x10571757 (v397t izi, satır=talimat-öncesi):",
+  "   29 olay · EAX=EDX=SEED sabit mi: True",
+  "   CL dizisi: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]... (çevrim+1) · çevrim aralığı: 33,934 talimat (= T-çevrimi)",
+  "   ilk olay #135,478,193 (cl=0 — SEED başlatma), ilk üretim #135,512,127 (cl=1)",
+  "B) TOHUM ÜRETİM ZİNCİRİ (çevrim-0, izden + yaz-pencerden):",
+  "   #135.512.122  [0x2f6e98] = SEED (shld kaynak-sözcüğü)",
+  "   #135.512.128  shld(SEED, SEED, 1) = 0x68787b84  (= SEED<<1, bit31=0)",
+  "   #135.513.180  [0x2f6e88] = 0x68787b84 (sahneleme)",
+  "   #135.513.120  [0x2f6e8c] = 1 (sayaç j+1)",
+  "   #135.513.215  [0x2f6e8c] = 0x68787b84 + 1 = 0x68787b85 (add @0x10bc3a8e)",
+  "   #135.515.228-135.516.167  0x7b85 → 0x2f6e8c/8e/90 (üç yuvaya sahneleme)",
+  "   #135.516.193-205  De Morgan: mov dx,[edi]; not dx; not cx; or dx,cx; mov [edi+4],dx",
+  "   → K[0] = NOT(0x7b85) = 0x847a ✓",
+  "   KAPALI FORM K[0] = NOT((ROL(SEED,1)&0xFFFF)+1) = 0x847a ✓",
+  "C) KAPALI FORM DOĞRULAMASI (K[j] = NOT((ROL(SEED,j+1)&0xFFFF)+(j+1))):",
+  "   SING: 125/125 birebir — ÖZYİNELEME (K[j+1]=2K[j]+j+b_j) YERİNE TEK İFADE",
+  "D) P = 0xDE21E1E9 TÜRETİMİ (bağımsız sabit DEĞİL):",
+  "   bitrev(SEED)   = 0x43bc3c2c",
+  "   ror(·,1)       = 0x21de1e16",
+  "   NOT(·)         = 0xde21e1e9 — V397 P = 0xde21e1e9 → BİREBİR TÜRETİLDİ",
+  "   anlam: V397 özyinelemedeki periyot-32 b_j akışı = SEED bitlerinin (30-j) konumundan dönen görünümü — P ayrı bir durum kaydı DEĞİL",
+  "E) b_j DOĞRUDAN SEED-BİTLERİNDEN:",
+  "   b_j = NOT(SEED bit (30-j mod 32)): 124/124 birebir",
+  "F) AİLE TESTİ (MOB, V381-1k enc/char çiftleri + MOB SEED=0x37a93a62):",
+  "   en iyi: gecikme=0, j0=105 → 20/20 birebir — AİLE ŞİFRESİ AYNI, SADECE SEED FARKLI",
+  "   hizalama: enc[0]=ct[105] · char[0]=pt[106] (SING konvansiyonu pt[m+1]=XNOR(ct[m],K[m]) ile ÖZDEŞ) · mesaj[106:126] = \" won't work anymore.\"",
+  "G) SEED STATİK KÖKENİ (imaj sabiti):",
+  "   SING imajında 0x343c3dc2: 5 kez (statik sabit — çalışma-zamanı türetimi yok)",
+  "   MOB imajında 0x37a93a62: 5 kez (statik sabit — çalışma-zamanı türetimi yok)",
+  "",
+  "HÜKÜM: V397'nin iki açık sabiti de KAPANDI — tohum ve P, isim-KDF SEED'inin",
+  "fonksiyonları. Mesaj şifresi = SEED'in tek fonksiyonu: aile çapında kapalı form",
+  "pt[m+1] = XNOR(ct[m], NOT((ROL(SEED,m+1)&0xFFFF)+(m+1))) — SING 125/125, MOB 20/20."
+ ]
+}

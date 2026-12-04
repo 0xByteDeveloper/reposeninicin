@@ -2631,3 +2631,74 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   onları akıştan ayıramaz; tekil-32-mer filtresi jenerik kesimlerin
   yanlış-pozitifini keser. MOB'un 3.845 KB rezerv sayısı da bu testle
   yeniden sınanmalı (V398).
+
+## YÖNTEM Y192 — KALİBRE PENCERE-SAĞLIK KATOGRAFİSİ (kod/şifreli ayrımı)
+- Sorun: 'ent 7,2-7,97 = şifreli' varsayımı mutasyon-KODUNU şifreli sanıyordu;
+  V397-3'te 14,6 MB'lık tablo-sonrası bölge tek blok olarak sınıflanmıştı.
+- Çare: sınıflamayı ÖLÇÜLMÜŞ referanslara kalibre et: (a) motor kütüphanesi
+  (gerçek kod): 122-218 insn/KB, mnemonik-sağlık %82-88, ort-talimat-uzunluğu
+  4-5, ent 6,6-6,9; (b) şifreli-veri kontrol noktaları: 1-24 insn/KB, ent
+  7,69-7,79; (c) bilinen ada: karışık. Sınıflar: KOD = ≥80 insn/512B ∧ sağlık
+  ≥%70 ∧ ort-uz ≥3,0 ∧ ent ≤7,35; ŞİFRELİ = ent ≥7,55 ∧ <60 insn; GEÇİŞ =
+  kalan (alt-sınıfla: kod-benzeri/veri-benzeri/sınır). Kod pencerelerinde
+  çağrı-yoğunluğu (veri olsaydı ~0) yan-kanıt.
+- Kanıt: VMP394 tablo-sonrası 14,6 MB = İKİ YARIM: ilk ~6,5-7 MB şifreli
+  akış/veri (KOD %1-6, ŞİFRELİ %22-39) + son ~7,5 MB MUTASYON KOD ÇİFTLİĞİ
+  (KOD %76-80, 964 ada, 8,09 MB, 1.578 doğrulanmış giriş, ort 2,9
+  call/pencere) — SING .UzA2 çiftlik mimarisinin x64 büyük kardeşi.
+- Ders: büyük bilinmeyen bölgeleri sınıflamadan önce METRİĞİ kendi örnekleminden
+  kalibre et (gerçek kod + bilinen şifreli + sınır örneği); entropi tek başına
+  mutasyon-kodu ile şifreli akışı ayırmaz — talimat-yoğunluğu + uzunluk-ort +
+  sağlık üçlüsü ayırır.
+
+## YÖNTEM Y193 — SHLD-AYNALI ANAHTAR-ÇİZELGESİ TÜRETİMİ (kapalı form arayışı)
+- Sorun: V397 özyinelemesi K[j+1]=(2K[j]+j+b_j) iki serbest sabit (K[0], P)
+  bırakıyordu; kökenleri bilinmiyordu.
+- Çare: izde değerin İLK doğuş anını bul (satır k'de değer var, k-1'de yok),
+  üretici talimatı çöz: shld eax,edx,cl @0x10571757 — çevrim başına 1 kez,
+  EAX=EDX=SABİT, CL=çevrim+1 → shld(S,S,n) = ROL(S,n). Sabitin kimliğini
+  çöz (izden EAX/EDX değeri): S = 0x343c3dc2 = İSİM-KDF SEED'İ. Sayaç-ekleme
+  (add [edi+4],eax @0x10bc3a8e) ve De Morgan NOT makinesiyle birleşince
+  KAPALI FORM: K[j] = NOT((ROL(SEED,j+1)&0xFFFF)+(j+1)).
+- Kanıt: 125/125 birebir (SING); P = NOT(ror(bitrev(SEED),1)) = 0xDE21E1E9
+  birebir türetildi (P bağımsız sabit DEĞİL); b_j = NOT(SEED bit(30-j mod 32))
+  124/124; AİLE TESTİ: MOB'un V381 enc/char çiftleri kendi SEED'i
+  (0x37a93a62) ile 20/20 üretildi — aile şifresi = SEED'in rotasyonu.
+- Ders: özyinelemedeki 'periyot-32 sabit' çoğu zaman başka bir sabitin
+  (burada isim-KDF SEED'i) dönüş-görünümüdür; kapalı form bulununca tüm
+  serbest sabitler TEK kaynak-sabite bağlanır ve aile-çapında sınanabilir.
+
+## YÖNTEM Y194 — SAYFA-SAYAÇ/BAYT-HARİTA İKİLİSİ (okuma coğrafyası tamlığı)
+- Sorun: 4KB sayfa-sayaçları 'sayfa dokunuldu' der ama baytların hangisi
+  okundu bilinmez (MOB'da .retard1'in TÜM sayfaları okunmuş görünüyordu);
+  img-kanalı halkası ise yalnız son 400K okumayı tutar (erken okumalar düşer).
+- Çare: iki kanalı AMAÇLARINA göre kullan: (a) sayfa-sayaçları ≥1-okuma
+  sınırlaması için (bölüm-düzeyi dokunulmuşluk); (b) img-kanalı bayt-düzeyi
+  bitmap için (≥4KB hiç-okunmayan bölge çıkarımı) — her ikisinin PENCERE
+  sınırlarını açıkça raporla (hangi talimat-aralığını kapsıyor).
+- Kanıt: MOB .retard1: sayfa-düzeyi %100 dokunulmuş AMA bayt-düzeyi %2,37
+  okunmuş (img #118,5M-128,1M penceresi) — iki ölçüm çelişmez, farklı
+  soruları yanıtlar; ana rezerv 0x10782736-0x10b43a18 bayt-düzeyinde gerçek
+  hiç-okunmayan bölge olarak doğrulandı.
+- Ders: 'okunmamış' iddiası hangi kanalın hangi penceresiyle ölçüldüğünü
+  söylemeden raporlanmaz; sayfa-sayaç 'okunmuş' demek blok-okunmuş demek
+  değil (fail-yolu working-set'i sayfalara yayılır).
+
+## YÖNTEM Y195 — BAYRAK-ZORLAMA YOKLAMA DENEYİ (yamalanabilirlik sınırı)
+- Sorun: 'kapıyı ZF-force ile geçirebilir miyiz?' sorusu yapısal analizle
+  (V392 hash-as-key) hayırdı ama ÇALIŞMA-ZAMANI kanıtı yoktu.
+- Çare: üç koşulu deney: (a) cmp-günlükçü koşusu — karar penceresindeki
+  TÜM cmp/test operandlarıyla kayıt (yapısal karşılaştırma var mı?);
+  (b) geniş bayrak-zorlama (ZFPF: pushfd-öncesi ZF=1 + ZFLO: cmp atlama) —
+  akış doğal sonlanmadan farklı noktada savruluyor mu?; (c) dar-pencere
+  zorlama — yalnız çağrı-öncesi çöp cmp'ler + poll koşulu (akış değişmiyor
+  mu? çöp-sonucu-kullanılmıyor kanıtının son-faz teyidi).
+- Kanıt: v398c: çağrı öncesi yapısal cmp YOK (son 40 çöp-obfuscation);
+  v398z: 12 pushfd-zorlamada savrulma (#139.707.612, doğaldan 1,6M erken,
+  FETCH-UNMAPPED 0x0f3b6785) — VM bayrak-yuvaları TAŞIYICI akış; .UzA0'a
+  0 okuma; v398y: dar ZFLO çöp cmp'lerde akışı değiştirmez (birebir).
+  → 'kapı biti' TEK-BİT olarak yok: karar çözülen talimat akışının kendisi.
+- Ders: yamalanabilirlik sorusu deneysel olarak kapatılabilir: karar-yoklama
+  (cmp coğrafyası) + pertürbasyon-duyarlılığı (geniş zorlama) + etkisizlik
+  (dar zorlama) üçlüsü 'yama-yolu var mı' sorusunun üç yönünü de ölçer;
+  savrulma NOKTASI hangi bayrakların taşıyıcı olduğunun ilk işaretidir.

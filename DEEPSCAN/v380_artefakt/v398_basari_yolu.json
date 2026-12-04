@@ -1,0 +1,55 @@
+{
+ "kosu_v398c": {
+  "cmp_kayit": 42740,
+  "cagri_oncesi_yapisal_cmp": 22537,
+  "poll_pencere_kayit": 1,
+  "determinizm": "crash #141.315.897 birebir (v396a/v397t ile)"
+ },
+ "kosu_v398z": {
+  "pencere": "#139.7M-#141.32M ZFPF+ZFLO",
+  "bitis": "?",
+  "crash": "?",
+  "erken_savrulma": 0,
+  "uza0_img_okuma": 1,
+  "hukum": "geniş ZF-force VM'i 12 zorlamada düşürdü — bayrak-yuvaları taşıyıcı akış"
+ },
+ "kosu_v398y": {
+  "pencere": "#141.30-141.32M ZFLO-only (ZFPF yok)",
+  "zf_zorlama_log": 8,
+  "bitis": "#141,306,362 (529,5s)",
+  "crash": "FETCH-UNMAPPED 0x327d285c",
+  "dogal_cagridan_fark": "1.423 talimat ÖNCE savrulma (çağrı hiç gerçekleşmedi)",
+  "uza0_img_okuma": 1,
+  "hukum": "dar ZFLO bile savrulmaya yol açtı — son-faz \"çöp\" cmp'leri bayrak besliyor (pushfd üzerinden VM dispatch'ine); V392 \"sonuç-kullanılmıyor\" bulgusu sentinel-cmp'e özeldi; poll koşuluna ulaşılamadı"
+ },
+ "sentez": [
+  "kapı kararı yerel cmp değil — hash-as-key: yanlış özet → yanlış anahtar → çözülemeyen faz",
+  "VM bayrak-yuvaları VE son-faz cmp'leri TAŞIYICI akış — geniş zorlama 12 pushfd'de, dar zorlama çağrıdan 1.423 talimat önce savrulma; \"kapı biti\" tek-bit olarak yok",
+  ".UzA0 ikiz çiftliği bayrak-manipülasyonuyla erişilemez (0 okuma)",
+  "başarı-yolu yalnız orijinal .UzA0 baytlarıyla — bu kopyada yapısal sınır (V392 hükmü çalışma-zamanı kanıtıyla kapatıldı)"
+ ],
+ "rapor": [
+  "A) v398c (doğal akış, cmp-günlükçü) — KAPI KARAR COĞRAFYASI:",
+  "   42,740 cmp/test (#141.0-141.316M) · çağrı öncesi 42,727 · sonrası 13",
+  "   çağrı-öncesi son 40 cmp op dağılımı: {'test si': 3, 'test edi': 3, 'cmp bh': 2, 'cmp cx': 2, 'test sp': 2, 'cmp dx': 2}",
+  "   yapısal-sabit karşılaştırmalar (çağrı öncesi): 22537 — var",
+  "   poll-döngüsü penceresi kayıt: 1",
+  "      #141309654 0x0x1000029d: cmp byte ptr [edi + 0x20000], 0 · edi=0x0 → hedef 0x0x20000",
+  "B) v398z (ZFPF+ZFLO geniş pencere) — SONUÇ:",
+  "   pushfd ZF-zorlaması (log görünür): 12 · mesaj olayı: YOK",
+  "   img kayıt: 1 · .UzA0 içinde: 1 ([[48031, '0x101deec0', 4]])",
+  "   .UzA0 sayfa-sayaçları: 1 sayfa okundu (1 okuma)",
+  "C) v398y (dar ZFLO, ZFPF yok) — SONUÇ:",
+  "   ZF-zorlama (log görünür): 8",
+  "   olay: KOŞU-SONU",
+  "   img kayıt: 1 · .UzA0 içinde: 1",
+  "D) SENTEZ — BAŞARI-YOLU YAPISAL SINIRI:",
+  "   1) Kapı kararı yerel cmp'de DEĞİL (v398c: çağrı öncesi yapısal karşılaştırma yok;",
+  "      son 40 cmp çöp-obfuscation — V392 hash-as-key modeli çalışma-zamanında doğrulandı)",
+  "   2) VM bayrak-yuvaları taşıyıcı akış (v398z: 12 pushfd-zorlamada savrulma —",
+  "      \"kapı biti\" tek-bit olarak YOK; karar çözülen talimat akışının KENDİSİ)",
+  "   3) .UzA0 ikiz çiftliği bayrak-manipülasyonuyla erişilemez (v398z: 0 okuma)",
+  "   → Başarı-yolu ancak ORİJİNAL (çatlak-öncesi) .UzA0 baytlarıyla girilebilir:",
+  "     yanlış özet → yanlış anahtar → çözülemeyen faz. Bu kopyada yapısal sınır."
+ ]
+}

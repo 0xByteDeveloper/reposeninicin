@@ -1,0 +1,452 @@
+{
+ "bolge": {
+  "lo": "0x239fc2",
+  "hi": "0x10f0e00",
+  "boyut": 15429182
+ },
+ "pencere_sinif": {
+  "GECIS": 25396,
+  "SIFRELI": 9596,
+  "KOD": 25277
+ },
+ "kod_kaplama_bayt": 8093440,
+ "ada_sayisi": 964,
+ "adalar": [
+  [
+   "0x9a4ac2",
+   "0x9d4ac2",
+   196608
+  ],
+  [
+   "0xacd5c2",
+   "0xae96c2",
+   114944
+  ],
+  [
+   "0xaa0ec2",
+   "0xabc4c2",
+   112128
+  ],
+  [
+   "0xf942c2",
+   "0xfadbc2",
+   104704
+  ],
+  [
+   "0xa401c2",
+   "0xa58cc2",
+   101120
+  ],
+  [
+   "0xb6d1c2",
+   "0xb84bc2",
+   96768
+  ],
+  [
+   "0xa07fc2",
+   "0xa1e8c2",
+   92416
+  ],
+  [
+   "0xf544c2",
+   "0xf6a9c2",
+   91392
+  ],
+  [
+   "0x9dc4c2",
+   "0x9f23c2",
+   89856
+  ],
+  [
+   "0xcc13c2",
+   "0xcd72c2",
+   89856
+  ],
+  [
+   "0xf2c9c2",
+   "0xf41fc2",
+   87552
+  ],
+  [
+   "0xb934c2",
+   "0xba89c2",
+   87296
+  ],
+  [
+   "0xf6b6c2",
+   "0xf7fec2",
+   83968
+  ],
+  [
+   "0x9543c2",
+   "0x967dc2",
+   80384
+  ],
+  [
+   "0xe77ec2",
+   "0xe8acc2",
+   77312
+  ],
+  [
+   "0x10670c2",
+   "0x1079cc2",
+   76800
+  ],
+  [
+   "0xdebac2",
+   "0xdfdfc2",
+   75008
+  ],
+  [
+   "0x10886c2",
+   "0x109a8c2",
+   74240
+  ],
+  [
+   "0x9880c2",
+   "0x999fc2",
+   73472
+  ],
+  [
+   "0xd7ecc2",
+   "0xd902c2",
+   71168
+  ],
+  [
+   "0xb412c2",
+   "0xb526c2",
+   70656
+  ],
+  [
+   "0xa2f5c2",
+   "0xa3ffc2",
+   68096
+  ],
+  [
+   "0xdb8ec2",
+   "0xdc94c2",
+   67072
+  ],
+  [
+   "0xe3a6c2",
+   "0xe4a8c2",
+   66048
+  ],
+  [
+   "0xea9bc2",
+   "0xeb9dc2",
+   66048
+  ],
+  [
+   "0xa882c2",
+   "0xa97fc2",
+   64768
+  ],
+  [
+   "0x974fc2",
+   "0x9848c2",
+   63744
+  ],
+  [
+   "0xb528c2",
+   "0xb61fc2",
+   63232
+  ],
+  [
+   "0xc3a3c2",
+   "0xc498c2",
+   62720
+  ],
+  [
+   "0xf14bc2",
+   "0xf23cc2",
+   61696
+  ],
+  [
+   "0x10475c2",
+   "0x10566c2",
+   61696
+  ],
+  [
+   "0xb1d4c2",
+   "0xb2c4c2",
+   61440
+  ],
+  [
+   "0xcd75c2",
+   "0xce63c2",
+   60928
+  ],
+  [
+   "0x9f97c2",
+   "0xa07dc2",
+   58880
+  ],
+  [
+   "0xffa6c2",
+   "0x10088c2",
+   57856
+  ],
+  [
+   "0xa66dc2",
+   "0xa746c2",
+   55552
+  ],
+  [
+   "0xda9bc2",
+   "0xdb74c2",
+   55552
+  ],
+  [
+   "0xdfe1c2",
+   "0xe0b7c2",
+   54784
+  ],
+  [
+   "0xaf6cc2",
+   "0xb041c2",
+   54528
+  ],
+  [
+   "0xece9c2",
+   "0xedbdc2",
+   54272
+  ],
+  [
+   "0xe17dc2",
+   "0xe24fc2",
+   53760
+  ],
+  [
+   "0xa201c2",
+   "0xa2d2c2",
+   53504
+  ],
+  [
+   "0xe968c2",
+   "0xea39c2",
+   53504
+  ],
+  [
+   "0xbc82c2",
+   "0xbd51c2",
+   52992
+  ],
+  [
+   "0xae9dc2",
+   "0xaf69c2",
+   52224
+  ],
+  [
+   "0x9475c2",
+   "0x953fc2",
+   51712
+  ],
+  [
+   "0xb10ac2",
+   "0xb1d1c2",
+   50944
+  ],
+  [
+   "0x10a29c2",
+   "0x10ae7c2",
+   48640
+  ],
+  [
+   "0xe253c2",
+   "0xe30fc2",
+   48128
+  ],
+  [
+   "0x1079ec2",
+   "0x10857c2",
+   47360
+  ]
+ ],
+ "boy_dagilimi": {
+  ">=64KB": 25,
+  "16-64KB": 132,
+  "4-16KB": 109,
+  "1-4KB": 144,
+  "<1KB": 554
+ },
+ "giris_nokta_sayisi": 1578,
+ "giris_iceren_ada": 674,
+ "bfs_7178fc": {
+  "talimat": 24,
+  "kenar": 2,
+  "dokundugu_ada": 2,
+  "mnemonik": {
+   "push": 6,
+   "mov": 5,
+   "call": 3,
+   "shl": 2,
+   "pushfq": 1,
+   "add": 1,
+   "movabs": 1,
+   "shr": 1,
+   "xor": 1,
+   "and": 1,
+   "lea": 1,
+   "cmp": 1
+  }
+ },
+ "tuketim_adaylari": {
+  "word_r4": 165,
+  "add6_mov_komsu": 93,
+  "imul6": 30
+ },
+ "tuketim_butun_kalip": 0,
+ "tablo_rva_uyelik": {
+  "diğer": 42,
+  ".text": 1521
+ },
+ "tablo_rva_ada_isabeti": 0,
+ "rapor": [
+  "A) PENCERE-SAĞLIK KATOGRAFİSİ (512-bayt pencere, 256 ilerleme):",
+  "   KOD pencerelerinde çağrı yoğunluğu: ort 2.9 call/pencere (veri olsaydı ~0 olurdu)",
+  "   60,269 pencere · KOD 25,277 (%41.94) · ŞİFRELİ 9,596 (%15.92) · GEÇİŞ 25,396 (%42.14)",
+  "   kaplama: KOD ≈ 6.47 MB · ŞİFRELİ ≈ 2.46 MB · GEÇİŞ ≈ 6.50 MB",
+  "B) ADA ENVANTERİ (bitişik KOD pencereleri, ≤1 pencere boşlukla birleşme):",
+  "   964 ada · toplam 8,093,440 bayt kod (%52.46 bölge kaplaması)",
+  "   en büyük 12 ada:",
+  "      0x09a4ac2-0x09d4ac2 (196,608 bayt)",
+  "      0x0acd5c2-0x0ae96c2 (114,944 bayt)",
+  "      0x0aa0ec2-0x0abc4c2 (112,128 bayt)",
+  "      0x0f942c2-0x0fadbc2 (104,704 bayt)",
+  "      0x0a401c2-0x0a58cc2 (101,120 bayt)",
+  "      0x0b6d1c2-0x0b84bc2 (96,768 bayt)",
+  "      0x0a07fc2-0x0a1e8c2 (92,416 bayt)",
+  "      0x0f544c2-0x0f6a9c2 (91,392 bayt)",
+  "      0x09dc4c2-0x09f23c2 (89,856 bayt)",
+  "      0x0cc13c2-0x0cd72c2 (89,856 bayt)",
+  "      0x0f2c9c2-0x0f41fc2 (87,552 bayt)",
+  "      0x0b934c2-0x0ba89c2 (87,296 bayt)",
+  "   boyut dağılımı: {'>=64KB': 25, '16-64KB': 132, '4-16KB': 109, '1-4KB': 144, '<1KB': 554}",
+  "C) ADA-İÇİ GİRİŞ NOKTALARI (prolog taraması):",
+  "   doğrulanmış giriş noktası: 1578 · giriş içeren ada: 674/964",
+  "D) 0x7178fc ADA-ZİNCİRİ BFS (sağlık-filtreli):",
+  "   çözümlenen talimat: 24 · çağrı/zıplama kenarı: 2",
+  "   adres aralığı: 0x0630984-0x0717900",
+  "   mnemonik (ilk 10): [('push', 6), ('mov', 5), ('call', 3), ('shl', 2), ('pushfq', 1), ('add', 1), ('movabs', 1), ('shr', 1), ('xor', 1), ('and', 1)]",
+  "   BFS'nin dokunduğu ada sayısı: 2/964",
+  "E) TÜKETİM TALİMATI AVI (tüm adalarda — aile yaz-kayıt tüketicisi):",
+  "   word_r4: 165 aday · ilk 3: [('0x9b695d', 'movzx eax, word ptr [rsp + 4]'), ('0x9c05b0', 'mov bp, word ptr [r9 + rdx*2 + 4]'), ('0xae3336', 'mov cx, word ptr [rdx + r8 + 4]')]",
+  "   add6_mov_komsu: 93 aday · ilk 3: [('0x9cd376', 'add r8, 6'), ('0xadc815', 'add r8, 6'), ('0xab05da', 'add di, 6')]",
+  "   imul6: 30 aday · ilk 3: [('0xc1a253', 'imul eax, dword ptr [rcx + 0x3b1e9f99], 0xad8796c8'), ('0xd10cae', 'imul rax, qword ptr [rax + 0x69], 0x59d6f72c'), ('0x33b25a', 'imul ebp, dword ptr [rip - 0x276254b4], -0x60')]",
+  "   BÜTÜN-KALIP (mov r,[r]; mov r16,[r+4]; add r,6): 0 — YOK",
+  "F) TABLO RVA BÖLÜM-ÜYELİĞİ + ADA SINIRLARINA DÜŞÜŞ:",
+  "   1,563 tekil RVA: {'diğer': 42, '.text': 1521}",
+  "   .qWo içindekiler: 0 · tablo-sonrası bölgede: 0",
+  "   tablo-sonrasına düşen RVA yok"
+ ],
+ "mb_bant_profili": {
+  "+0MB": {
+   "KOD": 55,
+   "SIFRELI": 1600,
+   "GECIS": 2441
+  },
+  "+1MB": {
+   "KOD": 53,
+   "SIFRELI": 920,
+   "GECIS": 3123
+  },
+  "+2MB": {
+   "KOD": 166,
+   "SIFRELI": 1421,
+   "GECIS": 2509
+  },
+  "+3MB": {
+   "KOD": 227,
+   "SIFRELI": 1376,
+   "GECIS": 2493
+  },
+  "+4MB": {
+   "KOD": 191,
+   "SIFRELI": 1332,
+   "GECIS": 2573
+  },
+  "+5MB": {
+   "KOD": 190,
+   "SIFRELI": 1446,
+   "GECIS": 2460
+  },
+  "+6MB": {
+   "KOD": 189,
+   "SIFRELI": 1394,
+   "GECIS": 2513
+  },
+  "+7MB": {
+   "KOD": 3260,
+   "SIFRELI": 19,
+   "GECIS": 817
+  },
+  "+8MB": {
+   "KOD": 3282,
+   "SIFRELI": 1,
+   "GECIS": 813
+  },
+  "+9MB": {
+   "KOD": 3167,
+   "SIFRELI": 22,
+   "GECIS": 907
+  },
+  "+10MB": {
+   "KOD": 3132,
+   "SIFRELI": 33,
+   "GECIS": 931
+  },
+  "+11MB": {
+   "KOD": 3215,
+   "SIFRELI": 7,
+   "GECIS": 874
+  },
+  "+12MB": {
+   "KOD": 3229,
+   "SIFRELI": 11,
+   "GECIS": 856
+  },
+  "+13MB": {
+   "KOD": 3228,
+   "SIFRELI": 7,
+   "GECIS": 861
+  },
+  "+14MB": {
+   "KOD": 1738,
+   "SIFRELI": 7,
+   "GECIS": 1180
+  }
+ },
+ "gecis_alt_sinif": {
+  "kod-benzeri (yoğun-mutasyon)": 500,
+  "sınır": 1934,
+  "veri-benzeri": 22917
+ },
+ "iki_yarim": {
+  "yarim_1": "0x239fc2-0x8dbfc2 (~6,5-7 MB): şifreli akış/veri yarımı — KOD %1-6 · ŞİFRELİ %22-39 · veri-benzeri GEÇİŞ %60-76",
+  "yarim_2": "0x8dbfc2-0x10f0e00 (~7,5 MB): MUTASYON KOD ÇİFTLİĞİ — KOD %76-80 · ŞİFRELİ ~%0 · 964 adanın ezici çoğunluğu",
+  "anlam": "V397-3 'sanallaştırılmış baytkod/şifreli akış' tek-blok tanımı DÜZELTİLDİ: bölge = şifreli akış yarımı + mutasyon-kod çiftliği yarımı — SING .UzA2 çiftlik mimarisinin x64 büyük kardeşi (aile mimarisi üçüncü örnekte)",
+  "kod_yarimi_baslangic": "0x939fc2"
+ },
+ "rva_diger_42": {
+  "ornekler": [
+   "0x242948b",
+   "0x48d4e05",
+   "0xa95cb18",
+   "0xf482444",
+   "0x1024648d",
+   "0x2252e080",
+   "0x234566f4",
+   "0x3cbc0346",
+   "0x4166dbf7",
+   "0x41bd7ba4"
+  ],
+  "imaj_disi": 41,
+  "anlam": "grid-üretilmiş adreslerin bir kısmı imajın tamamen dışında — sentetik-RVA kanıtı güçlendi"
+ },
+ "zincir_7178fc": {
+  "adim_1": "0x7178fc: push rcx/rbp/rsi/rdi; call 0x630984; call 0x45f405; call 0x43d3ff; call 0x5f3c7b; call 0x4e1136 — çok-çağrılı alt-yordam bağlayıcı",
+  "adim_2": "0x630984: pushfq; add [rsp+8],0x1adc9b; push r15; movabs rbp,...; call 0x6be635 — mutasyon handler gövdesi (VM bayrak-kaydı + sabit-karıştırma)",
+  "not": "BFS doğrusal-tarama hizalama sınırı nedeniyle yalnız 24 talimat; zincir elle doğrulandı — 0x7178fc gerçek çiftlik girişi"
+ }
+}

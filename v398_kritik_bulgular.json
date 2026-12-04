@@ -1,0 +1,151 @@
+{
+ "surum": "V398",
+ "tarih": "2026-12-04",
+ "kosular": {
+  "v398c_cmp_logcu": {
+   "sure_sn": 577,
+   "kanal": "cmp/test günlükçüsü #141.0-141.316M (42.740 kayıt) + keylog #140M+ (43.539)",
+   "determinizm": "crash #141.315.897 birebir (v396a/v397t/v398c)"
+  },
+  "v398z_genis_zf": {
+   "sure_sn": 531,
+   "kanal": "ZFPF+ZFLO #139.7-141.32M + img filtre .UzA0",
+   "sonuc": "12 pushfd-zorlamada savrulma #139.707.612 (doğaldan 1.608.285 erken) · .UzA0 img-okuma 0"
+  },
+  "v398y_dar_zf": {
+   "pencere": "#141.30-141.32M ZFLO-only (ZFPF yok)",
+   "zf_zorlama_log": 8,
+   "bitis": "#141,306,362 (529,5s)",
+   "crash": "FETCH-UNMAPPED 0x327d285c",
+   "dogal_cagridan_fark": "1.423 talimat ÖNCE savrulma (çağrı hiç gerçekleşmedi)",
+   "uza0_img_okuma": 1,
+   "hukum": "dar ZFLO bile savrulmaya yol açtı — son-faz \"çöp\" cmp'leri bayrak besliyor (pushfd üzerinden VM dispatch'ine); V392 \"sonuç-kullanılmıyor\" bulgusu sentinel-cmp'e özeldi; poll koşuluna ulaşılamadı"
+  }
+ },
+ "gorev1_tohum_p_kokeni": {
+  "hukum": "TAM KAPANDI — pencere genişletmesi gerekmedi; tohum ve P isim-KDF SEED'inin fonksiyonları",
+  "shld_makinesi": {
+   "eip": "0x10571757",
+   "talimat": "shld eax, edx, cl",
+   "olay": 29,
+   "eax_edx_her_zaman_seed": true,
+   "cl": "çevrim+1",
+   "anlam": "shld(SEED,SEED,n) = ROL(SEED,n) — 32-bit SEED dönüşü çevrim başına 1 adım"
+  },
+  "tohum_zinciri": [
+   "#135.512.122 [0x2f6e98] = SEED (shld kaynak-sözcüğü)",
+   "#135.512.128 shld(SEED,SEED,1) = 0x68787b84",
+   "#135.513.215 add @0x10bc3a8e: +sayaç(1) → 0x68787b85",
+   "#135.516.193-205 De Morgan (not dx/not cx/or) → K[0]=0x847a"
+  ],
+  "kapali_form": {
+   "ifade": "K[j] = NOT((ROL(SEED, j+1) & 0xFFFF) + (j+1)) mod 65536",
+   "sing_dogrulama": "125/125 birebir",
+   "seed_sing": "0x343c3dc2 (= isim-KDF SEED'i, imajda 5 kez statik)"
+  },
+  "p_turetimi": {
+   "ifade": "P = NOT(ror(bitrev(SEED), 1))",
+   "deger": "0xDE21E1E9",
+   "birebir": true,
+   "anlam": "P bağımsız 32-bit durum DEĞİL — SEED bit-akışının özyineleme görünümü; V396 32-bit boru zinciri hipotezinin somut kimliği = isim-KDF SEED'i"
+  },
+  "b_j": {
+   "ifade": "b_j = NOT(SEED bit (30-j mod 32))",
+   "dogrulama": "124/124"
+  },
+  "aile_testi": {
+   "mob_seed": "0x37a93a62",
+   "dogrulama": "20/20 birebir (V381-1k enc/char çiftleri, j0=105, SING konvansiyonuyla özdeş)",
+   "aile_formulu": "pt[m+1] = XNOR(ct[m], NOT((ROL(SEED_aile,m+1)&0xFFFF)+(m+1)))",
+   "anlam": "mesaj şifresi aile algoritması — anahtar çizelgesi isim-KDF SEED'inin rotasyonu; üç boru hattı (isim-KDF, mesaj, b-seçici) tek sabitte birleşti"
+  },
+  "y181_caprazlama": "P/SEED δ-edi-zinciri verisinde yok — δ-hattı bu köprüden geçmiyor; köprü shld girişinde (SEED doğrudan)"
+ },
+ "gorev2_vmp394_ada_harita": {
+  "hukum": "İKİ-YARIM COĞRAFYA — V397-3 tek-blok tanımı düzeltildi",
+  "pencere_sinif": {
+   "KOD": 25277,
+   "SIFRELI": 9596,
+   "GECIS": 25396
+  },
+  "iki_yarim": {
+   "yarim_1": "0x239fc2-0x8dbfc2 (~6,5-7 MB): şifreli akış/veri yarımı — KOD %1-6 · ŞİFRELİ %22-39 · veri-benzeri GEÇİŞ %60-76",
+   "yarim_2": "0x8dbfc2-0x10f0e00 (~7,5 MB): MUTASYON KOD ÇİFTLİĞİ — KOD %76-80 · ŞİFRELİ ~%0 · 964 adanın ezici çoğunluğu",
+   "anlam": "V397-3 'sanallaştırılmış baytkod/şifreli akış' tek-blok tanımı DÜZELTİLDİ: bölge = şifreli akış yarımı + mutasyon-kod çiftliği yarımı — SING .UzA2 çiftlik mimarisinin x64 büyük kardeşi (aile mimarisi üçüncü örnekte)",
+   "kod_yarimi_baslangic": "0x939fc2"
+  },
+  "ada_envanteri": {
+   "ada_sayisi": 964,
+   "toplam_kod_bayt": 8093440,
+   "giris_noktasi": 1578,
+   "en_buyuk_ada": [
+    [
+     "0x9a4ac2",
+     "0x9d4ac2",
+     196608
+    ],
+    [
+     "0xacd5c2",
+     "0xae96c2",
+     114944
+    ],
+    [
+     "0xaa0ec2",
+     "0xabc4c2",
+     112128
+    ]
+   ]
+  },
+  "tuketim_talimati": {
+   "butun_kalip": 0,
+   "hukum": "adalarda da YOK — dürüst sınır: tüketim bağlam-göstericileriyle (C++ vektör) veya sanallaştırılmış kodda"
+  },
+  "tablo_rva": {
+   "uye": {
+    "diğer": 42,
+    ".text": 1521
+   },
+   "ada_isabeti": 0,
+   "imaj_disi_42": "42 'diğer' RVA'dan 41'i imajın tamamen dışında — sentetik-grid kanıtı güçlendi"
+  },
+  "zincir_7178fc": {
+   "adim_1": "0x7178fc: push rcx/rbp/rsi/rdi; call 0x630984; call 0x45f405; call 0x43d3ff; call 0x5f3c7b; call 0x4e1136 — çok-çağrılı alt-yordam bağlayıcı",
+   "adim_2": "0x630984: pushfq; add [rsp+8],0x1adc9b; push r15; movabs rbp,...; call 0x6be635 — mutasyon handler gövdesi (VM bayrak-kaydı + sabit-karıştırma)",
+   "not": "BFS doğrusal-tarama hizalama sınırı nedeniyle yalnız 24 talimat; zincir elle doğrulandı — 0x7178fc gerçek çiftlik girişi"
+  }
+ },
+ "gorev3_mob_rezerv": {
+  "hukum": "MOB ana rezervi %99+ GERÇEK AKIŞ — SING’in tersi profili; ikiz-kod bulaşması YOK (tek-çiftlik mimarisi içerik-düzeyinde doğrulandı)",
+  "y191_ikiz_testi": {
+   "eslesme32_tekil": 0,
+   "anlam": "MOB'da ikiz çiftlik kopyası YOK — tek-çiftlik mimarisi içerik-düzeyinde doğrulandı"
+  },
+  "ana_rezerv": {
+   "kod_orani": 0.55,
+   "gercek_akis_kb": 3824,
+   "kod_ayak_izi_kb": 21
+  },
+  "retard1_genel_kod_ayak_izi_kb": 865,
+  "sing_karsilastirma": {
+   "sing": "3.028 KB → %91 ikiz kod + 308 KB gerçek",
+   "mob": "3.845 KB → %0.55 kod + 3,824 KB gerçek",
+   "aile_rezervleri": "SING 308 KB ↔ MOB 3.824 KB (12×) — MOB tam-donanımlı, SING tembel-kilitli"
+  },
+  "kapasite": "~7.123 site potansiyeli (yürütülen 462'ye karşılık)",
+  "yan_bulgu": ".retard0 (4 MB) img kanalında 0 okuma — çalışma-zamanında hiç dokunulmamış (V399)"
+ },
+ "gorev4_basari_yolu": {
+  "hukum": "BAŞARI-YOLU YAPISAL SINIRI ÜÇ DENEYLE KAPATILDI",
+  "v398c_karar_yoklama": "çağrı öncesi yapısal cmp YOK (son 40 çöp-obfuscation) — hash-as-key çalışma-zamanında doğrulandı",
+  "v398z_perturbasyon": "12 pushfd-zorlamada savrulma (#139.707.612) — VM bayrak-yuvaları taşıyıcı akış; kapı biti tek-bit olarak YOK",
+  "v398y_etkisizlik": "dar ZFLO bile savrulmaya yol açtı — son-faz \"çöp\" cmp'leri bayrak besliyor (pushfd üzerinden VM dispatch'ine); V392 \"sonuç-kullanılmıyor\" bulgusu sentinel-cmp'e özeldi; poll koşuluna ulaşılamadı",
+  "uza0": ".UzA0 ikiz çiftliği bayrak-manipülasyonuyla erişilemez — 0 okuma",
+  "sonuc": "başarı-yolu ancak orijinal (çatlak-öncesi) .UzA0 baytlarıyla — yanlış özet → yanlış anahtar → çözülemeyen faz"
+ },
+ "yontemler": [
+  "Y192 kalibre pencere-sağlık katografisi (kod/şifreli ayrımı)",
+  "Y193 shld-aynalı anahtar-çizelgesi türetimi (kapalı form)",
+  "Y194 sayfa-sayıç/bayt-harita ikilisi (okuma coğrafyası tamlığı)",
+  "Y195 bayrak-zorlama yoklama deneyi (yamalanabilirlik sınırı)"
+ ]
+}
