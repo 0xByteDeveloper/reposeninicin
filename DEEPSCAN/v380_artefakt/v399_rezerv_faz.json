@@ -1,0 +1,178 @@
+{
+ "fazlar": [
+  {
+   "ad": "F0 init (EP→süpürme-başı)",
+   "lo": 0,
+   "hi": 556704
+  },
+  {
+   "ad": "F1 özet-süpürme+VM ana işi",
+   "lo": 556704,
+   "hi": 127477355
+  },
+  {
+   "ad": "F2 kimlik-sorgu-2+şablon-imleci",
+   "lo": 127477355,
+   "hi": 128029202
+  },
+  {
+   "ad": "F3 masaüstü-sorgusu",
+   "lo": 128029202,
+   "hi": 128097875
+  },
+  {
+   "ad": "F4 user32-yükleme",
+   "lo": 128097875,
+   "hi": 128120014
+  },
+  {
+   "ad": "F5 isim-KDF+mesaj-üretimi",
+   "lo": 128120014,
+   "hi": 128141565
+  },
+  {
+   "ad": "F6 MessageBoxW-fail",
+   "lo": 128141565,
+   "hi": 128145477
+  },
+  {
+   "ad": "F7 temizlik/çıkış",
+   "lo": 128145477,
+   "hi": 128178817
+  }
+ ],
+ "supurme": {
+  "sayfa": 1618,
+  "ilk": 556704,
+  "son": 120327841,
+  "doruk_bant": 21
+ },
+ "sicak_sayfa": 44,
+ "faz_bolge_pencere": {
+  "F1 özet-süpürme+VM ana işi|.retard1/soğuk (süpürme-kapsamlı)": 90988,
+  "F1 özet-süpürme+VM ana işi|.retard1/S-box": 93191,
+  "F1 özet-süpürme+VM ana işi|.retard1/sıcak-çiftlik+akış": 187852,
+  "F1 özet-süpürme+VM ana işi|.rsrc": 233,
+  "F2 kimlik-sorgu-2+şablon-imleci|.retard1/soğuk (süpürme-kapsamlı)": 810,
+  "F2 kimlik-sorgu-2+şablon-imleci|.retard1/sıcak-çiftlik+akış": 18909,
+  "F3 masaüstü-sorgusu|.retard1/soğuk (süpürme-kapsamlı)": 1343,
+  "F3 masaüstü-sorgusu|.retard1/sıcak-çiftlik+akış": 3398,
+  "F4 user32-yükleme|.retard1/soğuk (süpürme-kapsamlı)": 836,
+  "F4 user32-yükleme|.retard1/sıcak-çiftlik+akış": 256,
+  "F5 isim-KDF+mesaj-üretimi|.retard1/soğuk (süpürme-kapsamlı)": 770,
+  "F5 isim-KDF+mesaj-üretimi|.retard1/sıcak-çiftlik+akış": 35,
+  "F6 MessageBoxW-fail|.retard1/soğuk (süpürme-kapsamlı)": 145,
+  "F7 temizlik/çıkış|.retard1/soğuk (süpürme-kapsamlı)": 1229,
+  "F7 temizlik/çıkış|.retard1/sıcak-çiftlik+akış": 5
+ },
+ "sablon_okuma_pencere": 252,
+ "bolge_ilk_faz": {
+  ".retard1/soğuk (süpürme-kapsamlı)": {
+   "insn": 57,
+   "sayfa": "0x1061c000"
+  },
+  ".retard1/sıcak-çiftlik+akış": {
+   "insn": 24516,
+   "sayfa": "0x106cf000"
+  },
+  ".retard0 (uygunuk katmanı)": {
+   "insn": 50110,
+   "sayfa": "0x1017c000"
+  },
+  ".retard1/S-box": {
+   "insn": 556709,
+   "sayfa": "0x1075d000"
+  },
+  "PE-başlık": {
+   "insn": 1475245,
+   "sayfa": "0x10000000"
+  },
+  ".reloc": {
+   "insn": 117899719,
+   "sayfa": "0x10c01000"
+  },
+  ".rsrc": {
+   "insn": 118821999,
+   "sayfa": "0x10c02000"
+  }
+ },
+ "gercek_rezerv_MOB": {
+  "ikiz": 860,
+  "gercek_blok": 134,
+  "gercek_kb": 536,
+  "yapisal": 25
+ },
+ "gercek_rezerv_SING": {
+  "ikiz": 748,
+  "gercek_blok": 73,
+  "gercek_kb": 292,
+  "yapisal": 25
+ },
+ "rapor": [
+  "A) FAZ TABLOSU (olay işaretleyicileri — v399a/b deterministik koşular):",
+  "   F0 init (EP→süpürme-başı)        #          0-#    556,704 (556,704 talimat)",
+  "   F1 özet-süpürme+VM ana işi       #    556,704-#127,477,355 (126,920,651 talimat)",
+  "   F2 kimlik-sorgu-2+şablon-imleci  #127,477,355-#128,029,202 (551,847 talimat)",
+  "   F3 masaüstü-sorgusu              #128,029,202-#128,097,875 (68,673 talimat)",
+  "   F4 user32-yükleme                #128,097,875-#128,120,014 (22,139 talimat)",
+  "   F5 isim-KDF+mesaj-üretimi        #128,120,014-#128,141,565 (21,551 talimat)",
+  "   F6 MessageBoxW-fail              #128,141,565-#128,145,477 (3,912 talimat)",
+  "   F7 temizlik/çıkış                #128,145,477-#128,178,817 (33,340 talimat)",
+  "",
+  "B) SÜPÜRME ZAMAN ÇİZELGESİ (sayfa-harita v399b):",
+  "   süpürücü (0x10721d6d) ilk-dokunduğu sayfa: 1618/1.713",
+  "   zaman: #556,704 (0x105d9000) → #120,327,841 (0x10604000)",
+  "   bant başına yeni sayfa (1M talimat): {0: 8, 1: 14, 2: 14, 3: 14, 4: 9, 5: 14, 6: 15, 7: 13, 8: 13, 9: 12, 10: 14, 11: 14} ... {115: 5, 116: 11, 117: 11, 118: 5, 119: 10, 120: 3}",
+  "   dolu bant sayısı: 121 · en yoğun: 21 (16 sayfa)",
+  "   sıcak sayfa (>4700 okuma): 44",
+  "   · S-box sayfası 0x1075d000: 7,016,057 okuma (7M özet araması) ✓",
+  "",
+  "C) REZERV↔FAZ EŞLEŞME TABLOSU (bölge sınıfı × faz — okuma sayısı):",
+  "   img kanalı penceresi (#118.56M+ — son 400K okuma) faz×bölge:",
+  "      F1 özet-süpürme+VM ana işi       × .retard1/S-box                    : 93,191",
+  "      F1 özet-süpürme+VM ana işi       × .retard1/soğuk (süpürme-kapsamlı) : 90,988",
+  "      F1 özet-süpürme+VM ana işi       × .retard1/sıcak-çiftlik+akış       : 187,852",
+  "      F1 özet-süpürme+VM ana işi       × .rsrc                             : 233",
+  "      F2 kimlik-sorgu-2+şablon-imleci  × .retard1/soğuk (süpürme-kapsamlı) : 810",
+  "      F2 kimlik-sorgu-2+şablon-imleci  × .retard1/sıcak-çiftlik+akış       : 18,909",
+  "      F3 masaüstü-sorgusu              × .retard1/soğuk (süpürme-kapsamlı) : 1,343",
+  "      F3 masaüstü-sorgusu              × .retard1/sıcak-çiftlik+akış       : 3,398",
+  "      F4 user32-yükleme                × .retard1/soğuk (süpürme-kapsamlı) : 836",
+  "      F4 user32-yükleme                × .retard1/sıcak-çiftlik+akış       : 256",
+  "      F5 isim-KDF+mesaj-üretimi        × .retard1/soğuk (süpürme-kapsamlı) : 770",
+  "      F5 isim-KDF+mesaj-üretimi        × .retard1/sıcak-çiftlik+akış       : 35",
+  "      F6 MessageBoxW-fail              × .retard1/soğuk (süpürme-kapsamlı) : 145",
+  "      F7 temizlik/çıkış                × .retard1/soğuk (süpürme-kapsamlı) : 1,229",
+  "      F7 temizlik/çıkış                × .retard1/sıcak-çiftlik+akış       : 5",
+  "   · mesaj şablonu 0x10ba4c6b okumaları (pencerede): 252 · ilk (123269222, '0x10ba4c6b')",
+  "   tam-koşu (sayfa-harita): bölge sınıfının İLK-dokunuş fazı:",
+  "      .retard1/soğuk (süpürme-kapsamlı) : ilk #57 (0x1061c000) → F0 init (EP→süpürme-başı)",
+  "      .retard1/sıcak-çiftlik+akış       : ilk #24,516 (0x106cf000) → F0 init (EP→süpürme-başı)",
+  "      .retard0 (uygunuk katmanı)        : ilk #50,110 (0x1017c000) → F0 init (EP→süpürme-başı)",
+  "      .retard1/S-box                    : ilk #556,709 (0x1075d000) → F1 özet-süpürme+VM ana işi",
+  "      PE-başlık                         : ilk #1,475,245 (0x10000000) → F1 özet-süpürme+VM ana işi",
+  "      .reloc                            : ilk #117,899,719 (0x10c01000) → F1 özet-süpürme+VM ana işi",
+  "      .rsrc                             : ilk #118,821,999 (0x10c02000) → F1 özet-süpürme+VM ana işi",
+  "",
+  "D) GERÇEK-REZERV NİCELEMESİ (tam-bölüm 32-mer kaynağı, uint64):",
+  "   MOB .retard0 ↔ TÜM .retard1: kaynak 7,013,152 bayt",
+  "      İKİZ 860 blok · GERÇEK-REZERV 134 blok = 536 KB · yapısal 25",
+  "      en büyükler: 0x10190000-101d2000 (264KB) · 0x103ca000-103e2000 (96KB) · 0x101d4000-101de000 (40KB) · 0x10186000-1018d000 (28KB) · 0x10180000-10185000 (20KB)",
+  "   SING .UzA0 ↔ TÜM .UzA2: kaynak 7,274,928 bayt",
+  "      İKİZ 748 blok · GERÇEK-REZERV 73 blok = 292 KB · yapısal 25",
+  "      en büyükler: 0x103bd000-103df000 (136KB) · 0x101ec000-101fa000 (56KB) · 0x101e1000-101e7000 (24KB) · 0x101fb000-101fe000 (12KB) · 0x101dc000-101de000 (8KB)",
+  "",
+  "E) HÜKÜM — REZERV↔FAZ TABLOSU (nihai):",
+  "   | bölge | F0 | F1(özet) | F2-F7 | toplam-koşu |",
+  "   | PE-başlık+reloc+rsrc | — | süpürme (her bayt 1×) | — | 2.349 bayt |",
+  "   | .retard1 soğuk | — | süpürme (her bayt 1×) | — | ~6,9 MB |",
+  "   | .retard1 sıcak (44 sayfa) | kurulum | süpürme+çalışma | yoğun | çiftlik+akış+S-box |",
+  "   | .retard0 | 1×4B (#50,110) | 0 | 0 | UYKU KATMANI |",
+  "   | .retard0 gerçek-rezerv (536 KB) | 0 | 0 | 0 | HİÇBİR FAZDA OKUNMUYOR |",
+  "   V398-3 düzeltmesi: \"3.824 KB rezerv\" = süpürme-kapsamlı soğuk bölge (özет",
+  "   her baytını bir kez okudu) — tüketilmeyen akış DEĞİL; gerçek bekleyen",
+  "   katman .retard0: İKİZ 860 blok (3.440 KB, .retard1 kopyası) + GERÇEK-",
+  "   REZERV 134 blok = 536 KB + yapısal 25 — SING .UzA0 ile aynı mimari",
+  "   (SING: 748 ikiz + 73 gerçek = 292 KB ↔ MOB: 860 ikiz + 134 gerçek = 536 KB)."
+ ]
+}

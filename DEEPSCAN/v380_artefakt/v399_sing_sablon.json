@@ -1,0 +1,187 @@
+{
+ "dogrulama": {
+  "statik_runtime_birebir": true,
+  "sifre_uyum": "125/125",
+  "yuksek_bayt_sifir": true
+ },
+ "sayfa": {
+  "ent_ort_sablon": 5.634001826628863,
+  "ent_ort_once": 5.400424459222501,
+  "ent_ort_sonra": 5.602260885459241,
+  "uzunluk_alani": []
+ },
+ "devam_h1": {
+  "yazdirilabilir": "0/32",
+  "hukum": "yok"
+ },
+ "tarama": {
+  ".UzA2": {
+   "aday": 15,
+   "liste": [
+    {
+     "va": "0x10ae1b4a",
+     "j0": 0,
+     "kosu": 125,
+     "metin": "ile corrupted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. "
+    },
+    {
+     "va": "0x10ae1b5a",
+     "j0": 8,
+     "kosu": 117,
+     "metin": "upted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. This fil"
+    },
+    {
+     "va": "0x10ae1b6a",
+     "j0": 16,
+     "kosu": 109,
+     "metin": "his program has been manipulated and maybe\nit's infected by a Virus or cracked. This file won't "
+    },
+    {
+     "va": "0x10ae1b7a",
+     "j0": 24,
+     "kosu": 101,
+     "metin": "ram has been manipulated and maybe\nit's infected by a Virus or cracked. This file won't work any"
+    },
+    {
+     "va": "0x10ae1b8a",
+     "j0": 32,
+     "kosu": 93,
+     "metin": "been manipulated and maybe\nit's infected by a Virus or cracked. This file won't work anymore."
+    },
+    {
+     "va": "0x10ae1b9a",
+     "j0": 40,
+     "kosu": 85,
+     "metin": "ipulated and maybe\nit's infected by a Virus or cracked. This file won't work anymore."
+    },
+    {
+     "va": "0x10ae1baa",
+     "j0": 48,
+     "kosu": 77,
+     "metin": " and maybe\nit's infected by a Virus or cracked. This file won't work anymore."
+    },
+    {
+     "va": "0x10ae1bba",
+     "j0": 56,
+     "kosu": 69,
+     "metin": "be\nit's infected by a Virus or cracked. This file won't work anymore."
+    },
+    {
+     "va": "0x10ae1bca",
+     "j0": 64,
+     "kosu": 61,
+     "metin": "infected by a Virus or cracked. This file won't work anymore."
+    },
+    {
+     "va": "0x10ae1bda",
+     "j0": 72,
+     "kosu": 53,
+     "metin": " by a Virus or cracked. This file won't work anymore."
+    },
+    {
+     "va": "0x10ae1bea",
+     "j0": 80,
+     "kosu": 45,
+     "metin": "rus or cracked. This file won't work anymore."
+    },
+    {
+     "va": "0x10ae1bfa",
+     "j0": 88,
+     "kosu": 37,
+     "metin": "racked. This file won't work anymore."
+    },
+    {
+     "va": "0x10ae1c0a",
+     "j0": 96,
+     "kosu": 29,
+     "metin": "This file won't work anymore."
+    },
+    {
+     "va": "0x10ae1c1a",
+     "j0": 104,
+     "kosu": 21,
+     "metin": "e won't work anymore."
+    },
+    {
+     "va": "0x10b8c78a",
+     "j0": 3,
+     "kosu": 19,
+     "metin": "ialization error %d"
+    }
+   ]
+  },
+  ".UzA0": {
+   "aday": 0,
+   "liste": []
+  }
+ },
+ "rezerv_kesisim": 0,
+ "rapor": [
+  "A) ŞABLON DOĞRULAMASI (statik dosya, bağımsız kod):",
+  "   statik==runtime: True · şifre 125/125 · yüksek-bayt=0: True",
+  "   çözüm: 'File corrupted! This'... (pt[1..125]; pt[0]=\"F\" tohum aşamasından — V398-1)",
+  "",
+  "B) 0x10ae1000 SAYFASI YAPISAL HARİTASI (4 KB):",
+  "   64B-blok entropi profili (satır=+0x000..+0xC00, sütun=+0x00..+0xC0):",
+  "      5.75 5.81 5.46 5.15   (+0x0000)",
+  "      5.16 5.45 5.11 5.46   (+0x0100)",
+  "      5.18 5.14 5.29 5.09   (+0x0200)",
+  "      5.09 5.02 4.99 5.18   (+0x0300)",
+  "      4.97 5.27 5.35 5.46   (+0x0400)",
+  "      5.31 5.28 5.13 5.36   (+0x0500)",
+  "      5.08 5.24 5.51 5.29   (+0x0600)",
+  "      5.30 5.33 5.06 5.32   (+0x0700)",
+  "      5.58 5.79 5.75 5.84   (+0x0800)",
+  "      5.75 5.71 5.84 5.74   (+0x0900)",
+  "      5.56 5.70 5.77 5.84   (+0x0a00)",
+  "      5.57 5.68 5.75 5.88   (+0x0b00)",
+  "      5.78 5.09 5.20 5.31   (+0x0c00)",
+  "      5.38 5.42 5.84 5.78   (+0x0d00)",
+  "      5.71 5.75 5.74 5.84   (+0x0e00)",
+  "      5.75 5.72 5.72 5.78   (+0x0f00)",
+  "   ŞABLON (252 B)  : ent 6.588 · sıfır-bayt %0.0 · u16 sıfır 0/126 · 0xFFFF 0",
+  "   öncesi          : ent 7.426 · sıfır-bayt %4.8 · u16 sıfır 32/1445 · 0xFFFF 7",
+  "   sonrası         : ent 7.699 · sıfır-bayt %2.9 · u16 sıfır 6/477 · 0xFFFF 0",
+  "   şablon öncesi 12 u16: 2749 7976 f43f aecc c1e5 330e 8893 696d 6d27 51e7 276d 3d84",
+  "   şablon (ilk 6):       7bec f766 ee71 dc07 b828 70fc",
+  "   şablon sonrası 12 u16: 8b49 007d 4166 e2d3 8149 08c5 0000 4900 d2c1 4dc0 bf0f 66d5",
+  "   uzunluk-alanı adayı (126/125/127 u16, öncesi 64B): YOK",
+  "",
+  "C) DEVAM HİPOTEZİ (H1): şablondan sonra K[126+] ile akış devam ediyor mu?",
+  "   126..157 birimleri: yazdırılabilir 0/32 → DEVAM YOK — blok şablonda bitiyor",
+  "   ilk 8 çözüm: ['0x9429', '0x3e3f', '0x3d63', '0x1559', '0x6fdd', '0xd462', '0xb8cb', '0x3813']",
+  "",
+  "D) YENİDEN-BAŞLARMA TARAMASI (H2) — sayfa (4 KB), j0=0:",
+  "   sayfa j0=0 (tam bölüm taranır, aşağıda filtre): 2 aday (pencere 16, eşik %80)",
+  "E) GENİŞ TARAMA (.UzA2 + .UzA0 tam, j0=0..127):",
+  "   .UzA2 j0=0: 2 aday (pencere 16, eşik %80)",
+  "   .UzA2 j0=0 toplam aday: 2 · sayfa içi: 1",
+  "      0x10ae1b4a j0=0 koşu=125: \"ile corrupted! This program has been manipulated and maybe\\nit's \"",
+  "   .UzA2 j0=0..127: 15 aday (pencere 16, eşik %80)",
+  "      0x10ae1b4a j0=0 koşu=125: \"ile corrupted! This program has been manipulated and maybe\\nit's infected\"",
+  "      0x10ae1b5a j0=8 koşu=117: \"upted! This program has been manipulated and maybe\\nit's infected by a Vi\"",
+  "      0x10ae1b6a j0=16 koşu=109: \"his program has been manipulated and maybe\\nit's infected by a Virus or c\"",
+  "      0x10ae1b7a j0=24 koşu=101: \"ram has been manipulated and maybe\\nit's infected by a Virus or cracked. \"",
+  "      0x10ae1b8a j0=32 koşu=93: \"been manipulated and maybe\\nit's infected by a Virus or cracked. This fil\"",
+  "      0x10ae1b9a j0=40 koşu=85: \"ipulated and maybe\\nit's infected by a Virus or cracked. This file won't \"",
+  "      0x10ae1baa j0=48 koşu=77: \" and maybe\\nit's infected by a Virus or cracked. This file won't work any\"",
+  "      0x10ae1bba j0=56 koşu=69: \"be\\nit's infected by a Virus or cracked. This file won't work anymore.\"",
+  "      0x10ae1bca j0=64 koşu=61: \"infected by a Virus or cracked. This file won't work anymore.\"",
+  "      0x10ae1bda j0=72 koşu=53: \" by a Virus or cracked. This file won't work anymore.\"",
+  "      0x10ae1bea j0=80 koşu=45: \"rus or cracked. This file won't work anymore.\"",
+  "      0x10ae1bfa j0=88 koşu=37: \"racked. This file won't work anymore.\"",
+  "      0x10ae1c0a j0=96 koşu=29: \"This file won't work anymore.\"",
+  "      0x10ae1c1a j0=104 koşu=21: \"e won't work anymore.\"",
+  "      0x10b8c78a j0=3 koşu=19: 'ialization error %d'",
+  "   .UzA0 j0=0..127: 0 aday (pencere 16, eşik %80)",
+  "",
+  "F) .UzA0 GERÇEK AKIŞ-REZERVİ KESİŞİMİ (V397-4 21 bölge):",
+  "   adaylardan rezerv bölgesine düşen: 0",
+  "",
+  "G) SENTEZ:",
+  "   - şablon j0=0 taramasında yeniden bulundu mu: True (yöntem sağlaması)",
+  "   - .UzA2 toplam statik mesaj adayı: 15",
+  "   - .UzA0 toplam statik mesaj adayı: 0",
+  "   - H1 devam: yok · sayfa uzunluk-alanı: YOK"
+ ]
+}

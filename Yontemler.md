@@ -2702,3 +2702,100 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   (cmp coğrafyası) + pertürbasyon-duyarlılığı (geniş zorlama) + etkisizlik
   (dar zorlama) üçlüsü 'yama-yolu var mı' sorusunun üç yönünü de ölçer;
   savrulma NOKTASI hangi bayrakların taşıyıcı olduğunun ilk işaretidir.
+
+## YÖNTEM Y196 — BİLİNEN-DÜZLEM STATİK ŞİFRE-TARAMASI (kapalı form → koşusuz keşif)
+- Sorun: şifreli akış bloklarını bulmak için koşu yapmak gerekiyordu (V396
+  şablonu çevrim-differansiyeliyle bulunmuştu); kapalı form bilindikten sonra
+  bile 'imajda başka şifreli mesaj var mı' sorusu açık kaldı.
+- Çare: kapalı form biliniyorsa TÜM olası blokları koşusuz tara: her u16
+  ofsetinden (İKİ PARİTE) × her K-ofisi j0'dan (0..127+) 16-birim çözümle;
+  yazdırılabilir-UTF16 penceresi (yüksek bayt=0 ∧ ASCII/CR/LF/TAB) ≥%80 →
+  aday; adayı 192+ birime uzat, ÖN-EK koşu uzunluğuyla raporla. DEDUP
+  kapsama-tabanlı olmalı (uzun koşunun içinde/ucundaki kısa adayları ele;
+  yön-bağımlı fark düşürmesi tuzak: v399_4'ün ilk koşusu düşük adresli
+  adayları yuttu).
+- Kanıt: SING .UzA2'de 6 statik mesaj bloğu (5 YENİ: 'The procedure entry
+  point %c...' · 'The ordinal %d...' · 'Initialization error %d' · 'A debugger
+  has been found...' · 'Sorry, this application cannot run under a Virtual
+  Machine.') — hepsi j0=0 (blok-başına K yeniden-başlar), ilk karakter
+  tohum'dan (pt[0] formül dışı); MOB .retard1'de aynı 6 mesaj (3'ü TEK
+  parite!). Blok öncesi u16 = taban|mesaj-ID (SING 0x3d80+ID · MOB 0x3a20+ID;
+  Δtaban=0x360; ID: 3=debugger 4=file-corrupted 11=init 17=vm 22=procedure/
+  ordinal) — mesaj-tablosu işaretleyicisi. .UzA0/.retard0'da statik mesaj YOK.
+- Ders: bir şifre ailesinin kapalı formu çözüldüğü an, 'koşu-kanalı beklemek'
+  gereksizleşir — statik tarama tüm envanteri çıkarır; parite ve K-ofisi
+  uzayını kapsamazsan sistemli olarak blok kaçırırsın (MOB'un 3 mesajı tek
+  paritedeydi).
+
+## YÖNTEM Y197 — BİLİNEN-AÇIK-METİN ct-ARAMASI (metin biliniyorsa blok anında bulunur)
+- Sorun: derin-ofisli bloklar (MOB mesajı j0=105'te) ofis-taramasının
+  penceresinin dışında kalabilir; j0 uzayı büyük.
+- Çare: metin biliniyorsa ct DETERMİNİSTİKTİR: ct[m] = XNOR(pt[m+1], K[j0+m])
+  — her j0 için ct bayt-dizisini üret ve DOSYADA bytes.find ile ara (C-hızı;
+  parite bağımsız). j0=0..2047 taraması 6 mesaj × dosya ≈ dakikalar altı.
+- Kanıt: MOB'un 6 statik şablonu tam konumlarıyla bulundu (file-corrupted
+  0x10ba4c6b · debugger 0x1075e620 · procedure 0x10768e00 · ordinal
+  0x105ac74e · init 0x1056de19 · vm 0x10b7be17 — 3'ü tek-hizalı); SING↔MOB
+  6/6 mesaj metni BİREBİR (yalnız SEED farklı).
+- Ders: 'şifreli şablon nerede' sorusu, şifre + bilinen-metin ikilisiyle
+  tamamen statik çözülür; çalışma-zamanı iz-kanalı yalnız TÜKETİM zamanını
+  gösterir (ilk imleç okuması #123.27M), varlığı değil.
+
+## YÖNTEM Y198 — BÖLGE-FİLTRELİ ÇOKLU İMG-RİNG + SAYFA-HARİTA (tam-koşu okuma coğrafyası)
+- Sorun: img-ring (a) tek menzil filtresiyle sınırlıydı, (b) halka taşması
+  eski kayıtları siliyordu → 'pencere-relatif hiç-okunmuyor' bulguları tam
+  koşuya taşınmıyordu (V398-3'ün .retard0/rezerv iddiaları #118.5M+ penceresine
+  göreydi); sayfa sayaçları zaman eksenini vermiyordu.
+- Çare: (a) emülatöre İKİNCİ bölge-filtreli img-ring ekle (pasif kayıt —
+  determinizm korunur; kanal kanal v378m↔v399a↔v399b 5/5 birebir); (b)
+  SAYFA-HARİTA kanalı: sayfa → (ilk insn, son insn, sayaç, ilk eip, son eip)
+  — tüm-imaj okuma coğrafyasının ZAMAN+KİMLİK ekseni; (c) hedef bölgeye
+  özgü küçük-beklenen halkalar + tam koşu bütçesi.
+- Kanıt: v399a ring1 (.retard0): TAM KOŞUDA tek okuma #50,110 @0x1017cf20
+  (4B, değer 0) — 'hiç dokunulmamış' tam-koşu kanıtına yükseldi; v399a ring2
+  (ana rezerv): 529.780 tekil bayt okuması #83.4-91.8M (16 talimat/bayt
+  doğrusal) — V398-3'ün '3.824 KB hiç-okunmuyor' bulgusu PENCERE-RELAFTİ:
+  rezerv kuyruğu özet-süpürmesiyle bir kez okunuyormuş; sayfa-harita:
+  1.668 sayfanın TAM 4.096'şar okuması = .retard1'in her baytı tam bir kez.
+- Ders: 'hiç okunmuyor' iddiası halka-penceresiyle sınırlıdır — tam-koşu
+  kanıtı için bölge-filtreli halka (taşma riski yok çünkü bölge dar) veya
+  sayfa-harita gerekir; pasif kanca kanalları determinizmi bozmaz (yalnız
+  kayıt ekler) — aynı koşuda birden çok bölge sorgulanabilir.
+
+## YÖNTEM Y199 — SÜPÜRÜCÜ-KİMLİĞİ + ÖZET MAKİNESİ ÇÖZÜMLEMESİ (sayfa-harita eip grubu)
+- Sorun: 'bölge bir kez taranmış' bilgisi kimin, neden taramadığını söylemez;
+  özet mi çözme mi tüketim mi ayrımı gerekir.
+- Çare: sayfa-haritanın ilk/son EIP alanlarını grupla → baskın okuyucu;
+  okuyucu gövdesini çözümle (movzx esi,[eax] @0x10721d6d) ve zincirin devamı
+  (0x105813c2) ile tam makineyi kur; okuma-boyut/liklik desenleriyle kapsam
+  doğrula (S-box sayfası 7,016,057 okuma = 7M bayt × dword araması).
+- Kanıt: MOB özet makinesi: esi = S[b xor cl] (S-box 0x1075d7e0, 256 dword);
+  ecx = (ecx>>8) xor esi xor 0x23824eda; eax++; edx--; VM-dispatch'le örülmüş
+  16-talimat adım; kapsam = PE-başlık 632 B + .retard1 7.077.888 B + .reloc
+  1.484 B + .rsrc 233 B (=korunan yükün tamamı; .retard0/.text/.rdata/.data
+  HARİÇ) — koşunun ~%88'i bu geçiş; .retard0'ın süpürme-dışı oluşu katman
+  ayrımını kanıtlar.
+- Ders: 'bir kez okunan bölge' = özet geçişi olabilir; okuyucu EIP'si + gövde
+  çözümlemesi niyeti (bütünlük özeti) ve kapsamı (hangi bölümler korunuyor)
+  çıkarır — bu, rezerv/tüketim sınıflamasının temel girdisidir.
+
+## YÖNTEM Y200 — GİRİŞ-TOHUMLU SAĞLIK-HİZALAMA + İMZA SINIFLAMASI (mutasyon çiftliği)
+- Sorun: pencere-taraması (256-grid) mutasyon kodunun GERÇEK talimat sınırlarını
+  vermez; grid-hizalı doğrusal çözümleme sağlık/yapı ölçümlerini düşürür,
+  yazıcı-handler gibi kısa desenleri kaçırabilir.
+- Çare: prolog taramasıyla bulunan giriş noktalarından İLERİ çözümleme (gerçek
+  sınırlar); sağlık karşılaştır (giriş-akışı %85,2 vs pencere eşiği %70);
+  imza = junk-bayrak-ayıklı mnemonic+operand-şekli dizisi (ilk 12); aile
+  kümeleme + yapısal aileler (pushfq-oranı, çağrı-yoğunluğu).
+- Kanıt: VMP394 çiftliği tamamen yer-başına mutasyonlu: 1.578 girişten 1.551
+  tekil imza (1.541 singleton!) — en büyük aile 14 üye; yapısal aile pushfq:
+  353 handler (%22, 0x630984 tarzı); giriş & 0xFF düzgün-dağılımlı (yalnız 5'i
+  grid-0) — gerçek sınırlar grid'den bağımsız; x86 yazıcı-şekli (mov r,[r];
+  mov r16,[r+4]; add r,6; mov [r],r16) x64 çiftlikte YOK (dürüst negatif:
+  aile bağlantısı yazıcı-düzeyine uzanmıyor); junk sözlükleri farklı: x86 aile
+  cmc/clc/stc (%6-12,5), x64 VMP394 yığın-aritmetik çöpü (shl [rsp],imm ·
+  mov r8b,imm · xchg [rsp+r64-imm],rax) — amaç aynı (anlamsız-op ekleme).
+- Ders: mutasyon çiftliğini sınıflarken TAM-İMZA eşleşmesi bekleme (mutasyon
+  imzayı da çeşitlendirir) — yapısal özellikler (pushfq-oranı, junk-türü,
+  çağrı-şekli) aileyi taşır; negatif sonuç da raporlanır: desen yokluğu,
+  mimari farkın kanıtıdır.

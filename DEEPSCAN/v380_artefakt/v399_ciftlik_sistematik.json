@@ -1,0 +1,274 @@
+{
+ "ada": {
+  "sayi": 964,
+  "bayt": 8093440
+ },
+ "hizalama": {
+  "giris": 1578,
+  "kaplama_oran": 0.0058095198086351415,
+  "akis_saglik": 0.852100715114303
+ },
+ "shader_aile": {
+  "tekil": 1551,
+  "en_buyuk": [
+   {
+    "uye": 14,
+    "imza": [
+     "push_r",
+     "call_i"
+    ],
+    "ilk": "0x5aa230"
+   },
+   {
+    "uye": 4,
+    "imza": [
+     "push_r",
+     "movabs_ri",
+     "push_m",
+     "popfq",
+     "mov_rm",
+     "lea_rm",
+     "ret"
+    ],
+    "ilk": "0x6870b1"
+   },
+   {
+    "uye": 3,
+    "imza": [
+     "push_r",
+     "mov_rr",
+     "call_i"
+    ],
+    "ilk": "0x6210d7"
+   },
+   {
+    "uye": 3,
+    "imza": [
+     "push_r",
+     "xchg_mr",
+     "push_m",
+     "popfq",
+     "lea_rm",
+     "ret"
+    ],
+    "ilk": "0x4c560a"
+   },
+   {
+    "uye": 3,
+    "imza": [
+     "push_r",
+     "pushfq",
+     "movabs_ri",
+     "call_i"
+    ],
+    "ilk": "0x2ddef0"
+   },
+   {
+    "uye": 2,
+    "imza": [
+     "push_r",
+     "movabs_ri",
+     "call_i",
+     "push_m",
+     "popfq",
+     "lea_rm",
+     "ret"
+    ],
+    "ilk": "0x5aaa79"
+   },
+   {
+    "uye": 2,
+    "imza": [
+     "push_r",
+     "shr_mi",
+     "xchg_mr",
+     "push_m",
+     "popfq",
+     "lea_rm",
+     "ret"
+    ],
+    "ilk": "0x4e1d1a"
+   },
+   {
+    "uye": 2,
+    "imza": [
+     "push_r",
+     "call_i",
+     "push_m",
+     "popfq",
+     "lea_rm",
+     "ret"
+    ],
+    "ilk": "0x520cc3"
+   },
+   {
+    "uye": 2,
+    "imza": [
+     "push_r",
+     "pushfq",
+     "movabs_ri",
+     "mov_mi",
+     "mov_rm",
+     "call_i"
+    ],
+    "ilk": "0x5b5e7f"
+   },
+   {
+    "uye": 2,
+    "imza": [
+     "push_r",
+     "movabs_ri",
+     "call_i"
+    ],
+    "ilk": "0x81b9da"
+   }
+  ],
+  "pushfq": 353
+ },
+ "x64_x86": {
+  "yazici": 0,
+  "tuketici": 0,
+  "x64_junk_ort": 0.0004594423320659062,
+  "x86_ref": {
+   "MOB yazıcı 0x10781cf3": 0.125,
+   "MOB süpürücü 0x10721d6d": 0.0625,
+   "MOB özet-devam 0x105813c2": 0.125,
+   "SING F3-1": 0.0,
+   "SING F3-2": 0.0,
+   "VMP394 x64 (1.578 giriş ort)": 0.0004594423320659062
+  }
+ },
+ "rapor": [
+  "A) ADA ENVANTERİ YENİDEN-ÜRETİMİ (Y192 — v398_2 sağlaması):",
+  "   964 ada · 8,093,440 bayt (v398_2: 964 ada · 8.093.440 bayt) ✓ BİREBİR",
+  "",
+  "B) SAĞLIK-HİZALI YENİDEN-HİZALAMA (giriş-tohumlu ileri çözümleme):",
+  "   doğrulanmış giriş: 1578 (v398_2: 1.578) ✓",
+  "   giriş & 0xFF en çok: [(220, 13), (210, 13), (223, 13)] · 0'a denk gelen: 5 · %16 hizalı: 104",
+  "   giriş-tohumlu akış toplam kaplama: 48,907 talimat-başı · ada baytlarına oran: %0.6",
+  "   giriş-akışı ort sağlık: %85.2 (pencere taraması eşiği ≥%70 — doğrusal taramanın üzerinde)",
+  "",
+  "C) HANDLER ŞABLON SINIFLAMASI (ilk 16 talimat, junk-ayıklı imza):",
+  "   tekil imza: 1,551 · ≥2 üyeli aile: 10 · _singleton: 1,541",
+  "   en büyük 10 şablon ailesi:",
+  "        14 üye · ilk: 0x05aa230 · push_r, call_i...",
+  "         4 üye · ilk: 0x06870b1 · push_r, movabs_ri, push_m, popfq, mov_rm, lea_rm...",
+  "         3 üye · ilk: 0x06210d7 · push_r, mov_rr, call_i...",
+  "         3 üye · ilk: 0x04c560a · push_r, xchg_mr, push_m, popfq, lea_rm, ret...",
+  "         3 üye · ilk: 0x02ddef0 · push_r, pushfq, movabs_ri, call_i...",
+  "         2 üye · ilk: 0x05aaa79 · push_r, movabs_ri, call_i, push_m, popfq, lea_rm...",
+  "         2 üye · ilk: 0x04e1d1a · push_r, shr_mi, xchg_mr, push_m, popfq, lea_rm...",
+  "         2 üye · ilk: 0x0520cc3 · push_r, call_i, push_m, popfq, lea_rm, ret...",
+  "         2 üye · ilk: 0x05b5e7f · push_r, pushfq, movabs_ri, mov_mi, mov_rm, call_i...",
+  "         2 üye · ilk: 0x081b9da · push_r, movabs_ri, call_i...",
+  "   pushfq içeren handler (ilk 8 talimat): 353 — 0x630984 ailesi",
+  "   ort talimat uzunluğu: 4.93 bayt (motor kütüphanesi referansı: 4-5)",
+  "",
+  "D) x64↔x86 AİLE KARŞILIKLARI:",
+  "   d1) x86 yazıcı-handler x64 karşılığı (giriş-akışlarında):",
+  "      x64 yazıcı-handler: 0 — V398-2 doğrusal tarama: 0",
+  "      tablo-tüketici 3'lü şekli (mov r,[r]; mov r16,[r+4]; add r,6): 0 handler",
+  "   d2) yapısal özellik karşılaştırması (x64 adalar ↔ x86 aile):",
+  "      taraf             | junk-bayrak oranı | pushfq | örnek",
+  "      MOB yazıcı 0x10781cf3              | % 12.5            |     0  |",
+  "      MOB süpürücü 0x10721d6d            | %  6.2            |     0  |",
+  "      MOB özet-devam 0x105813c2          | % 12.5            |     0  |",
+  "      SING F3-1                          | %  0.0            |     0  |",
+  "      SING F3-2                          | %  0.0            |     0  |",
+  "      VMP394 x64 (1.578 giriş ort)       | %  0.0            |   353  |",
+  "",
+  "E) 0x7178fc → 0x630984 → 0x6be635 ZİNCİRİ (tam gövde):",
+  "   --- 0x7178fc (bağlayıcı (çok-çağrılı)) ---",
+  "      0x07178fc: push      rcx",
+  "      0x07178fd: push      rbp",
+  "      0x07178fe: push      rsi",
+  "      0x07178ff: push      rdi",
+  "      0x0717900: call      0x630984  → hedef 0x630984",
+  "      0x0717905: call      0x45f405  → hedef 0x45f405",
+  "      0x071790a: push      rcx",
+  "      0x071790b: call      0x43d3ff  → hedef 0x43d3ff",
+  "      0x0717910: mov       rbp, r14",
+  "      0x0717913: neg       r14w",
+  "      0x0717917: mov       r14, rbp",
+  "      0x071791a: or        ebp, 0x1e261784",
+  "      0x0717920: mov       bpl, 0xb5",
+  "      0x0717923: jns       0x7896df",
+  "      0x0717929: call      0x5f3c7b  → hedef 0x5f3c7b",
+  "      0x071792e: push      r14",
+  "      0x0717930: not       byte ptr [rsp]",
+  "      0x0717934: test      byte ptr [rsp], 0xf",
+  "      0x0717939: xchg      qword ptr [rsp + rdi - 0x6df31380], rax",
+  "      0x0717941: mov       r10, qword ptr [rsp + 0x50]",
+  "   --- 0x630984 (handler gövdesi (pushfq ailesi)) ---",
+  "      0x0630984: pushfq    ",
+  "      0x0630985: add       qword ptr [rsp + 8], 0x1adc9b",
+  "      0x063098e: push      r15",
+  "      0x0630990: movabs    rbp, 0x3c81719b9f26cc8f",
+  "      0x063099a: mov       rsi, rbp",
+  "      0x063099d: push      rbp",
+  "      0x063099e: shl       byte ptr [rsp], 0xb6",
+  "      0x06309a3: mov       rcx, qword ptr [rsp + 0x18]",
+  "      0x06309a8: mov       rcx, qword ptr [rcx]",
+  "      0x06309ab: shr       si, 0x81",
+  "      0x06309af: mov       rdi, qword ptr [rsp]",
+  "      0x06309b4: xor       edi, 0xc73e179c",
+  "      0x06309ba: call      0x6be635  → hedef 0x6be635",
+  "      0x06309bf: mov       r11, qword ptr [rsp + r10*4 - 0xef960]",
+  "      0x06309c7: xchg      qword ptr [rsp + rbp*2 - 0x1f5a7f0e], rbx",
+  "      0x06309cf: mov       r15, qword ptr [rsp + r11 - 0xfad3f7b]",
+  "      0x06309d7: je        0x316d8a",
+  "      0x06309dd: je        0x6bf051",
+  "      0x06309e3: bswap     r8",
+  "      0x06309e6: add       dword ptr [rsp + r11*2 - 0x1f5a7f26], 0xe121b8b6",
+  "      0x06309f2: call      0x6cc5a6  → hedef 0x6cc5a6",
+  "      0x06309f7: call      0x6f2fb0  → hedef 0x6f2fb0",
+  "      0x06309fc: movsxd    rdi, edi",
+  "      0x06309ff: lea       r10, [r10*4 - 0x35c14344]",
+  "      0x0630a07: mov       qword ptr [rsp + rdi - 0x4680430b], rdx",
+  "      0x0630a0f: lea       rdi, [r10 + rdi - 0x2a742e1e]",
+  "      0x0630a17: push      r10",
+  "      0x0630a19: shl       qword ptr [rsp], 0xba",
+  "      0x0630a1f: test      rdi, 0x3c0ba036",
+  "      0x0630a26: push      0x1b881fa8",
+  "      0x0630a2b: mov       dword ptr [rsp], r10d",
+  "      0x0630a30: lea       rdi, [rdi + rdi*4 + 0x3c2251b8]",
+  "      0x0630a38: add       qword ptr [rsp + 0x10], -0x483587",
+  "      0x0630a41: mov       rdx, rdi",
+  "      0x0630a44: cmp       di, 0xa3b3",
+  "      0x0630a49: push      0x57a52718",
+  "      0x0630a4e: setb      dl",
+  "      0x0630a51: call      0x680785  → hedef 0x680785",
+  "      0x0630a56: push      r11",
+  "      0x0630a58: mov       rbp, qword ptr [rsp + 0x20]",
+  "      0x0630a5d: mov       qword ptr [rsp + 0x20], rdx",
+  "      0x0630a62: movabs    r11, 0x55a759aad120fc2c",
+  "      0x0630a6c: push      r15",
+  "      0x0630a6e: call      0x6f2134  → hedef 0x6f2134",
+  "      0x0630a73: not       dl",
+  "      0x0630a75: call      0x783ebe  → hedef 0x783ebe",
+  "      0x0630a7a: movsx     r12d, r12b",
+  "      0x0630a7e: jle       0x549a17",
+  "   --- 0x6be635 (iç çağrı hedefi) ---",
+  "      0x06be635: shl       rbp, 0xb2",
+  "      0x06be639: and       rdi, qword ptr [rsp + 8]",
+  "      0x06be63e: lea       rcx, [rcx - 0x26d3c759]",
+  "      0x06be645: mov       r15, rdi",
+  "      0x06be648: cmp       rdi, qword ptr [rsp + 8]",
+  "      0x06be64d: call      0x5c0322  → hedef 0x5c0322",
+  "      0x06be652: sub       byte ptr [rsp + 0x18], 0xba",
+  "      0x06be657: and       r10d, r8d",
+  "      0x06be65a: jl        0x5dc8",
+  "      0x06be660: shr       r13b, 0xc6",
+  "      0x06be664: call      0x65d451  → hedef 0x65d451",
+  "      0x06be669: mov       rdx, qword ptr [rsp + rbp - 0x6bbc5503]",
+  "      0x06be671: mov       rdx, qword ptr [rdx + rsi - 0x14a6137]",
+  "      0x06be679: jns       0x9362de",
+  "      0x06be67f: call      0x5ceac6  → hedef 0x5ceac6",
+  "      0x06be684: lea       rsp, [rsp + 8]",
+  "      0x06be689: ret       ",
+  "      0x06be68a: leave     ",
+  "      0x06be68c: xor       al, 0xd",
+  "      0x06be68e: xchg      esp, eax",
+  "      0x06be68f: adc       dword ptr [rsi - 0x7e], esi"
+ ]
+}

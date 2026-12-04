@@ -849,6 +849,16 @@ def main():
             'max': int(os.environ.get('V373_IMGRING', '0')),
             'lo': int(os.environ.get('V373_IMGFILTLO', '0'), 16),
             'hi': int(os.environ.get('V373_IMGFILTHI', '0'), 16)}),  # (insn, addr, size) İMAJ bölgesi — V387 kayıt-düzeyi veri-okuma; V395: array-tabanlı (12M+ kayıt / 3GB RAM) + V373_IMGFILTLO/HI bölge filtresi
+        # V399: İKİNCİ img-ring — ayrı bölge filtresiyle (retard0 ↔ ana-rezerv eş-zamanlı
+        # tam-koşu kanıtı; tek menzil sınırlamasını aşar, kayıt pasif = determinizm korunur)
+        img_rd2=(None if int(os.environ.get('V373_IMGRING2', '0')) <= 0 else {
+            'n': array('q'), 'a': array('q'), 's': array('q'), 'e': array('q'),
+            'max': int(os.environ.get('V373_IMGRING2', '0')),
+            'lo': int(os.environ.get('V373_IMGFILT2LO', '0'), 16),
+            'hi': int(os.environ.get('V373_IMGFILT2HI', '0'), 16)}),
+        # V399b: SAYFA-HARİTA — imaj sayfası → (ilk insn, son insn, sayac, ilk eip, son eip)
+        # tüm-imaj okuma coğrafyasının ZAMAN eksenini verir (süpürme tespiti); pasif.
+        sayfa_harita=(None if os.environ.get('V373_SAYFAHARITA', '0') != '1' else {}),
         trace_fh=None, trace_aktif=False,
         blob_ilk_okuma={},            # örneklenmiş blob sayfası → ilk/son okuma insn'leri
         vw_reads=[],                      # karar penceresindeki imaj okumaları (beklenen-hash avı)
@@ -1150,6 +1160,31 @@ def main():
                     del _irr['n'][:262144]
                     del _irr['a'][:262144]
                     del _irr['s'][:262144]
+        # V399: ikinci img-ring (aynı kanca, ayrı filtre — eip'li)
+        if V3['img_rd2'] is not None and BASE <= address < BASE + 0xC100000:
+            _irr2 = V3['img_rd2']
+            if _irr2['lo'] <= 0 or _irr2['lo'] <= address < _irr2['hi']:
+                _irr2['n'].append(h.insn)
+                _irr2['a'].append(address)
+                _irr2['s'].append(size)
+                _irr2['e'].append(uc.reg_read(UC_X86_REG_EIP))
+                if len(_irr2['n']) > _irr2['max'] + 262144:
+                    del _irr2['n'][:262144]
+                    del _irr2['a'][:262144]
+                    del _irr2['s'][:262144]
+                    del _irr2['e'][:262144]
+        # V399b: SAYFA-HARİTA güncelle (tüm imaj okumaları — filtresiz)
+        if V3.get('sayfa_harita') is not None and BASE <= address < BASE + 0xC100000:
+            _pg = address & ~0xFFF
+            _sh = V3['sayfa_harita'].get(_pg)
+            if _sh is None:
+                V3['sayfa_harita'][_pg] = [h.insn, h.insn, 1,
+                                           uc.reg_read(UC_X86_REG_EIP),
+                                           uc.reg_read(UC_X86_REG_EIP)]
+            else:
+                _sh[1] = h.insn
+                _sh[2] += 1
+                _sh[4] = uc.reg_read(UC_X86_REG_EIP)
         # V378c: MODREAD — sahte-modül bölgesi okumaları (ihracat yürüyüşleri)
         if MODREAD and 0x75000000 <= address < 0x7A000000 and len(V3['mod_reads']) < 150000:
             try:
@@ -2137,6 +2172,40 @@ def main():
                     f"→ {TAG}_img_okuma.npz (n,a,s — değerler analizde)")
         except Exception as _e:
             log_yaz(f"[V387] imaj-okuma dökümü hatası: {_e}")
+    # ---------- V399: İKİNCİ İMG-RİNG DÖKÜMÜ (tam JSON + değer doldurma) ----------
+    # Küçük-beklenen halkalar (retard0 ~1 kayıt · ana-rezerv ~0) ⟹ değerler koşu
+    # sonunda tek toplu okumayla doldurulur (imaj bölgesine yazma yok — sayfa_sayaç
+    # ile doğrulanır); menzil filtreli olduğu için halka taşması = bölge çok-okunuyor
+    # demektir (raporda raporlanır).
+    if V3.get('img_rd2') is not None:
+        try:
+            _ir2 = V3['img_rd2']
+            _yaz2 = [p for p in V3['page_writes'] if _ir2['lo'] <= p < _ir2['hi']]
+            _kayit2 = []
+            for _i in range(len(_ir2['n'])):
+                _adr2 = int(_ir2['a'][_i])
+                _by2 = int(_ir2['s'][_i])
+                try:
+                    _v2 = int.from_bytes(bytes(uc.mem_read(_adr2, min(_by2, 4))), 'little')
+                except Exception:
+                    _v2 = -1
+                _kayit2.append((int(_ir2['n'][_i]), hex(_adr2), _by2, hex(_v2),
+                                hex(int(_ir2['e'][_i])) if len(_ir2['e']) == len(_ir2['n']) else -1))
+            json.dump(_kayit2, open(os.path.join(OUTDIR, f'{TAG}_img2_okuma.json'), 'w'))
+            log_yaz(f"[V399] İKİNCİ img-ring dökümü: {len(_kayit2):,} kayıt "
+                    f"(filtre 0x{_ir2['lo']:x}-0x{_ir2['hi']:x} · bölgeye yazma sayfası: "
+                    f"{len(_yaz2)}) → {TAG}_img2_okuma.json")
+        except Exception as _e:
+            log_yaz(f"[V399] ikinci img-ring dökümü hatası: {_e}")
+    # ---------- V399b: SAYFA-HARİTA DÖKÜMÜ (zaman-eksenli okuma coğrafyası) ----------
+    if V3.get('sayfa_harita') is not None:
+        try:
+            _shd = {hex(pg): v for pg, v in V3['sayfa_harita'].items()}
+            json.dump(_shd, open(os.path.join(OUTDIR, f'{TAG}_sayfa_harita.json'), 'w'))
+            log_yaz(f"[V399b] SAYFA-HARİTA dökümü: {len(_shd):,} sayfa "
+                    f"(ilk/son insn · sayaç · ilk/son eip) → {TAG}_sayfa_harita.json")
+        except Exception as _e:
+            log_yaz(f"[V399b] sayfa-harita dökümü hatası: {_e}")
     # cmp günlüğü olay tetiklenmediyse de dökülsün
     if V3.get('cmp_log') and not os.path.exists(os.path.join(OUTDIR, f'{TAG}_cmp_log.json')):
         with open(os.path.join(OUTDIR, f'{TAG}_cmp_log.json'), 'w') as f:

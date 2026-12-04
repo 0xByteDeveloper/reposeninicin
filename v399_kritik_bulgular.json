@@ -1,0 +1,137 @@
+{
+ "surum": "V399",
+ "tarih": "2026-12-04",
+ "kosular": {
+  "v399a_cift_filtre": {
+   "sure": "tam koşu (128.2M bütçe)",
+   "kanal": "ring1=.retard0 filtreli img-ring · ring2=ana-rezerv [0x10782736,0x10b43a18) filtreli img-ring",
+   "determinizm": "api_insn/rdtsc/keylog/sayfa_okuma v378m↔v399a↔v399b 4/4 birebir · MBW #128.141.565 · son #128.178.817 birebir",
+   "ring1_retard0": "TAM KOŞUDA 1 kayıt: #50.110 @0x1017cf20 4B değer 0x00000000",
+   "ring2_rezerv": "529.780 tekil bayt okuma #83.369.201-#91.845.665 (16 talimat/bayt, doğrusal)"
+  },
+  "v399b_sayfa_harita": {
+   "kanal": "sayfa→(ilk insn, son insn, sayaç, ilk eip, son eip) tüm imaj + eip'li ring2 [0x10ac24a4,0x10c01000)",
+   "sayfa_harita": "1.717 sayfa",
+   "ring2": "1.429.016 kayıt · 0x10721d6d 1.301.772 okuma (okuma-arası fark TAM 16 talimat)"
+  }
+ },
+ "gorev1_vmp394_ciftlik": {
+  "hukum": "ÇİFTLİK TAMAMEN YER-BAŞINA MUTASYONLU — 3 katmanlı çağrı-grafı mimarisi çözüldü",
+  "ada_yeniden_uretim": "964 ada · 8.093.440 bayt — v398_2 ile BİREBİR (yöntem determinizmi)",
+  "yeniden_hizalama": {
+   "giris": 1578,
+   "grid_bagimsizlik": "giriş & 0xFF: en çok 220/210/223 (13'er) · grid-0 yalnız 5 · %16 hizalı 104",
+   "akis_saglik": 0.852,
+   "ort_talimat_uzunlugu": 4.93,
+   "akis_yapisi": "ort ~31 talimat — küçük handler'ların çağrı-grafı"
+  },
+  "imza_siniflamasi": {
+   "tekil_imza": 1551,
+   "singleton": 1541,
+   "en_buyuk_aile_uye": 14,
+   "pushfq_ailesi": 353,
+   "pushfq_oran": 0.22
+  },
+  "x64_x86": {
+   "x64_yazici_handler": 0,
+   "tablo_tuketici_uclu": 0,
+   "hukum": "x86 yazıcı-şekli (mov r,[r]; mov r16,[r+4]; add r,6; mov [r],r16) x64 çiftlikte YOK — dürüst negatif",
+   "junk_sozlukleri": "x86 aile: cmc/clc/stc %6-12,5 · x64 VMP394: yığın/aritmetik çöpü (shl [rsp],imm · mov r8b,imm · xchg) — farklı mutasyon motorları, aynı amaç",
+   "pozitif_karsilik": "bayrak-kaydı: x86 pushfd ↔ x64 pushfq (353 handler) + dönüş-adres karıştırma"
+  },
+  "zincir_7178fc": {
+   "katman_1": "0x7178fc bağlayıcı: push rcx/rbp/rsi/rdi + call 0x630984/0x45f405/0x43d3ff/0x5f3c7b + aritmetik çöp",
+   "katman_2": "0x630984 handler: pushfq (bayrak-kaydı) · add [rsp+8],0x1adc9b (DÖNÜŞ-ADRESİ KARIŞTIRMA) · movabs rbp,imm64 · mov rcx,[rsp+0x18]; mov rcx,[rcx] (bağlam çift-yönlendirme) · xor edi,0xc73e179c (sabit-çözme) · call 0x6be635",
+   "katman_3": "0x6be635 işçi: lea rcx,[rcx-imm] · cmp rdi,[rsp+8] · 3 çağrı (0x5c0322/0x65d451/0x5ceac6) · mov rdx,[rsp+rbp-imm]; mov rdx,[rdx+rsi-imm] (veri yürüyüşü) · lea rsp,[rsp+8]; ret"
+  }
+ },
+ "gorev2_retard0": {
+  "hukum": "UYKU İKİZ-KATMANI — aile mimarisi MOB'ta da ikiz-katman; mesaj katmanı değil",
+  "tam_kosu_dokunus": {
+   "kayit": 1,
+   "insn": 50110,
+   "adres": "0x1017cf20",
+   "boyut": 4,
+   "deger": "0x00000000",
+   "okuyucu_eip": "0x105873e0 (genel dword-yükleme handler'ı — mov ecx,[edx])"
+  },
+  "statik_runtime_birebir": "4.177.421 bayt birebir — içerik tamamen mevcut, uyuyor",
+  "icerik_profili": {"akis_benzeri": 664, "gecis": 334, "kod_benzeri": 21, "dusuk_ent_yapisal": 9},
+  "ikiz_test_tum_retard1": {"ikiz_blok": 860, "ikiz_kb": 3440, "gercek_blok": 134, "gercek_kb": 536, "yapisal": 25},
+  "v398_3_duzeltmesi": "'tek-çiftlik, ikiz yok' hükmü düzeltildi — ikiz .retard1'in içinde değil .retard0'da",
+  "statik_mesaj": 0,
+  "aile_tablosu": {
+   "sing_uza0": "748 ikiz (2.992 KB, %86) + 73 gerçek (292 KB) + 25 yapısal",
+   "mob_retard0": "860 ikiz (3.440 KB, %84) + 134 gerçek (536 KB) + 25 yapısal",
+   "gercek_rezerv_orani": "SING 292 KB ↔ MOB 536 KB (1,8×) — V397-4'ün 308 KB'siyle uzlaşır"
+  }
+ },
+ "gorev3_rezerv_faz": {
+  "hukum": "REZERV↔FAZ TABLOSU KAPANDI — '3.824 KB rezerv' süpürme-kapsamlı soğuk bölgeymiş; gerçek rezerv .retard0'da ve HİÇBİR fazda okunmuyor",
+  "ozet_makinesi": {
+   "supurucu_eip": "0x10721d6d",
+   "gövde": "movzx esi,byte[eax] → xor esi,ecx → S[esi*4+0x1075d7e0] → (0x105813c2) shr ecx,8; xor ecx,esi; xor ecx,0x23824eda; inc eax; dec edx",
+   "tip": "zincirli S-box dosya-bütünlük özeti — durum ecx=(ecx>>8)^S[b^cl]^0x23824eda",
+   "hiz": "16 talimat/bayt (VM-dispatch örülmüş)",
+   "zaman": "#556.704-#120.327.841 — koşunun ~%88'i",
+   "kapsam_bayt": "PE-başlık 632 + .retard1 7.077.888 + .reloc 1.484 + .rsrc 233 = korunan yükün TAMAMI",
+   "kapsam_disi": ".retard0 · .text · .rdata · .data (uyku katmanı + stub)",
+   "s_kutusu_sayfasi": "0x1075d000 · 7.016.057 okuma (7M bayt × dword araması) — en sıcak sayfanın kimliği çözüldü",
+   "tam_4096_sayfa": 1432,
+   "ilk_okuyucu_10721d6d_sayfa": 1618
+  },
+  "fazlar": [
+   {"ad": "F0 init", "lo": 0, "hi": 556704},
+   {"ad": "F1 özet-süpürme+VM", "lo": 556704, "hi": 127477355},
+   {"ad": "F2 kimlik-2+şablon-imleci", "lo": 127477355, "hi": 128029202},
+   {"ad": "F3 masaüstü", "lo": 128029202, "hi": 128097875},
+   {"ad": "F4 user32", "lo": 128097875, "hi": 128120014},
+   {"ad": "F5 isim-KDF+mesaj", "lo": 128120014, "hi": 128141565},
+   {"ad": "F6 MBW-fail", "lo": 128141565, "hi": 128145477},
+   {"ad": "F7 temizlik", "lo": 128145477, "hi": 128178817}
+  ],
+  "faz_bolge_ozet": {
+   "F1_sicak": "S-kutusu 93.191 + sıcak-çiftlik 159.020 + soğuk-süpürme 8.742 (pencere içi)",
+   "sablon_imlec": "MOB file-corrupted şablonu 0x10ba4c6b ilk okuma #123.269.222 · pencerede 252 okuma",
+   "retard0_gercek_rezerv": "HİÇBİR fazda 0 okuma — özet kapsam-dışı + uyku katmanı"
+  }
+ },
+ "gorev4_sing_sablon": {
+  "hukum": "AİLE MESAJ SETİ TAM OLARAK ÇÖZÜLDÜ — 6 statik mesaj × 2 imaj; SING↔MOB 6/6 birebir; taban|ID işaretleyicili mesaj tablosu",
+  "sablon_dogrulama": "statik dosyadan 125/125 · yüksek bayt=0 · statik==runtime",
+  "devam_h1": "RED — blok 126 birimde biter (sonrası 0/32 yazdırılabilir)",
+  "sing_mesajlar": [
+   {"mesaj": "File corrupted! ... won't work anymore.", "va": "0x10ae1b4a", "parite": "çift", "uzunluk": 126, "id": 4},
+   {"mesaj": "A debugger has been found ... restart your program.", "va": "0x10bdfb03", "parite": "tek", "uzunluk": 105, "id": 3},
+   {"mesaj": "The procedure entry point %c could not be located in the dynamic link library %c", "va": "0x105ef582", "parite": "çift", "uzunluk": 80, "id": 22},
+   {"mesaj": "The ordinal %d could not be located in the dynamic link library %c", "va": "0x10621772", "parite": "çift", "uzunluk": 66, "id": 22},
+   {"mesaj": "Initialization error %d", "va": "0x10b8c784", "parite": "çift", "uzunluk": 23, "id": 11},
+   {"mesaj": "Sorry, this application cannot run under a Virtual Machine.", "va": "0x10ab073b", "parite": "tek", "uzunluk": 59, "id": 17}
+  ],
+  "mob_mesajlar": [
+   {"mesaj": "file-corrupted", "va": "0x10ba4c6b", "parite": "tek", "j0": 0},
+   {"mesaj": "debugger", "va": "0x1075e620", "parite": "çift", "j0": 0},
+   {"mesaj": "procedure", "va": "0x10768e00", "parite": "çift", "j0": 0},
+   {"mesaj": "ordinal", "va": "0x105ac74e", "parite": "çift", "j0": 0},
+   {"mesaj": "init", "va": "0x1056de19", "parite": "tek", "j0": 0},
+   {"mesaj": "vm", "va": "0x10b7be17", "parite": "tek", "j0": 0}
+  ],
+  "isaretleyici": {
+   "yapi": "blok öncesi u16 = taban|mesaj-ID",
+   "sing_tabani": "0x3d80",
+   "mob_tabani": "0x3a20",
+   "delta": "0x360 (sabit)",
+   "id_harita": "3=debugger · 4=file-corrupted · 11=init · 17=vm · 22=procedure/ordinal",
+   "not": "değer tek başına ayırt edici değil (rastgele ~50/ID) — artı-sonuçsal yapısal özellik"
+  },
+  "uza0_retard0_statik_mesaj": 0,
+  "aile_set": "SING ↔ MOB 6/6 mesaj metni birebir (yalnız SEED farklı)"
+ },
+ "yontemler": [
+  "Y196 bilinen-düzlem statik şifre-taraması (kapalı form → koşusuz keşif; iki parite + kapsama-tabanlı dedup)",
+  "Y197 bilinen-açık-metin ct-araması (metin biliniyorsa ct deterministik — dosyada bytes.find)",
+  "Y198 bölge-filtreli çoklu img-ring + sayfa-harita (tam-koşu okuma coğrafyası; pencere-relatif iddiaları yükseltme)",
+  "Y199 süpürücü-kimliği + özet makinesi çözümlemesi (sayfa-harita eip grubu + gövde)",
+  "Y200 giriş-tohumlu sağlık-hizalama + imza sınıflaması (mutasyon çiftliği; dürüst negatif dahil)"
+ ]
+}

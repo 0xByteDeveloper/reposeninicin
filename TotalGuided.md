@@ -388,11 +388,43 @@ düzeltmesi sonrası doğrusu 164) — metin düzeltildi, veri hatası yok.
 - Yöntem kataloğu Y195'e ulaştı (Y192 kalibre katografi · Y193 shld-aynalı türetim ·
   Y194 sayfa/bayt-harita ikilisi · Y195 bayrak-zorlama yoklaması).
 
-## SIRADA: V399 — KALAN DERİN İŞLER
+## V399 — STATİK ŞİFRE ENVANTERİ + ÖZET-SÜPÜRMESİ + REZERV COĞRAFYASI (4 Aralık 2026)
 
-V398 V399 önerisi: (1) VMP394 mutasyon-kod çiftliğinin sistematik çözümlemesi
-(sağlık-hizalı yeniden-hizalama; handler şablon sınıflaması; x64↔x86 aile
-karşılıkları); (2) MOB .retard0 4 MB hiç-dokunulmamış bölge; (3) MOB 3.824 KB
-rezervinin faz-eşleşme tablosu; (4) SING şablon komşuluğu (0x10ae1000).
+- **AİLE MESAJ SETİ TAM ÇÖZÜLDÜ (statik, koşusuz):** SING .UzA2'de 6 statik şifreli
+  mesaj (5 yeni: procedure-entry-point · ordinal · initialization-error · debugger ·
+  virtual-machine) — hepsi j0=0, ilk karakter tohum'dan; MOB .retard1'de AYNI 6 mesaj
+  (3'ü tek-parite); SING↔MOB 6/6 metin birebir (yalnız SEED farklı). Blok öncesi u16
+  işaretleyici = taban|ID (SING 0x3d80 · MOB 0x3a20 · Δ=0x360; ID 3/4/11/17/22).
+- **MOB ÖZET-SÜPÜRMESİ:** .retard1'in her baytı tam bir kez okunuyor (1.432 sayfa ×
+  tam 4.096) — okuyucu 0x10721d6d: movzx esi,[eax] → S[·]@0x1075d7e0 → (ecx>>8)^esi^
+  0x23824eda (zincirli S-box özeti, 16 talimat/bayt, koşunun ~%88'i #0,56M-#120,4M);
+  kapsam: PE-başlık+.retard1+.reloc+.rsrc (korunan yük) — .retard0/.text HARİÇ; en
+  sıcak sayfa 0x1075d000 (7.016.057 okuma) = S-kutusu.
+- **REZERV COĞRAFYASI DÜZELTİLDİ:** V398-3'ün "3.824 KB hiç-okunmuyor" bulgusu
+  pencere-relatifmiş (kuyruk #83,4-91,8M'de süpürmeyle bir kez okunmuş); V398-3'ün
+  "tek-çiftlik" hükmü de düzeltildi: **.retard0 = uyku ikiz-katmanı** (TÜM .retard1
+  kaynağıyla Y191: 860 ikiz blok 3.440 KB %84 + GERÇEK REZERV 134 blok 536 KB; tam
+  koşu dokunuş 1×4B #50.110 @0x1017cf20 değer 0) — SING .UzA0 ↔ .UzA2 ile aynı
+  mimari (SING: 748 ikiz + 73 gerçek 292 KB ↔ MOB: 860 ikiz + 134 gerçek 536 KB).
+  Faz tablosu (F0-F7) kuruldu: .retard0 gerçek rezervi HİÇBİR fazda okunmuyor.
+- **VMP394 ÇİFTLİĞİ SINIFLANDI:** ada envanteri birebir (964/8.093.440); giriş-tohumlu
+  yeniden-hizalama (sağlık %85,2; sınırlar grid'den bağımsız); 1.578 girişten 1.551
+  tekil imza — TAM mutasyon; pushfq ailesi 353 (%22); x86 yazıcı-şekli x64'te YOK
+  (dürüst negatif); junk sözlükleri farklı (x86 bayrak-çöpü ↔ x64 yığın/aritmetik
+  çöpü); 0x7178fc → 0x630984 (pushfq + dönüş-adres karıştırma + sabit-çözme) →
+  0x6be635 (bağlam yürüyüşü) üç katmanı tam gövdeyle çözüldü.
+- **Altyapı:** emülatöre ikinci bölge-filtreli img-ring + SAYFA-HARİTA (sayfa→ilk/son
+  insn/sayaç/eip) eklendi; determinizm 5/5 kanal (api/rdtsc/keylog/sayfa/ozet-tag).
+- Yöntem kataloğu Y200'e ulaştı (Y196 statik şifre-taraması · Y197 bilinen-açık-metin
+  ct-araması · Y198 çoklu img-ring + sayfa-harita · Y199 özet makinesi kimliklendirme ·
+  Y200 sağlık-hizalama + imza sınıflaması).
+
+## SIRADA: V400 — ÖZETİN KAPIYA AKIŞI + MESAJ SEÇİCİLERİ
+
+V399 V400 önerisi: (1) SING özet-paraleli (SING koşusunda da S-box özet geçişi var
+mı — sayfa-harita koşusu; 0x10aa denetimleriyle ilişki); (2) MOB özet durumunun
+(ecx zinciri) kapı kararına değer-düzeyinde akışı; (3) mesaj seçicisi — fail-yolu
+ID=4'ü seçti, diğer 5'in seçilme koşulları; (4) mesaj-tablosu yapısının statik
+çözümlemesi (işaretleyicilerden geriye tablo düzeni).
 
 Aynı disiplinle devam: her iddia kanıtla, her tur arşivle, her ders kataloğa işle.

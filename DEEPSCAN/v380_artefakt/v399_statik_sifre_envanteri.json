@@ -1,0 +1,135 @@
+{
+ "sing_mesajlar": [
+  {
+   "bolum": ".UzA2+0",
+   "va": 279845706,
+   "j0": 0,
+   "kosu": 125,
+   "metin": "ile corrupted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. This file won't work anymore."
+  },
+  {
+   "bolum": ".UzA2+0",
+   "va": 274658690,
+   "j0": 0,
+   "kosu": 79,
+   "metin": "he procedure entry point %c could not be located in the dynamic link library %c"
+  },
+  {
+   "bolum": ".UzA2+0",
+   "va": 274863986,
+   "j0": 0,
+   "kosu": 65,
+   "metin": "he ordinal %d could not be located in the dynamic link library %c"
+  },
+  {
+   "bolum": ".UzA2+0",
+   "va": 280545156,
+   "j0": 0,
+   "kosu": 22,
+   "metin": "nitialization error %d"
+  },
+  {
+   "bolum": ".UzA2+1",
+   "va": 280886019,
+   "j0": 0,
+   "kosu": 104,
+   "metin": " debugger has been found running in your system.\nPlease, unload it from memory and restart your program."
+  },
+  {
+   "bolum": ".UzA2+1",
+   "va": 279643963,
+   "j0": 0,
+   "kosu": 58,
+   "metin": "orry, this application cannot run under a Virtual Machine."
+  }
+ ],
+ "mob_statik": {
+  ".text": [],
+  ".rdata": [],
+  ".data": [],
+  ".retard0": [],
+  ".retard1": [
+   {
+    "va": "0x1075e620",
+    "j0": 0,
+    "kosu": 104,
+    "metin": " debugger has been found running in your system.\nPlease, unload it from memory and restart your program."
+   },
+   {
+    "va": "0x10768e00",
+    "j0": 0,
+    "kosu": 79,
+    "metin": "he procedure entry point %c could not be located in the dynamic link library %c"
+   },
+   {
+    "va": "0x105ac74e",
+    "j0": 0,
+    "kosu": 65,
+    "metin": "he ordinal %d could not be located in the dynamic link library %c"
+   }
+  ]
+ },
+ "rapor": [
+  "A) SING — DÜZELTİLMİŞ STATİK MESAJ ENVANTERİ (j0=0, iki parite, tüm bölümler):",
+  "   .UzA2+0: 4 blok",
+  "      0x10ae1b4a j0=0 koşu=125: \"ile corrupted! This program has been manipulated and maybe\\nit's infected by a Virus or c\"",
+  "      0x105ef582 j0=0 koşu=79: 'he procedure entry point %c could not be located in the dynamic link library %c'",
+  "      0x10621772 j0=0 koşu=65: 'he ordinal %d could not be located in the dynamic link library %c'",
+  "      0x10b8c784 j0=0 koşu=22: 'nitialization error %d'",
+  "   .UzA2+1: 2 blok",
+  "      0x10bdfb03 j0=0 koşu=104: ' debugger has been found running in your system.\\nPlease, unload it from memory and resta'",
+  "      0x10ab073b j0=0 koşu=58: 'orry, this application cannot run under a Virtual Machine.'",
+  "   derin-ofis (j0=1..127, .UzA2/.UzA0, iki parite):",
+  "      .UzA2: 4 aday (çoğu bilinen blokların iç-ofisleri)",
+  "         0x10ae1b4c j0=1 koşu=124: 'le corrupted! This program has been manipulated and maybe\\nit'",
+  "         0x105ef584 j0=1 koşu=78: 'e procedure entry point %c could not be located in the dynam'",
+  "         0x10621774 j0=1 koşu=64: 'e ordinal %d could not be located in the dynamic link librar'",
+  "         0x10b8c786 j0=1 koşu=21: 'itialization error %d'",
+  "      .UzA0: 0 aday (çoğu bilinen blokların iç-ofisleri)",
+  "",
+  "B) BULUNAN BLOKLARIN TAM METİNLERİ (uzatma 256 birim):",
+  "   0x10ae1b4a (.UzA2) uzunluk=125:",
+  "      \"ile corrupted! This program has been manipulated and maybe\\nit's infected by a Virus or cracked. This file won't work anymore.\"",
+  "   0x105ef582 (.UzA2) uzunluk=79:",
+  "      'he procedure entry point %c could not be located in the dynamic link library %c'",
+  "   0x10621772 (.UzA2) uzunluk=65:",
+  "      'he ordinal %d could not be located in the dynamic link library %c'",
+  "   0x10b8c784 (.UzA2) uzunluk=22:",
+  "      'nitialization error %d'",
+  "   0x10bdfb03 (.UzA2) uzunluk=104:",
+  "      ' debugger has been found running in your system.\\nPlease, unload it from memory and restart your program.'",
+  "   0x10ab073b (.UzA2) uzunluk=58:",
+  "      'orry, this application cannot run under a Virtual Machine.'",
+  "",
+  "C) YENİ BLOKLARIN MİKRO-KOMŞULUĞU (öncesi/sonrası 12 u16):",
+  "   0x105ef582 (.UzA2) — 'he procedure entry point'...",
+  "      önce:  e942 f231 005e da32 66f9 0489 8b14 2554 e900 8a4a 0058 3d96",
+  "      blok+: 7bed f76f ee34 dc57 b839 70fc e142 c259 8415 08af 11de 232a",
+  "   0x10621772 (.UzA2) — 'he ordinal %d could not '...",
+  "      önce:  4850 761c 3f57 e3bf a133 d329 d634 8293 4f3d b205 383a 3d96",
+  "      blok+: 7bed f76f ee34 dc48 b839 70f7 e148 c252 8410 08b6 118c 236a",
+  "   0x10b8c784 (.UzA2) — 'nitialization error %d'...",
+  "      önce:  8bd8 8107 04c7 0000 f500 fc80 85f5 33f0 e9c3 df3b ffa3 3d8b",
+  "      blok+: 7beb f763 ee60 dc4e b82a 70ff e148 c246 8410 08ae 11c5 2320",
+  "   0x10bdfb03 (.UzA2) — ' debugger has been found'...",
+  "      önce:  f203 7ae9 978b c1ff 1cc9 fa80 33ad 03d9 e9f1 dbd7 fff7 3d83",
+  "      blok+: 7ba5 f76e ee71 dc45 b83e 70f4 e146 c259 8403 08fa 11c4 232e",
+  "   0x10ab073b (.UzA2) — 'orry, this application c'...",
+  "      önce:  8be1 044f bf8d 0004 0000 f5f8 72e9 a9a2 e9ff a86d ffa9 3d91",
+  "      blok+: 7bea f778 ee66 dc5e b867 70b3 e155 c254 8418 08a9 118c 232e",
+  "",
+  "D) MOB STATİK TARAMASI (MOB SEED=0x37a93a62; .retard0 + .retard1 + diğer):",
+  "   .text: 0 aday (j0 0..0)",
+  "   .rdata: 0 aday (j0 0..0)",
+  "   .data: 0 aday (j0 0..0)",
+  "   .retard0: 0 aday (j0 0..255)",
+  "   .retard1: 3 aday (j0 0..255)",
+  "      0x1075e620 j0=0 koşu=104: ' debugger has been found running in your system.\\nPlease, unload it from memory a'",
+  "      0x10768e00 j0=0 koşu=79: 'he procedure entry point %c could not be located in the dynamic link library %c'",
+  "      0x105ac74e j0=0 koşu=65: 'he ordinal %d could not be located in the dynamic link library %c'",
+  "",
+  "E) SENTEZ:",
+  "   SING statik şifreli mesaj: 6 blok (3 YENİ: procedure-entry-point · ordinal · initialization-error)",
+  "   MOB statik: .text=0 · .rdata=0 · .data=0 · .retard0=0 · .retard1=3"
+ ]
+}

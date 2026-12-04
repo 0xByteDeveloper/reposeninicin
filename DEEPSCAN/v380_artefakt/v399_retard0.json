@@ -1,0 +1,118 @@
+{
+ "dokunus": {
+  "kayit": 1,
+  "tek": [
+   50110,
+   "0x1017cf20",
+   4
+  ],
+  "statik_deger": "0x0"
+ },
+ "profil": {
+  "blok": 1019,
+  "sinif": {
+   "KOD-benzeri": 21,
+   "GEÇİŞ": 334,
+   "ŞİFRELİ/AKIŞ-benzeri": 664
+  },
+  "ent_ort": 7.759136507425029,
+  "dusuk_ent_blok": 9
+ },
+ "ikiz_test": {
+  "eslesen_blok": 706,
+  "toplam_eslesme": 111841
+ },
+ "bilinen_acik_metin": [
+  {
+   "ad": "file-corrupted",
+   "bolum": "retard1",
+   "va": "0x10ba4c6b",
+   "j0": 0,
+   "off": "0x65506b",
+   "uzunluk": 125
+  },
+  {
+   "ad": "debugger",
+   "bolum": "retard1",
+   "va": "0x1075e620",
+   "j0": 0,
+   "off": "0x20ea20",
+   "uzunluk": 104
+  },
+  {
+   "ad": "procedure",
+   "bolum": "retard1",
+   "va": "0x10768e00",
+   "j0": 0,
+   "off": "0x219200",
+   "uzunluk": 79
+  },
+  {
+   "ad": "ordinal",
+   "bolum": "retard1",
+   "va": "0x105ac74e",
+   "j0": 0,
+   "off": "0x5cb4e",
+   "uzunluk": 65
+  },
+  {
+   "ad": "init",
+   "bolum": "retard1",
+   "va": "0x1056de19",
+   "j0": 0,
+   "off": "0x1e219",
+   "uzunluk": 22
+  },
+  {
+   "ad": "vm",
+   "bolum": "retard1",
+   "va": "0x10b7be17",
+   "j0": 0,
+   "off": "0x62c217",
+   "uzunluk": 58
+  }
+ ],
+ "isaretleyici": {
+  "r0_mark sayısı": 876,
+  "r0_u16": 2088710
+ },
+ "hukum": ".retard0 = statik, tam koşuda dokunulmayan (1×4B) 4 MB katman; içerik profili {'KOD-benzeri': 21, 'GEÇİŞ': 334, 'ŞİFRELİ/AKIŞ-benzeri': 664}; ikiz VAR; statik mesaj 0",
+ "rapor": [
+  "A) .retard0 TAM-KOŞU DOKUNUŞ KANITI (v399a ring1 — img filtre retard0):",
+  "   kayıt: 1 → [[50110, '0x1017cf20', 4]]",
+  "   tek okuma: #50,110 @0x1017cf20 (4 bayt) · statik değer 0x00000000 (dosya ofseti 0x829d20)",
+  "   statik==runtime: True",
+  "",
+  "B) .retard0 İÇERİK PROFİLİ (4KB blok · Y192 kalibresi MOB örneklemiyle):",
+  "   kalibrasyon: çiftlik-kodu 31 insn/512B · ent 7.58 · akış 116 insn/512B · ent 7.84",
+  "   1019 blok: ŞİFRELİ/AKIŞ-benzeri 664 · GEÇİŞ 334 · KOD-benzeri 21",
+  "   entropi ort 7.759 · min -0.00 · maks 7.97 · <6.0 olan blok: 9",
+  "   düşük-ent örnekleri: [('0x10173000', 1.43), ('0x10174000', 5.94), ('0x10176000', 5.28), ('0x10177000', 3.72), ('0x10179000', 2.76), ('0x1017c000', 2.82)]",
+  "",
+  "C) Y191 İÇERİK-İKİZİ TESTİ (.retard0 ↔ .retard1 kod + akış blokları):",
+  "   kaynak tekil-32mer sözlüğü: 709,460 (64 blok: çiftlik-kodu + akış)",
+  "   .retard0 bloklarında ≥10 eşleşme: 706 · toplam eşleşme: 111841 → İKİZ KOD VAR",
+  "",
+  "D) BİLİNEN-AÇIK-METİN ARAMASI (Y196b — 6 aile mesajı × j0=0..2047 × tüm dosya):",
+  "   file-corrupted  : BULUNDU — retard1 0x10ba4c6b (dosya 0x65506b) j0=0 uzunluk=125",
+  "   debugger        : BULUNDU — retard1 0x1075e620 (dosya 0x20ea20) j0=0 uzunluk=104",
+  "   procedure       : BULUNDU — retard1 0x10768e00 (dosya 0x219200) j0=0 uzunluk=79",
+  "   ordinal         : BULUNDU — retard1 0x105ac74e (dosya 0x5cb4e) j0=0 uzunluk=65",
+  "   init            : BULUNDU — retard1 0x1056de19 (dosya 0x1e219) j0=0 uzunluk=22",
+  "   vm              : BULUNDU — retard1 0x10b7be17 (dosya 0x62c217) j0=0 uzunluk=58",
+  "",
+  "E) BLOK-İŞARETLEYİCİ SAYIMI (SING deseni: blok öncesi u16 = 0x3d8x/0x3d9x):",
+  "   file-corrupted   @0x10ba4c6b: önceki u16 = 0x3a24 ",
+  "   debugger         @0x1075e620: önceki u16 = 0x3a23 ",
+  "   procedure        @0x10768e00: önceki u16 = 0x3a36 ",
+  "   ordinal          @0x105ac74e: önceki u16 = 0x3a36 ",
+  "   init             @0x1056de19: önceki u16 = 0x3a2b ",
+  "   vm               @0x10b7be17: önceki u16 = 0x3a31 ",
+  "   .retard0 içinde 0x3d80-0x3d9f aralığındaki u16: 876/2,088,710 (oran %0.042 — rastgele beklenen ~%0.78)",
+  "",
+  "F) HÜKÜM:",
+  "   - .retard0 dokunuş: 1×4B okuma / 4 MB (tam koşu) — statik katman",
+  "   - içerik: {'KOD-benzeri': 21, 'GEÇİŞ': 334, 'ŞİFRELİ/AKIŞ-benzeri': 664} · ikiz: VAR",
+  "   - .retard0 içinde statik şifreli mesaj: 0 (mesaj-yok — akış katmanı değil)"
+ ]
+}
