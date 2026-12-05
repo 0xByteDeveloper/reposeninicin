@@ -1080,3 +1080,76 @@ kod kimliği: bütçeyi fazın içine bitir) · Y261 kardeş-motor türetme (mas
 4. Dev bölgenin kesin [başlangıç,bitiş) sınırları (~4.17M bayt).
 5. Orijinal dosya insan oturumu: Joe Sandbox 1413717 + metin2resources →
    Δk tam bayt-atfı.
+
+---
+
+# V411 — TAM YAŞAM DÖNGÜSÜ + 197/197 BÖLGE + KASKAD KAPANIŞI
+
+## 0. Turun özeti
+Beş görev KAPANDI: (1) kaskad haritası; (2) beklenen-CRC envanteri 197/197;
+(3) SING tanımlayıcı semantiği; (4) dev bölge sınırları; (5) orijinal dosya
+hazırlığı. Dört koşu (k1 145M-bütçe → DOĞAL BİTİŞ #128,178,817 · k2 29.45M ·
+k3 122.7M · s1 SING 5M — toplam 283.1M talimat) + statik dalgalar.
+
+## 1. Tam yaşam döngüsü (tarihi ilk)
+MOB emülasyonu ilk kez kendi sonuna ulaştı: giriş → SVM → 197-bölge süpürme →
+kaskad (SONLU 7.69M insn) → LoadLibraryA → MessageBoxW "File corrupted!"
+(#128,141,565) → FreeLibrary → ret @0x10b52517 (#128,178,817). Bütçe 145M
+hiç gerekmedi — DLL kendisi bitti.
+
+## 2. Kaskad = 2 son VM-kod kontrolü (V410 düzeltmesi)
+Motorlar yalnız son 54k talimatta: M3 [0x10719ff1,0x1071a666) 1.653 B →
+[0x2f7104] (EIP 0x1060b35b); M2 [0x10b8281f,0x10b82942) 291 B → [0x2f70f8]
+(0x10700585). Kalan 7.6M = VM/İAT/ortam işi (anti-sandbox sorguları dahil).
+Statik CRC'ler yakalanan sonuçlarla birebir.
+
+## 3. Üç motor formülü kapandı
+CRC-32 (standart tablo) · init=0 · final=not(^FF). M1: durum ECX, tablo
+0x1075d7e0 (maske 0x23824eda). M2: EDX/EAX/ECX, 0x10780a9c (0x3c791347).
+M3: EDX/ECX/EAX, 0x10572628 (0x6426319e). SING: EAX, 0x10bc4210 (0x384a30e7).
+Tek-adım kanıtı bölge-83: son okuma ECX + son bayt → yazım değeri birebir.
+
+## 4. Bölge envanteri: 197/197 + gömülü beklenen 197/197
+Her bölge [başl,son) CRC-kanıtlı (192 statik + 5 PE-başlık: DOS başlığı 28 B,
+PE imza 152 B, sözlük dilimleri 32/64 B — bölge-138 yükleyici-yamalı runtime
+başlıkla). Toplam 7.011.992 B (imajın %55,8'i). Uçlar: 1 bayt (bölge-2) ↔
+3.910.883 B (bölge-84). Zamanlama modeli: 35.750 + boyut×16 + 3.800 (ortanca
+hata %0,03) → erken yazımlar motor-öncesi = GÖMÜLÜ. Karşılaştırma okumaları:
+[0x2f7b58]@0x105f1b25 vs [0x2f7a80]@0x106b6122/0x10bf92a1.
+
+## 5. Dev bölge + M1 tablosu
+[0x1078a33b, 0x10b4501e) = 3.910.883 B (başlangıç: yazım#83 sonrası ilk okuma;
+bitiş: eax@#84). Statik CRC = 0x389ecd08 birebir. M1 maskeli tablo = 0x1075d7e0
+("üçüncü anahtar tablosu" = M1'in CRC tablosu).
+
+## 6. SING: tanımlayıcı = bölge listesi + motor ailede
+[0x10ae344f+) 76-77 çift = bölge tanımlayıcı akışı (kanıtlar: şifreli statik;
+akış işaretçisi slotu; 4 bölge-başı birebir eşleşme; (başl,son) çiftleri).
+SING süpürmesi 5M pencerede: 16 bölge / 226.347 B. Motor: 0x1076e177 /
+0x10bc4210 / 0x384a30e7.
+
+## 7. Orkestrasyon deseni
+Motor çıkışları: sonuç-yaz + `lea REG,[REG-4]` + `mov ecx,[REG]` +
+`xor ecx,ebx` — aşağı-yürüyen şifreli parametre listesi, kalıcı EBX anahtarı
+(0xef340745 süpürme · 0x24e40777 M2 · 0xf3faa6e0 M3). SING aynası ile
+çapraz-DLL mimari yasası.
+
+## 8. "File corrupted!" kapısı
+Tam metin yakalandı (#128,141,565). Süpürme 197/197 geçti → başarısız kontrol
+süpürme-dışı (adaylar: sahte LoadLibraryA modülü, GetModuleFileNameW yolu,
+GetUserObjectInformationW, M2/M3 beklenenleri) — V412.
+
+## DERSLER (Y263-Y268)
+Y263 VA→ofset bölüm-eşleme (RAW-düzen dökümler; disasm çöpü = eşleme şüphesi)
+· Y264 tek-adım motor kanıtı (son okuma durumu + bir güncelleme = formül)
+· Y265 prep-motor-sarmalama zamanlama modeli (erken yazımın kökeni kanıtı)
+· Y266 beklenen-değer envanteri (pencere taraması + statik çifte doğrulama)
+· Y267 aşağı-yürüyen şifreli parametre listesi (orkestrasyon çıkış yolunda)
+· Y268 doğal-bitiş yakalama (epilogue + API sırası + crash=None üçlüsü).
+
+## AÇIK SORULAR (V412 gündemi)
+1. File-corrupted tetikleyicisi (süpürme-dışı hangi kontrol? #128.12M-128.14M).
+2. M2/M3 parametre-liste girdi formatı + liste-sonu davranışı.
+3. SING tam bölge listesi (30M+ koşu; ikinci aday 0x10603f6a+ birleşmesi).
+4. Tanımlayıcı akış şifresi → bölge listesi + beklenen-CRC'lerin STATİK üretimi.
+5. Orijinal dosya insan oturumu (Joe Sandbox 1413717 + metin2resources) → Δk.

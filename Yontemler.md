@@ -3652,3 +3652,81 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   geçemedi (302/315 bayt farklı, dec_bayt 0/61).
 - Ders: program-kimliği = gövde ∪ çözüm-akışı; değerler kimlik DEĞİLDİR —
   aynı gövde farklı veriyle yeniden çalışmak VM'nin normal modus operandi'si.
+
+## YÖNTEM Y263 — VA→DOSYA-OFSET BÖLÜM-EŞLEME ZORUNLULUĞU (RAW-düzen dökümler)
+- Sorun: V411'in ilk statik denemeleri (bölge-1 CRC, tanımlayıcı-akış decode,
+  motor disasm "çöp" çıkışı) hep aynı hatayla düştü: UNPACKED dökümleri RAW
+  düzende saklanıyor (.text VA=0x1000 ama RP=0x6b1000) — düz "VA-0x10000000"
+  dosya-ofseti YANLIŞ baytları okutur.
+- Çare: her statik okuma bölüm tablosu üzerinden: VA→imaj-ofset→bölüm→
+  RP+Δ. PE başlığı [0x10000000, 0x10001000) hiçbir bölümde değil — ham dosya
+  başlığından (ofset 0, SizeOfHeaders sınırına kadar) okunur.
+- Kanıt: eşleme düzeltildikten sonra motor disasm çalışma-zamanı talimatlarıyla
+  BİREBİR çıktı; bölge-1/dev bölge/M2/M3 CRC'leri statikten birebir üretildi.
+- Ders: "statik dosyada değil" sonucu vermeden önce bölüm eşlemesini doğrula;
+  disasm çöp çıkıyorsa önce eşlemeyi şüphelen, "çalışma-zamanı şifre çözümü"
+  varsayımından önce.
+
+## YÖNTEM Y264 — TEK-ADIM MOTOR KANITI (formül kapanışı)
+- Sorun: motor formülü hipotezi (init? final?) kanıtsızdı; statik CRC
+  denemeleri varyant patlatmasıyla sürüyordu.
+- Çare: CRCFETCH kayıtlarındaki AKAN DURUM yazmacını kullan: bölgenin SON
+  veri-okumasındaki durum + son bayt → TEK güncelleme uygula → yazılan değerle
+  karşılaştır. Eşleşme = formül + init + final + yazmaç-rolleri tek hamlede
+  kanıtlanır (varyant taramasına gerek kalmaz).
+- Kanıt: bölge-83 son okuma ECX=0x23f96b32 + bayt 0xb5 → 0x8c001017 (yazım#83)
+  birebir; M2/M3 bölgeleri statik CRC ile birebir. Boş-bölge 0xffffffff =
+  init(0)⊕final(NOT) — kenar-durum da formülle açıklandı.
+- Ders: iz kanallarındaki yazmaç anlık görüntüleri, kapalı-formül doğrulamanın
+  en ucuz kanıtıdır; "son okuma + bir adım" yeterli.
+
+## YÖNTEM Y265 — PREP-MOTOR-SARMALAMA ZAMANLAMA MODELİ (erken yazımın kökeni)
+- Sorun: "bölme değerinin hesaplamadan önce yazılması" gömülü beklenen mi,
+  motor-sonu kopyalaması mı — pencere içi konum tek başına kanıt değil.
+- Çare: bölge penceresini üç parçaya modelle: SABİT_prep + boyut×k(motor
+  hızı) + SABİT_sarmalama. Model tüm bölgelerde %1'in altında tutuyorsa,
+  erken yazım SABİT_prep içinde = motor başlamadan → değer akıştan geliyor.
+- Kanıt: 35.750 + boyut×16 + ~3.800 modeli 191 bölgede ortanca %0,03 hata;
+  erken yazımlar Δ=35.750'de (motor-başlangıç öncesi) → 197/197 gömülü.
+- Ders: "önce mi sonra mı" sorusunu mutlak zamanla değil, YAPISAL modelle
+  cevapla — sabit+doğrusal ayrışma, olay sırasını kanıta çevirir.
+
+## YÖNTEM Y266 — BEKLENEN-DEĞER ENVANTER YÖNTEMİ (pencere-tarama + statik doğrulama)
+- Sorun: "kaç bölgenin beklenen-CRC'si akışta gömülü?" sorusu doğrudan
+  ölçülemezdi (akış şifreli).
+- Çare: her olay penceresinde (yazım#N-1 → #N) tara: (a) değerin kendisinin
+  erken yazımı (benzersiz değer = kesin işaret); (b) imaj-adresi yazımları =
+  başlangıç adayları → her aday için CRC(statik[aday..son)) == değer testi.
+  Başarılı aday = bölge [başl,son) hem sınırları hem beklenen-hesap eşitliği
+  ile KANITLANIR (çifte doğrulama).
+- Kanıt: 197/197 bölge sınırları + 197/197 gömülü beklenen; 5 PE-başlık
+  bölgesi özel durumu çözüldü (statik başlık + yükleyici-yamalı runtime başlık
+  — imgfull dökümüyle).
+- Ders: şifreli kaynaktan gelen değerler, HEDEF taraftaki yazımlarından
+  envanterlenir; statik yeniden-hesap, sınırları kanıta bağlar.
+
+## YÖNTEM Y267 — AŞAĞI-YÜRÜYEN ŞİFRELİ PARAMETRE LİSTESİ DESENİ (motor orkestrasyonu)
+- Sorun: kaskad motorları hangi parametrelerle çağrılıyor, sıra kim yönetiyor?
+- Çare: motor DÖNGÜ-ÇIKIŞ yolunu statik çöz (doğru eşlemeyle artık mümkün):
+  çıkışta `lea REG,[REG-4]` + `mov ecx,[REG]` + `xor ecx,ebx` = bir sonraki
+  girdi, aşağı-yürüyen listeden kalıcı anahtarla (xor EBX) çözülür. Anahtar
+  faz-başı sabiti (süpürme 0xef340745 · M2 0x24e40777 · M3 0xf3faa6e0).
+- Kanıt: M2 çıkışı 0x1070057b-9f, M3 çıkışı 0x1060b355-7e; CRCFETCH kayıtlarında
+  EBX faz-sabitleri; SING'in aşağı-yürüyen (dword,byte) akışı = aynı aile.
+- Ders: motor-bulma kadar motor-ÇIKIŞI bulmak önemlidir — orkestrasyon (liste,
+  anahtar, yön) hep çıkış yolundadır; "aşağı-yürüme + xor kalıcı-anahtar"
+  bu ailenin imzası.
+
+## YÖNTEM Y268 — DOĞAL-BİTİŞ YAKALAMA YÖNTEMİ (tam yaşam döngüsü)
+- Sorun: tüm koşular bütçe-kesintili bitiyordu; DLL'in gerçekte ne zaman ve
+  nasıl bittiği bilinmiyordu ("7.6M sessizlik sonsuza kadar mı gider?").
+- Çare: bütçeyi son gözlenen olayın ÜZERİNE büyük marjla koy (145M vs son
+  olay #128.1M) — emülatör kendi sonunu bulursa: son-20 talimatta epilogue
+  (pop ailesi + popfd + ret) + API sırası (LoadLibraryA→MessageBoxW→
+  FreeLibrary) + crash=None üçlüsü DOĞAL BİTİŞ kanıtıdır.
+- Kanıt: v411k1 #128,178,817'de ret @0x10b52517 ile bitti; kaskad SONLU
+  (7.69M talimat) çıktı; "File corrupted!" kapısı ilk kez tam zamanında ve
+  tam metniyle yakalandı.
+- Ders: "bütçe yetmedi" ile "program bitti" ayrımını her zaman raporla;
+  doğal bitiş, kalan tüm faz-sorularının üst sınırını verir (kaskad sonlu,
+  sessizlik sonlu, mesaj tek).

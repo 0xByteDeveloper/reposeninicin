@@ -1,0 +1,239 @@
+{
+ "bulgu": "SING tanımlayıcı adayı [0x10ae344f+) = BÖLGE TANIMLAYICI AKIŞI (region identifier stream) — anahtar çizelgesi DEĞİL. MOB tanımlayıcı-akışı yasasının SING aynası: şifreli (dword,byte) çiftleri VM dilinde işlenir, bölge başlangıçları slota yazılır, kapı-okuyucu (0x106ff6a6) o bölgeleri süpürür.",
+ "kanitlar": [
+  "Aday blok statikte şifreli (76-77 çift, dword imaj-içi 0/77)",
+  "Aday akış adresi (0x10ae344f, 0x10603f6a) geçişlerde slota yazılır (akış işaretçisi)",
+  "Geçiş slot-yazımlarındaki imaj adresleri (0x10509888, 0x10bc2638/2660/26b0...) kapı-okuyucunun süpürdüğü bölge BAŞLANGIÇLARI ile birebir eşleşir",
+  "Geçişlerde (başl,son) çiftleri görülür: 0x1054da6b→0x1054dd55 (746 B), 0x10a9de17→0x10a9e225 (1038 B), 0x1077d027→0x1077d461 (1082 B)",
+  "SING motoru = aynı 3-blok aile: okuyucu 0x1076e177 (ECX=işaretçi, EAX=durum, EDX=geri-sayıç), tablo 0x10bc4210, maske 0x384a30e7"
+ ],
+ "bolge_segmentleri_5M_pencere": [
+  {
+   "insn_bas": 535950,
+   "insn_son": 575241,
+   "bas": "0x10bc2638",
+   "son": "0x10bc2644",
+   "boyut": 12
+  },
+  {
+   "insn_bas": 575241,
+   "insn_son": 914429,
+   "bas": "0x10509888",
+   "son": "0x1050dd7d",
+   "boyut": 17653
+  },
+  {
+   "insn_bas": 914429,
+   "insn_son": 1390127,
+   "bas": "0x105d3cae",
+   "son": "0x105da101",
+   "boyut": 25683
+  },
+  {
+   "insn_bas": 1390127,
+   "insn_son": 1429418,
+   "bas": "0x10bc26b0",
+   "son": "0x10bc26bc",
+   "boyut": 12
+  },
+  {
+   "insn_bas": 1429418,
+   "insn_son": 1468709,
+   "bas": "0x10bc2660",
+   "son": "0x10bc266c",
+   "boyut": 12
+  },
+  {
+   "insn_bas": 1468709,
+   "insn_son": 2783476,
+   "bas": "0x10ac67a0",
+   "son": "0x10ad8cc0",
+   "boyut": 75040
+  },
+  {
+   "insn_bas": 2783476,
+   "insn_son": 2878051,
+   "bas": "0x10bbbeb3",
+   "son": "0x10bbcb73",
+   "boyut": 3264
+  },
+  {
+   "insn_bas": 2878051,
+   "insn_son": 3022946,
+   "bas": "0x1076c93e",
+   "son": "0x1076e18e",
+   "boyut": 6224
+  },
+  {
+   "insn_bas": 3022946,
+   "insn_son": 3633607,
+   "bas": "0x1052923b",
+   "son": "0x10531591",
+   "boyut": 33622
+  },
+  {
+   "insn_bas": 3633607,
+   "insn_son": 3672762,
+   "bas": "0x10aaf9b0",
+   "son": "0x10aaf9b4",
+   "boyut": 4
+  },
+  {
+   "insn_bas": 3672762,
+   "insn_son": 3876103,
+   "bas": "0x106fe48c",
+   "son": "0x10700a4a",
+   "boyut": 9662
+  },
+  {
+   "insn_bas": 3876103,
+   "insn_son": 4257281,
+   "bas": "0x10556f74",
+   "son": "0x1055be0f",
+   "boyut": 20123
+  },
+  {
+   "insn_bas": 4257281,
+   "insn_son": 4648812,
+   "bas": "0x10b94767",
+   "son": "0x10b99863",
+   "boyut": 20732
+  },
+  {
+   "insn_bas": 4648812,
+   "insn_son": 4775075,
+   "bas": "0x10567064",
+   "son": "0x1056846c",
+   "boyut": 5128
+  },
+  {
+   "insn_bas": 4775075,
+   "insn_son": 4814179,
+   "bas": "0x1076148d",
+   "son": "0x1076148e",
+   "boyut": 1
+  },
+  {
+   "insn_bas": 4814179,
+   "insn_son": 5000000,
+   "bas": "0x10b34a1d",
+   "son": "0x10b36df4",
+   "boyut": 9175
+  }
+ ],
+ "gecis_slot_adresleri": {
+  "0x10000000": [
+   441804,
+   446551,
+   450158,
+   504297,
+   506041,
+   512696
+  ],
+  "0x10509888": [
+   891249,
+   891565,
+   892975,
+   893250
+  ],
+  "0x1054da6b": [
+   504957
+  ],
+  "0x1054dd55": [
+   511833
+  ],
+  "0x10603f6a": [
+   519909,
+   559200,
+   898388,
+   1374086,
+   1413377,
+   1452668
+  ],
+  "0x1060491c": [
+   541469,
+   1395646,
+   1434937
+  ],
+  "0x1062b487": [
+   451246,
+   522519
+  ],
+  "0x1062b4ab": [
+   1376696
+  ],
+  "0x1062b4b7": [
+   1415987
+  ],
+  "0x1062b4c3": [
+   1455278
+  ],
+  "0x10776b48": [
+   440036
+  ],
+  "0x1077d027": [
+   543217,
+   1397394,
+   1436685
+  ],
+  "0x1077d461": [
+   551176,
+   890364,
+   1405353,
+   1444644
+  ],
+  "0x10a9de17": [
+   449370
+  ],
+  "0x10a9e225": [
+   503245
+  ],
+  "0x10ae344f": [
+   445754,
+   515812,
+   555103,
+   894291,
+   1409280,
+   1448571
+  ],
+  "0x10baeb49": [
+   513612,
+   552912,
+   892100,
+   1407089,
+   1446380
+  ],
+  "0x10bc2638": [
+   535862,
+   542366,
+   544090,
+   552061,
+   552377,
+   553787
+  ],
+  "0x10bc2660": [
+   1429330,
+   1435834,
+   1437558,
+   1445529,
+   1445845,
+   1447255
+  ],
+  "0x10bc26b0": [
+   1390039,
+   1396543,
+   1398267,
+   1406238,
+   1406554,
+   1407964
+  ]
+ },
+ "eslesen_bolge_baslangiclari": [
+  "0x10bc2638",
+  "0x10509888",
+  "0x10bc26b0",
+  "0x10bc2660"
+ ],
+ "ikinci_aday": "0x10603f6a+ (328 çift) — süpürmenin devamındaki bölge listesi adayı",
+ "not": "Süpürme 5M bütçe penceresinde bitmedi — tam liste V412 için uzun SING koşusu"
+}

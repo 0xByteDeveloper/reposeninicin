@@ -1,0 +1,77 @@
+{
+ "gorev_1_kaskad": {
+  "sonuc": "KAPANDI — kaskad SONLU (7.69M insn), 2 motor çağrısı, sonuç hedefleri + yazım EIP'leri + formüller statik kanıtlı; doğal bitiş + \"File corrupted!\" yakalandı",
+  "motor_3": {
+   "bolge": "[0x10719ff1, 0x1071a666)",
+   "boyut": 1653,
+   "sonuc": "0x28381adf",
+   "hedef": "[0x2f7104]",
+   "yazim_eip": "0x1060b35b",
+   "anahtar_ebx": "0xf3faa6e0",
+   "insn": "#128,066,676-#128,096,412"
+  },
+  "motor_2": {
+   "bolge": "[0x10b8281f, 0x10b82942)",
+   "boyut": 291,
+   "sonuc": "0xcbb5bcb2",
+   "hedef": "[0x2f70f8]",
+   "yazim_eip": "0x10700585",
+   "anahtar_ebx": "0x24e40777",
+   "insn": "#128,114,914-#128,120,714"
+  },
+  "kalan": "M2/M3 şifreli parametre-listelerinin girdi yerleşimi (lea -4/xor ebx) ve File-corrupted tetikleyicisi"
+ },
+ "gorev_2_beklenen_crc": {
+  "sonuc": "KAPANDI — 197/197 gömülü beklenen-CRC erken yazımı; 197/197 bölge [başl,son) CRC-kanıtlı; zamanlama modeli 35.750+16×boyut+3.800 (hata ortanca %0.03); karşılaştırma okuma EIP'leri 0x105f1b25/0x106b6122/0x10bf92a1",
+  "toplam_supurulen_bayt": 7011992,
+  "kanitli_bolge": "197/197",
+  "gomulu_beklenen": "197/197",
+  "envanter_dosya": "v411_2a_bolge_envanter.json (197 satır)"
+ },
+ "gorev_3_sing": {
+  "sonuc": "KAPANDI (semantik) — tanımlayıcı adayı = bölge tanımlayıcı akışı; 16 bölge/226.347 B haritası (5M pencere); süreklilik V412",
+  "detay_dosya": "v411_3e_sing_bolge_semantigi.json",
+  "motor": {
+   "okuyucu": "0x1076e177",
+   "tablo": "0x10bc4210",
+   "maske": "0x384a30e7"
+  }
+ },
+ "gorev_4_dev_bolge": {
+  "sonuc": "KAPANDI — [0x1078a33b, 0x10b4501e) = 3.910.883 B; statik CRC 0x389ecd08 birebir; başlangıç yazım#83 sonrası ilk okumadan, bitiş eax@#84'ten"
+ },
+ "gorev_5_orijinal_dosya": {
+  "sonuc": "HAZIRLIK — Joe Sandbox 1413717 CF-duvarlı teyit (executive rapor URL bulundu); elitepvpers/UC/metin2hub CF+oturum; bazaar/VT'de hash yok → insan-oturum hedef listesi kesinleşti"
+ },
+ "kosular": [
+  {
+   "etiket": "v411k1",
+   "butce": 145000000,
+   "gerceklesen": 128178817,
+   "kanallar": "CRCFETCH(M2+M3 okuyucu+tablo) YAZP RINGEIP CRCWRITE",
+   "not": "DOĞAL BİTİŞ — tam yaşam döngüsü"
+  },
+  {
+   "etiket": "v411k2",
+   "butce": 29450000,
+   "gerceklesen": 29450000,
+   "kanallar": "CRCFETCH(M1 #29.31M-29.45M) YAZRING=1M CRCWRITE",
+   "not": "dev başlangıç + erken yığın yazımları"
+  },
+  {
+   "etiket": "v411k3",
+   "butce": 121000000,
+   "gerceklesen": 122698042,
+   "kanallar": "CRCFETCH(M1 #91.75M-92.1M) IMGDUMPFULL@91.94M YAZRING=1.2M",
+   "not": "dev sonu + runtime imaj + tüm süpürme yığın yazımları"
+  },
+  {
+   "etiket": "v411s1",
+   "butce": 5000000,
+   "gerceklesen": 5000000,
+   "kanallar": "CRCFETCH(SING 3 okuyucu) YAZP",
+   "not": "SING bölge haritası 453.742 okuma"
+  }
+ ],
+ "toplam_emulasyon": "283,118,859 talimat (4 koşu)"
+}
