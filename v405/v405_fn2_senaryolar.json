@@ -1,0 +1,19 @@
+{
+ "kaynak": "V405b \u2014 yaln\u0131zca fn2 izleri (v405a TRACEDUMP d\u00fczeltmesi sonras\u0131)",
+ "devam_adaylari": [],
+ "handler_girisleri": [
+  {
+   "ad": "fn2-iz",
+   "vip": "0x106e4c96",
+   "trace": 1,
+   "butce": 120000
+  },
+  {
+   "ad": "fn2-eax-edi-iz",
+   "vip": "0x106e4c96",
+   "eax": "0x2f7104",
+   "trace": 1,
+   "butce": 120000
+  }
+ ]
+}

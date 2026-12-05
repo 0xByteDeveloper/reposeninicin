@@ -1,0 +1,641 @@
+{
+ "siteler": {
+  "MOB-1 (fn1)": {
+   "site": "0x106c4840",
+   "imza": [
+    [
+     "0x106c4840",
+     "mov",
+     "eax, 0x37a93a62"
+    ],
+    [
+     "0x106c4845",
+     "rcl",
+     "cl, cl"
+    ],
+    [
+     "0x106c4847",
+     "mov",
+     "cl, dl"
+    ],
+    [
+     "0x106c4849",
+     "rol",
+     "eax, cl"
+    ],
+    [
+     "0x106c484b",
+     "bts",
+     "si, dx"
+    ],
+    [
+     "0x106c484f",
+     "lea",
+     "esi, [ebp + edx - 0x104]"
+    ],
+    [
+     "0x106c4856",
+     "test",
+     "ebp, edx"
+    ],
+    [
+     "0x106c4858",
+     "add",
+     "al, dl"
+    ],
+    [
+     "0x106c485a",
+     "test",
+     "esp, edi"
+    ],
+    [
+     "0x106c485c",
+     "cmc",
+     ""
+    ],
+    [
+     "0x106c485d",
+     "xor",
+     "al, byte ptr [edi + esi]"
+    ],
+    [
+     "0x106c4860",
+     "jmp",
+     "0x105e8284"
+    ],
+    [
+     "0x106c4865",
+     "inc",
+     "edx"
+    ],
+    [
+     "0x106c4866",
+     "stc",
+     ""
+    ],
+    [
+     "0x106c4867",
+     "clc",
+     ""
+    ],
+    [
+     "0x106c4868",
+     "neg",
+     "edx"
+    ],
+    [
+     "0x106c486a",
+     "test",
+     "ah, 0xc8"
+    ],
+    [
+     "0x106c486d",
+     "bswap",
+     "edx"
+    ],
+    [
+     "0x106c486f",
+     "neg",
+     "edx"
+    ],
+    [
+     "0x106c4871",
+     "cmc",
+     ""
+    ]
+   ],
+   "yardimci": "0x105e8284"
+  },
+  "MOB-2": {
+   "site": "0x107180d9",
+   "imza": [
+    [
+     "0x107180d9",
+     "mov",
+     "eax, 0x37a93a62"
+    ],
+    [
+     "0x107180de",
+     "rcr",
+     "cl, cl"
+    ],
+    [
+     "0x107180e0",
+     "movsx",
+     "esi, sp"
+    ],
+    [
+     "0x107180e3",
+     "mov",
+     "cl, dl"
+    ],
+    [
+     "0x107180e5",
+     "mov",
+     "si, 0x60db"
+    ],
+    [
+     "0x107180e9",
+     "bts",
+     "esi, esp"
+    ],
+    [
+     "0x107180ec",
+     "bt",
+     "si, ax"
+    ],
+    [
+     "0x107180f0",
+     "rol",
+     "eax, cl"
+    ],
+    [
+     "0x107180f2",
+     "sub",
+     "esi, ebp"
+    ],
+    [
+     "0x107180f4",
+     "ror",
+     "esi, 0x57"
+    ],
+    [
+     "0x107180f7",
+     "lea",
+     "esi, [ebp + edx - 0x114]"
+    ],
+    [
+     "0x107180fe",
+     "jmp",
+     "0x10707ebb"
+    ],
+    [
+     "0x10718103",
+     "test",
+     "ebx, ebp"
+    ],
+    [
+     "0x10718105",
+     "bswap",
+     "ecx"
+    ],
+    [
+     "0x10718107",
+     "test",
+     "ax, 0x73ca"
+    ],
+    [
+     "0x1071810b",
+     "neg",
+     "ecx"
+    ],
+    [
+     "0x1071810d",
+     "not",
+     "ecx"
+    ],
+    [
+     "0x1071810f",
+     "clc",
+     ""
+    ],
+    [
+     "0x10718110",
+     "test",
+     "di, 0x5027"
+    ],
+    [
+     "0x10718115",
+     "add",
+     "ecx, 0x15520434"
+    ]
+   ],
+   "yardimci": "0x10707ebb"
+  },
+  "MOB-3": {
+   "site": "0x10b7fe35",
+   "imza": [
+    [
+     "0x10b7fe35",
+     "mov",
+     "eax, 0x37a93a62"
+    ],
+    [
+     "0x10b7fe3a",
+     "btr",
+     "si, 0x70"
+    ],
+    [
+     "0x10b7fe3f",
+     "mov",
+     "cl, dl"
+    ],
+    [
+     "0x10b7fe41",
+     "bswap",
+     "si"
+    ],
+    [
+     "0x10b7fe44",
+     "rol",
+     "eax, cl"
+    ],
+    [
+     "0x10b7fe46",
+     "bsr",
+     "si, di"
+    ],
+    [
+     "0x10b7fe4a",
+     "lea",
+     "esi, [ebp + edx - 0x104]"
+    ],
+    [
+     "0x10b7fe51",
+     "cmc",
+     ""
+    ],
+    [
+     "0x10b7fe52",
+     "jmp",
+     "0x1061abce"
+    ],
+    [
+     "0x10b7fe57",
+     "jge",
+     "0x105bf52c"
+    ],
+    [
+     "0x10b7fe5d",
+     "mov",
+     "edi, dword ptr [ebp - 0x40]"
+    ],
+    [
+     "0x10b7fe60",
+     "setno",
+     "ch"
+    ],
+    [
+     "0x10b7fe63",
+     "mov",
+     "ecx, dword ptr [ebp - 0xc]"
+    ],
+    [
+     "0x10b7fe66",
+     "jmp",
+     "0x10b76370"
+    ],
+    [
+     "0x10b7fe6b",
+     "xor",
+     "edx, ebx"
+    ],
+    [
+     "0x10b7fe6d",
+     "jmp",
+     "0x1056b17f"
+    ],
+    [
+     "0x10b7fe72",
+     "mov",
+     "edx, dword ptr [esi]"
+    ],
+    [
+     "0x10b7fe74",
+     "rcl",
+     "al, cl"
+    ],
+    [
+     "0x10b7fe76",
+     "mov",
+     "eax, dword ptr ss:[edx]"
+    ],
+    [
+     "0x10b7fe79",
+     "mov",
+     "dword ptr [esi], eax"
+    ]
+   ],
+   "yardimci": "0x1056b17f"
+  },
+  "SING-1": {
+   "site": "0x1058ed7e",
+   "imza": [
+    [
+     "0x1058ed7e",
+     "mov",
+     "eax, 0x343c3dc2"
+    ],
+    [
+     "0x1058ed83",
+     "mov",
+     "si, 0x8c2"
+    ],
+    [
+     "0x1058ed87",
+     "mov",
+     "cl, dl"
+    ],
+    [
+     "0x1058ed89",
+     "rol",
+     "si, 0x39"
+    ],
+    [
+     "0x1058ed8d",
+     "btr",
+     "esi, esp"
+    ],
+    [
+     "0x1058ed90",
+     "bswap",
+     "si"
+    ],
+    [
+     "0x1058ed93",
+     "rol",
+     "eax, cl"
+    ],
+    [
+     "0x1058ed95",
+     "btr",
+     "esi, ebp"
+    ],
+    [
+     "0x1058ed98",
+     "sub",
+     "si, 0x6f0"
+    ],
+    [
+     "0x1058ed9d",
+     "xadd",
+     "si, si"
+    ],
+    [
+     "0x1058eda1",
+     "lea",
+     "esi, [ebp + edx - 0x114]"
+    ],
+    [
+     "0x1058eda8",
+     "add",
+     "al, dl"
+    ],
+    [
+     "0x1058edaa",
+     "cmp",
+     "si, di"
+    ],
+    [
+     "0x1058edad",
+     "xor",
+     "al, byte ptr [ebx + esi]"
+    ],
+    [
+     "0x1058edb0",
+     "jmp",
+     "0x10be17f0"
+    ],
+    [
+     "0x1058edb5",
+     "dec",
+     "eax"
+    ],
+    [
+     "0x1058edb6",
+     "rol",
+     "eax, 0x16"
+    ],
+    [
+     "0x1058edb9",
+     "xor",
+     "ebx, eax"
+    ],
+    [
+     "0x1058edbb",
+     "test",
+     "bx, si"
+    ],
+    [
+     "0x1058edbe",
+     "add",
+     "edi, eax"
+    ]
+   ],
+   "yardimci": "0x10be17f0"
+  },
+  "SING-2": {
+   "site": "0x10b459c4",
+   "imza": [
+    [
+     "0x10b459c4",
+     "mov",
+     "eax, 0x343c3dc2"
+    ],
+    [
+     "0x10b459c9",
+     "mov",
+     "cl, dl"
+    ],
+    [
+     "0x10b459cb",
+     "rol",
+     "eax, cl"
+    ],
+    [
+     "0x10b459cd",
+     "sbb",
+     "si, 0x74dd"
+    ],
+    [
+     "0x10b459d2",
+     "lea",
+     "esi, [ebp + edx - 0x104]"
+    ],
+    [
+     "0x10b459d9",
+     "cmp",
+     "si, 0x127a"
+    ],
+    [
+     "0x10b459de",
+     "cmp",
+     "edx, ebx"
+    ],
+    [
+     "0x10b459e0",
+     "stc",
+     ""
+    ],
+    [
+     "0x10b459e1",
+     "add",
+     "al, dl"
+    ],
+    [
+     "0x10b459e3",
+     "xor",
+     "al, byte ptr [edi + esi]"
+    ],
+    [
+     "0x10b459e6",
+     "jmp",
+     "0x10b7bb94"
+    ],
+    [
+     "0x10b459eb",
+     "test",
+     "esi, ebx"
+    ],
+    [
+     "0x10b459ed",
+     "add",
+     "ebp, edx"
+    ],
+    [
+     "0x10b459ef",
+     "jmp",
+     "0x107124d5"
+    ],
+    [
+     "0x10b459f4",
+     "dec",
+     "ecx"
+    ],
+    [
+     "0x10b459f5",
+     "add",
+     "ebp, 4"
+    ],
+    [
+     "0x10b459fb",
+     "inc",
+     "ecx"
+    ],
+    [
+     "0x10b459fc",
+     "xor",
+     "esi, esi"
+    ],
+    [
+     "0x10b459fe",
+     "inc",
+     "esi"
+    ],
+    [
+     "0x10b45a00",
+     "clc",
+     ""
+    ]
+   ],
+   "yardimci": "0x107124d5"
+  },
+  "SING-3": {
+   "site": "0x10b920ea",
+   "imza": [
+    [
+     "0x10b920ea",
+     "mov",
+     "eax, 0x343c3dc2"
+    ],
+    [
+     "0x10b920ef",
+     "mov",
+     "si, 0xad9"
+    ],
+    [
+     "0x10b920f3",
+     "stc",
+     ""
+    ],
+    [
+     "0x10b920f4",
+     "mov",
+     "cl, dl"
+    ],
+    [
+     "0x10b920f6",
+     "stc",
+     ""
+    ],
+    [
+     "0x10b920f7",
+     "rol",
+     "eax, cl"
+    ],
+    [
+     "0x10b920f9",
+     "cmp",
+     "esp, edx"
+    ],
+    [
+     "0x10b920fb",
+     "cmp",
+     "bp, 0x5fb5"
+    ],
+    [
+     "0x10b92100",
+     "lea",
+     "esi, [ebp + edx - 0x104]"
+    ],
+    [
+     "0x10b92107",
+     "jmp",
+     "0x10b97fb8"
+    ],
+    [
+     "0x10b9210c",
+     "jmp",
+     "ebp"
+    ],
+    [
+     "0x10b9210e",
+     "movzx",
+     "ax, byte ptr [edi]"
+    ],
+    [
+     "0x10b92112",
+     "mov",
+     "dl, byte ptr [edi + 2]"
+    ],
+    [
+     "0x10b92115",
+     "lea",
+     "edi, [edi - 2]"
+    ],
+    [
+     "0x10b9211b",
+     "xchg",
+     "ch, ch"
+    ],
+    [
+     "0x10b9211d",
+     "not",
+     "al"
+    ],
+    [
+     "0x10b9211f",
+     "adc",
+     "ch, ch"
+    ],
+    [
+     "0x10b92121",
+     "setne",
+     "cl"
+    ],
+    [
+     "0x10b92124",
+     "not",
+     "dl"
+    ],
+    [
+     "0x10b92126",
+     "and",
+     "al, dl"
+    ]
+   ],
+   "yardimci": "0x10b97fb8"
+  }
+ },
+ "iat_sing_lla": "0x105050b8"
+}

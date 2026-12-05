@@ -1,0 +1,26 @@
+{
+ "gorev1_fn2_algoritma": {
+  "kimlik": "fn2 (0x106e4c96) = SVM PROGRAM GİRİŞİ: push 0x6cce46ee; call 0x105590ba → tam-yazmaç bağlamı VM yığına itilir → yorumlayıcı çalışır → 12-dword görev kaydı imaja yazılır → API ÇAĞIRMAZ (hazırlık/kayıt kodu)",
+  "vm_prologu": "0x105590ba: push ebx; pushfd; push eax; push edi; push edx; push esi; push ebp; push ecx; mov edx,0; push edx — CANLI DOĞRULANDI: izdeki 11 yığın yazması el-sıkışma yazmaçlarıyla BİREBİR (0x8ab6b572=ebx, 0x17=eflags, 0x2f7104=eax/edi, 0x28381adf=edx, 0x10615b63=esi, 0x106e4c96=ebp(VIP), 0xf36f0eea=ecx(δ), 0)",
+  "yorumlayici_dongusu": {
+   "opcode_al": "movzx esi, byte ptr [eax] (imleç EAX) / movzx eax, byte ptr [edi] (imleç EDI — doğal sözleşme: el-sıkışma EDI=iş-listesi)",
+   "coz": "xor esi, edx (yuvarlanan anahtar) ; and 0xff",
+   "anahtar_cizelgesi": "mov esi, [esi*4 + 0x10780a9c] — 256×4B SABIT tablosu (görünüşte rastgele dword'lar; handler adresi DEĞİL — anahtar-mutasyon sabitleri); devamı: shr edx,8; xor edx,esi; inc eax; dec ecx; jmp 0x10700575 — ikinci tablo 0x10b46d28 (ECX-anahtar varyantı: shr ecx,8; xor ecx,esi) — tablolar çoğaltılmış (V393 '1.346 kopya' ailesi)",
+   "dispatch": "push esi;ret / push ebp;ret / push edi;ret / jmp edi gadget'ları — yeni anahtarla hedef hesaplanır, handler chunk'ları denize dağılmış",
+   "vm_yigini": "0x2f6f00-0x2f7100 (ESI ±4 slot push/pop; 268+146 / 819+547 yazma)",
+   "dur": "yığın-sınırı: lea edx,[esp+0x60]; cmp ebp,edx; ja (27× ve 57× alt-döngüler) / sayaç (dec ecx)"
+  },
+  "gorev_kaydi": "12 dword [0x106e4c6e..0x106e4c9a], EBP alçalan imleç: {+0x2c:0x46/2, +0x28:self|user32, +0x24:0, +0x20:0x46, +0x1c:0xce46ee68, +0x18:0|1, +0x14:user32.dll(0x1058d892), +0x10:hash2(0x28381adf), +0xc:VM-yığın-ptr(0x2f7218), +8:δ(0xf36f0eea)|0x1073a2c9, +4:0, +0:çalışma-alanı 0x441ae86c}",
+  "iki_varyant": "fn2-iz (doğal yazmaçlar, EAX=0/EDI=iş-listesi): 10.591 insn · 4.342 tekil chunk · 57×+27×+6× alt-döngüler · 370 OPCODE DEĞİL; fn2-eax-edi-iz (EAX=iş-listesi): 39.294 insn · 9.565 chunk · 370× anahtar-cizelgesi adımı (iş-listesi baytları akış olarak tüketildi)",
+  "isim_tablosu_duzeltmesi": "V404'ün 'isim-tablosu yürüyüşü' ifadesi DÜZELTİLDİ: her iki senaryoda isim-oku 0 — 0x1055xxxx'teki EIP'ler isim VERİSİ değil, o sayfalara dağılmış HANDLER CHUNK'lardır; yürüyüş = VM program yürütmesi (veri gezintisi değil)",
+  "api": "YOK — iki senaryoda da IAT erişimi 0 (fn2 saf hazırlık/kayıt kodu; OK-yol yükleyicisi fn1'dir)"
+ },
+ "gorev4_fn1_supurme": {
+  "sonuc": "521/521 TAM EŞLEŞME (%100): her envanter adresi canlı fn1 çağrısıyla statik çözülen ismi ÜRETTİ (LoadLibraryA arg0 tamponu = statik isim + NUL)",
+  "nul_sonlandirma": "fn1 döngüsü İLK NUL'DA DURUR: xor al,[edi+esi] → ZF → je 0x1073a1dc (çıkış) — 'cmp edx,0x104' yalnız üst sınır; tampondaki kuyruk = okunmamış YIĞIN baytları (sıfırlar + [232..259] bayat yığın verisi: 0x10b8b814, 0x2f7b2c...), tablo verisi DEĞİL",
+  "nul_sifreleme": "dosya biçimi KANITLANDI: her yuva = enc(isim)+enc(NUL); enc[slot+uz-1]==ks(uz-1) 521/521 (uz = NUL dahil uzunluk)",
+  "istatistik": "insn/senaryo: min 128 · ort 278 · maks 828 (null-gezinti YOK — push_ret ile temiz sonlanma 521/521); isim-oku/senaryo 2-40 (kendi isim+NUL bayt okumaları); EIP çeşit 53 (V404'ün 52 gerçek EIP bulgusu +null-artefaktı düzeltmesi canlı doğrulandı)",
+  "kontrol": "EAX=0 → kaynak null-sayfa(TEB) → tampon = keystream⊕TEB-baytları (ilk bayt 0xd6 = ks(0)^TEB[0]=0x62^0xb4 ✓) — formül + TEB eşlemesi canlı doğrulandı",
+  "gürültu_yuvaları": "'KkW65', 'Y1I.', 'BYi9' gibi gürültü kayıtları da aynı SEED/KDF ile çözülür (gerçek tablo girdileri; anlamsız içerik) — 'ikinci tablo yok' bulgusuyla tutarlı"
+ }
+}

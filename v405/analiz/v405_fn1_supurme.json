@@ -1,0 +1,4191 @@
+{
+ "sonuclar": [
+  {
+   "sen": "fn1-ctrl-eax0",
+   "canli": null,
+   "statik": null,
+   "tur": "kontrol",
+   "ham": "d6baa514274bb3223f78d8c88602f8e3b963b65ca73c64b4",
+   "s0": null
+  },
+  {
+   "sen": "fn1-000-1055068b",
+   "canli": "KkW65",
+   "statik": "KkW65",
+   "tur": "TAM",
+   "s0": "KkW65",
+   "adres": "0x1055068b"
+  },
+  {
+   "sen": "fn1-001-105585e2",
+   "canli": "Y1I.",
+   "statik": "Y1I.",
+   "tur": "TAM",
+   "s0": "Y1I.",
+   "adres": "0x105585e2"
+  },
+  {
+   "sen": "fn1-002-1055bc9e",
+   "canli": "BYi9",
+   "statik": "BYi9",
+   "tur": "TAM",
+   "s0": "BYi9",
+   "adres": "0x1055bc9e"
+  },
+  {
+   "sen": "fn1-003-1055e27f",
+   "canli": "MoveWindow",
+   "statik": "MoveWindow",
+   "tur": "TAM",
+   "s0": "MoveWindow",
+   "adres": "0x1055e27f"
+  },
+  {
+   "sen": "fn1-004-10560232",
+   "canli": "EnumSystemLocalesW",
+   "statik": "EnumSystemLocalesW",
+   "tur": "TAM",
+   "s0": "EnumSystemLocalesW",
+   "adres": "0x10560232"
+  },
+  {
+   "sen": "fn1-005-105602c1",
+   "canli": "LocalFree",
+   "statik": "LocalFree",
+   "tur": "TAM",
+   "s0": "LocalFree",
+   "adres": "0x105602c1"
+  },
+  {
+   "sen": "fn1-006-105621c1",
+   "canli": "FindFirstFileA",
+   "statik": "FindFirstFileA",
+   "tur": "TAM",
+   "s0": "FindFirstFileA",
+   "adres": "0x105621c1"
+  },
+  {
+   "sen": "fn1-007-10562486",
+   "canli": "IsIconic",
+   "statik": "IsIconic",
+   "tur": "TAM",
+   "s0": "IsIconic",
+   "adres": "0x10562486"
+  },
+  {
+   "sen": "fn1-008-1056263c",
+   "canli": "EnumSystemFirmwareTables",
+   "statik": "EnumSystemFirmwareTables",
+   "tur": "TAM",
+   "s0": "EnumSystemFirmwareTables",
+   "adres": "0x1056263c"
+  },
+  {
+   "sen": "fn1-009-10562846",
+   "canli": "GetUserDefaultLCID",
+   "statik": "GetUserDefaultLCID",
+   "tur": "TAM",
+   "s0": "GetUserDefaultLCID",
+   "adres": "0x10562846"
+  },
+  {
+   "sen": "fn1-010-1056360e",
+   "canli": "GetModuleHandleA",
+   "statik": "GetModuleHandleA",
+   "tur": "TAM",
+   "s0": "GetModuleHandleA",
+   "adres": "0x1056360e"
+  },
+  {
+   "sen": "fn1-011-10568ade",
+   "canli": "NtOpenFile",
+   "statik": "NtOpenFile",
+   "tur": "TAM",
+   "s0": "NtOpenFile",
+   "adres": "0x10568ade"
+  },
+  {
+   "sen": "fn1-012-1056ab48",
+   "canli": "IsValidCodePage",
+   "statik": "IsValidCodePage",
+   "tur": "TAM",
+   "s0": "IsValidCodePage",
+   "adres": "0x1056ab48"
+  },
+  {
+   "sen": "fn1-013-1056b0f4",
+   "canli": "VirtualAlloc",
+   "statik": "VirtualAlloc",
+   "tur": "TAM",
+   "s0": "VirtualAlloc",
+   "adres": "0x1056b0f4"
+  },
+  {
+   "sen": "fn1-014-1056c848",
+   "canli": "CreateEventW",
+   "statik": "CreateEventW",
+   "tur": "TAM",
+   "s0": "CreateEventW",
+   "adres": "0x1056c848"
+  },
+  {
+   "sen": "fn1-015-1056d796",
+   "canli": "sK7h",
+   "statik": "sK7h",
+   "tur": "TAM",
+   "s0": "sK7h",
+   "adres": "0x1056d796"
+  },
+  {
+   "sen": "fn1-016-1056e024",
+   "canli": "LoadLibraryW",
+   "statik": "LoadLibraryW",
+   "tur": "TAM",
+   "s0": "LoadLibraryW",
+   "adres": "0x1056e024"
+  },
+  {
+   "sen": "fn1-017-105709ab",
+   "canli": "TlsGetValue",
+   "statik": "TlsGetValue",
+   "tur": "TAM",
+   "s0": "TlsGetValue",
+   "adres": "0x105709ab"
+  },
+  {
+   "sen": "fn1-018-10574452",
+   "canli": "UnhandledExceptionFilter",
+   "statik": "UnhandledExceptionFilter",
+   "tur": "TAM",
+   "s0": "UnhandledExceptionFilter",
+   "adres": "0x10574452"
+  },
+  {
+   "sen": "fn1-019-105761b6",
+   "canli": "WaitForSingleObject",
+   "statik": "WaitForSingleObject",
+   "tur": "TAM",
+   "s0": "WaitForSingleObject",
+   "adres": "0x105761b6"
+  },
+  {
+   "sen": "fn1-020-1057769f",
+   "canli": "HeapCreate",
+   "statik": "HeapCreate",
+   "tur": "TAM",
+   "s0": "HeapCreate",
+   "adres": "0x1057769f"
+  },
+  {
+   "sen": "fn1-021-10578fc6",
+   "canli": "IsDebuggerPresent",
+   "statik": "IsDebuggerPresent",
+   "tur": "TAM",
+   "s0": "IsDebuggerPresent",
+   "adres": "0x10578fc6"
+  },
+  {
+   "sen": "fn1-022-1057963a",
+   "canli": "Ivk6#a",
+   "statik": "Ivk6#a",
+   "tur": "TAM",
+   "s0": "Ivk6#a",
+   "adres": "0x1057963a"
+  },
+  {
+   "sen": "fn1-023-1057990c",
+   "canli": "HeapDestroy",
+   "statik": "HeapDestroy",
+   "tur": "TAM",
+   "s0": "HeapDestroy",
+   "adres": "0x1057990c"
+  },
+  {
+   "sen": "fn1-024-105799c5",
+   "canli": "GetClientRect",
+   "statik": "GetClientRect",
+   "tur": "TAM",
+   "s0": "GetClientRect",
+   "adres": "0x105799c5"
+  },
+  {
+   "sen": "fn1-025-1057a979",
+   "canli": "FindResourceExW",
+   "statik": "FindResourceExW",
+   "tur": "TAM",
+   "s0": "FindResourceExW",
+   "adres": "0x1057a979"
+  },
+  {
+   "sen": "fn1-026-1057dfaa",
+   "canli": "Nn4t",
+   "statik": "Nn4t",
+   "tur": "TAM",
+   "s0": "Nn4t",
+   "adres": "0x1057dfaa"
+  },
+  {
+   "sen": "fn1-027-10583994",
+   "canli": "vy2o",
+   "statik": "vy2o",
+   "tur": "TAM",
+   "s0": "vy2o",
+   "adres": "0x10583994"
+  },
+  {
+   "sen": "fn1-028-10587bb1",
+   "canli": "O.Jz",
+   "statik": "O.Jz",
+   "tur": "TAM",
+   "s0": "O.Jz",
+   "adres": "0x10587bb1"
+  },
+  {
+   "sen": "fn1-029-105885ed",
+   "canli": "GetModuleHandleW",
+   "statik": "GetModuleHandleW",
+   "tur": "TAM",
+   "s0": "GetModuleHandleW",
+   "adres": "0x105885ed"
+  },
+  {
+   "sen": "fn1-030-1058b24e",
+   "canli": "GetStringTypeA",
+   "statik": "GetStringTypeA",
+   "tur": "TAM",
+   "s0": "GetStringTypeA",
+   "adres": "0x1058b24e"
+  },
+  {
+   "sen": "fn1-031-1058d3a3",
+   "canli": "EnumResourceTypesA",
+   "statik": "EnumResourceTypesA",
+   "tur": "TAM",
+   "s0": "EnumResourceTypesA",
+   "adres": "0x1058d3a3"
+  },
+  {
+   "sen": "fn1-032-1058d51d",
+   "canli": "NtProtectVirtualMemory",
+   "statik": "NtProtectVirtualMemory",
+   "tur": "TAM",
+   "s0": "NtProtectVirtualMemory",
+   "adres": "0x1058d51d"
+  },
+  {
+   "sen": "fn1-033-1058d892",
+   "canli": "user32.dll",
+   "statik": "user32.dll",
+   "tur": "TAM",
+   "s0": "user32.dll",
+   "adres": "0x1058d892"
+  },
+  {
+   "sen": "fn1-034-105921fb",
+   "canli": "GetWindowRect",
+   "statik": "GetWindowRect",
+   "tur": "TAM",
+   "s0": "GetWindowRect",
+   "adres": "0x105921fb"
+  },
+  {
+   "sen": "fn1-035-10592d03",
+   "canli": "AdjustWindowRectEx",
+   "statik": "AdjustWindowRectEx",
+   "tur": "TAM",
+   "s0": "AdjustWindowRectEx",
+   "adres": "0x10592d03"
+  },
+  {
+   "sen": "fn1-036-10593671",
+   "canli": "MonitorFromWindow",
+   "statik": "MonitorFromWindow",
+   "tur": "TAM",
+   "s0": "MonitorFromWindow",
+   "adres": "0x10593671"
+  },
+  {
+   "sen": "fn1-037-10598129",
+   "canli": "SetConsoleTitleA",
+   "statik": "SetConsoleTitleA",
+   "tur": "TAM",
+   "s0": "SetConsoleTitleA",
+   "adres": "0x10598129"
+  },
+  {
+   "sen": "fn1-038-1059a2b3",
+   "canli": "a-cu",
+   "statik": "a-cu",
+   "tur": "TAM",
+   "s0": "a-cu",
+   "adres": "0x1059a2b3"
+  },
+  {
+   "sen": "fn1-039-1059a941",
+   "canli": "IsWow64Process",
+   "statik": "IsWow64Process",
+   "tur": "TAM",
+   "s0": "IsWow64Process",
+   "adres": "0x1059a941"
+  },
+  {
+   "sen": "fn1-040-1059b1a6",
+   "canli": "InitializeCriticalSectionEx",
+   "statik": "InitializeCriticalSectionEx",
+   "tur": "TAM",
+   "s0": "InitializeCriticalSectionEx",
+   "adres": "0x1059b1a6"
+  },
+  {
+   "sen": "fn1-041-1059db7d",
+   "canli": "u$2j",
+   "statik": "u$2j",
+   "tur": "TAM",
+   "s0": "u$2j",
+   "adres": "0x1059db7d"
+  },
+  {
+   "sen": "fn1-042-1059e07e",
+   "canli": "CloseHandle",
+   "statik": "CloseHandle",
+   "tur": "TAM",
+   "s0": "CloseHandle",
+   "adres": "0x1059e07e"
+  },
+  {
+   "sen": "fn1-043-1059e4ad",
+   "canli": "csMZ",
+   "statik": "csMZ",
+   "tur": "TAM",
+   "s0": "csMZ",
+   "adres": "0x1059e4ad"
+  },
+  {
+   "sen": "fn1-044-1059e9f9",
+   "canli": "NtMapViewOfSection",
+   "statik": "NtMapViewOfSection",
+   "tur": "TAM",
+   "s0": "NtMapViewOfSection",
+   "adres": "0x1059e9f9"
+  },
+  {
+   "sen": "fn1-045-1059ebe4",
+   "canli": "NtUnmapViewOfSection",
+   "statik": "NtUnmapViewOfSection",
+   "tur": "TAM",
+   "s0": "NtUnmapViewOfSection",
+   "adres": "0x1059ebe4"
+  },
+  {
+   "sen": "fn1-046-1059fa2a",
+   "canli": "qn98",
+   "statik": "qn98",
+   "tur": "TAM",
+   "s0": "qn98",
+   "adres": "0x1059fa2a"
+  },
+  {
+   "sen": "fn1-047-105a0009",
+   "canli": "MultiByteToWideChar",
+   "statik": "MultiByteToWideChar",
+   "tur": "TAM",
+   "s0": "MultiByteToWideChar",
+   "adres": "0x105a0009"
+  },
+  {
+   "sen": "fn1-048-105a8541",
+   "canli": "CreateDirectoryW",
+   "statik": "CreateDirectoryW",
+   "tur": "TAM",
+   "s0": "CreateDirectoryW",
+   "adres": "0x105a8541"
+  },
+  {
+   "sen": "fn1-049-105a86c2",
+   "canli": "TranslateMessage",
+   "statik": "TranslateMessage",
+   "tur": "TAM",
+   "s0": "TranslateMessage",
+   "adres": "0x105a86c2"
+  },
+  {
+   "sen": "fn1-050-105a911b",
+   "canli": "wtsapi32.dll",
+   "statik": "wtsapi32.dll",
+   "tur": "TAM",
+   "s0": "wtsapi32.dll",
+   "adres": "0x105a911b"
+  },
+  {
+   "sen": "fn1-051-105a9be7",
+   "canli": "Aapy",
+   "statik": "Aapy",
+   "tur": "TAM",
+   "s0": "Aapy",
+   "adres": "0x105a9be7"
+  },
+  {
+   "sen": "fn1-052-105aba8b",
+   "canli": "SetClipboardData",
+   "statik": "SetClipboardData",
+   "tur": "TAM",
+   "s0": "SetClipboardData",
+   "adres": "0x105aba8b"
+  },
+  {
+   "sen": "fn1-053-105ad26e",
+   "canli": "ntice.sys",
+   "statik": "ntice.sys",
+   "tur": "TAM",
+   "s0": "ntice.sys",
+   "adres": "0x105ad26e"
+  },
+  {
+   "sen": "fn1-054-105ad3e9",
+   "canli": "IpeS",
+   "statik": "IpeS",
+   "tur": "TAM",
+   "s0": "IpeS",
+   "adres": "0x105ad3e9"
+  },
+  {
+   "sen": "fn1-055-105b16ad",
+   "canli": "ScreenToClient",
+   "statik": "ScreenToClient",
+   "tur": "TAM",
+   "s0": "ScreenToClient",
+   "adres": "0x105b16ad"
+  },
+  {
+   "sen": "fn1-056-105b3933",
+   "canli": "NtOpenSection",
+   "statik": "NtOpenSection",
+   "tur": "TAM",
+   "s0": "NtOpenSection",
+   "adres": "0x105b3933"
+  },
+  {
+   "sen": "fn1-057-105b598e",
+   "canli": "b9#Z",
+   "statik": "b9#Z",
+   "tur": "TAM",
+   "s0": "b9#Z",
+   "adres": "0x105b598e"
+  },
+  {
+   "sen": "fn1-058-105b73ec",
+   "canli": "GetCurrentThread",
+   "statik": "GetCurrentThread",
+   "tur": "TAM",
+   "s0": "GetCurrentThread",
+   "adres": "0x105b73ec"
+  },
+  {
+   "sen": "fn1-059-105b8502",
+   "canli": "q.UP",
+   "statik": "q.UP",
+   "tur": "TAM",
+   "s0": "q.UP",
+   "adres": "0x105b8502"
+  },
+  {
+   "sen": "fn1-060-105ba0b6",
+   "canli": "SetCursorPos",
+   "statik": "SetCursorPos",
+   "tur": "TAM",
+   "s0": "SetCursorPos",
+   "adres": "0x105ba0b6"
+  },
+  {
+   "sen": "fn1-061-105ba864",
+   "canli": "a7cz",
+   "statik": "a7cz",
+   "tur": "TAM",
+   "s0": "a7cz",
+   "adres": "0x105ba864"
+  },
+  {
+   "sen": "fn1-062-105bb815",
+   "canli": "SetThreadAffinityMask",
+   "statik": "SetThreadAffinityMask",
+   "tur": "TAM",
+   "s0": "SetThreadAffinityMask",
+   "adres": "0x105bb815"
+  },
+  {
+   "sen": "fn1-063-105bc460",
+   "canli": "TlsAlloc",
+   "statik": "TlsAlloc",
+   "tur": "TAM",
+   "s0": "TlsAlloc",
+   "adres": "0x105bc460"
+  },
+  {
+   "sen": "fn1-064-105bce36",
+   "canli": "IsValidCodePage",
+   "statik": "IsValidCodePage",
+   "tur": "TAM",
+   "s0": "IsValidCodePage",
+   "adres": "0x105bce36"
+  },
+  {
+   "sen": "fn1-065-105bcf63",
+   "canli": "SetWindowTextW",
+   "statik": "SetWindowTextW",
+   "tur": "TAM",
+   "s0": "SetWindowTextW",
+   "adres": "0x105bcf63"
+  },
+  {
+   "sen": "fn1-066-105bd8a8",
+   "canli": "GetProcessHeap",
+   "statik": "GetProcessHeap",
+   "tur": "TAM",
+   "s0": "GetProcessHeap",
+   "adres": "0x105bd8a8"
+  },
+  {
+   "sen": "fn1-067-105be085",
+   "canli": "CloseClipboard",
+   "statik": "CloseClipboard",
+   "tur": "TAM",
+   "s0": "CloseClipboard",
+   "adres": "0x105be085"
+  },
+  {
+   "sen": "fn1-068-105bf474",
+   "canli": "WriteFile",
+   "statik": "WriteFile",
+   "tur": "TAM",
+   "s0": "WriteFile",
+   "adres": "0x105bf474"
+  },
+  {
+   "sen": "fn1-069-105bf839",
+   "canli": "GetStartupInfoA",
+   "statik": "GetStartupInfoA",
+   "tur": "TAM",
+   "s0": "GetStartupInfoA",
+   "adres": "0x105bf839"
+  },
+  {
+   "sen": "fn1-070-105c0670",
+   "canli": "LoadLibraryExW",
+   "statik": "LoadLibraryExW",
+   "tur": "TAM",
+   "s0": "LoadLibraryExW",
+   "adres": "0x105c0670"
+  },
+  {
+   "sen": "fn1-071-105c2139",
+   "canli": "SetLayeredWindowAttributes",
+   "statik": "SetLayeredWindowAttributes",
+   "tur": "TAM",
+   "s0": "SetLayeredWindowAttributes",
+   "adres": "0x105c2139"
+  },
+  {
+   "sen": "fn1-072-105c29d7",
+   "canli": "iy8a",
+   "statik": "iy8a",
+   "tur": "TAM",
+   "s0": "iy8a",
+   "adres": "0x105c29d7"
+  },
+  {
+   "sen": "fn1-073-105c4990",
+   "canli": "jWwh",
+   "statik": "jWwh",
+   "tur": "TAM",
+   "s0": "jWwh",
+   "adres": "0x105c4990"
+  },
+  {
+   "sen": "fn1-074-105c80e5",
+   "canli": "ukSJ",
+   "statik": "ukSJ",
+   "tur": "TAM",
+   "s0": "ukSJ",
+   "adres": "0x105c80e5"
+  },
+  {
+   "sen": "fn1-075-105ca1a6",
+   "canli": "SetCapture",
+   "statik": "SetCapture",
+   "tur": "TAM",
+   "s0": "SetCapture",
+   "adres": "0x105ca1a6"
+  },
+  {
+   "sen": "fn1-076-105caf56",
+   "canli": "h_y_",
+   "statik": "h_y_",
+   "tur": "TAM",
+   "s0": "h_y_",
+   "adres": "0x105caf56"
+  },
+  {
+   "sen": "fn1-077-105ccf62",
+   "canli": "GetModuleFileNameW",
+   "statik": "GetModuleFileNameW",
+   "tur": "TAM",
+   "s0": "GetModuleFileNameW",
+   "adres": "0x105ccf62"
+  },
+  {
+   "sen": "fn1-078-105d12f0",
+   "canli": "sice.sys",
+   "statik": "sice.sys",
+   "tur": "TAM",
+   "s0": "sice.sys",
+   "adres": "0x105d12f0"
+  },
+  {
+   "sen": "fn1-079-105d161c",
+   "canli": "GetLastError",
+   "statik": "GetLastError",
+   "tur": "TAM",
+   "s0": "GetLastError",
+   "adres": "0x105d161c"
+  },
+  {
+   "sen": "fn1-080-105d1dc1",
+   "canli": "GetProcessWindowStation",
+   "statik": "GetProcessWindowStation",
+   "tur": "TAM",
+   "s0": "GetProcessWindowStation",
+   "adres": "0x105d1dc1"
+  },
+  {
+   "sen": "fn1-081-105d296b",
+   "canli": "HeapFree",
+   "statik": "HeapFree",
+   "tur": "TAM",
+   "s0": "HeapFree",
+   "adres": "0x105d296b"
+  },
+  {
+   "sen": "fn1-082-105d2a50",
+   "canli": "ReadConsoleW",
+   "statik": "ReadConsoleW",
+   "tur": "TAM",
+   "s0": "ReadConsoleW",
+   "adres": "0x105d2a50"
+  },
+  {
+   "sen": "fn1-083-105d4a35",
+   "canli": "CreateDirectoryA",
+   "statik": "CreateDirectoryA",
+   "tur": "TAM",
+   "s0": "CreateDirectoryA",
+   "adres": "0x105d4a35"
+  },
+  {
+   "sen": "fn1-084-105d513d",
+   "canli": "GetWindowLongW",
+   "statik": "GetWindowLongW",
+   "tur": "TAM",
+   "s0": "GetWindowLongW",
+   "adres": "0x105d513d"
+  },
+  {
+   "sen": "fn1-085-105d5901",
+   "canli": "GetSystemDefaultLCID",
+   "statik": "GetSystemDefaultLCID",
+   "tur": "TAM",
+   "s0": "GetSystemDefaultLCID",
+   "adres": "0x105d5901"
+  },
+  {
+   "sen": "fn1-086-105d73ad",
+   "canli": "t$ZA",
+   "statik": "t$ZA",
+   "tur": "TAM",
+   "s0": "t$ZA",
+   "adres": "0x105d73ad"
+  },
+  {
+   "sen": "fn1-087-105d7e3c",
+   "canli": "QueryPerformanceFrequency",
+   "statik": "QueryPerformanceFrequency",
+   "tur": "TAM",
+   "s0": "QueryPerformanceFrequency",
+   "adres": "0x105d7e3c"
+  },
+  {
+   "sen": "fn1-088-105dace3",
+   "canli": "EnumResourceNamesA",
+   "statik": "EnumResourceNamesA",
+   "tur": "TAM",
+   "s0": "EnumResourceNamesA",
+   "adres": "0x105dace3"
+  },
+  {
+   "sen": "fn1-089-105db4ee",
+   "canli": "GlobalFree",
+   "statik": "GlobalFree",
+   "tur": "TAM",
+   "s0": "GlobalFree",
+   "adres": "0x105db4ee"
+  },
+  {
+   "sen": "fn1-090-105dc606",
+   "canli": "TrackMouseEvent",
+   "statik": "TrackMouseEvent",
+   "tur": "TAM",
+   "s0": "TrackMouseEvent",
+   "adres": "0x105dc606"
+  },
+  {
+   "sen": "fn1-091-105df5f7",
+   "canli": "EnumResourceTypesW",
+   "statik": "EnumResourceTypesW",
+   "tur": "TAM",
+   "s0": "EnumResourceTypesW",
+   "adres": "0x105df5f7"
+  },
+  {
+   "sen": "fn1-092-105e0e31",
+   "canli": "GetThreadLocale",
+   "statik": "GetThreadLocale",
+   "tur": "TAM",
+   "s0": "GetThreadLocale",
+   "adres": "0x105e0e31"
+  },
+  {
+   "sen": "fn1-093-105e1d1b",
+   "canli": "CreateFileW",
+   "statik": "CreateFileW",
+   "tur": "TAM",
+   "s0": "CreateFileW",
+   "adres": "0x105e1d1b"
+  },
+  {
+   "sen": "fn1-094-105e2d6f",
+   "canli": "Thread32First",
+   "statik": "Thread32First",
+   "tur": "TAM",
+   "s0": "Thread32First",
+   "adres": "0x105e2d6f"
+  },
+  {
+   "sen": "fn1-095-105e2f50",
+   "canli": "ExitProcess",
+   "statik": "ExitProcess",
+   "tur": "TAM",
+   "s0": "ExitProcess",
+   "adres": "0x105e2f50"
+  },
+  {
+   "sen": "fn1-096-105e3cb2",
+   "canli": "LeaveCriticalSection",
+   "statik": "LeaveCriticalSection",
+   "tur": "TAM",
+   "s0": "LeaveCriticalSection",
+   "adres": "0x105e3cb2"
+  },
+  {
+   "sen": "fn1-097-105e7d0a",
+   "canli": "JZmc",
+   "statik": "JZmc",
+   "tur": "TAM",
+   "s0": "JZmc",
+   "adres": "0x105e7d0a"
+  },
+  {
+   "sen": "fn1-098-105e9590",
+   "canli": "GetLocaleInfoA",
+   "statik": "GetLocaleInfoA",
+   "tur": "TAM",
+   "s0": "GetLocaleInfoA",
+   "adres": "0x105e9590"
+  },
+  {
+   "sen": "fn1-099-105edad7",
+   "canli": "NtClose",
+   "statik": "NtClose",
+   "tur": "TAM",
+   "s0": "NtClose",
+   "adres": "0x105edad7"
+  },
+  {
+   "sen": "fn1-100-105ee78a",
+   "canli": "GetConsoleCP",
+   "statik": "GetConsoleCP",
+   "tur": "TAM",
+   "s0": "GetConsoleCP",
+   "adres": "0x105ee78a"
+  },
+  {
+   "sen": "fn1-101-105ee7a9",
+   "canli": "LoadResource",
+   "statik": "LoadResource",
+   "tur": "TAM",
+   "s0": "LoadResource",
+   "adres": "0x105ee7a9"
+  },
+  {
+   "sen": "fn1-102-105eeee3",
+   "canli": "UnregisterClassA",
+   "statik": "UnregisterClassA",
+   "tur": "TAM",
+   "s0": "UnregisterClassA",
+   "adres": "0x105eeee3"
+  },
+  {
+   "sen": "fn1-103-105ef825",
+   "canli": "CompareStringEx",
+   "statik": "CompareStringEx",
+   "tur": "TAM",
+   "s0": "CompareStringEx",
+   "adres": "0x105ef825"
+  },
+  {
+   "sen": "fn1-104-105f3d43",
+   "canli": "DisableThreadLibraryCalls",
+   "statik": "DisableThreadLibraryCalls",
+   "tur": "TAM",
+   "s0": "DisableThreadLibraryCalls",
+   "adres": "0x105f3d43"
+  },
+  {
+   "sen": "fn1-105-105f480b",
+   "canli": "HeapAlloc",
+   "statik": "HeapAlloc",
+   "tur": "TAM",
+   "s0": "HeapAlloc",
+   "adres": "0x105f480b"
+  },
+  {
+   "sen": "fn1-106-105f588b",
+   "canli": "InterlockedPushEntrySList",
+   "statik": "InterlockedPushEntrySList",
+   "tur": "TAM",
+   "s0": "InterlockedPushEntrySList",
+   "adres": "0x105f588b"
+  },
+  {
+   "sen": "fn1-107-105f6013",
+   "canli": "LCMapStringA",
+   "statik": "LCMapStringA",
+   "tur": "TAM",
+   "s0": "LCMapStringA",
+   "adres": "0x105f6013"
+  },
+  {
+   "sen": "fn1-108-105fa42a",
+   "canli": "UpdateWindow",
+   "statik": "UpdateWindow",
+   "tur": "TAM",
+   "s0": "UpdateWindow",
+   "adres": "0x105fa42a"
+  },
+  {
+   "sen": "fn1-109-105fa5a2",
+   "canli": "D3D11CreateDeviceAndSwapChain",
+   "statik": "D3D11CreateDeviceAndSwapChain",
+   "tur": "TAM",
+   "s0": "D3D11CreateDeviceAndSwapChain",
+   "adres": "0x105fa5a2"
+  },
+  {
+   "sen": "fn1-110-105ff810",
+   "canli": "TlsSetValue",
+   "statik": "TlsSetValue",
+   "tur": "TAM",
+   "s0": "TlsSetValue",
+   "adres": "0x105ff810"
+  },
+  {
+   "sen": "fn1-111-10600d79",
+   "canli": "dwmapi.dll",
+   "statik": "dwmapi.dll",
+   "tur": "TAM",
+   "s0": "dwmapi.dll",
+   "adres": "0x10600d79"
+  },
+  {
+   "sen": "fn1-112-10601485",
+   "canli": "hDwA",
+   "statik": "hDwA",
+   "tur": "TAM",
+   "s0": "hDwA",
+   "adres": "0x10601485"
+  },
+  {
+   "sen": "fn1-113-10603bfe",
+   "canli": "aie5",
+   "statik": "aie5",
+   "tur": "TAM",
+   "s0": "aie5",
+   "adres": "0x10603bfe"
+  },
+  {
+   "sen": "fn1-114-10604c2b",
+   "canli": "ExitProcess",
+   "statik": "ExitProcess",
+   "tur": "TAM",
+   "s0": "ExitProcess",
+   "adres": "0x10604c2b"
+  },
+  {
+   "sen": "fn1-115-106053cb",
+   "canli": "EnumDisplayMonitors",
+   "statik": "EnumDisplayMonitors",
+   "tur": "TAM",
+   "s0": "EnumDisplayMonitors",
+   "adres": "0x106053cb"
+  },
+  {
+   "sen": "fn1-116-10605f44",
+   "canli": "GetProcessAffinityMask",
+   "statik": "GetProcessAffinityMask",
+   "tur": "TAM",
+   "s0": "GetProcessAffinityMask",
+   "adres": "0x10605f44"
+  },
+  {
+   "sen": "fn1-117-10606d7c",
+   "canli": "InterlockedDecrement",
+   "statik": "InterlockedDecrement",
+   "tur": "TAM",
+   "s0": "InterlockedDecrement",
+   "adres": "0x10606d7c"
+  },
+  {
+   "sen": "fn1-118-10606d91",
+   "canli": "WTSSendMessageW",
+   "statik": "WTSSendMessageW",
+   "tur": "TAM",
+   "s0": "WTSSendMessageW",
+   "adres": "0x10606d91"
+  },
+  {
+   "sen": "fn1-119-106086db",
+   "canli": "syser.sys",
+   "statik": "syser.sys",
+   "tur": "TAM",
+   "s0": "syser.sys",
+   "adres": "0x106086db"
+  },
+  {
+   "sen": "fn1-120-10609680",
+   "canli": "Ag_.",
+   "statik": "Ag_.",
+   "tur": "TAM",
+   "s0": "Ag_.",
+   "adres": "0x10609680"
+  },
+  {
+   "sen": "fn1-121-1060b593",
+   "canli": "VirtualFree",
+   "statik": "VirtualFree",
+   "tur": "TAM",
+   "s0": "VirtualFree",
+   "adres": "0x1060b593"
+  },
+  {
+   "sen": "fn1-122-1060e517",
+   "canli": "FlushInstructionCache",
+   "statik": "FlushInstructionCache",
+   "tur": "TAM",
+   "s0": "FlushInstructionCache",
+   "adres": "0x1060e517"
+  },
+  {
+   "sen": "fn1-123-1060f1c2",
+   "canli": "ResumeThread",
+   "statik": "ResumeThread",
+   "tur": "TAM",
+   "s0": "ResumeThread",
+   "adres": "0x1060f1c2"
+  },
+  {
+   "sen": "fn1-124-1060fd2c",
+   "canli": "GetCursorPos",
+   "statik": "GetCursorPos",
+   "tur": "TAM",
+   "s0": "GetCursorPos",
+   "adres": "0x1060fd2c"
+  },
+  {
+   "sen": "fn1-125-1060fd6a",
+   "canli": "FreeLibrary",
+   "statik": "FreeLibrary",
+   "tur": "TAM",
+   "s0": "FreeLibrary",
+   "adres": "0x1060fd6a"
+  },
+  {
+   "sen": "fn1-126-1060fe0d",
+   "canli": "CreateFileA",
+   "statik": "CreateFileA",
+   "tur": "TAM",
+   "s0": "CreateFileA",
+   "adres": "0x1060fe0d"
+  },
+  {
+   "sen": "fn1-127-10613a9c",
+   "canli": "CreateFileW",
+   "statik": "CreateFileW",
+   "tur": "TAM",
+   "s0": "CreateFileW",
+   "adres": "0x10613a9c"
+  },
+  {
+   "sen": "fn1-128-10613ebb",
+   "canli": "IwO80H",
+   "statik": "IwO80H",
+   "tur": "TAM",
+   "s0": "IwO80H",
+   "adres": "0x10613ebb"
+  },
+  {
+   "sen": "fn1-129-106141bb",
+   "canli": "GetProcAddress",
+   "statik": "GetProcAddress",
+   "tur": "TAM",
+   "s0": "GetProcAddress",
+   "adres": "0x106141bb"
+  },
+  {
+   "sen": "fn1-130-10614627",
+   "canli": "WindowFromPoint",
+   "statik": "WindowFromPoint",
+   "tur": "TAM",
+   "s0": "WindowFromPoint",
+   "adres": "0x10614627"
+  },
+  {
+   "sen": "fn1-131-1061627f",
+   "canli": "GetWindowLongA",
+   "statik": "GetWindowLongA",
+   "tur": "TAM",
+   "s0": "GetWindowLongA",
+   "adres": "0x1061627f"
+  },
+  {
+   "sen": "fn1-132-106162c7",
+   "canli": "GetTickCount",
+   "statik": "GetTickCount",
+   "tur": "TAM",
+   "s0": "GetTickCount",
+   "adres": "0x106162c7"
+  },
+  {
+   "sen": "fn1-133-10616413",
+   "canli": "GetFileAttributesExW",
+   "statik": "GetFileAttributesExW",
+   "tur": "TAM",
+   "s0": "GetFileAttributesExW",
+   "adres": "0x10616413"
+  },
+  {
+   "sen": "fn1-134-106165e7",
+   "canli": "ImmGetContext",
+   "statik": "ImmGetContext",
+   "tur": "TAM",
+   "s0": "ImmGetContext",
+   "adres": "0x106165e7"
+  },
+  {
+   "sen": "fn1-135-10617f28",
+   "canli": "GetCurrentProcessId",
+   "statik": "GetCurrentProcessId",
+   "tur": "TAM",
+   "s0": "GetCurrentProcessId",
+   "adres": "0x10617f28"
+  },
+  {
+   "sen": "fn1-136-10619b77",
+   "canli": "WaitForSingleObjectEx",
+   "statik": "WaitForSingleObjectEx",
+   "tur": "TAM",
+   "s0": "WaitForSingleObjectEx",
+   "adres": "0x10619b77"
+  },
+  {
+   "sen": "fn1-137-1061ae28",
+   "canli": "pou9",
+   "statik": "pou9",
+   "tur": "TAM",
+   "s0": "pou9",
+   "adres": "0x1061ae28"
+  },
+  {
+   "sen": "fn1-138-1061cbc6",
+   "canli": "Zbbb",
+   "statik": "Zbbb",
+   "tur": "TAM",
+   "s0": "Zbbb",
+   "adres": "0x1061cbc6"
+  },
+  {
+   "sen": "fn1-139-1061fae2",
+   "canli": "GetSystemTimeAsFileTime",
+   "statik": "GetSystemTimeAsFileTime",
+   "tur": "TAM",
+   "s0": "GetSystemTimeAsFileTime",
+   "adres": "0x1061fae2"
+  },
+  {
+   "sen": "fn1-140-1061fd0a",
+   "canli": "TlsAlloc",
+   "statik": "TlsAlloc",
+   "tur": "TAM",
+   "s0": "TlsAlloc",
+   "adres": "0x1061fd0a"
+  },
+  {
+   "sen": "fn1-141-1061fdeb",
+   "canli": "Shell_NotifyIconA",
+   "statik": "Shell_NotifyIconA",
+   "tur": "TAM",
+   "s0": "Shell_NotifyIconA",
+   "adres": "0x1061fdeb"
+  },
+  {
+   "sen": "fn1-142-10623c80",
+   "canli": "hGcy",
+   "statik": "hGcy",
+   "tur": "TAM",
+   "s0": "hGcy",
+   "adres": "0x10623c80"
+  },
+  {
+   "sen": "fn1-143-10623f63",
+   "canli": "FindClose",
+   "statik": "FindClose",
+   "tur": "TAM",
+   "s0": "FindClose",
+   "adres": "0x10623f63"
+  },
+  {
+   "sen": "fn1-144-10624ee9",
+   "canli": "ReadFile",
+   "statik": "ReadFile",
+   "tur": "TAM",
+   "s0": "ReadFile",
+   "adres": "0x10624ee9"
+  },
+  {
+   "sen": "fn1-145-1062819a",
+   "canli": "EnumResourceLanguagesA",
+   "statik": "EnumResourceLanguagesA",
+   "tur": "TAM",
+   "s0": "EnumResourceLanguagesA",
+   "adres": "0x1062819a"
+  },
+  {
+   "sen": "fn1-146-106283ac",
+   "canli": "GetCurrentProcess",
+   "statik": "GetCurrentProcess",
+   "tur": "TAM",
+   "s0": "GetCurrentProcess",
+   "adres": "0x106283ac"
+  },
+  {
+   "sen": "fn1-147-10628e71",
+   "canli": "GetCurrentThreadId",
+   "statik": "GetCurrentThreadId",
+   "tur": "TAM",
+   "s0": "GetCurrentThreadId",
+   "adres": "0x10628e71"
+  },
+  {
+   "sen": "fn1-148-10629228",
+   "canli": "l_QZ",
+   "statik": "l_QZ",
+   "tur": "TAM",
+   "s0": "l_QZ",
+   "adres": "0x10629228"
+  },
+  {
+   "sen": "fn1-149-1062a9f3",
+   "canli": "a1tk",
+   "statik": "a1tk",
+   "tur": "TAM",
+   "s0": "a1tk",
+   "adres": "0x1062a9f3"
+  },
+  {
+   "sen": "fn1-150-1062b8cf",
+   "canli": "AISA",
+   "statik": "AISA",
+   "tur": "TAM",
+   "s0": "AISA",
+   "adres": "0x1062b8cf"
+  },
+  {
+   "sen": "fn1-151-1062b9c8",
+   "canli": "HeapReAlloc",
+   "statik": "HeapReAlloc",
+   "tur": "TAM",
+   "s0": "HeapReAlloc",
+   "adres": "0x1062b9c8"
+  },
+  {
+   "sen": "fn1-152-10645145",
+   "canli": "U8-Q",
+   "statik": "U8-Q",
+   "tur": "TAM",
+   "s0": "U8-Q",
+   "adres": "0x10645145"
+  },
+  {
+   "sen": "fn1-153-10648ae8",
+   "canli": "Hkt2",
+   "statik": "Hkt2",
+   "tur": "TAM",
+   "s0": "Hkt2",
+   "adres": "0x10648ae8"
+  },
+  {
+   "sen": "fn1-154-10663111",
+   "canli": "YNAH",
+   "statik": "YNAH",
+   "tur": "TAM",
+   "s0": "YNAH",
+   "adres": "0x10663111"
+  },
+  {
+   "sen": "fn1-155-10664685",
+   "canli": "mu6u",
+   "statik": "mu6u",
+   "tur": "TAM",
+   "s0": "mu6u",
+   "adres": "0x10664685"
+  },
+  {
+   "sen": "fn1-156-10677446",
+   "canli": "Fz_Ym",
+   "statik": "Fz_Ym",
+   "tur": "TAM",
+   "s0": "Fz_Ym",
+   "adres": "0x10677446"
+  },
+  {
+   "sen": "fn1-157-106779d6",
+   "canli": "QxkT",
+   "statik": "QxkT",
+   "tur": "TAM",
+   "s0": "QxkT",
+   "adres": "0x106779d6"
+  },
+  {
+   "sen": "fn1-158-10684b30",
+   "canli": "JYSHT",
+   "statik": "JYSHT",
+   "tur": "TAM",
+   "s0": "JYSHT",
+   "adres": "0x10684b30"
+  },
+  {
+   "sen": "fn1-159-10687570",
+   "canli": "ggUw",
+   "statik": "ggUw",
+   "tur": "TAM",
+   "s0": "ggUw",
+   "adres": "0x10687570"
+  },
+  {
+   "sen": "fn1-160-106923f4",
+   "canli": "jaXFU",
+   "statik": "jaXFU",
+   "tur": "TAM",
+   "s0": "jaXFU",
+   "adres": "0x106923f4"
+  },
+  {
+   "sen": "fn1-161-1069cbbf",
+   "canli": "GetDC",
+   "statik": "GetDC",
+   "tur": "TAM",
+   "s0": "GetDC",
+   "adres": "0x1069cbbf"
+  },
+  {
+   "sen": "fn1-162-1069dcd2",
+   "canli": "FindNextFileA",
+   "statik": "FindNextFileA",
+   "tur": "TAM",
+   "s0": "FindNextFileA",
+   "adres": "0x1069dcd2"
+  },
+  {
+   "sen": "fn1-163-1069e236",
+   "canli": "BpjH",
+   "statik": "BpjH",
+   "tur": "TAM",
+   "s0": "BpjH",
+   "adres": "0x1069e236"
+  },
+  {
+   "sen": "fn1-164-1069f2f6",
+   "canli": "LeaveCriticalSection",
+   "statik": "LeaveCriticalSection",
+   "tur": "TAM",
+   "s0": "LeaveCriticalSection",
+   "adres": "0x1069f2f6"
+  },
+  {
+   "sen": "fn1-165-1069f3b0",
+   "canli": "TerminateProcess",
+   "statik": "TerminateProcess",
+   "tur": "TAM",
+   "s0": "TerminateProcess",
+   "adres": "0x1069f3b0"
+  },
+  {
+   "sen": "fn1-166-106a2a13",
+   "canli": "GetModuleHandleExW",
+   "statik": "GetModuleHandleExW",
+   "tur": "TAM",
+   "s0": "GetModuleHandleExW",
+   "adres": "0x106a2a13"
+  },
+  {
+   "sen": "fn1-167-106a544a",
+   "canli": "GetProcAddress",
+   "statik": "GetProcAddress",
+   "tur": "TAM",
+   "s0": "GetProcAddress",
+   "adres": "0x106a544a"
+  },
+  {
+   "sen": "fn1-168-106a65fc",
+   "canli": "LCMapStringEx",
+   "statik": "LCMapStringEx",
+   "tur": "TAM",
+   "s0": "LCMapStringEx",
+   "adres": "0x106a65fc"
+  },
+  {
+   "sen": "fn1-169-106a6fba",
+   "canli": "InitializeCriticalSectionAndSpinCount",
+   "statik": "InitializeCriticalSectionAndSpinCount",
+   "tur": "TAM",
+   "s0": "InitializeCriticalSectionAndSpinCount",
+   "adres": "0x106a6fba"
+  },
+  {
+   "sen": "fn1-170-106a929b",
+   "canli": "o2LsI",
+   "statik": "o2LsI",
+   "tur": "TAM",
+   "s0": "o2LsI",
+   "adres": "0x106a929b"
+  },
+  {
+   "sen": "fn1-171-106a93f2",
+   "canli": "GetConsoleMode",
+   "statik": "GetConsoleMode",
+   "tur": "TAM",
+   "s0": "GetConsoleMode",
+   "adres": "0x106a93f2"
+  },
+  {
+   "sen": "fn1-172-106a9a0e",
+   "canli": "SetEnvironmentVariableW",
+   "statik": "SetEnvironmentVariableW",
+   "tur": "TAM",
+   "s0": "SetEnvironmentVariableW",
+   "adres": "0x106a9a0e"
+  },
+  {
+   "sen": "fn1-173-106ab8bf",
+   "canli": "DwmExtendFrameIntoClientArea",
+   "statik": "DwmExtendFrameIntoClientArea",
+   "tur": "TAM",
+   "s0": "DwmExtendFrameIntoClientArea",
+   "adres": "0x106ab8bf"
+  },
+  {
+   "sen": "fn1-174-106aba7e",
+   "canli": "ImmSetCandidateWindow",
+   "statik": "ImmSetCandidateWindow",
+   "tur": "TAM",
+   "s0": "ImmSetCandidateWindow",
+   "adres": "0x106aba7e"
+  },
+  {
+   "sen": "fn1-175-106adc86",
+   "canli": "GetStringTypeW",
+   "statik": "GetStringTypeW",
+   "tur": "TAM",
+   "s0": "GetStringTypeW",
+   "adres": "0x106adc86"
+  },
+  {
+   "sen": "fn1-176-106aee3e",
+   "canli": "Qdq5",
+   "statik": "Qdq5",
+   "tur": "TAM",
+   "s0": "Qdq5",
+   "adres": "0x106aee3e"
+  },
+  {
+   "sen": "fn1-177-106b017c",
+   "canli": "GetClipboardData",
+   "statik": "GetClipboardData",
+   "tur": "TAM",
+   "s0": "GetClipboardData",
+   "adres": "0x106b017c"
+  },
+  {
+   "sen": "fn1-178-106b06d5",
+   "canli": "GetACP",
+   "statik": "GetACP",
+   "tur": "TAM",
+   "s0": "GetACP",
+   "adres": "0x106b06d5"
+  },
+  {
+   "sen": "fn1-179-106b06f5",
+   "canli": "GetLocaleInfoEx",
+   "statik": "GetLocaleInfoEx",
+   "tur": "TAM",
+   "s0": "GetLocaleInfoEx",
+   "adres": "0x106b06f5"
+  },
+  {
+   "sen": "fn1-180-106b1104",
+   "canli": "a7c7",
+   "statik": "a7c7",
+   "tur": "TAM",
+   "s0": "a7c7",
+   "adres": "0x106b1104"
+  },
+  {
+   "sen": "fn1-181-106b29e6",
+   "canli": "GetCommandLineA",
+   "statik": "GetCommandLineA",
+   "tur": "TAM",
+   "s0": "GetCommandLineA",
+   "adres": "0x106b29e6"
+  },
+  {
+   "sen": "fn1-182-106b345a",
+   "canli": "GetCommandLineW",
+   "statik": "GetCommandLineW",
+   "tur": "TAM",
+   "s0": "GetCommandLineW",
+   "adres": "0x106b345a"
+  },
+  {
+   "sen": "fn1-183-106b34b6",
+   "canli": "GetCapture",
+   "statik": "GetCapture",
+   "tur": "TAM",
+   "s0": "GetCapture",
+   "adres": "0x106b34b6"
+  },
+  {
+   "sen": "fn1-184-106b3641",
+   "canli": "EnterCriticalSection",
+   "statik": "EnterCriticalSection",
+   "tur": "TAM",
+   "s0": "EnterCriticalSection",
+   "adres": "0x106b3641"
+  },
+  {
+   "sen": "fn1-185-106b4862",
+   "canli": "bBYV",
+   "statik": "bBYV",
+   "tur": "TAM",
+   "s0": "bBYV",
+   "adres": "0x106b4862"
+  },
+  {
+   "sen": "fn1-186-106b682f",
+   "canli": "GetCurrentThreadId",
+   "statik": "GetCurrentThreadId",
+   "tur": "TAM",
+   "s0": "GetCurrentThreadId",
+   "adres": "0x106b682f"
+  },
+  {
+   "sen": "fn1-187-106b6a63",
+   "canli": "USER32.dll",
+   "statik": "USER32.dll",
+   "tur": "TAM",
+   "s0": "USER32.dll",
+   "adres": "0x106b6a63"
+  },
+  {
+   "sen": "fn1-188-106ba5a2",
+   "canli": "GetStringTypeW",
+   "statik": "GetStringTypeW",
+   "tur": "TAM",
+   "s0": "GetStringTypeW",
+   "adres": "0x106ba5a2"
+  },
+  {
+   "sen": "fn1-189-106ba9f9",
+   "canli": "QueryPerformanceCounter",
+   "statik": "QueryPerformanceCounter",
+   "tur": "TAM",
+   "s0": "QueryPerformanceCounter",
+   "adres": "0x106ba9f9"
+  },
+  {
+   "sen": "fn1-190-106bade4",
+   "canli": "Ndw.",
+   "statik": "Ndw.",
+   "tur": "TAM",
+   "s0": "Ndw.",
+   "adres": "0x106bade4"
+  },
+  {
+   "sen": "fn1-191-106bb4ee",
+   "canli": "FindResourceExA",
+   "statik": "FindResourceExA",
+   "tur": "TAM",
+   "s0": "FindResourceExA",
+   "adres": "0x106bb4ee"
+  },
+  {
+   "sen": "fn1-192-106c016d",
+   "canli": "tG-2",
+   "statik": "tG-2",
+   "tur": "TAM",
+   "s0": "tG-2",
+   "adres": "0x106c016d"
+  },
+  {
+   "sen": "fn1-193-106c3492",
+   "canli": "HeapSize",
+   "statik": "HeapSize",
+   "tur": "TAM",
+   "s0": "HeapSize",
+   "adres": "0x106c3492"
+  },
+  {
+   "sen": "fn1-194-106c5caf",
+   "canli": "b2I4",
+   "statik": "b2I4",
+   "tur": "TAM",
+   "s0": "b2I4",
+   "adres": "0x106c5caf"
+  },
+  {
+   "sen": "fn1-195-106c72a2",
+   "canli": "FindFirstFileExW",
+   "statik": "FindFirstFileExW",
+   "tur": "TAM",
+   "s0": "FindFirstFileExW",
+   "adres": "0x106c72a2"
+  },
+  {
+   "sen": "fn1-196-106c748c",
+   "canli": "SHELL32.dll",
+   "statik": "SHELL32.dll",
+   "tur": "TAM",
+   "s0": "SHELL32.dll",
+   "adres": "0x106c748c"
+  },
+  {
+   "sen": "fn1-197-106c8812",
+   "canli": "OpenThread",
+   "statik": "OpenThread",
+   "tur": "TAM",
+   "s0": "OpenThread",
+   "adres": "0x106c8812"
+  },
+  {
+   "sen": "fn1-198-106c8fb2",
+   "canli": "KsYo",
+   "statik": "KsYo",
+   "tur": "TAM",
+   "s0": "KsYo",
+   "adres": "0x106c8fb2"
+  },
+  {
+   "sen": "fn1-199-106cb97f",
+   "canli": "ErG-",
+   "statik": "ErG-",
+   "tur": "TAM",
+   "s0": "ErG-",
+   "adres": "0x106cb97f"
+  },
+  {
+   "sen": "fn1-200-106cd6e9",
+   "canli": "Hm75",
+   "statik": "Hm75",
+   "tur": "TAM",
+   "s0": "Hm75",
+   "adres": "0x106cd6e9"
+  },
+  {
+   "sen": "fn1-201-106d002f",
+   "canli": "v2N$",
+   "statik": "v2N$",
+   "tur": "TAM",
+   "s0": "v2N$",
+   "adres": "0x106d002f"
+  },
+  {
+   "sen": "fn1-202-106d4312",
+   "canli": "urMj",
+   "statik": "urMj",
+   "tur": "TAM",
+   "s0": "urMj",
+   "adres": "0x106d4312"
+  },
+  {
+   "sen": "fn1-203-106d5070",
+   "canli": "DeleteCriticalSection",
+   "statik": "DeleteCriticalSection",
+   "tur": "TAM",
+   "s0": "DeleteCriticalSection",
+   "adres": "0x106d5070"
+  },
+  {
+   "sen": "fn1-204-106d60ba",
+   "canli": "FlushFileBuffers",
+   "statik": "FlushFileBuffers",
+   "tur": "TAM",
+   "s0": "FlushFileBuffers",
+   "adres": "0x106d60ba"
+  },
+  {
+   "sen": "fn1-205-106d623b",
+   "canli": "CheckRemoteDebuggerPresent",
+   "statik": "CheckRemoteDebuggerPresent",
+   "tur": "TAM",
+   "s0": "CheckRemoteDebuggerPresent",
+   "adres": "0x106d623b"
+  },
+  {
+   "sen": "fn1-206-106d6d75",
+   "canli": "DeleteCriticalSection",
+   "statik": "DeleteCriticalSection",
+   "tur": "TAM",
+   "s0": "DeleteCriticalSection",
+   "adres": "0x106d6d75"
+  },
+  {
+   "sen": "fn1-207-106d71b1",
+   "canli": "GetConsoleMode",
+   "statik": "GetConsoleMode",
+   "tur": "TAM",
+   "s0": "GetConsoleMode",
+   "adres": "0x106d71b1"
+  },
+  {
+   "sen": "fn1-208-106d9057",
+   "canli": "ImmReleaseContext",
+   "statik": "ImmReleaseContext",
+   "tur": "TAM",
+   "s0": "ImmReleaseContext",
+   "adres": "0x106d9057"
+  },
+  {
+   "sen": "fn1-209-106db797",
+   "canli": "GetSystemInfo",
+   "statik": "GetSystemInfo",
+   "tur": "TAM",
+   "s0": "GetSystemInfo",
+   "adres": "0x106db797"
+  },
+  {
+   "sen": "fn1-210-106ddd2c",
+   "canli": "bhgB",
+   "statik": "bhgB",
+   "tur": "TAM",
+   "s0": "bhgB",
+   "adres": "0x106ddd2c"
+  },
+  {
+   "sen": "fn1-211-106de3bb",
+   "canli": "SetEvent",
+   "statik": "SetEvent",
+   "tur": "TAM",
+   "s0": "SetEvent",
+   "adres": "0x106de3bb"
+  },
+  {
+   "sen": "fn1-212-106dfb5f",
+   "canli": "kernel32.dll",
+   "statik": "kernel32.dll",
+   "tur": "TAM",
+   "s0": "kernel32.dll",
+   "adres": "0x106dfb5f"
+  },
+  {
+   "sen": "fn1-213-106e0df9",
+   "canli": "DecodePointer",
+   "statik": "DecodePointer",
+   "tur": "TAM",
+   "s0": "DecodePointer",
+   "adres": "0x106e0df9"
+  },
+  {
+   "sen": "fn1-214-106e5460",
+   "canli": "SetWindowLongW",
+   "statik": "SetWindowLongW",
+   "tur": "TAM",
+   "s0": "SetWindowLongW",
+   "adres": "0x106e5460"
+  },
+  {
+   "sen": "fn1-215-106e7487",
+   "canli": "TlsSetValue",
+   "statik": "TlsSetValue",
+   "tur": "TAM",
+   "s0": "TlsSetValue",
+   "adres": "0x106e7487"
+  },
+  {
+   "sen": "fn1-216-106ea347",
+   "canli": "siwvid.sys",
+   "statik": "siwvid.sys",
+   "tur": "TAM",
+   "s0": "siwvid.sys",
+   "adres": "0x106ea347"
+  },
+  {
+   "sen": "fn1-217-106eb9b9",
+   "canli": "GetCurrentProcessId",
+   "statik": "GetCurrentProcessId",
+   "tur": "TAM",
+   "s0": "GetCurrentProcessId",
+   "adres": "0x106eb9b9"
+  },
+  {
+   "sen": "fn1-218-106ec2a4",
+   "canli": "CreateProcessW",
+   "statik": "CreateProcessW",
+   "tur": "TAM",
+   "s0": "CreateProcessW",
+   "adres": "0x106ec2a4"
+  },
+  {
+   "sen": "fn1-219-106ec8c9",
+   "canli": "AreFileApisANSI",
+   "statik": "AreFileApisANSI",
+   "tur": "TAM",
+   "s0": "AreFileApisANSI",
+   "adres": "0x106ec8c9"
+  },
+  {
+   "sen": "fn1-220-106ecc1e",
+   "canli": "SetEndOfFile",
+   "statik": "SetEndOfFile",
+   "tur": "TAM",
+   "s0": "SetEndOfFile",
+   "adres": "0x106ecc1e"
+  },
+  {
+   "sen": "fn1-221-106eda00",
+   "canli": "InitializeCriticalSection",
+   "statik": "InitializeCriticalSection",
+   "tur": "TAM",
+   "s0": "InitializeCriticalSection",
+   "adres": "0x106eda00"
+  },
+  {
+   "sen": "fn1-222-106f2197",
+   "canli": "IsValidLocale",
+   "statik": "IsValidLocale",
+   "tur": "TAM",
+   "s0": "IsValidLocale",
+   "adres": "0x106f2197"
+  },
+  {
+   "sen": "fn1-223-106f5c48",
+   "canli": "CreateThread",
+   "statik": "CreateThread",
+   "tur": "TAM",
+   "s0": "CreateThread",
+   "adres": "0x106f5c48"
+  },
+  {
+   "sen": "fn1-224-106f62d5",
+   "canli": "CreateToolhelp32Snapshot",
+   "statik": "CreateToolhelp32Snapshot",
+   "tur": "TAM",
+   "s0": "CreateToolhelp32Snapshot",
+   "adres": "0x106f62d5"
+  },
+  {
+   "sen": "fn1-225-106f73d7",
+   "canli": "bDuL",
+   "statik": "bDuL",
+   "tur": "TAM",
+   "s0": "bDuL",
+   "adres": "0x106f73d7"
+  },
+  {
+   "sen": "fn1-226-106f8388",
+   "canli": "CompareStringW",
+   "statik": "CompareStringW",
+   "tur": "TAM",
+   "s0": "CompareStringW",
+   "adres": "0x106f8388"
+  },
+  {
+   "sen": "fn1-227-106f9456",
+   "canli": "GetCurrentProcess",
+   "statik": "GetCurrentProcess",
+   "tur": "TAM",
+   "s0": "GetCurrentProcess",
+   "adres": "0x106f9456"
+  },
+  {
+   "sen": "fn1-228-106f9c94",
+   "canli": "GetOEMCP",
+   "statik": "GetOEMCP",
+   "tur": "TAM",
+   "s0": "GetOEMCP",
+   "adres": "0x106f9c94"
+  },
+  {
+   "sen": "fn1-229-106fa217",
+   "canli": "QNwl",
+   "statik": "QNwl",
+   "tur": "TAM",
+   "s0": "QNwl",
+   "adres": "0x106fa217"
+  },
+  {
+   "sen": "fn1-230-106fa422",
+   "canli": "DKul",
+   "statik": "DKul",
+   "tur": "TAM",
+   "s0": "DKul",
+   "adres": "0x106fa422"
+  },
+  {
+   "sen": "fn1-231-106fa59a",
+   "canli": "GetModuleFileNameW",
+   "statik": "GetModuleFileNameW",
+   "tur": "TAM",
+   "s0": "GetModuleFileNameW",
+   "adres": "0x106fa59a"
+  },
+  {
+   "sen": "fn1-232-106fc29c",
+   "canli": "GetCommandLineA",
+   "statik": "GetCommandLineA",
+   "tur": "TAM",
+   "s0": "GetCommandLineA",
+   "adres": "0x106fc29c"
+  },
+  {
+   "sen": "fn1-233-106fe04f",
+   "canli": "GetEnvironmentStringsW",
+   "statik": "GetEnvironmentStringsW",
+   "tur": "TAM",
+   "s0": "GetEnvironmentStringsW",
+   "adres": "0x106fe04f"
+  },
+  {
+   "sen": "fn1-234-106fe0cc",
+   "canli": "SetHandleCount",
+   "statik": "SetHandleCount",
+   "tur": "TAM",
+   "s0": "SetHandleCount",
+   "adres": "0x106fe0cc"
+  },
+  {
+   "sen": "fn1-235-106fe81c",
+   "canli": "EnumWindows",
+   "statik": "EnumWindows",
+   "tur": "TAM",
+   "s0": "EnumWindows",
+   "adres": "0x106fe81c"
+  },
+  {
+   "sen": "fn1-236-107008b0",
+   "canli": "NtCreateSection",
+   "statik": "NtCreateSection",
+   "tur": "TAM",
+   "s0": "NtCreateSection",
+   "adres": "0x107008b0"
+  },
+  {
+   "sen": "fn1-237-107009f0",
+   "canli": "WriteConsoleW",
+   "statik": "WriteConsoleW",
+   "tur": "TAM",
+   "s0": "WriteConsoleW",
+   "adres": "0x107009f0"
+  },
+  {
+   "sen": "fn1-238-10704392",
+   "canli": "RaiseException",
+   "statik": "RaiseException",
+   "tur": "TAM",
+   "s0": "RaiseException",
+   "adres": "0x10704392"
+  },
+  {
+   "sen": "fn1-239-10706667",
+   "canli": "D3DX11CreateShaderResourceViewFromFileA",
+   "statik": "D3DX11CreateShaderResourceViewFromFileA",
+   "tur": "TAM",
+   "s0": "D3DX11CreateShaderResourceViewFromFileA",
+   "adres": "0x10706667"
+  },
+  {
+   "sen": "fn1-240-107066b7",
+   "canli": "CloseHandle",
+   "statik": "CloseHandle",
+   "tur": "TAM",
+   "s0": "CloseHandle",
+   "adres": "0x107066b7"
+  },
+  {
+   "sen": "fn1-241-10706a2b",
+   "canli": "yNk.",
+   "statik": "yNk.",
+   "tur": "TAM",
+   "s0": "yNk.",
+   "adres": "0x10706a2b"
+  },
+  {
+   "sen": "fn1-242-1070792a",
+   "canli": "GetSystemTimeAsFileTime",
+   "statik": "GetSystemTimeAsFileTime",
+   "tur": "TAM",
+   "s0": "GetSystemTimeAsFileTime",
+   "adres": "0x1070792a"
+  },
+  {
+   "sen": "fn1-243-10711725",
+   "canli": "FTZVt",
+   "statik": "FTZVt",
+   "tur": "TAM",
+   "s0": "FTZVt",
+   "adres": "0x10711725"
+  },
+  {
+   "sen": "fn1-244-107192d3",
+   "canli": "euyR",
+   "statik": "euyR",
+   "tur": "TAM",
+   "s0": "euyR",
+   "adres": "0x107192d3"
+  },
+  {
+   "sen": "fn1-245-107196e9",
+   "canli": "InitializeCriticalSectionAndSpinCount",
+   "statik": "InitializeCriticalSectionAndSpinCount",
+   "tur": "TAM",
+   "s0": "InitializeCriticalSectionAndSpinCount",
+   "adres": "0x107196e9"
+  },
+  {
+   "sen": "fn1-246-1071b2ec",
+   "canli": "WriteFile",
+   "statik": "WriteFile",
+   "tur": "TAM",
+   "s0": "WriteFile",
+   "adres": "0x1071b2ec"
+  },
+  {
+   "sen": "fn1-247-1071c35f",
+   "canli": "WriteConsoleA",
+   "statik": "WriteConsoleA",
+   "tur": "TAM",
+   "s0": "WriteConsoleA",
+   "adres": "0x1071c35f"
+  },
+  {
+   "sen": "fn1-248-1071cdd3",
+   "canli": "GetSystemMetrics",
+   "statik": "GetSystemMetrics",
+   "tur": "TAM",
+   "s0": "GetSystemMetrics",
+   "adres": "0x1071cdd3"
+  },
+  {
+   "sen": "fn1-249-1071e847",
+   "canli": "D3DCOMPILER_43.dll",
+   "statik": "D3DCOMPILER_43.dll",
+   "tur": "TAM",
+   "s0": "D3DCOMPILER_43.dll",
+   "adres": "0x1071e847"
+  },
+  {
+   "sen": "fn1-250-1071eb3d",
+   "canli": "FIj0",
+   "statik": "FIj0",
+   "tur": "TAM",
+   "s0": "FIj0",
+   "adres": "0x1071eb3d"
+  },
+  {
+   "sen": "fn1-251-10723e13",
+   "canli": "GlobalUnlock",
+   "statik": "GlobalUnlock",
+   "tur": "TAM",
+   "s0": "GlobalUnlock",
+   "adres": "0x10723e13"
+  },
+  {
+   "sen": "fn1-252-10724df4",
+   "canli": "USER32.dll",
+   "statik": "USER32.dll",
+   "tur": "TAM",
+   "s0": "USER32.dll",
+   "adres": "0x10724df4"
+  },
+  {
+   "sen": "fn1-253-10725c80",
+   "canli": "WwCS",
+   "statik": "WwCS",
+   "tur": "TAM",
+   "s0": "WwCS",
+   "adres": "0x10725c80"
+  },
+  {
+   "sen": "fn1-254-107278b7",
+   "canli": "GetACP",
+   "statik": "GetACP",
+   "tur": "TAM",
+   "s0": "GetACP",
+   "adres": "0x107278b7"
+  },
+  {
+   "sen": "fn1-255-10728348",
+   "canli": "a-cj",
+   "statik": "a-cj",
+   "tur": "TAM",
+   "s0": "a-cj",
+   "adres": "0x10728348"
+  },
+  {
+   "sen": "fn1-256-1072a56c",
+   "canli": "TerminateProcess",
+   "statik": "TerminateProcess",
+   "tur": "TAM",
+   "s0": "TerminateProcess",
+   "adres": "0x1072a56c"
+  },
+  {
+   "sen": "fn1-257-1072a7c6",
+   "canli": "PeekMessageA",
+   "statik": "PeekMessageA",
+   "tur": "TAM",
+   "s0": "PeekMessageA",
+   "adres": "0x1072a7c6"
+  },
+  {
+   "sen": "fn1-258-1072bd90",
+   "canli": "HeapFree",
+   "statik": "HeapFree",
+   "tur": "TAM",
+   "s0": "HeapFree",
+   "adres": "0x1072bd90"
+  },
+  {
+   "sen": "fn1-259-1072e1ba",
+   "canli": "ClientToScreen",
+   "statik": "ClientToScreen",
+   "tur": "TAM",
+   "s0": "ClientToScreen",
+   "adres": "0x1072e1ba"
+  },
+  {
+   "sen": "fn1-260-1072e52f",
+   "canli": "VirtualProtect",
+   "statik": "VirtualProtect",
+   "tur": "TAM",
+   "s0": "VirtualProtect",
+   "adres": "0x1072e52f"
+  },
+  {
+   "sen": "fn1-261-1073175a",
+   "canli": "bDwSW",
+   "statik": "bDwSW",
+   "tur": "TAM",
+   "s0": "bDwSW",
+   "adres": "0x1073175a"
+  },
+  {
+   "sen": "fn1-262-10731b53",
+   "canli": "CreateWindowExA",
+   "statik": "CreateWindowExA",
+   "tur": "TAM",
+   "s0": "CreateWindowExA",
+   "adres": "0x10731b53"
+  },
+  {
+   "sen": "fn1-263-10733f7b",
+   "canli": "FreeEnvironmentStringsW",
+   "statik": "FreeEnvironmentStringsW",
+   "tur": "TAM",
+   "s0": "FreeEnvironmentStringsW",
+   "adres": "0x10733f7b"
+  },
+  {
+   "sen": "fn1-264-10734789",
+   "canli": "NtQuerySystemInformation",
+   "statik": "NtQuerySystemInformation",
+   "tur": "TAM",
+   "s0": "NtQuerySystemInformation",
+   "adres": "0x10734789"
+  },
+  {
+   "sen": "fn1-265-1073486b",
+   "canli": "TlsFree",
+   "statik": "TlsFree",
+   "tur": "TAM",
+   "s0": "TlsFree",
+   "adres": "0x1073486b"
+  },
+  {
+   "sen": "fn1-266-10735111",
+   "canli": "TlsGetValue",
+   "statik": "TlsGetValue",
+   "tur": "TAM",
+   "s0": "TlsGetValue",
+   "adres": "0x10735111"
+  },
+  {
+   "sen": "fn1-267-1073622d",
+   "canli": "GetExitCodeProcess",
+   "statik": "GetExitCodeProcess",
+   "tur": "TAM",
+   "s0": "GetExitCodeProcess",
+   "adres": "0x1073622d"
+  },
+  {
+   "sen": "fn1-268-10736321",
+   "canli": "SetUnhandledExceptionFilter",
+   "statik": "SetUnhandledExceptionFilter",
+   "tur": "TAM",
+   "s0": "SetUnhandledExceptionFilter",
+   "adres": "0x10736321"
+  },
+  {
+   "sen": "fn1-269-1073699a",
+   "canli": "ReleaseCapture",
+   "statik": "ReleaseCapture",
+   "tur": "TAM",
+   "s0": "ReleaseCapture",
+   "adres": "0x1073699a"
+  },
+  {
+   "sen": "fn1-270-10737d5b",
+   "canli": "NtQueryInformationProcess",
+   "statik": "NtQueryInformationProcess",
+   "tur": "TAM",
+   "s0": "NtQueryInformationProcess",
+   "adres": "0x10737d5b"
+  },
+  {
+   "sen": "fn1-271-10737e92",
+   "canli": "Sleep",
+   "statik": "Sleep",
+   "tur": "TAM",
+   "s0": "Sleep",
+   "adres": "0x10737e92"
+  },
+  {
+   "sen": "fn1-272-1073a2c9",
+   "canli": "MessageBoxW",
+   "statik": "MessageBoxW",
+   "tur": "TAM",
+   "s0": "MessageBoxW",
+   "adres": "0x1073a2c9"
+  },
+  {
+   "sen": "fn1-273-1073aa88",
+   "canli": "MessageBoxA",
+   "statik": "MessageBoxA",
+   "tur": "TAM",
+   "s0": "MessageBoxA",
+   "adres": "0x1073aa88"
+  },
+  {
+   "sen": "fn1-274-1073bdce",
+   "canli": "LocalFree",
+   "statik": "LocalFree",
+   "tur": "TAM",
+   "s0": "LocalFree",
+   "adres": "0x1073bdce"
+  },
+  {
+   "sen": "fn1-275-1073d06c",
+   "canli": "GetConsoleOutputCP",
+   "statik": "GetConsoleOutputCP",
+   "tur": "TAM",
+   "s0": "GetConsoleOutputCP",
+   "adres": "0x1073d06c"
+  },
+  {
+   "sen": "fn1-276-1073ed3d",
+   "canli": "SetFocus",
+   "statik": "SetFocus",
+   "tur": "TAM",
+   "s0": "SetFocus",
+   "adres": "0x1073ed3d"
+  },
+  {
+   "sen": "fn1-277-10742659",
+   "canli": "SetFilePointerEx",
+   "statik": "SetFilePointerEx",
+   "tur": "TAM",
+   "s0": "SetFilePointerEx",
+   "adres": "0x10742659"
+  },
+  {
+   "sen": "fn1-278-10745399",
+   "canli": "GetUserObjectInformationW",
+   "statik": "GetUserObjectInformationW",
+   "tur": "TAM",
+   "s0": "GetUserObjectInformationW",
+   "adres": "0x10745399"
+  },
+  {
+   "sen": "fn1-279-1074b420",
+   "canli": "PathStripPathA",
+   "statik": "PathStripPathA",
+   "tur": "TAM",
+   "s0": "PathStripPathA",
+   "adres": "0x1074b420"
+  },
+  {
+   "sen": "fn1-280-1074ba85",
+   "canli": "CloseHandle",
+   "statik": "CloseHandle",
+   "tur": "TAM",
+   "s0": "CloseHandle",
+   "adres": "0x1074ba85"
+  },
+  {
+   "sen": "fn1-281-1074e8f9",
+   "canli": "Thread32Next",
+   "statik": "Thread32Next",
+   "tur": "TAM",
+   "s0": "Thread32Next",
+   "adres": "0x1074e8f9"
+  },
+  {
+   "sen": "fn1-282-1074ea6e",
+   "canli": "ezCw",
+   "statik": "ezCw",
+   "tur": "TAM",
+   "s0": "ezCw",
+   "adres": "0x1074ea6e"
+  },
+  {
+   "sen": "fn1-283-107510cc",
+   "canli": "Sleep",
+   "statik": "Sleep",
+   "tur": "TAM",
+   "s0": "Sleep",
+   "adres": "0x107510cc"
+  },
+  {
+   "sen": "fn1-284-10752d29",
+   "canli": "SHLWAPI.dll",
+   "statik": "SHLWAPI.dll",
+   "tur": "TAM",
+   "s0": "SHLWAPI.dll",
+   "adres": "0x10752d29"
+  },
+  {
+   "sen": "fn1-285-10757746",
+   "canli": "DefWindowProcA",
+   "statik": "DefWindowProcA",
+   "tur": "TAM",
+   "s0": "DefWindowProcA",
+   "adres": "0x10757746"
+  },
+  {
+   "sen": "fn1-286-1075e420",
+   "canli": "LDe4",
+   "statik": "LDe4",
+   "tur": "TAM",
+   "s0": "LDe4",
+   "adres": "0x1075e420"
+  },
+  {
+   "sen": "fn1-287-1075f5a0",
+   "canli": "EnumResourceLanguagesW",
+   "statik": "EnumResourceLanguagesW",
+   "tur": "TAM",
+   "s0": "EnumResourceLanguagesW",
+   "adres": "0x1075f5a0"
+  },
+  {
+   "sen": "fn1-288-10760039",
+   "canli": "GetWindowTextLengthA",
+   "statik": "GetWindowTextLengthA",
+   "tur": "TAM",
+   "s0": "GetWindowTextLengthA",
+   "adres": "0x10760039"
+  },
+  {
+   "sen": "fn1-289-10761da6",
+   "canli": "YQ3B",
+   "statik": "YQ3B",
+   "tur": "TAM",
+   "s0": "YQ3B",
+   "adres": "0x10761da6"
+  },
+  {
+   "sen": "fn1-290-107625b8",
+   "canli": "GetFileSizeEx",
+   "statik": "GetFileSizeEx",
+   "tur": "TAM",
+   "s0": "GetFileSizeEx",
+   "adres": "0x107625b8"
+  },
+  {
+   "sen": "fn1-291-10766513",
+   "canli": "WTSAPI32.dll",
+   "statik": "WTSAPI32.dll",
+   "tur": "TAM",
+   "s0": "WTSAPI32.dll",
+   "adres": "0x10766513"
+  },
+  {
+   "sen": "fn1-292-10767114",
+   "canli": "FreeEnvironmentStringsA",
+   "statik": "FreeEnvironmentStringsA",
+   "tur": "TAM",
+   "s0": "FreeEnvironmentStringsA",
+   "adres": "0x10767114"
+  },
+  {
+   "sen": "fn1-293-1076755e",
+   "canli": "SystemTimeToFileTime",
+   "statik": "SystemTimeToFileTime",
+   "tur": "TAM",
+   "s0": "SystemTimeToFileTime",
+   "adres": "0x1076755e"
+  },
+  {
+   "sen": "fn1-294-10768cf2",
+   "canli": "SetWindowLongA",
+   "statik": "SetWindowLongA",
+   "tur": "TAM",
+   "s0": "SetWindowLongA",
+   "adres": "0x10768cf2"
+  },
+  {
+   "sen": "fn1-295-1076ac4f",
+   "canli": "p#um",
+   "statik": "p#um",
+   "tur": "TAM",
+   "s0": "p#um",
+   "adres": "0x1076ac4f"
+  },
+  {
+   "sen": "fn1-296-1076b614",
+   "canli": "GetKeyState",
+   "statik": "GetKeyState",
+   "tur": "TAM",
+   "s0": "GetKeyState",
+   "adres": "0x1076b614"
+  },
+  {
+   "sen": "fn1-297-1076f439",
+   "canli": "GetForegroundWindow",
+   "statik": "GetForegroundWindow",
+   "tur": "TAM",
+   "s0": "GetForegroundWindow",
+   "adres": "0x1076f439"
+  },
+  {
+   "sen": "fn1-298-1076f9fd",
+   "canli": "OpenClipboard",
+   "statik": "OpenClipboard",
+   "tur": "TAM",
+   "s0": "OpenClipboard",
+   "adres": "0x1076f9fd"
+  },
+  {
+   "sen": "fn1-299-1076fb16",
+   "canli": "ReleaseDC",
+   "statik": "ReleaseDC",
+   "tur": "TAM",
+   "s0": "ReleaseDC",
+   "adres": "0x1076fb16"
+  },
+  {
+   "sen": "fn1-300-107750e9",
+   "canli": "LoadCursorA",
+   "statik": "LoadCursorA",
+   "tur": "TAM",
+   "s0": "LoadCursorA",
+   "adres": "0x107750e9"
+  },
+  {
+   "sen": "fn1-301-1077510d",
+   "canli": "GetStdHandle",
+   "statik": "GetStdHandle",
+   "tur": "TAM",
+   "s0": "GetStdHandle",
+   "adres": "0x1077510d"
+  },
+  {
+   "sen": "fn1-302-10778888",
+   "canli": "mMhI",
+   "statik": "mMhI",
+   "tur": "TAM",
+   "s0": "mMhI",
+   "adres": "0x10778888"
+  },
+  {
+   "sen": "fn1-303-1077beed",
+   "canli": "GetDeviceCaps",
+   "statik": "GetDeviceCaps",
+   "tur": "TAM",
+   "s0": "GetDeviceCaps",
+   "adres": "0x1077beed"
+  },
+  {
+   "sen": "fn1-304-1077bf9b",
+   "canli": "vVA6",
+   "statik": "vVA6",
+   "tur": "TAM",
+   "s0": "vVA6",
+   "adres": "0x1077bf9b"
+  },
+  {
+   "sen": "fn1-305-1077fbbd",
+   "canli": "InterlockedIncrement",
+   "statik": "InterlockedIncrement",
+   "tur": "TAM",
+   "s0": "InterlockedIncrement",
+   "adres": "0x1077fbbd"
+  },
+  {
+   "sen": "fn1-306-10780178",
+   "canli": "WideCharToMultiByte",
+   "statik": "WideCharToMultiByte",
+   "tur": "TAM",
+   "s0": "WideCharToMultiByte",
+   "adres": "0x10780178"
+  },
+  {
+   "sen": "fn1-307-1078327b",
+   "canli": "SetWindowPos",
+   "statik": "SetWindowPos",
+   "tur": "TAM",
+   "s0": "SetWindowPos",
+   "adres": "0x1078327b"
+  },
+  {
+   "sen": "fn1-308-10784850",
+   "canli": "GetFileInformationByHandleEx",
+   "statik": "GetFileInformationByHandleEx",
+   "tur": "TAM",
+   "s0": "GetFileInformationByHandleEx",
+   "adres": "0x10784850"
+  },
+  {
+   "sen": "fn1-309-10784a3c",
+   "canli": "TKUY",
+   "statik": "TKUY",
+   "tur": "TAM",
+   "s0": "TKUY",
+   "adres": "0x10784a3c"
+  },
+  {
+   "sen": "fn1-310-1078577d",
+   "canli": "GetAsyncKeyState",
+   "statik": "GetAsyncKeyState",
+   "tur": "TAM",
+   "s0": "GetAsyncKeyState",
+   "adres": "0x1078577d"
+  },
+  {
+   "sen": "fn1-311-10786fe3",
+   "canli": "GetEnvironmentStrings",
+   "statik": "GetEnvironmentStrings",
+   "tur": "TAM",
+   "s0": "GetEnvironmentStrings",
+   "adres": "0x10786fe3"
+  },
+  {
+   "sen": "fn1-312-10787755",
+   "canli": "EnterCriticalSection",
+   "statik": "EnterCriticalSection",
+   "tur": "TAM",
+   "s0": "EnterCriticalSection",
+   "adres": "0x10787755"
+  },
+  {
+   "sen": "fn1-313-107877a7",
+   "canli": "GetFileType",
+   "statik": "GetFileType",
+   "tur": "TAM",
+   "s0": "GetFileType",
+   "adres": "0x107877a7"
+  },
+  {
+   "sen": "fn1-314-10788135",
+   "canli": "MultiByteToWideChar",
+   "statik": "MultiByteToWideChar",
+   "tur": "TAM",
+   "s0": "MultiByteToWideChar",
+   "adres": "0x10788135"
+  },
+  {
+   "sen": "fn1-315-1078a90a",
+   "canli": "GetModuleHandleW",
+   "statik": "GetModuleHandleW",
+   "tur": "TAM",
+   "s0": "GetModuleHandleW",
+   "adres": "0x1078a90a"
+  },
+  {
+   "sen": "fn1-316-1078c6a2",
+   "canli": "HeapAlloc",
+   "statik": "HeapAlloc",
+   "tur": "TAM",
+   "s0": "HeapAlloc",
+   "adres": "0x1078c6a2"
+  },
+  {
+   "sen": "fn1-317-10791e40",
+   "canli": "jpJF",
+   "statik": "jpJF",
+   "tur": "TAM",
+   "s0": "jpJF",
+   "adres": "0x10791e40"
+  },
+  {
+   "sen": "fn1-318-107a0f07",
+   "canli": "HPNp",
+   "statik": "HPNp",
+   "tur": "TAM",
+   "s0": "HPNp",
+   "adres": "0x107a0f07"
+  },
+  {
+   "sen": "fn1-319-107a22df",
+   "canli": "QRet",
+   "statik": "QRet",
+   "tur": "TAM",
+   "s0": "QRet",
+   "adres": "0x107a22df"
+  },
+  {
+   "sen": "fn1-320-107a6b99",
+   "canli": "KHg2",
+   "statik": "KHg2",
+   "tur": "TAM",
+   "s0": "KHg2",
+   "adres": "0x107a6b99"
+  },
+  {
+   "sen": "fn1-321-107c1a27",
+   "canli": "LPw0",
+   "statik": "LPw0",
+   "tur": "TAM",
+   "s0": "LPw0",
+   "adres": "0x107c1a27"
+  },
+  {
+   "sen": "fn1-322-107d876d",
+   "canli": "UXS5",
+   "statik": "UXS5",
+   "tur": "TAM",
+   "s0": "UXS5",
+   "adres": "0x107d876d"
+  },
+  {
+   "sen": "fn1-323-107dc188",
+   "canli": "jw.@6",
+   "statik": "jw.@6",
+   "tur": "TAM",
+   "s0": "jw.@6",
+   "adres": "0x107dc188"
+  },
+  {
+   "sen": "fn1-324-107e30f3",
+   "canli": "aNgDq",
+   "statik": "aNgDq",
+   "tur": "TAM",
+   "s0": "aNgDq",
+   "adres": "0x107e30f3"
+  },
+  {
+   "sen": "fn1-325-107e989e",
+   "canli": "GqbR",
+   "statik": "GqbR",
+   "tur": "TAM",
+   "s0": "GqbR",
+   "adres": "0x107e989e"
+  },
+  {
+   "sen": "fn1-326-107f1ffe",
+   "canli": "IgwV",
+   "statik": "IgwV",
+   "tur": "TAM",
+   "s0": "IgwV",
+   "adres": "0x107f1ffe"
+  },
+  {
+   "sen": "fn1-327-10803a3c",
+   "canli": "T2@N",
+   "statik": "T2@N",
+   "tur": "TAM",
+   "s0": "T2@N",
+   "adres": "0x10803a3c"
+  },
+  {
+   "sen": "fn1-328-1080426e",
+   "canli": "d-c.",
+   "statik": "d-c.",
+   "tur": "TAM",
+   "s0": "d-c.",
+   "adres": "0x1080426e"
+  },
+  {
+   "sen": "fn1-329-108114f9",
+   "canli": "VZaE",
+   "statik": "VZaE",
+   "tur": "TAM",
+   "s0": "VZaE",
+   "adres": "0x108114f9"
+  },
+  {
+   "sen": "fn1-330-108205f8",
+   "canli": "weE1",
+   "statik": "weE1",
+   "tur": "TAM",
+   "s0": "weE1",
+   "adres": "0x108205f8"
+  },
+  {
+   "sen": "fn1-331-10829d78",
+   "canli": "Drch",
+   "statik": "Drch",
+   "tur": "TAM",
+   "s0": "Drch",
+   "adres": "0x10829d78"
+  },
+  {
+   "sen": "fn1-332-1082d8e3",
+   "canli": "EbPN4",
+   "statik": "EbPN4",
+   "tur": "TAM",
+   "s0": "EbPN4",
+   "adres": "0x1082d8e3"
+  },
+  {
+   "sen": "fn1-333-1083248a",
+   "canli": "WgaP",
+   "statik": "WgaP",
+   "tur": "TAM",
+   "s0": "WgaP",
+   "adres": "0x1083248a"
+  },
+  {
+   "sen": "fn1-334-10838055",
+   "canli": "dTys",
+   "statik": "dTys",
+   "tur": "TAM",
+   "s0": "dTys",
+   "adres": "0x10838055"
+  },
+  {
+   "sen": "fn1-335-108416eb",
+   "canli": "D1g8",
+   "statik": "D1g8",
+   "tur": "TAM",
+   "s0": "D1g8",
+   "adres": "0x108416eb"
+  },
+  {
+   "sen": "fn1-336-1085913a",
+   "canli": "wkJW",
+   "statik": "wkJW",
+   "tur": "TAM",
+   "s0": "wkJW",
+   "adres": "0x1085913a"
+  },
+  {
+   "sen": "fn1-337-10869557",
+   "canli": "ofK9",
+   "statik": "ofK9",
+   "tur": "TAM",
+   "s0": "ofK9",
+   "adres": "0x10869557"
+  },
+  {
+   "sen": "fn1-338-108698ed",
+   "canli": "EtR6",
+   "statik": "EtR6",
+   "tur": "TAM",
+   "s0": "EtR6",
+   "adres": "0x108698ed"
+  },
+  {
+   "sen": "fn1-339-1086d9e5",
+   "canli": "r2$B@",
+   "statik": "r2$B@",
+   "tur": "TAM",
+   "s0": "r2$B@",
+   "adres": "0x1086d9e5"
+  },
+  {
+   "sen": "fn1-340-108825eb",
+   "canli": "Oquk",
+   "statik": "Oquk",
+   "tur": "TAM",
+   "s0": "Oquk",
+   "adres": "0x108825eb"
+  },
+  {
+   "sen": "fn1-341-10885a0f",
+   "canli": "Iqba",
+   "statik": "Iqba",
+   "tur": "TAM",
+   "s0": "Iqba",
+   "adres": "0x10885a0f"
+  },
+  {
+   "sen": "fn1-342-108879a9",
+   "canli": "Km4ni",
+   "statik": "Km4ni",
+   "tur": "TAM",
+   "s0": "Km4ni",
+   "adres": "0x108879a9"
+  },
+  {
+   "sen": "fn1-343-1088cc08",
+   "canli": "Qdy6",
+   "statik": "Qdy6",
+   "tur": "TAM",
+   "s0": "Qdy6",
+   "adres": "0x1088cc08"
+  },
+  {
+   "sen": "fn1-344-108908e4",
+   "canli": "NP#v",
+   "statik": "NP#v",
+   "tur": "TAM",
+   "s0": "NP#v",
+   "adres": "0x108908e4"
+  },
+  {
+   "sen": "fn1-345-108933bf",
+   "canli": "J#7L",
+   "statik": "J#7L",
+   "tur": "TAM",
+   "s0": "J#7L",
+   "adres": "0x108933bf"
+  },
+  {
+   "sen": "fn1-346-1089a613",
+   "canli": "ZMLX",
+   "statik": "ZMLX",
+   "tur": "TAM",
+   "s0": "ZMLX",
+   "adres": "0x1089a613"
+  },
+  {
+   "sen": "fn1-347-108a886f",
+   "canli": "Io2qz",
+   "statik": "Io2qz",
+   "tur": "TAM",
+   "s0": "Io2qz",
+   "adres": "0x108a886f"
+  },
+  {
+   "sen": "fn1-348-108af286",
+   "canli": "Gcn2",
+   "statik": "Gcn2",
+   "tur": "TAM",
+   "s0": "Gcn2",
+   "adres": "0x108af286"
+  },
+  {
+   "sen": "fn1-349-108b53a7",
+   "canli": "nm8W",
+   "statik": "nm8W",
+   "tur": "TAM",
+   "s0": "nm8W",
+   "adres": "0x108b53a7"
+  },
+  {
+   "sen": "fn1-350-108b5be2",
+   "canli": "i6iO5a",
+   "statik": "i6iO5a",
+   "tur": "TAM",
+   "s0": "i6iO5a",
+   "adres": "0x108b5be2"
+  },
+  {
+   "sen": "fn1-351-108b8644",
+   "canli": "jFt9",
+   "statik": "jFt9",
+   "tur": "TAM",
+   "s0": "jFt9",
+   "adres": "0x108b8644"
+  },
+  {
+   "sen": "fn1-352-108c0745",
+   "canli": "MZpY",
+   "statik": "MZpY",
+   "tur": "TAM",
+   "s0": "MZpY",
+   "adres": "0x108c0745"
+  },
+  {
+   "sen": "fn1-353-108cc8b0",
+   "canli": "QYRw",
+   "statik": "QYRw",
+   "tur": "TAM",
+   "s0": "QYRw",
+   "adres": "0x108cc8b0"
+  },
+  {
+   "sen": "fn1-354-108f2bc7",
+   "canli": "OZZK",
+   "statik": "OZZK",
+   "tur": "TAM",
+   "s0": "OZZK",
+   "adres": "0x108f2bc7"
+  },
+  {
+   "sen": "fn1-355-10903ea4",
+   "canli": "RRJn",
+   "statik": "RRJn",
+   "tur": "TAM",
+   "s0": "RRJn",
+   "adres": "0x10903ea4"
+  },
+  {
+   "sen": "fn1-356-10910192",
+   "canli": "dV#g",
+   "statik": "dV#g",
+   "tur": "TAM",
+   "s0": "dV#g",
+   "adres": "0x10910192"
+  },
+  {
+   "sen": "fn1-357-1091dd42",
+   "canli": "EpCS",
+   "statik": "EpCS",
+   "tur": "TAM",
+   "s0": "EpCS",
+   "adres": "0x1091dd42"
+  },
+  {
+   "sen": "fn1-358-1092d142",
+   "canli": "qYt7",
+   "statik": "qYt7",
+   "tur": "TAM",
+   "s0": "qYt7",
+   "adres": "0x1092d142"
+  },
+  {
+   "sen": "fn1-359-1092e45c",
+   "canli": "r91w",
+   "statik": "r91w",
+   "tur": "TAM",
+   "s0": "r91w",
+   "adres": "0x1092e45c"
+  },
+  {
+   "sen": "fn1-360-109381aa",
+   "canli": "ogny",
+   "statik": "ogny",
+   "tur": "TAM",
+   "s0": "ogny",
+   "adres": "0x109381aa"
+  },
+  {
+   "sen": "fn1-361-109384dc",
+   "canli": "z8Ec",
+   "statik": "z8Ec",
+   "tur": "TAM",
+   "s0": "z8Ec",
+   "adres": "0x109384dc"
+  },
+  {
+   "sen": "fn1-362-1094e1f8",
+   "canli": "Z5Pw",
+   "statik": "Z5Pw",
+   "tur": "TAM",
+   "s0": "Z5Pw",
+   "adres": "0x1094e1f8"
+  },
+  {
+   "sen": "fn1-363-1094f937",
+   "canli": "jcOc",
+   "statik": "jcOc",
+   "tur": "TAM",
+   "s0": "jcOc",
+   "adres": "0x1094f937"
+  },
+  {
+   "sen": "fn1-364-10964888",
+   "canli": "M9i4",
+   "statik": "M9i4",
+   "tur": "TAM",
+   "s0": "M9i4",
+   "adres": "0x10964888"
+  },
+  {
+   "sen": "fn1-365-109676eb",
+   "canli": "o#zND",
+   "statik": "o#zND",
+   "tur": "TAM",
+   "s0": "o#zND",
+   "adres": "0x109676eb"
+  },
+  {
+   "sen": "fn1-366-109726a5",
+   "canli": "D2hag",
+   "statik": "D2hag",
+   "tur": "TAM",
+   "s0": "D2hag",
+   "adres": "0x109726a5"
+  },
+  {
+   "sen": "fn1-367-10973bab",
+   "canli": "NOy0@",
+   "statik": "NOy0@",
+   "tur": "TAM",
+   "s0": "NOy0@",
+   "adres": "0x10973bab"
+  },
+  {
+   "sen": "fn1-368-1097602f",
+   "canli": "X4Ko",
+   "statik": "X4Ko",
+   "tur": "TAM",
+   "s0": "X4Ko",
+   "adres": "0x1097602f"
+  },
+  {
+   "sen": "fn1-369-1097c084",
+   "canli": "j@m_",
+   "statik": "j@m_",
+   "tur": "TAM",
+   "s0": "j@m_",
+   "adres": "0x1097c084"
+  },
+  {
+   "sen": "fn1-370-109847d6",
+   "canli": "i_-pm",
+   "statik": "i_-pm",
+   "tur": "TAM",
+   "s0": "i_-pm",
+   "adres": "0x109847d6"
+  },
+  {
+   "sen": "fn1-371-10987e51",
+   "canli": "NUWs",
+   "statik": "NUWs",
+   "tur": "TAM",
+   "s0": "NUWs",
+   "adres": "0x10987e51"
+  },
+  {
+   "sen": "fn1-372-10994fe1",
+   "canli": "U1V7",
+   "statik": "U1V7",
+   "tur": "TAM",
+   "s0": "U1V7",
+   "adres": "0x10994fe1"
+  },
+  {
+   "sen": "fn1-373-1099dcf2",
+   "canli": "z#RZ",
+   "statik": "z#RZ",
+   "tur": "TAM",
+   "s0": "z#RZ",
+   "adres": "0x1099dcf2"
+  },
+  {
+   "sen": "fn1-374-109acb52",
+   "canli": "VtE2",
+   "statik": "VtE2",
+   "tur": "TAM",
+   "s0": "VtE2",
+   "adres": "0x109acb52"
+  },
+  {
+   "sen": "fn1-375-109afb84",
+   "canli": "ZSjX",
+   "statik": "ZSjX",
+   "tur": "TAM",
+   "s0": "ZSjX",
+   "adres": "0x109afb84"
+  },
+  {
+   "sen": "fn1-376-109cc042",
+   "canli": "ivFgI",
+   "statik": "ivFgI",
+   "tur": "TAM",
+   "s0": "ivFgI",
+   "adres": "0x109cc042"
+  },
+  {
+   "sen": "fn1-377-109ccbf4",
+   "canli": "bwcN",
+   "statik": "bwcN",
+   "tur": "TAM",
+   "s0": "bwcN",
+   "adres": "0x109ccbf4"
+  },
+  {
+   "sen": "fn1-378-109cf295",
+   "canli": "PB5EkL",
+   "statik": "PB5EkL",
+   "tur": "TAM",
+   "s0": "PB5EkL",
+   "adres": "0x109cf295"
+  },
+  {
+   "sen": "fn1-379-109d2e8e",
+   "canli": "l3-Rq",
+   "statik": "l3-Rq",
+   "tur": "TAM",
+   "s0": "l3-Rq",
+   "adres": "0x109d2e8e"
+  },
+  {
+   "sen": "fn1-380-109d3552",
+   "canli": "j7k07",
+   "statik": "j7k07",
+   "tur": "TAM",
+   "s0": "j7k07",
+   "adres": "0x109d3552"
+  },
+  {
+   "sen": "fn1-381-109ea474",
+   "canli": "m_R58K",
+   "statik": "m_R58K",
+   "tur": "TAM",
+   "s0": "m_R58K",
+   "adres": "0x109ea474"
+  },
+  {
+   "sen": "fn1-382-109f930c",
+   "canli": "uYGF",
+   "statik": "uYGF",
+   "tur": "TAM",
+   "s0": "uYGF",
+   "adres": "0x109f930c"
+  },
+  {
+   "sen": "fn1-383-109ff034",
+   "canli": "KMie",
+   "statik": "KMie",
+   "tur": "TAM",
+   "s0": "KMie",
+   "adres": "0x109ff034"
+  },
+  {
+   "sen": "fn1-384-10a0298c",
+   "canli": "fdKq",
+   "statik": "fdKq",
+   "tur": "TAM",
+   "s0": "fdKq",
+   "adres": "0x10a0298c"
+  },
+  {
+   "sen": "fn1-385-10a1416a",
+   "canli": "U549W",
+   "statik": "U549W",
+   "tur": "TAM",
+   "s0": "U549W",
+   "adres": "0x10a1416a"
+  },
+  {
+   "sen": "fn1-386-10a14ce0",
+   "canli": "N8BM",
+   "statik": "N8BM",
+   "tur": "TAM",
+   "s0": "N8BM",
+   "adres": "0x10a14ce0"
+  },
+  {
+   "sen": "fn1-387-10a17000",
+   "canli": "K#gR",
+   "statik": "K#gR",
+   "tur": "TAM",
+   "s0": "K#gR",
+   "adres": "0x10a17000"
+  },
+  {
+   "sen": "fn1-388-10a1ff32",
+   "canli": "Zzpu1",
+   "statik": "Zzpu1",
+   "tur": "TAM",
+   "s0": "Zzpu1",
+   "adres": "0x10a1ff32"
+  },
+  {
+   "sen": "fn1-389-10a23f47",
+   "canli": "i@Mf",
+   "statik": "i@Mf",
+   "tur": "TAM",
+   "s0": "i@Mf",
+   "adres": "0x10a23f47"
+  },
+  {
+   "sen": "fn1-390-10a43a79",
+   "canli": "HRtN",
+   "statik": "HRtN",
+   "tur": "TAM",
+   "s0": "HRtN",
+   "adres": "0x10a43a79"
+  },
+  {
+   "sen": "fn1-391-10a5fcc6",
+   "canli": "wb9X",
+   "statik": "wb9X",
+   "tur": "TAM",
+   "s0": "wb9X",
+   "adres": "0x10a5fcc6"
+  },
+  {
+   "sen": "fn1-392-10a6fe8f",
+   "canli": "JqkV",
+   "statik": "JqkV",
+   "tur": "TAM",
+   "s0": "JqkV",
+   "adres": "0x10a6fe8f"
+  },
+  {
+   "sen": "fn1-393-10a79764",
+   "canli": "m.cb",
+   "statik": "m.cb",
+   "tur": "TAM",
+   "s0": "m.cb",
+   "adres": "0x10a79764"
+  },
+  {
+   "sen": "fn1-394-10a8185a",
+   "canli": "Ig8g",
+   "statik": "Ig8g",
+   "tur": "TAM",
+   "s0": "Ig8g",
+   "adres": "0x10a8185a"
+  },
+  {
+   "sen": "fn1-395-10a83c2d",
+   "canli": "yyCm",
+   "statik": "yyCm",
+   "tur": "TAM",
+   "s0": "yyCm",
+   "adres": "0x10a83c2d"
+  },
+  {
+   "sen": "fn1-396-10a98940",
+   "canli": "N#@d",
+   "statik": "N#@d",
+   "tur": "TAM",
+   "s0": "N#@d",
+   "adres": "0x10a98940"
+  },
+  {
+   "sen": "fn1-397-10aa926a",
+   "canli": "ZshA",
+   "statik": "ZshA",
+   "tur": "TAM",
+   "s0": "ZshA",
+   "adres": "0x10aa926a"
+  },
+  {
+   "sen": "fn1-398-10aab0d7",
+   "canli": "momMc_",
+   "statik": "momMc_",
+   "tur": "TAM",
+   "s0": "momMc_",
+   "adres": "0x10aab0d7"
+  },
+  {
+   "sen": "fn1-399-10acdd4b",
+   "canli": "lD@d",
+   "statik": "lD@d",
+   "tur": "TAM",
+   "s0": "lD@d",
+   "adres": "0x10acdd4b"
+  },
+  {
+   "sen": "fn1-400-10ad513e",
+   "canli": "m$O3",
+   "statik": "m$O3",
+   "tur": "TAM",
+   "s0": "m$O3",
+   "adres": "0x10ad513e"
+  },
+  {
+   "sen": "fn1-401-10aec0bc",
+   "canli": "R1-c",
+   "statik": "R1-c",
+   "tur": "TAM",
+   "s0": "R1-c",
+   "adres": "0x10aec0bc"
+  },
+  {
+   "sen": "fn1-402-10af202e",
+   "canli": "vfo3",
+   "statik": "vfo3",
+   "tur": "TAM",
+   "s0": "vfo3",
+   "adres": "0x10af202e"
+  },
+  {
+   "sen": "fn1-403-10af31ed",
+   "canli": "BVAm",
+   "statik": "BVAm",
+   "tur": "TAM",
+   "s0": "BVAm",
+   "adres": "0x10af31ed"
+  },
+  {
+   "sen": "fn1-404-10af8755",
+   "canli": "BKIk",
+   "statik": "BKIk",
+   "tur": "TAM",
+   "s0": "BKIk",
+   "adres": "0x10af8755"
+  },
+  {
+   "sen": "fn1-405-10affb38",
+   "canli": "jzsk",
+   "statik": "jzsk",
+   "tur": "TAM",
+   "s0": "jzsk",
+   "adres": "0x10affb38"
+  },
+  {
+   "sen": "fn1-406-10b01877",
+   "canli": "CaEM",
+   "statik": "CaEM",
+   "tur": "TAM",
+   "s0": "CaEM",
+   "adres": "0x10b01877"
+  },
+  {
+   "sen": "fn1-407-10b242aa",
+   "canli": "q@Gb",
+   "statik": "q@Gb",
+   "tur": "TAM",
+   "s0": "q@Gb",
+   "adres": "0x10b242aa"
+  },
+  {
+   "sen": "fn1-408-10b2667c",
+   "canli": "Z-K#",
+   "statik": "Z-K#",
+   "tur": "TAM",
+   "s0": "Z-K#",
+   "adres": "0x10b2667c"
+  },
+  {
+   "sen": "fn1-409-10b42f39",
+   "canli": "WriteProcessMemory",
+   "statik": "WriteProcessMemory",
+   "tur": "TAM",
+   "s0": "WriteProcessMemory",
+   "adres": "0x10b42f39"
+  },
+  {
+   "sen": "fn1-410-10b42f6d",
+   "canli": "SuspendThread",
+   "statik": "SuspendThread",
+   "tur": "TAM",
+   "s0": "SuspendThread",
+   "adres": "0x10b42f6d"
+  },
+  {
+   "sen": "fn1-411-10b45b37",
+   "canli": "KERNEL32.dll",
+   "statik": "KERNEL32.dll",
+   "tur": "TAM",
+   "s0": "KERNEL32.dll",
+   "adres": "0x10b45b37"
+  },
+  {
+   "sen": "fn1-412-10b46105",
+   "canli": "FlushFileBuffers",
+   "statik": "FlushFileBuffers",
+   "tur": "TAM",
+   "s0": "FlushFileBuffers",
+   "adres": "0x10b46105"
+  },
+  {
+   "sen": "fn1-413-10b46150",
+   "canli": "GlobalAlloc",
+   "statik": "GlobalAlloc",
+   "tur": "TAM",
+   "s0": "GlobalAlloc",
+   "adres": "0x10b46150"
+  },
+  {
+   "sen": "fn1-414-10b49836",
+   "canli": "NtQueryVirtualMemory",
+   "statik": "NtQueryVirtualMemory",
+   "tur": "TAM",
+   "s0": "NtQueryVirtualMemory",
+   "adres": "0x10b49836"
+  },
+  {
+   "sen": "fn1-415-10b499ce",
+   "canli": "LCMapStringW",
+   "statik": "LCMapStringW",
+   "tur": "TAM",
+   "s0": "LCMapStringW",
+   "adres": "0x10b499ce"
+  },
+  {
+   "sen": "fn1-416-10b4bdd9",
+   "canli": "dIqd",
+   "statik": "dIqd",
+   "tur": "TAM",
+   "s0": "dIqd",
+   "adres": "0x10b4bdd9"
+  },
+  {
+   "sen": "fn1-417-10b4e06f",
+   "canli": "d3d11.dll",
+   "statik": "d3d11.dll",
+   "tur": "TAM",
+   "s0": "d3d11.dll",
+   "adres": "0x10b4e06f"
+  },
+  {
+   "sen": "fn1-418-10b4ea27",
+   "canli": "EncodePointer",
+   "statik": "EncodePointer",
+   "tur": "TAM",
+   "s0": "EncodePointer",
+   "adres": "0x10b4ea27"
+  },
+  {
+   "sen": "fn1-419-10b4ef72",
+   "canli": "GetConsoleOutputCP",
+   "statik": "GetConsoleOutputCP",
+   "tur": "TAM",
+   "s0": "GetConsoleOutputCP",
+   "adres": "0x10b4ef72"
+  },
+  {
+   "sen": "fn1-420-10b4fdbd",
+   "canli": "VirtualProtect",
+   "statik": "VirtualProtect",
+   "tur": "TAM",
+   "s0": "VirtualProtect",
+   "adres": "0x10b4fdbd"
+  },
+  {
+   "sen": "fn1-421-10b50b86",
+   "canli": "SetCursor",
+   "statik": "SetCursor",
+   "tur": "TAM",
+   "s0": "SetCursor",
+   "adres": "0x10b50b86"
+  },
+  {
+   "sen": "fn1-422-10b511ab",
+   "canli": "GetFileType",
+   "statik": "GetFileType",
+   "tur": "TAM",
+   "s0": "GetFileType",
+   "adres": "0x10b511ab"
+  },
+  {
+   "sen": "fn1-423-10b65703",
+   "canli": "IMM32.dll",
+   "statik": "IMM32.dll",
+   "tur": "TAM",
+   "s0": "IMM32.dll",
+   "adres": "0x10b65703"
+  },
+  {
+   "sen": "fn1-424-10b65aea",
+   "canli": "WriteConsoleW",
+   "statik": "WriteConsoleW",
+   "tur": "TAM",
+   "s0": "WriteConsoleW",
+   "adres": "0x10b65aea"
+  },
+  {
+   "sen": "fn1-425-10b65b74",
+   "canli": "RtlUnwind",
+   "statik": "RtlUnwind",
+   "tur": "TAM",
+   "s0": "RtlUnwind",
+   "adres": "0x10b65b74"
+  },
+  {
+   "sen": "fn1-426-10b65bb7",
+   "canli": "HeapReAlloc",
+   "statik": "HeapReAlloc",
+   "tur": "TAM",
+   "s0": "HeapReAlloc",
+   "adres": "0x10b65bb7"
+  },
+  {
+   "sen": "fn1-427-10b6747a",
+   "canli": "FindFirstFileW",
+   "statik": "FindFirstFileW",
+   "tur": "TAM",
+   "s0": "FindFirstFileW",
+   "adres": "0x10b6747a"
+  },
+  {
+   "sen": "fn1-428-10b6812a",
+   "canli": "IsDebuggerPresent",
+   "statik": "IsDebuggerPresent",
+   "tur": "TAM",
+   "s0": "IsDebuggerPresent",
+   "adres": "0x10b6812a"
+  },
+  {
+   "sen": "fn1-429-10b6a24e",
+   "canli": "AllocConsole",
+   "statik": "AllocConsole",
+   "tur": "TAM",
+   "s0": "AllocConsole",
+   "adres": "0x10b6a24e"
+  },
+  {
+   "sen": "fn1-430-10b6eb38",
+   "canli": "QueryPerformanceCounter",
+   "statik": "QueryPerformanceCounter",
+   "tur": "TAM",
+   "s0": "QueryPerformanceCounter",
+   "adres": "0x10b6eb38"
+  },
+  {
+   "sen": "fn1-431-10b6eb94",
+   "canli": "GetCPInfo",
+   "statik": "GetCPInfo",
+   "tur": "TAM",
+   "s0": "GetCPInfo",
+   "adres": "0x10b6eb94"
+  },
+  {
+   "sen": "fn1-432-10b6ec86",
+   "canli": "GlobalLock",
+   "statik": "GlobalLock",
+   "tur": "TAM",
+   "s0": "GlobalLock",
+   "adres": "0x10b6ec86"
+  },
+  {
+   "sen": "fn1-433-10b6ed7d",
+   "canli": "wL92",
+   "statik": "wL92",
+   "tur": "TAM",
+   "s0": "wL92",
+   "adres": "0x10b6ed7d"
+  },
+  {
+   "sen": "fn1-434-10b6ff60",
+   "canli": "LocalAlloc",
+   "statik": "LocalAlloc",
+   "tur": "TAM",
+   "s0": "LocalAlloc",
+   "adres": "0x10b6ff60"
+  },
+  {
+   "sen": "fn1-435-10b766b3",
+   "canli": "bDp.",
+   "statik": "bDp.",
+   "tur": "TAM",
+   "s0": "bDp.",
+   "adres": "0x10b766b3"
+  },
+  {
+   "sen": "fn1-436-10b7892b",
+   "canli": "SetFilePointer",
+   "statik": "SetFilePointer",
+   "tur": "TAM",
+   "s0": "SetFilePointer",
+   "adres": "0x10b7892b"
+  },
+  {
+   "sen": "fn1-437-10b7aec5",
+   "canli": "WTSSendMessageW",
+   "statik": "WTSSendMessageW",
+   "tur": "TAM",
+   "s0": "WTSSendMessageW",
+   "adres": "0x10b7aec5"
+  },
+  {
+   "sen": "fn1-438-10b7b5d2",
+   "canli": "RaiseException",
+   "statik": "RaiseException",
+   "tur": "TAM",
+   "s0": "RaiseException",
+   "adres": "0x10b7b5d2"
+  },
+  {
+   "sen": "fn1-439-10b7daef",
+   "canli": "RegisterClassExA",
+   "statik": "RegisterClassExA",
+   "tur": "TAM",
+   "s0": "RegisterClassExA",
+   "adres": "0x10b7daef"
+  },
+  {
+   "sen": "fn1-440-10b7dcd4",
+   "canli": "GDI32.dll",
+   "statik": "GDI32.dll",
+   "tur": "TAM",
+   "s0": "GDI32.dll",
+   "adres": "0x10b7dcd4"
+  },
+  {
+   "sen": "fn1-441-10b7f894",
+   "canli": "EmptyClipboard",
+   "statik": "EmptyClipboard",
+   "tur": "TAM",
+   "s0": "EmptyClipboard",
+   "adres": "0x10b7f894"
+  },
+  {
+   "sen": "fn1-442-10b80ade",
+   "canli": "Xx.x",
+   "statik": "Xx.x",
+   "tur": "TAM",
+   "s0": "Xx.x",
+   "adres": "0x10b80ade"
+  },
+  {
+   "sen": "fn1-443-10b8ac2a",
+   "canli": "GetOEMCP",
+   "statik": "GetOEMCP",
+   "tur": "TAM",
+   "s0": "GetOEMCP",
+   "adres": "0x10b8ac2a"
+  },
+  {
+   "sen": "fn1-444-10b8b15c",
+   "canli": "GetTickCount",
+   "statik": "GetTickCount",
+   "tur": "TAM",
+   "s0": "GetTickCount",
+   "adres": "0x10b8b15c"
+  },
+  {
+   "sen": "fn1-445-10b8dff2",
+   "canli": "FreeLibrary",
+   "statik": "FreeLibrary",
+   "tur": "TAM",
+   "s0": "FreeLibrary",
+   "adres": "0x10b8dff2"
+  },
+  {
+   "sen": "fn1-446-10b8f0f6",
+   "canli": "yj4vGMX",
+   "statik": "yj4vGMX",
+   "tur": "TAM",
+   "s0": "yj4vGMX",
+   "adres": "0x10b8f0f6"
+  },
+  {
+   "sen": "fn1-447-10b90bc5",
+   "canli": "GetConsoleWindow",
+   "statik": "GetConsoleWindow",
+   "tur": "TAM",
+   "s0": "GetConsoleWindow",
+   "adres": "0x10b90bc5"
+  },
+  {
+   "sen": "fn1-448-10b90bfd",
+   "canli": "GetDateFormatW",
+   "statik": "GetDateFormatW",
+   "tur": "TAM",
+   "s0": "GetDateFormatW",
+   "adres": "0x10b90bfd"
+  },
+  {
+   "sen": "fn1-449-10b91312",
+   "canli": "InitializeSListHead",
+   "statik": "InitializeSListHead",
+   "tur": "TAM",
+   "s0": "InitializeSListHead",
+   "adres": "0x10b91312"
+  },
+  {
+   "sen": "fn1-450-10b9133a",
+   "canli": "GetTickCount64",
+   "statik": "GetTickCount64",
+   "tur": "TAM",
+   "s0": "GetTickCount64",
+   "adres": "0x10b9133a"
+  },
+  {
+   "sen": "fn1-451-10b93233",
+   "canli": "HeapSize",
+   "statik": "HeapSize",
+   "tur": "TAM",
+   "s0": "HeapSize",
+   "adres": "0x10b93233"
+  },
+  {
+   "sen": "fn1-452-10ba05e1",
+   "canli": "GetModuleFileNameA",
+   "statik": "GetModuleFileNameA",
+   "tur": "TAM",
+   "s0": "GetModuleFileNameA",
+   "adres": "0x10ba05e1"
+  },
+  {
+   "sen": "fn1-453-10ba4e67",
+   "canli": "SetProcessAffinityMask",
+   "statik": "SetProcessAffinityMask",
+   "tur": "TAM",
+   "s0": "SetProcessAffinityMask",
+   "adres": "0x10ba4e67"
+  },
+  {
+   "sen": "fn1-454-10ba8535",
+   "canli": "WideCharToMultiByte",
+   "statik": "WideCharToMultiByte",
+   "tur": "TAM",
+   "s0": "WideCharToMultiByte",
+   "adres": "0x10ba8535"
+  },
+  {
+   "sen": "fn1-455-10babc3e",
+   "canli": "GetWindowThreadProcessId",
+   "statik": "GetWindowThreadProcessId",
+   "tur": "TAM",
+   "s0": "GetWindowThreadProcessId",
+   "adres": "0x10babc3e"
+  },
+  {
+   "sen": "fn1-456-10bac6b1",
+   "canli": "SetStdHandle",
+   "statik": "SetStdHandle",
+   "tur": "TAM",
+   "s0": "SetStdHandle",
+   "adres": "0x10bac6b1"
+  },
+  {
+   "sen": "fn1-457-10baecb9",
+   "canli": "InitOnceBeginInitialize",
+   "statik": "InitOnceBeginInitialize",
+   "tur": "TAM",
+   "s0": "InitOnceBeginInitialize",
+   "adres": "0x10baecb9"
+  },
+  {
+   "sen": "fn1-458-10baf15b",
+   "canli": "VirtualQuery",
+   "statik": "VirtualQuery",
+   "tur": "TAM",
+   "s0": "VirtualQuery",
+   "adres": "0x10baf15b"
+  },
+  {
+   "sen": "fn1-459-10bb0068",
+   "canli": "UnhandledExceptionFilter",
+   "statik": "UnhandledExceptionFilter",
+   "tur": "TAM",
+   "s0": "UnhandledExceptionFilter",
+   "adres": "0x10bb0068"
+  },
+  {
+   "sen": "fn1-460-10bb0174",
+   "canli": "GlobalFree",
+   "statik": "GlobalFree",
+   "tur": "TAM",
+   "s0": "GlobalFree",
+   "adres": "0x10bb0174"
+  },
+  {
+   "sen": "fn1-461-10bb0f53",
+   "canli": "GetTimeZoneInformation",
+   "statik": "GetTimeZoneInformation",
+   "tur": "TAM",
+   "s0": "GetTimeZoneInformation",
+   "adres": "0x10bb0f53"
+  },
+  {
+   "sen": "fn1-462-10bb169d",
+   "canli": "GetEnvironmentStringsW",
+   "statik": "GetEnvironmentStringsW",
+   "tur": "TAM",
+   "s0": "GetEnvironmentStringsW",
+   "adres": "0x10bb169d"
+  },
+  {
+   "sen": "fn1-463-10bb1de4",
+   "canli": "SetStdHandle",
+   "statik": "SetStdHandle",
+   "tur": "TAM",
+   "s0": "SetStdHandle",
+   "adres": "0x10bb1de4"
+  },
+  {
+   "sen": "fn1-464-10bb2b18",
+   "canli": "CreateEventA",
+   "statik": "CreateEventA",
+   "tur": "TAM",
+   "s0": "CreateEventA",
+   "adres": "0x10bb2b18"
+  },
+  {
+   "sen": "fn1-465-10bb57da",
+   "canli": "VirtualQuery",
+   "statik": "VirtualQuery",
+   "tur": "TAM",
+   "s0": "VirtualQuery",
+   "adres": "0x10bb57da"
+  },
+  {
+   "sen": "fn1-466-10bb583f",
+   "canli": "PostQuitMessage",
+   "statik": "PostQuitMessage",
+   "tur": "TAM",
+   "s0": "PostQuitMessage",
+   "adres": "0x10bb583f"
+  },
+  {
+   "sen": "fn1-467-10bb7f74",
+   "canli": "iceext.sys",
+   "statik": "iceext.sys",
+   "tur": "TAM",
+   "s0": "iceext.sys",
+   "adres": "0x10bb7f74"
+  },
+  {
+   "sen": "fn1-468-10bb86da",
+   "canli": "ResetEvent",
+   "statik": "ResetEvent",
+   "tur": "TAM",
+   "s0": "ResetEvent",
+   "adres": "0x10bb86da"
+  },
+  {
+   "sen": "fn1-469-10bba0a3",
+   "canli": "wine_get_version",
+   "statik": "wine_get_version",
+   "tur": "TAM",
+   "s0": "wine_get_version",
+   "adres": "0x10bba0a3"
+  },
+  {
+   "sen": "fn1-470-10bba33f",
+   "canli": "GetLastError",
+   "statik": "GetLastError",
+   "tur": "TAM",
+   "s0": "GetLastError",
+   "adres": "0x10bba33f"
+  },
+  {
+   "sen": "fn1-471-10bbc119",
+   "canli": "InitOnceComplete",
+   "statik": "InitOnceComplete",
+   "tur": "TAM",
+   "s0": "InitOnceComplete",
+   "adres": "0x10bbc119"
+  },
+  {
+   "sen": "fn1-472-10bbc197",
+   "canli": "ImmSetCompositionWindow",
+   "statik": "ImmSetCompositionWindow",
+   "tur": "TAM",
+   "s0": "ImmSetCompositionWindow",
+   "adres": "0x10bbc197"
+  },
+  {
+   "sen": "fn1-473-10bbdd5c",
+   "canli": "GetMonitorInfoA",
+   "statik": "GetMonitorInfoA",
+   "tur": "TAM",
+   "s0": "GetMonitorInfoA",
+   "adres": "0x10bbdd5c"
+  },
+  {
+   "sen": "fn1-474-10bc12bf",
+   "canli": "DispatchMessageA",
+   "statik": "DispatchMessageA",
+   "tur": "TAM",
+   "s0": "DispatchMessageA",
+   "adres": "0x10bc12bf"
+  },
+  {
+   "sen": "fn1-475-10bc15e9",
+   "canli": "SetForegroundWindow",
+   "statik": "SetForegroundWindow",
+   "tur": "TAM",
+   "s0": "SetForegroundWindow",
+   "adres": "0x10bc15e9"
+  },
+  {
+   "sen": "fn1-476-10bc2190",
+   "canli": "BringWindowToTop",
+   "statik": "BringWindowToTop",
+   "tur": "TAM",
+   "s0": "BringWindowToTop",
+   "adres": "0x10bc2190"
+  },
+  {
+   "sen": "fn1-477-10bc2916",
+   "canli": "FindNextFileW",
+   "statik": "FindNextFileW",
+   "tur": "TAM",
+   "s0": "FindNextFileW",
+   "adres": "0x10bc2916"
+  },
+  {
+   "sen": "fn1-478-10bc53e3",
+   "canli": "K32GetProcessImageFileNameA",
+   "statik": "K32GetProcessImageFileNameA",
+   "tur": "TAM",
+   "s0": "K32GetProcessImageFileNameA",
+   "adres": "0x10bc53e3"
+  },
+  {
+   "sen": "fn1-479-10bc837d",
+   "canli": "GetModuleHandleA",
+   "statik": "GetModuleHandleA",
+   "tur": "TAM",
+   "s0": "GetModuleHandleA",
+   "adres": "0x10bc837d"
+  },
+  {
+   "sen": "fn1-480-10bc97cb",
+   "canli": "IsChild",
+   "statik": "IsChild",
+   "tur": "TAM",
+   "s0": "IsChild",
+   "adres": "0x10bc97cb"
+  },
+  {
+   "sen": "fn1-481-10bca58d",
+   "canli": "PostMessageA",
+   "statik": "PostMessageA",
+   "tur": "TAM",
+   "s0": "PostMessageA",
+   "adres": "0x10bca58d"
+  },
+  {
+   "sen": "fn1-482-10bccddf",
+   "canli": "GetSystemFirmwareTable",
+   "statik": "GetSystemFirmwareTable",
+   "tur": "TAM",
+   "s0": "GetSystemFirmwareTable",
+   "adres": "0x10bccddf"
+  },
+  {
+   "sen": "fn1-483-10bcce32",
+   "canli": "IsDebuggerPresent",
+   "statik": "IsDebuggerPresent",
+   "tur": "TAM",
+   "s0": "IsDebuggerPresent",
+   "adres": "0x10bcce32"
+  },
+  {
+   "sen": "fn1-484-10bcf84c",
+   "canli": "FileTimeToSystemTime",
+   "statik": "FileTimeToSystemTime",
+   "tur": "TAM",
+   "s0": "FileTimeToSystemTime",
+   "adres": "0x10bcf84c"
+  },
+  {
+   "sen": "fn1-485-10bcfdd1",
+   "canli": "GetWindowTextA",
+   "statik": "GetWindowTextA",
+   "tur": "TAM",
+   "s0": "GetWindowTextA",
+   "adres": "0x10bcfdd1"
+  },
+  {
+   "sen": "fn1-486-10bd2919",
+   "canli": "SetLastError",
+   "statik": "SetLastError",
+   "tur": "TAM",
+   "s0": "SetLastError",
+   "adres": "0x10bd2919"
+  },
+  {
+   "sen": "fn1-487-10bd2fa9",
+   "canli": "LCMapStringW",
+   "statik": "LCMapStringW",
+   "tur": "TAM",
+   "s0": "LCMapStringW",
+   "adres": "0x10bd2fa9"
+  },
+  {
+   "sen": "fn1-488-10bd3af0",
+   "canli": "GetLocaleInfoW",
+   "statik": "GetLocaleInfoW",
+   "tur": "TAM",
+   "s0": "GetLocaleInfoW",
+   "adres": "0x10bd3af0"
+  },
+  {
+   "sen": "fn1-489-10bd4733",
+   "canli": "SetConsoleTextAttribute",
+   "statik": "SetConsoleTextAttribute",
+   "tur": "TAM",
+   "s0": "SetConsoleTextAttribute",
+   "adres": "0x10bd4733"
+  },
+  {
+   "sen": "fn1-490-10bd490c",
+   "canli": "ntdll.dll",
+   "statik": "ntdll.dll",
+   "tur": "TAM",
+   "s0": "ntdll.dll",
+   "adres": "0x10bd490c"
+  },
+  {
+   "sen": "fn1-491-10bd5be1",
+   "canli": "RtlUnwind",
+   "statik": "RtlUnwind",
+   "tur": "TAM",
+   "s0": "RtlUnwind",
+   "adres": "0x10bd5be1"
+  },
+  {
+   "sen": "fn1-492-10bd5e5c",
+   "canli": "GetTimeFormatW",
+   "statik": "GetTimeFormatW",
+   "tur": "TAM",
+   "s0": "GetTimeFormatW",
+   "adres": "0x10bd5e5c"
+  },
+  {
+   "sen": "fn1-493-10bd5eb7",
+   "canli": "K32GetModuleInformation",
+   "statik": "K32GetModuleInformation",
+   "tur": "TAM",
+   "s0": "K32GetModuleInformation",
+   "adres": "0x10bd5eb7"
+  },
+  {
+   "sen": "fn1-494-10bd6cc9",
+   "canli": "GetUserDefaultLCID",
+   "statik": "GetUserDefaultLCID",
+   "tur": "TAM",
+   "s0": "GetUserDefaultLCID",
+   "adres": "0x10bd6cc9"
+  },
+  {
+   "sen": "fn1-495-10bd6e5e",
+   "canli": "IsProcessorFeaturePresent",
+   "statik": "IsProcessorFeaturePresent",
+   "tur": "TAM",
+   "s0": "IsProcessorFeaturePresent",
+   "adres": "0x10bd6e5e"
+  },
+  {
+   "sen": "fn1-496-10bd886a",
+   "canli": "d3dx11_43.dll",
+   "statik": "d3dx11_43.dll",
+   "tur": "TAM",
+   "s0": "d3dx11_43.dll",
+   "adres": "0x10bd886a"
+  },
+  {
+   "sen": "fn1-497-10bd9071",
+   "canli": "EnumResourceNamesW",
+   "statik": "EnumResourceNamesW",
+   "tur": "TAM",
+   "s0": "EnumResourceNamesW",
+   "adres": "0x10bd9071"
+  },
+  {
+   "sen": "fn1-498-10bda411",
+   "canli": "D3DCompile",
+   "statik": "D3DCompile",
+   "tur": "TAM",
+   "s0": "D3DCompile",
+   "adres": "0x10bda411"
+  },
+  {
+   "sen": "fn1-499-10bdafd1",
+   "canli": "FormatMessageA",
+   "statik": "FormatMessageA",
+   "tur": "TAM",
+   "s0": "FormatMessageA",
+   "adres": "0x10bdafd1"
+  },
+  {
+   "sen": "fn1-500-10bdc8dc",
+   "canli": "GetStdHandle",
+   "statik": "GetStdHandle",
+   "tur": "TAM",
+   "s0": "GetStdHandle",
+   "adres": "0x10bdc8dc"
+  },
+  {
+   "sen": "fn1-501-10bddec7",
+   "canli": "MessageBoxW",
+   "statik": "MessageBoxW",
+   "tur": "TAM",
+   "s0": "MessageBoxW",
+   "adres": "0x10bddec7"
+  },
+  {
+   "sen": "fn1-502-10be01c4",
+   "canli": "SetUnhandledExceptionFilter",
+   "statik": "SetUnhandledExceptionFilter",
+   "tur": "TAM",
+   "s0": "SetUnhandledExceptionFilter",
+   "adres": "0x10be01c4"
+  },
+  {
+   "sen": "fn1-503-10be0565",
+   "canli": "InterlockedFlushSList",
+   "statik": "InterlockedFlushSList",
+   "tur": "TAM",
+   "s0": "InterlockedFlushSList",
+   "adres": "0x10be0565"
+  },
+  {
+   "sen": "fn1-504-10be0818",
+   "canli": "sbiedll.dll",
+   "statik": "sbiedll.dll",
+   "tur": "TAM",
+   "s0": "sbiedll.dll",
+   "adres": "0x10be0818"
+  },
+  {
+   "sen": "fn1-505-10be09e4",
+   "canli": "DestroyWindow",
+   "statik": "DestroyWindow",
+   "tur": "TAM",
+   "s0": "DestroyWindow",
+   "adres": "0x10be09e4"
+  },
+  {
+   "sen": "fn1-506-10be13cf",
+   "canli": "Nv2n",
+   "statik": "Nv2n",
+   "tur": "TAM",
+   "s0": "Nv2n",
+   "adres": "0x10be13cf"
+  },
+  {
+   "sen": "fn1-507-10be1cd8",
+   "canli": "SetLastError",
+   "statik": "SetLastError",
+   "tur": "TAM",
+   "s0": "SetLastError",
+   "adres": "0x10be1cd8"
+  },
+  {
+   "sen": "fn1-508-10be3cca",
+   "canli": "KERNEL32.dll",
+   "statik": "KERNEL32.dll",
+   "tur": "TAM",
+   "s0": "KERNEL32.dll",
+   "adres": "0x10be3cca"
+  },
+  {
+   "sen": "fn1-509-10be91e7",
+   "canli": "TlsFree",
+   "statik": "TlsFree",
+   "tur": "TAM",
+   "s0": "TlsFree",
+   "adres": "0x10be91e7"
+  },
+  {
+   "sen": "fn1-510-10bea852",
+   "canli": "ShowWindow",
+   "statik": "ShowWindow",
+   "tur": "TAM",
+   "s0": "ShowWindow",
+   "adres": "0x10bea852"
+  },
+  {
+   "sen": "fn1-511-10bea897",
+   "canli": "LoadLibraryA",
+   "statik": "LoadLibraryA",
+   "tur": "TAM",
+   "s0": "LoadLibraryA",
+   "adres": "0x10bea897"
+  },
+  {
+   "sen": "fn1-512-10beb7c6",
+   "canli": "NtSetInformationThread",
+   "statik": "NtSetInformationThread",
+   "tur": "TAM",
+   "s0": "NtSetInformationThread",
+   "adres": "0x10beb7c6"
+  },
+  {
+   "sen": "fn1-513-10bef3c1",
+   "canli": "ImmAssociateContextEx",
+   "statik": "ImmAssociateContextEx",
+   "tur": "TAM",
+   "s0": "ImmAssociateContextEx",
+   "adres": "0x10bef3c1"
+  },
+  {
+   "sen": "fn1-514-10bf2b9d",
+   "canli": "GetCPInfo",
+   "statik": "GetCPInfo",
+   "tur": "TAM",
+   "s0": "GetCPInfo",
+   "adres": "0x10bf2b9d"
+  },
+  {
+   "sen": "fn1-515-10bf2eea",
+   "canli": "GetStartupInfoW",
+   "statik": "GetStartupInfoW",
+   "tur": "TAM",
+   "s0": "GetStartupInfoW",
+   "adres": "0x10bf2eea"
+  },
+  {
+   "sen": "fn1-516-10bf6013",
+   "canli": "CharUpperBuffW",
+   "statik": "CharUpperBuffW",
+   "tur": "TAM",
+   "s0": "CharUpperBuffW",
+   "adres": "0x10bf6013"
+  },
+  {
+   "sen": "fn1-517-10bf7d1b",
+   "canli": "LoadLibraryA",
+   "statik": "LoadLibraryA",
+   "tur": "TAM",
+   "s0": "LoadLibraryA",
+   "adres": "0x10bf7d1b"
+  },
+  {
+   "sen": "fn1-518-10bf8f24",
+   "canli": "VerSetConditionMask",
+   "statik": "VerSetConditionMask",
+   "tur": "TAM",
+   "s0": "VerSetConditionMask",
+   "adres": "0x10bf8f24"
+  },
+  {
+   "sen": "fn1-519-10bf94f0",
+   "canli": "FreeEnvironmentStringsW",
+   "statik": "FreeEnvironmentStringsW",
+   "tur": "TAM",
+   "s0": "FreeEnvironmentStringsW",
+   "adres": "0x10bf94f0"
+  },
+  {
+   "sen": "fn1-520-10bf96c6",
+   "canli": "SetProcessDPIAware",
+   "statik": "SetProcessDPIAware",
+   "tur": "TAM",
+   "s0": "SetProcessDPIAware",
+   "adres": "0x10bf96c6"
+  }
+ ],
+ "dagilim": {
+  "kontrol": 1,
+  "TAM": 521
+ },
+ "istatistik": {
+  "senaryo": 521,
+  "insn_min": 128,
+  "insn_ort": 278,
+  "insn_maks": 828,
+  "isim_oku_ort": 12.53742802303263
+ }
+}

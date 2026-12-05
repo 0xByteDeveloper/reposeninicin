@@ -1,0 +1,5239 @@
+{
+ "kaynak": "V405 — fn2 iz + fn1 521-adres süpürmesi (tembel-isim fazı canlı doğrulama)",
+ "aciklama": "El-sıkışma anlık-görüntüsünden: 2 fn2 iz-senaryosu (trace=1, butce=120k) + 1 fn1 kontrol + 521 fn1 çağrısı (EAX=envanter adresi, push_ret=1, butce=20k). NAMELOG+FN1DUMP: LoadLibraryA arg0 tam 260 bayt + senaryo atfı.",
+ "devam_adaylari": [],
+ "handler_girisleri": [
+  {
+   "ad": "fn2-iz",
+   "vip": "0x106e4c96",
+   "trace": 1,
+   "butce": 120000,
+   "not": "[EDI+8] işaretçisi; push 0x6cce46ee/call 0x105590ba — kod-benzeri doğal giriş; V405 TRACEDUMP: EIP dizisi + yazma halkası + yazmaç örnekleri"
+  },
+  {
+   "ad": "fn2-eax-edi-iz",
+   "vip": "0x106e4c96",
+   "eax": "0x2f7104",
+   "trace": 1,
+   "butce": 120000,
+   "not": "fn2 + EAX=iş-listesi varyantı (v403d: 9.565 EIP yürüdü) — izli"
+  },
+  {
+   "ad": "fn1-ctrl-eax0",
+   "vip": "0x106c4817",
+   "push_ret": 1,
+   "butce": 20000,
+   "not": "KONTROL: EAX=0 doğal sözleşme + push_ret → null-gezinti YOK; v404b islistesi-fn1-eax0 (11.355 insn) ile karşılaştırma"
+  },
+  {
+   "ad": "fn1-000-1055068b",
+   "vip": "0x106c4817",
+   "eax": "0x1055068b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "KkW65",
+   "not": "statik çözüm: 'KkW65' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-001-105585e2",
+   "vip": "0x106c4817",
+   "eax": "0x105585e2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Y1I.",
+   "not": "statik çözüm: 'Y1I.' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-002-1055bc9e",
+   "vip": "0x106c4817",
+   "eax": "0x1055bc9e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "BYi9",
+   "not": "statik çözüm: 'BYi9' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-003-1055e27f",
+   "vip": "0x106c4817",
+   "eax": "0x1055e27f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "MoveWindow",
+   "not": "statik çözüm: 'MoveWindow' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-004-10560232",
+   "vip": "0x106c4817",
+   "eax": "0x10560232",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "EnumSystemLocalesW",
+   "not": "statik çözüm: 'EnumSystemLocalesW' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-005-105602c1",
+   "vip": "0x106c4817",
+   "eax": "0x105602c1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "LocalFree",
+   "not": "statik çözüm: 'LocalFree' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-006-105621c1",
+   "vip": "0x106c4817",
+   "eax": "0x105621c1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "FindFirstFileA",
+   "not": "statik çözüm: 'FindFirstFileA' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-007-10562486",
+   "vip": "0x106c4817",
+   "eax": "0x10562486",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "IsIconic",
+   "not": "statik çözüm: 'IsIconic' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-008-1056263c",
+   "vip": "0x106c4817",
+   "eax": "0x1056263c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 25,
+   "statik_isim": "EnumSystemFirmwareTables",
+   "not": "statik çözüm: 'EnumSystemFirmwareTables' (uzunluk 25) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-009-10562846",
+   "vip": "0x106c4817",
+   "eax": "0x10562846",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "GetUserDefaultLCID",
+   "not": "statik çözüm: 'GetUserDefaultLCID' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-010-1056360e",
+   "vip": "0x106c4817",
+   "eax": "0x1056360e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "GetModuleHandleA",
+   "not": "statik çözüm: 'GetModuleHandleA' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-011-10568ade",
+   "vip": "0x106c4817",
+   "eax": "0x10568ade",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "NtOpenFile",
+   "not": "statik çözüm: 'NtOpenFile' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-012-1056ab48",
+   "vip": "0x106c4817",
+   "eax": "0x1056ab48",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "IsValidCodePage",
+   "not": "statik çözüm: 'IsValidCodePage' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-013-1056b0f4",
+   "vip": "0x106c4817",
+   "eax": "0x1056b0f4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "VirtualAlloc",
+   "not": "statik çözüm: 'VirtualAlloc' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-014-1056c848",
+   "vip": "0x106c4817",
+   "eax": "0x1056c848",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "CreateEventW",
+   "not": "statik çözüm: 'CreateEventW' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-015-1056d796",
+   "vip": "0x106c4817",
+   "eax": "0x1056d796",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "sK7h",
+   "not": "statik çözüm: 'sK7h' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-016-1056e024",
+   "vip": "0x106c4817",
+   "eax": "0x1056e024",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "LoadLibraryW",
+   "not": "statik çözüm: 'LoadLibraryW' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-017-105709ab",
+   "vip": "0x106c4817",
+   "eax": "0x105709ab",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "TlsGetValue",
+   "not": "statik çözüm: 'TlsGetValue' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-018-10574452",
+   "vip": "0x106c4817",
+   "eax": "0x10574452",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 25,
+   "statik_isim": "UnhandledExceptionFilter",
+   "not": "statik çözüm: 'UnhandledExceptionFilter' (uzunluk 25) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-019-105761b6",
+   "vip": "0x106c4817",
+   "eax": "0x105761b6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "WaitForSingleObject",
+   "not": "statik çözüm: 'WaitForSingleObject' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-020-1057769f",
+   "vip": "0x106c4817",
+   "eax": "0x1057769f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "HeapCreate",
+   "not": "statik çözüm: 'HeapCreate' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-021-10578fc6",
+   "vip": "0x106c4817",
+   "eax": "0x10578fc6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 18,
+   "statik_isim": "IsDebuggerPresent",
+   "not": "statik çözüm: 'IsDebuggerPresent' (uzunluk 18) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-022-1057963a",
+   "vip": "0x106c4817",
+   "eax": "0x1057963a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 7,
+   "statik_isim": "Ivk6#a",
+   "not": "statik çözüm: 'Ivk6#a' (uzunluk 7) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-023-1057990c",
+   "vip": "0x106c4817",
+   "eax": "0x1057990c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "HeapDestroy",
+   "not": "statik çözüm: 'HeapDestroy' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-024-105799c5",
+   "vip": "0x106c4817",
+   "eax": "0x105799c5",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "GetClientRect",
+   "not": "statik çözüm: 'GetClientRect' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-025-1057a979",
+   "vip": "0x106c4817",
+   "eax": "0x1057a979",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "FindResourceExW",
+   "not": "statik çözüm: 'FindResourceExW' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-026-1057dfaa",
+   "vip": "0x106c4817",
+   "eax": "0x1057dfaa",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Nn4t",
+   "not": "statik çözüm: 'Nn4t' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-027-10583994",
+   "vip": "0x106c4817",
+   "eax": "0x10583994",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "vy2o",
+   "not": "statik çözüm: 'vy2o' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-028-10587bb1",
+   "vip": "0x106c4817",
+   "eax": "0x10587bb1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "O.Jz",
+   "not": "statik çözüm: 'O.Jz' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-029-105885ed",
+   "vip": "0x106c4817",
+   "eax": "0x105885ed",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "GetModuleHandleW",
+   "not": "statik çözüm: 'GetModuleHandleW' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-030-1058b24e",
+   "vip": "0x106c4817",
+   "eax": "0x1058b24e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetStringTypeA",
+   "not": "statik çözüm: 'GetStringTypeA' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-031-1058d3a3",
+   "vip": "0x106c4817",
+   "eax": "0x1058d3a3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "EnumResourceTypesA",
+   "not": "statik çözüm: 'EnumResourceTypesA' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-032-1058d51d",
+   "vip": "0x106c4817",
+   "eax": "0x1058d51d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 23,
+   "statik_isim": "NtProtectVirtualMemory",
+   "not": "statik çözüm: 'NtProtectVirtualMemory' (uzunluk 23) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-033-1058d892",
+   "vip": "0x106c4817",
+   "eax": "0x1058d892",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "user32.dll",
+   "not": "statik çözüm: 'user32.dll' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-034-105921fb",
+   "vip": "0x106c4817",
+   "eax": "0x105921fb",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "GetWindowRect",
+   "not": "statik çözüm: 'GetWindowRect' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-035-10592d03",
+   "vip": "0x106c4817",
+   "eax": "0x10592d03",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "AdjustWindowRectEx",
+   "not": "statik çözüm: 'AdjustWindowRectEx' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-036-10593671",
+   "vip": "0x106c4817",
+   "eax": "0x10593671",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 18,
+   "statik_isim": "MonitorFromWindow",
+   "not": "statik çözüm: 'MonitorFromWindow' (uzunluk 18) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-037-10598129",
+   "vip": "0x106c4817",
+   "eax": "0x10598129",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "SetConsoleTitleA",
+   "not": "statik çözüm: 'SetConsoleTitleA' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-038-1059a2b3",
+   "vip": "0x106c4817",
+   "eax": "0x1059a2b3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "a-cu",
+   "not": "statik çözüm: 'a-cu' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-039-1059a941",
+   "vip": "0x106c4817",
+   "eax": "0x1059a941",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "IsWow64Process",
+   "not": "statik çözüm: 'IsWow64Process' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-040-1059b1a6",
+   "vip": "0x106c4817",
+   "eax": "0x1059b1a6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 28,
+   "statik_isim": "InitializeCriticalSectionEx",
+   "not": "statik çözüm: 'InitializeCriticalSectionEx' (uzunluk 28) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-041-1059db7d",
+   "vip": "0x106c4817",
+   "eax": "0x1059db7d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "u$2j",
+   "not": "statik çözüm: 'u$2j' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-042-1059e07e",
+   "vip": "0x106c4817",
+   "eax": "0x1059e07e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "CloseHandle",
+   "not": "statik çözüm: 'CloseHandle' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-043-1059e4ad",
+   "vip": "0x106c4817",
+   "eax": "0x1059e4ad",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "csMZ",
+   "not": "statik çözüm: 'csMZ' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-044-1059e9f9",
+   "vip": "0x106c4817",
+   "eax": "0x1059e9f9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "NtMapViewOfSection",
+   "not": "statik çözüm: 'NtMapViewOfSection' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-045-1059ebe4",
+   "vip": "0x106c4817",
+   "eax": "0x1059ebe4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "NtUnmapViewOfSection",
+   "not": "statik çözüm: 'NtUnmapViewOfSection' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-046-1059fa2a",
+   "vip": "0x106c4817",
+   "eax": "0x1059fa2a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "qn98",
+   "not": "statik çözüm: 'qn98' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-047-105a0009",
+   "vip": "0x106c4817",
+   "eax": "0x105a0009",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "MultiByteToWideChar",
+   "not": "statik çözüm: 'MultiByteToWideChar' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-048-105a8541",
+   "vip": "0x106c4817",
+   "eax": "0x105a8541",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "CreateDirectoryW",
+   "not": "statik çözüm: 'CreateDirectoryW' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-049-105a86c2",
+   "vip": "0x106c4817",
+   "eax": "0x105a86c2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "TranslateMessage",
+   "not": "statik çözüm: 'TranslateMessage' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-050-105a911b",
+   "vip": "0x106c4817",
+   "eax": "0x105a911b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "wtsapi32.dll",
+   "not": "statik çözüm: 'wtsapi32.dll' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-051-105a9be7",
+   "vip": "0x106c4817",
+   "eax": "0x105a9be7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Aapy",
+   "not": "statik çözüm: 'Aapy' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-052-105aba8b",
+   "vip": "0x106c4817",
+   "eax": "0x105aba8b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "SetClipboardData",
+   "not": "statik çözüm: 'SetClipboardData' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-053-105ad26e",
+   "vip": "0x106c4817",
+   "eax": "0x105ad26e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "ntice.sys",
+   "not": "statik çözüm: 'ntice.sys' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-054-105ad3e9",
+   "vip": "0x106c4817",
+   "eax": "0x105ad3e9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "IpeS",
+   "not": "statik çözüm: 'IpeS' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-055-105b16ad",
+   "vip": "0x106c4817",
+   "eax": "0x105b16ad",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "ScreenToClient",
+   "not": "statik çözüm: 'ScreenToClient' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-056-105b3933",
+   "vip": "0x106c4817",
+   "eax": "0x105b3933",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "NtOpenSection",
+   "not": "statik çözüm: 'NtOpenSection' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-057-105b598e",
+   "vip": "0x106c4817",
+   "eax": "0x105b598e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "b9#Z",
+   "not": "statik çözüm: 'b9#Z' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-058-105b73ec",
+   "vip": "0x106c4817",
+   "eax": "0x105b73ec",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "GetCurrentThread",
+   "not": "statik çözüm: 'GetCurrentThread' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-059-105b8502",
+   "vip": "0x106c4817",
+   "eax": "0x105b8502",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "q.UP",
+   "not": "statik çözüm: 'q.UP' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-060-105ba0b6",
+   "vip": "0x106c4817",
+   "eax": "0x105ba0b6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "SetCursorPos",
+   "not": "statik çözüm: 'SetCursorPos' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-061-105ba864",
+   "vip": "0x106c4817",
+   "eax": "0x105ba864",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "a7cz",
+   "not": "statik çözüm: 'a7cz' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-062-105bb815",
+   "vip": "0x106c4817",
+   "eax": "0x105bb815",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 22,
+   "statik_isim": "SetThreadAffinityMask",
+   "not": "statik çözüm: 'SetThreadAffinityMask' (uzunluk 22) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-063-105bc460",
+   "vip": "0x106c4817",
+   "eax": "0x105bc460",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "TlsAlloc",
+   "not": "statik çözüm: 'TlsAlloc' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-064-105bce36",
+   "vip": "0x106c4817",
+   "eax": "0x105bce36",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "IsValidCodePage",
+   "not": "statik çözüm: 'IsValidCodePage' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-065-105bcf63",
+   "vip": "0x106c4817",
+   "eax": "0x105bcf63",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "SetWindowTextW",
+   "not": "statik çözüm: 'SetWindowTextW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-066-105bd8a8",
+   "vip": "0x106c4817",
+   "eax": "0x105bd8a8",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetProcessHeap",
+   "not": "statik çözüm: 'GetProcessHeap' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-067-105be085",
+   "vip": "0x106c4817",
+   "eax": "0x105be085",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "CloseClipboard",
+   "not": "statik çözüm: 'CloseClipboard' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-068-105bf474",
+   "vip": "0x106c4817",
+   "eax": "0x105bf474",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "WriteFile",
+   "not": "statik çözüm: 'WriteFile' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-069-105bf839",
+   "vip": "0x106c4817",
+   "eax": "0x105bf839",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "GetStartupInfoA",
+   "not": "statik çözüm: 'GetStartupInfoA' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-070-105c0670",
+   "vip": "0x106c4817",
+   "eax": "0x105c0670",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "LoadLibraryExW",
+   "not": "statik çözüm: 'LoadLibraryExW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-071-105c2139",
+   "vip": "0x106c4817",
+   "eax": "0x105c2139",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 27,
+   "statik_isim": "SetLayeredWindowAttributes",
+   "not": "statik çözüm: 'SetLayeredWindowAttributes' (uzunluk 27) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-072-105c29d7",
+   "vip": "0x106c4817",
+   "eax": "0x105c29d7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "iy8a",
+   "not": "statik çözüm: 'iy8a' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-073-105c4990",
+   "vip": "0x106c4817",
+   "eax": "0x105c4990",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "jWwh",
+   "not": "statik çözüm: 'jWwh' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-074-105c80e5",
+   "vip": "0x106c4817",
+   "eax": "0x105c80e5",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "ukSJ",
+   "not": "statik çözüm: 'ukSJ' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-075-105ca1a6",
+   "vip": "0x106c4817",
+   "eax": "0x105ca1a6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "SetCapture",
+   "not": "statik çözüm: 'SetCapture' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-076-105caf56",
+   "vip": "0x106c4817",
+   "eax": "0x105caf56",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "h_y_",
+   "not": "statik çözüm: 'h_y_' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-077-105ccf62",
+   "vip": "0x106c4817",
+   "eax": "0x105ccf62",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "GetModuleFileNameW",
+   "not": "statik çözüm: 'GetModuleFileNameW' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-078-105d12f0",
+   "vip": "0x106c4817",
+   "eax": "0x105d12f0",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "sice.sys",
+   "not": "statik çözüm: 'sice.sys' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-079-105d161c",
+   "vip": "0x106c4817",
+   "eax": "0x105d161c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "GetLastError",
+   "not": "statik çözüm: 'GetLastError' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-080-105d1dc1",
+   "vip": "0x106c4817",
+   "eax": "0x105d1dc1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "GetProcessWindowStation",
+   "not": "statik çözüm: 'GetProcessWindowStation' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-081-105d296b",
+   "vip": "0x106c4817",
+   "eax": "0x105d296b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "HeapFree",
+   "not": "statik çözüm: 'HeapFree' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-082-105d2a50",
+   "vip": "0x106c4817",
+   "eax": "0x105d2a50",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "ReadConsoleW",
+   "not": "statik çözüm: 'ReadConsoleW' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-083-105d4a35",
+   "vip": "0x106c4817",
+   "eax": "0x105d4a35",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "CreateDirectoryA",
+   "not": "statik çözüm: 'CreateDirectoryA' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-084-105d513d",
+   "vip": "0x106c4817",
+   "eax": "0x105d513d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetWindowLongW",
+   "not": "statik çözüm: 'GetWindowLongW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-085-105d5901",
+   "vip": "0x106c4817",
+   "eax": "0x105d5901",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "GetSystemDefaultLCID",
+   "not": "statik çözüm: 'GetSystemDefaultLCID' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-086-105d73ad",
+   "vip": "0x106c4817",
+   "eax": "0x105d73ad",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "t$ZA",
+   "not": "statik çözüm: 't$ZA' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-087-105d7e3c",
+   "vip": "0x106c4817",
+   "eax": "0x105d7e3c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 26,
+   "statik_isim": "QueryPerformanceFrequency",
+   "not": "statik çözüm: 'QueryPerformanceFrequency' (uzunluk 26) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-088-105dace3",
+   "vip": "0x106c4817",
+   "eax": "0x105dace3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "EnumResourceNamesA",
+   "not": "statik çözüm: 'EnumResourceNamesA' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-089-105db4ee",
+   "vip": "0x106c4817",
+   "eax": "0x105db4ee",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "GlobalFree",
+   "not": "statik çözüm: 'GlobalFree' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-090-105dc606",
+   "vip": "0x106c4817",
+   "eax": "0x105dc606",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "TrackMouseEvent",
+   "not": "statik çözüm: 'TrackMouseEvent' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-091-105df5f7",
+   "vip": "0x106c4817",
+   "eax": "0x105df5f7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "EnumResourceTypesW",
+   "not": "statik çözüm: 'EnumResourceTypesW' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-092-105e0e31",
+   "vip": "0x106c4817",
+   "eax": "0x105e0e31",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "GetThreadLocale",
+   "not": "statik çözüm: 'GetThreadLocale' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-093-105e1d1b",
+   "vip": "0x106c4817",
+   "eax": "0x105e1d1b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "CreateFileW",
+   "not": "statik çözüm: 'CreateFileW' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-094-105e2d6f",
+   "vip": "0x106c4817",
+   "eax": "0x105e2d6f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "Thread32First",
+   "not": "statik çözüm: 'Thread32First' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-095-105e2f50",
+   "vip": "0x106c4817",
+   "eax": "0x105e2f50",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "ExitProcess",
+   "not": "statik çözüm: 'ExitProcess' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-096-105e3cb2",
+   "vip": "0x106c4817",
+   "eax": "0x105e3cb2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "LeaveCriticalSection",
+   "not": "statik çözüm: 'LeaveCriticalSection' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-097-105e7d0a",
+   "vip": "0x106c4817",
+   "eax": "0x105e7d0a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "JZmc",
+   "not": "statik çözüm: 'JZmc' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-098-105e9590",
+   "vip": "0x106c4817",
+   "eax": "0x105e9590",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetLocaleInfoA",
+   "not": "statik çözüm: 'GetLocaleInfoA' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-099-105edad7",
+   "vip": "0x106c4817",
+   "eax": "0x105edad7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 8,
+   "statik_isim": "NtClose",
+   "not": "statik çözüm: 'NtClose' (uzunluk 8) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-100-105ee78a",
+   "vip": "0x106c4817",
+   "eax": "0x105ee78a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "GetConsoleCP",
+   "not": "statik çözüm: 'GetConsoleCP' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-101-105ee7a9",
+   "vip": "0x106c4817",
+   "eax": "0x105ee7a9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "LoadResource",
+   "not": "statik çözüm: 'LoadResource' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-102-105eeee3",
+   "vip": "0x106c4817",
+   "eax": "0x105eeee3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "UnregisterClassA",
+   "not": "statik çözüm: 'UnregisterClassA' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-103-105ef825",
+   "vip": "0x106c4817",
+   "eax": "0x105ef825",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "CompareStringEx",
+   "not": "statik çözüm: 'CompareStringEx' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-104-105f3d43",
+   "vip": "0x106c4817",
+   "eax": "0x105f3d43",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 26,
+   "statik_isim": "DisableThreadLibraryCalls",
+   "not": "statik çözüm: 'DisableThreadLibraryCalls' (uzunluk 26) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-105-105f480b",
+   "vip": "0x106c4817",
+   "eax": "0x105f480b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "HeapAlloc",
+   "not": "statik çözüm: 'HeapAlloc' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-106-105f588b",
+   "vip": "0x106c4817",
+   "eax": "0x105f588b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 26,
+   "statik_isim": "InterlockedPushEntrySList",
+   "not": "statik çözüm: 'InterlockedPushEntrySList' (uzunluk 26) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-107-105f6013",
+   "vip": "0x106c4817",
+   "eax": "0x105f6013",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "LCMapStringA",
+   "not": "statik çözüm: 'LCMapStringA' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-108-105fa42a",
+   "vip": "0x106c4817",
+   "eax": "0x105fa42a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "UpdateWindow",
+   "not": "statik çözüm: 'UpdateWindow' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-109-105fa5a2",
+   "vip": "0x106c4817",
+   "eax": "0x105fa5a2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 30,
+   "statik_isim": "D3D11CreateDeviceAndSwapChain",
+   "not": "statik çözüm: 'D3D11CreateDeviceAndSwapChain' (uzunluk 30) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-110-105ff810",
+   "vip": "0x106c4817",
+   "eax": "0x105ff810",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "TlsSetValue",
+   "not": "statik çözüm: 'TlsSetValue' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-111-10600d79",
+   "vip": "0x106c4817",
+   "eax": "0x10600d79",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "dwmapi.dll",
+   "not": "statik çözüm: 'dwmapi.dll' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-112-10601485",
+   "vip": "0x106c4817",
+   "eax": "0x10601485",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "hDwA",
+   "not": "statik çözüm: 'hDwA' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-113-10603bfe",
+   "vip": "0x106c4817",
+   "eax": "0x10603bfe",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "aie5",
+   "not": "statik çözüm: 'aie5' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-114-10604c2b",
+   "vip": "0x106c4817",
+   "eax": "0x10604c2b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "ExitProcess",
+   "not": "statik çözüm: 'ExitProcess' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-115-106053cb",
+   "vip": "0x106c4817",
+   "eax": "0x106053cb",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "EnumDisplayMonitors",
+   "not": "statik çözüm: 'EnumDisplayMonitors' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-116-10605f44",
+   "vip": "0x106c4817",
+   "eax": "0x10605f44",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 23,
+   "statik_isim": "GetProcessAffinityMask",
+   "not": "statik çözüm: 'GetProcessAffinityMask' (uzunluk 23) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-117-10606d7c",
+   "vip": "0x106c4817",
+   "eax": "0x10606d7c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "InterlockedDecrement",
+   "not": "statik çözüm: 'InterlockedDecrement' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-118-10606d91",
+   "vip": "0x106c4817",
+   "eax": "0x10606d91",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "WTSSendMessageW",
+   "not": "statik çözüm: 'WTSSendMessageW' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-119-106086db",
+   "vip": "0x106c4817",
+   "eax": "0x106086db",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "syser.sys",
+   "not": "statik çözüm: 'syser.sys' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-120-10609680",
+   "vip": "0x106c4817",
+   "eax": "0x10609680",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Ag_.",
+   "not": "statik çözüm: 'Ag_.' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-121-1060b593",
+   "vip": "0x106c4817",
+   "eax": "0x1060b593",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "VirtualFree",
+   "not": "statik çözüm: 'VirtualFree' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-122-1060e517",
+   "vip": "0x106c4817",
+   "eax": "0x1060e517",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 22,
+   "statik_isim": "FlushInstructionCache",
+   "not": "statik çözüm: 'FlushInstructionCache' (uzunluk 22) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-123-1060f1c2",
+   "vip": "0x106c4817",
+   "eax": "0x1060f1c2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "ResumeThread",
+   "not": "statik çözüm: 'ResumeThread' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-124-1060fd2c",
+   "vip": "0x106c4817",
+   "eax": "0x1060fd2c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "GetCursorPos",
+   "not": "statik çözüm: 'GetCursorPos' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-125-1060fd6a",
+   "vip": "0x106c4817",
+   "eax": "0x1060fd6a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "FreeLibrary",
+   "not": "statik çözüm: 'FreeLibrary' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-126-1060fe0d",
+   "vip": "0x106c4817",
+   "eax": "0x1060fe0d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "CreateFileA",
+   "not": "statik çözüm: 'CreateFileA' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-127-10613a9c",
+   "vip": "0x106c4817",
+   "eax": "0x10613a9c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "CreateFileW",
+   "not": "statik çözüm: 'CreateFileW' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-128-10613ebb",
+   "vip": "0x106c4817",
+   "eax": "0x10613ebb",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 7,
+   "statik_isim": "IwO80H",
+   "not": "statik çözüm: 'IwO80H' (uzunluk 7) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-129-106141bb",
+   "vip": "0x106c4817",
+   "eax": "0x106141bb",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetProcAddress",
+   "not": "statik çözüm: 'GetProcAddress' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-130-10614627",
+   "vip": "0x106c4817",
+   "eax": "0x10614627",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "WindowFromPoint",
+   "not": "statik çözüm: 'WindowFromPoint' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-131-1061627f",
+   "vip": "0x106c4817",
+   "eax": "0x1061627f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetWindowLongA",
+   "not": "statik çözüm: 'GetWindowLongA' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-132-106162c7",
+   "vip": "0x106c4817",
+   "eax": "0x106162c7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "GetTickCount",
+   "not": "statik çözüm: 'GetTickCount' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-133-10616413",
+   "vip": "0x106c4817",
+   "eax": "0x10616413",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "GetFileAttributesExW",
+   "not": "statik çözüm: 'GetFileAttributesExW' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-134-106165e7",
+   "vip": "0x106c4817",
+   "eax": "0x106165e7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "ImmGetContext",
+   "not": "statik çözüm: 'ImmGetContext' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-135-10617f28",
+   "vip": "0x106c4817",
+   "eax": "0x10617f28",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "GetCurrentProcessId",
+   "not": "statik çözüm: 'GetCurrentProcessId' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-136-10619b77",
+   "vip": "0x106c4817",
+   "eax": "0x10619b77",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 22,
+   "statik_isim": "WaitForSingleObjectEx",
+   "not": "statik çözüm: 'WaitForSingleObjectEx' (uzunluk 22) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-137-1061ae28",
+   "vip": "0x106c4817",
+   "eax": "0x1061ae28",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "pou9",
+   "not": "statik çözüm: 'pou9' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-138-1061cbc6",
+   "vip": "0x106c4817",
+   "eax": "0x1061cbc6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Zbbb",
+   "not": "statik çözüm: 'Zbbb' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-139-1061fae2",
+   "vip": "0x106c4817",
+   "eax": "0x1061fae2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "GetSystemTimeAsFileTime",
+   "not": "statik çözüm: 'GetSystemTimeAsFileTime' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-140-1061fd0a",
+   "vip": "0x106c4817",
+   "eax": "0x1061fd0a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "TlsAlloc",
+   "not": "statik çözüm: 'TlsAlloc' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-141-1061fdeb",
+   "vip": "0x106c4817",
+   "eax": "0x1061fdeb",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 18,
+   "statik_isim": "Shell_NotifyIconA",
+   "not": "statik çözüm: 'Shell_NotifyIconA' (uzunluk 18) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-142-10623c80",
+   "vip": "0x106c4817",
+   "eax": "0x10623c80",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "hGcy",
+   "not": "statik çözüm: 'hGcy' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-143-10623f63",
+   "vip": "0x106c4817",
+   "eax": "0x10623f63",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "FindClose",
+   "not": "statik çözüm: 'FindClose' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-144-10624ee9",
+   "vip": "0x106c4817",
+   "eax": "0x10624ee9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "ReadFile",
+   "not": "statik çözüm: 'ReadFile' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-145-1062819a",
+   "vip": "0x106c4817",
+   "eax": "0x1062819a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 23,
+   "statik_isim": "EnumResourceLanguagesA",
+   "not": "statik çözüm: 'EnumResourceLanguagesA' (uzunluk 23) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-146-106283ac",
+   "vip": "0x106c4817",
+   "eax": "0x106283ac",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 18,
+   "statik_isim": "GetCurrentProcess",
+   "not": "statik çözüm: 'GetCurrentProcess' (uzunluk 18) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-147-10628e71",
+   "vip": "0x106c4817",
+   "eax": "0x10628e71",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "GetCurrentThreadId",
+   "not": "statik çözüm: 'GetCurrentThreadId' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-148-10629228",
+   "vip": "0x106c4817",
+   "eax": "0x10629228",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "l_QZ",
+   "not": "statik çözüm: 'l_QZ' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-149-1062a9f3",
+   "vip": "0x106c4817",
+   "eax": "0x1062a9f3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "a1tk",
+   "not": "statik çözüm: 'a1tk' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-150-1062b8cf",
+   "vip": "0x106c4817",
+   "eax": "0x1062b8cf",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "AISA",
+   "not": "statik çözüm: 'AISA' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-151-1062b9c8",
+   "vip": "0x106c4817",
+   "eax": "0x1062b9c8",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "HeapReAlloc",
+   "not": "statik çözüm: 'HeapReAlloc' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-152-10645145",
+   "vip": "0x106c4817",
+   "eax": "0x10645145",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "U8-Q",
+   "not": "statik çözüm: 'U8-Q' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-153-10648ae8",
+   "vip": "0x106c4817",
+   "eax": "0x10648ae8",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Hkt2",
+   "not": "statik çözüm: 'Hkt2' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-154-10663111",
+   "vip": "0x106c4817",
+   "eax": "0x10663111",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "YNAH",
+   "not": "statik çözüm: 'YNAH' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-155-10664685",
+   "vip": "0x106c4817",
+   "eax": "0x10664685",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "mu6u",
+   "not": "statik çözüm: 'mu6u' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-156-10677446",
+   "vip": "0x106c4817",
+   "eax": "0x10677446",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "Fz_Ym",
+   "not": "statik çözüm: 'Fz_Ym' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-157-106779d6",
+   "vip": "0x106c4817",
+   "eax": "0x106779d6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "QxkT",
+   "not": "statik çözüm: 'QxkT' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-158-10684b30",
+   "vip": "0x106c4817",
+   "eax": "0x10684b30",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "JYSHT",
+   "not": "statik çözüm: 'JYSHT' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-159-10687570",
+   "vip": "0x106c4817",
+   "eax": "0x10687570",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "ggUw",
+   "not": "statik çözüm: 'ggUw' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-160-106923f4",
+   "vip": "0x106c4817",
+   "eax": "0x106923f4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "jaXFU",
+   "not": "statik çözüm: 'jaXFU' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-161-1069cbbf",
+   "vip": "0x106c4817",
+   "eax": "0x1069cbbf",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "GetDC",
+   "not": "statik çözüm: 'GetDC' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-162-1069dcd2",
+   "vip": "0x106c4817",
+   "eax": "0x1069dcd2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "FindNextFileA",
+   "not": "statik çözüm: 'FindNextFileA' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-163-1069e236",
+   "vip": "0x106c4817",
+   "eax": "0x1069e236",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "BpjH",
+   "not": "statik çözüm: 'BpjH' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-164-1069f2f6",
+   "vip": "0x106c4817",
+   "eax": "0x1069f2f6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "LeaveCriticalSection",
+   "not": "statik çözüm: 'LeaveCriticalSection' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-165-1069f3b0",
+   "vip": "0x106c4817",
+   "eax": "0x1069f3b0",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "TerminateProcess",
+   "not": "statik çözüm: 'TerminateProcess' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-166-106a2a13",
+   "vip": "0x106c4817",
+   "eax": "0x106a2a13",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "GetModuleHandleExW",
+   "not": "statik çözüm: 'GetModuleHandleExW' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-167-106a544a",
+   "vip": "0x106c4817",
+   "eax": "0x106a544a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetProcAddress",
+   "not": "statik çözüm: 'GetProcAddress' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-168-106a65fc",
+   "vip": "0x106c4817",
+   "eax": "0x106a65fc",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "LCMapStringEx",
+   "not": "statik çözüm: 'LCMapStringEx' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-169-106a6fba",
+   "vip": "0x106c4817",
+   "eax": "0x106a6fba",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 38,
+   "statik_isim": "InitializeCriticalSectionAndSpinCount",
+   "not": "statik çözüm: 'InitializeCriticalSectionAndSpinCount' (uzunluk 38) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-170-106a929b",
+   "vip": "0x106c4817",
+   "eax": "0x106a929b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "o2LsI",
+   "not": "statik çözüm: 'o2LsI' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-171-106a93f2",
+   "vip": "0x106c4817",
+   "eax": "0x106a93f2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetConsoleMode",
+   "not": "statik çözüm: 'GetConsoleMode' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-172-106a9a0e",
+   "vip": "0x106c4817",
+   "eax": "0x106a9a0e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "SetEnvironmentVariableW",
+   "not": "statik çözüm: 'SetEnvironmentVariableW' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-173-106ab8bf",
+   "vip": "0x106c4817",
+   "eax": "0x106ab8bf",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 29,
+   "statik_isim": "DwmExtendFrameIntoClientArea",
+   "not": "statik çözüm: 'DwmExtendFrameIntoClientArea' (uzunluk 29) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-174-106aba7e",
+   "vip": "0x106c4817",
+   "eax": "0x106aba7e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 22,
+   "statik_isim": "ImmSetCandidateWindow",
+   "not": "statik çözüm: 'ImmSetCandidateWindow' (uzunluk 22) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-175-106adc86",
+   "vip": "0x106c4817",
+   "eax": "0x106adc86",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetStringTypeW",
+   "not": "statik çözüm: 'GetStringTypeW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-176-106aee3e",
+   "vip": "0x106c4817",
+   "eax": "0x106aee3e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Qdq5",
+   "not": "statik çözüm: 'Qdq5' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-177-106b017c",
+   "vip": "0x106c4817",
+   "eax": "0x106b017c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "GetClipboardData",
+   "not": "statik çözüm: 'GetClipboardData' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-178-106b06d5",
+   "vip": "0x106c4817",
+   "eax": "0x106b06d5",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 7,
+   "statik_isim": "GetACP",
+   "not": "statik çözüm: 'GetACP' (uzunluk 7) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-179-106b06f5",
+   "vip": "0x106c4817",
+   "eax": "0x106b06f5",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "GetLocaleInfoEx",
+   "not": "statik çözüm: 'GetLocaleInfoEx' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-180-106b1104",
+   "vip": "0x106c4817",
+   "eax": "0x106b1104",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "a7c7",
+   "not": "statik çözüm: 'a7c7' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-181-106b29e6",
+   "vip": "0x106c4817",
+   "eax": "0x106b29e6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "GetCommandLineA",
+   "not": "statik çözüm: 'GetCommandLineA' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-182-106b345a",
+   "vip": "0x106c4817",
+   "eax": "0x106b345a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "GetCommandLineW",
+   "not": "statik çözüm: 'GetCommandLineW' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-183-106b34b6",
+   "vip": "0x106c4817",
+   "eax": "0x106b34b6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "GetCapture",
+   "not": "statik çözüm: 'GetCapture' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-184-106b3641",
+   "vip": "0x106c4817",
+   "eax": "0x106b3641",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "EnterCriticalSection",
+   "not": "statik çözüm: 'EnterCriticalSection' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-185-106b4862",
+   "vip": "0x106c4817",
+   "eax": "0x106b4862",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "bBYV",
+   "not": "statik çözüm: 'bBYV' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-186-106b682f",
+   "vip": "0x106c4817",
+   "eax": "0x106b682f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "GetCurrentThreadId",
+   "not": "statik çözüm: 'GetCurrentThreadId' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-187-106b6a63",
+   "vip": "0x106c4817",
+   "eax": "0x106b6a63",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "USER32.dll",
+   "not": "statik çözüm: 'USER32.dll' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-188-106ba5a2",
+   "vip": "0x106c4817",
+   "eax": "0x106ba5a2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetStringTypeW",
+   "not": "statik çözüm: 'GetStringTypeW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-189-106ba9f9",
+   "vip": "0x106c4817",
+   "eax": "0x106ba9f9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "QueryPerformanceCounter",
+   "not": "statik çözüm: 'QueryPerformanceCounter' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-190-106bade4",
+   "vip": "0x106c4817",
+   "eax": "0x106bade4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Ndw.",
+   "not": "statik çözüm: 'Ndw.' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-191-106bb4ee",
+   "vip": "0x106c4817",
+   "eax": "0x106bb4ee",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "FindResourceExA",
+   "not": "statik çözüm: 'FindResourceExA' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-192-106c016d",
+   "vip": "0x106c4817",
+   "eax": "0x106c016d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "tG-2",
+   "not": "statik çözüm: 'tG-2' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-193-106c3492",
+   "vip": "0x106c4817",
+   "eax": "0x106c3492",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "HeapSize",
+   "not": "statik çözüm: 'HeapSize' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-194-106c5caf",
+   "vip": "0x106c4817",
+   "eax": "0x106c5caf",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "b2I4",
+   "not": "statik çözüm: 'b2I4' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-195-106c72a2",
+   "vip": "0x106c4817",
+   "eax": "0x106c72a2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "FindFirstFileExW",
+   "not": "statik çözüm: 'FindFirstFileExW' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-196-106c748c",
+   "vip": "0x106c4817",
+   "eax": "0x106c748c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "SHELL32.dll",
+   "not": "statik çözüm: 'SHELL32.dll' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-197-106c8812",
+   "vip": "0x106c4817",
+   "eax": "0x106c8812",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "OpenThread",
+   "not": "statik çözüm: 'OpenThread' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-198-106c8fb2",
+   "vip": "0x106c4817",
+   "eax": "0x106c8fb2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "KsYo",
+   "not": "statik çözüm: 'KsYo' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-199-106cb97f",
+   "vip": "0x106c4817",
+   "eax": "0x106cb97f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "ErG-",
+   "not": "statik çözüm: 'ErG-' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-200-106cd6e9",
+   "vip": "0x106c4817",
+   "eax": "0x106cd6e9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Hm75",
+   "not": "statik çözüm: 'Hm75' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-201-106d002f",
+   "vip": "0x106c4817",
+   "eax": "0x106d002f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "v2N$",
+   "not": "statik çözüm: 'v2N$' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-202-106d4312",
+   "vip": "0x106c4817",
+   "eax": "0x106d4312",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "urMj",
+   "not": "statik çözüm: 'urMj' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-203-106d5070",
+   "vip": "0x106c4817",
+   "eax": "0x106d5070",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 22,
+   "statik_isim": "DeleteCriticalSection",
+   "not": "statik çözüm: 'DeleteCriticalSection' (uzunluk 22) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-204-106d60ba",
+   "vip": "0x106c4817",
+   "eax": "0x106d60ba",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "FlushFileBuffers",
+   "not": "statik çözüm: 'FlushFileBuffers' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-205-106d623b",
+   "vip": "0x106c4817",
+   "eax": "0x106d623b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 27,
+   "statik_isim": "CheckRemoteDebuggerPresent",
+   "not": "statik çözüm: 'CheckRemoteDebuggerPresent' (uzunluk 27) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-206-106d6d75",
+   "vip": "0x106c4817",
+   "eax": "0x106d6d75",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 22,
+   "statik_isim": "DeleteCriticalSection",
+   "not": "statik çözüm: 'DeleteCriticalSection' (uzunluk 22) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-207-106d71b1",
+   "vip": "0x106c4817",
+   "eax": "0x106d71b1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetConsoleMode",
+   "not": "statik çözüm: 'GetConsoleMode' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-208-106d9057",
+   "vip": "0x106c4817",
+   "eax": "0x106d9057",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 18,
+   "statik_isim": "ImmReleaseContext",
+   "not": "statik çözüm: 'ImmReleaseContext' (uzunluk 18) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-209-106db797",
+   "vip": "0x106c4817",
+   "eax": "0x106db797",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "GetSystemInfo",
+   "not": "statik çözüm: 'GetSystemInfo' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-210-106ddd2c",
+   "vip": "0x106c4817",
+   "eax": "0x106ddd2c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "bhgB",
+   "not": "statik çözüm: 'bhgB' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-211-106de3bb",
+   "vip": "0x106c4817",
+   "eax": "0x106de3bb",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "SetEvent",
+   "not": "statik çözüm: 'SetEvent' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-212-106dfb5f",
+   "vip": "0x106c4817",
+   "eax": "0x106dfb5f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "kernel32.dll",
+   "not": "statik çözüm: 'kernel32.dll' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-213-106e0df9",
+   "vip": "0x106c4817",
+   "eax": "0x106e0df9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "DecodePointer",
+   "not": "statik çözüm: 'DecodePointer' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-214-106e5460",
+   "vip": "0x106c4817",
+   "eax": "0x106e5460",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "SetWindowLongW",
+   "not": "statik çözüm: 'SetWindowLongW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-215-106e7487",
+   "vip": "0x106c4817",
+   "eax": "0x106e7487",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "TlsSetValue",
+   "not": "statik çözüm: 'TlsSetValue' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-216-106ea347",
+   "vip": "0x106c4817",
+   "eax": "0x106ea347",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "siwvid.sys",
+   "not": "statik çözüm: 'siwvid.sys' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-217-106eb9b9",
+   "vip": "0x106c4817",
+   "eax": "0x106eb9b9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "GetCurrentProcessId",
+   "not": "statik çözüm: 'GetCurrentProcessId' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-218-106ec2a4",
+   "vip": "0x106c4817",
+   "eax": "0x106ec2a4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "CreateProcessW",
+   "not": "statik çözüm: 'CreateProcessW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-219-106ec8c9",
+   "vip": "0x106c4817",
+   "eax": "0x106ec8c9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "AreFileApisANSI",
+   "not": "statik çözüm: 'AreFileApisANSI' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-220-106ecc1e",
+   "vip": "0x106c4817",
+   "eax": "0x106ecc1e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "SetEndOfFile",
+   "not": "statik çözüm: 'SetEndOfFile' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-221-106eda00",
+   "vip": "0x106c4817",
+   "eax": "0x106eda00",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 26,
+   "statik_isim": "InitializeCriticalSection",
+   "not": "statik çözüm: 'InitializeCriticalSection' (uzunluk 26) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-222-106f2197",
+   "vip": "0x106c4817",
+   "eax": "0x106f2197",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "IsValidLocale",
+   "not": "statik çözüm: 'IsValidLocale' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-223-106f5c48",
+   "vip": "0x106c4817",
+   "eax": "0x106f5c48",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "CreateThread",
+   "not": "statik çözüm: 'CreateThread' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-224-106f62d5",
+   "vip": "0x106c4817",
+   "eax": "0x106f62d5",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 25,
+   "statik_isim": "CreateToolhelp32Snapshot",
+   "not": "statik çözüm: 'CreateToolhelp32Snapshot' (uzunluk 25) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-225-106f73d7",
+   "vip": "0x106c4817",
+   "eax": "0x106f73d7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "bDuL",
+   "not": "statik çözüm: 'bDuL' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-226-106f8388",
+   "vip": "0x106c4817",
+   "eax": "0x106f8388",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "CompareStringW",
+   "not": "statik çözüm: 'CompareStringW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-227-106f9456",
+   "vip": "0x106c4817",
+   "eax": "0x106f9456",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 18,
+   "statik_isim": "GetCurrentProcess",
+   "not": "statik çözüm: 'GetCurrentProcess' (uzunluk 18) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-228-106f9c94",
+   "vip": "0x106c4817",
+   "eax": "0x106f9c94",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "GetOEMCP",
+   "not": "statik çözüm: 'GetOEMCP' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-229-106fa217",
+   "vip": "0x106c4817",
+   "eax": "0x106fa217",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "QNwl",
+   "not": "statik çözüm: 'QNwl' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-230-106fa422",
+   "vip": "0x106c4817",
+   "eax": "0x106fa422",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "DKul",
+   "not": "statik çözüm: 'DKul' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-231-106fa59a",
+   "vip": "0x106c4817",
+   "eax": "0x106fa59a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "GetModuleFileNameW",
+   "not": "statik çözüm: 'GetModuleFileNameW' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-232-106fc29c",
+   "vip": "0x106c4817",
+   "eax": "0x106fc29c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "GetCommandLineA",
+   "not": "statik çözüm: 'GetCommandLineA' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-233-106fe04f",
+   "vip": "0x106c4817",
+   "eax": "0x106fe04f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 23,
+   "statik_isim": "GetEnvironmentStringsW",
+   "not": "statik çözüm: 'GetEnvironmentStringsW' (uzunluk 23) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-234-106fe0cc",
+   "vip": "0x106c4817",
+   "eax": "0x106fe0cc",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "SetHandleCount",
+   "not": "statik çözüm: 'SetHandleCount' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-235-106fe81c",
+   "vip": "0x106c4817",
+   "eax": "0x106fe81c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "EnumWindows",
+   "not": "statik çözüm: 'EnumWindows' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-236-107008b0",
+   "vip": "0x106c4817",
+   "eax": "0x107008b0",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "NtCreateSection",
+   "not": "statik çözüm: 'NtCreateSection' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-237-107009f0",
+   "vip": "0x106c4817",
+   "eax": "0x107009f0",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "WriteConsoleW",
+   "not": "statik çözüm: 'WriteConsoleW' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-238-10704392",
+   "vip": "0x106c4817",
+   "eax": "0x10704392",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "RaiseException",
+   "not": "statik çözüm: 'RaiseException' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-239-10706667",
+   "vip": "0x106c4817",
+   "eax": "0x10706667",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 40,
+   "statik_isim": "D3DX11CreateShaderResourceViewFromFileA",
+   "not": "statik çözüm: 'D3DX11CreateShaderResourceViewFromFileA' (uzunluk 40) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-240-107066b7",
+   "vip": "0x106c4817",
+   "eax": "0x107066b7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "CloseHandle",
+   "not": "statik çözüm: 'CloseHandle' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-241-10706a2b",
+   "vip": "0x106c4817",
+   "eax": "0x10706a2b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "yNk.",
+   "not": "statik çözüm: 'yNk.' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-242-1070792a",
+   "vip": "0x106c4817",
+   "eax": "0x1070792a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "GetSystemTimeAsFileTime",
+   "not": "statik çözüm: 'GetSystemTimeAsFileTime' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-243-10711725",
+   "vip": "0x106c4817",
+   "eax": "0x10711725",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "FTZVt",
+   "not": "statik çözüm: 'FTZVt' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-244-107192d3",
+   "vip": "0x106c4817",
+   "eax": "0x107192d3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "euyR",
+   "not": "statik çözüm: 'euyR' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-245-107196e9",
+   "vip": "0x106c4817",
+   "eax": "0x107196e9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 38,
+   "statik_isim": "InitializeCriticalSectionAndSpinCount",
+   "not": "statik çözüm: 'InitializeCriticalSectionAndSpinCount' (uzunluk 38) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-246-1071b2ec",
+   "vip": "0x106c4817",
+   "eax": "0x1071b2ec",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "WriteFile",
+   "not": "statik çözüm: 'WriteFile' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-247-1071c35f",
+   "vip": "0x106c4817",
+   "eax": "0x1071c35f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "WriteConsoleA",
+   "not": "statik çözüm: 'WriteConsoleA' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-248-1071cdd3",
+   "vip": "0x106c4817",
+   "eax": "0x1071cdd3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "GetSystemMetrics",
+   "not": "statik çözüm: 'GetSystemMetrics' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-249-1071e847",
+   "vip": "0x106c4817",
+   "eax": "0x1071e847",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "D3DCOMPILER_43.dll",
+   "not": "statik çözüm: 'D3DCOMPILER_43.dll' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-250-1071eb3d",
+   "vip": "0x106c4817",
+   "eax": "0x1071eb3d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "FIj0",
+   "not": "statik çözüm: 'FIj0' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-251-10723e13",
+   "vip": "0x106c4817",
+   "eax": "0x10723e13",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "GlobalUnlock",
+   "not": "statik çözüm: 'GlobalUnlock' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-252-10724df4",
+   "vip": "0x106c4817",
+   "eax": "0x10724df4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "USER32.dll",
+   "not": "statik çözüm: 'USER32.dll' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-253-10725c80",
+   "vip": "0x106c4817",
+   "eax": "0x10725c80",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "WwCS",
+   "not": "statik çözüm: 'WwCS' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-254-107278b7",
+   "vip": "0x106c4817",
+   "eax": "0x107278b7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 7,
+   "statik_isim": "GetACP",
+   "not": "statik çözüm: 'GetACP' (uzunluk 7) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-255-10728348",
+   "vip": "0x106c4817",
+   "eax": "0x10728348",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "a-cj",
+   "not": "statik çözüm: 'a-cj' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-256-1072a56c",
+   "vip": "0x106c4817",
+   "eax": "0x1072a56c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "TerminateProcess",
+   "not": "statik çözüm: 'TerminateProcess' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-257-1072a7c6",
+   "vip": "0x106c4817",
+   "eax": "0x1072a7c6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "PeekMessageA",
+   "not": "statik çözüm: 'PeekMessageA' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-258-1072bd90",
+   "vip": "0x106c4817",
+   "eax": "0x1072bd90",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "HeapFree",
+   "not": "statik çözüm: 'HeapFree' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-259-1072e1ba",
+   "vip": "0x106c4817",
+   "eax": "0x1072e1ba",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "ClientToScreen",
+   "not": "statik çözüm: 'ClientToScreen' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-260-1072e52f",
+   "vip": "0x106c4817",
+   "eax": "0x1072e52f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "VirtualProtect",
+   "not": "statik çözüm: 'VirtualProtect' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-261-1073175a",
+   "vip": "0x106c4817",
+   "eax": "0x1073175a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "bDwSW",
+   "not": "statik çözüm: 'bDwSW' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-262-10731b53",
+   "vip": "0x106c4817",
+   "eax": "0x10731b53",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "CreateWindowExA",
+   "not": "statik çözüm: 'CreateWindowExA' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-263-10733f7b",
+   "vip": "0x106c4817",
+   "eax": "0x10733f7b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "FreeEnvironmentStringsW",
+   "not": "statik çözüm: 'FreeEnvironmentStringsW' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-264-10734789",
+   "vip": "0x106c4817",
+   "eax": "0x10734789",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 25,
+   "statik_isim": "NtQuerySystemInformation",
+   "not": "statik çözüm: 'NtQuerySystemInformation' (uzunluk 25) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-265-1073486b",
+   "vip": "0x106c4817",
+   "eax": "0x1073486b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 8,
+   "statik_isim": "TlsFree",
+   "not": "statik çözüm: 'TlsFree' (uzunluk 8) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-266-10735111",
+   "vip": "0x106c4817",
+   "eax": "0x10735111",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "TlsGetValue",
+   "not": "statik çözüm: 'TlsGetValue' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-267-1073622d",
+   "vip": "0x106c4817",
+   "eax": "0x1073622d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "GetExitCodeProcess",
+   "not": "statik çözüm: 'GetExitCodeProcess' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-268-10736321",
+   "vip": "0x106c4817",
+   "eax": "0x10736321",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 28,
+   "statik_isim": "SetUnhandledExceptionFilter",
+   "not": "statik çözüm: 'SetUnhandledExceptionFilter' (uzunluk 28) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-269-1073699a",
+   "vip": "0x106c4817",
+   "eax": "0x1073699a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "ReleaseCapture",
+   "not": "statik çözüm: 'ReleaseCapture' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-270-10737d5b",
+   "vip": "0x106c4817",
+   "eax": "0x10737d5b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 26,
+   "statik_isim": "NtQueryInformationProcess",
+   "not": "statik çözüm: 'NtQueryInformationProcess' (uzunluk 26) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-271-10737e92",
+   "vip": "0x106c4817",
+   "eax": "0x10737e92",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "Sleep",
+   "not": "statik çözüm: 'Sleep' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-272-1073a2c9",
+   "vip": "0x106c4817",
+   "eax": "0x1073a2c9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "MessageBoxW",
+   "not": "statik çözüm: 'MessageBoxW' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-273-1073aa88",
+   "vip": "0x106c4817",
+   "eax": "0x1073aa88",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "MessageBoxA",
+   "not": "statik çözüm: 'MessageBoxA' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-274-1073bdce",
+   "vip": "0x106c4817",
+   "eax": "0x1073bdce",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "LocalFree",
+   "not": "statik çözüm: 'LocalFree' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-275-1073d06c",
+   "vip": "0x106c4817",
+   "eax": "0x1073d06c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "GetConsoleOutputCP",
+   "not": "statik çözüm: 'GetConsoleOutputCP' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-276-1073ed3d",
+   "vip": "0x106c4817",
+   "eax": "0x1073ed3d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "SetFocus",
+   "not": "statik çözüm: 'SetFocus' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-277-10742659",
+   "vip": "0x106c4817",
+   "eax": "0x10742659",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "SetFilePointerEx",
+   "not": "statik çözüm: 'SetFilePointerEx' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-278-10745399",
+   "vip": "0x106c4817",
+   "eax": "0x10745399",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 26,
+   "statik_isim": "GetUserObjectInformationW",
+   "not": "statik çözüm: 'GetUserObjectInformationW' (uzunluk 26) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-279-1074b420",
+   "vip": "0x106c4817",
+   "eax": "0x1074b420",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "PathStripPathA",
+   "not": "statik çözüm: 'PathStripPathA' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-280-1074ba85",
+   "vip": "0x106c4817",
+   "eax": "0x1074ba85",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "CloseHandle",
+   "not": "statik çözüm: 'CloseHandle' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-281-1074e8f9",
+   "vip": "0x106c4817",
+   "eax": "0x1074e8f9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "Thread32Next",
+   "not": "statik çözüm: 'Thread32Next' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-282-1074ea6e",
+   "vip": "0x106c4817",
+   "eax": "0x1074ea6e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "ezCw",
+   "not": "statik çözüm: 'ezCw' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-283-107510cc",
+   "vip": "0x106c4817",
+   "eax": "0x107510cc",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "Sleep",
+   "not": "statik çözüm: 'Sleep' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-284-10752d29",
+   "vip": "0x106c4817",
+   "eax": "0x10752d29",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "SHLWAPI.dll",
+   "not": "statik çözüm: 'SHLWAPI.dll' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-285-10757746",
+   "vip": "0x106c4817",
+   "eax": "0x10757746",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "DefWindowProcA",
+   "not": "statik çözüm: 'DefWindowProcA' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-286-1075e420",
+   "vip": "0x106c4817",
+   "eax": "0x1075e420",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "LDe4",
+   "not": "statik çözüm: 'LDe4' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-287-1075f5a0",
+   "vip": "0x106c4817",
+   "eax": "0x1075f5a0",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 23,
+   "statik_isim": "EnumResourceLanguagesW",
+   "not": "statik çözüm: 'EnumResourceLanguagesW' (uzunluk 23) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-288-10760039",
+   "vip": "0x106c4817",
+   "eax": "0x10760039",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "GetWindowTextLengthA",
+   "not": "statik çözüm: 'GetWindowTextLengthA' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-289-10761da6",
+   "vip": "0x106c4817",
+   "eax": "0x10761da6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "YQ3B",
+   "not": "statik çözüm: 'YQ3B' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-290-107625b8",
+   "vip": "0x106c4817",
+   "eax": "0x107625b8",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "GetFileSizeEx",
+   "not": "statik çözüm: 'GetFileSizeEx' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-291-10766513",
+   "vip": "0x106c4817",
+   "eax": "0x10766513",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "WTSAPI32.dll",
+   "not": "statik çözüm: 'WTSAPI32.dll' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-292-10767114",
+   "vip": "0x106c4817",
+   "eax": "0x10767114",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "FreeEnvironmentStringsA",
+   "not": "statik çözüm: 'FreeEnvironmentStringsA' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-293-1076755e",
+   "vip": "0x106c4817",
+   "eax": "0x1076755e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "SystemTimeToFileTime",
+   "not": "statik çözüm: 'SystemTimeToFileTime' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-294-10768cf2",
+   "vip": "0x106c4817",
+   "eax": "0x10768cf2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "SetWindowLongA",
+   "not": "statik çözüm: 'SetWindowLongA' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-295-1076ac4f",
+   "vip": "0x106c4817",
+   "eax": "0x1076ac4f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "p#um",
+   "not": "statik çözüm: 'p#um' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-296-1076b614",
+   "vip": "0x106c4817",
+   "eax": "0x1076b614",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "GetKeyState",
+   "not": "statik çözüm: 'GetKeyState' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-297-1076f439",
+   "vip": "0x106c4817",
+   "eax": "0x1076f439",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "GetForegroundWindow",
+   "not": "statik çözüm: 'GetForegroundWindow' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-298-1076f9fd",
+   "vip": "0x106c4817",
+   "eax": "0x1076f9fd",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "OpenClipboard",
+   "not": "statik çözüm: 'OpenClipboard' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-299-1076fb16",
+   "vip": "0x106c4817",
+   "eax": "0x1076fb16",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "ReleaseDC",
+   "not": "statik çözüm: 'ReleaseDC' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-300-107750e9",
+   "vip": "0x106c4817",
+   "eax": "0x107750e9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "LoadCursorA",
+   "not": "statik çözüm: 'LoadCursorA' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-301-1077510d",
+   "vip": "0x106c4817",
+   "eax": "0x1077510d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "GetStdHandle",
+   "not": "statik çözüm: 'GetStdHandle' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-302-10778888",
+   "vip": "0x106c4817",
+   "eax": "0x10778888",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "mMhI",
+   "not": "statik çözüm: 'mMhI' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-303-1077beed",
+   "vip": "0x106c4817",
+   "eax": "0x1077beed",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "GetDeviceCaps",
+   "not": "statik çözüm: 'GetDeviceCaps' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-304-1077bf9b",
+   "vip": "0x106c4817",
+   "eax": "0x1077bf9b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "vVA6",
+   "not": "statik çözüm: 'vVA6' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-305-1077fbbd",
+   "vip": "0x106c4817",
+   "eax": "0x1077fbbd",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "InterlockedIncrement",
+   "not": "statik çözüm: 'InterlockedIncrement' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-306-10780178",
+   "vip": "0x106c4817",
+   "eax": "0x10780178",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "WideCharToMultiByte",
+   "not": "statik çözüm: 'WideCharToMultiByte' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-307-1078327b",
+   "vip": "0x106c4817",
+   "eax": "0x1078327b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "SetWindowPos",
+   "not": "statik çözüm: 'SetWindowPos' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-308-10784850",
+   "vip": "0x106c4817",
+   "eax": "0x10784850",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 29,
+   "statik_isim": "GetFileInformationByHandleEx",
+   "not": "statik çözüm: 'GetFileInformationByHandleEx' (uzunluk 29) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-309-10784a3c",
+   "vip": "0x106c4817",
+   "eax": "0x10784a3c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "TKUY",
+   "not": "statik çözüm: 'TKUY' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-310-1078577d",
+   "vip": "0x106c4817",
+   "eax": "0x1078577d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "GetAsyncKeyState",
+   "not": "statik çözüm: 'GetAsyncKeyState' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-311-10786fe3",
+   "vip": "0x106c4817",
+   "eax": "0x10786fe3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 22,
+   "statik_isim": "GetEnvironmentStrings",
+   "not": "statik çözüm: 'GetEnvironmentStrings' (uzunluk 22) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-312-10787755",
+   "vip": "0x106c4817",
+   "eax": "0x10787755",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "EnterCriticalSection",
+   "not": "statik çözüm: 'EnterCriticalSection' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-313-107877a7",
+   "vip": "0x106c4817",
+   "eax": "0x107877a7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "GetFileType",
+   "not": "statik çözüm: 'GetFileType' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-314-10788135",
+   "vip": "0x106c4817",
+   "eax": "0x10788135",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "MultiByteToWideChar",
+   "not": "statik çözüm: 'MultiByteToWideChar' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-315-1078a90a",
+   "vip": "0x106c4817",
+   "eax": "0x1078a90a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "GetModuleHandleW",
+   "not": "statik çözüm: 'GetModuleHandleW' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-316-1078c6a2",
+   "vip": "0x106c4817",
+   "eax": "0x1078c6a2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "HeapAlloc",
+   "not": "statik çözüm: 'HeapAlloc' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-317-10791e40",
+   "vip": "0x106c4817",
+   "eax": "0x10791e40",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "jpJF",
+   "not": "statik çözüm: 'jpJF' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-318-107a0f07",
+   "vip": "0x106c4817",
+   "eax": "0x107a0f07",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "HPNp",
+   "not": "statik çözüm: 'HPNp' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-319-107a22df",
+   "vip": "0x106c4817",
+   "eax": "0x107a22df",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "QRet",
+   "not": "statik çözüm: 'QRet' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-320-107a6b99",
+   "vip": "0x106c4817",
+   "eax": "0x107a6b99",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "KHg2",
+   "not": "statik çözüm: 'KHg2' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-321-107c1a27",
+   "vip": "0x106c4817",
+   "eax": "0x107c1a27",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "LPw0",
+   "not": "statik çözüm: 'LPw0' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-322-107d876d",
+   "vip": "0x106c4817",
+   "eax": "0x107d876d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "UXS5",
+   "not": "statik çözüm: 'UXS5' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-323-107dc188",
+   "vip": "0x106c4817",
+   "eax": "0x107dc188",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "jw.@6",
+   "not": "statik çözüm: 'jw.@6' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-324-107e30f3",
+   "vip": "0x106c4817",
+   "eax": "0x107e30f3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "aNgDq",
+   "not": "statik çözüm: 'aNgDq' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-325-107e989e",
+   "vip": "0x106c4817",
+   "eax": "0x107e989e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "GqbR",
+   "not": "statik çözüm: 'GqbR' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-326-107f1ffe",
+   "vip": "0x106c4817",
+   "eax": "0x107f1ffe",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "IgwV",
+   "not": "statik çözüm: 'IgwV' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-327-10803a3c",
+   "vip": "0x106c4817",
+   "eax": "0x10803a3c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "T2@N",
+   "not": "statik çözüm: 'T2@N' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-328-1080426e",
+   "vip": "0x106c4817",
+   "eax": "0x1080426e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "d-c.",
+   "not": "statik çözüm: 'd-c.' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-329-108114f9",
+   "vip": "0x106c4817",
+   "eax": "0x108114f9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "VZaE",
+   "not": "statik çözüm: 'VZaE' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-330-108205f8",
+   "vip": "0x106c4817",
+   "eax": "0x108205f8",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "weE1",
+   "not": "statik çözüm: 'weE1' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-331-10829d78",
+   "vip": "0x106c4817",
+   "eax": "0x10829d78",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Drch",
+   "not": "statik çözüm: 'Drch' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-332-1082d8e3",
+   "vip": "0x106c4817",
+   "eax": "0x1082d8e3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "EbPN4",
+   "not": "statik çözüm: 'EbPN4' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-333-1083248a",
+   "vip": "0x106c4817",
+   "eax": "0x1083248a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "WgaP",
+   "not": "statik çözüm: 'WgaP' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-334-10838055",
+   "vip": "0x106c4817",
+   "eax": "0x10838055",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "dTys",
+   "not": "statik çözüm: 'dTys' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-335-108416eb",
+   "vip": "0x106c4817",
+   "eax": "0x108416eb",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "D1g8",
+   "not": "statik çözüm: 'D1g8' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-336-1085913a",
+   "vip": "0x106c4817",
+   "eax": "0x1085913a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "wkJW",
+   "not": "statik çözüm: 'wkJW' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-337-10869557",
+   "vip": "0x106c4817",
+   "eax": "0x10869557",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "ofK9",
+   "not": "statik çözüm: 'ofK9' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-338-108698ed",
+   "vip": "0x106c4817",
+   "eax": "0x108698ed",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "EtR6",
+   "not": "statik çözüm: 'EtR6' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-339-1086d9e5",
+   "vip": "0x106c4817",
+   "eax": "0x1086d9e5",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "r2$B@",
+   "not": "statik çözüm: 'r2$B@' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-340-108825eb",
+   "vip": "0x106c4817",
+   "eax": "0x108825eb",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Oquk",
+   "not": "statik çözüm: 'Oquk' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-341-10885a0f",
+   "vip": "0x106c4817",
+   "eax": "0x10885a0f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Iqba",
+   "not": "statik çözüm: 'Iqba' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-342-108879a9",
+   "vip": "0x106c4817",
+   "eax": "0x108879a9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "Km4ni",
+   "not": "statik çözüm: 'Km4ni' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-343-1088cc08",
+   "vip": "0x106c4817",
+   "eax": "0x1088cc08",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Qdy6",
+   "not": "statik çözüm: 'Qdy6' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-344-108908e4",
+   "vip": "0x106c4817",
+   "eax": "0x108908e4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "NP#v",
+   "not": "statik çözüm: 'NP#v' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-345-108933bf",
+   "vip": "0x106c4817",
+   "eax": "0x108933bf",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "J#7L",
+   "not": "statik çözüm: 'J#7L' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-346-1089a613",
+   "vip": "0x106c4817",
+   "eax": "0x1089a613",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "ZMLX",
+   "not": "statik çözüm: 'ZMLX' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-347-108a886f",
+   "vip": "0x106c4817",
+   "eax": "0x108a886f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "Io2qz",
+   "not": "statik çözüm: 'Io2qz' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-348-108af286",
+   "vip": "0x106c4817",
+   "eax": "0x108af286",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Gcn2",
+   "not": "statik çözüm: 'Gcn2' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-349-108b53a7",
+   "vip": "0x106c4817",
+   "eax": "0x108b53a7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "nm8W",
+   "not": "statik çözüm: 'nm8W' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-350-108b5be2",
+   "vip": "0x106c4817",
+   "eax": "0x108b5be2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 7,
+   "statik_isim": "i6iO5a",
+   "not": "statik çözüm: 'i6iO5a' (uzunluk 7) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-351-108b8644",
+   "vip": "0x106c4817",
+   "eax": "0x108b8644",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "jFt9",
+   "not": "statik çözüm: 'jFt9' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-352-108c0745",
+   "vip": "0x106c4817",
+   "eax": "0x108c0745",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "MZpY",
+   "not": "statik çözüm: 'MZpY' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-353-108cc8b0",
+   "vip": "0x106c4817",
+   "eax": "0x108cc8b0",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "QYRw",
+   "not": "statik çözüm: 'QYRw' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-354-108f2bc7",
+   "vip": "0x106c4817",
+   "eax": "0x108f2bc7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "OZZK",
+   "not": "statik çözüm: 'OZZK' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-355-10903ea4",
+   "vip": "0x106c4817",
+   "eax": "0x10903ea4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "RRJn",
+   "not": "statik çözüm: 'RRJn' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-356-10910192",
+   "vip": "0x106c4817",
+   "eax": "0x10910192",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "dV#g",
+   "not": "statik çözüm: 'dV#g' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-357-1091dd42",
+   "vip": "0x106c4817",
+   "eax": "0x1091dd42",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "EpCS",
+   "not": "statik çözüm: 'EpCS' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-358-1092d142",
+   "vip": "0x106c4817",
+   "eax": "0x1092d142",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "qYt7",
+   "not": "statik çözüm: 'qYt7' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-359-1092e45c",
+   "vip": "0x106c4817",
+   "eax": "0x1092e45c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "r91w",
+   "not": "statik çözüm: 'r91w' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-360-109381aa",
+   "vip": "0x106c4817",
+   "eax": "0x109381aa",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "ogny",
+   "not": "statik çözüm: 'ogny' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-361-109384dc",
+   "vip": "0x106c4817",
+   "eax": "0x109384dc",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "z8Ec",
+   "not": "statik çözüm: 'z8Ec' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-362-1094e1f8",
+   "vip": "0x106c4817",
+   "eax": "0x1094e1f8",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Z5Pw",
+   "not": "statik çözüm: 'Z5Pw' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-363-1094f937",
+   "vip": "0x106c4817",
+   "eax": "0x1094f937",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "jcOc",
+   "not": "statik çözüm: 'jcOc' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-364-10964888",
+   "vip": "0x106c4817",
+   "eax": "0x10964888",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "M9i4",
+   "not": "statik çözüm: 'M9i4' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-365-109676eb",
+   "vip": "0x106c4817",
+   "eax": "0x109676eb",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "o#zND",
+   "not": "statik çözüm: 'o#zND' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-366-109726a5",
+   "vip": "0x106c4817",
+   "eax": "0x109726a5",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "D2hag",
+   "not": "statik çözüm: 'D2hag' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-367-10973bab",
+   "vip": "0x106c4817",
+   "eax": "0x10973bab",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "NOy0@",
+   "not": "statik çözüm: 'NOy0@' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-368-1097602f",
+   "vip": "0x106c4817",
+   "eax": "0x1097602f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "X4Ko",
+   "not": "statik çözüm: 'X4Ko' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-369-1097c084",
+   "vip": "0x106c4817",
+   "eax": "0x1097c084",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "j@m_",
+   "not": "statik çözüm: 'j@m_' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-370-109847d6",
+   "vip": "0x106c4817",
+   "eax": "0x109847d6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "i_-pm",
+   "not": "statik çözüm: 'i_-pm' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-371-10987e51",
+   "vip": "0x106c4817",
+   "eax": "0x10987e51",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "NUWs",
+   "not": "statik çözüm: 'NUWs' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-372-10994fe1",
+   "vip": "0x106c4817",
+   "eax": "0x10994fe1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "U1V7",
+   "not": "statik çözüm: 'U1V7' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-373-1099dcf2",
+   "vip": "0x106c4817",
+   "eax": "0x1099dcf2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "z#RZ",
+   "not": "statik çözüm: 'z#RZ' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-374-109acb52",
+   "vip": "0x106c4817",
+   "eax": "0x109acb52",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "VtE2",
+   "not": "statik çözüm: 'VtE2' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-375-109afb84",
+   "vip": "0x106c4817",
+   "eax": "0x109afb84",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "ZSjX",
+   "not": "statik çözüm: 'ZSjX' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-376-109cc042",
+   "vip": "0x106c4817",
+   "eax": "0x109cc042",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "ivFgI",
+   "not": "statik çözüm: 'ivFgI' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-377-109ccbf4",
+   "vip": "0x106c4817",
+   "eax": "0x109ccbf4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "bwcN",
+   "not": "statik çözüm: 'bwcN' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-378-109cf295",
+   "vip": "0x106c4817",
+   "eax": "0x109cf295",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 7,
+   "statik_isim": "PB5EkL",
+   "not": "statik çözüm: 'PB5EkL' (uzunluk 7) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-379-109d2e8e",
+   "vip": "0x106c4817",
+   "eax": "0x109d2e8e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "l3-Rq",
+   "not": "statik çözüm: 'l3-Rq' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-380-109d3552",
+   "vip": "0x106c4817",
+   "eax": "0x109d3552",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "j7k07",
+   "not": "statik çözüm: 'j7k07' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-381-109ea474",
+   "vip": "0x106c4817",
+   "eax": "0x109ea474",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 7,
+   "statik_isim": "m_R58K",
+   "not": "statik çözüm: 'm_R58K' (uzunluk 7) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-382-109f930c",
+   "vip": "0x106c4817",
+   "eax": "0x109f930c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "uYGF",
+   "not": "statik çözüm: 'uYGF' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-383-109ff034",
+   "vip": "0x106c4817",
+   "eax": "0x109ff034",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "KMie",
+   "not": "statik çözüm: 'KMie' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-384-10a0298c",
+   "vip": "0x106c4817",
+   "eax": "0x10a0298c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "fdKq",
+   "not": "statik çözüm: 'fdKq' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-385-10a1416a",
+   "vip": "0x106c4817",
+   "eax": "0x10a1416a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "U549W",
+   "not": "statik çözüm: 'U549W' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-386-10a14ce0",
+   "vip": "0x106c4817",
+   "eax": "0x10a14ce0",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "N8BM",
+   "not": "statik çözüm: 'N8BM' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-387-10a17000",
+   "vip": "0x106c4817",
+   "eax": "0x10a17000",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "K#gR",
+   "not": "statik çözüm: 'K#gR' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-388-10a1ff32",
+   "vip": "0x106c4817",
+   "eax": "0x10a1ff32",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 6,
+   "statik_isim": "Zzpu1",
+   "not": "statik çözüm: 'Zzpu1' (uzunluk 6) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-389-10a23f47",
+   "vip": "0x106c4817",
+   "eax": "0x10a23f47",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "i@Mf",
+   "not": "statik çözüm: 'i@Mf' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-390-10a43a79",
+   "vip": "0x106c4817",
+   "eax": "0x10a43a79",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "HRtN",
+   "not": "statik çözüm: 'HRtN' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-391-10a5fcc6",
+   "vip": "0x106c4817",
+   "eax": "0x10a5fcc6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "wb9X",
+   "not": "statik çözüm: 'wb9X' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-392-10a6fe8f",
+   "vip": "0x106c4817",
+   "eax": "0x10a6fe8f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "JqkV",
+   "not": "statik çözüm: 'JqkV' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-393-10a79764",
+   "vip": "0x106c4817",
+   "eax": "0x10a79764",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "m.cb",
+   "not": "statik çözüm: 'm.cb' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-394-10a8185a",
+   "vip": "0x106c4817",
+   "eax": "0x10a8185a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Ig8g",
+   "not": "statik çözüm: 'Ig8g' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-395-10a83c2d",
+   "vip": "0x106c4817",
+   "eax": "0x10a83c2d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "yyCm",
+   "not": "statik çözüm: 'yyCm' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-396-10a98940",
+   "vip": "0x106c4817",
+   "eax": "0x10a98940",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "N#@d",
+   "not": "statik çözüm: 'N#@d' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-397-10aa926a",
+   "vip": "0x106c4817",
+   "eax": "0x10aa926a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "ZshA",
+   "not": "statik çözüm: 'ZshA' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-398-10aab0d7",
+   "vip": "0x106c4817",
+   "eax": "0x10aab0d7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 7,
+   "statik_isim": "momMc_",
+   "not": "statik çözüm: 'momMc_' (uzunluk 7) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-399-10acdd4b",
+   "vip": "0x106c4817",
+   "eax": "0x10acdd4b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "lD@d",
+   "not": "statik çözüm: 'lD@d' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-400-10ad513e",
+   "vip": "0x106c4817",
+   "eax": "0x10ad513e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "m$O3",
+   "not": "statik çözüm: 'm$O3' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-401-10aec0bc",
+   "vip": "0x106c4817",
+   "eax": "0x10aec0bc",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "R1-c",
+   "not": "statik çözüm: 'R1-c' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-402-10af202e",
+   "vip": "0x106c4817",
+   "eax": "0x10af202e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "vfo3",
+   "not": "statik çözüm: 'vfo3' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-403-10af31ed",
+   "vip": "0x106c4817",
+   "eax": "0x10af31ed",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "BVAm",
+   "not": "statik çözüm: 'BVAm' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-404-10af8755",
+   "vip": "0x106c4817",
+   "eax": "0x10af8755",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "BKIk",
+   "not": "statik çözüm: 'BKIk' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-405-10affb38",
+   "vip": "0x106c4817",
+   "eax": "0x10affb38",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "jzsk",
+   "not": "statik çözüm: 'jzsk' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-406-10b01877",
+   "vip": "0x106c4817",
+   "eax": "0x10b01877",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "CaEM",
+   "not": "statik çözüm: 'CaEM' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-407-10b242aa",
+   "vip": "0x106c4817",
+   "eax": "0x10b242aa",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "q@Gb",
+   "not": "statik çözüm: 'q@Gb' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-408-10b2667c",
+   "vip": "0x106c4817",
+   "eax": "0x10b2667c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Z-K#",
+   "not": "statik çözüm: 'Z-K#' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-409-10b42f39",
+   "vip": "0x106c4817",
+   "eax": "0x10b42f39",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "WriteProcessMemory",
+   "not": "statik çözüm: 'WriteProcessMemory' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-410-10b42f6d",
+   "vip": "0x106c4817",
+   "eax": "0x10b42f6d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "SuspendThread",
+   "not": "statik çözüm: 'SuspendThread' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-411-10b45b37",
+   "vip": "0x106c4817",
+   "eax": "0x10b45b37",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "KERNEL32.dll",
+   "not": "statik çözüm: 'KERNEL32.dll' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-412-10b46105",
+   "vip": "0x106c4817",
+   "eax": "0x10b46105",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "FlushFileBuffers",
+   "not": "statik çözüm: 'FlushFileBuffers' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-413-10b46150",
+   "vip": "0x106c4817",
+   "eax": "0x10b46150",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "GlobalAlloc",
+   "not": "statik çözüm: 'GlobalAlloc' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-414-10b49836",
+   "vip": "0x106c4817",
+   "eax": "0x10b49836",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "NtQueryVirtualMemory",
+   "not": "statik çözüm: 'NtQueryVirtualMemory' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-415-10b499ce",
+   "vip": "0x106c4817",
+   "eax": "0x10b499ce",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "LCMapStringW",
+   "not": "statik çözüm: 'LCMapStringW' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-416-10b4bdd9",
+   "vip": "0x106c4817",
+   "eax": "0x10b4bdd9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "dIqd",
+   "not": "statik çözüm: 'dIqd' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-417-10b4e06f",
+   "vip": "0x106c4817",
+   "eax": "0x10b4e06f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "d3d11.dll",
+   "not": "statik çözüm: 'd3d11.dll' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-418-10b4ea27",
+   "vip": "0x106c4817",
+   "eax": "0x10b4ea27",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "EncodePointer",
+   "not": "statik çözüm: 'EncodePointer' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-419-10b4ef72",
+   "vip": "0x106c4817",
+   "eax": "0x10b4ef72",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "GetConsoleOutputCP",
+   "not": "statik çözüm: 'GetConsoleOutputCP' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-420-10b4fdbd",
+   "vip": "0x106c4817",
+   "eax": "0x10b4fdbd",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "VirtualProtect",
+   "not": "statik çözüm: 'VirtualProtect' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-421-10b50b86",
+   "vip": "0x106c4817",
+   "eax": "0x10b50b86",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "SetCursor",
+   "not": "statik çözüm: 'SetCursor' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-422-10b511ab",
+   "vip": "0x106c4817",
+   "eax": "0x10b511ab",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "GetFileType",
+   "not": "statik çözüm: 'GetFileType' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-423-10b65703",
+   "vip": "0x106c4817",
+   "eax": "0x10b65703",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "IMM32.dll",
+   "not": "statik çözüm: 'IMM32.dll' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-424-10b65aea",
+   "vip": "0x106c4817",
+   "eax": "0x10b65aea",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "WriteConsoleW",
+   "not": "statik çözüm: 'WriteConsoleW' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-425-10b65b74",
+   "vip": "0x106c4817",
+   "eax": "0x10b65b74",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "RtlUnwind",
+   "not": "statik çözüm: 'RtlUnwind' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-426-10b65bb7",
+   "vip": "0x106c4817",
+   "eax": "0x10b65bb7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "HeapReAlloc",
+   "not": "statik çözüm: 'HeapReAlloc' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-427-10b6747a",
+   "vip": "0x106c4817",
+   "eax": "0x10b6747a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "FindFirstFileW",
+   "not": "statik çözüm: 'FindFirstFileW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-428-10b6812a",
+   "vip": "0x106c4817",
+   "eax": "0x10b6812a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 18,
+   "statik_isim": "IsDebuggerPresent",
+   "not": "statik çözüm: 'IsDebuggerPresent' (uzunluk 18) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-429-10b6a24e",
+   "vip": "0x106c4817",
+   "eax": "0x10b6a24e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "AllocConsole",
+   "not": "statik çözüm: 'AllocConsole' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-430-10b6eb38",
+   "vip": "0x106c4817",
+   "eax": "0x10b6eb38",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "QueryPerformanceCounter",
+   "not": "statik çözüm: 'QueryPerformanceCounter' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-431-10b6eb94",
+   "vip": "0x106c4817",
+   "eax": "0x10b6eb94",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "GetCPInfo",
+   "not": "statik çözüm: 'GetCPInfo' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-432-10b6ec86",
+   "vip": "0x106c4817",
+   "eax": "0x10b6ec86",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "GlobalLock",
+   "not": "statik çözüm: 'GlobalLock' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-433-10b6ed7d",
+   "vip": "0x106c4817",
+   "eax": "0x10b6ed7d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "wL92",
+   "not": "statik çözüm: 'wL92' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-434-10b6ff60",
+   "vip": "0x106c4817",
+   "eax": "0x10b6ff60",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "LocalAlloc",
+   "not": "statik çözüm: 'LocalAlloc' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-435-10b766b3",
+   "vip": "0x106c4817",
+   "eax": "0x10b766b3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "bDp.",
+   "not": "statik çözüm: 'bDp.' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-436-10b7892b",
+   "vip": "0x106c4817",
+   "eax": "0x10b7892b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "SetFilePointer",
+   "not": "statik çözüm: 'SetFilePointer' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-437-10b7aec5",
+   "vip": "0x106c4817",
+   "eax": "0x10b7aec5",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "WTSSendMessageW",
+   "not": "statik çözüm: 'WTSSendMessageW' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-438-10b7b5d2",
+   "vip": "0x106c4817",
+   "eax": "0x10b7b5d2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "RaiseException",
+   "not": "statik çözüm: 'RaiseException' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-439-10b7daef",
+   "vip": "0x106c4817",
+   "eax": "0x10b7daef",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "RegisterClassExA",
+   "not": "statik çözüm: 'RegisterClassExA' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-440-10b7dcd4",
+   "vip": "0x106c4817",
+   "eax": "0x10b7dcd4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "GDI32.dll",
+   "not": "statik çözüm: 'GDI32.dll' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-441-10b7f894",
+   "vip": "0x106c4817",
+   "eax": "0x10b7f894",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "EmptyClipboard",
+   "not": "statik çözüm: 'EmptyClipboard' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-442-10b80ade",
+   "vip": "0x106c4817",
+   "eax": "0x10b80ade",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Xx.x",
+   "not": "statik çözüm: 'Xx.x' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-443-10b8ac2a",
+   "vip": "0x106c4817",
+   "eax": "0x10b8ac2a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "GetOEMCP",
+   "not": "statik çözüm: 'GetOEMCP' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-444-10b8b15c",
+   "vip": "0x106c4817",
+   "eax": "0x10b8b15c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "GetTickCount",
+   "not": "statik çözüm: 'GetTickCount' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-445-10b8dff2",
+   "vip": "0x106c4817",
+   "eax": "0x10b8dff2",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "FreeLibrary",
+   "not": "statik çözüm: 'FreeLibrary' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-446-10b8f0f6",
+   "vip": "0x106c4817",
+   "eax": "0x10b8f0f6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 8,
+   "statik_isim": "yj4vGMX",
+   "not": "statik çözüm: 'yj4vGMX' (uzunluk 8) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-447-10b90bc5",
+   "vip": "0x106c4817",
+   "eax": "0x10b90bc5",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "GetConsoleWindow",
+   "not": "statik çözüm: 'GetConsoleWindow' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-448-10b90bfd",
+   "vip": "0x106c4817",
+   "eax": "0x10b90bfd",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetDateFormatW",
+   "not": "statik çözüm: 'GetDateFormatW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-449-10b91312",
+   "vip": "0x106c4817",
+   "eax": "0x10b91312",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "InitializeSListHead",
+   "not": "statik çözüm: 'InitializeSListHead' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-450-10b9133a",
+   "vip": "0x106c4817",
+   "eax": "0x10b9133a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetTickCount64",
+   "not": "statik çözüm: 'GetTickCount64' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-451-10b93233",
+   "vip": "0x106c4817",
+   "eax": "0x10b93233",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 9,
+   "statik_isim": "HeapSize",
+   "not": "statik çözüm: 'HeapSize' (uzunluk 9) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-452-10ba05e1",
+   "vip": "0x106c4817",
+   "eax": "0x10ba05e1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "GetModuleFileNameA",
+   "not": "statik çözüm: 'GetModuleFileNameA' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-453-10ba4e67",
+   "vip": "0x106c4817",
+   "eax": "0x10ba4e67",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 23,
+   "statik_isim": "SetProcessAffinityMask",
+   "not": "statik çözüm: 'SetProcessAffinityMask' (uzunluk 23) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-454-10ba8535",
+   "vip": "0x106c4817",
+   "eax": "0x10ba8535",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "WideCharToMultiByte",
+   "not": "statik çözüm: 'WideCharToMultiByte' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-455-10babc3e",
+   "vip": "0x106c4817",
+   "eax": "0x10babc3e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 25,
+   "statik_isim": "GetWindowThreadProcessId",
+   "not": "statik çözüm: 'GetWindowThreadProcessId' (uzunluk 25) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-456-10bac6b1",
+   "vip": "0x106c4817",
+   "eax": "0x10bac6b1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "SetStdHandle",
+   "not": "statik çözüm: 'SetStdHandle' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-457-10baecb9",
+   "vip": "0x106c4817",
+   "eax": "0x10baecb9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "InitOnceBeginInitialize",
+   "not": "statik çözüm: 'InitOnceBeginInitialize' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-458-10baf15b",
+   "vip": "0x106c4817",
+   "eax": "0x10baf15b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "VirtualQuery",
+   "not": "statik çözüm: 'VirtualQuery' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-459-10bb0068",
+   "vip": "0x106c4817",
+   "eax": "0x10bb0068",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 25,
+   "statik_isim": "UnhandledExceptionFilter",
+   "not": "statik çözüm: 'UnhandledExceptionFilter' (uzunluk 25) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-460-10bb0174",
+   "vip": "0x106c4817",
+   "eax": "0x10bb0174",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "GlobalFree",
+   "not": "statik çözüm: 'GlobalFree' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-461-10bb0f53",
+   "vip": "0x106c4817",
+   "eax": "0x10bb0f53",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 23,
+   "statik_isim": "GetTimeZoneInformation",
+   "not": "statik çözüm: 'GetTimeZoneInformation' (uzunluk 23) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-462-10bb169d",
+   "vip": "0x106c4817",
+   "eax": "0x10bb169d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 23,
+   "statik_isim": "GetEnvironmentStringsW",
+   "not": "statik çözüm: 'GetEnvironmentStringsW' (uzunluk 23) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-463-10bb1de4",
+   "vip": "0x106c4817",
+   "eax": "0x10bb1de4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "SetStdHandle",
+   "not": "statik çözüm: 'SetStdHandle' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-464-10bb2b18",
+   "vip": "0x106c4817",
+   "eax": "0x10bb2b18",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "CreateEventA",
+   "not": "statik çözüm: 'CreateEventA' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-465-10bb57da",
+   "vip": "0x106c4817",
+   "eax": "0x10bb57da",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "VirtualQuery",
+   "not": "statik çözüm: 'VirtualQuery' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-466-10bb583f",
+   "vip": "0x106c4817",
+   "eax": "0x10bb583f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "PostQuitMessage",
+   "not": "statik çözüm: 'PostQuitMessage' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-467-10bb7f74",
+   "vip": "0x106c4817",
+   "eax": "0x10bb7f74",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "iceext.sys",
+   "not": "statik çözüm: 'iceext.sys' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-468-10bb86da",
+   "vip": "0x106c4817",
+   "eax": "0x10bb86da",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "ResetEvent",
+   "not": "statik çözüm: 'ResetEvent' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-469-10bba0a3",
+   "vip": "0x106c4817",
+   "eax": "0x10bba0a3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "wine_get_version",
+   "not": "statik çözüm: 'wine_get_version' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-470-10bba33f",
+   "vip": "0x106c4817",
+   "eax": "0x10bba33f",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "GetLastError",
+   "not": "statik çözüm: 'GetLastError' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-471-10bbc119",
+   "vip": "0x106c4817",
+   "eax": "0x10bbc119",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "InitOnceComplete",
+   "not": "statik çözüm: 'InitOnceComplete' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-472-10bbc197",
+   "vip": "0x106c4817",
+   "eax": "0x10bbc197",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "ImmSetCompositionWindow",
+   "not": "statik çözüm: 'ImmSetCompositionWindow' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-473-10bbdd5c",
+   "vip": "0x106c4817",
+   "eax": "0x10bbdd5c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "GetMonitorInfoA",
+   "not": "statik çözüm: 'GetMonitorInfoA' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-474-10bc12bf",
+   "vip": "0x106c4817",
+   "eax": "0x10bc12bf",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "DispatchMessageA",
+   "not": "statik çözüm: 'DispatchMessageA' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-475-10bc15e9",
+   "vip": "0x106c4817",
+   "eax": "0x10bc15e9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "SetForegroundWindow",
+   "not": "statik çözüm: 'SetForegroundWindow' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-476-10bc2190",
+   "vip": "0x106c4817",
+   "eax": "0x10bc2190",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "BringWindowToTop",
+   "not": "statik çözüm: 'BringWindowToTop' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-477-10bc2916",
+   "vip": "0x106c4817",
+   "eax": "0x10bc2916",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "FindNextFileW",
+   "not": "statik çözüm: 'FindNextFileW' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-478-10bc53e3",
+   "vip": "0x106c4817",
+   "eax": "0x10bc53e3",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 28,
+   "statik_isim": "K32GetProcessImageFileNameA",
+   "not": "statik çözüm: 'K32GetProcessImageFileNameA' (uzunluk 28) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-479-10bc837d",
+   "vip": "0x106c4817",
+   "eax": "0x10bc837d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 17,
+   "statik_isim": "GetModuleHandleA",
+   "not": "statik çözüm: 'GetModuleHandleA' (uzunluk 17) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-480-10bc97cb",
+   "vip": "0x106c4817",
+   "eax": "0x10bc97cb",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 8,
+   "statik_isim": "IsChild",
+   "not": "statik çözüm: 'IsChild' (uzunluk 8) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-481-10bca58d",
+   "vip": "0x106c4817",
+   "eax": "0x10bca58d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "PostMessageA",
+   "not": "statik çözüm: 'PostMessageA' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-482-10bccddf",
+   "vip": "0x106c4817",
+   "eax": "0x10bccddf",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 23,
+   "statik_isim": "GetSystemFirmwareTable",
+   "not": "statik çözüm: 'GetSystemFirmwareTable' (uzunluk 23) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-483-10bcce32",
+   "vip": "0x106c4817",
+   "eax": "0x10bcce32",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 18,
+   "statik_isim": "IsDebuggerPresent",
+   "not": "statik çözüm: 'IsDebuggerPresent' (uzunluk 18) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-484-10bcf84c",
+   "vip": "0x106c4817",
+   "eax": "0x10bcf84c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 21,
+   "statik_isim": "FileTimeToSystemTime",
+   "not": "statik çözüm: 'FileTimeToSystemTime' (uzunluk 21) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-485-10bcfdd1",
+   "vip": "0x106c4817",
+   "eax": "0x10bcfdd1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetWindowTextA",
+   "not": "statik çözüm: 'GetWindowTextA' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-486-10bd2919",
+   "vip": "0x106c4817",
+   "eax": "0x10bd2919",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "SetLastError",
+   "not": "statik çözüm: 'SetLastError' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-487-10bd2fa9",
+   "vip": "0x106c4817",
+   "eax": "0x10bd2fa9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "LCMapStringW",
+   "not": "statik çözüm: 'LCMapStringW' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-488-10bd3af0",
+   "vip": "0x106c4817",
+   "eax": "0x10bd3af0",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetLocaleInfoW",
+   "not": "statik çözüm: 'GetLocaleInfoW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-489-10bd4733",
+   "vip": "0x106c4817",
+   "eax": "0x10bd4733",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "SetConsoleTextAttribute",
+   "not": "statik çözüm: 'SetConsoleTextAttribute' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-490-10bd490c",
+   "vip": "0x106c4817",
+   "eax": "0x10bd490c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "ntdll.dll",
+   "not": "statik çözüm: 'ntdll.dll' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-491-10bd5be1",
+   "vip": "0x106c4817",
+   "eax": "0x10bd5be1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "RtlUnwind",
+   "not": "statik çözüm: 'RtlUnwind' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-492-10bd5e5c",
+   "vip": "0x106c4817",
+   "eax": "0x10bd5e5c",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "GetTimeFormatW",
+   "not": "statik çözüm: 'GetTimeFormatW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-493-10bd5eb7",
+   "vip": "0x106c4817",
+   "eax": "0x10bd5eb7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "K32GetModuleInformation",
+   "not": "statik çözüm: 'K32GetModuleInformation' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-494-10bd6cc9",
+   "vip": "0x106c4817",
+   "eax": "0x10bd6cc9",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "GetUserDefaultLCID",
+   "not": "statik çözüm: 'GetUserDefaultLCID' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-495-10bd6e5e",
+   "vip": "0x106c4817",
+   "eax": "0x10bd6e5e",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 26,
+   "statik_isim": "IsProcessorFeaturePresent",
+   "not": "statik çözüm: 'IsProcessorFeaturePresent' (uzunluk 26) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-496-10bd886a",
+   "vip": "0x106c4817",
+   "eax": "0x10bd886a",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "d3dx11_43.dll",
+   "not": "statik çözüm: 'd3dx11_43.dll' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-497-10bd9071",
+   "vip": "0x106c4817",
+   "eax": "0x10bd9071",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "EnumResourceNamesW",
+   "not": "statik çözüm: 'EnumResourceNamesW' (uzunluk 19) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-498-10bda411",
+   "vip": "0x106c4817",
+   "eax": "0x10bda411",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "D3DCompile",
+   "not": "statik çözüm: 'D3DCompile' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-499-10bdafd1",
+   "vip": "0x106c4817",
+   "eax": "0x10bdafd1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "FormatMessageA",
+   "not": "statik çözüm: 'FormatMessageA' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-500-10bdc8dc",
+   "vip": "0x106c4817",
+   "eax": "0x10bdc8dc",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "GetStdHandle",
+   "not": "statik çözüm: 'GetStdHandle' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-501-10bddec7",
+   "vip": "0x106c4817",
+   "eax": "0x10bddec7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "MessageBoxW",
+   "not": "statik çözüm: 'MessageBoxW' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-502-10be01c4",
+   "vip": "0x106c4817",
+   "eax": "0x10be01c4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 28,
+   "statik_isim": "SetUnhandledExceptionFilter",
+   "not": "statik çözüm: 'SetUnhandledExceptionFilter' (uzunluk 28) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-503-10be0565",
+   "vip": "0x106c4817",
+   "eax": "0x10be0565",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 22,
+   "statik_isim": "InterlockedFlushSList",
+   "not": "statik çözüm: 'InterlockedFlushSList' (uzunluk 22) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-504-10be0818",
+   "vip": "0x106c4817",
+   "eax": "0x10be0818",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 12,
+   "statik_isim": "sbiedll.dll",
+   "not": "statik çözüm: 'sbiedll.dll' (uzunluk 12) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-505-10be09e4",
+   "vip": "0x106c4817",
+   "eax": "0x10be09e4",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 14,
+   "statik_isim": "DestroyWindow",
+   "not": "statik çözüm: 'DestroyWindow' (uzunluk 14) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-506-10be13cf",
+   "vip": "0x106c4817",
+   "eax": "0x10be13cf",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 5,
+   "statik_isim": "Nv2n",
+   "not": "statik çözüm: 'Nv2n' (uzunluk 5) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-507-10be1cd8",
+   "vip": "0x106c4817",
+   "eax": "0x10be1cd8",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "SetLastError",
+   "not": "statik çözüm: 'SetLastError' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-508-10be3cca",
+   "vip": "0x106c4817",
+   "eax": "0x10be3cca",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "KERNEL32.dll",
+   "not": "statik çözüm: 'KERNEL32.dll' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-509-10be91e7",
+   "vip": "0x106c4817",
+   "eax": "0x10be91e7",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 8,
+   "statik_isim": "TlsFree",
+   "not": "statik çözüm: 'TlsFree' (uzunluk 8) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-510-10bea852",
+   "vip": "0x106c4817",
+   "eax": "0x10bea852",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 11,
+   "statik_isim": "ShowWindow",
+   "not": "statik çözüm: 'ShowWindow' (uzunluk 11) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-511-10bea897",
+   "vip": "0x106c4817",
+   "eax": "0x10bea897",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "LoadLibraryA",
+   "not": "statik çözüm: 'LoadLibraryA' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-512-10beb7c6",
+   "vip": "0x106c4817",
+   "eax": "0x10beb7c6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 23,
+   "statik_isim": "NtSetInformationThread",
+   "not": "statik çözüm: 'NtSetInformationThread' (uzunluk 23) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-513-10bef3c1",
+   "vip": "0x106c4817",
+   "eax": "0x10bef3c1",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 22,
+   "statik_isim": "ImmAssociateContextEx",
+   "not": "statik çözüm: 'ImmAssociateContextEx' (uzunluk 22) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-514-10bf2b9d",
+   "vip": "0x106c4817",
+   "eax": "0x10bf2b9d",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 10,
+   "statik_isim": "GetCPInfo",
+   "not": "statik çözüm: 'GetCPInfo' (uzunluk 10) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-515-10bf2eea",
+   "vip": "0x106c4817",
+   "eax": "0x10bf2eea",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 16,
+   "statik_isim": "GetStartupInfoW",
+   "not": "statik çözüm: 'GetStartupInfoW' (uzunluk 16) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-516-10bf6013",
+   "vip": "0x106c4817",
+   "eax": "0x10bf6013",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 15,
+   "statik_isim": "CharUpperBuffW",
+   "not": "statik çözüm: 'CharUpperBuffW' (uzunluk 15) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-517-10bf7d1b",
+   "vip": "0x106c4817",
+   "eax": "0x10bf7d1b",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 13,
+   "statik_isim": "LoadLibraryA",
+   "not": "statik çözüm: 'LoadLibraryA' (uzunluk 13) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-518-10bf8f24",
+   "vip": "0x106c4817",
+   "eax": "0x10bf8f24",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 20,
+   "statik_isim": "VerSetConditionMask",
+   "not": "statik çözüm: 'VerSetConditionMask' (uzunluk 20) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-519-10bf94f0",
+   "vip": "0x106c4817",
+   "eax": "0x10bf94f0",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 24,
+   "statik_isim": "FreeEnvironmentStringsW",
+   "not": "statik çözüm: 'FreeEnvironmentStringsW' (uzunluk 24) — canlı KDF doğrulaması"
+  },
+  {
+   "ad": "fn1-520-10bf96c6",
+   "vip": "0x106c4817",
+   "eax": "0x10bf96c6",
+   "push_ret": 1,
+   "butce": 20000,
+   "uzunluk": 19,
+   "statik_isim": "SetProcessDPIAware",
+   "not": "statik çözüm: 'SetProcessDPIAware' (uzunluk 19) — canlı KDF doğrulaması"
+  }
+ ]
+}

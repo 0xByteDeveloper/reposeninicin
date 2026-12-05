@@ -3173,3 +3173,61 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: "olay sayacı 0" ≠ "olay yok" — izleyicinin kapsamını kanıtla; ham-bayt
   dökümü yorum katmanı ekler (şifreli/çözülmemiş tamponlar yazdırılamaz ama
   hex'ten tanınır).
+
+## YÖNTEM Y226 — AYNI ÇEKİRDEK ≠ AYNI İŞLEV: API-ÇIKIŞINI ZİNCİRİN SONUNA DEK İZLE
+- Sorun: "üçlü-çözücü = 3 kopya" sanısı — aynı SEED/KDF gövdesi görülünce
+  işlev eşitliği varsayıldı (V404: "0x10b7fe35 birebir çözücü kopyası").
+- Çare: SEED chunk'ından İLERİYE hizalı disasm + jmp-zinciri takibi + IAT slot
+  çözümü (pefile import dizini) — zincirin ÇIKIŞ API'sini kanıtla.
+- Kanıt: altı sitenin çıkışları {LoadLibraryA, GetModuleHandleA,
+  GetProcAddress} — her dosyada import üçlüsünden birer çözücü; GPA ailesi
+  ayrıca argüman sözleşmesini de değiştirir (EAX yerine yığın [ebp+8]/[ebp+0xc],
+  çerçeve 0x114, xor kaynağı [ebx+esi]).
+- Ders: kod-çoğaltmalı koruyucularda ortak sabit ANKRA'dır, hüküm değildir;
+  işlev, zincirin sonundaki API çağrısındadır.
+
+## YÖNTEM Y227 — "BÖLGE-İÇİ EİP" ≠ "BÖLGE-İÇİ VERİ ERİŞİMİ" (izleyici-ayırtı)
+- Sorun: fn2 senaryolarının EIP'leri isim-tablosu bölgesindeydi → "isim-tablosu
+  yürüyüşü" yorumu; oysa isim-oku sayacı 0'dı (V404'te açıklanamamıştı).
+- Çare: TRACEDUMP ile EIP dizisi + TÜM yazmalar + yazmaç örnekleri aynı anda
+  toplanır; veri-erişim kanalı (isim-oku) ile kod-erişim (EIP) ayrı raporlanır.
+- Kanıt: fn2 izlerinde isim-slotu okuması 0; 0x1055xxxx'teki EIP'ler o sayfalara
+  dağılmış HANDLER chunk'ları; yürüyüş = VM programı (anahtar-çizelgesi
+  yorumlayıcısı: movzx/xor/tablo/shr-xor/inc-dec/dispatch).
+- Ders: "EIP bölgede" yalnız YÜRÜTÜLDÜĞÜNÜ söyler, veriye DOKUNDUĞUNU değil;
+  erişim iddiasını okuma-kanalıyla ayrıca kanıtla.
+
+## YÖNTEM Y228 — ŞİFRELİ-C-DİZİSİ SONLANDIRICISINI TAMpondan DEĞİL BAYTTAN KANITLA
+- Sorun: fn1'in 260-bayt tamponundaki isim-sonrası SIFIRLAR "tablo sıfır-dolgusu"
+  sanılıyordu; pencere-içi komşu-yuva çelişkisi (LocalFree hem-sıfır hem-doğru
+  çözülüyordu) açıklanamıyordu.
+- Çare: (1) döngü-exit dalını disasm'la: xor → ZF → je (İLK NUL'DA DURUŞ);
+  (2) tampon kuyruğunu yığın-artığı olarak sınıfla ([232..259] bayat yığın
+  verisi); (3) tablo biçimini DOSYADAN kanıtla: enc[slot+uz-1]==ks(uz-1)
+  (NUL da konum-bazlı keystream ile şifreli) — 521/521.
+- Kanıt: 521/521 canlı isim + NUL-konumu 521/521 dosya-doğrulaması.
+- Ders: tampondaki veriyi "kaynağın kopyası" varsayma — döngü nerde DURUYOR,
+  tamponun gerisi KİMSENİN (önceki yığın kullanımlarının); sonlandırıcıyı
+  her zaman hem kod dalından hem dosya baytından çapraz-kanıtla.
+
+## YÖNTEM Y229 — ÜRETEÇ-KAPSAM TUZAĞI: döküm kodunu İZOLE TEST ET
+- Sorun: TRACEDUMP dökümündeki üreteç `(_n,)`, dış kapsamda sonradan atanan
+  `_n`'e bağlandı → UnboundLocalError → iki koşunun izi kayboldu (v405b×2).
+- Çare: döküm mantığını AYNI kapanış-deseniyle izole fonksiyonda test et
+  (dış `_n` tuzağı bilinçli simüle edilerek); üreteçlerde dış-ad referansı
+  bırakma (hedef: tuple(hex(x) for x in r)).
+- Kanıt: üçüncü koşuda izler temiz (10.591+39.294 eip, 426+1.378 yazma).
+- Ders: emülatör-eki döküm kodu, koşudan ÖNCE izole testten geçmeli — pahalı
+  koşuyu (10+ dk doğal faz) döküm-hatasına kurban etme.
+
+## YÖNTEM Y230 — YAPAY-ÇAĞRI SÖZLEŞMESİ: push_ret İLE TEMİZ DÖNÜŞ
+- Sorun: el-sıkışma anlık-görüntüsünden fonksiyon çağıran senaryolar, [ESP]=0
+  yüzünden null-gezintiye düşüyordu (6.118 adım `add [eax],al` artefaktı) —
+  süpürme koşularını 35× yavaşlatıyor, EIP kümelerini kirletiyordu.
+- Çare: senaryo-başlangıcında dönüş-adresi olarak mini-host sayfa-başını
+  yığına it (push_ret) → fonksiyon RET'i senaryoyu TEMİZ bitirir.
+- Kanıt: fn1 süpürmesi 9.130-11.355 → 128-828 insn/senaryo; 521/521
+  minihost-dönüş; EIP çeşit 6.175 → 53 (yalnız gerçek gövde).
+- Ders: yapay-çağrı senaryosunda DÖNÜŞ adresi senaryo-altyapının parçasıdır —
+  hedef kodun davranışını kirletmeden kontrolü elinde tut (girdi-uzayı
+  deneyiyle dönüş-uzayı deneyini ayır).

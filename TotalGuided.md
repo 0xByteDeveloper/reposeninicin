@@ -717,3 +717,55 @@ imzası) · Y223 SEED sabitini ara → çözücüleri bul (statik→canlı köpr
 çözücülerinin haritası (0x1058ed7e — isim-bölgesindeki site); (3) orijinal dosya temini
 (5 belgelenen kaynak — insan oturumu); (4) fn1'i 521 envanter adresiyle çağırma süpürmesi
 (tembel-isim fazının canlı doğrulaması).
+
+---
+
+# V405 — SVM YORUMLAYICI + IMPORT ÜÇLÜSÜ + %100 CANLI SÜPÜRME (5 Aralık 2026)
+
+**Girdi:** V404 sonrası dört görev (kullanıcı: "full devam") — fn2 algoritması,
+SING üçlü-çözücü haritası, orijinal dosya, fn1×521 süpürme.
+**Çıktı:** 3 koşu (~28 dk) + statik dalgalar; commit (bu tur push'u).
+
+## BİLGİ AĞACI GÜNCELLEMESİ
+
+### 1. fn2 = SVM yorumlayıcı programı (iz-kanıtlı)
+- Giriş: 0x106e4c96 `push 0x6cce46ee; call 0x105590ba` → prolog TÜM yazmaçları
+  (ebx, eflags, eax, edi, edx, esi, ebp, ecx, 0) VM yığına iter — canlı 11
+  push birebir.
+- Çekirdek döngü: opcode=movzx[imleç] (iş-listesi baytları!) → xor anahtar →
+  and 0xff → **mov esi,[esi*4+0x10780a9c]** (256×4B anahtar-mutasyon tablosu;
+  ikincisi 0x10b46d28/ECX) → shr 8/xor → inc/dec → dispatch (push reg;ret/jmp
+  edi). Dur: yığın-sınırı (esp+0x60) / sayaç.
+- Görev kaydı: 12 dword [0x106e4c6e..0x106e4c9a] (δ, hash2, user32, VM-yığın-ptr,
+  0xce46ee68, çalışma-alanı 0x441ae86c, bayraklar) — EBP alçalan imleç.
+- fn2 API ÇAĞIRMAZ; isim-slotu OKUMAZ (isim-oku 0) — "isim-tablosu yürüyüşü"
+  düzeltmesi: yürüyüş = denize dağılmış handler-chain yürütmesi.
+- İz profilleri: doğal 10.591 insn/4.342 chunk (57×+27×+6×); iş-listesi-EAX
+  39.294/9.565 (370× anahtar-çizelgesi).
+
+### 2. Üçlü-çözücü = import üçlüsü (6 zincir uçtan uca)
+- {LLA, GMHA, GPA} × {MOB, SING}: MOB-LLA=fn1 0x106c4817 · MOB-GMHA=0x10b7fdf3 ·
+  MOB-GPA=0x107180bc · SING-LLA=0x10b45994 · SING-GMHA=0x10b920ba ·
+  SING-GPA=0x1058ed5a. Her zincirin kendi `jb → SEED` döngü-kapanışı statik
+  kanıtlı; GPA ailesi yığın-argümanlı ([ebp+8]=handle, [ebp+0xc]=isim),
+  çerçeve 0x114, prologue'suz VM-thunk.
+- SING IAT: LLA=0x105050b8, GMHA=0x105050bc, GPA=0x105050c0 (MOB:
+  0x105cd08c/0x105cd090/0x105cd094).
+
+### 3. fn1×521 = %100 (tembel-isim fazı canlı kapandı)
+- 521/521 TAM eşleşme; NUL-sonlandırma (xor ZF → je); tablo = enc(isim)+enc(NUL)
+  (521/521 dosya-kanıtı); kontrol EAX=0 → TEB keystream ✓; push_ret ile temiz
+  dönüş (128-828 insn; EIP 53).
+- Gürültü yuvaları da gerçek girdiler (aynı SEED) — ikinci tablo yok.
+
+### 4. Orijinal dosya: +3 yol, hepsi insan oturumu
+- singu.space (yapıcı sitesi AKTİF; Discord-kapılı) · lalaker1 ekosistem bağlamı
+  · Wayback içeriksiz; 5 klasik kaynak kapalı doğrulandı. 4metin önbelleğinden
+  MOB komut yüzeyi (/wallhack /hack F6, auto potting, /attacksel).
+
+## AÇIK SORULAR (V406 gündemi)
+1. İşlev-adı yuvaları GPA ile, modül-adı yuvaları GMHA ile canlı
+   doğrulanmalı (yuva→çözücü eşlemesi).
+2. SING fn1-eşdeğeri (0x10b45994) SING envanteriyle canlı çağrılmalı.
+3. [0x106e4c6e] görev kaydını OK-yolda kim OKUYOR? (tüketici avı)
+4. Orijinal dosya (singu.space/elitepvpers — insan oturumu) → Δk bayt-atfı.

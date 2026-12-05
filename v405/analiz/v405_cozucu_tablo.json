@@ -1,0 +1,67 @@
+{
+ "mimari": "ÜÇLÜ-ÇÖZÜCÜ = İMPORT ÜÇLÜSÜ {LoadLibraryA, GetModuleHandleA, GetProcAddress} — her API için bir tembel-isim çözücüsü; KDF çekirdeği (rol/add/xor, SEED) altı sitede ortak",
+ "cozuculer": {
+  "MOB-LLA (fn1)": {
+   "giris": "0x106c4817",
+   "seed": "0x106c4840",
+   "arg": "EAX (mov edi,eax @0x106c482d)",
+   "cerceve": "0x104 (260)",
+   "xor_kaynak": "[edi+esi]",
+   "zincir": "0x106c4840→0x105e8284(mov[esi],al)→0x105ee9bc(inc/cmp 0x104)→0x1073a1d6(jb→SEED)",
+   "cikis": "0x1073a1dc: lea ecx,[ebp-0x104]; push ecx; mov eax,[0x105cd08c]=LLA; →0x1078756a call eax",
+   "iat": "0x105cd08c KERNEL32!LoadLibraryA"
+  },
+  "MOB-GMHA": {
+   "giris": "~0x10b7fdf3 (sub esp,0x104 @0x10b7fe0a)",
+   "seed": "0x10b7fe35",
+   "arg": "EAX (mov edi,eax @0x10b7fe1e)",
+   "cerceve": "0x104",
+   "xor_kaynak": "[edi+esi]",
+   "zincir": "0x10b7fe35→0x1061abce(add+xor)→0x10b6e5de(mov[esi],al)→0x105d7067(inc/cmp 0x104/jb→SEED)",
+   "cikis": "0x105d707a: lea ecx,[ebp-0x104]; push ecx; mov eax,[0x105cd090]=GMHA; →0x1063296b",
+   "iat": "0x105cd090 KERNEL32!GetModuleHandleA"
+  },
+  "MOB-GPA": {
+   "giris": "0x107180bc (VM-thunk: mov ebx,[ebp+0xc] — ebp'yi YENİDEN KULLANIR)",
+   "seed": "0x107180d9",
+   "arg": "YIĞIN: [ebp+8]=handle(→edi), [ebp+0xc]=şifreli-isim(→ebx)",
+   "cerceve": "0x114 (276)",
+   "xor_kaynak": "[ebx+esi]",
+   "zincir": "0x107180d9→0x10707ebb(add+xor)→0x1078bd65(mov[esi],al)→0x1072e225(inc/cmp)→0x10b6e560(jb→SEED)",
+   "cikis": "0x10b6e566: lea eax,[ebp-0x114]; push eax; push edi; mov eax,[0x105cd094]=GPA; call eax",
+   "iat": "0x105cd094 KERNEL32!GetProcAddress"
+  },
+  "SING-LLA": {
+   "giris": "0x10b45994 (TEMİZ 55 8B EC)",
+   "seed": "0x10b459c4",
+   "arg": "EAX (mov edi,eax @0x10b459af)",
+   "cerceve": "0x104",
+   "xor_kaynak": "[edi+esi]",
+   "zincir": "0x10b459c4→0x10b7bb94(mov[esi],al; inc; cmp 0x104; jb→SEED ✓)",
+   "cikis": "0x10b7bbaa: lea ecx,[ebp-0x104]; push ecx; mov eax,[0x105050b8]=LLA; →0x10bd103f call eax; pop edi",
+   "iat": "0x105050b8 KERNEL32!LoadLibraryA"
+  },
+  "SING-GMHA": {
+   "giris": "0x10b920ba (leave; sub esp,0x104 — üçüncü prologue stili)",
+   "seed": "0x10b920ea",
+   "arg": "EAX (mov edi,eax @0x10b920d1)",
+   "cerceve": "0x104",
+   "xor_kaynak": "[edi+esi]",
+   "zincir": "0x10b920ea→0x10b97fb8(add+xor)→0x10ab1b5a(mov[esi],al; inc)→0x10b5628c(cmp 0x104)→0x10775bf7(jb→SEED ✓)",
+   "cikis": "0x10775bfd: lea ecx,[ebp-0x104]; push ecx; mov eax,[0x105050bc]=GMHA; →0x10bc76f4",
+   "iat": "0x105050bc KERNEL32!GetModuleHandleA"
+  },
+  "SING-GPA": {
+   "giris": "0x1058ed5a (VM-thunk: mov ebx,[ebp+0xc]; isim-bölgesinde!)",
+   "seed": "0x1058ed7e",
+   "arg": "YIĞIN: [ebp+8]=handle(→edi), [ebp+0xc]=şifreli-isim(→ebx)",
+   "cerceve": "0x114",
+   "xor_kaynak": "[ebx+esi]",
+   "zincir": "0x1058ed7e→0x10be17f0(mov[esi],al)→0x10b6f0da(inc/cmp 0x104/jb→SEED ✓)",
+   "cikis": "0x10b6f0ed: lea eax,[ebp-0x114]→0x10700a3e: push eax; push edi; mov eax,[0x105050c0]=GPA; call eax",
+   "iat": "0x105050c0 KERNEL32!GetProcAddress"
+  }
+ },
+ "duzeltme_v404": "V404'ün '0x10b7fe35 birebir çözücü kopyası' ifadesi DÜZELTİLDİ: MOB-3 = GetModuleHandleA çözücüsü (kopya değil, farklı API hedefli kardeş). Üçlü-çözücü = {LLA, GMHA, GPA} import üçlüsü — V393 '1.346 kopyalı VIP decoder' bulgusuyla uyumlu (KDF çekirdeği çoğaltılmış, çıkış API'si siteye göre değişiyor)",
+ "aile_kaniti": "MOB↔SING ikiz eşleşmesi: fn1↔SING-2 (LLA), MOB-3↔SING-3 (GMHA), MOB-2↔SING-1 (GPA) — üçlü mimari + KDF çekirdeği + zincir yapısı aile-paylaşımlı; SEED değerleri dosya-bazlı (MOB 0x37a93a62, SING 0x343c3dc2)"
+}

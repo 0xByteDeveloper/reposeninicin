@@ -1,0 +1,1748 @@
+[V372] DLL=metin2-mobware-v3.dll BUILD=7601 yeni-ntdll=True istisna=True bütçe=140,000,000
+[K] IAT dolduruldu: 27 slot
+    0x105cd000 d3d11.dll                      D3D11CreateDeviceAndSwapChain
+    0x105cd008 SHLWAPI.dll                    PathStripPathA
+    0x105cd010 KERNEL32.dll                   GlobalFree
+    0x105cd018 USER32.dll                     GetWindowLongA
+    0x105cd020 GDI32.dll                      GetDeviceCaps
+    0x105cd028 SHELL32.dll                    Shell_NotifyIconA
+    0x105cd030 d3dx11_43.dll                  D3DX11CreateShaderResourceViewFromFileA
+    0x105cd038 IMM32.dll                      ImmAssociateContextEx
+    0x105cd040 D3DCOMPILER_43.dll             D3DCompile
+    0x105cd048 dwmapi.dll                     DwmExtendFrameIntoClientArea
+    0x105cd050 WTSAPI32.dll                   WTSSendMessageW
+    0x105cd058 KERNEL32.dll                   VirtualQuery
+    0x105cd060 USER32.dll                     GetProcessWindowStation
+    0x105cd068 KERNEL32.dll                   LocalAlloc
+    0x105cd06c KERNEL32.dll                   LocalFree
+    0x105cd070 KERNEL32.dll                   GetModuleFileNameW
+    0x105cd074 KERNEL32.dll                   GetProcessAffinityMask
+    0x105cd078 KERNEL32.dll                   SetProcessAffinityMask
+    0x105cd07c KERNEL32.dll                   SetThreadAffinityMask
+    0x105cd080 KERNEL32.dll                   Sleep
+    0x105cd084 KERNEL32.dll                   ExitProcess
+    0x105cd088 KERNEL32.dll                   FreeLibrary
+    0x105cd08c KERNEL32.dll                   LoadLibraryA
+    0x105cd090 KERNEL32.dll                   GetModuleHandleA
+    0x105cd094 KERNEL32.dll                   GetProcAddress
+    0x105cd09c USER32.dll                     GetProcessWindowStation
+    0x105cd0a0 USER32.dll                     GetUserObjectInformationW
+[V372] LDR girdileri taşındı: 22 modül → 0x7ffe2000+
+[V372] ntdll değişti: 1149 isim / 1729 fonksiyon, KiFastSystemCall=0x77c166b0, syscall stub=644
+[V372h] .UzA0 ENJEKSİYONU: 0x154000 RVA'ya 4,177,421 bayt (ilk 64KB'de 61,814 sıfır-olmayan) — SEH handler artık CANLI
+[V373] motor=V373Motor TAG=v405a SNAP=118000000+250000
+[V372] syscall tablosu: 322 SSN, 28 impl
+[V375] EIPS: 3 EIP kancalandı, pencere=[128,000,000,999,999,999]
+[V378] REGPATCH hazır: @#128,066,700 EBX ^= 0x8a231d78
+[V378] MODREAD: 0x75000000-0x7A000000 okumaları kaydediliyor (cap 150k)
+[V378] SHIMLOG: 1219 stub adresi izlenecek (değer=yazma)
+[V375] KEYLOG: EBX zinciri [128,090,000,128,100,000] + rdtsc siteleri
+[V373] HardError olay kancası kuruldu (SSN=0xd8)
+[V376] NAMELOG açık — modül/API isim string'leri çağrı anında dökülecek
+[V388] isim envanteri: 521 yuva / 385 sayfa izlemeye alındı
+[V388] MİNİ-HOST SÜRÜCÜSÜ: 524 senaryo · butce 60,000 insn/senaryo · el-sıkışma 0x042bb869
+[V379] MINIHOST: 0x042bb000+0x2000 eşlendi, ret (0xC3) dolduruldu — el-sıkışma 0x042bb869 artık yakalanabilir
+[K] EP: 0x1078777d, talimat bütçesi: 140,000,000
+[SEH] fs:[0] → 0x002f7fb4 @insn#17,284 (Next=0xffffffff, Handler=0x10172580)
+[V376-NAME] #87,853 GetModuleHandleA s0='kernel32.dll' s1=None arg0=0x2f7a50 hex0=6b65726e656c33322e646c6c000000000000000000000000 sen=
+[V376-NAME] #106,239 GetModuleHandleA s0='ntdll.dll' s1=None arg0=0x2f7a50 hex0=6e74646c6c2e646c6c006c6c000000000000000000000000 sen=
+[V372g] BAĞLAM DÖKÜMÜ 'önce-kapı1' @insn#120,400,001: EAX=0x1060519e EBX=0xef340745 ECX=0x7c779fbc EDX=0x00000c1b ESI=0x00000083 EDI=0x106f10dc EBP=0x002f7b58 ESP=0x002f7a60 EIP=0x10721d70
+[HG1] geçiş: ESP=0x002f7a5c EAX=0x06008030 → 0x105617b0
+[HG1] RETF → 0x1074e9be (490,443 64-bit talimat)
+[HG1] geri: EIP=0x1074e9be ESP=0x002f7a64 EAX=0x00000030 (1.0s)
+[HG2] geçiş: ESP=0x002f7a5c EAX=0x00000007 → 0x10570956
+[HG2] RETF → 0x1057fa50 (541,052 64-bit talimat)
+[HG2] geri: EIP=0x1057fa50 ESP=0x002f7a64 EAX=0x00000047 (1.2s)
+[HG3] geçiş: ESP=0x002f7a5c EAX=0x002f7ac4 → 0x105eef62
+[HG3] RETF → 0x106b3586 (666,553 64-bit talimat)
+[HG3] geri: EIP=0x106b3586 ESP=0x002f7a64 EAX=0x00000025 (1.4s)
+[HG4] geçiş: ESP=0x002f7a5c EAX=0x00000028 → 0x10b746c1
+[HG4] RETF → 0x10bc6d50 (237,397 64-bit talimat)
+[HG4] geri: EIP=0x10bc6d50 ESP=0x002f7a64 EAX=0x00000027 (0.5s)
+[HG5] geçiş: ESP=0x002f7a5c EAX=0x0000000c → 0x10b746c1
+[HG5] RETF → 0x10bc6d50 (89,731 64-bit talimat)
+[HG5] geri: EIP=0x10bc6d50 ESP=0x002f7a64 EAX=0x0000000c (0.2s)
+[HG6] geçiş: ESP=0x002f7a5c EAX=0x00000001 → 0x10be5b50
+[HG6] RETF → 0x106fa116 (90,351 64-bit talimat)
+[HG6] geri: EIP=0x106fa116 ESP=0x002f7a64 EAX=0x0000000c (0.2s)
+[V372g] BAĞLAM DÖKÜMÜ 'sonra-kapı6' @insn#123,176,074: EAX=0x0000000c EBX=0x89bfb144 ECX=0x00000002 EDX=0x00000004 ESI=0x002f7b58 EDI=0x1056ed29 EBP=0x10b821da ESP=0x002f7a64 EIP=0x106fa116
+[V378] ★REGPATCH uygulandı @#128,066,700: EBX 0xf3faa6e0→0x79d9bb98
+[V388] ★ EL-SIKIŞMA YAKALANDI @insn#128,096,464: EAX=0x00000000 EBX=0x8ab6b572 ECX=0xf36f0eea EDX=0x28381adf ESI=0x10615b63 EDI=0x002f7104 EBP=0x042bb869 ESP=0x002f705c · [ESP]=[0x0 0x1058d892] — anlık görüntü alındı
+[V388] ▶ senaryo 1/524: giris fn2-iz VIP 0x106e4c96 @insn#128,096,464
+[V388] senaryo veri-hatası 0x441ae86c (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo FETCH-hatası 0xe3b28e86 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V405] TRACE yazma hatasi: cannot access local variable 'n' where it is not associated with a value
+[V388] ■ bitti: fn2-iz · minihost-donus-0x042bb000 · 10,591 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 4342
+[V388] ▶ senaryo 2/524: giris fn2-eax-edi-iz VIP 0x106e4c96 @insn#128,107,055
+[V388] senaryo veri-hatası 0x441ae86c (access=19) — sayfa eşlendi (izlenebilir)
+[V388] senaryo FETCH-hatası 0xe3b28e86 → jmp 0x042bb000 (senaryo sonlanıyor)
+[V405] TRACE yazma hatasi: cannot access local variable 'n' where it is not associated with a value
+[V388] ■ bitti: fn2-eax-edi-iz · minihost-donus-0x042bb000 · 39,294 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 9565
+[V388] ▶ senaryo 3/524: giris fn1-ctrl-eax0 VIP 0x106c4817 @insn#128,146,349
+[V376-NAME] #128,151,572 LoadLibraryA s0=None s1=None arg0=0x2f6f50 hex0=d6baa514274bb3223f78d8c88602f8e3b963b65ca73c64b4 sen=fn1-ctrl-eax0
+[V388] ■ bitti: fn1-ctrl-eax0 · minihost-donus-0x042bb000 · 5,233 insn · isim-oku 0 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 4/524: giris fn1-000-1055068b VIP 0x106c4817 @insn#128,151,582
+[V376-NAME] #128,151,720 LoadLibraryA s0='KkW65' s1=None arg0=0x2f6f50 hex0=4b6b57363500000000000000000000000000000000000000 sen=fn1-000-1055068b
+[V388] ■ bitti: fn1-000-1055068b · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 5/524: giris fn1-001-105585e2 VIP 0x106c4817 @insn#128,151,730
+[V376-NAME] #128,151,848 LoadLibraryA s0='Y1I.' s1=None arg0=0x2f6f50 hex0=5931492e0000000000000000000000000000000000000000 sen=fn1-001-105585e2
+[V388] ■ bitti: fn1-001-105585e2 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 6/524: giris fn1-002-1055bc9e VIP 0x106c4817 @insn#128,151,858
+[V376-NAME] #128,151,976 LoadLibraryA s0='BYi9' s1=None arg0=0x2f6f50 hex0=425969390000000000000000000000000000000000000000 sen=fn1-002-1055bc9e
+[V388] ■ bitti: fn1-002-1055bc9e · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 7/524: giris fn1-003-1055e27f VIP 0x106c4817 @insn#128,151,986
+[V376-NAME] #128,152,224 LoadLibraryA s0='MoveWindow' s1=None arg0=0x2f6f50 hex0=4d6f766557696e646f770000000000000000000000000000 sen=fn1-003-1055e27f
+[V388] ■ bitti: fn1-003-1055e27f · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 8/524: giris fn1-004-10560232 VIP 0x106c4817 @insn#128,152,234
+[V376-NAME] #128,152,632 LoadLibraryA s0='EnumSystemLocalesW' s1=None arg0=0x2f6f50 hex0=456e756d53797374656d4c6f63616c657357000000000000 sen=fn1-004-10560232
+[V388] ■ bitti: fn1-004-10560232 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 9/524: giris fn1-005-105602c1 VIP 0x106c4817 @insn#128,152,642
+[V376-NAME] #128,152,860 LoadLibraryA s0='LocalFree' s1=None arg0=0x2f6f50 hex0=4c6f63616c46726565000000000000000000000000000000 sen=fn1-005-105602c1
+[V388] ■ bitti: fn1-005-105602c1 · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 10/524: giris fn1-006-105621c1 VIP 0x106c4817 @insn#128,152,870
+[V376-NAME] #128,153,188 LoadLibraryA s0='FindFirstFileA' s1=None arg0=0x2f6f50 hex0=46696e64466972737446696c654100000000000000000000 sen=fn1-006-105621c1
+[V388] ■ bitti: fn1-006-105621c1 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 11/524: giris fn1-007-10562486 VIP 0x106c4817 @insn#128,153,198
+[V376-NAME] #128,153,396 LoadLibraryA s0='IsIconic' s1=None arg0=0x2f6f50 hex0=497349636f6e696300000000000000000000000000000000 sen=fn1-007-10562486
+[V388] ■ bitti: fn1-007-10562486 · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 12/524: giris fn1-008-1056263c VIP 0x106c4817 @insn#128,153,406
+[V376-NAME] #128,153,924 LoadLibraryA s0='EnumSystemFirmwareTables' s1=None arg0=0x2f6f50 hex0=456e756d53797374656d4669726d776172655461626c6573 sen=fn1-008-1056263c
+[V388] ■ bitti: fn1-008-1056263c · minihost-donus-0x042bb000 · 528 insn · isim-oku 25 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 13/524: giris fn1-009-10562846 VIP 0x106c4817 @insn#128,153,934
+[V376-NAME] #128,154,332 LoadLibraryA s0='GetUserDefaultLCID' s1=None arg0=0x2f6f50 hex0=4765745573657244656661756c744c434944000000000000 sen=fn1-009-10562846
+[V388] ■ bitti: fn1-009-10562846 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 14/524: giris fn1-010-1056360e VIP 0x106c4817 @insn#128,154,342
+[V376-NAME] #128,154,700 LoadLibraryA s0='GetModuleHandleA' s1=None arg0=0x2f6f50 hex0=4765744d6f64756c6548616e646c65410000000000000000 sen=fn1-010-1056360e
+[V388] ■ bitti: fn1-010-1056360e · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 15/524: giris fn1-011-10568ade VIP 0x106c4817 @insn#128,154,710
+[V376-NAME] #128,154,948 LoadLibraryA s0='NtOpenFile' s1=None arg0=0x2f6f50 hex0=4e744f70656e46696c650000000000000000000000000000 sen=fn1-011-10568ade
+[V388] ■ bitti: fn1-011-10568ade · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 16/524: giris fn1-012-1056ab48 VIP 0x106c4817 @insn#128,154,958
+[V376-NAME] #128,155,296 LoadLibraryA s0='IsValidCodePage' s1=None arg0=0x2f6f50 hex0=497356616c6964436f646550616765000000000000000000 sen=fn1-012-1056ab48
+[V388] ■ bitti: fn1-012-1056ab48 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 17/524: giris fn1-013-1056b0f4 VIP 0x106c4817 @insn#128,155,306
+[V376-NAME] #128,155,584 LoadLibraryA s0='VirtualAlloc' s1=None arg0=0x2f6f50 hex0=5669727475616c416c6c6f63000000000000000000000000 sen=fn1-013-1056b0f4
+[V388] ■ bitti: fn1-013-1056b0f4 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 18/524: giris fn1-014-1056c848 VIP 0x106c4817 @insn#128,155,594
+[V376-NAME] #128,155,872 LoadLibraryA s0='CreateEventW' s1=None arg0=0x2f6f50 hex0=4372656174654576656e7457000000000000000000000000 sen=fn1-014-1056c848
+[V388] ■ bitti: fn1-014-1056c848 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 19/524: giris fn1-015-1056d796 VIP 0x106c4817 @insn#128,155,882
+[V376-NAME] #128,156,000 LoadLibraryA s0='sK7h' s1=None arg0=0x2f6f50 hex0=734b37680000000000000000000000000000000000000000 sen=fn1-015-1056d796
+[V388] ■ bitti: fn1-015-1056d796 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 20/524: giris fn1-016-1056e024 VIP 0x106c4817 @insn#128,156,010
+[V376-NAME] #128,156,288 LoadLibraryA s0='LoadLibraryW' s1=None arg0=0x2f6f50 hex0=4c6f61644c69627261727957000000000000000000000000 sen=fn1-016-1056e024
+[V388] ■ bitti: fn1-016-1056e024 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 21/524: giris fn1-017-105709ab VIP 0x106c4817 @insn#128,156,298
+[V376-NAME] #128,156,556 LoadLibraryA s0='TlsGetValue' s1=None arg0=0x2f6f50 hex0=546c7347657456616c756500000000000000000000000000 sen=fn1-017-105709ab
+[V388] ■ bitti: fn1-017-105709ab · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 22/524: giris fn1-018-10574452 VIP 0x106c4817 @insn#128,156,566
+[V376-NAME] #128,157,084 LoadLibraryA s0='UnhandledExceptionFilter' s1=None arg0=0x2f6f50 hex0=556e68616e646c6564457863657074696f6e46696c746572 sen=fn1-018-10574452
+[V388] ■ bitti: fn1-018-10574452 · minihost-donus-0x042bb000 · 528 insn · isim-oku 25 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 23/524: giris fn1-019-105761b6 VIP 0x106c4817 @insn#128,157,094
+[V376-NAME] #128,157,512 LoadLibraryA s0='WaitForSingleObject' s1=None arg0=0x2f6f50 hex0=57616974466f7253696e676c654f626a6563740000000000 sen=fn1-019-105761b6
+[V388] ■ bitti: fn1-019-105761b6 · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 24/524: giris fn1-020-1057769f VIP 0x106c4817 @insn#128,157,522
+[V376-NAME] #128,157,760 LoadLibraryA s0='HeapCreate' s1=None arg0=0x2f6f50 hex0=486561704372656174650000000000000000000000000000 sen=fn1-020-1057769f
+[V388] ■ bitti: fn1-020-1057769f · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 25/524: giris fn1-021-10578fc6 VIP 0x106c4817 @insn#128,157,770
+[V376-NAME] #128,158,148 LoadLibraryA s0='IsDebuggerPresent' s1=None arg0=0x2f6f50 hex0=4973446562756767657250726573656e7400000000000000 sen=fn1-021-10578fc6
+[V388] ■ bitti: fn1-021-10578fc6 · minihost-donus-0x042bb000 · 388 insn · isim-oku 18 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 26/524: giris fn1-022-1057963a VIP 0x106c4817 @insn#128,158,158
+[V376-NAME] #128,158,316 LoadLibraryA s0='Ivk6#a' s1=None arg0=0x2f6f50 hex0=49766b362361000000000000000000000000000000000000 sen=fn1-022-1057963a
+[V388] ■ bitti: fn1-022-1057963a · minihost-donus-0x042bb000 · 168 insn · isim-oku 7 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 27/524: giris fn1-023-1057990c VIP 0x106c4817 @insn#128,158,326
+[V376-NAME] #128,158,584 LoadLibraryA s0='HeapDestroy' s1=None arg0=0x2f6f50 hex0=4865617044657374726f7900000000000000000000000000 sen=fn1-023-1057990c
+[V388] ■ bitti: fn1-023-1057990c · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 28/524: giris fn1-024-105799c5 VIP 0x106c4817 @insn#128,158,594
+[V376-NAME] #128,158,892 LoadLibraryA s0='GetClientRect' s1=None arg0=0x2f6f50 hex0=476574436c69656e74526563740000000000000000000000 sen=fn1-024-105799c5
+[V388] ■ bitti: fn1-024-105799c5 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 29/524: giris fn1-025-1057a979 VIP 0x106c4817 @insn#128,158,902
+[V376-NAME] #128,159,240 LoadLibraryA s0='FindResourceExW' s1=None arg0=0x2f6f50 hex0=46696e645265736f75726365457857000000000000000000 sen=fn1-025-1057a979
+[V388] ■ bitti: fn1-025-1057a979 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 30/524: giris fn1-026-1057dfaa VIP 0x106c4817 @insn#128,159,250
+[V376-NAME] #128,159,368 LoadLibraryA s0='Nn4t' s1=None arg0=0x2f6f50 hex0=4e6e34740000000000000000000000000000000000000000 sen=fn1-026-1057dfaa
+[V388] ■ bitti: fn1-026-1057dfaa · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 31/524: giris fn1-027-10583994 VIP 0x106c4817 @insn#128,159,378
+[V376-NAME] #128,159,496 LoadLibraryA s0='vy2o' s1=None arg0=0x2f6f50 hex0=7679326f0000000000000000000000000000000000000000 sen=fn1-027-10583994
+[V388] ■ bitti: fn1-027-10583994 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 32/524: giris fn1-028-10587bb1 VIP 0x106c4817 @insn#128,159,506
+[V376-NAME] #128,159,624 LoadLibraryA s0='O.Jz' s1=None arg0=0x2f6f50 hex0=4f2e4a7a0000000000000000000000000000000000000000 sen=fn1-028-10587bb1
+[V388] ■ bitti: fn1-028-10587bb1 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 33/524: giris fn1-029-105885ed VIP 0x106c4817 @insn#128,159,634
+[V376-NAME] #128,159,992 LoadLibraryA s0='GetModuleHandleW' s1=None arg0=0x2f6f50 hex0=4765744d6f64756c6548616e646c65570000000000000000 sen=fn1-029-105885ed
+[V388] ■ bitti: fn1-029-105885ed · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 34/524: giris fn1-030-1058b24e VIP 0x106c4817 @insn#128,160,002
+[V376-NAME] #128,160,320 LoadLibraryA s0='GetStringTypeA' s1=None arg0=0x2f6f50 hex0=476574537472696e67547970654100000000000000000000 sen=fn1-030-1058b24e
+[V388] ■ bitti: fn1-030-1058b24e · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 35/524: giris fn1-031-1058d3a3 VIP 0x106c4817 @insn#128,160,330
+[V376-NAME] #128,160,728 LoadLibraryA s0='EnumResourceTypesA' s1=None arg0=0x2f6f50 hex0=456e756d5265736f75726365547970657341000000000000 sen=fn1-031-1058d3a3
+[V388] ■ bitti: fn1-031-1058d3a3 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 36/524: giris fn1-032-1058d51d VIP 0x106c4817 @insn#128,160,738
+[V376-NAME] #128,161,216 LoadLibraryA s0='NtProtectVirtualMemory' s1=None arg0=0x2f6f50 hex0=4e7450726f746563745669727475616c4d656d6f72790000 sen=fn1-032-1058d51d
+[V388] ■ bitti: fn1-032-1058d51d · minihost-donus-0x042bb000 · 488 insn · isim-oku 23 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 37/524: giris fn1-033-1058d892 VIP 0x106c4817 @insn#128,161,226
+[V376-NAME] #128,161,464 LoadLibraryA s0='user32.dll' s1=None arg0=0x2f6f50 hex0=7573657233322e646c6c0000000000000000000000000000 sen=fn1-033-1058d892
+[V388] ■ bitti: fn1-033-1058d892 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 38/524: giris fn1-034-105921fb VIP 0x106c4817 @insn#128,161,474
+[V376-NAME] #128,161,772 LoadLibraryA s0='GetWindowRect' s1=None arg0=0x2f6f50 hex0=47657457696e646f77526563740000000000000000000000 sen=fn1-034-105921fb
+[V388] ■ bitti: fn1-034-105921fb · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 39/524: giris fn1-035-10592d03 VIP 0x106c4817 @insn#128,161,782
+[V376-NAME] #128,162,180 LoadLibraryA s0='AdjustWindowRectEx' s1=None arg0=0x2f6f50 hex0=41646a75737457696e646f77526563744578000000000000 sen=fn1-035-10592d03
+[V388] ■ bitti: fn1-035-10592d03 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 40/524: giris fn1-036-10593671 VIP 0x106c4817 @insn#128,162,190
+[V376-NAME] #128,162,568 LoadLibraryA s0='MonitorFromWindow' s1=None arg0=0x2f6f50 hex0=4d6f6e69746f7246726f6d57696e646f7700000000000000 sen=fn1-036-10593671
+[V388] ■ bitti: fn1-036-10593671 · minihost-donus-0x042bb000 · 388 insn · isim-oku 18 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 41/524: giris fn1-037-10598129 VIP 0x106c4817 @insn#128,162,578
+[V376-NAME] #128,162,936 LoadLibraryA s0='SetConsoleTitleA' s1=None arg0=0x2f6f50 hex0=536574436f6e736f6c655469746c65410000000000000000 sen=fn1-037-10598129
+[V388] ■ bitti: fn1-037-10598129 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 42/524: giris fn1-038-1059a2b3 VIP 0x106c4817 @insn#128,162,946
+[V376-NAME] #128,163,064 LoadLibraryA s0='a-cu' s1=None arg0=0x2f6f50 hex0=612d63750000000000000000000000000000000000000000 sen=fn1-038-1059a2b3
+[V388] ■ bitti: fn1-038-1059a2b3 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 43/524: giris fn1-039-1059a941 VIP 0x106c4817 @insn#128,163,074
+[V376-NAME] #128,163,392 LoadLibraryA s0='IsWow64Process' s1=None arg0=0x2f6f50 hex0=4973576f77363450726f6365737300000000000000000000 sen=fn1-039-1059a941
+[V388] ■ bitti: fn1-039-1059a941 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 44/524: giris fn1-040-1059b1a6 VIP 0x106c4817 @insn#128,163,402
+[V376-NAME] #128,163,980 LoadLibraryA s0='InitializeCriticalSectionEx' s1=None arg0=0x2f6f50 hex0=496e697469616c697a65437269746963616c53656374696f sen=fn1-040-1059b1a6
+[V388] ■ bitti: fn1-040-1059b1a6 · minihost-donus-0x042bb000 · 588 insn · isim-oku 28 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 45/524: giris fn1-041-1059db7d VIP 0x106c4817 @insn#128,163,990
+[V376-NAME] #128,164,108 LoadLibraryA s0='u$2j' s1=None arg0=0x2f6f50 hex0=7524326a0000000000000000000000000000000000000000 sen=fn1-041-1059db7d
+[V388] ■ bitti: fn1-041-1059db7d · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 46/524: giris fn1-042-1059e07e VIP 0x106c4817 @insn#128,164,118
+[V376-NAME] #128,164,376 LoadLibraryA s0='CloseHandle' s1=None arg0=0x2f6f50 hex0=436c6f736548616e646c6500000000000000000000000000 sen=fn1-042-1059e07e
+[V388] ■ bitti: fn1-042-1059e07e · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 47/524: giris fn1-043-1059e4ad VIP 0x106c4817 @insn#128,164,386
+[V376-NAME] #128,164,504 LoadLibraryA s0='csMZ' s1=None arg0=0x2f6f50 hex0=63734d5a0000000000000000000000000000000000000000 sen=fn1-043-1059e4ad
+[V388] ■ bitti: fn1-043-1059e4ad · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 48/524: giris fn1-044-1059e9f9 VIP 0x106c4817 @insn#128,164,514
+[V376-NAME] #128,164,912 LoadLibraryA s0='NtMapViewOfSection' s1=None arg0=0x2f6f50 hex0=4e744d6170566965774f6653656374696f6e000000000000 sen=fn1-044-1059e9f9
+[V388] ■ bitti: fn1-044-1059e9f9 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 49/524: giris fn1-045-1059ebe4 VIP 0x106c4817 @insn#128,164,922
+[V376-NAME] #128,165,360 LoadLibraryA s0='NtUnmapViewOfSection' s1=None arg0=0x2f6f50 hex0=4e74556e6d6170566965774f6653656374696f6e00000000 sen=fn1-045-1059ebe4
+[V388] ■ bitti: fn1-045-1059ebe4 · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 50/524: giris fn1-046-1059fa2a VIP 0x106c4817 @insn#128,165,370
+[V376-NAME] #128,165,488 LoadLibraryA s0='qn98' s1=None arg0=0x2f6f50 hex0=716e39380000000000000000000000000000000000000000 sen=fn1-046-1059fa2a
+[V388] ■ bitti: fn1-046-1059fa2a · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 51/524: giris fn1-047-105a0009 VIP 0x106c4817 @insn#128,165,498
+[V376-NAME] #128,165,916 LoadLibraryA s0='MultiByteToWideChar' s1=None arg0=0x2f6f50 hex0=4d756c746942797465546f57696465436861720000000000 sen=fn1-047-105a0009
+[V388] ■ bitti: fn1-047-105a0009 · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 52/524: giris fn1-048-105a8541 VIP 0x106c4817 @insn#128,165,926
+[V376-NAME] #128,166,284 LoadLibraryA s0='CreateDirectoryW' s1=None arg0=0x2f6f50 hex0=4372656174654469726563746f7279570000000000000000 sen=fn1-048-105a8541
+[V388] ■ bitti: fn1-048-105a8541 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 53/524: giris fn1-049-105a86c2 VIP 0x106c4817 @insn#128,166,294
+[V376-NAME] #128,166,652 LoadLibraryA s0='TranslateMessage' s1=None arg0=0x2f6f50 hex0=5472616e736c6174654d6573736167650000000000000000 sen=fn1-049-105a86c2
+[V388] ■ bitti: fn1-049-105a86c2 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 54/524: giris fn1-050-105a911b VIP 0x106c4817 @insn#128,166,662
+[V376-NAME] #128,166,940 LoadLibraryA s0='wtsapi32.dll' s1=None arg0=0x2f6f50 hex0=77747361706933322e646c6c000000000000000000000000 sen=fn1-050-105a911b
+[V388] ■ bitti: fn1-050-105a911b · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 55/524: giris fn1-051-105a9be7 VIP 0x106c4817 @insn#128,166,950
+[V376-NAME] #128,167,068 LoadLibraryA s0='Aapy' s1=None arg0=0x2f6f50 hex0=416170790000000000000000000000000000000000000000 sen=fn1-051-105a9be7
+[V388] ■ bitti: fn1-051-105a9be7 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 56/524: giris fn1-052-105aba8b VIP 0x106c4817 @insn#128,167,078
+[V376-NAME] #128,167,436 LoadLibraryA s0='SetClipboardData' s1=None arg0=0x2f6f50 hex0=536574436c6970626f617264446174610000000000000000 sen=fn1-052-105aba8b
+[V388] ■ bitti: fn1-052-105aba8b · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 57/524: giris fn1-053-105ad26e VIP 0x106c4817 @insn#128,167,446
+[V376-NAME] #128,167,664 LoadLibraryA s0='ntice.sys' s1=None arg0=0x2f6f50 hex0=6e746963652e737973000000000000000000000000000000 sen=fn1-053-105ad26e
+[V388] ■ bitti: fn1-053-105ad26e · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 58/524: giris fn1-054-105ad3e9 VIP 0x106c4817 @insn#128,167,674
+[V376-NAME] #128,167,792 LoadLibraryA s0='IpeS' s1=None arg0=0x2f6f50 hex0=497065530000000000000000000000000000000000000000 sen=fn1-054-105ad3e9
+[V388] ■ bitti: fn1-054-105ad3e9 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 59/524: giris fn1-055-105b16ad VIP 0x106c4817 @insn#128,167,802
+[V376-NAME] #128,168,120 LoadLibraryA s0='ScreenToClient' s1=None arg0=0x2f6f50 hex0=53637265656e546f436c69656e7400000000000000000000 sen=fn1-055-105b16ad
+[V388] ■ bitti: fn1-055-105b16ad · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 60/524: giris fn1-056-105b3933 VIP 0x106c4817 @insn#128,168,130
+[V376-NAME] #128,168,428 LoadLibraryA s0='NtOpenSection' s1=None arg0=0x2f6f50 hex0=4e744f70656e53656374696f6e0000000000000000000000 sen=fn1-056-105b3933
+[V388] ■ bitti: fn1-056-105b3933 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 61/524: giris fn1-057-105b598e VIP 0x106c4817 @insn#128,168,438
+[V376-NAME] #128,168,556 LoadLibraryA s0='b9#Z' s1=None arg0=0x2f6f50 hex0=6239235a0000000000000000000000000000000000000000 sen=fn1-057-105b598e
+[V388] ■ bitti: fn1-057-105b598e · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 62/524: giris fn1-058-105b73ec VIP 0x106c4817 @insn#128,168,566
+[V376-NAME] #128,168,924 LoadLibraryA s0='GetCurrentThread' s1=None arg0=0x2f6f50 hex0=47657443757272656e745468726561640000000000000000 sen=fn1-058-105b73ec
+[V388] ■ bitti: fn1-058-105b73ec · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 63/524: giris fn1-059-105b8502 VIP 0x106c4817 @insn#128,168,934
+[V376-NAME] #128,169,052 LoadLibraryA s0='q.UP' s1=None arg0=0x2f6f50 hex0=712e55500000000000000000000000000000000000000000 sen=fn1-059-105b8502
+[V388] ■ bitti: fn1-059-105b8502 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 64/524: giris fn1-060-105ba0b6 VIP 0x106c4817 @insn#128,169,062
+[V376-NAME] #128,169,340 LoadLibraryA s0='SetCursorPos' s1=None arg0=0x2f6f50 hex0=536574437572736f72506f73000000000000000000000000 sen=fn1-060-105ba0b6
+[V388] ■ bitti: fn1-060-105ba0b6 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 65/524: giris fn1-061-105ba864 VIP 0x106c4817 @insn#128,169,350
+[V376-NAME] #128,169,468 LoadLibraryA s0='a7cz' s1=None arg0=0x2f6f50 hex0=6137637a0000000000000000000000000000000000000000 sen=fn1-061-105ba864
+[V388] ■ bitti: fn1-061-105ba864 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 66/524: giris fn1-062-105bb815 VIP 0x106c4817 @insn#128,169,478
+[V376-NAME] #128,169,936 LoadLibraryA s0='SetThreadAffinityMask' s1=None arg0=0x2f6f50 hex0=536574546872656164416666696e6974794d61736b000000 sen=fn1-062-105bb815
+[V388] ■ bitti: fn1-062-105bb815 · minihost-donus-0x042bb000 · 468 insn · isim-oku 22 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 67/524: giris fn1-063-105bc460 VIP 0x106c4817 @insn#128,169,946
+[V376-NAME] #128,170,144 LoadLibraryA s0='TlsAlloc' s1=None arg0=0x2f6f50 hex0=546c73416c6c6f6300000000000000000000000000000000 sen=fn1-063-105bc460
+[V388] ■ bitti: fn1-063-105bc460 · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 68/524: giris fn1-064-105bce36 VIP 0x106c4817 @insn#128,170,154
+[V376-NAME] #128,170,492 LoadLibraryA s0='IsValidCodePage' s1=None arg0=0x2f6f50 hex0=497356616c6964436f646550616765000000000000000000 sen=fn1-064-105bce36
+[V388] ■ bitti: fn1-064-105bce36 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 69/524: giris fn1-065-105bcf63 VIP 0x106c4817 @insn#128,170,502
+[V376-NAME] #128,170,820 LoadLibraryA s0='SetWindowTextW' s1=None arg0=0x2f6f50 hex0=53657457696e646f77546578745700000000000000000000 sen=fn1-065-105bcf63
+[V388] ■ bitti: fn1-065-105bcf63 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 70/524: giris fn1-066-105bd8a8 VIP 0x106c4817 @insn#128,170,830
+[V376-NAME] #128,171,148 LoadLibraryA s0='GetProcessHeap' s1=None arg0=0x2f6f50 hex0=47657450726f636573734865617000000000000000000000 sen=fn1-066-105bd8a8
+[V388] ■ bitti: fn1-066-105bd8a8 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 71/524: giris fn1-067-105be085 VIP 0x106c4817 @insn#128,171,158
+[V376-NAME] #128,171,476 LoadLibraryA s0='CloseClipboard' s1=None arg0=0x2f6f50 hex0=436c6f7365436c6970626f61726400000000000000000000 sen=fn1-067-105be085
+[V388] ■ bitti: fn1-067-105be085 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 72/524: giris fn1-068-105bf474 VIP 0x106c4817 @insn#128,171,486
+[V376-NAME] #128,171,704 LoadLibraryA s0='WriteFile' s1=None arg0=0x2f6f50 hex0=577269746546696c65000000000000000000000000000000 sen=fn1-068-105bf474
+[V388] ■ bitti: fn1-068-105bf474 · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 73/524: giris fn1-069-105bf839 VIP 0x106c4817 @insn#128,171,714
+[V376-NAME] #128,172,052 LoadLibraryA s0='GetStartupInfoA' s1=None arg0=0x2f6f50 hex0=47657453746172747570496e666f41000000000000000000 sen=fn1-069-105bf839
+[V388] ■ bitti: fn1-069-105bf839 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 74/524: giris fn1-070-105c0670 VIP 0x106c4817 @insn#128,172,062
+[V376-NAME] #128,172,380 LoadLibraryA s0='LoadLibraryExW' s1=None arg0=0x2f6f50 hex0=4c6f61644c69627261727945785700000000000000000000 sen=fn1-070-105c0670
+[V388] ■ bitti: fn1-070-105c0670 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 75/524: giris fn1-071-105c2139 VIP 0x106c4817 @insn#128,172,390
+[V376-NAME] #128,172,948 LoadLibraryA s0='SetLayeredWindowAttributes' s1=None arg0=0x2f6f50 hex0=5365744c61796572656457696e646f774174747269627574 sen=fn1-071-105c2139
+[V388] ■ bitti: fn1-071-105c2139 · minihost-donus-0x042bb000 · 568 insn · isim-oku 27 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 76/524: giris fn1-072-105c29d7 VIP 0x106c4817 @insn#128,172,958
+[V376-NAME] #128,173,076 LoadLibraryA s0='iy8a' s1=None arg0=0x2f6f50 hex0=697938610000000000000000000000000000000000000000 sen=fn1-072-105c29d7
+[V388] ■ bitti: fn1-072-105c29d7 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 77/524: giris fn1-073-105c4990 VIP 0x106c4817 @insn#128,173,086
+[V376-NAME] #128,173,204 LoadLibraryA s0='jWwh' s1=None arg0=0x2f6f50 hex0=6a5777680000000000000000000000000000000000000000 sen=fn1-073-105c4990
+[V388] ■ bitti: fn1-073-105c4990 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 78/524: giris fn1-074-105c80e5 VIP 0x106c4817 @insn#128,173,214
+[V376-NAME] #128,173,332 LoadLibraryA s0='ukSJ' s1=None arg0=0x2f6f50 hex0=756b534a0000000000000000000000000000000000000000 sen=fn1-074-105c80e5
+[V388] ■ bitti: fn1-074-105c80e5 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 79/524: giris fn1-075-105ca1a6 VIP 0x106c4817 @insn#128,173,342
+[V376-NAME] #128,173,580 LoadLibraryA s0='SetCapture' s1=None arg0=0x2f6f50 hex0=536574436170747572650000000000000000000000000000 sen=fn1-075-105ca1a6
+[V388] ■ bitti: fn1-075-105ca1a6 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 80/524: giris fn1-076-105caf56 VIP 0x106c4817 @insn#128,173,590
+[V376-NAME] #128,173,708 LoadLibraryA s0='h_y_' s1=None arg0=0x2f6f50 hex0=685f795f0000000000000000000000000000000000000000 sen=fn1-076-105caf56
+[V388] ■ bitti: fn1-076-105caf56 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 81/524: giris fn1-077-105ccf62 VIP 0x106c4817 @insn#128,173,718
+[V376-NAME] #128,174,116 LoadLibraryA s0='GetModuleFileNameW' s1=None arg0=0x2f6f50 hex0=4765744d6f64756c6546696c654e616d6557000000000000 sen=fn1-077-105ccf62
+[V388] ■ bitti: fn1-077-105ccf62 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 82/524: giris fn1-078-105d12f0 VIP 0x106c4817 @insn#128,174,126
+[V376-NAME] #128,174,324 LoadLibraryA s0='sice.sys' s1=None arg0=0x2f6f50 hex0=736963652e73797300000000000000000000000000000000 sen=fn1-078-105d12f0
+[V388] ■ bitti: fn1-078-105d12f0 · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 83/524: giris fn1-079-105d161c VIP 0x106c4817 @insn#128,174,334
+[V376-NAME] #128,174,612 LoadLibraryA s0='GetLastError' s1=None arg0=0x2f6f50 hex0=4765744c6173744572726f72000000000000000000000000 sen=fn1-079-105d161c
+[V388] ■ bitti: fn1-079-105d161c · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 84/524: giris fn1-080-105d1dc1 VIP 0x106c4817 @insn#128,174,622
+[V376-NAME] #128,175,120 LoadLibraryA s0='GetProcessWindowStation' s1=None arg0=0x2f6f50 hex0=47657450726f6365737357696e646f7753746174696f6e00 sen=fn1-080-105d1dc1
+[V388] ■ bitti: fn1-080-105d1dc1 · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 85/524: giris fn1-081-105d296b VIP 0x106c4817 @insn#128,175,130
+[V376-NAME] #128,175,328 LoadLibraryA s0='HeapFree' s1=None arg0=0x2f6f50 hex0=486561704672656500000000000000000000000000000000 sen=fn1-081-105d296b
+[V388] ■ bitti: fn1-081-105d296b · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 86/524: giris fn1-082-105d2a50 VIP 0x106c4817 @insn#128,175,338
+[V376-NAME] #128,175,616 LoadLibraryA s0='ReadConsoleW' s1=None arg0=0x2f6f50 hex0=52656164436f6e736f6c6557000000000000000000000000 sen=fn1-082-105d2a50
+[V388] ■ bitti: fn1-082-105d2a50 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 87/524: giris fn1-083-105d4a35 VIP 0x106c4817 @insn#128,175,626
+[V376-NAME] #128,175,984 LoadLibraryA s0='CreateDirectoryA' s1=None arg0=0x2f6f50 hex0=4372656174654469726563746f7279410000000000000000 sen=fn1-083-105d4a35
+[V388] ■ bitti: fn1-083-105d4a35 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 88/524: giris fn1-084-105d513d VIP 0x106c4817 @insn#128,175,994
+[V376-NAME] #128,176,312 LoadLibraryA s0='GetWindowLongW' s1=None arg0=0x2f6f50 hex0=47657457696e646f774c6f6e675700000000000000000000 sen=fn1-084-105d513d
+[V388] ■ bitti: fn1-084-105d513d · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 89/524: giris fn1-085-105d5901 VIP 0x106c4817 @insn#128,176,322
+[V376-NAME] #128,176,760 LoadLibraryA s0='GetSystemDefaultLCID' s1=None arg0=0x2f6f50 hex0=47657453797374656d44656661756c744c43494400000000 sen=fn1-085-105d5901
+[V388] ■ bitti: fn1-085-105d5901 · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 90/524: giris fn1-086-105d73ad VIP 0x106c4817 @insn#128,176,770
+[V376-NAME] #128,176,888 LoadLibraryA s0='t$ZA' s1=None arg0=0x2f6f50 hex0=74245a410000000000000000000000000000000000000000 sen=fn1-086-105d73ad
+[V388] ■ bitti: fn1-086-105d73ad · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 91/524: giris fn1-087-105d7e3c VIP 0x106c4817 @insn#128,176,898
+[V376-NAME] #128,177,436 LoadLibraryA s0='QueryPerformanceFrequency' s1=None arg0=0x2f6f50 hex0=5175657279506572666f726d616e63654672657175656e63 sen=fn1-087-105d7e3c
+[V388] ■ bitti: fn1-087-105d7e3c · minihost-donus-0x042bb000 · 548 insn · isim-oku 26 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 92/524: giris fn1-088-105dace3 VIP 0x106c4817 @insn#128,177,446
+[V376-NAME] #128,177,844 LoadLibraryA s0='EnumResourceNamesA' s1=None arg0=0x2f6f50 hex0=456e756d5265736f757263654e616d657341000000000000 sen=fn1-088-105dace3
+[V388] ■ bitti: fn1-088-105dace3 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 93/524: giris fn1-089-105db4ee VIP 0x106c4817 @insn#128,177,854
+[V376-NAME] #128,178,092 LoadLibraryA s0='GlobalFree' s1=None arg0=0x2f6f50 hex0=476c6f62616c467265650000000000000000000000000000 sen=fn1-089-105db4ee
+[V388] ■ bitti: fn1-089-105db4ee · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 94/524: giris fn1-090-105dc606 VIP 0x106c4817 @insn#128,178,102
+[V376-NAME] #128,178,440 LoadLibraryA s0='TrackMouseEvent' s1=None arg0=0x2f6f50 hex0=547261636b4d6f7573654576656e74000000000000000000 sen=fn1-090-105dc606
+[V388] ■ bitti: fn1-090-105dc606 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 95/524: giris fn1-091-105df5f7 VIP 0x106c4817 @insn#128,178,450
+[V376-NAME] #128,178,848 LoadLibraryA s0='EnumResourceTypesW' s1=None arg0=0x2f6f50 hex0=456e756d5265736f75726365547970657357000000000000 sen=fn1-091-105df5f7
+[V388] ■ bitti: fn1-091-105df5f7 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 96/524: giris fn1-092-105e0e31 VIP 0x106c4817 @insn#128,178,858
+[V376-NAME] #128,179,196 LoadLibraryA s0='GetThreadLocale' s1=None arg0=0x2f6f50 hex0=4765745468726561644c6f63616c65000000000000000000 sen=fn1-092-105e0e31
+[V388] ■ bitti: fn1-092-105e0e31 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 97/524: giris fn1-093-105e1d1b VIP 0x106c4817 @insn#128,179,206
+[V376-NAME] #128,179,464 LoadLibraryA s0='CreateFileW' s1=None arg0=0x2f6f50 hex0=43726561746546696c655700000000000000000000000000 sen=fn1-093-105e1d1b
+[V388] ■ bitti: fn1-093-105e1d1b · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 98/524: giris fn1-094-105e2d6f VIP 0x106c4817 @insn#128,179,474
+[V376-NAME] #128,179,772 LoadLibraryA s0='Thread32First' s1=None arg0=0x2f6f50 hex0=546872656164333246697273740000000000000000000000 sen=fn1-094-105e2d6f
+[V388] ■ bitti: fn1-094-105e2d6f · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 99/524: giris fn1-095-105e2f50 VIP 0x106c4817 @insn#128,179,782
+[V376-NAME] #128,180,040 LoadLibraryA s0='ExitProcess' s1=None arg0=0x2f6f50 hex0=4578697450726f6365737300000000000000000000000000 sen=fn1-095-105e2f50
+[V388] ■ bitti: fn1-095-105e2f50 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 100/524: giris fn1-096-105e3cb2 VIP 0x106c4817 @insn#128,180,050
+[V376-NAME] #128,180,488 LoadLibraryA s0='LeaveCriticalSection' s1=None arg0=0x2f6f50 hex0=4c65617665437269746963616c53656374696f6e00000000 sen=fn1-096-105e3cb2
+[V388] ■ bitti: fn1-096-105e3cb2 · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 101/524: giris fn1-097-105e7d0a VIP 0x106c4817 @insn#128,180,498
+[V376-NAME] #128,180,616 LoadLibraryA s0='JZmc' s1=None arg0=0x2f6f50 hex0=4a5a6d630000000000000000000000000000000000000000 sen=fn1-097-105e7d0a
+[V388] ■ bitti: fn1-097-105e7d0a · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 102/524: giris fn1-098-105e9590 VIP 0x106c4817 @insn#128,180,626
+[V376-NAME] #128,180,944 LoadLibraryA s0='GetLocaleInfoA' s1=None arg0=0x2f6f50 hex0=4765744c6f63616c65496e666f4100000000000000000000 sen=fn1-098-105e9590
+[V388] ■ bitti: fn1-098-105e9590 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 103/524: giris fn1-099-105edad7 VIP 0x106c4817 @insn#128,180,954
+[V376-NAME] #128,181,132 LoadLibraryA s0='NtClose' s1=None arg0=0x2f6f50 hex0=4e74436c6f73650000000000000000000000000000000000 sen=fn1-099-105edad7
+[V388] ■ bitti: fn1-099-105edad7 · minihost-donus-0x042bb000 · 188 insn · isim-oku 8 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 104/524: giris fn1-100-105ee78a VIP 0x106c4817 @insn#128,181,142
+[V376-NAME] #128,181,420 LoadLibraryA s0='GetConsoleCP' s1=None arg0=0x2f6f50 hex0=476574436f6e736f6c654350000000000000000000000000 sen=fn1-100-105ee78a
+[V388] ■ bitti: fn1-100-105ee78a · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 105/524: giris fn1-101-105ee7a9 VIP 0x106c4817 @insn#128,181,430
+[V376-NAME] #128,181,708 LoadLibraryA s0='LoadResource' s1=None arg0=0x2f6f50 hex0=4c6f61645265736f75726365000000000000000000000000 sen=fn1-101-105ee7a9
+[V388] ■ bitti: fn1-101-105ee7a9 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 106/524: giris fn1-102-105eeee3 VIP 0x106c4817 @insn#128,181,718
+[V376-NAME] #128,182,076 LoadLibraryA s0='UnregisterClassA' s1=None arg0=0x2f6f50 hex0=556e7265676973746572436c617373410000000000000000 sen=fn1-102-105eeee3
+[V388] ■ bitti: fn1-102-105eeee3 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 107/524: giris fn1-103-105ef825 VIP 0x106c4817 @insn#128,182,086
+[V376-NAME] #128,182,424 LoadLibraryA s0='CompareStringEx' s1=None arg0=0x2f6f50 hex0=436f6d70617265537472696e674578000000000000000000 sen=fn1-103-105ef825
+[V388] ■ bitti: fn1-103-105ef825 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 108/524: giris fn1-104-105f3d43 VIP 0x106c4817 @insn#128,182,434
+[V376-NAME] #128,182,972 LoadLibraryA s0='DisableThreadLibraryCalls' s1=None arg0=0x2f6f50 hex0=44697361626c655468726561644c69627261727943616c6c sen=fn1-104-105f3d43
+[V388] ■ bitti: fn1-104-105f3d43 · minihost-donus-0x042bb000 · 548 insn · isim-oku 26 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 109/524: giris fn1-105-105f480b VIP 0x106c4817 @insn#128,182,982
+[V376-NAME] #128,183,200 LoadLibraryA s0='HeapAlloc' s1=None arg0=0x2f6f50 hex0=48656170416c6c6f63000000000000000000000000000000 sen=fn1-105-105f480b
+[V388] ■ bitti: fn1-105-105f480b · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 110/524: giris fn1-106-105f588b VIP 0x106c4817 @insn#128,183,210
+[V376-NAME] #128,183,748 LoadLibraryA s0='InterlockedPushEntrySList' s1=None arg0=0x2f6f50 hex0=496e7465726c6f636b656450757368456e747279534c6973 sen=fn1-106-105f588b
+[V388] ■ bitti: fn1-106-105f588b · minihost-donus-0x042bb000 · 548 insn · isim-oku 26 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 111/524: giris fn1-107-105f6013 VIP 0x106c4817 @insn#128,183,758
+[V376-NAME] #128,184,036 LoadLibraryA s0='LCMapStringA' s1=None arg0=0x2f6f50 hex0=4c434d6170537472696e6741000000000000000000000000 sen=fn1-107-105f6013
+[V388] ■ bitti: fn1-107-105f6013 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 112/524: giris fn1-108-105fa42a VIP 0x106c4817 @insn#128,184,046
+[V376-NAME] #128,184,324 LoadLibraryA s0='UpdateWindow' s1=None arg0=0x2f6f50 hex0=55706461746557696e646f77000000000000000000000000 sen=fn1-108-105fa42a
+[V388] ■ bitti: fn1-108-105fa42a · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 113/524: giris fn1-109-105fa5a2 VIP 0x106c4817 @insn#128,184,334
+[V376-NAME] #128,184,952 LoadLibraryA s0='D3D11CreateDeviceAndSwapChain' s1=None arg0=0x2f6f50 hex0=4433443131437265617465446576696365416e6453776170 sen=fn1-109-105fa5a2
+[V388] ■ bitti: fn1-109-105fa5a2 · minihost-donus-0x042bb000 · 628 insn · isim-oku 30 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 114/524: giris fn1-110-105ff810 VIP 0x106c4817 @insn#128,184,962
+[V376-NAME] #128,185,220 LoadLibraryA s0='TlsSetValue' s1=None arg0=0x2f6f50 hex0=546c7353657456616c756500000000000000000000000000 sen=fn1-110-105ff810
+[V388] ■ bitti: fn1-110-105ff810 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 115/524: giris fn1-111-10600d79 VIP 0x106c4817 @insn#128,185,230
+[V376-NAME] #128,185,468 LoadLibraryA s0='dwmapi.dll' s1=None arg0=0x2f6f50 hex0=64776d6170692e646c6c0000000000000000000000000000 sen=fn1-111-10600d79
+[V388] ■ bitti: fn1-111-10600d79 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 116/524: giris fn1-112-10601485 VIP 0x106c4817 @insn#128,185,478
+[V376-NAME] #128,185,596 LoadLibraryA s0='hDwA' s1=None arg0=0x2f6f50 hex0=684477410000000000000000000000000000000000000000 sen=fn1-112-10601485
+[V388] ■ bitti: fn1-112-10601485 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 117/524: giris fn1-113-10603bfe VIP 0x106c4817 @insn#128,185,606
+[V376-NAME] #128,185,724 LoadLibraryA s0='aie5' s1=None arg0=0x2f6f50 hex0=616965350000000000000000000000000000000000000000 sen=fn1-113-10603bfe
+[V388] ■ bitti: fn1-113-10603bfe · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 118/524: giris fn1-114-10604c2b VIP 0x106c4817 @insn#128,185,734
+[V376-NAME] #128,185,992 LoadLibraryA s0='ExitProcess' s1=None arg0=0x2f6f50 hex0=4578697450726f6365737300000000000000000000000000 sen=fn1-114-10604c2b
+[V388] ■ bitti: fn1-114-10604c2b · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 119/524: giris fn1-115-106053cb VIP 0x106c4817 @insn#128,186,002
+[V376-NAME] #128,186,420 LoadLibraryA s0='EnumDisplayMonitors' s1=None arg0=0x2f6f50 hex0=456e756d446973706c61794d6f6e69746f72730000000000 sen=fn1-115-106053cb
+[V388] ■ bitti: fn1-115-106053cb · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 120/524: giris fn1-116-10605f44 VIP 0x106c4817 @insn#128,186,430
+[V376-NAME] #128,186,908 LoadLibraryA s0='GetProcessAffinityMask' s1=None arg0=0x2f6f50 hex0=47657450726f63657373416666696e6974794d61736b0000 sen=fn1-116-10605f44
+[V388] ■ bitti: fn1-116-10605f44 · minihost-donus-0x042bb000 · 488 insn · isim-oku 23 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 121/524: giris fn1-117-10606d7c VIP 0x106c4817 @insn#128,186,918
+[V376-NAME] #128,187,356 LoadLibraryA s0='InterlockedDecrement' s1=None arg0=0x2f6f50 hex0=496e7465726c6f636b656444656372656d656e7400000000 sen=fn1-117-10606d7c
+[V388] ■ bitti: fn1-117-10606d7c · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 122/524: giris fn1-118-10606d91 VIP 0x106c4817 @insn#128,187,366
+[V376-NAME] #128,187,704 LoadLibraryA s0='WTSSendMessageW' s1=None arg0=0x2f6f50 hex0=57545353656e644d65737361676557000000000000000000 sen=fn1-118-10606d91
+[V388] ■ bitti: fn1-118-10606d91 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 123/524: giris fn1-119-106086db VIP 0x106c4817 @insn#128,187,714
+[V376-NAME] #128,187,932 LoadLibraryA s0='syser.sys' s1=None arg0=0x2f6f50 hex0=73797365722e737973000000000000000000000000000000 sen=fn1-119-106086db
+[V388] ■ bitti: fn1-119-106086db · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 124/524: giris fn1-120-10609680 VIP 0x106c4817 @insn#128,187,942
+[V376-NAME] #128,188,060 LoadLibraryA s0='Ag_.' s1=None arg0=0x2f6f50 hex0=41675f2e0000000000000000000000000000000000000000 sen=fn1-120-10609680
+[V388] ■ bitti: fn1-120-10609680 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 125/524: giris fn1-121-1060b593 VIP 0x106c4817 @insn#128,188,070
+[V376-NAME] #128,188,328 LoadLibraryA s0='VirtualFree' s1=None arg0=0x2f6f50 hex0=5669727475616c4672656500000000000000000000000000 sen=fn1-121-1060b593
+[V388] ■ bitti: fn1-121-1060b593 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 126/524: giris fn1-122-1060e517 VIP 0x106c4817 @insn#128,188,338
+[V376-NAME] #128,188,796 LoadLibraryA s0='FlushInstructionCache' s1=None arg0=0x2f6f50 hex0=466c757368496e737472756374696f6e4361636865000000 sen=fn1-122-1060e517
+[V388] ■ bitti: fn1-122-1060e517 · minihost-donus-0x042bb000 · 468 insn · isim-oku 22 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 127/524: giris fn1-123-1060f1c2 VIP 0x106c4817 @insn#128,188,806
+[V376-NAME] #128,189,084 LoadLibraryA s0='ResumeThread' s1=None arg0=0x2f6f50 hex0=526573756d65546872656164000000000000000000000000 sen=fn1-123-1060f1c2
+[V388] ■ bitti: fn1-123-1060f1c2 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 128/524: giris fn1-124-1060fd2c VIP 0x106c4817 @insn#128,189,094
+[V376-NAME] #128,189,372 LoadLibraryA s0='GetCursorPos' s1=None arg0=0x2f6f50 hex0=476574437572736f72506f73000000000000000000000000 sen=fn1-124-1060fd2c
+[V388] ■ bitti: fn1-124-1060fd2c · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 129/524: giris fn1-125-1060fd6a VIP 0x106c4817 @insn#128,189,382
+[V376-NAME] #128,189,640 LoadLibraryA s0='FreeLibrary' s1=None arg0=0x2f6f50 hex0=467265654c69627261727900000000000000000000000000 sen=fn1-125-1060fd6a
+[V388] ■ bitti: fn1-125-1060fd6a · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 130/524: giris fn1-126-1060fe0d VIP 0x106c4817 @insn#128,189,650
+[V376-NAME] #128,189,908 LoadLibraryA s0='CreateFileA' s1=None arg0=0x2f6f50 hex0=43726561746546696c654100000000000000000000000000 sen=fn1-126-1060fe0d
+[V388] ■ bitti: fn1-126-1060fe0d · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 131/524: giris fn1-127-10613a9c VIP 0x106c4817 @insn#128,189,918
+[V376-NAME] #128,190,176 LoadLibraryA s0='CreateFileW' s1=None arg0=0x2f6f50 hex0=43726561746546696c655700000000000000000000000000 sen=fn1-127-10613a9c
+[V388] ■ bitti: fn1-127-10613a9c · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 132/524: giris fn1-128-10613ebb VIP 0x106c4817 @insn#128,190,186
+[V376-NAME] #128,190,344 LoadLibraryA s0='IwO80H' s1=None arg0=0x2f6f50 hex0=49774f383048000000000000000000000000000000000000 sen=fn1-128-10613ebb
+[V388] ■ bitti: fn1-128-10613ebb · minihost-donus-0x042bb000 · 168 insn · isim-oku 7 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 133/524: giris fn1-129-106141bb VIP 0x106c4817 @insn#128,190,354
+[V376-NAME] #128,190,672 LoadLibraryA s0='GetProcAddress' s1=None arg0=0x2f6f50 hex0=47657450726f634164647265737300000000000000000000 sen=fn1-129-106141bb
+[V388] ■ bitti: fn1-129-106141bb · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 134/524: giris fn1-130-10614627 VIP 0x106c4817 @insn#128,190,682
+[V376-NAME] #128,191,020 LoadLibraryA s0='WindowFromPoint' s1=None arg0=0x2f6f50 hex0=57696e646f7746726f6d506f696e74000000000000000000 sen=fn1-130-10614627
+[V388] ■ bitti: fn1-130-10614627 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 135/524: giris fn1-131-1061627f VIP 0x106c4817 @insn#128,191,030
+[V376-NAME] #128,191,348 LoadLibraryA s0='GetWindowLongA' s1=None arg0=0x2f6f50 hex0=47657457696e646f774c6f6e674100000000000000000000 sen=fn1-131-1061627f
+[V388] ■ bitti: fn1-131-1061627f · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 136/524: giris fn1-132-106162c7 VIP 0x106c4817 @insn#128,191,358
+[V376-NAME] #128,191,636 LoadLibraryA s0='GetTickCount' s1=None arg0=0x2f6f50 hex0=4765745469636b436f756e74000000000000000000000000 sen=fn1-132-106162c7
+[V388] ■ bitti: fn1-132-106162c7 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 137/524: giris fn1-133-10616413 VIP 0x106c4817 @insn#128,191,646
+[V376-NAME] #128,192,084 LoadLibraryA s0='GetFileAttributesExW' s1=None arg0=0x2f6f50 hex0=47657446696c654174747269627574657345785700000000 sen=fn1-133-10616413
+[V388] ■ bitti: fn1-133-10616413 · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 138/524: giris fn1-134-106165e7 VIP 0x106c4817 @insn#128,192,094
+[V376-NAME] #128,192,392 LoadLibraryA s0='ImmGetContext' s1=None arg0=0x2f6f50 hex0=496d6d476574436f6e746578740000000000000000000000 sen=fn1-134-106165e7
+[V388] ■ bitti: fn1-134-106165e7 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 139/524: giris fn1-135-10617f28 VIP 0x106c4817 @insn#128,192,402
+[V376-NAME] #128,192,820 LoadLibraryA s0='GetCurrentProcessId' s1=None arg0=0x2f6f50 hex0=47657443757272656e7450726f6365737349640000000000 sen=fn1-135-10617f28
+[V388] ■ bitti: fn1-135-10617f28 · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 140/524: giris fn1-136-10619b77 VIP 0x106c4817 @insn#128,192,830
+[V376-NAME] #128,193,288 LoadLibraryA s0='WaitForSingleObjectEx' s1=None arg0=0x2f6f50 hex0=57616974466f7253696e676c654f626a6563744578000000 sen=fn1-136-10619b77
+[V388] ■ bitti: fn1-136-10619b77 · minihost-donus-0x042bb000 · 468 insn · isim-oku 22 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 141/524: giris fn1-137-1061ae28 VIP 0x106c4817 @insn#128,193,298
+[V376-NAME] #128,193,416 LoadLibraryA s0='pou9' s1=None arg0=0x2f6f50 hex0=706f75390000000000000000000000000000000000000000 sen=fn1-137-1061ae28
+[V388] ■ bitti: fn1-137-1061ae28 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 142/524: giris fn1-138-1061cbc6 VIP 0x106c4817 @insn#128,193,426
+[V376-NAME] #128,193,544 LoadLibraryA s0='Zbbb' s1=None arg0=0x2f6f50 hex0=5a6262620000000000000000000000000000000000000000 sen=fn1-138-1061cbc6
+[V388] ■ bitti: fn1-138-1061cbc6 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 143/524: giris fn1-139-1061fae2 VIP 0x106c4817 @insn#128,193,554
+[V376-NAME] #128,194,052 LoadLibraryA s0='GetSystemTimeAsFileTime' s1=None arg0=0x2f6f50 hex0=47657453797374656d54696d65417346696c6554696d6500 sen=fn1-139-1061fae2
+[V388] ■ bitti: fn1-139-1061fae2 · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 144/524: giris fn1-140-1061fd0a VIP 0x106c4817 @insn#128,194,062
+[V376-NAME] #128,194,260 LoadLibraryA s0='TlsAlloc' s1=None arg0=0x2f6f50 hex0=546c73416c6c6f6300000000000000000000000000000000 sen=fn1-140-1061fd0a
+[V388] ■ bitti: fn1-140-1061fd0a · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 145/524: giris fn1-141-1061fdeb VIP 0x106c4817 @insn#128,194,270
+[V376-NAME] #128,194,648 LoadLibraryA s0='Shell_NotifyIconA' s1=None arg0=0x2f6f50 hex0=5368656c6c5f4e6f7469667949636f6e4100000000000000 sen=fn1-141-1061fdeb
+[V388] ■ bitti: fn1-141-1061fdeb · minihost-donus-0x042bb000 · 388 insn · isim-oku 18 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 146/524: giris fn1-142-10623c80 VIP 0x106c4817 @insn#128,194,658
+[V376-NAME] #128,194,776 LoadLibraryA s0='hGcy' s1=None arg0=0x2f6f50 hex0=684763790000000000000000000000000000000000000000 sen=fn1-142-10623c80
+[V388] ■ bitti: fn1-142-10623c80 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 147/524: giris fn1-143-10623f63 VIP 0x106c4817 @insn#128,194,786
+[V376-NAME] #128,195,004 LoadLibraryA s0='FindClose' s1=None arg0=0x2f6f50 hex0=46696e64436c6f7365000000000000000000000000000000 sen=fn1-143-10623f63
+[V388] ■ bitti: fn1-143-10623f63 · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 148/524: giris fn1-144-10624ee9 VIP 0x106c4817 @insn#128,195,014
+[V376-NAME] #128,195,212 LoadLibraryA s0='ReadFile' s1=None arg0=0x2f6f50 hex0=5265616446696c6500000000000000000000000000000000 sen=fn1-144-10624ee9
+[V388] ■ bitti: fn1-144-10624ee9 · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 149/524: giris fn1-145-1062819a VIP 0x106c4817 @insn#128,195,222
+[V376-NAME] #128,195,700 LoadLibraryA s0='EnumResourceLanguagesA' s1=None arg0=0x2f6f50 hex0=456e756d5265736f757263654c616e677561676573410000 sen=fn1-145-1062819a
+[V388] ■ bitti: fn1-145-1062819a · minihost-donus-0x042bb000 · 488 insn · isim-oku 23 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 150/524: giris fn1-146-106283ac VIP 0x106c4817 @insn#128,195,710
+[V376-NAME] #128,196,088 LoadLibraryA s0='GetCurrentProcess' s1=None arg0=0x2f6f50 hex0=47657443757272656e7450726f6365737300000000000000 sen=fn1-146-106283ac
+[V388] ■ bitti: fn1-146-106283ac · minihost-donus-0x042bb000 · 388 insn · isim-oku 18 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 151/524: giris fn1-147-10628e71 VIP 0x106c4817 @insn#128,196,098
+[V376-NAME] #128,196,496 LoadLibraryA s0='GetCurrentThreadId' s1=None arg0=0x2f6f50 hex0=47657443757272656e745468726561644964000000000000 sen=fn1-147-10628e71
+[V388] ■ bitti: fn1-147-10628e71 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 152/524: giris fn1-148-10629228 VIP 0x106c4817 @insn#128,196,506
+[V376-NAME] #128,196,624 LoadLibraryA s0='l_QZ' s1=None arg0=0x2f6f50 hex0=6c5f515a0000000000000000000000000000000000000000 sen=fn1-148-10629228
+[V388] ■ bitti: fn1-148-10629228 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 153/524: giris fn1-149-1062a9f3 VIP 0x106c4817 @insn#128,196,634
+[V376-NAME] #128,196,752 LoadLibraryA s0='a1tk' s1=None arg0=0x2f6f50 hex0=6131746b0000000000000000000000000000000000000000 sen=fn1-149-1062a9f3
+[V388] ■ bitti: fn1-149-1062a9f3 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 154/524: giris fn1-150-1062b8cf VIP 0x106c4817 @insn#128,196,762
+[V376-NAME] #128,196,880 LoadLibraryA s0='AISA' s1=None arg0=0x2f6f50 hex0=414953410000000000000000000000000000000000000000 sen=fn1-150-1062b8cf
+[V388] ■ bitti: fn1-150-1062b8cf · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 155/524: giris fn1-151-1062b9c8 VIP 0x106c4817 @insn#128,196,890
+[V376-NAME] #128,197,148 LoadLibraryA s0='HeapReAlloc' s1=None arg0=0x2f6f50 hex0=486561705265416c6c6f6300000000000000000000000000 sen=fn1-151-1062b9c8
+[V388] ■ bitti: fn1-151-1062b9c8 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 156/524: giris fn1-152-10645145 VIP 0x106c4817 @insn#128,197,158
+[V376-NAME] #128,197,276 LoadLibraryA s0='U8-Q' s1=None arg0=0x2f6f50 hex0=55382d510000000000000000000000000000000000000000 sen=fn1-152-10645145
+[V388] ■ bitti: fn1-152-10645145 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 157/524: giris fn1-153-10648ae8 VIP 0x106c4817 @insn#128,197,286
+[V376-NAME] #128,197,404 LoadLibraryA s0='Hkt2' s1=None arg0=0x2f6f50 hex0=486b74320000000000000000000000000000000000000000 sen=fn1-153-10648ae8
+[V388] ■ bitti: fn1-153-10648ae8 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 158/524: giris fn1-154-10663111 VIP 0x106c4817 @insn#128,197,414
+[V376-NAME] #128,197,532 LoadLibraryA s0='YNAH' s1=None arg0=0x2f6f50 hex0=594e41480000000000000000000000000000000000000000 sen=fn1-154-10663111
+[V388] ■ bitti: fn1-154-10663111 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 159/524: giris fn1-155-10664685 VIP 0x106c4817 @insn#128,197,542
+[V376-NAME] #128,197,660 LoadLibraryA s0='mu6u' s1=None arg0=0x2f6f50 hex0=6d7536750000000000000000000000000000000000000000 sen=fn1-155-10664685
+[V388] ■ bitti: fn1-155-10664685 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 160/524: giris fn1-156-10677446 VIP 0x106c4817 @insn#128,197,670
+[V376-NAME] #128,197,808 LoadLibraryA s0='Fz_Ym' s1=None arg0=0x2f6f50 hex0=467a5f596d00000000000000000000000000000000000000 sen=fn1-156-10677446
+[V388] ■ bitti: fn1-156-10677446 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 161/524: giris fn1-157-106779d6 VIP 0x106c4817 @insn#128,197,818
+[V376-NAME] #128,197,936 LoadLibraryA s0='QxkT' s1=None arg0=0x2f6f50 hex0=51786b540000000000000000000000000000000000000000 sen=fn1-157-106779d6
+[V388] ■ bitti: fn1-157-106779d6 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 162/524: giris fn1-158-10684b30 VIP 0x106c4817 @insn#128,197,946
+[V376-NAME] #128,198,084 LoadLibraryA s0='JYSHT' s1=None arg0=0x2f6f50 hex0=4a5953485400000000000000000000000000000000000000 sen=fn1-158-10684b30
+[V388] ■ bitti: fn1-158-10684b30 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 163/524: giris fn1-159-10687570 VIP 0x106c4817 @insn#128,198,094
+[V376-NAME] #128,198,212 LoadLibraryA s0='ggUw' s1=None arg0=0x2f6f50 hex0=676755770000000000000000000000000000000000000000 sen=fn1-159-10687570
+[V388] ■ bitti: fn1-159-10687570 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 164/524: giris fn1-160-106923f4 VIP 0x106c4817 @insn#128,198,222
+[V376-NAME] #128,198,360 LoadLibraryA s0='jaXFU' s1=None arg0=0x2f6f50 hex0=6a6158465500000000000000000000000000000000000000 sen=fn1-160-106923f4
+[V388] ■ bitti: fn1-160-106923f4 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 165/524: giris fn1-161-1069cbbf VIP 0x106c4817 @insn#128,198,370
+[V376-NAME] #128,198,508 LoadLibraryA s0='GetDC' s1=None arg0=0x2f6f50 hex0=476574444300000000000000000000000000000000000000 sen=fn1-161-1069cbbf
+[V388] ■ bitti: fn1-161-1069cbbf · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 166/524: giris fn1-162-1069dcd2 VIP 0x106c4817 @insn#128,198,518
+[V376-NAME] #128,198,816 LoadLibraryA s0='FindNextFileA' s1=None arg0=0x2f6f50 hex0=46696e644e65787446696c65410000000000000000000000 sen=fn1-162-1069dcd2
+[V388] ■ bitti: fn1-162-1069dcd2 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 167/524: giris fn1-163-1069e236 VIP 0x106c4817 @insn#128,198,826
+[V376-NAME] #128,198,944 LoadLibraryA s0='BpjH' s1=None arg0=0x2f6f50 hex0=42706a480000000000000000000000000000000000000000 sen=fn1-163-1069e236
+[V388] ■ bitti: fn1-163-1069e236 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 168/524: giris fn1-164-1069f2f6 VIP 0x106c4817 @insn#128,198,954
+[V376-NAME] #128,199,392 LoadLibraryA s0='LeaveCriticalSection' s1=None arg0=0x2f6f50 hex0=4c65617665437269746963616c53656374696f6e00000000 sen=fn1-164-1069f2f6
+[V388] ■ bitti: fn1-164-1069f2f6 · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 169/524: giris fn1-165-1069f3b0 VIP 0x106c4817 @insn#128,199,402
+[V376-NAME] #128,199,760 LoadLibraryA s0='TerminateProcess' s1=None arg0=0x2f6f50 hex0=5465726d696e61746550726f636573730000000000000000 sen=fn1-165-1069f3b0
+[V388] ■ bitti: fn1-165-1069f3b0 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 170/524: giris fn1-166-106a2a13 VIP 0x106c4817 @insn#128,199,770
+[V376-NAME] #128,200,168 LoadLibraryA s0='GetModuleHandleExW' s1=None arg0=0x2f6f50 hex0=4765744d6f64756c6548616e646c65457857000000000000 sen=fn1-166-106a2a13
+[V388] ■ bitti: fn1-166-106a2a13 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 171/524: giris fn1-167-106a544a VIP 0x106c4817 @insn#128,200,178
+[V376-NAME] #128,200,496 LoadLibraryA s0='GetProcAddress' s1=None arg0=0x2f6f50 hex0=47657450726f634164647265737300000000000000000000 sen=fn1-167-106a544a
+[V388] ■ bitti: fn1-167-106a544a · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 172/524: giris fn1-168-106a65fc VIP 0x106c4817 @insn#128,200,506
+[V376-NAME] #128,200,804 LoadLibraryA s0='LCMapStringEx' s1=None arg0=0x2f6f50 hex0=4c434d6170537472696e6745780000000000000000000000 sen=fn1-168-106a65fc
+[V388] ■ bitti: fn1-168-106a65fc · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 173/524: giris fn1-169-106a6fba VIP 0x106c4817 @insn#128,200,814
+[V376-NAME] #128,201,592 LoadLibraryA s0='InitializeCriticalSectionAndSpinCount' s1=None arg0=0x2f6f50 hex0=496e697469616c697a65437269746963616c53656374696f sen=fn1-169-106a6fba
+[V388] ■ bitti: fn1-169-106a6fba · minihost-donus-0x042bb000 · 788 insn · isim-oku 38 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 174/524: giris fn1-170-106a929b VIP 0x106c4817 @insn#128,201,602
+[V376-NAME] #128,201,740 LoadLibraryA s0='o2LsI' s1=None arg0=0x2f6f50 hex0=6f324c734900000000000000000000000000000000000000 sen=fn1-170-106a929b
+[V388] ■ bitti: fn1-170-106a929b · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 175/524: giris fn1-171-106a93f2 VIP 0x106c4817 @insn#128,201,750
+[V376-NAME] #128,202,068 LoadLibraryA s0='GetConsoleMode' s1=None arg0=0x2f6f50 hex0=476574436f6e736f6c654d6f646500000000000000000000 sen=fn1-171-106a93f2
+[V388] ■ bitti: fn1-171-106a93f2 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 176/524: giris fn1-172-106a9a0e VIP 0x106c4817 @insn#128,202,078
+[V376-NAME] #128,202,576 LoadLibraryA s0='SetEnvironmentVariableW' s1=None arg0=0x2f6f50 hex0=536574456e7669726f6e6d656e745661726961626c655700 sen=fn1-172-106a9a0e
+[V388] ■ bitti: fn1-172-106a9a0e · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 177/524: giris fn1-173-106ab8bf VIP 0x106c4817 @insn#128,202,586
+[V376-NAME] #128,203,184 LoadLibraryA s0='DwmExtendFrameIntoClientArea' s1=None arg0=0x2f6f50 hex0=44776d457874656e644672616d65496e746f436c69656e74 sen=fn1-173-106ab8bf
+[V388] ■ bitti: fn1-173-106ab8bf · minihost-donus-0x042bb000 · 608 insn · isim-oku 29 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 178/524: giris fn1-174-106aba7e VIP 0x106c4817 @insn#128,203,194
+[V376-NAME] #128,203,652 LoadLibraryA s0='ImmSetCandidateWindow' s1=None arg0=0x2f6f50 hex0=496d6d53657443616e64696461746557696e646f77000000 sen=fn1-174-106aba7e
+[V388] ■ bitti: fn1-174-106aba7e · minihost-donus-0x042bb000 · 468 insn · isim-oku 22 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 179/524: giris fn1-175-106adc86 VIP 0x106c4817 @insn#128,203,662
+[V376-NAME] #128,203,980 LoadLibraryA s0='GetStringTypeW' s1=None arg0=0x2f6f50 hex0=476574537472696e67547970655700000000000000000000 sen=fn1-175-106adc86
+[V388] ■ bitti: fn1-175-106adc86 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 180/524: giris fn1-176-106aee3e VIP 0x106c4817 @insn#128,203,990
+[V376-NAME] #128,204,108 LoadLibraryA s0='Qdq5' s1=None arg0=0x2f6f50 hex0=516471350000000000000000000000000000000000000000 sen=fn1-176-106aee3e
+[V388] ■ bitti: fn1-176-106aee3e · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 181/524: giris fn1-177-106b017c VIP 0x106c4817 @insn#128,204,118
+[V376-NAME] #128,204,476 LoadLibraryA s0='GetClipboardData' s1=None arg0=0x2f6f50 hex0=476574436c6970626f617264446174610000000000000000 sen=fn1-177-106b017c
+[V388] ■ bitti: fn1-177-106b017c · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 182/524: giris fn1-178-106b06d5 VIP 0x106c4817 @insn#128,204,486
+[V376-NAME] #128,204,644 LoadLibraryA s0='GetACP' s1=None arg0=0x2f6f50 hex0=476574414350000000000000000000000000000000000000 sen=fn1-178-106b06d5
+[V388] ■ bitti: fn1-178-106b06d5 · minihost-donus-0x042bb000 · 168 insn · isim-oku 7 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 183/524: giris fn1-179-106b06f5 VIP 0x106c4817 @insn#128,204,654
+[V376-NAME] #128,204,992 LoadLibraryA s0='GetLocaleInfoEx' s1=None arg0=0x2f6f50 hex0=4765744c6f63616c65496e666f4578000000000000000000 sen=fn1-179-106b06f5
+[V388] ■ bitti: fn1-179-106b06f5 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 184/524: giris fn1-180-106b1104 VIP 0x106c4817 @insn#128,205,002
+[V376-NAME] #128,205,120 LoadLibraryA s0='a7c7' s1=None arg0=0x2f6f50 hex0=613763370000000000000000000000000000000000000000 sen=fn1-180-106b1104
+[V388] ■ bitti: fn1-180-106b1104 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 185/524: giris fn1-181-106b29e6 VIP 0x106c4817 @insn#128,205,130
+[V376-NAME] #128,205,468 LoadLibraryA s0='GetCommandLineA' s1=None arg0=0x2f6f50 hex0=476574436f6d6d616e644c696e6541000000000000000000 sen=fn1-181-106b29e6
+[V388] ■ bitti: fn1-181-106b29e6 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 186/524: giris fn1-182-106b345a VIP 0x106c4817 @insn#128,205,478
+[V376-NAME] #128,205,816 LoadLibraryA s0='GetCommandLineW' s1=None arg0=0x2f6f50 hex0=476574436f6d6d616e644c696e6557000000000000000000 sen=fn1-182-106b345a
+[V388] ■ bitti: fn1-182-106b345a · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 187/524: giris fn1-183-106b34b6 VIP 0x106c4817 @insn#128,205,826
+[V376-NAME] #128,206,064 LoadLibraryA s0='GetCapture' s1=None arg0=0x2f6f50 hex0=476574436170747572650000000000000000000000000000 sen=fn1-183-106b34b6
+[V388] ■ bitti: fn1-183-106b34b6 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 188/524: giris fn1-184-106b3641 VIP 0x106c4817 @insn#128,206,074
+[V376-NAME] #128,206,512 LoadLibraryA s0='EnterCriticalSection' s1=None arg0=0x2f6f50 hex0=456e746572437269746963616c53656374696f6e00000000 sen=fn1-184-106b3641
+[V388] ■ bitti: fn1-184-106b3641 · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 189/524: giris fn1-185-106b4862 VIP 0x106c4817 @insn#128,206,522
+[V376-NAME] #128,206,640 LoadLibraryA s0='bBYV' s1=None arg0=0x2f6f50 hex0=624259560000000000000000000000000000000000000000 sen=fn1-185-106b4862
+[V388] ■ bitti: fn1-185-106b4862 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 190/524: giris fn1-186-106b682f VIP 0x106c4817 @insn#128,206,650
+[V376-NAME] #128,207,048 LoadLibraryA s0='GetCurrentThreadId' s1=None arg0=0x2f6f50 hex0=47657443757272656e745468726561644964000000000000 sen=fn1-186-106b682f
+[V388] ■ bitti: fn1-186-106b682f · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 191/524: giris fn1-187-106b6a63 VIP 0x106c4817 @insn#128,207,058
+[V376-NAME] #128,207,296 LoadLibraryA s0='USER32.dll' s1=None arg0=0x2f6f50 hex0=5553455233322e646c6c0000000000000000000000000000 sen=fn1-187-106b6a63
+[V388] ■ bitti: fn1-187-106b6a63 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 192/524: giris fn1-188-106ba5a2 VIP 0x106c4817 @insn#128,207,306
+[V376-NAME] #128,207,624 LoadLibraryA s0='GetStringTypeW' s1=None arg0=0x2f6f50 hex0=476574537472696e67547970655700000000000000000000 sen=fn1-188-106ba5a2
+[V388] ■ bitti: fn1-188-106ba5a2 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 193/524: giris fn1-189-106ba9f9 VIP 0x106c4817 @insn#128,207,634
+[V376-NAME] #128,208,132 LoadLibraryA s0='QueryPerformanceCounter' s1=None arg0=0x2f6f50 hex0=5175657279506572666f726d616e6365436f756e74657200 sen=fn1-189-106ba9f9
+[V388] ■ bitti: fn1-189-106ba9f9 · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 194/524: giris fn1-190-106bade4 VIP 0x106c4817 @insn#128,208,142
+[V376-NAME] #128,208,260 LoadLibraryA s0='Ndw.' s1=None arg0=0x2f6f50 hex0=4e64772e0000000000000000000000000000000000000000 sen=fn1-190-106bade4
+[V388] ■ bitti: fn1-190-106bade4 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 195/524: giris fn1-191-106bb4ee VIP 0x106c4817 @insn#128,208,270
+[V376-NAME] #128,208,608 LoadLibraryA s0='FindResourceExA' s1=None arg0=0x2f6f50 hex0=46696e645265736f75726365457841000000000000000000 sen=fn1-191-106bb4ee
+[V388] ■ bitti: fn1-191-106bb4ee · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 196/524: giris fn1-192-106c016d VIP 0x106c4817 @insn#128,208,618
+[V376-NAME] #128,208,736 LoadLibraryA s0='tG-2' s1=None arg0=0x2f6f50 hex0=74472d320000000000000000000000000000000000000000 sen=fn1-192-106c016d
+[V388] ■ bitti: fn1-192-106c016d · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 197/524: giris fn1-193-106c3492 VIP 0x106c4817 @insn#128,208,746
+[V376-NAME] #128,208,944 LoadLibraryA s0='HeapSize' s1=None arg0=0x2f6f50 hex0=4865617053697a6500000000000000000000000000000000 sen=fn1-193-106c3492
+[V388] ■ bitti: fn1-193-106c3492 · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 198/524: giris fn1-194-106c5caf VIP 0x106c4817 @insn#128,208,954
+[V376-NAME] #128,209,072 LoadLibraryA s0='b2I4' s1=None arg0=0x2f6f50 hex0=623249340000000000000000000000000000000000000000 sen=fn1-194-106c5caf
+[V388] ■ bitti: fn1-194-106c5caf · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 199/524: giris fn1-195-106c72a2 VIP 0x106c4817 @insn#128,209,082
+[V376-NAME] #128,209,440 LoadLibraryA s0='FindFirstFileExW' s1=None arg0=0x2f6f50 hex0=46696e64466972737446696c654578570000000000000000 sen=fn1-195-106c72a2
+[V388] ■ bitti: fn1-195-106c72a2 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 200/524: giris fn1-196-106c748c VIP 0x106c4817 @insn#128,209,450
+[V376-NAME] #128,209,708 LoadLibraryA s0='SHELL32.dll' s1=None arg0=0x2f6f50 hex0=5348454c4c33322e646c6c00000000000000000000000000 sen=fn1-196-106c748c
+[V388] ■ bitti: fn1-196-106c748c · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 201/524: giris fn1-197-106c8812 VIP 0x106c4817 @insn#128,209,718
+[V376-NAME] #128,209,956 LoadLibraryA s0='OpenThread' s1=None arg0=0x2f6f50 hex0=4f70656e5468726561640000000000000000000000000000 sen=fn1-197-106c8812
+[V388] ■ bitti: fn1-197-106c8812 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 202/524: giris fn1-198-106c8fb2 VIP 0x106c4817 @insn#128,209,966
+[V376-NAME] #128,210,084 LoadLibraryA s0='KsYo' s1=None arg0=0x2f6f50 hex0=4b73596f0000000000000000000000000000000000000000 sen=fn1-198-106c8fb2
+[V388] ■ bitti: fn1-198-106c8fb2 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 203/524: giris fn1-199-106cb97f VIP 0x106c4817 @insn#128,210,094
+[V376-NAME] #128,210,212 LoadLibraryA s0='ErG-' s1=None arg0=0x2f6f50 hex0=4572472d0000000000000000000000000000000000000000 sen=fn1-199-106cb97f
+[V388] ■ bitti: fn1-199-106cb97f · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 204/524: giris fn1-200-106cd6e9 VIP 0x106c4817 @insn#128,210,222
+[V376-NAME] #128,210,340 LoadLibraryA s0='Hm75' s1=None arg0=0x2f6f50 hex0=486d37350000000000000000000000000000000000000000 sen=fn1-200-106cd6e9
+[V388] ■ bitti: fn1-200-106cd6e9 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 205/524: giris fn1-201-106d002f VIP 0x106c4817 @insn#128,210,350
+[V376-NAME] #128,210,468 LoadLibraryA s0='v2N$' s1=None arg0=0x2f6f50 hex0=76324e240000000000000000000000000000000000000000 sen=fn1-201-106d002f
+[V388] ■ bitti: fn1-201-106d002f · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 206/524: giris fn1-202-106d4312 VIP 0x106c4817 @insn#128,210,478
+[V376-NAME] #128,210,596 LoadLibraryA s0='urMj' s1=None arg0=0x2f6f50 hex0=75724d6a0000000000000000000000000000000000000000 sen=fn1-202-106d4312
+[V388] ■ bitti: fn1-202-106d4312 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 207/524: giris fn1-203-106d5070 VIP 0x106c4817 @insn#128,210,606
+[V376-NAME] #128,211,064 LoadLibraryA s0='DeleteCriticalSection' s1=None arg0=0x2f6f50 hex0=44656c657465437269746963616c53656374696f6e000000 sen=fn1-203-106d5070
+[V388] ■ bitti: fn1-203-106d5070 · minihost-donus-0x042bb000 · 468 insn · isim-oku 22 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 208/524: giris fn1-204-106d60ba VIP 0x106c4817 @insn#128,211,074
+[V376-NAME] #128,211,432 LoadLibraryA s0='FlushFileBuffers' s1=None arg0=0x2f6f50 hex0=466c75736846696c65427566666572730000000000000000 sen=fn1-204-106d60ba
+[V388] ■ bitti: fn1-204-106d60ba · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 209/524: giris fn1-205-106d623b VIP 0x106c4817 @insn#128,211,442
+[V376-NAME] #128,212,000 LoadLibraryA s0='CheckRemoteDebuggerPresent' s1=None arg0=0x2f6f50 hex0=436865636b52656d6f746544656275676765725072657365 sen=fn1-205-106d623b
+[V388] ■ bitti: fn1-205-106d623b · minihost-donus-0x042bb000 · 568 insn · isim-oku 27 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 210/524: giris fn1-206-106d6d75 VIP 0x106c4817 @insn#128,212,010
+[V376-NAME] #128,212,468 LoadLibraryA s0='DeleteCriticalSection' s1=None arg0=0x2f6f50 hex0=44656c657465437269746963616c53656374696f6e000000 sen=fn1-206-106d6d75
+[V388] ■ bitti: fn1-206-106d6d75 · minihost-donus-0x042bb000 · 468 insn · isim-oku 22 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 211/524: giris fn1-207-106d71b1 VIP 0x106c4817 @insn#128,212,478
+[V376-NAME] #128,212,796 LoadLibraryA s0='GetConsoleMode' s1=None arg0=0x2f6f50 hex0=476574436f6e736f6c654d6f646500000000000000000000 sen=fn1-207-106d71b1
+[V388] ■ bitti: fn1-207-106d71b1 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 212/524: giris fn1-208-106d9057 VIP 0x106c4817 @insn#128,212,806
+[V376-NAME] #128,213,184 LoadLibraryA s0='ImmReleaseContext' s1=None arg0=0x2f6f50 hex0=496d6d52656c65617365436f6e7465787400000000000000 sen=fn1-208-106d9057
+[V388] ■ bitti: fn1-208-106d9057 · minihost-donus-0x042bb000 · 388 insn · isim-oku 18 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 213/524: giris fn1-209-106db797 VIP 0x106c4817 @insn#128,213,194
+[V376-NAME] #128,213,492 LoadLibraryA s0='GetSystemInfo' s1=None arg0=0x2f6f50 hex0=47657453797374656d496e666f0000000000000000000000 sen=fn1-209-106db797
+[V388] ■ bitti: fn1-209-106db797 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 214/524: giris fn1-210-106ddd2c VIP 0x106c4817 @insn#128,213,502
+[V376-NAME] #128,213,620 LoadLibraryA s0='bhgB' s1=None arg0=0x2f6f50 hex0=626867420000000000000000000000000000000000000000 sen=fn1-210-106ddd2c
+[V388] ■ bitti: fn1-210-106ddd2c · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 215/524: giris fn1-211-106de3bb VIP 0x106c4817 @insn#128,213,630
+[V376-NAME] #128,213,828 LoadLibraryA s0='SetEvent' s1=None arg0=0x2f6f50 hex0=5365744576656e7400000000000000000000000000000000 sen=fn1-211-106de3bb
+[V388] ■ bitti: fn1-211-106de3bb · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 216/524: giris fn1-212-106dfb5f VIP 0x106c4817 @insn#128,213,838
+[V376-NAME] #128,214,116 LoadLibraryA s0='kernel32.dll' s1=None arg0=0x2f6f50 hex0=6b65726e656c33322e646c6c000000000000000000000000 sen=fn1-212-106dfb5f
+[V388] ■ bitti: fn1-212-106dfb5f · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 217/524: giris fn1-213-106e0df9 VIP 0x106c4817 @insn#128,214,126
+[V376-NAME] #128,214,424 LoadLibraryA s0='DecodePointer' s1=None arg0=0x2f6f50 hex0=4465636f6465506f696e7465720000000000000000000000 sen=fn1-213-106e0df9
+[V388] ■ bitti: fn1-213-106e0df9 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 218/524: giris fn1-214-106e5460 VIP 0x106c4817 @insn#128,214,434
+[V376-NAME] #128,214,752 LoadLibraryA s0='SetWindowLongW' s1=None arg0=0x2f6f50 hex0=53657457696e646f774c6f6e675700000000000000000000 sen=fn1-214-106e5460
+[V388] ■ bitti: fn1-214-106e5460 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 219/524: giris fn1-215-106e7487 VIP 0x106c4817 @insn#128,214,762
+[V376-NAME] #128,215,020 LoadLibraryA s0='TlsSetValue' s1=None arg0=0x2f6f50 hex0=546c7353657456616c756500000000000000000000000000 sen=fn1-215-106e7487
+[V388] ■ bitti: fn1-215-106e7487 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 220/524: giris fn1-216-106ea347 VIP 0x106c4817 @insn#128,215,030
+[V376-NAME] #128,215,268 LoadLibraryA s0='siwvid.sys' s1=None arg0=0x2f6f50 hex0=7369777669642e7379730000000000000000000000000000 sen=fn1-216-106ea347
+[V388] ■ bitti: fn1-216-106ea347 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 221/524: giris fn1-217-106eb9b9 VIP 0x106c4817 @insn#128,215,278
+[V376-NAME] #128,215,696 LoadLibraryA s0='GetCurrentProcessId' s1=None arg0=0x2f6f50 hex0=47657443757272656e7450726f6365737349640000000000 sen=fn1-217-106eb9b9
+[V388] ■ bitti: fn1-217-106eb9b9 · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 222/524: giris fn1-218-106ec2a4 VIP 0x106c4817 @insn#128,215,706
+[V376-NAME] #128,216,024 LoadLibraryA s0='CreateProcessW' s1=None arg0=0x2f6f50 hex0=43726561746550726f636573735700000000000000000000 sen=fn1-218-106ec2a4
+[V388] ■ bitti: fn1-218-106ec2a4 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 223/524: giris fn1-219-106ec8c9 VIP 0x106c4817 @insn#128,216,034
+[V376-NAME] #128,216,372 LoadLibraryA s0='AreFileApisANSI' s1=None arg0=0x2f6f50 hex0=41726546696c6541706973414e5349000000000000000000 sen=fn1-219-106ec8c9
+[V388] ■ bitti: fn1-219-106ec8c9 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 224/524: giris fn1-220-106ecc1e VIP 0x106c4817 @insn#128,216,382
+[V376-NAME] #128,216,660 LoadLibraryA s0='SetEndOfFile' s1=None arg0=0x2f6f50 hex0=536574456e644f6646696c65000000000000000000000000 sen=fn1-220-106ecc1e
+[V388] ■ bitti: fn1-220-106ecc1e · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 225/524: giris fn1-221-106eda00 VIP 0x106c4817 @insn#128,216,670
+[V376-NAME] #128,217,208 LoadLibraryA s0='InitializeCriticalSection' s1=None arg0=0x2f6f50 hex0=496e697469616c697a65437269746963616c53656374696f sen=fn1-221-106eda00
+[V388] ■ bitti: fn1-221-106eda00 · minihost-donus-0x042bb000 · 548 insn · isim-oku 26 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 226/524: giris fn1-222-106f2197 VIP 0x106c4817 @insn#128,217,218
+[V376-NAME] #128,217,516 LoadLibraryA s0='IsValidLocale' s1=None arg0=0x2f6f50 hex0=497356616c69644c6f63616c650000000000000000000000 sen=fn1-222-106f2197
+[V388] ■ bitti: fn1-222-106f2197 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 227/524: giris fn1-223-106f5c48 VIP 0x106c4817 @insn#128,217,526
+[V376-NAME] #128,217,804 LoadLibraryA s0='CreateThread' s1=None arg0=0x2f6f50 hex0=437265617465546872656164000000000000000000000000 sen=fn1-223-106f5c48
+[V388] ■ bitti: fn1-223-106f5c48 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 228/524: giris fn1-224-106f62d5 VIP 0x106c4817 @insn#128,217,814
+[V376-NAME] #128,218,332 LoadLibraryA s0='CreateToolhelp32Snapshot' s1=None arg0=0x2f6f50 hex0=437265617465546f6f6c68656c703332536e617073686f74 sen=fn1-224-106f62d5
+[V388] ■ bitti: fn1-224-106f62d5 · minihost-donus-0x042bb000 · 528 insn · isim-oku 25 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 229/524: giris fn1-225-106f73d7 VIP 0x106c4817 @insn#128,218,342
+[V376-NAME] #128,218,460 LoadLibraryA s0='bDuL' s1=None arg0=0x2f6f50 hex0=6244754c0000000000000000000000000000000000000000 sen=fn1-225-106f73d7
+[V388] ■ bitti: fn1-225-106f73d7 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 230/524: giris fn1-226-106f8388 VIP 0x106c4817 @insn#128,218,470
+[V376-NAME] #128,218,788 LoadLibraryA s0='CompareStringW' s1=None arg0=0x2f6f50 hex0=436f6d70617265537472696e675700000000000000000000 sen=fn1-226-106f8388
+[V388] ■ bitti: fn1-226-106f8388 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 231/524: giris fn1-227-106f9456 VIP 0x106c4817 @insn#128,218,798
+[V376-NAME] #128,219,176 LoadLibraryA s0='GetCurrentProcess' s1=None arg0=0x2f6f50 hex0=47657443757272656e7450726f6365737300000000000000 sen=fn1-227-106f9456
+[V388] ■ bitti: fn1-227-106f9456 · minihost-donus-0x042bb000 · 388 insn · isim-oku 18 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 232/524: giris fn1-228-106f9c94 VIP 0x106c4817 @insn#128,219,186
+[V376-NAME] #128,219,384 LoadLibraryA s0='GetOEMCP' s1=None arg0=0x2f6f50 hex0=4765744f454d435000000000000000000000000000000000 sen=fn1-228-106f9c94
+[V388] ■ bitti: fn1-228-106f9c94 · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 233/524: giris fn1-229-106fa217 VIP 0x106c4817 @insn#128,219,394
+[V376-NAME] #128,219,512 LoadLibraryA s0='QNwl' s1=None arg0=0x2f6f50 hex0=514e776c0000000000000000000000000000000000000000 sen=fn1-229-106fa217
+[V388] ■ bitti: fn1-229-106fa217 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 234/524: giris fn1-230-106fa422 VIP 0x106c4817 @insn#128,219,522
+[V376-NAME] #128,219,640 LoadLibraryA s0='DKul' s1=None arg0=0x2f6f50 hex0=444b756c0000000000000000000000000000000000000000 sen=fn1-230-106fa422
+[V388] ■ bitti: fn1-230-106fa422 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 235/524: giris fn1-231-106fa59a VIP 0x106c4817 @insn#128,219,650
+[V376-NAME] #128,220,048 LoadLibraryA s0='GetModuleFileNameW' s1=None arg0=0x2f6f50 hex0=4765744d6f64756c6546696c654e616d6557000000000000 sen=fn1-231-106fa59a
+[V388] ■ bitti: fn1-231-106fa59a · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 236/524: giris fn1-232-106fc29c VIP 0x106c4817 @insn#128,220,058
+[V376-NAME] #128,220,396 LoadLibraryA s0='GetCommandLineA' s1=None arg0=0x2f6f50 hex0=476574436f6d6d616e644c696e6541000000000000000000 sen=fn1-232-106fc29c
+[V388] ■ bitti: fn1-232-106fc29c · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 237/524: giris fn1-233-106fe04f VIP 0x106c4817 @insn#128,220,406
+[V376-NAME] #128,220,884 LoadLibraryA s0='GetEnvironmentStringsW' s1=None arg0=0x2f6f50 hex0=476574456e7669726f6e6d656e74537472696e6773570000 sen=fn1-233-106fe04f
+[V388] ■ bitti: fn1-233-106fe04f · minihost-donus-0x042bb000 · 488 insn · isim-oku 23 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 238/524: giris fn1-234-106fe0cc VIP 0x106c4817 @insn#128,220,894
+[V376-NAME] #128,221,212 LoadLibraryA s0='SetHandleCount' s1=None arg0=0x2f6f50 hex0=53657448616e646c65436f756e7400000000000000000000 sen=fn1-234-106fe0cc
+[V388] ■ bitti: fn1-234-106fe0cc · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 239/524: giris fn1-235-106fe81c VIP 0x106c4817 @insn#128,221,222
+[V376-NAME] #128,221,480 LoadLibraryA s0='EnumWindows' s1=None arg0=0x2f6f50 hex0=456e756d57696e646f777300000000000000000000000000 sen=fn1-235-106fe81c
+[V388] ■ bitti: fn1-235-106fe81c · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 240/524: giris fn1-236-107008b0 VIP 0x106c4817 @insn#128,221,490
+[V376-NAME] #128,221,828 LoadLibraryA s0='NtCreateSection' s1=None arg0=0x2f6f50 hex0=4e7443726561746553656374696f6e000000000000000000 sen=fn1-236-107008b0
+[V388] ■ bitti: fn1-236-107008b0 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 241/524: giris fn1-237-107009f0 VIP 0x106c4817 @insn#128,221,838
+[V376-NAME] #128,222,136 LoadLibraryA s0='WriteConsoleW' s1=None arg0=0x2f6f50 hex0=5772697465436f6e736f6c65570000000000000000000000 sen=fn1-237-107009f0
+[V388] ■ bitti: fn1-237-107009f0 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 242/524: giris fn1-238-10704392 VIP 0x106c4817 @insn#128,222,146
+[V376-NAME] #128,222,464 LoadLibraryA s0='RaiseException' s1=None arg0=0x2f6f50 hex0=5261697365457863657074696f6e00000000000000000000 sen=fn1-238-10704392
+[V388] ■ bitti: fn1-238-10704392 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 243/524: giris fn1-239-10706667 VIP 0x106c4817 @insn#128,222,474
+[V376-NAME] #128,223,292 LoadLibraryA s0='D3DX11CreateShaderResourceViewFromFileA' s1=None arg0=0x2f6f50 hex0=4433445831314372656174655368616465725265736f7572 sen=fn1-239-10706667
+[V388] ■ bitti: fn1-239-10706667 · minihost-donus-0x042bb000 · 828 insn · isim-oku 40 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 244/524: giris fn1-240-107066b7 VIP 0x106c4817 @insn#128,223,302
+[V376-NAME] #128,223,560 LoadLibraryA s0='CloseHandle' s1=None arg0=0x2f6f50 hex0=436c6f736548616e646c6500000000000000000000000000 sen=fn1-240-107066b7
+[V388] ■ bitti: fn1-240-107066b7 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 245/524: giris fn1-241-10706a2b VIP 0x106c4817 @insn#128,223,570
+[V376-NAME] #128,223,688 LoadLibraryA s0='yNk.' s1=None arg0=0x2f6f50 hex0=794e6b2e0000000000000000000000000000000000000000 sen=fn1-241-10706a2b
+[V388] ■ bitti: fn1-241-10706a2b · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 246/524: giris fn1-242-1070792a VIP 0x106c4817 @insn#128,223,698
+[V376-NAME] #128,224,196 LoadLibraryA s0='GetSystemTimeAsFileTime' s1=None arg0=0x2f6f50 hex0=47657453797374656d54696d65417346696c6554696d6500 sen=fn1-242-1070792a
+[V388] ■ bitti: fn1-242-1070792a · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 247/524: giris fn1-243-10711725 VIP 0x106c4817 @insn#128,224,206
+[V376-NAME] #128,224,344 LoadLibraryA s0='FTZVt' s1=None arg0=0x2f6f50 hex0=46545a567400000000000000000000000000000000000000 sen=fn1-243-10711725
+[V388] ■ bitti: fn1-243-10711725 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 248/524: giris fn1-244-107192d3 VIP 0x106c4817 @insn#128,224,354
+[V376-NAME] #128,224,472 LoadLibraryA s0='euyR' s1=None arg0=0x2f6f50 hex0=657579520000000000000000000000000000000000000000 sen=fn1-244-107192d3
+[V388] ■ bitti: fn1-244-107192d3 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 249/524: giris fn1-245-107196e9 VIP 0x106c4817 @insn#128,224,482
+[V376-NAME] #128,225,260 LoadLibraryA s0='InitializeCriticalSectionAndSpinCount' s1=None arg0=0x2f6f50 hex0=496e697469616c697a65437269746963616c53656374696f sen=fn1-245-107196e9
+[V388] ■ bitti: fn1-245-107196e9 · minihost-donus-0x042bb000 · 788 insn · isim-oku 38 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 250/524: giris fn1-246-1071b2ec VIP 0x106c4817 @insn#128,225,270
+[V376-NAME] #128,225,488 LoadLibraryA s0='WriteFile' s1=None arg0=0x2f6f50 hex0=577269746546696c65000000000000000000000000000000 sen=fn1-246-1071b2ec
+[V388] ■ bitti: fn1-246-1071b2ec · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 251/524: giris fn1-247-1071c35f VIP 0x106c4817 @insn#128,225,498
+[V376-NAME] #128,225,796 LoadLibraryA s0='WriteConsoleA' s1=None arg0=0x2f6f50 hex0=5772697465436f6e736f6c65410000000000000000000000 sen=fn1-247-1071c35f
+[V388] ■ bitti: fn1-247-1071c35f · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 252/524: giris fn1-248-1071cdd3 VIP 0x106c4817 @insn#128,225,806
+[V376-NAME] #128,226,164 LoadLibraryA s0='GetSystemMetrics' s1=None arg0=0x2f6f50 hex0=47657453797374656d4d6574726963730000000000000000 sen=fn1-248-1071cdd3
+[V388] ■ bitti: fn1-248-1071cdd3 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 253/524: giris fn1-249-1071e847 VIP 0x106c4817 @insn#128,226,174
+[V376-NAME] #128,226,572 LoadLibraryA s0='D3DCOMPILER_43.dll' s1=None arg0=0x2f6f50 hex0=443344434f4d50494c45525f34332e646c6c000000000000 sen=fn1-249-1071e847
+[V388] ■ bitti: fn1-249-1071e847 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 254/524: giris fn1-250-1071eb3d VIP 0x106c4817 @insn#128,226,582
+[V376-NAME] #128,226,700 LoadLibraryA s0='FIj0' s1=None arg0=0x2f6f50 hex0=46496a300000000000000000000000000000000000000000 sen=fn1-250-1071eb3d
+[V388] ■ bitti: fn1-250-1071eb3d · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 255/524: giris fn1-251-10723e13 VIP 0x106c4817 @insn#128,226,710
+[V376-NAME] #128,226,988 LoadLibraryA s0='GlobalUnlock' s1=None arg0=0x2f6f50 hex0=476c6f62616c556e6c6f636b000000000000000000000000 sen=fn1-251-10723e13
+[V388] ■ bitti: fn1-251-10723e13 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 256/524: giris fn1-252-10724df4 VIP 0x106c4817 @insn#128,226,998
+[V376-NAME] #128,227,236 LoadLibraryA s0='USER32.dll' s1=None arg0=0x2f6f50 hex0=5553455233322e646c6c0000000000000000000000000000 sen=fn1-252-10724df4
+[V388] ■ bitti: fn1-252-10724df4 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 257/524: giris fn1-253-10725c80 VIP 0x106c4817 @insn#128,227,246
+[V376-NAME] #128,227,364 LoadLibraryA s0='WwCS' s1=None arg0=0x2f6f50 hex0=577743530000000000000000000000000000000000000000 sen=fn1-253-10725c80
+[V388] ■ bitti: fn1-253-10725c80 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 258/524: giris fn1-254-107278b7 VIP 0x106c4817 @insn#128,227,374
+[V376-NAME] #128,227,532 LoadLibraryA s0='GetACP' s1=None arg0=0x2f6f50 hex0=476574414350000000000000000000000000000000000000 sen=fn1-254-107278b7
+[V388] ■ bitti: fn1-254-107278b7 · minihost-donus-0x042bb000 · 168 insn · isim-oku 7 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 259/524: giris fn1-255-10728348 VIP 0x106c4817 @insn#128,227,542
+[V376-NAME] #128,227,660 LoadLibraryA s0='a-cj' s1=None arg0=0x2f6f50 hex0=612d636a0000000000000000000000000000000000000000 sen=fn1-255-10728348
+[V388] ■ bitti: fn1-255-10728348 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 260/524: giris fn1-256-1072a56c VIP 0x106c4817 @insn#128,227,670
+[V376-NAME] #128,228,028 LoadLibraryA s0='TerminateProcess' s1=None arg0=0x2f6f50 hex0=5465726d696e61746550726f636573730000000000000000 sen=fn1-256-1072a56c
+[V388] ■ bitti: fn1-256-1072a56c · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 261/524: giris fn1-257-1072a7c6 VIP 0x106c4817 @insn#128,228,038
+[V376-NAME] #128,228,316 LoadLibraryA s0='PeekMessageA' s1=None arg0=0x2f6f50 hex0=5065656b4d65737361676541000000000000000000000000 sen=fn1-257-1072a7c6
+[V388] ■ bitti: fn1-257-1072a7c6 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 262/524: giris fn1-258-1072bd90 VIP 0x106c4817 @insn#128,228,326
+[V376-NAME] #128,228,524 LoadLibraryA s0='HeapFree' s1=None arg0=0x2f6f50 hex0=486561704672656500000000000000000000000000000000 sen=fn1-258-1072bd90
+[V388] ■ bitti: fn1-258-1072bd90 · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 263/524: giris fn1-259-1072e1ba VIP 0x106c4817 @insn#128,228,534
+[V376-NAME] #128,228,852 LoadLibraryA s0='ClientToScreen' s1=None arg0=0x2f6f50 hex0=436c69656e74546f53637265656e00000000000000000000 sen=fn1-259-1072e1ba
+[V388] ■ bitti: fn1-259-1072e1ba · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 264/524: giris fn1-260-1072e52f VIP 0x106c4817 @insn#128,228,862
+[V376-NAME] #128,229,180 LoadLibraryA s0='VirtualProtect' s1=None arg0=0x2f6f50 hex0=5669727475616c50726f7465637400000000000000000000 sen=fn1-260-1072e52f
+[V388] ■ bitti: fn1-260-1072e52f · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 265/524: giris fn1-261-1073175a VIP 0x106c4817 @insn#128,229,190
+[V376-NAME] #128,229,328 LoadLibraryA s0='bDwSW' s1=None arg0=0x2f6f50 hex0=624477535700000000000000000000000000000000000000 sen=fn1-261-1073175a
+[V388] ■ bitti: fn1-261-1073175a · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 266/524: giris fn1-262-10731b53 VIP 0x106c4817 @insn#128,229,338
+[V376-NAME] #128,229,676 LoadLibraryA s0='CreateWindowExA' s1=None arg0=0x2f6f50 hex0=43726561746557696e646f77457841000000000000000000 sen=fn1-262-10731b53
+[V388] ■ bitti: fn1-262-10731b53 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 267/524: giris fn1-263-10733f7b VIP 0x106c4817 @insn#128,229,686
+[V376-NAME] #128,230,184 LoadLibraryA s0='FreeEnvironmentStringsW' s1=None arg0=0x2f6f50 hex0=46726565456e7669726f6e6d656e74537472696e67735700 sen=fn1-263-10733f7b
+[V388] ■ bitti: fn1-263-10733f7b · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 268/524: giris fn1-264-10734789 VIP 0x106c4817 @insn#128,230,194
+[V376-NAME] #128,230,712 LoadLibraryA s0='NtQuerySystemInformation' s1=None arg0=0x2f6f50 hex0=4e74517565727953797374656d496e666f726d6174696f6e sen=fn1-264-10734789
+[V388] ■ bitti: fn1-264-10734789 · minihost-donus-0x042bb000 · 528 insn · isim-oku 25 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 269/524: giris fn1-265-1073486b VIP 0x106c4817 @insn#128,230,722
+[V376-NAME] #128,230,900 LoadLibraryA s0='TlsFree' s1=None arg0=0x2f6f50 hex0=546c73467265650000000000000000000000000000000000 sen=fn1-265-1073486b
+[V388] ■ bitti: fn1-265-1073486b · minihost-donus-0x042bb000 · 188 insn · isim-oku 8 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 270/524: giris fn1-266-10735111 VIP 0x106c4817 @insn#128,230,910
+[V376-NAME] #128,231,168 LoadLibraryA s0='TlsGetValue' s1=None arg0=0x2f6f50 hex0=546c7347657456616c756500000000000000000000000000 sen=fn1-266-10735111
+[V388] ■ bitti: fn1-266-10735111 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 271/524: giris fn1-267-1073622d VIP 0x106c4817 @insn#128,231,178
+[V376-NAME] #128,231,576 LoadLibraryA s0='GetExitCodeProcess' s1=None arg0=0x2f6f50 hex0=47657445786974436f646550726f63657373000000000000 sen=fn1-267-1073622d
+[V388] ■ bitti: fn1-267-1073622d · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 272/524: giris fn1-268-10736321 VIP 0x106c4817 @insn#128,231,586
+[V376-NAME] #128,232,164 LoadLibraryA s0='SetUnhandledExceptionFilter' s1=None arg0=0x2f6f50 hex0=536574556e68616e646c6564457863657074696f6e46696c sen=fn1-268-10736321
+[V388] ■ bitti: fn1-268-10736321 · minihost-donus-0x042bb000 · 588 insn · isim-oku 28 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 273/524: giris fn1-269-1073699a VIP 0x106c4817 @insn#128,232,174
+[V376-NAME] #128,232,492 LoadLibraryA s0='ReleaseCapture' s1=None arg0=0x2f6f50 hex0=52656c656173654361707475726500000000000000000000 sen=fn1-269-1073699a
+[V388] ■ bitti: fn1-269-1073699a · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 274/524: giris fn1-270-10737d5b VIP 0x106c4817 @insn#128,232,502
+[V376-NAME] #128,233,040 LoadLibraryA s0='NtQueryInformationProcess' s1=None arg0=0x2f6f50 hex0=4e745175657279496e666f726d6174696f6e50726f636573 sen=fn1-270-10737d5b
+[V388] ■ bitti: fn1-270-10737d5b · minihost-donus-0x042bb000 · 548 insn · isim-oku 26 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 275/524: giris fn1-271-10737e92 VIP 0x106c4817 @insn#128,233,050
+[V376-NAME] #128,233,188 LoadLibraryA s0='Sleep' s1=None arg0=0x2f6f50 hex0=536c65657000000000000000000000000000000000000000 sen=fn1-271-10737e92
+[V388] ■ bitti: fn1-271-10737e92 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 276/524: giris fn1-272-1073a2c9 VIP 0x106c4817 @insn#128,233,198
+[V376-NAME] #128,233,456 LoadLibraryA s0='MessageBoxW' s1=None arg0=0x2f6f50 hex0=4d657373616765426f785700000000000000000000000000 sen=fn1-272-1073a2c9
+[V388] ■ bitti: fn1-272-1073a2c9 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 277/524: giris fn1-273-1073aa88 VIP 0x106c4817 @insn#128,233,466
+[V376-NAME] #128,233,724 LoadLibraryA s0='MessageBoxA' s1=None arg0=0x2f6f50 hex0=4d657373616765426f784100000000000000000000000000 sen=fn1-273-1073aa88
+[V388] ■ bitti: fn1-273-1073aa88 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 278/524: giris fn1-274-1073bdce VIP 0x106c4817 @insn#128,233,734
+[V376-NAME] #128,233,952 LoadLibraryA s0='LocalFree' s1=None arg0=0x2f6f50 hex0=4c6f63616c46726565000000000000000000000000000000 sen=fn1-274-1073bdce
+[V388] ■ bitti: fn1-274-1073bdce · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 279/524: giris fn1-275-1073d06c VIP 0x106c4817 @insn#128,233,962
+[V376-NAME] #128,234,360 LoadLibraryA s0='GetConsoleOutputCP' s1=None arg0=0x2f6f50 hex0=476574436f6e736f6c654f75747075744350000000000000 sen=fn1-275-1073d06c
+[V388] ■ bitti: fn1-275-1073d06c · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 280/524: giris fn1-276-1073ed3d VIP 0x106c4817 @insn#128,234,370
+[V376-NAME] #128,234,568 LoadLibraryA s0='SetFocus' s1=None arg0=0x2f6f50 hex0=536574466f63757300000000000000000000000000000000 sen=fn1-276-1073ed3d
+[V388] ■ bitti: fn1-276-1073ed3d · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 281/524: giris fn1-277-10742659 VIP 0x106c4817 @insn#128,234,578
+[V376-NAME] #128,234,936 LoadLibraryA s0='SetFilePointerEx' s1=None arg0=0x2f6f50 hex0=53657446696c65506f696e74657245780000000000000000 sen=fn1-277-10742659
+[V388] ■ bitti: fn1-277-10742659 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 282/524: giris fn1-278-10745399 VIP 0x106c4817 @insn#128,234,946
+[V376-NAME] #128,235,484 LoadLibraryA s0='GetUserObjectInformationW' s1=None arg0=0x2f6f50 hex0=476574557365724f626a656374496e666f726d6174696f6e sen=fn1-278-10745399
+[V388] ■ bitti: fn1-278-10745399 · minihost-donus-0x042bb000 · 548 insn · isim-oku 26 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 283/524: giris fn1-279-1074b420 VIP 0x106c4817 @insn#128,235,494
+[V376-NAME] #128,235,812 LoadLibraryA s0='PathStripPathA' s1=None arg0=0x2f6f50 hex0=506174685374726970506174684100000000000000000000 sen=fn1-279-1074b420
+[V388] ■ bitti: fn1-279-1074b420 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 284/524: giris fn1-280-1074ba85 VIP 0x106c4817 @insn#128,235,822
+[V376-NAME] #128,236,080 LoadLibraryA s0='CloseHandle' s1=None arg0=0x2f6f50 hex0=436c6f736548616e646c6500000000000000000000000000 sen=fn1-280-1074ba85
+[V388] ■ bitti: fn1-280-1074ba85 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 285/524: giris fn1-281-1074e8f9 VIP 0x106c4817 @insn#128,236,090
+[V376-NAME] #128,236,368 LoadLibraryA s0='Thread32Next' s1=None arg0=0x2f6f50 hex0=54687265616433324e657874000000000000000000000000 sen=fn1-281-1074e8f9
+[V388] ■ bitti: fn1-281-1074e8f9 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 286/524: giris fn1-282-1074ea6e VIP 0x106c4817 @insn#128,236,378
+[V376-NAME] #128,236,496 LoadLibraryA s0='ezCw' s1=None arg0=0x2f6f50 hex0=657a43770000000000000000000000000000000000000000 sen=fn1-282-1074ea6e
+[V388] ■ bitti: fn1-282-1074ea6e · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 287/524: giris fn1-283-107510cc VIP 0x106c4817 @insn#128,236,506
+[V376-NAME] #128,236,644 LoadLibraryA s0='Sleep' s1=None arg0=0x2f6f50 hex0=536c65657000000000000000000000000000000000000000 sen=fn1-283-107510cc
+[V388] ■ bitti: fn1-283-107510cc · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 288/524: giris fn1-284-10752d29 VIP 0x106c4817 @insn#128,236,654
+[V376-NAME] #128,236,912 LoadLibraryA s0='SHLWAPI.dll' s1=None arg0=0x2f6f50 hex0=53484c574150492e646c6c00000000000000000000000000 sen=fn1-284-10752d29
+[V388] ■ bitti: fn1-284-10752d29 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 289/524: giris fn1-285-10757746 VIP 0x106c4817 @insn#128,236,922
+[V376-NAME] #128,237,240 LoadLibraryA s0='DefWindowProcA' s1=None arg0=0x2f6f50 hex0=44656657696e646f7750726f634100000000000000000000 sen=fn1-285-10757746
+[V388] ■ bitti: fn1-285-10757746 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 290/524: giris fn1-286-1075e420 VIP 0x106c4817 @insn#128,237,250
+[V376-NAME] #128,237,368 LoadLibraryA s0='LDe4' s1=None arg0=0x2f6f50 hex0=4c4465340000000000000000000000000000000000000000 sen=fn1-286-1075e420
+[V388] ■ bitti: fn1-286-1075e420 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 291/524: giris fn1-287-1075f5a0 VIP 0x106c4817 @insn#128,237,378
+[V376-NAME] #128,237,856 LoadLibraryA s0='EnumResourceLanguagesW' s1=None arg0=0x2f6f50 hex0=456e756d5265736f757263654c616e677561676573570000 sen=fn1-287-1075f5a0
+[V388] ■ bitti: fn1-287-1075f5a0 · minihost-donus-0x042bb000 · 488 insn · isim-oku 23 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 292/524: giris fn1-288-10760039 VIP 0x106c4817 @insn#128,237,866
+[V376-NAME] #128,238,304 LoadLibraryA s0='GetWindowTextLengthA' s1=None arg0=0x2f6f50 hex0=47657457696e646f77546578744c656e6774684100000000 sen=fn1-288-10760039
+[V388] ■ bitti: fn1-288-10760039 · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 293/524: giris fn1-289-10761da6 VIP 0x106c4817 @insn#128,238,314
+[V376-NAME] #128,238,432 LoadLibraryA s0='YQ3B' s1=None arg0=0x2f6f50 hex0=595133420000000000000000000000000000000000000000 sen=fn1-289-10761da6
+[V388] ■ bitti: fn1-289-10761da6 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 294/524: giris fn1-290-107625b8 VIP 0x106c4817 @insn#128,238,442
+[V376-NAME] #128,238,740 LoadLibraryA s0='GetFileSizeEx' s1=None arg0=0x2f6f50 hex0=47657446696c6553697a6545780000000000000000000000 sen=fn1-290-107625b8
+[V388] ■ bitti: fn1-290-107625b8 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 295/524: giris fn1-291-10766513 VIP 0x106c4817 @insn#128,238,750
+[V376-NAME] #128,239,028 LoadLibraryA s0='WTSAPI32.dll' s1=None arg0=0x2f6f50 hex0=57545341504933322e646c6c000000000000000000000000 sen=fn1-291-10766513
+[V388] ■ bitti: fn1-291-10766513 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 296/524: giris fn1-292-10767114 VIP 0x106c4817 @insn#128,239,038
+[V376-NAME] #128,239,536 LoadLibraryA s0='FreeEnvironmentStringsA' s1=None arg0=0x2f6f50 hex0=46726565456e7669726f6e6d656e74537472696e67734100 sen=fn1-292-10767114
+[V388] ■ bitti: fn1-292-10767114 · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 297/524: giris fn1-293-1076755e VIP 0x106c4817 @insn#128,239,546
+[V376-NAME] #128,239,984 LoadLibraryA s0='SystemTimeToFileTime' s1=None arg0=0x2f6f50 hex0=53797374656d54696d65546f46696c6554696d6500000000 sen=fn1-293-1076755e
+[V388] ■ bitti: fn1-293-1076755e · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 298/524: giris fn1-294-10768cf2 VIP 0x106c4817 @insn#128,239,994
+[V376-NAME] #128,240,312 LoadLibraryA s0='SetWindowLongA' s1=None arg0=0x2f6f50 hex0=53657457696e646f774c6f6e674100000000000000000000 sen=fn1-294-10768cf2
+[V388] ■ bitti: fn1-294-10768cf2 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 299/524: giris fn1-295-1076ac4f VIP 0x106c4817 @insn#128,240,322
+[V376-NAME] #128,240,440 LoadLibraryA s0='p#um' s1=None arg0=0x2f6f50 hex0=7023756d0000000000000000000000000000000000000000 sen=fn1-295-1076ac4f
+[V388] ■ bitti: fn1-295-1076ac4f · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 300/524: giris fn1-296-1076b614 VIP 0x106c4817 @insn#128,240,450
+[V376-NAME] #128,240,708 LoadLibraryA s0='GetKeyState' s1=None arg0=0x2f6f50 hex0=4765744b6579537461746500000000000000000000000000 sen=fn1-296-1076b614
+[V388] ■ bitti: fn1-296-1076b614 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 301/524: giris fn1-297-1076f439 VIP 0x106c4817 @insn#128,240,718
+[V376-NAME] #128,241,136 LoadLibraryA s0='GetForegroundWindow' s1=None arg0=0x2f6f50 hex0=476574466f726567726f756e6457696e646f770000000000 sen=fn1-297-1076f439
+[V388] ■ bitti: fn1-297-1076f439 · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 302/524: giris fn1-298-1076f9fd VIP 0x106c4817 @insn#128,241,146
+[V376-NAME] #128,241,444 LoadLibraryA s0='OpenClipboard' s1=None arg0=0x2f6f50 hex0=4f70656e436c6970626f6172640000000000000000000000 sen=fn1-298-1076f9fd
+[V388] ■ bitti: fn1-298-1076f9fd · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 303/524: giris fn1-299-1076fb16 VIP 0x106c4817 @insn#128,241,454
+[V376-NAME] #128,241,672 LoadLibraryA s0='ReleaseDC' s1=None arg0=0x2f6f50 hex0=52656c656173654443000000000000000000000000000000 sen=fn1-299-1076fb16
+[V388] ■ bitti: fn1-299-1076fb16 · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 304/524: giris fn1-300-107750e9 VIP 0x106c4817 @insn#128,241,682
+[V376-NAME] #128,241,940 LoadLibraryA s0='LoadCursorA' s1=None arg0=0x2f6f50 hex0=4c6f6164437572736f724100000000000000000000000000 sen=fn1-300-107750e9
+[V388] ■ bitti: fn1-300-107750e9 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 305/524: giris fn1-301-1077510d VIP 0x106c4817 @insn#128,241,950
+[V376-NAME] #128,242,228 LoadLibraryA s0='GetStdHandle' s1=None arg0=0x2f6f50 hex0=47657453746448616e646c65000000000000000000000000 sen=fn1-301-1077510d
+[V388] ■ bitti: fn1-301-1077510d · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 306/524: giris fn1-302-10778888 VIP 0x106c4817 @insn#128,242,238
+[V376-NAME] #128,242,356 LoadLibraryA s0='mMhI' s1=None arg0=0x2f6f50 hex0=6d4d68490000000000000000000000000000000000000000 sen=fn1-302-10778888
+[V388] ■ bitti: fn1-302-10778888 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 307/524: giris fn1-303-1077beed VIP 0x106c4817 @insn#128,242,366
+[V376-NAME] #128,242,664 LoadLibraryA s0='GetDeviceCaps' s1=None arg0=0x2f6f50 hex0=476574446576696365436170730000000000000000000000 sen=fn1-303-1077beed
+[V388] ■ bitti: fn1-303-1077beed · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 308/524: giris fn1-304-1077bf9b VIP 0x106c4817 @insn#128,242,674
+[V376-NAME] #128,242,792 LoadLibraryA s0='vVA6' s1=None arg0=0x2f6f50 hex0=765641360000000000000000000000000000000000000000 sen=fn1-304-1077bf9b
+[V388] ■ bitti: fn1-304-1077bf9b · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 309/524: giris fn1-305-1077fbbd VIP 0x106c4817 @insn#128,242,802
+[V376-NAME] #128,243,240 LoadLibraryA s0='InterlockedIncrement' s1=None arg0=0x2f6f50 hex0=496e7465726c6f636b6564496e6372656d656e7400000000 sen=fn1-305-1077fbbd
+[V388] ■ bitti: fn1-305-1077fbbd · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 310/524: giris fn1-306-10780178 VIP 0x106c4817 @insn#128,243,250
+[V376-NAME] #128,243,668 LoadLibraryA s0='WideCharToMultiByte' s1=None arg0=0x2f6f50 hex0=5769646543686172546f4d756c7469427974650000000000 sen=fn1-306-10780178
+[V388] ■ bitti: fn1-306-10780178 · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 311/524: giris fn1-307-1078327b VIP 0x106c4817 @insn#128,243,678
+[V376-NAME] #128,243,956 LoadLibraryA s0='SetWindowPos' s1=None arg0=0x2f6f50 hex0=53657457696e646f77506f73000000000000000000000000 sen=fn1-307-1078327b
+[V388] ■ bitti: fn1-307-1078327b · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 312/524: giris fn1-308-10784850 VIP 0x106c4817 @insn#128,243,966
+[V376-NAME] #128,244,564 LoadLibraryA s0='GetFileInformationByHandleEx' s1=None arg0=0x2f6f50 hex0=47657446696c65496e666f726d6174696f6e427948616e64 sen=fn1-308-10784850
+[V388] ■ bitti: fn1-308-10784850 · minihost-donus-0x042bb000 · 608 insn · isim-oku 29 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 313/524: giris fn1-309-10784a3c VIP 0x106c4817 @insn#128,244,574
+[V376-NAME] #128,244,692 LoadLibraryA s0='TKUY' s1=None arg0=0x2f6f50 hex0=544b55590000000000000000000000000000000000000000 sen=fn1-309-10784a3c
+[V388] ■ bitti: fn1-309-10784a3c · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 314/524: giris fn1-310-1078577d VIP 0x106c4817 @insn#128,244,702
+[V376-NAME] #128,245,060 LoadLibraryA s0='GetAsyncKeyState' s1=None arg0=0x2f6f50 hex0=4765744173796e634b657953746174650000000000000000 sen=fn1-310-1078577d
+[V388] ■ bitti: fn1-310-1078577d · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 315/524: giris fn1-311-10786fe3 VIP 0x106c4817 @insn#128,245,070
+[V376-NAME] #128,245,528 LoadLibraryA s0='GetEnvironmentStrings' s1=None arg0=0x2f6f50 hex0=476574456e7669726f6e6d656e74537472696e6773000000 sen=fn1-311-10786fe3
+[V388] ■ bitti: fn1-311-10786fe3 · minihost-donus-0x042bb000 · 468 insn · isim-oku 22 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 316/524: giris fn1-312-10787755 VIP 0x106c4817 @insn#128,245,538
+[V376-NAME] #128,245,976 LoadLibraryA s0='EnterCriticalSection' s1=None arg0=0x2f6f50 hex0=456e746572437269746963616c53656374696f6e00000000 sen=fn1-312-10787755
+[V388] ■ bitti: fn1-312-10787755 · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 317/524: giris fn1-313-107877a7 VIP 0x106c4817 @insn#128,245,986
+[V376-NAME] #128,246,244 LoadLibraryA s0='GetFileType' s1=None arg0=0x2f6f50 hex0=47657446696c655479706500000000000000000000000000 sen=fn1-313-107877a7
+[V388] ■ bitti: fn1-313-107877a7 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 318/524: giris fn1-314-10788135 VIP 0x106c4817 @insn#128,246,254
+[V376-NAME] #128,246,672 LoadLibraryA s0='MultiByteToWideChar' s1=None arg0=0x2f6f50 hex0=4d756c746942797465546f57696465436861720000000000 sen=fn1-314-10788135
+[V388] ■ bitti: fn1-314-10788135 · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 319/524: giris fn1-315-1078a90a VIP 0x106c4817 @insn#128,246,682
+[V376-NAME] #128,247,040 LoadLibraryA s0='GetModuleHandleW' s1=None arg0=0x2f6f50 hex0=4765744d6f64756c6548616e646c65570000000000000000 sen=fn1-315-1078a90a
+[V388] ■ bitti: fn1-315-1078a90a · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 320/524: giris fn1-316-1078c6a2 VIP 0x106c4817 @insn#128,247,050
+[V376-NAME] #128,247,268 LoadLibraryA s0='HeapAlloc' s1=None arg0=0x2f6f50 hex0=48656170416c6c6f63000000000000000000000000000000 sen=fn1-316-1078c6a2
+[V388] ■ bitti: fn1-316-1078c6a2 · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 321/524: giris fn1-317-10791e40 VIP 0x106c4817 @insn#128,247,278
+[V376-NAME] #128,247,396 LoadLibraryA s0='jpJF' s1=None arg0=0x2f6f50 hex0=6a704a460000000000000000000000000000000000000000 sen=fn1-317-10791e40
+[V388] ■ bitti: fn1-317-10791e40 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 322/524: giris fn1-318-107a0f07 VIP 0x106c4817 @insn#128,247,406
+[V376-NAME] #128,247,524 LoadLibraryA s0='HPNp' s1=None arg0=0x2f6f50 hex0=48504e700000000000000000000000000000000000000000 sen=fn1-318-107a0f07
+[V388] ■ bitti: fn1-318-107a0f07 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 323/524: giris fn1-319-107a22df VIP 0x106c4817 @insn#128,247,534
+[V376-NAME] #128,247,652 LoadLibraryA s0='QRet' s1=None arg0=0x2f6f50 hex0=515265740000000000000000000000000000000000000000 sen=fn1-319-107a22df
+[V388] ■ bitti: fn1-319-107a22df · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 324/524: giris fn1-320-107a6b99 VIP 0x106c4817 @insn#128,247,662
+[V376-NAME] #128,247,780 LoadLibraryA s0='KHg2' s1=None arg0=0x2f6f50 hex0=4b4867320000000000000000000000000000000000000000 sen=fn1-320-107a6b99
+[V388] ■ bitti: fn1-320-107a6b99 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 325/524: giris fn1-321-107c1a27 VIP 0x106c4817 @insn#128,247,790
+[V376-NAME] #128,247,908 LoadLibraryA s0='LPw0' s1=None arg0=0x2f6f50 hex0=4c5077300000000000000000000000000000000000000000 sen=fn1-321-107c1a27
+[V388] ■ bitti: fn1-321-107c1a27 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 326/524: giris fn1-322-107d876d VIP 0x106c4817 @insn#128,247,918
+[V376-NAME] #128,248,036 LoadLibraryA s0='UXS5' s1=None arg0=0x2f6f50 hex0=555853350000000000000000000000000000000000000000 sen=fn1-322-107d876d
+[V388] ■ bitti: fn1-322-107d876d · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 327/524: giris fn1-323-107dc188 VIP 0x106c4817 @insn#128,248,046
+[V376-NAME] #128,248,184 LoadLibraryA s0='jw.@6' s1=None arg0=0x2f6f50 hex0=6a772e403600000000000000000000000000000000000000 sen=fn1-323-107dc188
+[V388] ■ bitti: fn1-323-107dc188 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 328/524: giris fn1-324-107e30f3 VIP 0x106c4817 @insn#128,248,194
+[V376-NAME] #128,248,332 LoadLibraryA s0='aNgDq' s1=None arg0=0x2f6f50 hex0=614e67447100000000000000000000000000000000000000 sen=fn1-324-107e30f3
+[V388] ■ bitti: fn1-324-107e30f3 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 329/524: giris fn1-325-107e989e VIP 0x106c4817 @insn#128,248,342
+[V376-NAME] #128,248,460 LoadLibraryA s0='GqbR' s1=None arg0=0x2f6f50 hex0=477162520000000000000000000000000000000000000000 sen=fn1-325-107e989e
+[V388] ■ bitti: fn1-325-107e989e · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 330/524: giris fn1-326-107f1ffe VIP 0x106c4817 @insn#128,248,470
+[V376-NAME] #128,248,588 LoadLibraryA s0='IgwV' s1=None arg0=0x2f6f50 hex0=496777560000000000000000000000000000000000000000 sen=fn1-326-107f1ffe
+[V388] ■ bitti: fn1-326-107f1ffe · minihost-donus-0x042bb000 · 128 insn · isim-oku 2 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 331/524: giris fn1-327-10803a3c VIP 0x106c4817 @insn#128,248,598
+[V376-NAME] #128,248,716 LoadLibraryA s0='T2@N' s1=None arg0=0x2f6f50 hex0=5432404e0000000000000000000000000000000000000000 sen=fn1-327-10803a3c
+[V388] ■ bitti: fn1-327-10803a3c · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 332/524: giris fn1-328-1080426e VIP 0x106c4817 @insn#128,248,726
+[V376-NAME] #128,248,844 LoadLibraryA s0='d-c.' s1=None arg0=0x2f6f50 hex0=642d632e0000000000000000000000000000000000000000 sen=fn1-328-1080426e
+[V388] ■ bitti: fn1-328-1080426e · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 333/524: giris fn1-329-108114f9 VIP 0x106c4817 @insn#128,248,854
+[V376-NAME] #128,248,972 LoadLibraryA s0='VZaE' s1=None arg0=0x2f6f50 hex0=565a61450000000000000000000000000000000000000000 sen=fn1-329-108114f9
+[V388] ■ bitti: fn1-329-108114f9 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 334/524: giris fn1-330-108205f8 VIP 0x106c4817 @insn#128,248,982
+[V376-NAME] #128,249,100 LoadLibraryA s0='weE1' s1=None arg0=0x2f6f50 hex0=776545310000000000000000000000000000000000000000 sen=fn1-330-108205f8
+[V388] ■ bitti: fn1-330-108205f8 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 335/524: giris fn1-331-10829d78 VIP 0x106c4817 @insn#128,249,110
+[V376-NAME] #128,249,228 LoadLibraryA s0='Drch' s1=None arg0=0x2f6f50 hex0=447263680000000000000000000000000000000000000000 sen=fn1-331-10829d78
+[V388] ■ bitti: fn1-331-10829d78 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 336/524: giris fn1-332-1082d8e3 VIP 0x106c4817 @insn#128,249,238
+[V376-NAME] #128,249,376 LoadLibraryA s0='EbPN4' s1=None arg0=0x2f6f50 hex0=4562504e3400000000000000000000000000000000000000 sen=fn1-332-1082d8e3
+[V388] ■ bitti: fn1-332-1082d8e3 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 337/524: giris fn1-333-1083248a VIP 0x106c4817 @insn#128,249,386
+[V376-NAME] #128,249,504 LoadLibraryA s0='WgaP' s1=None arg0=0x2f6f50 hex0=576761500000000000000000000000000000000000000000 sen=fn1-333-1083248a
+[V388] ■ bitti: fn1-333-1083248a · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 338/524: giris fn1-334-10838055 VIP 0x106c4817 @insn#128,249,514
+[V376-NAME] #128,249,632 LoadLibraryA s0='dTys' s1=None arg0=0x2f6f50 hex0=645479730000000000000000000000000000000000000000 sen=fn1-334-10838055
+[V388] ■ bitti: fn1-334-10838055 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 339/524: giris fn1-335-108416eb VIP 0x106c4817 @insn#128,249,642
+[V376-NAME] #128,249,760 LoadLibraryA s0='D1g8' s1=None arg0=0x2f6f50 hex0=443167380000000000000000000000000000000000000000 sen=fn1-335-108416eb
+[V388] ■ bitti: fn1-335-108416eb · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 340/524: giris fn1-336-1085913a VIP 0x106c4817 @insn#128,249,770
+[V376-NAME] #128,249,888 LoadLibraryA s0='wkJW' s1=None arg0=0x2f6f50 hex0=776b4a570000000000000000000000000000000000000000 sen=fn1-336-1085913a
+[V388] ■ bitti: fn1-336-1085913a · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 341/524: giris fn1-337-10869557 VIP 0x106c4817 @insn#128,249,898
+[V376-NAME] #128,250,016 LoadLibraryA s0='ofK9' s1=None arg0=0x2f6f50 hex0=6f664b390000000000000000000000000000000000000000 sen=fn1-337-10869557
+[V388] ■ bitti: fn1-337-10869557 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 342/524: giris fn1-338-108698ed VIP 0x106c4817 @insn#128,250,026
+[V376-NAME] #128,250,144 LoadLibraryA s0='EtR6' s1=None arg0=0x2f6f50 hex0=457452360000000000000000000000000000000000000000 sen=fn1-338-108698ed
+[V388] ■ bitti: fn1-338-108698ed · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 343/524: giris fn1-339-1086d9e5 VIP 0x106c4817 @insn#128,250,154
+[V376-NAME] #128,250,292 LoadLibraryA s0='r2$B@' s1=None arg0=0x2f6f50 hex0=723224424000000000000000000000000000000000000000 sen=fn1-339-1086d9e5
+[V388] ■ bitti: fn1-339-1086d9e5 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 344/524: giris fn1-340-108825eb VIP 0x106c4817 @insn#128,250,302
+[V376-NAME] #128,250,420 LoadLibraryA s0='Oquk' s1=None arg0=0x2f6f50 hex0=4f71756b0000000000000000000000000000000000000000 sen=fn1-340-108825eb
+[V388] ■ bitti: fn1-340-108825eb · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 345/524: giris fn1-341-10885a0f VIP 0x106c4817 @insn#128,250,430
+[V376-NAME] #128,250,548 LoadLibraryA s0='Iqba' s1=None arg0=0x2f6f50 hex0=497162610000000000000000000000000000000000000000 sen=fn1-341-10885a0f
+[V388] ■ bitti: fn1-341-10885a0f · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 346/524: giris fn1-342-108879a9 VIP 0x106c4817 @insn#128,250,558
+[V376-NAME] #128,250,696 LoadLibraryA s0='Km4ni' s1=None arg0=0x2f6f50 hex0=4b6d346e6900000000000000000000000000000000000000 sen=fn1-342-108879a9
+[V388] ■ bitti: fn1-342-108879a9 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 347/524: giris fn1-343-1088cc08 VIP 0x106c4817 @insn#128,250,706
+[V376-NAME] #128,250,824 LoadLibraryA s0='Qdy6' s1=None arg0=0x2f6f50 hex0=516479360000000000000000000000000000000000000000 sen=fn1-343-1088cc08
+[V388] ■ bitti: fn1-343-1088cc08 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 348/524: giris fn1-344-108908e4 VIP 0x106c4817 @insn#128,250,834
+[V376-NAME] #128,250,952 LoadLibraryA s0='NP#v' s1=None arg0=0x2f6f50 hex0=4e5023760000000000000000000000000000000000000000 sen=fn1-344-108908e4
+[V388] ■ bitti: fn1-344-108908e4 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 349/524: giris fn1-345-108933bf VIP 0x106c4817 @insn#128,250,962
+[V376-NAME] #128,251,080 LoadLibraryA s0='J#7L' s1=None arg0=0x2f6f50 hex0=4a23374c0000000000000000000000000000000000000000 sen=fn1-345-108933bf
+[V388] ■ bitti: fn1-345-108933bf · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 350/524: giris fn1-346-1089a613 VIP 0x106c4817 @insn#128,251,090
+[V376-NAME] #128,251,208 LoadLibraryA s0='ZMLX' s1=None arg0=0x2f6f50 hex0=5a4d4c580000000000000000000000000000000000000000 sen=fn1-346-1089a613
+[V388] ■ bitti: fn1-346-1089a613 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 351/524: giris fn1-347-108a886f VIP 0x106c4817 @insn#128,251,218
+[V376-NAME] #128,251,356 LoadLibraryA s0='Io2qz' s1=None arg0=0x2f6f50 hex0=496f32717a00000000000000000000000000000000000000 sen=fn1-347-108a886f
+[V388] ■ bitti: fn1-347-108a886f · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 352/524: giris fn1-348-108af286 VIP 0x106c4817 @insn#128,251,366
+[V376-NAME] #128,251,484 LoadLibraryA s0='Gcn2' s1=None arg0=0x2f6f50 hex0=47636e320000000000000000000000000000000000000000 sen=fn1-348-108af286
+[V388] ■ bitti: fn1-348-108af286 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 353/524: giris fn1-349-108b53a7 VIP 0x106c4817 @insn#128,251,494
+[V376-NAME] #128,251,612 LoadLibraryA s0='nm8W' s1=None arg0=0x2f6f50 hex0=6e6d38570000000000000000000000000000000000000000 sen=fn1-349-108b53a7
+[V388] ■ bitti: fn1-349-108b53a7 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 354/524: giris fn1-350-108b5be2 VIP 0x106c4817 @insn#128,251,622
+[V376-NAME] #128,251,780 LoadLibraryA s0='i6iO5a' s1=None arg0=0x2f6f50 hex0=6936694f3561000000000000000000000000000000000000 sen=fn1-350-108b5be2
+[V388] ■ bitti: fn1-350-108b5be2 · minihost-donus-0x042bb000 · 168 insn · isim-oku 7 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 355/524: giris fn1-351-108b8644 VIP 0x106c4817 @insn#128,251,790
+[V376-NAME] #128,251,908 LoadLibraryA s0='jFt9' s1=None arg0=0x2f6f50 hex0=6a4674390000000000000000000000000000000000000000 sen=fn1-351-108b8644
+[V388] ■ bitti: fn1-351-108b8644 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 356/524: giris fn1-352-108c0745 VIP 0x106c4817 @insn#128,251,918
+[V376-NAME] #128,252,036 LoadLibraryA s0='MZpY' s1=None arg0=0x2f6f50 hex0=4d5a70590000000000000000000000000000000000000000 sen=fn1-352-108c0745
+[V388] ■ bitti: fn1-352-108c0745 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 357/524: giris fn1-353-108cc8b0 VIP 0x106c4817 @insn#128,252,046
+[V376-NAME] #128,252,164 LoadLibraryA s0='QYRw' s1=None arg0=0x2f6f50 hex0=515952770000000000000000000000000000000000000000 sen=fn1-353-108cc8b0
+[V388] ■ bitti: fn1-353-108cc8b0 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 358/524: giris fn1-354-108f2bc7 VIP 0x106c4817 @insn#128,252,174
+[V376-NAME] #128,252,292 LoadLibraryA s0='OZZK' s1=None arg0=0x2f6f50 hex0=4f5a5a4b0000000000000000000000000000000000000000 sen=fn1-354-108f2bc7
+[V388] ■ bitti: fn1-354-108f2bc7 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 359/524: giris fn1-355-10903ea4 VIP 0x106c4817 @insn#128,252,302
+[V376-NAME] #128,252,420 LoadLibraryA s0='RRJn' s1=None arg0=0x2f6f50 hex0=52524a6e0000000000000000000000000000000000000000 sen=fn1-355-10903ea4
+[V388] ■ bitti: fn1-355-10903ea4 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 360/524: giris fn1-356-10910192 VIP 0x106c4817 @insn#128,252,430
+[V376-NAME] #128,252,548 LoadLibraryA s0='dV#g' s1=None arg0=0x2f6f50 hex0=645623670000000000000000000000000000000000000000 sen=fn1-356-10910192
+[V388] ■ bitti: fn1-356-10910192 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 361/524: giris fn1-357-1091dd42 VIP 0x106c4817 @insn#128,252,558
+[V376-NAME] #128,252,676 LoadLibraryA s0='EpCS' s1=None arg0=0x2f6f50 hex0=457043530000000000000000000000000000000000000000 sen=fn1-357-1091dd42
+[V388] ■ bitti: fn1-357-1091dd42 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 362/524: giris fn1-358-1092d142 VIP 0x106c4817 @insn#128,252,686
+[V376-NAME] #128,252,804 LoadLibraryA s0='qYt7' s1=None arg0=0x2f6f50 hex0=715974370000000000000000000000000000000000000000 sen=fn1-358-1092d142
+[V388] ■ bitti: fn1-358-1092d142 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 363/524: giris fn1-359-1092e45c VIP 0x106c4817 @insn#128,252,814
+[V376-NAME] #128,252,932 LoadLibraryA s0='r91w' s1=None arg0=0x2f6f50 hex0=723931770000000000000000000000000000000000000000 sen=fn1-359-1092e45c
+[V388] ■ bitti: fn1-359-1092e45c · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 364/524: giris fn1-360-109381aa VIP 0x106c4817 @insn#128,252,942
+[V376-NAME] #128,253,060 LoadLibraryA s0='ogny' s1=None arg0=0x2f6f50 hex0=6f676e790000000000000000000000000000000000000000 sen=fn1-360-109381aa
+[V388] ■ bitti: fn1-360-109381aa · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 365/524: giris fn1-361-109384dc VIP 0x106c4817 @insn#128,253,070
+[V376-NAME] #128,253,188 LoadLibraryA s0='z8Ec' s1=None arg0=0x2f6f50 hex0=7a3845630000000000000000000000000000000000000000 sen=fn1-361-109384dc
+[V388] ■ bitti: fn1-361-109384dc · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 366/524: giris fn1-362-1094e1f8 VIP 0x106c4817 @insn#128,253,198
+[V376-NAME] #128,253,316 LoadLibraryA s0='Z5Pw' s1=None arg0=0x2f6f50 hex0=5a3550770000000000000000000000000000000000000000 sen=fn1-362-1094e1f8
+[V388] ■ bitti: fn1-362-1094e1f8 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 367/524: giris fn1-363-1094f937 VIP 0x106c4817 @insn#128,253,326
+[V376-NAME] #128,253,444 LoadLibraryA s0='jcOc' s1=None arg0=0x2f6f50 hex0=6a634f630000000000000000000000000000000000000000 sen=fn1-363-1094f937
+[V388] ■ bitti: fn1-363-1094f937 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 368/524: giris fn1-364-10964888 VIP 0x106c4817 @insn#128,253,454
+[V376-NAME] #128,253,572 LoadLibraryA s0='M9i4' s1=None arg0=0x2f6f50 hex0=4d3969340000000000000000000000000000000000000000 sen=fn1-364-10964888
+[V388] ■ bitti: fn1-364-10964888 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 369/524: giris fn1-365-109676eb VIP 0x106c4817 @insn#128,253,582
+[V376-NAME] #128,253,720 LoadLibraryA s0='o#zND' s1=None arg0=0x2f6f50 hex0=6f237a4e4400000000000000000000000000000000000000 sen=fn1-365-109676eb
+[V388] ■ bitti: fn1-365-109676eb · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 370/524: giris fn1-366-109726a5 VIP 0x106c4817 @insn#128,253,730
+[V376-NAME] #128,253,868 LoadLibraryA s0='D2hag' s1=None arg0=0x2f6f50 hex0=443268616700000000000000000000000000000000000000 sen=fn1-366-109726a5
+[V388] ■ bitti: fn1-366-109726a5 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 371/524: giris fn1-367-10973bab VIP 0x106c4817 @insn#128,253,878
+[V376-NAME] #128,254,016 LoadLibraryA s0='NOy0@' s1=None arg0=0x2f6f50 hex0=4e4f79304000000000000000000000000000000000000000 sen=fn1-367-10973bab
+[V388] ■ bitti: fn1-367-10973bab · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 372/524: giris fn1-368-1097602f VIP 0x106c4817 @insn#128,254,026
+[V376-NAME] #128,254,144 LoadLibraryA s0='X4Ko' s1=None arg0=0x2f6f50 hex0=58344b6f0000000000000000000000000000000000000000 sen=fn1-368-1097602f
+[V388] ■ bitti: fn1-368-1097602f · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 373/524: giris fn1-369-1097c084 VIP 0x106c4817 @insn#128,254,154
+[V376-NAME] #128,254,272 LoadLibraryA s0='j@m_' s1=None arg0=0x2f6f50 hex0=6a406d5f0000000000000000000000000000000000000000 sen=fn1-369-1097c084
+[V388] ■ bitti: fn1-369-1097c084 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 374/524: giris fn1-370-109847d6 VIP 0x106c4817 @insn#128,254,282
+[V376-NAME] #128,254,420 LoadLibraryA s0='i_-pm' s1=None arg0=0x2f6f50 hex0=695f2d706d00000000000000000000000000000000000000 sen=fn1-370-109847d6
+[V388] ■ bitti: fn1-370-109847d6 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 375/524: giris fn1-371-10987e51 VIP 0x106c4817 @insn#128,254,430
+[V376-NAME] #128,254,548 LoadLibraryA s0='NUWs' s1=None arg0=0x2f6f50 hex0=4e5557730000000000000000000000000000000000000000 sen=fn1-371-10987e51
+[V388] ■ bitti: fn1-371-10987e51 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 376/524: giris fn1-372-10994fe1 VIP 0x106c4817 @insn#128,254,558
+[V376-NAME] #128,254,676 LoadLibraryA s0='U1V7' s1=None arg0=0x2f6f50 hex0=553156370000000000000000000000000000000000000000 sen=fn1-372-10994fe1
+[V388] ■ bitti: fn1-372-10994fe1 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 377/524: giris fn1-373-1099dcf2 VIP 0x106c4817 @insn#128,254,686
+[V376-NAME] #128,254,804 LoadLibraryA s0='z#RZ' s1=None arg0=0x2f6f50 hex0=7a23525a0000000000000000000000000000000000000000 sen=fn1-373-1099dcf2
+[V388] ■ bitti: fn1-373-1099dcf2 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 378/524: giris fn1-374-109acb52 VIP 0x106c4817 @insn#128,254,814
+[V376-NAME] #128,254,932 LoadLibraryA s0='VtE2' s1=None arg0=0x2f6f50 hex0=567445320000000000000000000000000000000000000000 sen=fn1-374-109acb52
+[V388] ■ bitti: fn1-374-109acb52 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 379/524: giris fn1-375-109afb84 VIP 0x106c4817 @insn#128,254,942
+[V376-NAME] #128,255,060 LoadLibraryA s0='ZSjX' s1=None arg0=0x2f6f50 hex0=5a536a580000000000000000000000000000000000000000 sen=fn1-375-109afb84
+[V388] ■ bitti: fn1-375-109afb84 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 380/524: giris fn1-376-109cc042 VIP 0x106c4817 @insn#128,255,070
+[V376-NAME] #128,255,208 LoadLibraryA s0='ivFgI' s1=None arg0=0x2f6f50 hex0=697646674900000000000000000000000000000000000000 sen=fn1-376-109cc042
+[V388] ■ bitti: fn1-376-109cc042 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 381/524: giris fn1-377-109ccbf4 VIP 0x106c4817 @insn#128,255,218
+[V376-NAME] #128,255,336 LoadLibraryA s0='bwcN' s1=None arg0=0x2f6f50 hex0=6277634e0000000000000000000000000000000000000000 sen=fn1-377-109ccbf4
+[V388] ■ bitti: fn1-377-109ccbf4 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 382/524: giris fn1-378-109cf295 VIP 0x106c4817 @insn#128,255,346
+[V376-NAME] #128,255,504 LoadLibraryA s0='PB5EkL' s1=None arg0=0x2f6f50 hex0=504235456b4c000000000000000000000000000000000000 sen=fn1-378-109cf295
+[V388] ■ bitti: fn1-378-109cf295 · minihost-donus-0x042bb000 · 168 insn · isim-oku 7 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 383/524: giris fn1-379-109d2e8e VIP 0x106c4817 @insn#128,255,514
+[V376-NAME] #128,255,652 LoadLibraryA s0='l3-Rq' s1=None arg0=0x2f6f50 hex0=6c332d527100000000000000000000000000000000000000 sen=fn1-379-109d2e8e
+[V388] ■ bitti: fn1-379-109d2e8e · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 384/524: giris fn1-380-109d3552 VIP 0x106c4817 @insn#128,255,662
+[V376-NAME] #128,255,800 LoadLibraryA s0='j7k07' s1=None arg0=0x2f6f50 hex0=6a376b303700000000000000000000000000000000000000 sen=fn1-380-109d3552
+[V388] ■ bitti: fn1-380-109d3552 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 385/524: giris fn1-381-109ea474 VIP 0x106c4817 @insn#128,255,810
+[V376-NAME] #128,255,968 LoadLibraryA s0='m_R58K' s1=None arg0=0x2f6f50 hex0=6d5f5235384b000000000000000000000000000000000000 sen=fn1-381-109ea474
+[V388] ■ bitti: fn1-381-109ea474 · minihost-donus-0x042bb000 · 168 insn · isim-oku 7 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 386/524: giris fn1-382-109f930c VIP 0x106c4817 @insn#128,255,978
+[V376-NAME] #128,256,096 LoadLibraryA s0='uYGF' s1=None arg0=0x2f6f50 hex0=755947460000000000000000000000000000000000000000 sen=fn1-382-109f930c
+[V388] ■ bitti: fn1-382-109f930c · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 387/524: giris fn1-383-109ff034 VIP 0x106c4817 @insn#128,256,106
+[V376-NAME] #128,256,224 LoadLibraryA s0='KMie' s1=None arg0=0x2f6f50 hex0=4b4d69650000000000000000000000000000000000000000 sen=fn1-383-109ff034
+[V388] ■ bitti: fn1-383-109ff034 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 388/524: giris fn1-384-10a0298c VIP 0x106c4817 @insn#128,256,234
+[V376-NAME] #128,256,352 LoadLibraryA s0='fdKq' s1=None arg0=0x2f6f50 hex0=66644b710000000000000000000000000000000000000000 sen=fn1-384-10a0298c
+[V388] ■ bitti: fn1-384-10a0298c · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 389/524: giris fn1-385-10a1416a VIP 0x106c4817 @insn#128,256,362
+[V376-NAME] #128,256,500 LoadLibraryA s0='U549W' s1=None arg0=0x2f6f50 hex0=553534395700000000000000000000000000000000000000 sen=fn1-385-10a1416a
+[V388] ■ bitti: fn1-385-10a1416a · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 390/524: giris fn1-386-10a14ce0 VIP 0x106c4817 @insn#128,256,510
+[V376-NAME] #128,256,628 LoadLibraryA s0='N8BM' s1=None arg0=0x2f6f50 hex0=4e38424d0000000000000000000000000000000000000000 sen=fn1-386-10a14ce0
+[V388] ■ bitti: fn1-386-10a14ce0 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 391/524: giris fn1-387-10a17000 VIP 0x106c4817 @insn#128,256,638
+[V376-NAME] #128,256,756 LoadLibraryA s0='K#gR' s1=None arg0=0x2f6f50 hex0=4b2367520000000000000000000000000000000000000000 sen=fn1-387-10a17000
+[V388] ■ bitti: fn1-387-10a17000 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 392/524: giris fn1-388-10a1ff32 VIP 0x106c4817 @insn#128,256,766
+[V376-NAME] #128,256,904 LoadLibraryA s0='Zzpu1' s1=None arg0=0x2f6f50 hex0=5a7a70753100000000000000000000000000000000000000 sen=fn1-388-10a1ff32
+[V388] ■ bitti: fn1-388-10a1ff32 · minihost-donus-0x042bb000 · 148 insn · isim-oku 6 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 393/524: giris fn1-389-10a23f47 VIP 0x106c4817 @insn#128,256,914
+[V376-NAME] #128,257,032 LoadLibraryA s0='i@Mf' s1=None arg0=0x2f6f50 hex0=69404d660000000000000000000000000000000000000000 sen=fn1-389-10a23f47
+[V388] ■ bitti: fn1-389-10a23f47 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 394/524: giris fn1-390-10a43a79 VIP 0x106c4817 @insn#128,257,042
+[V376-NAME] #128,257,160 LoadLibraryA s0='HRtN' s1=None arg0=0x2f6f50 hex0=4852744e0000000000000000000000000000000000000000 sen=fn1-390-10a43a79
+[V388] ■ bitti: fn1-390-10a43a79 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 395/524: giris fn1-391-10a5fcc6 VIP 0x106c4817 @insn#128,257,170
+[V376-NAME] #128,257,288 LoadLibraryA s0='wb9X' s1=None arg0=0x2f6f50 hex0=776239580000000000000000000000000000000000000000 sen=fn1-391-10a5fcc6
+[V388] ■ bitti: fn1-391-10a5fcc6 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 396/524: giris fn1-392-10a6fe8f VIP 0x106c4817 @insn#128,257,298
+[V376-NAME] #128,257,416 LoadLibraryA s0='JqkV' s1=None arg0=0x2f6f50 hex0=4a716b560000000000000000000000000000000000000000 sen=fn1-392-10a6fe8f
+[V388] ■ bitti: fn1-392-10a6fe8f · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 397/524: giris fn1-393-10a79764 VIP 0x106c4817 @insn#128,257,426
+[V376-NAME] #128,257,544 LoadLibraryA s0='m.cb' s1=None arg0=0x2f6f50 hex0=6d2e63620000000000000000000000000000000000000000 sen=fn1-393-10a79764
+[V388] ■ bitti: fn1-393-10a79764 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 398/524: giris fn1-394-10a8185a VIP 0x106c4817 @insn#128,257,554
+[V376-NAME] #128,257,672 LoadLibraryA s0='Ig8g' s1=None arg0=0x2f6f50 hex0=496738670000000000000000000000000000000000000000 sen=fn1-394-10a8185a
+[V388] ■ bitti: fn1-394-10a8185a · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 399/524: giris fn1-395-10a83c2d VIP 0x106c4817 @insn#128,257,682
+[V376-NAME] #128,257,800 LoadLibraryA s0='yyCm' s1=None arg0=0x2f6f50 hex0=7979436d0000000000000000000000000000000000000000 sen=fn1-395-10a83c2d
+[V388] ■ bitti: fn1-395-10a83c2d · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 400/524: giris fn1-396-10a98940 VIP 0x106c4817 @insn#128,257,810
+[V376-NAME] #128,257,928 LoadLibraryA s0='N#@d' s1=None arg0=0x2f6f50 hex0=4e2340640000000000000000000000000000000000000000 sen=fn1-396-10a98940
+[V388] ■ bitti: fn1-396-10a98940 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 401/524: giris fn1-397-10aa926a VIP 0x106c4817 @insn#128,257,938
+[V376-NAME] #128,258,056 LoadLibraryA s0='ZshA' s1=None arg0=0x2f6f50 hex0=5a7368410000000000000000000000000000000000000000 sen=fn1-397-10aa926a
+[V388] ■ bitti: fn1-397-10aa926a · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 402/524: giris fn1-398-10aab0d7 VIP 0x106c4817 @insn#128,258,066
+[V376-NAME] #128,258,224 LoadLibraryA s0='momMc_' s1=None arg0=0x2f6f50 hex0=6d6f6d4d635f000000000000000000000000000000000000 sen=fn1-398-10aab0d7
+[V388] ■ bitti: fn1-398-10aab0d7 · minihost-donus-0x042bb000 · 168 insn · isim-oku 7 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 403/524: giris fn1-399-10acdd4b VIP 0x106c4817 @insn#128,258,234
+[V376-NAME] #128,258,352 LoadLibraryA s0='lD@d' s1=None arg0=0x2f6f50 hex0=6c4440640000000000000000000000000000000000000000 sen=fn1-399-10acdd4b
+[V388] ■ bitti: fn1-399-10acdd4b · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 404/524: giris fn1-400-10ad513e VIP 0x106c4817 @insn#128,258,362
+[V376-NAME] #128,258,480 LoadLibraryA s0='m$O3' s1=None arg0=0x2f6f50 hex0=6d244f330000000000000000000000000000000000000000 sen=fn1-400-10ad513e
+[V388] ■ bitti: fn1-400-10ad513e · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 405/524: giris fn1-401-10aec0bc VIP 0x106c4817 @insn#128,258,490
+[V376-NAME] #128,258,608 LoadLibraryA s0='R1-c' s1=None arg0=0x2f6f50 hex0=52312d630000000000000000000000000000000000000000 sen=fn1-401-10aec0bc
+[V388] ■ bitti: fn1-401-10aec0bc · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 406/524: giris fn1-402-10af202e VIP 0x106c4817 @insn#128,258,618
+[V376-NAME] #128,258,736 LoadLibraryA s0='vfo3' s1=None arg0=0x2f6f50 hex0=76666f330000000000000000000000000000000000000000 sen=fn1-402-10af202e
+[V388] ■ bitti: fn1-402-10af202e · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 407/524: giris fn1-403-10af31ed VIP 0x106c4817 @insn#128,258,746
+[V376-NAME] #128,258,864 LoadLibraryA s0='BVAm' s1=None arg0=0x2f6f50 hex0=4256416d0000000000000000000000000000000000000000 sen=fn1-403-10af31ed
+[V388] ■ bitti: fn1-403-10af31ed · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 408/524: giris fn1-404-10af8755 VIP 0x106c4817 @insn#128,258,874
+[V376-NAME] #128,258,992 LoadLibraryA s0='BKIk' s1=None arg0=0x2f6f50 hex0=424b496b0000000000000000000000000000000000000000 sen=fn1-404-10af8755
+[V388] ■ bitti: fn1-404-10af8755 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 409/524: giris fn1-405-10affb38 VIP 0x106c4817 @insn#128,259,002
+[V376-NAME] #128,259,120 LoadLibraryA s0='jzsk' s1=None arg0=0x2f6f50 hex0=6a7a736b0000000000000000000000000000000000000000 sen=fn1-405-10affb38
+[V388] ■ bitti: fn1-405-10affb38 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 410/524: giris fn1-406-10b01877 VIP 0x106c4817 @insn#128,259,130
+[V376-NAME] #128,259,248 LoadLibraryA s0='CaEM' s1=None arg0=0x2f6f50 hex0=4361454d0000000000000000000000000000000000000000 sen=fn1-406-10b01877
+[V388] ■ bitti: fn1-406-10b01877 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 411/524: giris fn1-407-10b242aa VIP 0x106c4817 @insn#128,259,258
+[V376-NAME] #128,259,376 LoadLibraryA s0='q@Gb' s1=None arg0=0x2f6f50 hex0=714047620000000000000000000000000000000000000000 sen=fn1-407-10b242aa
+[V388] ■ bitti: fn1-407-10b242aa · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 412/524: giris fn1-408-10b2667c VIP 0x106c4817 @insn#128,259,386
+[V376-NAME] #128,259,504 LoadLibraryA s0='Z-K#' s1=None arg0=0x2f6f50 hex0=5a2d4b230000000000000000000000000000000000000000 sen=fn1-408-10b2667c
+[V388] ■ bitti: fn1-408-10b2667c · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 413/524: giris fn1-409-10b42f39 VIP 0x106c4817 @insn#128,259,514
+[V376-NAME] #128,259,912 LoadLibraryA s0='WriteProcessMemory' s1=None arg0=0x2f6f50 hex0=577269746550726f636573734d656d6f7279000000000000 sen=fn1-409-10b42f39
+[V388] ■ bitti: fn1-409-10b42f39 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 414/524: giris fn1-410-10b42f6d VIP 0x106c4817 @insn#128,259,922
+[V376-NAME] #128,260,220 LoadLibraryA s0='SuspendThread' s1=None arg0=0x2f6f50 hex0=53757370656e645468726561640000000000000000000000 sen=fn1-410-10b42f6d
+[V388] ■ bitti: fn1-410-10b42f6d · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 415/524: giris fn1-411-10b45b37 VIP 0x106c4817 @insn#128,260,230
+[V376-NAME] #128,260,508 LoadLibraryA s0='KERNEL32.dll' s1=None arg0=0x2f6f50 hex0=4b45524e454c33322e646c6c000000000000000000000000 sen=fn1-411-10b45b37
+[V388] ■ bitti: fn1-411-10b45b37 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 416/524: giris fn1-412-10b46105 VIP 0x106c4817 @insn#128,260,518
+[V376-NAME] #128,260,876 LoadLibraryA s0='FlushFileBuffers' s1=None arg0=0x2f6f50 hex0=466c75736846696c65427566666572730000000000000000 sen=fn1-412-10b46105
+[V388] ■ bitti: fn1-412-10b46105 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 417/524: giris fn1-413-10b46150 VIP 0x106c4817 @insn#128,260,886
+[V376-NAME] #128,261,144 LoadLibraryA s0='GlobalAlloc' s1=None arg0=0x2f6f50 hex0=476c6f62616c416c6c6f6300000000000000000000000000 sen=fn1-413-10b46150
+[V388] ■ bitti: fn1-413-10b46150 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 418/524: giris fn1-414-10b49836 VIP 0x106c4817 @insn#128,261,154
+[V376-NAME] #128,261,592 LoadLibraryA s0='NtQueryVirtualMemory' s1=None arg0=0x2f6f50 hex0=4e7451756572795669727475616c4d656d6f727900000000 sen=fn1-414-10b49836
+[V388] ■ bitti: fn1-414-10b49836 · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 419/524: giris fn1-415-10b499ce VIP 0x106c4817 @insn#128,261,602
+[V376-NAME] #128,261,880 LoadLibraryA s0='LCMapStringW' s1=None arg0=0x2f6f50 hex0=4c434d6170537472696e6757000000000000000000000000 sen=fn1-415-10b499ce
+[V388] ■ bitti: fn1-415-10b499ce · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 420/524: giris fn1-416-10b4bdd9 VIP 0x106c4817 @insn#128,261,890
+[V376-NAME] #128,262,008 LoadLibraryA s0='dIqd' s1=None arg0=0x2f6f50 hex0=644971640000000000000000000000000000000000000000 sen=fn1-416-10b4bdd9
+[V388] ■ bitti: fn1-416-10b4bdd9 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 421/524: giris fn1-417-10b4e06f VIP 0x106c4817 @insn#128,262,018
+[V376-NAME] #128,262,236 LoadLibraryA s0='d3d11.dll' s1=None arg0=0x2f6f50 hex0=64336431312e646c6c000000000000000000000000000000 sen=fn1-417-10b4e06f
+[V388] ■ bitti: fn1-417-10b4e06f · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 422/524: giris fn1-418-10b4ea27 VIP 0x106c4817 @insn#128,262,246
+[V376-NAME] #128,262,544 LoadLibraryA s0='EncodePointer' s1=None arg0=0x2f6f50 hex0=456e636f6465506f696e7465720000000000000000000000 sen=fn1-418-10b4ea27
+[V388] ■ bitti: fn1-418-10b4ea27 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 423/524: giris fn1-419-10b4ef72 VIP 0x106c4817 @insn#128,262,554
+[V376-NAME] #128,262,952 LoadLibraryA s0='GetConsoleOutputCP' s1=None arg0=0x2f6f50 hex0=476574436f6e736f6c654f75747075744350000000000000 sen=fn1-419-10b4ef72
+[V388] ■ bitti: fn1-419-10b4ef72 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 424/524: giris fn1-420-10b4fdbd VIP 0x106c4817 @insn#128,262,962
+[V376-NAME] #128,263,280 LoadLibraryA s0='VirtualProtect' s1=None arg0=0x2f6f50 hex0=5669727475616c50726f7465637400000000000000000000 sen=fn1-420-10b4fdbd
+[V388] ■ bitti: fn1-420-10b4fdbd · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 425/524: giris fn1-421-10b50b86 VIP 0x106c4817 @insn#128,263,290
+[V376-NAME] #128,263,508 LoadLibraryA s0='SetCursor' s1=None arg0=0x2f6f50 hex0=536574437572736f72000000000000000000000000000000 sen=fn1-421-10b50b86
+[V388] ■ bitti: fn1-421-10b50b86 · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 426/524: giris fn1-422-10b511ab VIP 0x106c4817 @insn#128,263,518
+[V376-NAME] #128,263,776 LoadLibraryA s0='GetFileType' s1=None arg0=0x2f6f50 hex0=47657446696c655479706500000000000000000000000000 sen=fn1-422-10b511ab
+[V388] ■ bitti: fn1-422-10b511ab · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 427/524: giris fn1-423-10b65703 VIP 0x106c4817 @insn#128,263,786
+[V376-NAME] #128,264,004 LoadLibraryA s0='IMM32.dll' s1=None arg0=0x2f6f50 hex0=494d4d33322e646c6c000000000000000000000000000000 sen=fn1-423-10b65703
+[V388] ■ bitti: fn1-423-10b65703 · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 428/524: giris fn1-424-10b65aea VIP 0x106c4817 @insn#128,264,014
+[V376-NAME] #128,264,312 LoadLibraryA s0='WriteConsoleW' s1=None arg0=0x2f6f50 hex0=5772697465436f6e736f6c65570000000000000000000000 sen=fn1-424-10b65aea
+[V388] ■ bitti: fn1-424-10b65aea · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 429/524: giris fn1-425-10b65b74 VIP 0x106c4817 @insn#128,264,322
+[V376-NAME] #128,264,540 LoadLibraryA s0='RtlUnwind' s1=None arg0=0x2f6f50 hex0=52746c556e77696e64000000000000000000000000000000 sen=fn1-425-10b65b74
+[V388] ■ bitti: fn1-425-10b65b74 · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 430/524: giris fn1-426-10b65bb7 VIP 0x106c4817 @insn#128,264,550
+[V376-NAME] #128,264,808 LoadLibraryA s0='HeapReAlloc' s1=None arg0=0x2f6f50 hex0=486561705265416c6c6f6300000000000000000000000000 sen=fn1-426-10b65bb7
+[V388] ■ bitti: fn1-426-10b65bb7 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 431/524: giris fn1-427-10b6747a VIP 0x106c4817 @insn#128,264,818
+[V376-NAME] #128,265,136 LoadLibraryA s0='FindFirstFileW' s1=None arg0=0x2f6f50 hex0=46696e64466972737446696c655700000000000000000000 sen=fn1-427-10b6747a
+[V388] ■ bitti: fn1-427-10b6747a · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 432/524: giris fn1-428-10b6812a VIP 0x106c4817 @insn#128,265,146
+[V376-NAME] #128,265,524 LoadLibraryA s0='IsDebuggerPresent' s1=None arg0=0x2f6f50 hex0=4973446562756767657250726573656e7400000000000000 sen=fn1-428-10b6812a
+[V388] ■ bitti: fn1-428-10b6812a · minihost-donus-0x042bb000 · 388 insn · isim-oku 18 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 433/524: giris fn1-429-10b6a24e VIP 0x106c4817 @insn#128,265,534
+[V376-NAME] #128,265,812 LoadLibraryA s0='AllocConsole' s1=None arg0=0x2f6f50 hex0=416c6c6f63436f6e736f6c65000000000000000000000000 sen=fn1-429-10b6a24e
+[V388] ■ bitti: fn1-429-10b6a24e · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 434/524: giris fn1-430-10b6eb38 VIP 0x106c4817 @insn#128,265,822
+[V376-NAME] #128,266,320 LoadLibraryA s0='QueryPerformanceCounter' s1=None arg0=0x2f6f50 hex0=5175657279506572666f726d616e6365436f756e74657200 sen=fn1-430-10b6eb38
+[V388] ■ bitti: fn1-430-10b6eb38 · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 435/524: giris fn1-431-10b6eb94 VIP 0x106c4817 @insn#128,266,330
+[V376-NAME] #128,266,548 LoadLibraryA s0='GetCPInfo' s1=None arg0=0x2f6f50 hex0=4765744350496e666f000000000000000000000000000000 sen=fn1-431-10b6eb94
+[V388] ■ bitti: fn1-431-10b6eb94 · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 436/524: giris fn1-432-10b6ec86 VIP 0x106c4817 @insn#128,266,558
+[V376-NAME] #128,266,796 LoadLibraryA s0='GlobalLock' s1=None arg0=0x2f6f50 hex0=476c6f62616c4c6f636b0000000000000000000000000000 sen=fn1-432-10b6ec86
+[V388] ■ bitti: fn1-432-10b6ec86 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 437/524: giris fn1-433-10b6ed7d VIP 0x106c4817 @insn#128,266,806
+[V376-NAME] #128,266,924 LoadLibraryA s0='wL92' s1=None arg0=0x2f6f50 hex0=774c39320000000000000000000000000000000000000000 sen=fn1-433-10b6ed7d
+[V388] ■ bitti: fn1-433-10b6ed7d · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 438/524: giris fn1-434-10b6ff60 VIP 0x106c4817 @insn#128,266,934
+[V376-NAME] #128,267,172 LoadLibraryA s0='LocalAlloc' s1=None arg0=0x2f6f50 hex0=4c6f63616c416c6c6f630000000000000000000000000000 sen=fn1-434-10b6ff60
+[V388] ■ bitti: fn1-434-10b6ff60 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 439/524: giris fn1-435-10b766b3 VIP 0x106c4817 @insn#128,267,182
+[V376-NAME] #128,267,300 LoadLibraryA s0='bDp.' s1=None arg0=0x2f6f50 hex0=6244702e0000000000000000000000000000000000000000 sen=fn1-435-10b766b3
+[V388] ■ bitti: fn1-435-10b766b3 · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 440/524: giris fn1-436-10b7892b VIP 0x106c4817 @insn#128,267,310
+[V376-NAME] #128,267,628 LoadLibraryA s0='SetFilePointer' s1=None arg0=0x2f6f50 hex0=53657446696c65506f696e74657200000000000000000000 sen=fn1-436-10b7892b
+[V388] ■ bitti: fn1-436-10b7892b · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 441/524: giris fn1-437-10b7aec5 VIP 0x106c4817 @insn#128,267,638
+[V376-NAME] #128,267,976 LoadLibraryA s0='WTSSendMessageW' s1=None arg0=0x2f6f50 hex0=57545353656e644d65737361676557000000000000000000 sen=fn1-437-10b7aec5
+[V388] ■ bitti: fn1-437-10b7aec5 · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 442/524: giris fn1-438-10b7b5d2 VIP 0x106c4817 @insn#128,267,986
+[V376-NAME] #128,268,304 LoadLibraryA s0='RaiseException' s1=None arg0=0x2f6f50 hex0=5261697365457863657074696f6e00000000000000000000 sen=fn1-438-10b7b5d2
+[V388] ■ bitti: fn1-438-10b7b5d2 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 443/524: giris fn1-439-10b7daef VIP 0x106c4817 @insn#128,268,314
+[V376-NAME] #128,268,672 LoadLibraryA s0='RegisterClassExA' s1=None arg0=0x2f6f50 hex0=5265676973746572436c6173734578410000000000000000 sen=fn1-439-10b7daef
+[V388] ■ bitti: fn1-439-10b7daef · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 444/524: giris fn1-440-10b7dcd4 VIP 0x106c4817 @insn#128,268,682
+[V376-NAME] #128,268,900 LoadLibraryA s0='GDI32.dll' s1=None arg0=0x2f6f50 hex0=47444933322e646c6c000000000000000000000000000000 sen=fn1-440-10b7dcd4
+[V388] ■ bitti: fn1-440-10b7dcd4 · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 445/524: giris fn1-441-10b7f894 VIP 0x106c4817 @insn#128,268,910
+[V376-NAME] #128,269,228 LoadLibraryA s0='EmptyClipboard' s1=None arg0=0x2f6f50 hex0=456d707479436c6970626f61726400000000000000000000 sen=fn1-441-10b7f894
+[V388] ■ bitti: fn1-441-10b7f894 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 446/524: giris fn1-442-10b80ade VIP 0x106c4817 @insn#128,269,238
+[V376-NAME] #128,269,356 LoadLibraryA s0='Xx.x' s1=None arg0=0x2f6f50 hex0=58782e780000000000000000000000000000000000000000 sen=fn1-442-10b80ade
+[V388] ■ bitti: fn1-442-10b80ade · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 447/524: giris fn1-443-10b8ac2a VIP 0x106c4817 @insn#128,269,366
+[V376-NAME] #128,269,564 LoadLibraryA s0='GetOEMCP' s1=None arg0=0x2f6f50 hex0=4765744f454d435000000000000000000000000000000000 sen=fn1-443-10b8ac2a
+[V388] ■ bitti: fn1-443-10b8ac2a · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 448/524: giris fn1-444-10b8b15c VIP 0x106c4817 @insn#128,269,574
+[V376-NAME] #128,269,852 LoadLibraryA s0='GetTickCount' s1=None arg0=0x2f6f50 hex0=4765745469636b436f756e74000000000000000000000000 sen=fn1-444-10b8b15c
+[V388] ■ bitti: fn1-444-10b8b15c · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 449/524: giris fn1-445-10b8dff2 VIP 0x106c4817 @insn#128,269,862
+[V376-NAME] #128,270,120 LoadLibraryA s0='FreeLibrary' s1=None arg0=0x2f6f50 hex0=467265654c69627261727900000000000000000000000000 sen=fn1-445-10b8dff2
+[V388] ■ bitti: fn1-445-10b8dff2 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 450/524: giris fn1-446-10b8f0f6 VIP 0x106c4817 @insn#128,270,130
+[V376-NAME] #128,270,308 LoadLibraryA s0='yj4vGMX' s1=None arg0=0x2f6f50 hex0=796a3476474d580000000000000000000000000000000000 sen=fn1-446-10b8f0f6
+[V388] ■ bitti: fn1-446-10b8f0f6 · minihost-donus-0x042bb000 · 188 insn · isim-oku 8 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 451/524: giris fn1-447-10b90bc5 VIP 0x106c4817 @insn#128,270,318
+[V376-NAME] #128,270,676 LoadLibraryA s0='GetConsoleWindow' s1=None arg0=0x2f6f50 hex0=476574436f6e736f6c6557696e646f770000000000000000 sen=fn1-447-10b90bc5
+[V388] ■ bitti: fn1-447-10b90bc5 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 452/524: giris fn1-448-10b90bfd VIP 0x106c4817 @insn#128,270,686
+[V376-NAME] #128,271,004 LoadLibraryA s0='GetDateFormatW' s1=None arg0=0x2f6f50 hex0=47657444617465466f726d61745700000000000000000000 sen=fn1-448-10b90bfd
+[V388] ■ bitti: fn1-448-10b90bfd · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 453/524: giris fn1-449-10b91312 VIP 0x106c4817 @insn#128,271,014
+[V376-NAME] #128,271,432 LoadLibraryA s0='InitializeSListHead' s1=None arg0=0x2f6f50 hex0=496e697469616c697a65534c697374486561640000000000 sen=fn1-449-10b91312
+[V388] ■ bitti: fn1-449-10b91312 · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 454/524: giris fn1-450-10b9133a VIP 0x106c4817 @insn#128,271,442
+[V376-NAME] #128,271,760 LoadLibraryA s0='GetTickCount64' s1=None arg0=0x2f6f50 hex0=4765745469636b436f756e74363400000000000000000000 sen=fn1-450-10b9133a
+[V388] ■ bitti: fn1-450-10b9133a · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 455/524: giris fn1-451-10b93233 VIP 0x106c4817 @insn#128,271,770
+[V376-NAME] #128,271,968 LoadLibraryA s0='HeapSize' s1=None arg0=0x2f6f50 hex0=4865617053697a6500000000000000000000000000000000 sen=fn1-451-10b93233
+[V388] ■ bitti: fn1-451-10b93233 · minihost-donus-0x042bb000 · 208 insn · isim-oku 9 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 456/524: giris fn1-452-10ba05e1 VIP 0x106c4817 @insn#128,271,978
+[V376-NAME] #128,272,376 LoadLibraryA s0='GetModuleFileNameA' s1=None arg0=0x2f6f50 hex0=4765744d6f64756c6546696c654e616d6541000000000000 sen=fn1-452-10ba05e1
+[V388] ■ bitti: fn1-452-10ba05e1 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 457/524: giris fn1-453-10ba4e67 VIP 0x106c4817 @insn#128,272,386
+[V376-NAME] #128,272,864 LoadLibraryA s0='SetProcessAffinityMask' s1=None arg0=0x2f6f50 hex0=53657450726f63657373416666696e6974794d61736b0000 sen=fn1-453-10ba4e67
+[V388] ■ bitti: fn1-453-10ba4e67 · minihost-donus-0x042bb000 · 488 insn · isim-oku 23 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 458/524: giris fn1-454-10ba8535 VIP 0x106c4817 @insn#128,272,874
+[V376-NAME] #128,273,292 LoadLibraryA s0='WideCharToMultiByte' s1=None arg0=0x2f6f50 hex0=5769646543686172546f4d756c7469427974650000000000 sen=fn1-454-10ba8535
+[V388] ■ bitti: fn1-454-10ba8535 · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 459/524: giris fn1-455-10babc3e VIP 0x106c4817 @insn#128,273,302
+[V376-NAME] #128,273,820 LoadLibraryA s0='GetWindowThreadProcessId' s1=None arg0=0x2f6f50 hex0=47657457696e646f7754687265616450726f636573734964 sen=fn1-455-10babc3e
+[V388] ■ bitti: fn1-455-10babc3e · minihost-donus-0x042bb000 · 528 insn · isim-oku 25 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 460/524: giris fn1-456-10bac6b1 VIP 0x106c4817 @insn#128,273,830
+[V376-NAME] #128,274,108 LoadLibraryA s0='SetStdHandle' s1=None arg0=0x2f6f50 hex0=53657453746448616e646c65000000000000000000000000 sen=fn1-456-10bac6b1
+[V388] ■ bitti: fn1-456-10bac6b1 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 461/524: giris fn1-457-10baecb9 VIP 0x106c4817 @insn#128,274,118
+[V376-NAME] #128,274,616 LoadLibraryA s0='InitOnceBeginInitialize' s1=None arg0=0x2f6f50 hex0=496e69744f6e6365426567696e496e697469616c697a6500 sen=fn1-457-10baecb9
+[V388] ■ bitti: fn1-457-10baecb9 · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 462/524: giris fn1-458-10baf15b VIP 0x106c4817 @insn#128,274,626
+[V376-NAME] #128,274,904 LoadLibraryA s0='VirtualQuery' s1=None arg0=0x2f6f50 hex0=5669727475616c5175657279000000000000000000000000 sen=fn1-458-10baf15b
+[V388] ■ bitti: fn1-458-10baf15b · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 463/524: giris fn1-459-10bb0068 VIP 0x106c4817 @insn#128,274,914
+[V376-NAME] #128,275,432 LoadLibraryA s0='UnhandledExceptionFilter' s1=None arg0=0x2f6f50 hex0=556e68616e646c6564457863657074696f6e46696c746572 sen=fn1-459-10bb0068
+[V388] ■ bitti: fn1-459-10bb0068 · minihost-donus-0x042bb000 · 528 insn · isim-oku 25 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 464/524: giris fn1-460-10bb0174 VIP 0x106c4817 @insn#128,275,442
+[V376-NAME] #128,275,680 LoadLibraryA s0='GlobalFree' s1=None arg0=0x2f6f50 hex0=476c6f62616c467265650000000000000000000000000000 sen=fn1-460-10bb0174
+[V388] ■ bitti: fn1-460-10bb0174 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 465/524: giris fn1-461-10bb0f53 VIP 0x106c4817 @insn#128,275,690
+[V376-NAME] #128,276,168 LoadLibraryA s0='GetTimeZoneInformation' s1=None arg0=0x2f6f50 hex0=47657454696d655a6f6e65496e666f726d6174696f6e0000 sen=fn1-461-10bb0f53
+[V388] ■ bitti: fn1-461-10bb0f53 · minihost-donus-0x042bb000 · 488 insn · isim-oku 23 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 466/524: giris fn1-462-10bb169d VIP 0x106c4817 @insn#128,276,178
+[V376-NAME] #128,276,656 LoadLibraryA s0='GetEnvironmentStringsW' s1=None arg0=0x2f6f50 hex0=476574456e7669726f6e6d656e74537472696e6773570000 sen=fn1-462-10bb169d
+[V388] ■ bitti: fn1-462-10bb169d · minihost-donus-0x042bb000 · 488 insn · isim-oku 23 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 467/524: giris fn1-463-10bb1de4 VIP 0x106c4817 @insn#128,276,666
+[V376-NAME] #128,276,944 LoadLibraryA s0='SetStdHandle' s1=None arg0=0x2f6f50 hex0=53657453746448616e646c65000000000000000000000000 sen=fn1-463-10bb1de4
+[V388] ■ bitti: fn1-463-10bb1de4 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 468/524: giris fn1-464-10bb2b18 VIP 0x106c4817 @insn#128,276,954
+[V376-NAME] #128,277,232 LoadLibraryA s0='CreateEventA' s1=None arg0=0x2f6f50 hex0=4372656174654576656e7441000000000000000000000000 sen=fn1-464-10bb2b18
+[V388] ■ bitti: fn1-464-10bb2b18 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 469/524: giris fn1-465-10bb57da VIP 0x106c4817 @insn#128,277,242
+[V376-NAME] #128,277,520 LoadLibraryA s0='VirtualQuery' s1=None arg0=0x2f6f50 hex0=5669727475616c5175657279000000000000000000000000 sen=fn1-465-10bb57da
+[V388] ■ bitti: fn1-465-10bb57da · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 470/524: giris fn1-466-10bb583f VIP 0x106c4817 @insn#128,277,530
+[V376-NAME] #128,277,868 LoadLibraryA s0='PostQuitMessage' s1=None arg0=0x2f6f50 hex0=506f7374517569744d657373616765000000000000000000 sen=fn1-466-10bb583f
+[V388] ■ bitti: fn1-466-10bb583f · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 471/524: giris fn1-467-10bb7f74 VIP 0x106c4817 @insn#128,277,878
+[V376-NAME] #128,278,116 LoadLibraryA s0='iceext.sys' s1=None arg0=0x2f6f50 hex0=6963656578742e7379730000000000000000000000000000 sen=fn1-467-10bb7f74
+[V388] ■ bitti: fn1-467-10bb7f74 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 472/524: giris fn1-468-10bb86da VIP 0x106c4817 @insn#128,278,126
+[V376-NAME] #128,278,364 LoadLibraryA s0='ResetEvent' s1=None arg0=0x2f6f50 hex0=52657365744576656e740000000000000000000000000000 sen=fn1-468-10bb86da
+[V388] ■ bitti: fn1-468-10bb86da · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 473/524: giris fn1-469-10bba0a3 VIP 0x106c4817 @insn#128,278,374
+[V376-NAME] #128,278,732 LoadLibraryA s0='wine_get_version' s1=None arg0=0x2f6f50 hex0=77696e655f6765745f76657273696f6e0000000000000000 sen=fn1-469-10bba0a3
+[V388] ■ bitti: fn1-469-10bba0a3 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 474/524: giris fn1-470-10bba33f VIP 0x106c4817 @insn#128,278,742
+[V376-NAME] #128,279,020 LoadLibraryA s0='GetLastError' s1=None arg0=0x2f6f50 hex0=4765744c6173744572726f72000000000000000000000000 sen=fn1-470-10bba33f
+[V388] ■ bitti: fn1-470-10bba33f · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 475/524: giris fn1-471-10bbc119 VIP 0x106c4817 @insn#128,279,030
+[V376-NAME] #128,279,388 LoadLibraryA s0='InitOnceComplete' s1=None arg0=0x2f6f50 hex0=496e69744f6e6365436f6d706c6574650000000000000000 sen=fn1-471-10bbc119
+[V388] ■ bitti: fn1-471-10bbc119 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 476/524: giris fn1-472-10bbc197 VIP 0x106c4817 @insn#128,279,398
+[V376-NAME] #128,279,896 LoadLibraryA s0='ImmSetCompositionWindow' s1=None arg0=0x2f6f50 hex0=496d6d536574436f6d706f736974696f6e57696e646f7700 sen=fn1-472-10bbc197
+[V388] ■ bitti: fn1-472-10bbc197 · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 477/524: giris fn1-473-10bbdd5c VIP 0x106c4817 @insn#128,279,906
+[V376-NAME] #128,280,244 LoadLibraryA s0='GetMonitorInfoA' s1=None arg0=0x2f6f50 hex0=4765744d6f6e69746f72496e666f41000000000000000000 sen=fn1-473-10bbdd5c
+[V388] ■ bitti: fn1-473-10bbdd5c · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 478/524: giris fn1-474-10bc12bf VIP 0x106c4817 @insn#128,280,254
+[V376-NAME] #128,280,612 LoadLibraryA s0='DispatchMessageA' s1=None arg0=0x2f6f50 hex0=44697370617463684d657373616765410000000000000000 sen=fn1-474-10bc12bf
+[V388] ■ bitti: fn1-474-10bc12bf · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 479/524: giris fn1-475-10bc15e9 VIP 0x106c4817 @insn#128,280,622
+[V376-NAME] #128,281,040 LoadLibraryA s0='SetForegroundWindow' s1=None arg0=0x2f6f50 hex0=536574466f726567726f756e6457696e646f770000000000 sen=fn1-475-10bc15e9
+[V388] ■ bitti: fn1-475-10bc15e9 · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 480/524: giris fn1-476-10bc2190 VIP 0x106c4817 @insn#128,281,050
+[V376-NAME] #128,281,408 LoadLibraryA s0='BringWindowToTop' s1=None arg0=0x2f6f50 hex0=4272696e6757696e646f77546f546f700000000000000000 sen=fn1-476-10bc2190
+[V388] ■ bitti: fn1-476-10bc2190 · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 481/524: giris fn1-477-10bc2916 VIP 0x106c4817 @insn#128,281,418
+[V376-NAME] #128,281,716 LoadLibraryA s0='FindNextFileW' s1=None arg0=0x2f6f50 hex0=46696e644e65787446696c65570000000000000000000000 sen=fn1-477-10bc2916
+[V388] ■ bitti: fn1-477-10bc2916 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 482/524: giris fn1-478-10bc53e3 VIP 0x106c4817 @insn#128,281,726
+[V376-NAME] #128,282,304 LoadLibraryA s0='K32GetProcessImageFileNameA' s1=None arg0=0x2f6f50 hex0=4b333247657450726f63657373496d61676546696c654e61 sen=fn1-478-10bc53e3
+[V388] ■ bitti: fn1-478-10bc53e3 · minihost-donus-0x042bb000 · 588 insn · isim-oku 28 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 483/524: giris fn1-479-10bc837d VIP 0x106c4817 @insn#128,282,314
+[V376-NAME] #128,282,672 LoadLibraryA s0='GetModuleHandleA' s1=None arg0=0x2f6f50 hex0=4765744d6f64756c6548616e646c65410000000000000000 sen=fn1-479-10bc837d
+[V388] ■ bitti: fn1-479-10bc837d · minihost-donus-0x042bb000 · 368 insn · isim-oku 17 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 484/524: giris fn1-480-10bc97cb VIP 0x106c4817 @insn#128,282,682
+[V376-NAME] #128,282,860 LoadLibraryA s0='IsChild' s1=None arg0=0x2f6f50 hex0=49734368696c640000000000000000000000000000000000 sen=fn1-480-10bc97cb
+[V388] ■ bitti: fn1-480-10bc97cb · minihost-donus-0x042bb000 · 188 insn · isim-oku 8 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 485/524: giris fn1-481-10bca58d VIP 0x106c4817 @insn#128,282,870
+[V376-NAME] #128,283,148 LoadLibraryA s0='PostMessageA' s1=None arg0=0x2f6f50 hex0=506f73744d65737361676541000000000000000000000000 sen=fn1-481-10bca58d
+[V388] ■ bitti: fn1-481-10bca58d · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 486/524: giris fn1-482-10bccddf VIP 0x106c4817 @insn#128,283,158
+[V376-NAME] #128,283,636 LoadLibraryA s0='GetSystemFirmwareTable' s1=None arg0=0x2f6f50 hex0=47657453797374656d4669726d776172655461626c650000 sen=fn1-482-10bccddf
+[V388] ■ bitti: fn1-482-10bccddf · minihost-donus-0x042bb000 · 488 insn · isim-oku 23 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 487/524: giris fn1-483-10bcce32 VIP 0x106c4817 @insn#128,283,646
+[V376-NAME] #128,284,024 LoadLibraryA s0='IsDebuggerPresent' s1=None arg0=0x2f6f50 hex0=4973446562756767657250726573656e7400000000000000 sen=fn1-483-10bcce32
+[V388] ■ bitti: fn1-483-10bcce32 · minihost-donus-0x042bb000 · 388 insn · isim-oku 18 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 488/524: giris fn1-484-10bcf84c VIP 0x106c4817 @insn#128,284,034
+[V376-NAME] #128,284,472 LoadLibraryA s0='FileTimeToSystemTime' s1=None arg0=0x2f6f50 hex0=46696c6554696d65546f53797374656d54696d6500000000 sen=fn1-484-10bcf84c
+[V388] ■ bitti: fn1-484-10bcf84c · minihost-donus-0x042bb000 · 448 insn · isim-oku 21 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 489/524: giris fn1-485-10bcfdd1 VIP 0x106c4817 @insn#128,284,482
+[V376-NAME] #128,284,800 LoadLibraryA s0='GetWindowTextA' s1=None arg0=0x2f6f50 hex0=47657457696e646f77546578744100000000000000000000 sen=fn1-485-10bcfdd1
+[V388] ■ bitti: fn1-485-10bcfdd1 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 490/524: giris fn1-486-10bd2919 VIP 0x106c4817 @insn#128,284,810
+[V376-NAME] #128,285,088 LoadLibraryA s0='SetLastError' s1=None arg0=0x2f6f50 hex0=5365744c6173744572726f72000000000000000000000000 sen=fn1-486-10bd2919
+[V388] ■ bitti: fn1-486-10bd2919 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 491/524: giris fn1-487-10bd2fa9 VIP 0x106c4817 @insn#128,285,098
+[V376-NAME] #128,285,376 LoadLibraryA s0='LCMapStringW' s1=None arg0=0x2f6f50 hex0=4c434d6170537472696e6757000000000000000000000000 sen=fn1-487-10bd2fa9
+[V388] ■ bitti: fn1-487-10bd2fa9 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 492/524: giris fn1-488-10bd3af0 VIP 0x106c4817 @insn#128,285,386
+[V376-NAME] #128,285,704 LoadLibraryA s0='GetLocaleInfoW' s1=None arg0=0x2f6f50 hex0=4765744c6f63616c65496e666f5700000000000000000000 sen=fn1-488-10bd3af0
+[V388] ■ bitti: fn1-488-10bd3af0 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 493/524: giris fn1-489-10bd4733 VIP 0x106c4817 @insn#128,285,714
+[V376-NAME] #128,286,212 LoadLibraryA s0='SetConsoleTextAttribute' s1=None arg0=0x2f6f50 hex0=536574436f6e736f6c655465787441747472696275746500 sen=fn1-489-10bd4733
+[V388] ■ bitti: fn1-489-10bd4733 · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 494/524: giris fn1-490-10bd490c VIP 0x106c4817 @insn#128,286,222
+[V376-NAME] #128,286,440 LoadLibraryA s0='ntdll.dll' s1=None arg0=0x2f6f50 hex0=6e74646c6c2e646c6c000000000000000000000000000000 sen=fn1-490-10bd490c
+[V388] ■ bitti: fn1-490-10bd490c · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 495/524: giris fn1-491-10bd5be1 VIP 0x106c4817 @insn#128,286,450
+[V376-NAME] #128,286,668 LoadLibraryA s0='RtlUnwind' s1=None arg0=0x2f6f50 hex0=52746c556e77696e64000000000000000000000000000000 sen=fn1-491-10bd5be1
+[V388] ■ bitti: fn1-491-10bd5be1 · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 496/524: giris fn1-492-10bd5e5c VIP 0x106c4817 @insn#128,286,678
+[V376-NAME] #128,286,996 LoadLibraryA s0='GetTimeFormatW' s1=None arg0=0x2f6f50 hex0=47657454696d65466f726d61745700000000000000000000 sen=fn1-492-10bd5e5c
+[V388] ■ bitti: fn1-492-10bd5e5c · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 497/524: giris fn1-493-10bd5eb7 VIP 0x106c4817 @insn#128,287,006
+[V376-NAME] #128,287,504 LoadLibraryA s0='K32GetModuleInformation' s1=None arg0=0x2f6f50 hex0=4b33324765744d6f64756c65496e666f726d6174696f6e00 sen=fn1-493-10bd5eb7
+[V388] ■ bitti: fn1-493-10bd5eb7 · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 498/524: giris fn1-494-10bd6cc9 VIP 0x106c4817 @insn#128,287,514
+[V376-NAME] #128,287,912 LoadLibraryA s0='GetUserDefaultLCID' s1=None arg0=0x2f6f50 hex0=4765745573657244656661756c744c434944000000000000 sen=fn1-494-10bd6cc9
+[V388] ■ bitti: fn1-494-10bd6cc9 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 499/524: giris fn1-495-10bd6e5e VIP 0x106c4817 @insn#128,287,922
+[V376-NAME] #128,288,460 LoadLibraryA s0='IsProcessorFeaturePresent' s1=None arg0=0x2f6f50 hex0=497350726f636573736f724665617475726550726573656e sen=fn1-495-10bd6e5e
+[V388] ■ bitti: fn1-495-10bd6e5e · minihost-donus-0x042bb000 · 548 insn · isim-oku 26 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 500/524: giris fn1-496-10bd886a VIP 0x106c4817 @insn#128,288,470
+[V376-NAME] #128,288,768 LoadLibraryA s0='d3dx11_43.dll' s1=None arg0=0x2f6f50 hex0=6433647831315f34332e646c6c0000000000000000000000 sen=fn1-496-10bd886a
+[V388] ■ bitti: fn1-496-10bd886a · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 501/524: giris fn1-497-10bd9071 VIP 0x106c4817 @insn#128,288,778
+[V376-NAME] #128,289,176 LoadLibraryA s0='EnumResourceNamesW' s1=None arg0=0x2f6f50 hex0=456e756d5265736f757263654e616d657357000000000000 sen=fn1-497-10bd9071
+[V388] ■ bitti: fn1-497-10bd9071 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 502/524: giris fn1-498-10bda411 VIP 0x106c4817 @insn#128,289,186
+[V376-NAME] #128,289,424 LoadLibraryA s0='D3DCompile' s1=None arg0=0x2f6f50 hex0=443344436f6d70696c650000000000000000000000000000 sen=fn1-498-10bda411
+[V388] ■ bitti: fn1-498-10bda411 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 503/524: giris fn1-499-10bdafd1 VIP 0x106c4817 @insn#128,289,434
+[V376-NAME] #128,289,752 LoadLibraryA s0='FormatMessageA' s1=None arg0=0x2f6f50 hex0=466f726d61744d6573736167654100000000000000000000 sen=fn1-499-10bdafd1
+[V388] ■ bitti: fn1-499-10bdafd1 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 504/524: giris fn1-500-10bdc8dc VIP 0x106c4817 @insn#128,289,762
+[V376-NAME] #128,290,040 LoadLibraryA s0='GetStdHandle' s1=None arg0=0x2f6f50 hex0=47657453746448616e646c65000000000000000000000000 sen=fn1-500-10bdc8dc
+[V388] ■ bitti: fn1-500-10bdc8dc · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 505/524: giris fn1-501-10bddec7 VIP 0x106c4817 @insn#128,290,050
+[V376-NAME] #128,290,308 LoadLibraryA s0='MessageBoxW' s1=None arg0=0x2f6f50 hex0=4d657373616765426f785700000000000000000000000000 sen=fn1-501-10bddec7
+[V388] ■ bitti: fn1-501-10bddec7 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 506/524: giris fn1-502-10be01c4 VIP 0x106c4817 @insn#128,290,318
+[V376-NAME] #128,290,896 LoadLibraryA s0='SetUnhandledExceptionFilter' s1=None arg0=0x2f6f50 hex0=536574556e68616e646c6564457863657074696f6e46696c sen=fn1-502-10be01c4
+[V388] ■ bitti: fn1-502-10be01c4 · minihost-donus-0x042bb000 · 588 insn · isim-oku 28 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 507/524: giris fn1-503-10be0565 VIP 0x106c4817 @insn#128,290,906
+[V376-NAME] #128,291,364 LoadLibraryA s0='InterlockedFlushSList' s1=None arg0=0x2f6f50 hex0=496e7465726c6f636b6564466c757368534c697374000000 sen=fn1-503-10be0565
+[V388] ■ bitti: fn1-503-10be0565 · minihost-donus-0x042bb000 · 468 insn · isim-oku 22 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 508/524: giris fn1-504-10be0818 VIP 0x106c4817 @insn#128,291,374
+[V376-NAME] #128,291,632 LoadLibraryA s0='sbiedll.dll' s1=None arg0=0x2f6f50 hex0=73626965646c6c2e646c6c00000000000000000000000000 sen=fn1-504-10be0818
+[V388] ■ bitti: fn1-504-10be0818 · minihost-donus-0x042bb000 · 268 insn · isim-oku 12 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 509/524: giris fn1-505-10be09e4 VIP 0x106c4817 @insn#128,291,642
+[V376-NAME] #128,291,940 LoadLibraryA s0='DestroyWindow' s1=None arg0=0x2f6f50 hex0=44657374726f7957696e646f770000000000000000000000 sen=fn1-505-10be09e4
+[V388] ■ bitti: fn1-505-10be09e4 · minihost-donus-0x042bb000 · 308 insn · isim-oku 14 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 510/524: giris fn1-506-10be13cf VIP 0x106c4817 @insn#128,291,950
+[V376-NAME] #128,292,068 LoadLibraryA s0='Nv2n' s1=None arg0=0x2f6f50 hex0=4e76326e0000000000000000000000000000000000000000 sen=fn1-506-10be13cf
+[V388] ■ bitti: fn1-506-10be13cf · minihost-donus-0x042bb000 · 128 insn · isim-oku 5 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 511/524: giris fn1-507-10be1cd8 VIP 0x106c4817 @insn#128,292,078
+[V376-NAME] #128,292,356 LoadLibraryA s0='SetLastError' s1=None arg0=0x2f6f50 hex0=5365744c6173744572726f72000000000000000000000000 sen=fn1-507-10be1cd8
+[V388] ■ bitti: fn1-507-10be1cd8 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 512/524: giris fn1-508-10be3cca VIP 0x106c4817 @insn#128,292,366
+[V376-NAME] #128,292,644 LoadLibraryA s0='KERNEL32.dll' s1=None arg0=0x2f6f50 hex0=4b45524e454c33322e646c6c000000000000000000000000 sen=fn1-508-10be3cca
+[V388] ■ bitti: fn1-508-10be3cca · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 513/524: giris fn1-509-10be91e7 VIP 0x106c4817 @insn#128,292,654
+[V376-NAME] #128,292,832 LoadLibraryA s0='TlsFree' s1=None arg0=0x2f6f50 hex0=546c73467265650000000000000000000000000000000000 sen=fn1-509-10be91e7
+[V388] ■ bitti: fn1-509-10be91e7 · minihost-donus-0x042bb000 · 188 insn · isim-oku 8 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 514/524: giris fn1-510-10bea852 VIP 0x106c4817 @insn#128,292,842
+[V376-NAME] #128,293,080 LoadLibraryA s0='ShowWindow' s1=None arg0=0x2f6f50 hex0=53686f7757696e646f770000000000000000000000000000 sen=fn1-510-10bea852
+[V388] ■ bitti: fn1-510-10bea852 · minihost-donus-0x042bb000 · 248 insn · isim-oku 11 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 515/524: giris fn1-511-10bea897 VIP 0x106c4817 @insn#128,293,090
+[V376-NAME] #128,293,368 LoadLibraryA s0='LoadLibraryA' s1=None arg0=0x2f6f50 hex0=4c6f61644c69627261727941000000000000000000000000 sen=fn1-511-10bea897
+[V388] ■ bitti: fn1-511-10bea897 · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 516/524: giris fn1-512-10beb7c6 VIP 0x106c4817 @insn#128,293,378
+[V376-NAME] #128,293,856 LoadLibraryA s0='NtSetInformationThread' s1=None arg0=0x2f6f50 hex0=4e74536574496e666f726d6174696f6e5468726561640000 sen=fn1-512-10beb7c6
+[V388] ■ bitti: fn1-512-10beb7c6 · minihost-donus-0x042bb000 · 488 insn · isim-oku 23 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 517/524: giris fn1-513-10bef3c1 VIP 0x106c4817 @insn#128,293,866
+[V376-NAME] #128,294,324 LoadLibraryA s0='ImmAssociateContextEx' s1=None arg0=0x2f6f50 hex0=496d6d4173736f6369617465436f6e746578744578000000 sen=fn1-513-10bef3c1
+[V388] ■ bitti: fn1-513-10bef3c1 · minihost-donus-0x042bb000 · 468 insn · isim-oku 22 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 518/524: giris fn1-514-10bf2b9d VIP 0x106c4817 @insn#128,294,334
+[V376-NAME] #128,294,552 LoadLibraryA s0='GetCPInfo' s1=None arg0=0x2f6f50 hex0=4765744350496e666f000000000000000000000000000000 sen=fn1-514-10bf2b9d
+[V388] ■ bitti: fn1-514-10bf2b9d · minihost-donus-0x042bb000 · 228 insn · isim-oku 10 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 519/524: giris fn1-515-10bf2eea VIP 0x106c4817 @insn#128,294,562
+[V376-NAME] #128,294,900 LoadLibraryA s0='GetStartupInfoW' s1=None arg0=0x2f6f50 hex0=47657453746172747570496e666f57000000000000000000 sen=fn1-515-10bf2eea
+[V388] ■ bitti: fn1-515-10bf2eea · minihost-donus-0x042bb000 · 348 insn · isim-oku 16 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 520/524: giris fn1-516-10bf6013 VIP 0x106c4817 @insn#128,294,910
+[V376-NAME] #128,295,228 LoadLibraryA s0='CharUpperBuffW' s1=None arg0=0x2f6f50 hex0=436861725570706572427566665700000000000000000000 sen=fn1-516-10bf6013
+[V388] ■ bitti: fn1-516-10bf6013 · minihost-donus-0x042bb000 · 328 insn · isim-oku 15 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 521/524: giris fn1-517-10bf7d1b VIP 0x106c4817 @insn#128,295,238
+[V376-NAME] #128,295,516 LoadLibraryA s0='LoadLibraryA' s1=None arg0=0x2f6f50 hex0=4c6f61644c69627261727941000000000000000000000000 sen=fn1-517-10bf7d1b
+[V388] ■ bitti: fn1-517-10bf7d1b · minihost-donus-0x042bb000 · 288 insn · isim-oku 13 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 522/524: giris fn1-518-10bf8f24 VIP 0x106c4817 @insn#128,295,526
+[V376-NAME] #128,295,944 LoadLibraryA s0='VerSetConditionMask' s1=None arg0=0x2f6f50 hex0=566572536574436f6e646974696f6e4d61736b0000000000 sen=fn1-518-10bf8f24
+[V388] ■ bitti: fn1-518-10bf8f24 · minihost-donus-0x042bb000 · 428 insn · isim-oku 20 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 523/524: giris fn1-519-10bf94f0 VIP 0x106c4817 @insn#128,295,954
+[V376-NAME] #128,296,452 LoadLibraryA s0='FreeEnvironmentStringsW' s1=None arg0=0x2f6f50 hex0=46726565456e7669726f6e6d656e74537472696e67735700 sen=fn1-519-10bf94f0
+[V388] ■ bitti: fn1-519-10bf94f0 · minihost-donus-0x042bb000 · 508 insn · isim-oku 24 · mod-oku 0 · EIP çeşit 53
+[V388] ▶ senaryo 524/524: giris fn1-520-10bf96c6 VIP 0x106c4817 @insn#128,296,462
+[V376-NAME] #128,296,860 LoadLibraryA s0='SetProcessDPIAware' s1=None arg0=0x2f6f50 hex0=53657450726f636573734450494177617265000000000000 sen=fn1-520-10bf96c6
+[V388] ■ bitti: fn1-520-10bf96c6 · minihost-donus-0x042bb000 · 408 insn · isim-oku 19 · mod-oku 0 · EIP çeşit 53
+[V388] SÜPÜRME TAMAM: 524 senaryo — durduruluyor
+[K] Bitti: 128,296,870 talimat, 551.2s, crash=None
+[K] Son EIP: 0x042bb000
+[K] Son 25 talimat:
+    0x106c485c [.UzA2] cmc 
+    0x106c485d [.UzA2] xor al, byte ptr [edi + esi]
+    0x106c4860 [.UzA2] jmp 0x105e8284
+    0x105e8284 [.UzA2] mov byte ptr [esi], al
+    0x105e8286 [.UzA2] jmp 0x105ee9bc
+    0x105ee9bc [.UzA2] je 0x1073a1dc
+    0x1073a1dc [.UzA2] lea ecx, [ebp - 0x104]
+    0x1073a1e2 [.UzA2] bswap eax
+    0x1073a1e4 [.UzA2] push ecx
+    0x1073a1e5 [.UzA2] seto ah
+    0x1073a1e8 [.UzA2] movsx eax, bp
+    0x1073a1eb [.UzA2] mov eax, dword ptr [0x105cd08c]
+    0x1073a1f0 [.UzA2] jmp 0x1078756a
+    0x1078756a [.UzA2] call eax
+    0x77802e30 [?] mov edi, edi
+    0x1078756c [.UzA2] pop edi
+    0x1078756d [.UzA2] movzx esi, di
+    0x10787570 [.UzA2] bswap esi
+    0x10787572 [.UzA2] pop esi
+    0x10787573 [.UzA2] jmp 0x10764a39
+    0x10764a39 [.UzA2] mov esp, ebp
+    0x10764a3b [.UzA2] movzx ebp, ax
+    0x10764a3e [.UzA2] pop ebp
+    0x10764a3f [.UzA2] jmp 0x106f9c73
+    0x106f9c73 [.UzA2] ret 
+[K] Geçmiş bölüm dağılımı: {'.UzA2': 24, '?': 1}
+
+[V372] bitti: insn=128,296,870 (551s) crash=None geçiş=6 atlanan-seg=6
+[V388] MİNİ-HOST RAPORU: 524 senaryo · sözleşme insn #128,096,464 → v405a_host_rapor.json
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#128,296,870 metin='' — yığın+ring+yazma döküldü (EIP=0x042bb000 ESP=0x002f705c) ***
+[V385] KOŞU-SONU yazma dökümü: 200,000 kayıt (son insn #128,296,859) → v405a_son_yazma.json
+[V386] KOŞU-SONU okuma dökümü: 100,000 kayıt (son insn #128,296,870) → v405a_son_okuma.json
+[V378] MODREAD: 77 modül okuması → v405a_mod_reads.json
+[V378] SHIMLOG: 29 stub-değerli yazma → v405a_shim_yaz.json
+[V373] snapshot: 42 adet → v405a_snap.bin (344,064 bayt)
+[V373] sayfa sayaçları: 1717 okunan / 1 yazılan sayfa → v405a_sayfa_okuma.json
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=128296870 metin=''
+[V373] OEP AVI: olay sonrası .text'e giriş YOK (deşifre tetiklenmedi)
+[V375] EIPS: 524 kayıt → v405a_eips_log.json
+[V375] KEYLOG: 124 EBX değişimi → v405a_keylog.json
+[V375] RDTSC: 1 okuma → v405a_rdtsc.json
+[V375] API-INSN: 531 çağrı → v405a_api_insn.json
+[V376] NAMELOG: 524 isim çağrısı → v405a_namelog.json
+[V372] EAX (DllMain dönüş) = 0x68c80000
+[V372] İSTİSNA: dispatch=0 VEH=0 syscall=0
+[V372] BÖLÜM YAZMALARI (DEŞİFRE TESPİTİ): {'.retard1': (96, 1)}
+[V372] son API'ler: ['kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA', 'kernel32.dll!LoadLibraryA']
+[V372g] KARAR PENCERESİ (100M-141.5M) imaj okumaları: {'.retard1': ('2,483,455 okuma', '580 sayfa')}
+[V372g] en çok okunan 15 sayfa: [('0x1075d000', '1,083,123'), ('0x10b86000', '41,076'), ('0x106f0000', '39,616'), ('0x10703000', '36,388'), ('0x106f1000', '33,018'), ('0x10bcb000', '28,477'), ('0x1057d000', '28,355'), ('0x10607000', '15,688'), ('0x10702000', '13,594'), ('0x105d1000', '12,542'), ('0x1057c000', '11,844'), ('0x10741000', '10,800'), ('0x10bca000', '9,293'), ('0x10782000', '8,834'), ('0x10704000', '5,985')]
+[V372f] IAT okuma/hijack olayları (60): [('#58,888', '0x105cd068'), ('#87,850', '0x105cd090'), ('#106,236', '0x105cd090'), ('#110,163,172', '0x105cd0a8'), ('#110,163,188', '0x105cd0a9'), ('#110,163,204', '0x105cd0aa'), ('#110,163,220', '0x105cd0ab'), ('#110,163,236', '0x105cd0ac'), ('#110,163,252', '0x105cd0ad'), ('#110,163,268', '0x105cd0ae'), ('#110,163,284', '0x105cd0af'), ('#110,163,300', '0x105cd0b0'), ('#110,163,316', '0x105cd0b1'), ('#110,163,332', '0x105cd0b2'), ('#110,163,348', '0x105cd0b3'), ('#110,163,364', '0x105cd0b4'), ('#110,163,380', '0x105cd0b5'), ('#110,163,396', '0x105cd0b6'), ('#110,163,412', '0x105cd0b7'), ('#110,163,428', '0x105cd0b8'), ('#110,163,444', '0x105cd0b9'), ('#110,163,460', '0x105cd0ba'), ('#110,163,476', '0x105cd0bb'), ('#110,163,492', '0x105cd0bc'), ('#110,163,508', '0x105cd0bd'), ('#110,163,524', '0x105cd0be'), ('#110,163,540', '0x105cd0bf'), ('#120,550,757', '0x105cd070'), ('#127,477,172', '0x105cd070'), ('#128,029,024', '0x105cd09c')]
+[V372f] İMAJ YAZMALARI (24) — ilk 20:
+    #128,106,401 0x106e4c9a sz=4 v=0x00000046 yazan EIP=0x10b7442b
+    #128,106,454 0x106e4c96 sz=4 v=0x106e4c96 yazan EIP=0x10be0c03
+    #128,106,509 0x106e4c92 sz=4 v=0x00000000 yazan EIP=0x10bf939d
+    #128,106,569 0x106e4c8e sz=4 v=0x00000046 yazan EIP=0x1074f28d
+    #128,106,616 0x106e4c8a sz=4 v=0xce46ee68 yazan EIP=0x1071c456
+    #128,106,669 0x106e4c86 sz=4 v=0x00000000 yazan EIP=0x105d6303
+    #128,106,723 0x106e4c82 sz=4 v=0x1058d892 yazan EIP=0x1055f45f
+    #128,106,783 0x106e4c7e sz=4 v=0x28381adf yazan EIP=0x105a913e
+    #128,106,833 0x106e4c7a sz=4 v=0x002f7218 yazan EIP=0x1075966c
+    #128,106,886 0x106e4c76 sz=4 v=0xf36f0eea yazan EIP=0x106b6135
+    #128,106,945 0x106e4c72 sz=4 v=0x00000000 yazan EIP=0x10bf92be
+    #128,106,995 0x106e4c6e sz=4 v=0x441ae86c yazan EIP=0x10b7442b
+    #128,145,696 0x106e4c9a sz=4 v=0x00000002 yazan EIP=0x1075966c
+    #128,145,749 0x106e4c96 sz=4 v=0x1058d892 yazan EIP=0x106b6135
+    #128,145,808 0x106e4c92 sz=4 v=0x00000000 yazan EIP=0x10bf92be
+    #128,145,858 0x106e4c8e sz=4 v=0x00000046 yazan EIP=0x10b7442b
+    #128,145,911 0x106e4c8a sz=4 v=0xce46ee68 yazan EIP=0x10be0c03
+    #128,145,966 0x106e4c86 sz=4 v=0x00000001 yazan EIP=0x10bf939d
+    #128,146,026 0x106e4c82 sz=4 v=0x1058d892 yazan EIP=0x1074f28d
+    #128,146,073 0x106e4c7e sz=4 v=0x28381adf yazan EIP=0x1071c456
+[V372] otomatik-MAP olayları (139M+): 0 — []
+[V372] KSD okumaları: 0
+[V372] SEH/null-TEB yazmaları: 1 — ilk 15: [('#17,284', '0x0', '0x2f7fb4')]
+[V372] SON 20 talimat:
+    #128,296,851 1073a1dc: lea ecx, [ebp - 0x104]
+    #128,296,852 1073a1e2: bswap eax
+    #128,296,853 1073a1e4: push ecx
+    #128,296,854 1073a1e5: seto ah
+    #128,296,855 1073a1e8: movsx eax, bp
+    #128,296,856 1073a1eb: mov eax, dword ptr [0x105cd08c]
+    #128,296,857 1073a1f0: jmp 0x1078756a
+    #128,296,858 1078756a: call eax
+    #128,296,859 77802e30: mov edi, edi
+    #128,296,860 1078756c: pop edi
+    #128,296,861 1078756d: movzx esi, di
+    #128,296,862 10787570: bswap esi
+    #128,296,863 10787572: pop esi
+    #128,296,864 10787573: jmp 0x10764a39
+    #128,296,865 10764a39: mov esp, ebp
+    #128,296,866 10764a3b: movzx ebp, ax
+    #128,296,867 10764a3e: pop ebp
+    #128,296,868 10764a3f: jmp 0x106f9c73
+    #128,296,869 106f9c73: ret 
+    #128,296,870 042bb000: ret 
+[V372] DllMain dönüşü (MAGIC_RET): HAYIR
+[V372] imaj durumu (RSZ=0 bölümleri için sıfırdan-farklı bayt): {'.text': 0, '.rdata': 0, '.data': 0, '.retard0': 4074806, '.retard1': 107, '.reloc': 0, '.rsrc': 0}
+[V372] sonuç: /home/z/my-project/work/v381/v372a_sonuc.json
