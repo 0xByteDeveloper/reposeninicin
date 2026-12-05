@@ -870,3 +870,87 @@ raporlar · Y242 çift-geçiş aynı-değer testi.
 2. 161 CRC sonucunun tüketimi: karşılaştırma noktası + Δk bağlantısı.
 3. SING CRC-bölge haritası (MOB'un 161'inin karşılığı).
 4. Orijinal dosya (insan oturumu) → Δk bayt-atfı.
+
+---
+
+# V408 — SVM AKIŞI TAM DEŞİFRE · (bayt,dword) VM DİLİ · CRC→VM VERİ-AKIŞI KAPANDI · SING CRC ERKEN-FAZ (5 Aralık 2026)
+
+**Koşular:** v408k (determinizm kanıtı; IZP pencere-dışı — Y248) + v408k2
+(IZP 270 tetik × 48 talimat = 7.654 iz; 892 olay) + v408s (SING 141.6M,
+7.120 fetch) + v408s2 (SING 156M, el-sıkışma-sonrası faz).
+
+## 1. SVM akışının TAM DEŞİFRESİ (Görev 1 — KAPANDI)
+
+**Zincir yapısı (77 okuyucu EIP → 17 formül ailesi):**
+jmp-takipli sembolik çözüm (Y243) — junk (hedef-dışı) ele, sayıları iki
+biçimde ayrıştır, tek-operand işlemleri dahil et. Ortak sema:
+`oku → ilerle → xor hedef,EBX/BL → dönüşümler → anahtar-güncelleme
+(xor EBX/BL,decoded) → add ESI,decoded (geçiş) VEYA mov [ebp],r (değer)
+→ jmp ESI`.
+
+**(bayt,dword) VM dili (Y244/Y249):** her adım = bayt-okuyucu zinciri
+(bayt çöz → k^=bayt → [ebp] geri oku → EDX) + köprülü dword-okuyucu
+(dword çöz → k^=dword → ESI+=dec [geçiş] veya [ebp]'ye yaz [değer]).
+bayt/4 = [esp+...] hedef slot (0-15, 58/58 %100); dword geçiş tipiyse
+bağlı-liste dispatch (ESI zinciri 154/155), değer tipiyse VM-yığını yazımı.
+
+**Anahtar:** EBX kalıcı (mov ebx,imm YOK — 77 zincirde kanıt); her adımda
+bayt VE dword ile XOR'lanır; okuma-anı EBX = xor-anı EBX (zincir içi
+değişim yok) — V407'nin 'zamanlama kayması' teşhisi formül-karışım
+artefaktıymış (tek formül 77 aileye uygulanmıştı).
+
+**Kanıtlar:** IZP izlerinden formülden-bağımsız kesin değerler (talimat-öncesi
+kayıt + sonraki-satır kuralı): vm_yazin 58/58 · ESI zinciri 154/155 ·
+anahtar-güncelleme 270 olay ΔXOR=decoded · iki-geçiş determinizmi 135/135 ·
+offline bayt formülleri %100.
+
+**V377 eşlemesi:** VIP-decoder (1.346 mutasyon, advance-by-decoded +
+anahtar-XOR) ailesinin İKİ-KANALLI genişletmesi: işaretçi ESI, dispatch
+jmp esi, + bayt-slot kanalı + [ebp]/[esp+slot] tüketicileri.
+
+**Rekonstrüksiyon:** 102 adımlık SVM programı (slot, dword, ESI-Δ, taşınan
+EDX) — v408_svm_programi.json.
+
+## 2. 161 CRC sonucunun tüketimi (Görev 2 — KAPANDI)
+
+- **119/119** pencere-içi CRC yazımı **+24 insn** sonra [ebp]'den geri
+  okunuyor: 0x105f1b25 `mov edx,[ebp]; lea ebp,[ebp+4]` (Y247).
+- 38 eşleşmeyenin tamamı rolling-düşüş (yazım #10.8M öncesi) — gerçek
+  eşleşme %100.
+- **[0x2f7b58] = SVM EBP-yığın zincirinin SON halkası:** SVM çerçevesi
+  0x2f7b2c'den +4 adımlarla CRC slotuna ulaşır; CRC değeri EDX ile veri
+  akışına taşınır → [esp+slot] yazımı.
+- Slot çok-amaçlı (10.163 okuma: imaj-adres 2.637/küçük 2.254/diğer 5.263);
+  taşınan değerler 0x0X0080XX protokol ailesi + küçük tamsayılar.
+- **Δk bağlantısı:** CRC bütünlük sonuçları SVM veri-akışına girer —
+  dosya-bütünlük kapısı ile el-sıkışma/verdict arasındaki köprü SVM
+  adımları üzerinden (program JSON'undan izlenebilir).
+
+## 3. SING CRC-bölge haritası (Görev 3 — erken faz + v408s2)
+
+v408s (70 fetch-EIP dinleme): 7.120 fetch / 5 aktif EIP
+(0x10ac678a 2.878 · 0x10ad8ca4 1.319 · 0x1076e177 1.277 · 0x10b55bbe 1.251 ·
+0x10525e4c 395); erken faz (0-10M) yalnız 1.048 — MOB'un 161-bölge
+süpürme düzeni SING'de el-sıkışma (#141.3M) sonrasına kaymış; v408s2
+(156M) el-sıkışma-sonrası 14.4M insn'i tarar.
+
+## 4. Orijinal dosya (Görev 4)
+
+YENİ KAYNAK: metin2resources.com thread 762 (İtalyanca forum, 30 Temmuz
+2025) — 'mobware-v3-loader.exe' + 'mobware-external' dağıtımı; indirme
+kayıt-gizli. Diğer duvarlar sürüyor. İnsan oturumu hedef listesi +1.
+
+## DERSLER (Y243-Y249)
+Y243 jmp-takipli sembolik zincir çözümü · Y244 iz-pencere kanalı (talimat-öncesi
+kayıt + sonraki-satır) · Y245 yazmaç-evrimi çapraz-kanıtı · Y246 semantik
+oracı (bilinen-delta ile formül düzeltme) · Y247 çok-amaçlı slot ayrımı
+(yazım→okuma zinciri) · Y248 pencere-dışı-bölge dersı (determinizm kontrolü) ·
+Y249 çift-kanal kayıt semantiği ((bayt,dword) adım yapısı).
+
+## AÇIK SORULAR (V409 gündemi)
+1. SVM programının ÜST-DÜZEY semantiği: 102 adımın opcode-anlamları (slot
+   desenleri + taşınan değerlerin VM durum makinesindeki rolleri).
+2. SING süpürme düzeni: v408s2 el-sıkışma-sonrası CRC haritası + SING'in
+   kendi SVM akışı (MOB aynası [0x106ea6aa+ bölgesinin SING karşılığı).
+3. Orijinal dosya: metin2resources.com kayıt-gizli indirme (insan oturumu).
+4. Δk tam bayt-atfı (orijinal dosyaya bağlı).

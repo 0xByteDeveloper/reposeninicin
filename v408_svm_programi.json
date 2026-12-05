@@ -1,0 +1,2132 @@
+[
+ {
+  "bayt_xor_ara": 96,
+  "insn_bayt": 406091,
+  "ebx": 4018826759,
+  "anahtar_dx": [
+   28,
+   1772107
+  ],
+  "slot": 7,
+  "tasinan_edx": 0,
+  "dword_xor_ara": 1008323006,
+  "insn_dword": 406127,
+  "ebx_dword": 4018826779,
+  "xor_eip": 274332118,
+  "esi_delta": 1772107,
+  "esi_yeni": 276104079
+ },
+ {
+  "bayt_xor_ara": 208,
+  "insn_bayt": 406150,
+  "ebx": 4019283024,
+  "anahtar_dx": [
+   16,
+   4294557610
+  ],
+  "slot": 4,
+  "tasinan_edx": 100696112,
+  "dword_xor_ara": 1010504798,
+  "insn_dword": 406173,
+  "ebx_dword": 4019283008,
+  "xor_eip": 275793214,
+  "esi_delta": -409686,
+  "esi_yeni": 275694393
+ },
+ {
+  "bayt_xor_ara": 112,
+  "insn_bayt": 406197,
+  "ebx": 275307498,
+  "anahtar_dx": [
+   40,
+   4708177
+  ],
+  "slot": 10,
+  "tasinan_edx": 3112900,
+  "dword_xor_ara": 1005386936,
+  "insn_dword": 406224,
+  "ebx_dword": 275307458,
+  "xor_eip": 280856449,
+  "esi_delta": 4708177,
+  "esi_yeni": 280402570
+ },
+ {
+  "bayt_xor_ara": 176,
+  "insn_bayt": 406246,
+  "ebx": 271518867,
+  "anahtar_dx": [
+   24,
+   369661
+  ],
+  "slot": 6,
+  "tasinan_edx": 50364438,
+  "dword_xor_ara": 1009725452,
+  "insn_dword": 406273,
+  "ebx_dword": 271518859,
+  "xor_eip": 274538388,
+  "esi_delta": 369661,
+  "esi_yeni": 280772231
+ },
+ {
+  "bayt_xor_ara": 32,
+  "insn_bayt": 406303,
+  "ebx": 271232886,
+  "anahtar_dx": [
+   44,
+   4290278080
+  ],
+  "slot": 11,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1014784328,
+  "insn_dword": 406332,
+  "ebx_dword": 271232858,
+  "xor_eip": 274607630,
+  "esi_delta": -4689216,
+  "esi_yeni": 276083015
+ },
+ {
+  "bayt_xor_ara": 192,
+  "insn_bayt": 406355,
+  "ebx": 4019379610,
+  "anahtar_dx": [
+   4,
+   4293552606
+  ],
+  "slot": 1,
+  "tasinan_edx": 33587210,
+  "dword_xor_ara": 1011509802,
+  "insn_dword": 406387,
+  "ebx_dword": 4019379614,
+  "xor_eip": 276083134,
+  "esi_delta": -1414690,
+  "esi_yeni": 274668325
+ },
+ {
+  "bayt_xor_ara": 225,
+  "insn_bayt": 406413,
+  "ebx": 276345920,
+  "anahtar_dx": [
+   60,
+   966762
+  ],
+  "slot": 15,
+  "tasinan_edx": 7600,
+  "dword_xor_ara": 1009128351,
+  "insn_dword": 406438,
+  "ebx_dword": 276345980,
+  "xor_eip": 274668419,
+  "esi_delta": 966762,
+  "esi_yeni": 275635087
+ },
+ {
+  "bayt_xor_ara": 17,
+  "insn_bayt": 406466,
+  "ebx": 276198422,
+  "anahtar_dx": [
+   0,
+   4887357
+  ],
+  "slot": 0,
+  "tasinan_edx": 3112868,
+  "dword_xor_ara": 1005207756,
+  "insn_dword": 406493,
+  "ebx_dword": 276198422,
+  "xor_eip": 280464082,
+  "esi_delta": 4887357,
+  "esi_yeni": 280522444
+ },
+ {
+  "bayt_xor_ara": 64,
+  "insn_bayt": 406518,
+  "ebx": 272426795,
+  "anahtar_dx": [
+   36,
+   4288980829
+  ],
+  "slot": 9,
+  "tasinan_edx": 7601,
+  "dword_xor_ara": 1016081579,
+  "insn_dword": 406552,
+  "ebx_dword": 272426767,
+  "xor_eip": 274553842,
+  "esi_delta": -5986467,
+  "esi_yeni": 274535977
+ },
+ {
+  "bayt_xor_ara": 48,
+  "insn_bayt": 406583,
+  "ebx": 4019732562,
+  "anahtar_dx": [
+   56,
+   1182763
+  ],
+  "slot": 14,
+  "tasinan_edx": 33587210,
+  "dword_xor_ara": 1008912350,
+  "insn_dword": 406612,
+  "ebx_dword": 4019732586,
+  "xor_eip": 274536098,
+  "esi_delta": 1182763,
+  "esi_yeni": 275718740
+ },
+ {
+  "bayt_xor_ara": 240,
+  "insn_bayt": 406644,
+  "ebx": 4018818113,
+  "anahtar_dx": [
+   8,
+   5271559
+  ],
+  "slot": 2,
+  "tasinan_edx": 6,
+  "dword_xor_ara": 1004823554,
+  "insn_dword": 406673,
+  "ebx_dword": 4018818121,
+  "xor_eip": 274650392,
+  "esi_delta": 5271559,
+  "esi_yeni": 280990299
+ },
+ {
+  "bayt_xor_ara": 117,
+  "insn_bayt": 406694,
+  "ebx": 4024056910,
+  "anahtar_dx": [
+   0,
+   4289415457
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     0,
+     4024056910,
+     5271559,
+     3112868
+    ]
+   ]
+  ],
+  "dword_xor_ara": 440164152,
+  "insn_dword": 406726,
+  "ebx_dword": 4024056910,
+  "xor_eip": 274379192,
+  "esi_delta": -5551839,
+  "esi_yeni": 275438460
+ },
+ {
+  "bayt_xor_ara": 113,
+  "insn_bayt": 406858,
+  "ebx": 522060775,
+  "anahtar_dx": [
+   28,
+   4290062836
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     28,
+     522060795,
+     6178737,
+     0
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1312564917,
+  "insn_dword": 406880,
+  "ebx_dword": 522060795,
+  "xor_eip": 280446017,
+  "esi_delta": -4904460,
+  "esi_yeni": 275541478
+ },
+ {
+  "bayt_xor_ara": 0,
+  "insn_bayt": 406950,
+  "ebx": 524722513,
+  "anahtar_dx": [
+   52,
+   1266531
+  ],
+  "slot": 13,
+  "tasinan_edx": 6,
+  "dword_xor_ara": 1008828582,
+  "insn_dword": 406986,
+  "ebx_dword": 524722533,
+  "xor_eip": 274332118,
+  "esi_delta": 1266531,
+  "esi_yeni": 275598503
+ },
+ {
+  "bayt_xor_ara": 144,
+  "insn_bayt": 407075,
+  "ebx": 3769823954,
+  "anahtar_dx": [
+   32,
+   4294557610
+  ],
+  "slot": 8,
+  "tasinan_edx": 19,
+  "dword_xor_ara": 1010504798,
+  "insn_dword": 407098,
+  "ebx_dword": 3769823986,
+  "xor_eip": 275793214,
+  "esi_delta": -409686,
+  "esi_yeni": 275694393
+ },
+ {
+  "bayt_xor_ara": 48,
+  "insn_bayt": 407122,
+  "ebx": 525028696,
+  "anahtar_dx": [
+   56,
+   4294694980
+  ],
+  "slot": 14,
+  "tasinan_edx": 1,
+  "dword_xor_ara": 1010367428,
+  "insn_dword": 407149,
+  "ebx_dword": 525028704,
+  "xor_eip": 280856449,
+  "esi_delta": -272316,
+  "esi_yeni": 275422077
+ },
+ {
+  "bayt_xor_ara": 77,
+  "insn_bayt": 407201,
+  "ebx": 3773031705,
+  "anahtar_dx": [
+   56,
+   100248
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     57,
+     3773031713,
+     0,
+     1
+    ]
+   ]
+  ],
+  "dword_xor_ara": 4257412110,
+  "insn_dword": 407228,
+  "ebx_dword": 3773031713,
+  "xor_eip": 280890404,
+  "esi_delta": 100248,
+  "esi_yeni": 280990546
+ },
+ {
+  "bayt_xor_ara": 77,
+  "insn_bayt": 407256,
+  "ebx": 3772932793,
+  "anahtar_dx": [
+   56,
+   4288502223
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     2490732635,
+     3772932737,
+     0,
+     1
+    ]
+   ]
+  ],
+  "dword_xor_ara": 2721875829,
+  "insn_dword": 407280,
+  "ebx_dword": 3772932737,
+  "xor_eip": 276335003,
+  "esi_delta": -6465073,
+  "esi_yeni": 274525473
+ },
+ {
+  "bayt_xor_ara": 128,
+  "insn_bayt": 407360,
+  "ebx": 522622503,
+  "anahtar_dx": [
+   20,
+   4289132143
+  ],
+  "slot": 5,
+  "tasinan_edx": 130,
+  "dword_xor_ara": 1015930265,
+  "insn_dword": 407387,
+  "ebx_dword": 522622515,
+  "xor_eip": 274538388,
+  "esi_delta": -5835153,
+  "esi_yeni": 274567417
+ },
+ {
+  "bayt_xor_ara": 240,
+  "insn_bayt": 407456,
+  "ebx": 3772698066,
+  "anahtar_dx": [
+   8,
+   4289954409
+  ],
+  "slot": 2,
+  "tasinan_edx": 130,
+  "dword_xor_ara": 1015107999,
+  "insn_dword": 407485,
+  "ebx_dword": 3772698074,
+  "xor_eip": 274607630,
+  "esi_delta": -5012887,
+  "esi_yeni": 275759344
+ },
+ {
+  "bayt_xor_ara": 144,
+  "insn_bayt": 407600,
+  "ebx": 3766740754,
+  "anahtar_dx": [
+   32,
+   4293552606
+  ],
+  "slot": 8,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1011509802,
+  "insn_dword": 407632,
+  "ebx_dword": 3766740786,
+  "xor_eip": 276083134,
+  "esi_delta": -1414690,
+  "esi_yeni": 274668325
+ },
+ {
+  "bayt_xor_ara": 128,
+  "insn_bayt": 407658,
+  "ebx": 527011564,
+  "anahtar_dx": [
+   20,
+   1431308
+  ],
+  "slot": 5,
+  "tasinan_edx": 1,
+  "dword_xor_ara": 1008663805,
+  "insn_dword": 407683,
+  "ebx_dword": 527011576,
+  "xor_eip": 274668419,
+  "esi_delta": 1431308,
+  "esi_yeni": 276099633
+ },
+ {
+  "bayt_xor_ara": 125,
+  "insn_bayt": 407709,
+  "ebx": 528243188,
+  "anahtar_dx": [
+   8,
+   4293239485
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     275709696,
+     528243196,
+     1431308,
+     130
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1782408346,
+  "insn_dword": 407738,
+  "ebx_dword": 528243196,
+  "xor_eip": 276099737,
+  "esi_delta": -1727811,
+  "esi_yeni": 274371822
+ },
+ {
+  "bayt_xor_ara": 125,
+  "insn_bayt": 407761,
+  "ebx": 3768187713,
+  "anahtar_dx": [
+   8,
+   6427508
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     3,
+     3768187721,
+     1431308,
+     130
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1304656479,
+  "insn_dword": 407787,
+  "ebx_dword": 3768187721,
+  "xor_eip": 275891307,
+  "esi_delta": 6427508,
+  "esi_yeni": 280799330
+ },
+ {
+  "bayt_xor_ara": 80,
+  "insn_bayt": 407856,
+  "ebx": 524999440,
+  "anahtar_dx": [
+   48,
+   523283
+  ],
+  "slot": 12,
+  "tasinan_edx": 134,
+  "dword_xor_ara": 1009571830,
+  "insn_dword": 407883,
+  "ebx_dword": 524999456,
+  "xor_eip": 280464082,
+  "esi_delta": 523283,
+  "esi_yeni": 276158370
+ },
+ {
+  "bayt_xor_ara": 113,
+  "insn_bayt": 408004,
+  "ebx": 1735551605,
+  "anahtar_dx": [
+   28,
+   1785742
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     7168,
+     1735551593,
+     4288761730,
+     0
+    ]
+   ]
+  ],
+  "dword_xor_ara": 2780995310,
+  "insn_dword": 408030,
+  "ebx_dword": 1735551593,
+  "xor_eip": 274314178,
+  "esi_delta": 1785742,
+  "esi_yeni": 276341321
+ },
+ {
+  "bayt_xor_ara": 160,
+  "insn_bayt": 408090,
+  "ebx": 1733728612,
+  "anahtar_dx": [
+   12,
+   4288677133
+  ],
+  "slot": 3,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1016385275,
+  "insn_dword": 408124,
+  "ebx_dword": 1733728616,
+  "xor_eip": 274553842,
+  "esi_delta": -6290163,
+  "esi_yeni": 274232281
+ },
+ {
+  "bayt_xor_ara": 64,
+  "insn_bayt": 408217,
+  "ebx": 1728234953,
+  "anahtar_dx": [
+   36,
+   914103
+  ],
+  "slot": 9,
+  "tasinan_edx": 130,
+  "dword_xor_ara": 1009181010,
+  "insn_dword": 408246,
+  "ebx_dword": 1728234989,
+  "xor_eip": 274536098,
+  "esi_delta": 914103,
+  "esi_yeni": 275450080
+ },
+ {
+  "bayt_xor_ara": 32,
+  "insn_bayt": 408313,
+  "ebx": 1728785966,
+  "anahtar_dx": [
+   44,
+   4293317065
+  ],
+  "slot": 11,
+  "tasinan_edx": 70,
+  "dword_xor_ara": 1011745343,
+  "insn_dword": 408342,
+  "ebx_dword": 1728785922,
+  "xor_eip": 274650392,
+  "esi_delta": -1650231,
+  "esi_yeni": 274068509
+ },
+ {
+  "bayt_xor_ara": 85,
+  "insn_bayt": 408362,
+  "ebx": 2565734347,
+  "anahtar_dx": [
+   32,
+   211642
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     6144,
+     2565734379,
+     4293317065,
+     2
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1975713530,
+  "insn_dword": 408390,
+  "ebx_dword": 2565734379,
+  "xor_eip": 274022361,
+  "esi_delta": 211642,
+  "esi_yeni": 274280151
+ },
+ {
+  "bayt_xor_ara": 85,
+  "insn_bayt": 408420,
+  "ebx": 2565784913,
+  "anahtar_dx": [
+   32,
+   1344907
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     4224,
+     2565784945,
+     4293317065,
+     2
+    ]
+   ]
+  ],
+  "dword_xor_ara": 2982322182,
+  "insn_dword": 408452,
+  "ebx_dword": 2565784945,
+  "xor_eip": 274370901,
+  "esi_delta": 1344907,
+  "esi_yeni": 275625058
+ },
+ {
+  "bayt_xor_ara": 64,
+  "insn_bayt": 408529,
+  "ebx": 1729496088,
+  "anahtar_dx": [
+   36,
+   1209386
+  ],
+  "slot": 9,
+  "tasinan_edx": 130,
+  "dword_xor_ara": 1008885727,
+  "insn_dword": 408565,
+  "ebx_dword": 1729496124,
+  "xor_eip": 274332118,
+  "esi_delta": 1209386,
+  "esi_yeni": 275541358
+ },
+ {
+  "bayt_xor_ara": 113,
+  "insn_bayt": 408687,
+  "ebx": 2250083955,
+  "anahtar_dx": [
+   28,
+   4294818910
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     28,
+     2250083951,
+     2119453,
+     0
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3862758627,
+  "insn_dword": 408709,
+  "ebx_dword": 2250083951,
+  "xor_eip": 276141695,
+  "esi_delta": -148386,
+  "esi_yeni": 275993221
+ },
+ {
+  "bayt_xor_ara": 48,
+  "insn_bayt": 408771,
+  "ebx": 2044822331,
+  "anahtar_dx": [
+   56,
+   4293055891
+  ],
+  "slot": 14,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1012006517,
+  "insn_dword": 408794,
+  "ebx_dword": 2044822275,
+  "xor_eip": 275793214,
+  "esi_delta": -1911405,
+  "esi_yeni": 274192674
+ },
+ {
+  "bayt_xor_ara": 0,
+  "insn_bayt": 408875,
+  "ebx": 2248819575,
+  "anahtar_dx": [
+   52,
+   4293316327
+  ],
+  "slot": 13,
+  "tasinan_edx": 19,
+  "dword_xor_ara": 1011746081,
+  "insn_dword": 408902,
+  "ebx_dword": 2248819523,
+  "xor_eip": 280856449,
+  "esi_delta": -1650969,
+  "esi_yeni": 274043424
+ },
+ {
+  "bayt_xor_ara": 80,
+  "insn_bayt": 408968,
+  "ebx": 2039317966,
+  "anahtar_dx": [
+   48,
+   4289294954
+  ],
+  "slot": 12,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1015767454,
+  "insn_dword": 408995,
+  "ebx_dword": 2039318014,
+  "xor_eip": 274538388,
+  "esi_delta": -5672342,
+  "esi_yeni": 274730228
+ },
+ {
+  "bayt_xor_ara": 0,
+  "insn_bayt": 409061,
+  "ebx": 2256061959,
+  "anahtar_dx": [
+   52,
+   4290278080
+  ],
+  "slot": 13,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1014784328,
+  "insn_dword": 409090,
+  "ebx_dword": 2256062003,
+  "xor_eip": 274607630,
+  "esi_delta": -4689216,
+  "esi_yeni": 276083015
+ },
+ {
+  "bayt_xor_ara": 80,
+  "insn_bayt": 409113,
+  "ebx": 2042672371,
+  "anahtar_dx": [
+   48,
+   4293552606
+  ],
+  "slot": 12,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1011509802,
+  "insn_dword": 409145,
+  "ebx_dword": 2042672323,
+  "xor_eip": 276083134,
+  "esi_delta": -1414690,
+  "esi_yeni": 274668325
+ },
+ {
+  "bayt_xor_ara": 240,
+  "insn_bayt": 409171,
+  "ebx": 2250956061,
+  "anahtar_dx": [
+   8,
+   963557
+  ],
+  "slot": 2,
+  "tasinan_edx": 274354088,
+  "dword_xor_ara": 1009131556,
+  "insn_dword": 409196,
+  "ebx_dword": 2250956053,
+  "xor_eip": 274668419,
+  "esi_delta": 963557,
+  "esi_yeni": 275631882
+ },
+ {
+  "bayt_xor_ara": 101,
+  "insn_bayt": 409222,
+  "ebx": 2250534640,
+  "anahtar_dx": [
+   16,
+   5358417
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     45372580,
+     2250534624,
+     963557,
+     100696112
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3653481759,
+  "insn_dword": 409252,
+  "ebx_dword": 2250534624,
+  "xor_eip": 280802872,
+  "esi_delta": 5358417,
+  "esi_yeni": 280990299
+ },
+ {
+  "bayt_xor_ara": 85,
+  "insn_bayt": 409278,
+  "ebx": 2255859121,
+  "anahtar_dx": [
+   32,
+   4294422935
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     2,
+     2255859089,
+     963557,
+     2
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3258789078,
+  "insn_dword": 409310,
+  "ebx_dword": 2255859089,
+  "xor_eip": 274379192,
+  "esi_delta": -544361,
+  "esi_yeni": 280445938
+ },
+ {
+  "bayt_xor_ara": 109,
+  "insn_bayt": 409337,
+  "ebx": 2038569990,
+  "anahtar_dx": [
+   24,
+   444360
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     24,
+     2038570014,
+     963557,
+     50364438
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3183667469,
+  "insn_dword": 409359,
+  "ebx_dword": 2038570014,
+  "xor_eip": 280446017,
+  "esi_delta": 444360,
+  "esi_yeni": 280890298
+ },
+ {
+  "bayt_xor_ara": 69,
+  "insn_bayt": 409388,
+  "ebx": 2038750166,
+  "anahtar_dx": [
+   48,
+   100248
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     4144,
+     2038750182,
+     963557,
+     2
+    ]
+   ]
+  ],
+  "dword_xor_ara": 4257412110,
+  "insn_dword": 409415,
+  "ebx_dword": 2038750182,
+  "xor_eip": 280890404,
+  "esi_delta": 100248,
+  "esi_yeni": 280990546
+ },
+ {
+  "bayt_xor_ara": 93,
+  "insn_bayt": 409443,
+  "ebx": 2038783102,
+  "anahtar_dx": [
+   40,
+   4290076383
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     2490732619,
+     2038783062,
+     963557,
+     3112900
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3795593065,
+  "insn_dword": 409467,
+  "ebx_dword": 2038783062,
+  "xor_eip": 276335003,
+  "esi_delta": -4890913,
+  "esi_yeni": 276099633
+ },
+ {
+  "bayt_xor_ara": 105,
+  "insn_bayt": 409495,
+  "ebx": 2251293321,
+  "anahtar_dx": [
+   20,
+   4293239485
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     275708864,
+     2251293341,
+     963557,
+     1
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1782408346,
+  "insn_dword": 409524,
+  "ebx_dword": 2251293341,
+  "xor_eip": 276099737,
+  "esi_delta": -1727811,
+  "esi_yeni": 274371822
+ },
+ {
+  "bayt_xor_ara": 121,
+  "insn_bayt": 409547,
+  "ebx": 2044043296,
+  "anahtar_dx": [
+   4,
+   183757
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     2,
+     2044043300,
+     963557,
+     33587210
+    ]
+   ]
+  ],
+  "dword_xor_ara": 2848127269,
+  "insn_dword": 409573,
+  "ebx_dword": 2044043300,
+  "xor_eip": 275891307,
+  "esi_delta": 183757,
+  "esi_yeni": 274555579
+ },
+ {
+  "bayt_xor_ara": 81,
+  "insn_bayt": 409603,
+  "ebx": 2044161513,
+  "anahtar_dx": [
+   60,
+   4294480226
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     15360,
+     2044161493,
+     963557,
+     7600
+    ]
+   ]
+  ],
+  "dword_xor_ara": 373100631,
+  "insn_dword": 409629,
+  "ebx_dword": 2044161493,
+  "xor_eip": 274314178,
+  "esi_delta": -487070,
+  "esi_yeni": 274068509
+ },
+ {
+  "bayt_xor_ara": 101,
+  "insn_bayt": 409653,
+  "ebx": 2251291831,
+  "anahtar_dx": [
+   16,
+   211642
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     128,
+     2251291815,
+     963557,
+     100696112
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1975713530,
+  "insn_dword": 409681,
+  "ebx_dword": 2251291815,
+  "xor_eip": 274022361,
+  "esi_delta": 211642,
+  "esi_yeni": 274280151
+ },
+ {
+  "bayt_xor_ara": 117,
+  "insn_bayt": 409711,
+  "ebx": 2251081245,
+  "anahtar_dx": [
+   0,
+   1861456
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     128,
+     2251081245,
+     963557,
+     3112868
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3720512399,
+  "insn_dword": 409743,
+  "ebx_dword": 2251081245,
+  "xor_eip": 274370901,
+  "esi_delta": 1861456,
+  "esi_yeni": 276141607
+ },
+ {
+  "bayt_xor_ara": 113,
+  "insn_bayt": 409769,
+  "ebx": 2251333965,
+  "anahtar_dx": [
+   28,
+   4294457571
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     28,
+     2251333969,
+     963557,
+     0
+    ]
+   ]
+  ],
+  "dword_xor_ara": 305992433,
+  "insn_dword": 409791,
+  "ebx_dword": 2251333969,
+  "xor_eip": 276141695,
+  "esi_delta": -509725,
+  "esi_yeni": 275631882
+ },
+ {
+  "bayt_xor_ara": 125,
+  "insn_bayt": 409816,
+  "ebx": 2043189682,
+  "anahtar_dx": [
+   8,
+   4293964381
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     45372572,
+     2043189690,
+     963557,
+     274354088
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3929878747,
+  "insn_dword": 409846,
+  "ebx_dword": 2043189690,
+  "xor_eip": 280802872,
+  "esi_delta": -1002915,
+  "esi_yeni": 274628967
+ },
+ {
+  "bayt_xor_ara": 96,
+  "insn_bayt": 421060,
+  "ebx": 4018826759,
+  "anahtar_dx": [
+   28,
+   1772107
+  ],
+  "slot": 7,
+  "tasinan_edx": 0,
+  "dword_xor_ara": 1008323006,
+  "insn_dword": 421096,
+  "ebx_dword": 4018826779,
+  "xor_eip": 274332118,
+  "esi_delta": 1772107,
+  "esi_yeni": 276104079
+ },
+ {
+  "bayt_xor_ara": 208,
+  "insn_bayt": 421119,
+  "ebx": 4019283024,
+  "anahtar_dx": [
+   16,
+   4294557610
+  ],
+  "slot": 4,
+  "tasinan_edx": 100696112,
+  "dword_xor_ara": 1010504798,
+  "insn_dword": 421142,
+  "ebx_dword": 4019283008,
+  "xor_eip": 275793214,
+  "esi_delta": -409686,
+  "esi_yeni": 275694393
+ },
+ {
+  "bayt_xor_ara": 112,
+  "insn_bayt": 421166,
+  "ebx": 275307498,
+  "anahtar_dx": [
+   40,
+   4708177
+  ],
+  "slot": 10,
+  "tasinan_edx": 3112900,
+  "dword_xor_ara": 1005386936,
+  "insn_dword": 421193,
+  "ebx_dword": 275307458,
+  "xor_eip": 280856449,
+  "esi_delta": 4708177,
+  "esi_yeni": 280402570
+ },
+ {
+  "bayt_xor_ara": 176,
+  "insn_bayt": 421215,
+  "ebx": 271518867,
+  "anahtar_dx": [
+   24,
+   369661
+  ],
+  "slot": 6,
+  "tasinan_edx": 50364438,
+  "dword_xor_ara": 1009725452,
+  "insn_dword": 421242,
+  "ebx_dword": 271518859,
+  "xor_eip": 274538388,
+  "esi_delta": 369661,
+  "esi_yeni": 280772231
+ },
+ {
+  "bayt_xor_ara": 32,
+  "insn_bayt": 421272,
+  "ebx": 271232886,
+  "anahtar_dx": [
+   44,
+   4290278080
+  ],
+  "slot": 11,
+  "tasinan_edx": 70,
+  "dword_xor_ara": 1014784328,
+  "insn_dword": 421301,
+  "ebx_dword": 271232858,
+  "xor_eip": 274607630,
+  "esi_delta": -4689216,
+  "esi_yeni": 276083015
+ },
+ {
+  "bayt_xor_ara": 192,
+  "insn_bayt": 421324,
+  "ebx": 4019379610,
+  "anahtar_dx": [
+   4,
+   4293552606
+  ],
+  "slot": 1,
+  "tasinan_edx": 33587210,
+  "dword_xor_ara": 1011509802,
+  "insn_dword": 421356,
+  "ebx_dword": 4019379614,
+  "xor_eip": 276083134,
+  "esi_delta": -1414690,
+  "esi_yeni": 274668325
+ },
+ {
+  "bayt_xor_ara": 225,
+  "insn_bayt": 421382,
+  "ebx": 276345920,
+  "anahtar_dx": [
+   60,
+   966762
+  ],
+  "slot": 15,
+  "tasinan_edx": 7600,
+  "dword_xor_ara": 1009128351,
+  "insn_dword": 421407,
+  "ebx_dword": 276345980,
+  "xor_eip": 274668419,
+  "esi_delta": 966762,
+  "esi_yeni": 275635087
+ },
+ {
+  "bayt_xor_ara": 17,
+  "insn_bayt": 421435,
+  "ebx": 276198422,
+  "anahtar_dx": [
+   0,
+   4887357
+  ],
+  "slot": 0,
+  "tasinan_edx": 3112868,
+  "dword_xor_ara": 1005207756,
+  "insn_dword": 421462,
+  "ebx_dword": 276198422,
+  "xor_eip": 280464082,
+  "esi_delta": 4887357,
+  "esi_yeni": 280522444
+ },
+ {
+  "bayt_xor_ara": 64,
+  "insn_bayt": 421487,
+  "ebx": 272426795,
+  "anahtar_dx": [
+   36,
+   4288980829
+  ],
+  "slot": 9,
+  "tasinan_edx": 1,
+  "dword_xor_ara": 1016081579,
+  "insn_dword": 421521,
+  "ebx_dword": 272426767,
+  "xor_eip": 274553842,
+  "esi_delta": -5986467,
+  "esi_yeni": 274535977
+ },
+ {
+  "bayt_xor_ara": 48,
+  "insn_bayt": 421552,
+  "ebx": 4019732562,
+  "anahtar_dx": [
+   56,
+   1182763
+  ],
+  "slot": 14,
+  "tasinan_edx": 1,
+  "dword_xor_ara": 1008912350,
+  "insn_dword": 421581,
+  "ebx_dword": 4019732586,
+  "xor_eip": 274536098,
+  "esi_delta": 1182763,
+  "esi_yeni": 275718740
+ },
+ {
+  "bayt_xor_ara": 240,
+  "insn_bayt": 421613,
+  "ebx": 4018818113,
+  "anahtar_dx": [
+   8,
+   5271559
+  ],
+  "slot": 2,
+  "tasinan_edx": 146,
+  "dword_xor_ara": 1004823554,
+  "insn_dword": 421642,
+  "ebx_dword": 4018818121,
+  "xor_eip": 274650392,
+  "esi_delta": 5271559,
+  "esi_yeni": 280990299
+ },
+ {
+  "bayt_xor_ara": 117,
+  "insn_bayt": 421663,
+  "ebx": 4024056910,
+  "anahtar_dx": [
+   0,
+   4289415457
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     0,
+     4024056910,
+     5271559,
+     3112868
+    ]
+   ]
+  ],
+  "dword_xor_ara": 440164152,
+  "insn_dword": 421695,
+  "ebx_dword": 4024056910,
+  "xor_eip": 274379192,
+  "esi_delta": -5551839,
+  "esi_yeni": 275438460
+ },
+ {
+  "bayt_xor_ara": 113,
+  "insn_bayt": 421827,
+  "ebx": 522060775,
+  "anahtar_dx": [
+   28,
+   4290062836
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     28,
+     522060795,
+     6178737,
+     0
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1312564917,
+  "insn_dword": 421849,
+  "ebx_dword": 522060795,
+  "xor_eip": 280446017,
+  "esi_delta": -4904460,
+  "esi_yeni": 275541478
+ },
+ {
+  "bayt_xor_ara": 0,
+  "insn_bayt": 421919,
+  "ebx": 524722513,
+  "anahtar_dx": [
+   52,
+   1266531
+  ],
+  "slot": 13,
+  "tasinan_edx": 6,
+  "dword_xor_ara": 1008828582,
+  "insn_dword": 421955,
+  "ebx_dword": 524722533,
+  "xor_eip": 274332118,
+  "esi_delta": 1266531,
+  "esi_yeni": 275598503
+ },
+ {
+  "bayt_xor_ara": 144,
+  "insn_bayt": 422044,
+  "ebx": 3769823954,
+  "anahtar_dx": [
+   32,
+   4294557610
+  ],
+  "slot": 8,
+  "tasinan_edx": 19,
+  "dword_xor_ara": 1010504798,
+  "insn_dword": 422067,
+  "ebx_dword": 3769823986,
+  "xor_eip": 275793214,
+  "esi_delta": -409686,
+  "esi_yeni": 275694393
+ },
+ {
+  "bayt_xor_ara": 48,
+  "insn_bayt": 422091,
+  "ebx": 525028696,
+  "anahtar_dx": [
+   56,
+   4294694980
+  ],
+  "slot": 14,
+  "tasinan_edx": 1,
+  "dword_xor_ara": 1010367428,
+  "insn_dword": 422118,
+  "ebx_dword": 525028704,
+  "xor_eip": 280856449,
+  "esi_delta": -272316,
+  "esi_yeni": 275422077
+ },
+ {
+  "bayt_xor_ara": 77,
+  "insn_bayt": 422170,
+  "ebx": 3773031705,
+  "anahtar_dx": [
+   56,
+   100248
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     57,
+     3773031713,
+     0,
+     1
+    ]
+   ]
+  ],
+  "dword_xor_ara": 4257412110,
+  "insn_dword": 422197,
+  "ebx_dword": 3773031713,
+  "xor_eip": 280890404,
+  "esi_delta": 100248,
+  "esi_yeni": 280990546
+ },
+ {
+  "bayt_xor_ara": 77,
+  "insn_bayt": 422225,
+  "ebx": 3772932793,
+  "anahtar_dx": [
+   56,
+   4288502223
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     2490732635,
+     3772932737,
+     0,
+     1
+    ]
+   ]
+  ],
+  "dword_xor_ara": 2721875829,
+  "insn_dword": 422249,
+  "ebx_dword": 3772932737,
+  "xor_eip": 276335003,
+  "esi_delta": -6465073,
+  "esi_yeni": 274525473
+ },
+ {
+  "bayt_xor_ara": 128,
+  "insn_bayt": 422329,
+  "ebx": 522622503,
+  "anahtar_dx": [
+   20,
+   4289132143
+  ],
+  "slot": 5,
+  "tasinan_edx": 130,
+  "dword_xor_ara": 1015930265,
+  "insn_dword": 422356,
+  "ebx_dword": 522622515,
+  "xor_eip": 274538388,
+  "esi_delta": -5835153,
+  "esi_yeni": 274567417
+ },
+ {
+  "bayt_xor_ara": 240,
+  "insn_bayt": 422425,
+  "ebx": 3772698066,
+  "anahtar_dx": [
+   8,
+   4289954409
+  ],
+  "slot": 2,
+  "tasinan_edx": 130,
+  "dword_xor_ara": 1015107999,
+  "insn_dword": 422454,
+  "ebx_dword": 3772698074,
+  "xor_eip": 274607630,
+  "esi_delta": -5012887,
+  "esi_yeni": 275759344
+ },
+ {
+  "bayt_xor_ara": 144,
+  "insn_bayt": 422569,
+  "ebx": 3766740754,
+  "anahtar_dx": [
+   32,
+   4293552606
+  ],
+  "slot": 8,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1011509802,
+  "insn_dword": 422601,
+  "ebx_dword": 3766740786,
+  "xor_eip": 276083134,
+  "esi_delta": -1414690,
+  "esi_yeni": 274668325
+ },
+ {
+  "bayt_xor_ara": 128,
+  "insn_bayt": 422627,
+  "ebx": 527011564,
+  "anahtar_dx": [
+   20,
+   1431308
+  ],
+  "slot": 5,
+  "tasinan_edx": 1,
+  "dword_xor_ara": 1008663805,
+  "insn_dword": 422652,
+  "ebx_dword": 527011576,
+  "xor_eip": 274668419,
+  "esi_delta": 1431308,
+  "esi_yeni": 276099633
+ },
+ {
+  "bayt_xor_ara": 125,
+  "insn_bayt": 422678,
+  "ebx": 528243188,
+  "anahtar_dx": [
+   8,
+   4293239485
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     275709696,
+     528243196,
+     1431308,
+     130
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1782408346,
+  "insn_dword": 422707,
+  "ebx_dword": 528243196,
+  "xor_eip": 276099737,
+  "esi_delta": -1727811,
+  "esi_yeni": 274371822
+ },
+ {
+  "bayt_xor_ara": 125,
+  "insn_bayt": 422730,
+  "ebx": 3768187713,
+  "anahtar_dx": [
+   8,
+   6427508
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     3,
+     3768187721,
+     1431308,
+     130
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1304656479,
+  "insn_dword": 422756,
+  "ebx_dword": 3768187721,
+  "xor_eip": 275891307,
+  "esi_delta": 6427508,
+  "esi_yeni": 280799330
+ },
+ {
+  "bayt_xor_ara": 80,
+  "insn_bayt": 422825,
+  "ebx": 524999440,
+  "anahtar_dx": [
+   48,
+   523283
+  ],
+  "slot": 12,
+  "tasinan_edx": 134,
+  "dword_xor_ara": 1009571830,
+  "insn_dword": 422852,
+  "ebx_dword": 524999456,
+  "xor_eip": 280464082,
+  "esi_delta": 523283,
+  "esi_yeni": 276158370
+ },
+ {
+  "bayt_xor_ara": 113,
+  "insn_bayt": 422973,
+  "ebx": 1735551605,
+  "anahtar_dx": [
+   28,
+   1785742
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     7168,
+     1735551593,
+     4288761730,
+     0
+    ]
+   ]
+  ],
+  "dword_xor_ara": 2780995310,
+  "insn_dword": 422999,
+  "ebx_dword": 1735551593,
+  "xor_eip": 274314178,
+  "esi_delta": 1785742,
+  "esi_yeni": 276341321
+ },
+ {
+  "bayt_xor_ara": 160,
+  "insn_bayt": 423059,
+  "ebx": 1733728612,
+  "anahtar_dx": [
+   12,
+   4288677133
+  ],
+  "slot": 3,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1016385275,
+  "insn_dword": 423093,
+  "ebx_dword": 1733728616,
+  "xor_eip": 274553842,
+  "esi_delta": -6290163,
+  "esi_yeni": 274232281
+ },
+ {
+  "bayt_xor_ara": 64,
+  "insn_bayt": 423186,
+  "ebx": 1728234953,
+  "anahtar_dx": [
+   36,
+   914103
+  ],
+  "slot": 9,
+  "tasinan_edx": 130,
+  "dword_xor_ara": 1009181010,
+  "insn_dword": 423215,
+  "ebx_dword": 1728234989,
+  "xor_eip": 274536098,
+  "esi_delta": 914103,
+  "esi_yeni": 275450080
+ },
+ {
+  "bayt_xor_ara": 32,
+  "insn_bayt": 423282,
+  "ebx": 1728785966,
+  "anahtar_dx": [
+   44,
+   4293317065
+  ],
+  "slot": 11,
+  "tasinan_edx": 70,
+  "dword_xor_ara": 1011745343,
+  "insn_dword": 423311,
+  "ebx_dword": 1728785922,
+  "xor_eip": 274650392,
+  "esi_delta": -1650231,
+  "esi_yeni": 274068509
+ },
+ {
+  "bayt_xor_ara": 85,
+  "insn_bayt": 423331,
+  "ebx": 2565734347,
+  "anahtar_dx": [
+   32,
+   211642
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     6144,
+     2565734379,
+     4293317065,
+     2
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1975713530,
+  "insn_dword": 423359,
+  "ebx_dword": 2565734379,
+  "xor_eip": 274022361,
+  "esi_delta": 211642,
+  "esi_yeni": 274280151
+ },
+ {
+  "bayt_xor_ara": 85,
+  "insn_bayt": 423389,
+  "ebx": 2565784913,
+  "anahtar_dx": [
+   32,
+   1344907
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     4224,
+     2565784945,
+     4293317065,
+     2
+    ]
+   ]
+  ],
+  "dword_xor_ara": 2982322182,
+  "insn_dword": 423421,
+  "ebx_dword": 2565784945,
+  "xor_eip": 274370901,
+  "esi_delta": 1344907,
+  "esi_yeni": 275625058
+ },
+ {
+  "bayt_xor_ara": 64,
+  "insn_bayt": 423498,
+  "ebx": 1729496088,
+  "anahtar_dx": [
+   36,
+   1209386
+  ],
+  "slot": 9,
+  "tasinan_edx": 130,
+  "dword_xor_ara": 1008885727,
+  "insn_dword": 423534,
+  "ebx_dword": 1729496124,
+  "xor_eip": 274332118,
+  "esi_delta": 1209386,
+  "esi_yeni": 275541358
+ },
+ {
+  "bayt_xor_ara": 113,
+  "insn_bayt": 423656,
+  "ebx": 2250083955,
+  "anahtar_dx": [
+   28,
+   4294818910
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     28,
+     2250083951,
+     2119453,
+     0
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3862758627,
+  "insn_dword": 423678,
+  "ebx_dword": 2250083951,
+  "xor_eip": 276141695,
+  "esi_delta": -148386,
+  "esi_yeni": 275993221
+ },
+ {
+  "bayt_xor_ara": 48,
+  "insn_bayt": 423740,
+  "ebx": 2044822331,
+  "anahtar_dx": [
+   56,
+   4293055891
+  ],
+  "slot": 14,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1012006517,
+  "insn_dword": 423763,
+  "ebx_dword": 2044822275,
+  "xor_eip": 275793214,
+  "esi_delta": -1911405,
+  "esi_yeni": 274192674
+ },
+ {
+  "bayt_xor_ara": 0,
+  "insn_bayt": 423844,
+  "ebx": 2248819575,
+  "anahtar_dx": [
+   52,
+   4293316327
+  ],
+  "slot": 13,
+  "tasinan_edx": 19,
+  "dword_xor_ara": 1011746081,
+  "insn_dword": 423871,
+  "ebx_dword": 2248819523,
+  "xor_eip": 280856449,
+  "esi_delta": -1650969,
+  "esi_yeni": 274043424
+ },
+ {
+  "bayt_xor_ara": 80,
+  "insn_bayt": 423937,
+  "ebx": 2039317966,
+  "anahtar_dx": [
+   48,
+   4289294954
+  ],
+  "slot": 12,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1015767454,
+  "insn_dword": 423964,
+  "ebx_dword": 2039318014,
+  "xor_eip": 274538388,
+  "esi_delta": -5672342,
+  "esi_yeni": 274730228
+ },
+ {
+  "bayt_xor_ara": 0,
+  "insn_bayt": 424030,
+  "ebx": 2256061959,
+  "anahtar_dx": [
+   52,
+   4290278080
+  ],
+  "slot": 13,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1014784328,
+  "insn_dword": 424059,
+  "ebx_dword": 2256062003,
+  "xor_eip": 274607630,
+  "esi_delta": -4689216,
+  "esi_yeni": 276083015
+ },
+ {
+  "bayt_xor_ara": 80,
+  "insn_bayt": 424082,
+  "ebx": 2042672371,
+  "anahtar_dx": [
+   48,
+   4293552606
+  ],
+  "slot": 12,
+  "tasinan_edx": 2,
+  "dword_xor_ara": 1011509802,
+  "insn_dword": 424114,
+  "ebx_dword": 2042672323,
+  "xor_eip": 276083134,
+  "esi_delta": -1414690,
+  "esi_yeni": 274668325
+ },
+ {
+  "bayt_xor_ara": 240,
+  "insn_bayt": 424140,
+  "ebx": 2250956061,
+  "anahtar_dx": [
+   8,
+   963557
+  ],
+  "slot": 2,
+  "tasinan_edx": 280543190,
+  "dword_xor_ara": 1009131556,
+  "insn_dword": 424165,
+  "ebx_dword": 2250956053,
+  "xor_eip": 274668419,
+  "esi_delta": 963557,
+  "esi_yeni": 275631882
+ },
+ {
+  "bayt_xor_ara": 101,
+  "insn_bayt": 424191,
+  "ebx": 2250534640,
+  "anahtar_dx": [
+   16,
+   5358417
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     45372580,
+     2250534624,
+     963557,
+     100696112
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3653481759,
+  "insn_dword": 424221,
+  "ebx_dword": 2250534624,
+  "xor_eip": 280802872,
+  "esi_delta": 5358417,
+  "esi_yeni": 280990299
+ },
+ {
+  "bayt_xor_ara": 85,
+  "insn_bayt": 424247,
+  "ebx": 2255859121,
+  "anahtar_dx": [
+   32,
+   4294422935
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     2,
+     2255859089,
+     963557,
+     2
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3258789078,
+  "insn_dword": 424279,
+  "ebx_dword": 2255859089,
+  "xor_eip": 274379192,
+  "esi_delta": -544361,
+  "esi_yeni": 280445938
+ },
+ {
+  "bayt_xor_ara": 109,
+  "insn_bayt": 424306,
+  "ebx": 2038569990,
+  "anahtar_dx": [
+   24,
+   444360
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     24,
+     2038570014,
+     963557,
+     50364438
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3183667469,
+  "insn_dword": 424328,
+  "ebx_dword": 2038570014,
+  "xor_eip": 280446017,
+  "esi_delta": 444360,
+  "esi_yeni": 280890298
+ },
+ {
+  "bayt_xor_ara": 69,
+  "insn_bayt": 424357,
+  "ebx": 2038750166,
+  "anahtar_dx": [
+   48,
+   100248
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     4144,
+     2038750182,
+     963557,
+     2
+    ]
+   ]
+  ],
+  "dword_xor_ara": 4257412110,
+  "insn_dword": 424384,
+  "ebx_dword": 2038750182,
+  "xor_eip": 280890404,
+  "esi_delta": 100248,
+  "esi_yeni": 280990546
+ },
+ {
+  "bayt_xor_ara": 93,
+  "insn_bayt": 424412,
+  "ebx": 2038783102,
+  "anahtar_dx": [
+   40,
+   4290076383
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     2490732619,
+     2038783062,
+     963557,
+     3112900
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3795593065,
+  "insn_dword": 424436,
+  "ebx_dword": 2038783062,
+  "xor_eip": 276335003,
+  "esi_delta": -4890913,
+  "esi_yeni": 276099633
+ },
+ {
+  "bayt_xor_ara": 105,
+  "insn_bayt": 424464,
+  "ebx": 2251293321,
+  "anahtar_dx": [
+   20,
+   4293239485
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     275708864,
+     2251293341,
+     963557,
+     1
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1782408346,
+  "insn_dword": 424493,
+  "ebx_dword": 2251293341,
+  "xor_eip": 276099737,
+  "esi_delta": -1727811,
+  "esi_yeni": 274371822
+ },
+ {
+  "bayt_xor_ara": 121,
+  "insn_bayt": 424516,
+  "ebx": 2044043296,
+  "anahtar_dx": [
+   4,
+   183757
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     2,
+     2044043300,
+     963557,
+     33587210
+    ]
+   ]
+  ],
+  "dword_xor_ara": 2848127269,
+  "insn_dword": 424542,
+  "ebx_dword": 2044043300,
+  "xor_eip": 275891307,
+  "esi_delta": 183757,
+  "esi_yeni": 274555579
+ },
+ {
+  "bayt_xor_ara": 81,
+  "insn_bayt": 424572,
+  "ebx": 2044161513,
+  "anahtar_dx": [
+   60,
+   4294480226
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     15360,
+     2044161493,
+     963557,
+     7600
+    ]
+   ]
+  ],
+  "dword_xor_ara": 373100631,
+  "insn_dword": 424598,
+  "ebx_dword": 2044161493,
+  "xor_eip": 274314178,
+  "esi_delta": -487070,
+  "esi_yeni": 274068509
+ },
+ {
+  "bayt_xor_ara": 101,
+  "insn_bayt": 424622,
+  "ebx": 2251291831,
+  "anahtar_dx": [
+   16,
+   211642
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     128,
+     2251291815,
+     963557,
+     100696112
+    ]
+   ]
+  ],
+  "dword_xor_ara": 1975713530,
+  "insn_dword": 424650,
+  "ebx_dword": 2251291815,
+  "xor_eip": 274022361,
+  "esi_delta": 211642,
+  "esi_yeni": 274280151
+ },
+ {
+  "bayt_xor_ara": 117,
+  "insn_bayt": 424680,
+  "ebx": 2251081245,
+  "anahtar_dx": [
+   0,
+   1861456
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     128,
+     2251081245,
+     963557,
+     3112868
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3720512399,
+  "insn_dword": 424712,
+  "ebx_dword": 2251081245,
+  "xor_eip": 274370901,
+  "esi_delta": 1861456,
+  "esi_yeni": 276141607
+ },
+ {
+  "bayt_xor_ara": 113,
+  "insn_bayt": 424738,
+  "ebx": 2251333965,
+  "anahtar_dx": [
+   28,
+   4294457571
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     28,
+     2251333969,
+     963557,
+     0
+    ]
+   ]
+  ],
+  "dword_xor_ara": 305992433,
+  "insn_dword": 424760,
+  "ebx_dword": 2251333969,
+  "xor_eip": 276141695,
+  "esi_delta": -509725,
+  "esi_yeni": 275631882
+ },
+ {
+  "bayt_xor_ara": 125,
+  "insn_bayt": 424785,
+  "ebx": 2043189682,
+  "anahtar_dx": [
+   8,
+   4293964381
+  ],
+  "deger_yazim": [
+   [
+    "dword ptr [ebp], edx",
+    [
+     45372572,
+     2043189690,
+     963557,
+     280543190
+    ]
+   ]
+  ],
+  "dword_xor_ara": 3929878747,
+  "insn_dword": 424815,
+  "ebx_dword": 2043189690,
+  "xor_eip": 280802872,
+  "esi_delta": -1002915,
+  "esi_yeni": 274628967
+ }
+]

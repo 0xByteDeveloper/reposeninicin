@@ -3383,3 +3383,96 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   deşifresi anahtar-cizelgesi yeniden-oynatımı gerektiriyor (V408).
 - Ders: "iki geçiş" bulgusu tek başına deşifre kanıtı değil; değer-özdeşliği
   ayırt edici.
+
+## YÖNTEM Y243 — JMP-TAKİPLİ SEMBOLİK ZİNCİR ÇÖZÜMÜ (polimorfik decoder statik deşifresi)
+- Sorun: polimorfik decoder zincirleri talimat-öncesi junk'larla ve jmp
+  bağlantılarıyla dağılmış; doğrusal disassembly formülü parçalar, junk'u
+  işe katar (V407'nin tek-formül hatasının bir nedeni).
+- Çare: zincir-başından itibaren (1) rel32 jmp'leri TAKİP ET, doğrusal
+  kısımları insn.size ile ilerlet; (2) hedef-yazmacı ilk okumadan belirle
+  (mov r,[edi] → r hedef); (3) hedefe dokunmayan talimatlar junk (test/cmp
+  EDX'e yazmaz); (4) sayı operandlarını '0x' öneksiz de ayrıştır (capstone
+  'rol eax,3' yazar, 'rol eax,0x3' değil — V408'in 7 ailesi bu yüzden
+  bozuktu); (5) tek-operand işlemleri (not/neg/inc/dec/bswap hedef) ayrı
+  ele al.
+- Kanıt: 77 okuyucu EIP → 17 formül ailesi; vm_yazin bayt testi 58/58,
+  ESI zinciri 154/155.
+- Ders: capstone op_str ayrıştırmasında iki ayrı sayı biçimi + tek/çift
+  operand ayrımı; junk tanımı "hedef-yazmaç dışına dokunan" olmalı.
+
+## YÖNTEM Y244 — İZ-PENCERE KANALI (IZP): OKUMA-TETİKLİ TAM-YAZMAÇ İZİ
+- Sorun: OKPREG okuma-ANI yazmaçları verir; talimat-ortası olaylarda
+  (xor/add-esi/yazım) hangi değerin NE OLDUĞU çıkarılamaz; koşu-öncesi
+  formül tahmini her ailede ayrı hataya açık.
+- Çare: bellek-okuma kancası (talimat ortası) iz-sayacı başlatır; talimat
+  kancası (talimat başı) iz-süresince (insn,eip,8 yazmaç) kaydeder.
+  Kayıt talimat-ÖNCESİ durumdur ⟹ X talimatının ETKİSİ X+1. satırda okunur:
+  xor e,ebx satırı → sonraki satır hedef=DECODED; add esi,e → sonraki satır
+  ESI yeni; jmp esi → sonraki satırın EIP'i hedef.
+- Kanıt: 270 tetik × 48 talimat; 892 olay (272 XOR + 270 anahtar + 156 ESI +
+  126 yazım + 68 geri-okuma); formülden bağımsız kesin değerler.
+- Ders: "talimat-öncesi kayıt + sonraki satır" kuralı, ara-değerleri ve
+  dönüşüm-sırasını formül bilmeden verir; N=48 talimat penceresi yeterli.
+
+## YÖNTEM Y245 — YAZMAÇ-EVRİMİ ÇAPRAZ-KANITI (k' = k ^ dec zinciri)
+- Sorun: deşifre formülünün doğruluğu tekil değerle kanıtlanamaz.
+- Çare: mimari bir sabit varsa (anahtar-güncellemesi k'=k^dec) ardışık
+  kayıtların YAZMAÇ DEĞERLERİ zinciri bağımsız kanıttır: OKPREG'deki ardışık
+  EBX farkları, decoded değerleriyle XOR eşleşmeli. İki-geçiş determinizmi
+  (135/135) + iz-anahtar olayları (ΔXOR=decoded) üçüncü/ dördüncü bağımsız
+  kanıt.
+- Kanıt: MOB SVM: 252/270 offline + izden 270/270 anahtar-güncelleme olayı
+  ΔXOR=decoded; bayt ve dword İKİSİ de anahtarı evriltir.
+- Ders: yazmaç-evrim denklemleri, değer-atfının en ucuz çapraz-kanıtı;
+  'mov ebx,imm YOK' bulgusu zincir içi aramayla birleştirilmeli.
+
+## YÖNTEM Y246 — SEMANTİK ORACI: BİLİNEN-YAZMAÇ-DELTA İLE FORMÜL DÜZELTME
+- Sorun: bazı ailelerin formülü çözülemeden kalır (bilinmeyen işlem türü).
+- Çare: formülün ÜRETİLMESİ gereken değer bağımsız biliniyorsa (ESI-delta
+  = izden kesin), bozuk ailelerde F(enc^k) = delta denklemini işlem-uzayı
+  taramasıyla çöz; adayları ailenin TÜM kayıtlarında doğrula.
+- Kanıt: V408-1c'de 7 bozuk aile ESI-delta oracıyla çözülmeye çalışıldı
+  (rol/ror sayı-ayrıştırma hatası düzelince çoğu kendiliğinden kapandı);
+  kalanlar IZP izleriyle formülden bağımsız kapatıldı.
+- Ders: formül-bilinmezse ORAÇ kur — hedef değeri başka kanaldan ölç,
+  formülü denkleme çevir; iz kanalı oracın kendisidir.
+
+## YÖNTEM Y247 — ÇOK-AMAÇLI SLOT AYRIMI: DEPO ≠ TÜKETİCİ (CRC örneği)
+- Sorun: 'CRC [0x2f7b58]'e yazılıyor' bulgusu tüketim hakkında susar; slot
+  aynı zamanda VM geçici alanıysa (10.163 okuma!) karışır.
+- Çare: (1) yazım→okuma zinciri: her CRC değerinin yazım-SONRAKİ ilk
+  aynı-değer okumasını bul (+24 insn, 119/119); (2) okuyan EIP'nin
+  talimatını çöz: mov edx,[ebp] + lea ebp,[ebp+4] = VM-yığını geri-okuma;
+  (3) slotun değer profili (imaj-adres/küçük/diğer) ile çok-amaçlılık
+  kanıtla; (4) EBP zincirinin hedefi (0x2f7b58 = son halka) ile CRC'nin
+  veri-akışına giriş noktasını bağla.
+- Kanıt: CRC yazımı → +24 insn → [ebp] geri oku → EDX → [esp+slot] taşıma;
+  38 eşleşmeyenin tamamı rolling-düşüş (erken yazım).
+- Ders: 'X depoya yazılıyor' bulgusunda yazım-sonrası-ilk-okuma mesafesi
+  (sabit +24 gibi) tüketim mimarisini ele verir; rolling deque kayıplarını
+  pencere-hesabıyla ayıkla.
+
+## YÖNTEM Y248 — PENCERE-DIŞI-BÖLGE DERSİ (v408k kaybı)
+- Sorun: v408k koşusunda OKP penceresi [0x106e4b00,0x106e5200) SVM akış
+  bölgesini [0x106ea6aa+] KAPSAMADI → IZP tetik 0; koşu 'başarılı' göründü
+  (CRC 161/161 aynı) ama hedef kanal boştu.
+- Çare: (1) determinizm kontrolü — yeni koşunun bilinen kanallarını eski
+  koşuyla karşılaştır (161/161 CRC birebir ⟹ akış aynı, sorun kanalda);
+  (2) hedef bölge adresini pencere üst sınırıyla KARŞILAŞTIR;
+  (3) önceki turun gerçekte kullandığı pencereyi betikten OKU, rapordan
+  değil (v407k2 betiği [0x106e4000,0x106f0000) kullanıyordu).
+- Ders: koşu-öncesi kontrol listesine 'hedef-bölge ⊂ pencere' testi;
+  'koşu temiz bitti' çıktısı kanal-doğruluğu değildir.
+
+## YÖNTEM Y249 — ÇİFT-KANAL KAYIT SEMANTİĞİ: (bayt,dword) ADIM YAPISI
+- Sorun: şifreli akışın kayıt yapısı (hangi bayt hangi role) tek-kanal
+  görünümde okunamaz.
+- Çare: iz olaylarının sırası kayıt-semanticini açar: bayt-okuyucu zinciri
+  KENDİ içinde dword-okumasına köprülenir (tek süper-zincir); bayt çözülür
+  → anahtar ^= bayt → [ebp] geri oku → dword çözülür → anahtar ^= dword →
+  ESI += dword (veya [ebp]'ye değer yaz) → jmp esi. Kayıt = (bayt,dword)
+  çifti = 1 VM adımı; bayt/4 = hedef slot (0-15).
+- Kanıt: 58/58 [esp+eax] yazımında eax=slot×4; 102 adımlık program
+  rekonstrüksiyonu; slot kullanımı 16 slot dengeli.
+- Ders: çok-kanallı VM akışında 'kayıt' birimi ardışık-olay dizisinden
+  türetilir; okuma sırası (bayt→dword) formül-sırasının ta kendisi.

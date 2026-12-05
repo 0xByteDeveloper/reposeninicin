@@ -1,0 +1,4649 @@
+[
+ {
+  "eip": "0x1075309d",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "sub",
+    833631843
+   ],
+   [
+    "bswap",
+    null
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 17
+ },
+ {
+  "eip": "0x1059f95b",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "xor",
+    139
+   ],
+   [
+    "sub",
+    104
+   ],
+   [
+    "xor",
+    11
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "add",
+    145
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [esp + eax], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 59
+ },
+ {
+  "eip": "0x1059f9be",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 23
+ },
+ {
+  "eip": "0x107044f6",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "xor",
+    139
+   ],
+   [
+    "sub",
+    104
+   ],
+   [
+    "xor",
+    11
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "add",
+    145
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [esp + eax], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 41
+ },
+ {
+  "eip": "0x10704532",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 19
+ },
+ {
+  "eip": "0x106ec34d",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "xor",
+    139
+   ],
+   [
+    "sub",
+    104
+   ],
+   [
+    "xor",
+    11
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "add",
+    145
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [esp + eax], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 44
+ },
+ {
+  "eip": "0x10bb8d3a",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 18
+ },
+ {
+  "eip": "0x10b69a9e",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "xor",
+    139
+   ],
+   [
+    "sub",
+    104
+   ],
+   [
+    "xor",
+    11
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "add",
+    145
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [esp + eax], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 45
+ },
+ {
+  "eip": "0x10753c48",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 18
+ },
+ {
+  "eip": "0x10bc3ea3",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "xor",
+    139
+   ],
+   [
+    "sub",
+    104
+   ],
+   [
+    "xor",
+    11
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "add",
+    145
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [esp + eax], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 50
+ },
+ {
+  "eip": "0x106de327",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 19
+ },
+ {
+  "eip": "0x1074b159",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "xor",
+    139
+   ],
+   [
+    "sub",
+    104
+   ],
+   [
+    "xor",
+    11
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "add",
+    145
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [esp + eax], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 53
+ },
+ {
+  "eip": "0x1074b1ae",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 25
+ },
+ {
+  "eip": "0x105f1b31",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "xor",
+    139
+   ],
+   [
+    "sub",
+    104
+   ],
+   [
+    "xor",
+    11
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "add",
+    145
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [esp + eax], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 51
+ },
+ {
+  "eip": "0x105f1b78",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 24
+ },
+ {
+  "eip": "0x106ddb9f",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "xor",
+    139
+   ],
+   [
+    "sub",
+    104
+   ],
+   [
+    "xor",
+    11
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "add",
+    145
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [esp + eax], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 46
+ },
+ {
+  "eip": "0x10b78ac7",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 19
+ },
+ {
+  "eip": "0x10b86ede",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "xor",
+    139
+   ],
+   [
+    "sub",
+    104
+   ],
+   [
+    "xor",
+    11
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "add",
+    145
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [esp + eax], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 57
+ },
+ {
+  "eip": "0x10b86f47",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 22
+ },
+ {
+  "eip": "0x105d163f",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "xor",
+    139
+   ],
+   [
+    "sub",
+    104
+   ],
+   [
+    "xor",
+    11
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "add",
+    145
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [esp + eax], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 55
+ },
+ {
+  "eip": "0x105d1691",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 24
+ },
+ {
+  "eip": "0x106f2266",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "xor",
+    139
+   ],
+   [
+    "sub",
+    104
+   ],
+   [
+    "xor",
+    11
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "add",
+    145
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [esp + eax], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 52
+ },
+ {
+  "eip": "0x105ed510",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1137388534
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 18
+ },
+ {
+  "eip": "0x10bf925b",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "sub",
+    3
+   ],
+   [
+    "xor",
+    115
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 59
+ },
+ {
+  "eip": "0x10bf92c2",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 28
+ },
+ {
+  "eip": "0x106adb7c",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "add",
+    8350636
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], eax"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 44
+ },
+ {
+  "eip": "0x106adbc1",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 23
+ },
+ {
+  "eip": "0x1058fc41",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "add",
+    8350636
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], eax"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 57
+ },
+ {
+  "eip": "0x1058fc97",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 28
+ },
+ {
+  "eip": "0x10b743f2",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "sub",
+    3
+   ],
+   [
+    "xor",
+    115
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 44
+ },
+ {
+  "eip": "0x10b7442f",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 24
+ },
+ {
+  "eip": "0x106db5b5",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "xor",
+    451284150
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 24
+ },
+ {
+  "eip": "0x1060f73c",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "xor",
+    1725723231
+   ],
+   [
+    "xor",
+    503348747
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 20
+ },
+ {
+  "eip": "0x105da8b3",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1957436304
+   ],
+   [
+    "xor",
+    451284150
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 22
+ },
+ {
+  "eip": "0x106a9b92",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "xor",
+    1725723231
+   ],
+   [
+    "sub",
+    1357003164
+   ],
+   [
+    "xor",
+    503348747
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 24
+ },
+ {
+  "eip": "0x10be0bba",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "sub",
+    3
+   ],
+   [
+    "xor",
+    115
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 55
+ },
+ {
+  "eip": "0x10be0c0c",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 26
+ },
+ {
+  "eip": "0x10bf9352",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "sub",
+    3
+   ],
+   [
+    "xor",
+    115
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "sub",
+    1804234717
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 51
+ },
+ {
+  "eip": "0x10bf93a7",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 24
+ },
+ {
+  "eip": "0x10ba221d",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "bswap",
+    null
+   ],
+   [
+    "xor",
+    1190985838
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 26
+ },
+ {
+  "eip": "0x105a0032",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "xor",
+    451284150
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 24
+ },
+ {
+  "eip": "0x106fc107",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "bswap",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    2
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 24
+ },
+ {
+  "eip": "0x105ae49d",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "bswap",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "sub",
+    112946705
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 19
+ },
+ {
+  "eip": "0x10556673",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "rol",
+    2
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 16
+ },
+ {
+  "eip": "0x1074f231",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "sub",
+    3
+   ],
+   [
+    "xor",
+    115
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 51
+ },
+ {
+  "eip": "0x1074f291",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 19
+ },
+ {
+  "eip": "0x105a94ee",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "sub",
+    3
+   ],
+   [
+    "xor",
+    115
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 53
+ },
+ {
+  "eip": "0x1071c45a",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 27
+ },
+ {
+  "eip": "0x105af0cd",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "bswap",
+    null
+   ],
+   [
+    "xor",
+    1190985838
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 17
+ },
+ {
+  "eip": "0x1075d7a2",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "add",
+    8350636
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], eax"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 48
+ },
+ {
+  "eip": "0x106cd2f6",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 22
+ },
+ {
+  "eip": "0x10bc1339",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "add",
+    8350636
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], eax"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 48
+ },
+ {
+  "eip": "0x10768262",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 23
+ },
+ {
+  "eip": "0x105d62bb",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "sub",
+    3
+   ],
+   [
+    "xor",
+    115
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "rol",
+    30
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 49
+ },
+ {
+  "eip": "0x105d6309",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 24
+ },
+ {
+  "eip": "0x1078a272",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "xor",
+    451284150
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 18
+ },
+ {
+  "eip": "0x10bdc5c0",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "xor",
+    1725723231
+   ],
+   [
+    "xor",
+    503348747
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 22
+ },
+ {
+  "eip": "0x10b49875",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "xor",
+    451284150
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 20
+ },
+ {
+  "eip": "0x10bbd654",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "rol",
+    2
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 17
+ },
+ {
+  "eip": "0x1055f41d",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "sub",
+    3
+   ],
+   [
+    "xor",
+    115
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 53
+ },
+ {
+  "eip": "0x1055f466",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 25
+ },
+ {
+  "eip": "0x10592ed7",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "sub",
+    3
+   ],
+   [
+    "xor",
+    115
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 59
+ },
+ {
+  "eip": "0x105a9149",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 24
+ },
+ {
+  "eip": "0x106db49a",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "rol",
+    2
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 23
+ },
+ {
+  "eip": "0x106c6d6e",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "add",
+    8350636
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], eax"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 42
+ },
+ {
+  "eip": "0x106c6dab",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 21
+ },
+ {
+  "eip": "0x10553f0a",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "add",
+    8350636
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], eax"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 57
+ },
+ {
+  "eip": "0x10b85811",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "xor",
+    668161177
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "rol",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 26
+ },
+ {
+  "eip": "0x10759627",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "sub",
+    3
+   ],
+   [
+    "xor",
+    115
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 44
+ },
+ {
+  "eip": "0x10759676",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 21
+ },
+ {
+  "eip": "0x107352ad",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "xor",
+    451284150
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 20
+ },
+ {
+  "eip": "0x1057d930",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "xor",
+    1725723231
+   ],
+   [
+    "xor",
+    503348747
+   ],
+   [
+    "dec",
+    null
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 20
+ },
+ {
+  "eip": "0x105ec446",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "add",
+    1957436304
+   ],
+   [
+    "xor",
+    451284150
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 21
+ },
+ {
+  "eip": "0x10bdc69d",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "rol",
+    2
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, ecx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, ecx"
+   ]
+  ],
+  "talimat_sayisi": 22
+ },
+ {
+  "eip": "0x10600d1a",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "xor",
+    451284150
+   ],
+   [
+    "inc",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "ror",
+    1
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, edx"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, edx"
+   ]
+  ],
+  "talimat_sayisi": 23
+ },
+ {
+  "eip": "0x106dcf0a",
+  "tur": "bayt",
+  "islemler": [
+   [
+    "okuma",
+    1
+   ],
+   [
+    "ilerle",
+    1
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "not",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "sub",
+    3
+   ],
+   [
+    "xor",
+    115
+   ],
+   [
+    "anahtar_guncelle",
+    "bl, al"
+   ],
+   [
+    "vm_yazin",
+    "dword ptr [ebp], edx"
+   ],
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 54
+ },
+ {
+  "eip": "0x106b613b",
+  "tur": "dword",
+  "islemler": [
+   [
+    "okuma",
+    4
+   ],
+   [
+    "ilerle",
+    4
+   ],
+   [
+    "xor_ebx",
+    null
+   ],
+   [
+    "neg",
+    null
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "xor",
+    300445539
+   ],
+   [
+    "rol",
+    3
+   ],
+   [
+    "anahtar_guncelle",
+    "ebx, eax"
+   ],
+   [
+    "esi_ilerlet",
+    "esi, eax"
+   ]
+  ],
+  "talimat_sayisi": 25
+ }
+]

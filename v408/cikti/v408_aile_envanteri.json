@@ -1,0 +1,249 @@
+[
+ {
+  "formul": "xor_ebx \u2192 ror0x1 \u2192 inc \u2192 xor0x8b \u2192 sub0x68 \u2192 xor0xb \u2192 neg \u2192 add0x91 \u2192 ror0x1",
+  "tur": "bayt",
+  "sinif": "DEGER",
+  "anahtar_guncelleme": "bl, al",
+  "zincir_sayisi": 11,
+  "uyeler": [
+   "0x1059f95b",
+   "0x107044f6",
+   "0x106ec34d",
+   "0x10b69a9e",
+   "0x10bc3ea3",
+   "0x1074b159",
+   "0x105f1b31",
+   "0x106ddb9f",
+   "0x10b86ede",
+   "0x105d163f",
+   "0x106f2266"
+  ],
+  "v377_eslesme": "de\u011fer-\u00fcretim (VM-yaz\u0131m\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 add0x43cb2bf6 \u2192 rol0x1 \u2192 inc \u2192 not \u2192 ror0x1",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, ecx",
+  "zincir_sayisi": 11,
+  "uyeler": [
+   "0x1059f9be",
+   "0x10704532",
+   "0x10bb8d3a",
+   "0x10753c48",
+   "0x106de327",
+   "0x1074b1ae",
+   "0x105f1b78",
+   "0x10b78ac7",
+   "0x10b86f47",
+   "0x105d1691",
+   "0x105ed510"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 neg \u2192 rol0x3 \u2192 xor0x11e86f63 \u2192 rol0x3",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, eax",
+  "zincir_sayisi": 11,
+  "uyeler": [
+   "0x10bf92c2",
+   "0x10b7442f",
+   "0x10be0c0c",
+   "0x10bf93a7",
+   "0x1074f291",
+   "0x1071c45a",
+   "0x105d6309",
+   "0x1055f466",
+   "0x105a9149",
+   "0x10759676",
+   "0x106b613b"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 not \u2192 neg \u2192 sub0x3 \u2192 xor0x73",
+  "tur": "bayt",
+  "sinif": "DEGER",
+  "anahtar_guncelleme": "bl, al",
+  "zincir_sayisi": 9,
+  "uyeler": [
+   "0x10bf925b",
+   "0x10b743f2",
+   "0x10be0bba",
+   "0x1074f231",
+   "0x105a94ee",
+   "0x1055f41d",
+   "0x10592ed7",
+   "0x10759627",
+   "0x106dcf0a"
+  ],
+  "v377_eslesme": "de\u011fer-\u00fcretim (VM-yaz\u0131m\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 ror0x1 \u2192 add0x7f6bac \u2192 rol0x1 \u2192 not",
+  "tur": "dword",
+  "sinif": "DEGER",
+  "anahtar_guncelleme": "ebx, eax",
+  "zincir_sayisi": 6,
+  "uyeler": [
+   "0x106adb7c",
+   "0x1058fc41",
+   "0x1075d7a2",
+   "0x10bc1339",
+   "0x106c6d6e",
+   "0x10553f0a"
+  ],
+  "v377_eslesme": "de\u011fer-\u00fcretim (VM-yaz\u0131m\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 inc \u2192 ror0x1 \u2192 xor0x27d35499 \u2192 dec \u2192 rol0x1",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, ecx",
+  "zincir_sayisi": 6,
+  "uyeler": [
+   "0x106adbc1",
+   "0x1058fc97",
+   "0x106cd2f6",
+   "0x10768262",
+   "0x106c6dab",
+   "0x10b85811"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 xor0x1ae60cb6 \u2192 inc \u2192 not \u2192 ror0x1",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, edx",
+  "zincir_sayisi": 6,
+  "uyeler": [
+   "0x106db5b5",
+   "0x105a0032",
+   "0x1078a272",
+   "0x10b49875",
+   "0x107352ad",
+   "0x10600d1a"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 rol0x2 \u2192 inc \u2192 not \u2192 ror0x1",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, ecx",
+  "zincir_sayisi": 4,
+  "uyeler": [
+   "0x10556673",
+   "0x10bbd654",
+   "0x106db49a",
+   "0x10bdc69d"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 xor0x66dc725f \u2192 xor0x1e007e0b \u2192 dec",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, edx",
+  "zincir_sayisi": 3,
+  "uyeler": [
+   "0x1060f73c",
+   "0x10bdc5c0",
+   "0x1057d930"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 add0x74ac1b90 \u2192 xor0x1ae60cb6 \u2192 inc \u2192 not \u2192 ror0x1",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, edx",
+  "zincir_sayisi": 2,
+  "uyeler": [
+   "0x105da8b3",
+   "0x105ec446"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 inc \u2192 rol0x3 \u2192 neg \u2192 bswap \u2192 xor0x46fd006e",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, ecx",
+  "zincir_sayisi": 2,
+  "uyeler": [
+   "0x10ba221d",
+   "0x105af0cd"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 ror0x1 \u2192 sub0x31b03663 \u2192 bswap \u2192 dec",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, ecx",
+  "zincir_sayisi": 1,
+  "uyeler": [
+   "0x1075309d"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 xor0x66dc725f \u2192 sub0x50e2399c \u2192 xor0x1e007e0b \u2192 dec",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, edx",
+  "zincir_sayisi": 1,
+  "uyeler": [
+   "0x106a9b92"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 not \u2192 neg \u2192 sub0x3 \u2192 xor0x73 \u2192 sub0x6b8a6fdd",
+  "tur": "bayt",
+  "sinif": "DEGER",
+  "anahtar_guncelleme": "bl, al",
+  "zincir_sayisi": 1,
+  "uyeler": [
+   "0x10bf9352"
+  ],
+  "v377_eslesme": "de\u011fer-\u00fcretim (VM-yaz\u0131m\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 bswap \u2192 neg \u2192 not \u2192 ror0x2 \u2192 inc",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, edx",
+  "zincir_sayisi": 1,
+  "uyeler": [
+   "0x106fc107"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 inc \u2192 bswap \u2192 ror0x1 \u2192 sub0x6bb6e11",
+  "tur": "dword",
+  "sinif": "GECIS",
+  "anahtar_guncelleme": "ebx, edx",
+  "zincir_sayisi": 1,
+  "uyeler": [
+   "0x105ae49d"
+  ],
+  "v377_eslesme": "advance-by-decoded + anahtar-XOR (Y73 semas\u0131)"
+ },
+ {
+  "formul": "xor_ebx \u2192 not \u2192 neg \u2192 sub0x3 \u2192 xor0x73 \u2192 rol0x1e",
+  "tur": "bayt",
+  "sinif": "DEGER",
+  "anahtar_guncelleme": "bl, al",
+  "zincir_sayisi": 1,
+  "uyeler": [
+   "0x105d62bb"
+  ],
+  "v377_eslesme": "de\u011fer-\u00fcretim (VM-yaz\u0131m\u0131)"
+ }
+]

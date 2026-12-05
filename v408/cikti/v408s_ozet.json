@@ -1,0 +1,15 @@
+{
+ "tag": "v408s",
+ "dll": "Singularity_final.dll",
+ "olay": "KO\u015eU-SONU (mesaj olay\u0131 YOK \u2014 ya ge\u00e7ti ya ba\u015fka yoldan bitti)",
+ "olay_insn": 142980964,
+ "olay_metin": "",
+ "insn": 142980964,
+ "crash": "UcError: Invalid instruction (UC_ERR_INSN_INVALID) @EIP 0x002f7fb4",
+ "pivot_sonuc": null,
+ "oep_adaylari": [],
+ "sync": [],
+ "zfpf": 0,
+ "iat_yaz": [],
+ "eax": "0xf8054fd1"
+}
