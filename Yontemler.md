@@ -3231,3 +3231,63 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: yapay-çağrı senaryosunda DÖNÜŞ adresi senaryo-altyapının parçasıdır —
   hedef kodun davranışını kirletmeden kontrolü elinde tut (girdi-uzayı
   deneyiyle dönüş-uzayı deneyini ayır).
+
+## YÖNTEM Y231 — YAPAY-ÇAĞRI GİRİŞİNİ KANITLA; "ÇALIŞIYOR" GÖRÜNÜMÜNÜ SAHTELER
+- Sorun: V405'te GMHA girişi tahminî idi (~0x10b7fdf3); yanlış adrese dispatch edilen
+  senaryo 819 talimat "başarıyla" yürüdü ve temiz döndü — hiçbir hata sinyali yoktu.
+- Çare: senaryo başına İŞLEVSEL doğrulayıcı iste (isim-yuvası okuma sayacı): doğru
+  çözücü KENDİ yuvasını okur (isim-oku 2-40); 0 = yanlış giriş. Girişi bayt-düzeyinde
+  çöz: push ebp(55) + junk + mov ebp,esp(8b ec) + sub esp,imm(81 ec) zinciri.
+- Kanıt: doğru giriş 0x10b7fe01'de isim-oku 6 ('KkW65'+NUL) ve 521/521 TAM.
+- Ders: yapay-çağrı senaryosunda "temiz dönüş" YALAN SÖYLEYEBİLİR — dönüş mekanizması
+  (push_ret + sayfa-dönüşü) hatalı girişi de affeder; girişin doğruluğunu İŞLEVSEL
+  izle (veriye dokundu mu?), sadece akışla değil.
+
+## YÖNTEM Y232 — KANCA-İÇİ İSTİSNA KAYIT DÜŞÜRÜR; ARGÜMANLARI EŞLENMİŞ BÖLGEYE OTURT
+- Sorun: GPA senaryolarında handle=0x75000000 (eşlenmemiş sahte-modül adresi) →
+  NAMELOG'un _str_oku'su UC_ERR_READ_UNMAPPED → istisna → kayıt hiç yazılmadı;
+  çağrılar api_insn kanalında duruyordu ama isim-tamponu kayboldu.
+- Çare: yapay çağrının HER argümanını eşlenmiş bir bölgeye oturt (handle=imaj-tabanı
+  0x10000000 — MZ başlığı okunur, shim her handle'i tolere eder); kanca gövdesini
+  tek-argüman varsayımından kurtar (args[1] tamponunu da dök — hex260b).
+- Kanıt: gpa-ctrl arg0=4d5a9000… (MZ ✓), arg1=keystream; 53/53 TAM yakalandı.
+- Ders: izleme kancasındaki bir istisna, kanıtın kendisini sessizce yutar —
+  "kanal boş" çıktısı "olay yok" demek değildir; ikincil kanaldan (api_insn)
+  çapraz-sayım yap ve farkı araştır.
+
+## YÖNTEM Y233 — "KAYIT" MI "BAYT-KOD" MU? OKUMA-KANALI TİPOLOJİSİYLE AYIRT ET
+- Sorun: fn2'nin 12-dword yazımı "görev kaydı" sanılıyordu; okuyucu-fonksiyon avı
+  45 adayda 0 çıktı — kaydı kimse VERİ olarak okumuyordu.
+- Çare: üç kanalı birleştir: (1) statik xref (imm32) — 0 başvuru; (2) adres-pencereli
+  okuma izleyici — tek okuyucu = yorumlayıcı fetch-deseni (movzx+xor+tablo,
+  bayt-bayt, sabit adım-aralığı); (3) yazma-sonrası geri-okuma (yazan kendisi).
+  Fetch-deseni + veri-okuyucusunun yokluğu = BAYT-KOD.
+- Kanıt: 0x10721d6d 64 baytı 16-talimat aralıklarla yürüttü (tablo 0x1075d7e0);
+  statik xref 0; OK-adayları 0.
+- Ders: VM koruyucularında "yazılan bölge" otomatik "veri" değildir — yazılan yer
+  kendi program akışıysa kayıt ÖZ-DEĞİŞTİREN KOD'dur; tüketici ayrı fonksiyon değil
+  yorumlayıcının kendisidir.
+
+## YÖNTEM Y234 — SENARYO ŞEMASI İLE YÜKLEYİCİ SORUMLULUĞUNU AYIR (tip-çakışması)
+- Sorun: senaryo dosyasında elle yazılan 'tip' anahtarı, yükleyicinin
+  dict(tip='giris', **s) çağrısıyla çakıştı → TypeError → TÜM senaryo seti
+  yüklenemedi → mini-host sessizce kapandı → pahalı koşu (~12 dk) el-sıkışmayı
+  kaçırdı.
+- Çare: yükleyicinin sahiplendiği alanlar (tip) asla senaryo dict'ine yazılmaz;
+  farklı tipteki senaryolar ayrı listede taşınır (devam_adaylari vs
+  handler_girisleri); yükleme sonrası sayı günlüğü DOĞRULANIR ("622 senaryo
+  yüklendi" satırı görülmeden koşu geçerli sayılmaz).
+- Kanıt: v406a-1 kaybı; düzeltilmiş dosya "MİNİ-HOST SÜRÜCÜSÜ: 622 senaryo" satırıyla
+  doğrulandı.
+- Ders: araçların şema-sahipliğini tek noktada tut; yapılandırma dosyasının
+  sessiz yüklenme-başarısızlığını günlük-sayacıyla görünür kıl.
+
+## YÖNTEM Y235 — İZ-İSTATİĞİ MİMARİ ALT-SINIRDIR; DESEN-TARAMASIYLA ÖLÇEKLE
+- Sorun: izlerde 2-3 anahtar-çizelgesi tablosu görünüyordu; "mimari N tablolu"
+  sanısı izlerin örnekleme oranıyla sınırlıydı.
+- Çare: izde görülen çekirdek-deseni (mov esi,[esi*4+imm32] = 8b 34 b5) dosyada
+  tarama — site sayısı + tablo-immediate'lerinin tekil sayısı ölçek verir; tablo
+  içeriklerini örnekleyerek (256-tekil rastgele dword) doğrula.
+- Kanıt: 101 site × 101 farklı tablo; üç iz-tablosunun üçü de listede.
+- Ders: iz-tabanlı sayıları daima "≥ alt sınır" olarak raporla; mimari ölçek iddiası
+  için deseni statik tarayıp iki sayıyı (site, tekil-tablo) birlikte ver.

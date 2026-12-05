@@ -769,3 +769,48 @@ SING üçlü-çözücü haritası, orijinal dosya, fn1×521 süpürme.
 2. SING fn1-eşdeğeri (0x10b45994) SING envanteriyle canlı çağrılmalı.
 3. [0x106e4c6e] görev kaydını OK-yolda kim OKUYOR? (tüketici avı)
 4. Orijinal dosya (singu.space/elitepvpers — insan oturumu) → Δk bayt-atfı.
+
+---
+
+# V406 — ÜÇ ÇÖZÜCÜ CANLI + SING %100 + KAYIT=BAYT-KOD (5 Aralık 2026)
+
+**Girdi:** V405 sonrası dört görev (kullanıcı: "full devam").
+**Çıktı:** 4 koşu (~50 dk; 2 iç-düzeltme koşusu) + statik dalgalar; commit (bu tur).
+
+## BİLGİ AĞACI GÜNCELLEMESİ
+
+### 1. Üç çözücü canlı — tablo paylaşımlı
+- GMHA gerçek girişi 0x10b7fe01 (55 + junk 81ed + 8bec + 81ec 0401) — V405 tahmini
+  düzeltildi (yanlış giriş isim-oku 0 ile ifşa).
+- GMHA 521/521 TAM · GPA 53/53 TAM (tabakalı; sahte-çerçeve: EDI=handle 0x10000000,
+  [ebp+0xc]=yuva) · LLA 521/521 (v405a) → tablo ÜÇ çözücüde ortak; semantik bölünme
+  (18 modül + 503 işlev adı) çağıran tarafında.
+- Üç null-kaynak kontrolünün keystream'i özdeş (d6baa514…) — KDF çekirdeği tek.
+- GPA null-gezinti artefaktı: thunk prologu atlanınca epilogue dengesiz (~6.144
+  adım) — yakalama çağrı anında; ispat sağlam.
+
+### 2. SING fn1-eş 1.172/1.172
+- Envanter sıfırdan: tarayıcı MOB 521/521 sağlaması → SING 2.586 aday → uz≥5:
+  1.172 yuva (22 modül adı) → download/sing_isim_envanteri.json.
+- 0x10b45994 × 1.172 → hepsi TAM; EIP 55; 1.172/1.172 temiz dönüş. v392c
+  yapısal-erişilmezlik sınırı AŞILDI.
+
+### 3. Kayıt = SVM bayt-kodu (öz-değiştiren)
+- Statik xref 0 (packed+unpacked); doğal fazda tek okuyucu 0x10721d6d =
+  yorumlayıcı fetch'i (xor ecx; tablo 0x1075d7e0 — üçüncü tablo), bayt-bayt,
+  16-talimat aralığı; senaryo fazında yalnız fn2'nin geri-okuması.
+- [0x106e4c6e..0x106e4c9a] = fn2 giriş bölgesi = VM PROGRAM bayt-kodu; fn2'nin
+  yazımı bağlamı programın kendisine gömer; tüketici = yorumlayıcı.
+- MIMARI ÖLÇEK: 8b 34 b5 deseni → 101 dispatch sitesi × 101 farklı tablo (≥101 alt
+  sınır; V393 1.346-çözücü ile tutarlı).
+
+### 4. Orijinal dosya
+- singu.space/downloads yok; CF duvarları sürüyor; yeni ayna yok; metin2hub
+  önbelleği MOB özellik listesi verdi (Auto Login/Revive, WaitHit) — insan oturumu
+  sınırı değişmedi.
+
+## AÇIK SORULAR (V407 gündemi)
+1. 101 tablonun anahtar-varyant sınıflandırması (EDX/ECX/EBX) + sabitlerin rolü.
+2. SING GMHA/GPA eşdeğerlerinin canlı süpürmesi (0x10b920ba / 0x1058ed5a).
+3. Kayıt-bayt-kodunun deşifresi (0x10721d6d yürüyüşünü izleyip opcode dizisi).
+4. Orijinal dosya (insan oturumu) → Δk bayt-atfı.

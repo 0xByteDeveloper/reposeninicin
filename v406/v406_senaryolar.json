@@ -1,0 +1,5846 @@
+{
+ "kaynak": "V406a — GMHA/GPA canlı süpürmesi + OK-yol kayıt-okuyucu avı",
+ "aciklama": "El-sıkışma anlık-görüntüsünden: 3 kontrol + GMHA×521 + GPA×53 + 42 OK-yol handler + 1 devam + 2 fn2 referans. OKP penceresi [0x106e4c60,0x106e4ca0) tüm koşu boyunca kayıt-okumaları toplar (doğal faz + senaryolar).",
+ "devam_adaylari": [
+  {
+   "ad": "ok-devam-104aa207",
+   "vip": "0x104aa207",
+   "anahtar_sonraki": "0x86a85cec",
+   "butce": 60000,
+   "not": "OK-yol devam (v388: katalog-x2) anahtar=0x86a85cec"
+  }
+ ],
+ "handler_girisleri": [
+  {
+   "ad": "fn1-ctrl-eax0",
+   "vip": "0x106c4817",
+   "push_ret": 1,
+   "butce": 20000,
+   "not": "taban çizgi: LLA çözücüsü, EAX=0 (null-TEB kaynağı)"
+  },
+  {
+   "ad": "gmha-ctrl-eax0",
+   "vip": "0x10b7fe01",
+   "push_ret": 1,
+   "butce": 20000,
+   "not": "GMHA çözücüsü kontrolü, EAX=0 [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gpa-ctrl",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "push_ret": 1,
+   "butce": 20000,
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x0"
+    ]
+   ],
+   "not": "GPA-thunk kontrolü: sahte çerçeve, [ebp+0xc]=0 (null kaynak)"
+  },
+  {
+   "ad": "gmha-000-1055068b",
+   "vip": "0x10b7fe01",
+   "eax": "0x1055068b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "KkW65",
+   "not": "GMHA canlı: statik 'KkW65' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-001-105585e2",
+   "vip": "0x10b7fe01",
+   "eax": "0x105585e2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Y1I.",
+   "not": "GMHA canlı: statik 'Y1I.' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-002-1055bc9e",
+   "vip": "0x10b7fe01",
+   "eax": "0x1055bc9e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "BYi9",
+   "not": "GMHA canlı: statik 'BYi9' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-003-1055e27f",
+   "vip": "0x10b7fe01",
+   "eax": "0x1055e27f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "MoveWindow",
+   "not": "GMHA canlı: statik 'MoveWindow' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-004-10560232",
+   "vip": "0x10b7fe01",
+   "eax": "0x10560232",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnumSystemLocalesW",
+   "not": "GMHA canlı: statik 'EnumSystemLocalesW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-005-105602c1",
+   "vip": "0x10b7fe01",
+   "eax": "0x105602c1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LocalFree",
+   "not": "GMHA canlı: statik 'LocalFree' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-006-105621c1",
+   "vip": "0x10b7fe01",
+   "eax": "0x105621c1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FindFirstFileA",
+   "not": "GMHA canlı: statik 'FindFirstFileA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-007-10562486",
+   "vip": "0x10b7fe01",
+   "eax": "0x10562486",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IsIconic",
+   "not": "GMHA canlı: statik 'IsIconic' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-008-1056263c",
+   "vip": "0x10b7fe01",
+   "eax": "0x1056263c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnumSystemFirmwareTables",
+   "not": "GMHA canlı: statik 'EnumSystemFirmwareTables' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-009-10562846",
+   "vip": "0x10b7fe01",
+   "eax": "0x10562846",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetUserDefaultLCID",
+   "not": "GMHA canlı: statik 'GetUserDefaultLCID' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-010-1056360e",
+   "vip": "0x10b7fe01",
+   "eax": "0x1056360e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetModuleHandleA",
+   "not": "GMHA canlı: statik 'GetModuleHandleA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-011-10568ade",
+   "vip": "0x10b7fe01",
+   "eax": "0x10568ade",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtOpenFile",
+   "not": "GMHA canlı: statik 'NtOpenFile' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-012-1056ab48",
+   "vip": "0x10b7fe01",
+   "eax": "0x1056ab48",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IsValidCodePage",
+   "not": "GMHA canlı: statik 'IsValidCodePage' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-013-1056b0f4",
+   "vip": "0x10b7fe01",
+   "eax": "0x1056b0f4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "VirtualAlloc",
+   "not": "GMHA canlı: statik 'VirtualAlloc' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-014-1056c848",
+   "vip": "0x10b7fe01",
+   "eax": "0x1056c848",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CreateEventW",
+   "not": "GMHA canlı: statik 'CreateEventW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-015-1056d796",
+   "vip": "0x10b7fe01",
+   "eax": "0x1056d796",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "sK7h",
+   "not": "GMHA canlı: statik 'sK7h' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-016-1056e024",
+   "vip": "0x10b7fe01",
+   "eax": "0x1056e024",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LoadLibraryW",
+   "not": "GMHA canlı: statik 'LoadLibraryW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-017-105709ab",
+   "vip": "0x10b7fe01",
+   "eax": "0x105709ab",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TlsGetValue",
+   "not": "GMHA canlı: statik 'TlsGetValue' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-018-10574452",
+   "vip": "0x10b7fe01",
+   "eax": "0x10574452",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "UnhandledExceptionFilter",
+   "not": "GMHA canlı: statik 'UnhandledExceptionFilter' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-019-105761b6",
+   "vip": "0x10b7fe01",
+   "eax": "0x105761b6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WaitForSingleObject",
+   "not": "GMHA canlı: statik 'WaitForSingleObject' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-020-1057769f",
+   "vip": "0x10b7fe01",
+   "eax": "0x1057769f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HeapCreate",
+   "not": "GMHA canlı: statik 'HeapCreate' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-021-10578fc6",
+   "vip": "0x10b7fe01",
+   "eax": "0x10578fc6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IsDebuggerPresent",
+   "not": "GMHA canlı: statik 'IsDebuggerPresent' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-022-1057963a",
+   "vip": "0x10b7fe01",
+   "eax": "0x1057963a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Ivk6#a",
+   "not": "GMHA canlı: statik 'Ivk6#a' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-023-1057990c",
+   "vip": "0x10b7fe01",
+   "eax": "0x1057990c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HeapDestroy",
+   "not": "GMHA canlı: statik 'HeapDestroy' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-024-105799c5",
+   "vip": "0x10b7fe01",
+   "eax": "0x105799c5",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetClientRect",
+   "not": "GMHA canlı: statik 'GetClientRect' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-025-1057a979",
+   "vip": "0x10b7fe01",
+   "eax": "0x1057a979",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FindResourceExW",
+   "not": "GMHA canlı: statik 'FindResourceExW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-026-1057dfaa",
+   "vip": "0x10b7fe01",
+   "eax": "0x1057dfaa",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Nn4t",
+   "not": "GMHA canlı: statik 'Nn4t' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-027-10583994",
+   "vip": "0x10b7fe01",
+   "eax": "0x10583994",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "vy2o",
+   "not": "GMHA canlı: statik 'vy2o' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-028-10587bb1",
+   "vip": "0x10b7fe01",
+   "eax": "0x10587bb1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "O.Jz",
+   "not": "GMHA canlı: statik 'O.Jz' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-029-105885ed",
+   "vip": "0x10b7fe01",
+   "eax": "0x105885ed",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetModuleHandleW",
+   "not": "GMHA canlı: statik 'GetModuleHandleW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-030-1058b24e",
+   "vip": "0x10b7fe01",
+   "eax": "0x1058b24e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetStringTypeA",
+   "not": "GMHA canlı: statik 'GetStringTypeA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-031-1058d3a3",
+   "vip": "0x10b7fe01",
+   "eax": "0x1058d3a3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnumResourceTypesA",
+   "not": "GMHA canlı: statik 'EnumResourceTypesA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-032-1058d51d",
+   "vip": "0x10b7fe01",
+   "eax": "0x1058d51d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtProtectVirtualMemory",
+   "not": "GMHA canlı: statik 'NtProtectVirtualMemory' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-033-1058d892",
+   "vip": "0x10b7fe01",
+   "eax": "0x1058d892",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "user32.dll",
+   "not": "GMHA canlı: statik 'user32.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-034-105921fb",
+   "vip": "0x10b7fe01",
+   "eax": "0x105921fb",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetWindowRect",
+   "not": "GMHA canlı: statik 'GetWindowRect' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-035-10592d03",
+   "vip": "0x10b7fe01",
+   "eax": "0x10592d03",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "AdjustWindowRectEx",
+   "not": "GMHA canlı: statik 'AdjustWindowRectEx' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-036-10593671",
+   "vip": "0x10b7fe01",
+   "eax": "0x10593671",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "MonitorFromWindow",
+   "not": "GMHA canlı: statik 'MonitorFromWindow' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-037-10598129",
+   "vip": "0x10b7fe01",
+   "eax": "0x10598129",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetConsoleTitleA",
+   "not": "GMHA canlı: statik 'SetConsoleTitleA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-038-1059a2b3",
+   "vip": "0x10b7fe01",
+   "eax": "0x1059a2b3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "a-cu",
+   "not": "GMHA canlı: statik 'a-cu' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-039-1059a941",
+   "vip": "0x10b7fe01",
+   "eax": "0x1059a941",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IsWow64Process",
+   "not": "GMHA canlı: statik 'IsWow64Process' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-040-1059b1a6",
+   "vip": "0x10b7fe01",
+   "eax": "0x1059b1a6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InitializeCriticalSectionEx",
+   "not": "GMHA canlı: statik 'InitializeCriticalSectionEx' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-041-1059db7d",
+   "vip": "0x10b7fe01",
+   "eax": "0x1059db7d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "u$2j",
+   "not": "GMHA canlı: statik 'u$2j' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-042-1059e07e",
+   "vip": "0x10b7fe01",
+   "eax": "0x1059e07e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CloseHandle",
+   "not": "GMHA canlı: statik 'CloseHandle' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-043-1059e4ad",
+   "vip": "0x10b7fe01",
+   "eax": "0x1059e4ad",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "csMZ",
+   "not": "GMHA canlı: statik 'csMZ' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-044-1059e9f9",
+   "vip": "0x10b7fe01",
+   "eax": "0x1059e9f9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtMapViewOfSection",
+   "not": "GMHA canlı: statik 'NtMapViewOfSection' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-045-1059ebe4",
+   "vip": "0x10b7fe01",
+   "eax": "0x1059ebe4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtUnmapViewOfSection",
+   "not": "GMHA canlı: statik 'NtUnmapViewOfSection' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-046-1059fa2a",
+   "vip": "0x10b7fe01",
+   "eax": "0x1059fa2a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "qn98",
+   "not": "GMHA canlı: statik 'qn98' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-047-105a0009",
+   "vip": "0x10b7fe01",
+   "eax": "0x105a0009",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "MultiByteToWideChar",
+   "not": "GMHA canlı: statik 'MultiByteToWideChar' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-048-105a8541",
+   "vip": "0x10b7fe01",
+   "eax": "0x105a8541",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CreateDirectoryW",
+   "not": "GMHA canlı: statik 'CreateDirectoryW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-049-105a86c2",
+   "vip": "0x10b7fe01",
+   "eax": "0x105a86c2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TranslateMessage",
+   "not": "GMHA canlı: statik 'TranslateMessage' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-050-105a911b",
+   "vip": "0x10b7fe01",
+   "eax": "0x105a911b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "wtsapi32.dll",
+   "not": "GMHA canlı: statik 'wtsapi32.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-051-105a9be7",
+   "vip": "0x10b7fe01",
+   "eax": "0x105a9be7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Aapy",
+   "not": "GMHA canlı: statik 'Aapy' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-052-105aba8b",
+   "vip": "0x10b7fe01",
+   "eax": "0x105aba8b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetClipboardData",
+   "not": "GMHA canlı: statik 'SetClipboardData' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-053-105ad26e",
+   "vip": "0x10b7fe01",
+   "eax": "0x105ad26e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ntice.sys",
+   "not": "GMHA canlı: statik 'ntice.sys' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-054-105ad3e9",
+   "vip": "0x10b7fe01",
+   "eax": "0x105ad3e9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IpeS",
+   "not": "GMHA canlı: statik 'IpeS' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-055-105b16ad",
+   "vip": "0x10b7fe01",
+   "eax": "0x105b16ad",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ScreenToClient",
+   "not": "GMHA canlı: statik 'ScreenToClient' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-056-105b3933",
+   "vip": "0x10b7fe01",
+   "eax": "0x105b3933",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtOpenSection",
+   "not": "GMHA canlı: statik 'NtOpenSection' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-057-105b598e",
+   "vip": "0x10b7fe01",
+   "eax": "0x105b598e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "b9#Z",
+   "not": "GMHA canlı: statik 'b9#Z' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-058-105b73ec",
+   "vip": "0x10b7fe01",
+   "eax": "0x105b73ec",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCurrentThread",
+   "not": "GMHA canlı: statik 'GetCurrentThread' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-059-105b8502",
+   "vip": "0x10b7fe01",
+   "eax": "0x105b8502",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "q.UP",
+   "not": "GMHA canlı: statik 'q.UP' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-060-105ba0b6",
+   "vip": "0x10b7fe01",
+   "eax": "0x105ba0b6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetCursorPos",
+   "not": "GMHA canlı: statik 'SetCursorPos' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-061-105ba864",
+   "vip": "0x10b7fe01",
+   "eax": "0x105ba864",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "a7cz",
+   "not": "GMHA canlı: statik 'a7cz' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-062-105bb815",
+   "vip": "0x10b7fe01",
+   "eax": "0x105bb815",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetThreadAffinityMask",
+   "not": "GMHA canlı: statik 'SetThreadAffinityMask' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-063-105bc460",
+   "vip": "0x10b7fe01",
+   "eax": "0x105bc460",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TlsAlloc",
+   "not": "GMHA canlı: statik 'TlsAlloc' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-064-105bce36",
+   "vip": "0x10b7fe01",
+   "eax": "0x105bce36",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IsValidCodePage",
+   "not": "GMHA canlı: statik 'IsValidCodePage' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-065-105bcf63",
+   "vip": "0x10b7fe01",
+   "eax": "0x105bcf63",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetWindowTextW",
+   "not": "GMHA canlı: statik 'SetWindowTextW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-066-105bd8a8",
+   "vip": "0x10b7fe01",
+   "eax": "0x105bd8a8",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetProcessHeap",
+   "not": "GMHA canlı: statik 'GetProcessHeap' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-067-105be085",
+   "vip": "0x10b7fe01",
+   "eax": "0x105be085",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CloseClipboard",
+   "not": "GMHA canlı: statik 'CloseClipboard' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-068-105bf474",
+   "vip": "0x10b7fe01",
+   "eax": "0x105bf474",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WriteFile",
+   "not": "GMHA canlı: statik 'WriteFile' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-069-105bf839",
+   "vip": "0x10b7fe01",
+   "eax": "0x105bf839",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetStartupInfoA",
+   "not": "GMHA canlı: statik 'GetStartupInfoA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-070-105c0670",
+   "vip": "0x10b7fe01",
+   "eax": "0x105c0670",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LoadLibraryExW",
+   "not": "GMHA canlı: statik 'LoadLibraryExW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-071-105c2139",
+   "vip": "0x10b7fe01",
+   "eax": "0x105c2139",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetLayeredWindowAttributes",
+   "not": "GMHA canlı: statik 'SetLayeredWindowAttributes' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-072-105c29d7",
+   "vip": "0x10b7fe01",
+   "eax": "0x105c29d7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "iy8a",
+   "not": "GMHA canlı: statik 'iy8a' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-073-105c4990",
+   "vip": "0x10b7fe01",
+   "eax": "0x105c4990",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "jWwh",
+   "not": "GMHA canlı: statik 'jWwh' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-074-105c80e5",
+   "vip": "0x10b7fe01",
+   "eax": "0x105c80e5",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ukSJ",
+   "not": "GMHA canlı: statik 'ukSJ' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-075-105ca1a6",
+   "vip": "0x10b7fe01",
+   "eax": "0x105ca1a6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetCapture",
+   "not": "GMHA canlı: statik 'SetCapture' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-076-105caf56",
+   "vip": "0x10b7fe01",
+   "eax": "0x105caf56",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "h_y_",
+   "not": "GMHA canlı: statik 'h_y_' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-077-105ccf62",
+   "vip": "0x10b7fe01",
+   "eax": "0x105ccf62",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetModuleFileNameW",
+   "not": "GMHA canlı: statik 'GetModuleFileNameW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-078-105d12f0",
+   "vip": "0x10b7fe01",
+   "eax": "0x105d12f0",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "sice.sys",
+   "not": "GMHA canlı: statik 'sice.sys' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-079-105d161c",
+   "vip": "0x10b7fe01",
+   "eax": "0x105d161c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetLastError",
+   "not": "GMHA canlı: statik 'GetLastError' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-080-105d1dc1",
+   "vip": "0x10b7fe01",
+   "eax": "0x105d1dc1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetProcessWindowStation",
+   "not": "GMHA canlı: statik 'GetProcessWindowStation' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-081-105d296b",
+   "vip": "0x10b7fe01",
+   "eax": "0x105d296b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HeapFree",
+   "not": "GMHA canlı: statik 'HeapFree' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-082-105d2a50",
+   "vip": "0x10b7fe01",
+   "eax": "0x105d2a50",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ReadConsoleW",
+   "not": "GMHA canlı: statik 'ReadConsoleW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-083-105d4a35",
+   "vip": "0x10b7fe01",
+   "eax": "0x105d4a35",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CreateDirectoryA",
+   "not": "GMHA canlı: statik 'CreateDirectoryA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-084-105d513d",
+   "vip": "0x10b7fe01",
+   "eax": "0x105d513d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetWindowLongW",
+   "not": "GMHA canlı: statik 'GetWindowLongW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-085-105d5901",
+   "vip": "0x10b7fe01",
+   "eax": "0x105d5901",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetSystemDefaultLCID",
+   "not": "GMHA canlı: statik 'GetSystemDefaultLCID' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-086-105d73ad",
+   "vip": "0x10b7fe01",
+   "eax": "0x105d73ad",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "t$ZA",
+   "not": "GMHA canlı: statik 't$ZA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-087-105d7e3c",
+   "vip": "0x10b7fe01",
+   "eax": "0x105d7e3c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "QueryPerformanceFrequency",
+   "not": "GMHA canlı: statik 'QueryPerformanceFrequency' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-088-105dace3",
+   "vip": "0x10b7fe01",
+   "eax": "0x105dace3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnumResourceNamesA",
+   "not": "GMHA canlı: statik 'EnumResourceNamesA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-089-105db4ee",
+   "vip": "0x10b7fe01",
+   "eax": "0x105db4ee",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GlobalFree",
+   "not": "GMHA canlı: statik 'GlobalFree' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-090-105dc606",
+   "vip": "0x10b7fe01",
+   "eax": "0x105dc606",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TrackMouseEvent",
+   "not": "GMHA canlı: statik 'TrackMouseEvent' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-091-105df5f7",
+   "vip": "0x10b7fe01",
+   "eax": "0x105df5f7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnumResourceTypesW",
+   "not": "GMHA canlı: statik 'EnumResourceTypesW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-092-105e0e31",
+   "vip": "0x10b7fe01",
+   "eax": "0x105e0e31",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetThreadLocale",
+   "not": "GMHA canlı: statik 'GetThreadLocale' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-093-105e1d1b",
+   "vip": "0x10b7fe01",
+   "eax": "0x105e1d1b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CreateFileW",
+   "not": "GMHA canlı: statik 'CreateFileW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-094-105e2d6f",
+   "vip": "0x10b7fe01",
+   "eax": "0x105e2d6f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Thread32First",
+   "not": "GMHA canlı: statik 'Thread32First' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-095-105e2f50",
+   "vip": "0x10b7fe01",
+   "eax": "0x105e2f50",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ExitProcess",
+   "not": "GMHA canlı: statik 'ExitProcess' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-096-105e3cb2",
+   "vip": "0x10b7fe01",
+   "eax": "0x105e3cb2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LeaveCriticalSection",
+   "not": "GMHA canlı: statik 'LeaveCriticalSection' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-097-105e7d0a",
+   "vip": "0x10b7fe01",
+   "eax": "0x105e7d0a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "JZmc",
+   "not": "GMHA canlı: statik 'JZmc' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-098-105e9590",
+   "vip": "0x10b7fe01",
+   "eax": "0x105e9590",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetLocaleInfoA",
+   "not": "GMHA canlı: statik 'GetLocaleInfoA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-099-105edad7",
+   "vip": "0x10b7fe01",
+   "eax": "0x105edad7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtClose",
+   "not": "GMHA canlı: statik 'NtClose' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-100-105ee78a",
+   "vip": "0x10b7fe01",
+   "eax": "0x105ee78a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetConsoleCP",
+   "not": "GMHA canlı: statik 'GetConsoleCP' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-101-105ee7a9",
+   "vip": "0x10b7fe01",
+   "eax": "0x105ee7a9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LoadResource",
+   "not": "GMHA canlı: statik 'LoadResource' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-102-105eeee3",
+   "vip": "0x10b7fe01",
+   "eax": "0x105eeee3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "UnregisterClassA",
+   "not": "GMHA canlı: statik 'UnregisterClassA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-103-105ef825",
+   "vip": "0x10b7fe01",
+   "eax": "0x105ef825",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CompareStringEx",
+   "not": "GMHA canlı: statik 'CompareStringEx' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-104-105f3d43",
+   "vip": "0x10b7fe01",
+   "eax": "0x105f3d43",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "DisableThreadLibraryCalls",
+   "not": "GMHA canlı: statik 'DisableThreadLibraryCalls' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-105-105f480b",
+   "vip": "0x10b7fe01",
+   "eax": "0x105f480b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HeapAlloc",
+   "not": "GMHA canlı: statik 'HeapAlloc' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-106-105f588b",
+   "vip": "0x10b7fe01",
+   "eax": "0x105f588b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InterlockedPushEntrySList",
+   "not": "GMHA canlı: statik 'InterlockedPushEntrySList' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-107-105f6013",
+   "vip": "0x10b7fe01",
+   "eax": "0x105f6013",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LCMapStringA",
+   "not": "GMHA canlı: statik 'LCMapStringA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-108-105fa42a",
+   "vip": "0x10b7fe01",
+   "eax": "0x105fa42a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "UpdateWindow",
+   "not": "GMHA canlı: statik 'UpdateWindow' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-109-105fa5a2",
+   "vip": "0x10b7fe01",
+   "eax": "0x105fa5a2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "D3D11CreateDeviceAndSwapChain",
+   "not": "GMHA canlı: statik 'D3D11CreateDeviceAndSwapChain' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-110-105ff810",
+   "vip": "0x10b7fe01",
+   "eax": "0x105ff810",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TlsSetValue",
+   "not": "GMHA canlı: statik 'TlsSetValue' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-111-10600d79",
+   "vip": "0x10b7fe01",
+   "eax": "0x10600d79",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "dwmapi.dll",
+   "not": "GMHA canlı: statik 'dwmapi.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-112-10601485",
+   "vip": "0x10b7fe01",
+   "eax": "0x10601485",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "hDwA",
+   "not": "GMHA canlı: statik 'hDwA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-113-10603bfe",
+   "vip": "0x10b7fe01",
+   "eax": "0x10603bfe",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "aie5",
+   "not": "GMHA canlı: statik 'aie5' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-114-10604c2b",
+   "vip": "0x10b7fe01",
+   "eax": "0x10604c2b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ExitProcess",
+   "not": "GMHA canlı: statik 'ExitProcess' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-115-106053cb",
+   "vip": "0x10b7fe01",
+   "eax": "0x106053cb",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnumDisplayMonitors",
+   "not": "GMHA canlı: statik 'EnumDisplayMonitors' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-116-10605f44",
+   "vip": "0x10b7fe01",
+   "eax": "0x10605f44",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetProcessAffinityMask",
+   "not": "GMHA canlı: statik 'GetProcessAffinityMask' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-117-10606d7c",
+   "vip": "0x10b7fe01",
+   "eax": "0x10606d7c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InterlockedDecrement",
+   "not": "GMHA canlı: statik 'InterlockedDecrement' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-118-10606d91",
+   "vip": "0x10b7fe01",
+   "eax": "0x10606d91",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WTSSendMessageW",
+   "not": "GMHA canlı: statik 'WTSSendMessageW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-119-106086db",
+   "vip": "0x10b7fe01",
+   "eax": "0x106086db",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "syser.sys",
+   "not": "GMHA canlı: statik 'syser.sys' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-120-10609680",
+   "vip": "0x10b7fe01",
+   "eax": "0x10609680",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Ag_.",
+   "not": "GMHA canlı: statik 'Ag_.' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-121-1060b593",
+   "vip": "0x10b7fe01",
+   "eax": "0x1060b593",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "VirtualFree",
+   "not": "GMHA canlı: statik 'VirtualFree' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-122-1060e517",
+   "vip": "0x10b7fe01",
+   "eax": "0x1060e517",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FlushInstructionCache",
+   "not": "GMHA canlı: statik 'FlushInstructionCache' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-123-1060f1c2",
+   "vip": "0x10b7fe01",
+   "eax": "0x1060f1c2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ResumeThread",
+   "not": "GMHA canlı: statik 'ResumeThread' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-124-1060fd2c",
+   "vip": "0x10b7fe01",
+   "eax": "0x1060fd2c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCursorPos",
+   "not": "GMHA canlı: statik 'GetCursorPos' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-125-1060fd6a",
+   "vip": "0x10b7fe01",
+   "eax": "0x1060fd6a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FreeLibrary",
+   "not": "GMHA canlı: statik 'FreeLibrary' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-126-1060fe0d",
+   "vip": "0x10b7fe01",
+   "eax": "0x1060fe0d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CreateFileA",
+   "not": "GMHA canlı: statik 'CreateFileA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-127-10613a9c",
+   "vip": "0x10b7fe01",
+   "eax": "0x10613a9c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CreateFileW",
+   "not": "GMHA canlı: statik 'CreateFileW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-128-10613ebb",
+   "vip": "0x10b7fe01",
+   "eax": "0x10613ebb",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IwO80H",
+   "not": "GMHA canlı: statik 'IwO80H' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-129-106141bb",
+   "vip": "0x10b7fe01",
+   "eax": "0x106141bb",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetProcAddress",
+   "not": "GMHA canlı: statik 'GetProcAddress' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-130-10614627",
+   "vip": "0x10b7fe01",
+   "eax": "0x10614627",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WindowFromPoint",
+   "not": "GMHA canlı: statik 'WindowFromPoint' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-131-1061627f",
+   "vip": "0x10b7fe01",
+   "eax": "0x1061627f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetWindowLongA",
+   "not": "GMHA canlı: statik 'GetWindowLongA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-132-106162c7",
+   "vip": "0x10b7fe01",
+   "eax": "0x106162c7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetTickCount",
+   "not": "GMHA canlı: statik 'GetTickCount' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-133-10616413",
+   "vip": "0x10b7fe01",
+   "eax": "0x10616413",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetFileAttributesExW",
+   "not": "GMHA canlı: statik 'GetFileAttributesExW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-134-106165e7",
+   "vip": "0x10b7fe01",
+   "eax": "0x106165e7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ImmGetContext",
+   "not": "GMHA canlı: statik 'ImmGetContext' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-135-10617f28",
+   "vip": "0x10b7fe01",
+   "eax": "0x10617f28",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCurrentProcessId",
+   "not": "GMHA canlı: statik 'GetCurrentProcessId' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-136-10619b77",
+   "vip": "0x10b7fe01",
+   "eax": "0x10619b77",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WaitForSingleObjectEx",
+   "not": "GMHA canlı: statik 'WaitForSingleObjectEx' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-137-1061ae28",
+   "vip": "0x10b7fe01",
+   "eax": "0x1061ae28",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "pou9",
+   "not": "GMHA canlı: statik 'pou9' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-138-1061cbc6",
+   "vip": "0x10b7fe01",
+   "eax": "0x1061cbc6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Zbbb",
+   "not": "GMHA canlı: statik 'Zbbb' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-139-1061fae2",
+   "vip": "0x10b7fe01",
+   "eax": "0x1061fae2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetSystemTimeAsFileTime",
+   "not": "GMHA canlı: statik 'GetSystemTimeAsFileTime' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-140-1061fd0a",
+   "vip": "0x10b7fe01",
+   "eax": "0x1061fd0a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TlsAlloc",
+   "not": "GMHA canlı: statik 'TlsAlloc' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-141-1061fdeb",
+   "vip": "0x10b7fe01",
+   "eax": "0x1061fdeb",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Shell_NotifyIconA",
+   "not": "GMHA canlı: statik 'Shell_NotifyIconA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-142-10623c80",
+   "vip": "0x10b7fe01",
+   "eax": "0x10623c80",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "hGcy",
+   "not": "GMHA canlı: statik 'hGcy' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-143-10623f63",
+   "vip": "0x10b7fe01",
+   "eax": "0x10623f63",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FindClose",
+   "not": "GMHA canlı: statik 'FindClose' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-144-10624ee9",
+   "vip": "0x10b7fe01",
+   "eax": "0x10624ee9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ReadFile",
+   "not": "GMHA canlı: statik 'ReadFile' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-145-1062819a",
+   "vip": "0x10b7fe01",
+   "eax": "0x1062819a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnumResourceLanguagesA",
+   "not": "GMHA canlı: statik 'EnumResourceLanguagesA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-146-106283ac",
+   "vip": "0x10b7fe01",
+   "eax": "0x106283ac",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCurrentProcess",
+   "not": "GMHA canlı: statik 'GetCurrentProcess' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-147-10628e71",
+   "vip": "0x10b7fe01",
+   "eax": "0x10628e71",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCurrentThreadId",
+   "not": "GMHA canlı: statik 'GetCurrentThreadId' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-148-10629228",
+   "vip": "0x10b7fe01",
+   "eax": "0x10629228",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "l_QZ",
+   "not": "GMHA canlı: statik 'l_QZ' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-149-1062a9f3",
+   "vip": "0x10b7fe01",
+   "eax": "0x1062a9f3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "a1tk",
+   "not": "GMHA canlı: statik 'a1tk' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-150-1062b8cf",
+   "vip": "0x10b7fe01",
+   "eax": "0x1062b8cf",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "AISA",
+   "not": "GMHA canlı: statik 'AISA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-151-1062b9c8",
+   "vip": "0x10b7fe01",
+   "eax": "0x1062b9c8",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HeapReAlloc",
+   "not": "GMHA canlı: statik 'HeapReAlloc' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-152-10645145",
+   "vip": "0x10b7fe01",
+   "eax": "0x10645145",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "U8-Q",
+   "not": "GMHA canlı: statik 'U8-Q' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-153-10648ae8",
+   "vip": "0x10b7fe01",
+   "eax": "0x10648ae8",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Hkt2",
+   "not": "GMHA canlı: statik 'Hkt2' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-154-10663111",
+   "vip": "0x10b7fe01",
+   "eax": "0x10663111",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "YNAH",
+   "not": "GMHA canlı: statik 'YNAH' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-155-10664685",
+   "vip": "0x10b7fe01",
+   "eax": "0x10664685",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "mu6u",
+   "not": "GMHA canlı: statik 'mu6u' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-156-10677446",
+   "vip": "0x10b7fe01",
+   "eax": "0x10677446",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Fz_Ym",
+   "not": "GMHA canlı: statik 'Fz_Ym' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-157-106779d6",
+   "vip": "0x10b7fe01",
+   "eax": "0x106779d6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "QxkT",
+   "not": "GMHA canlı: statik 'QxkT' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-158-10684b30",
+   "vip": "0x10b7fe01",
+   "eax": "0x10684b30",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "JYSHT",
+   "not": "GMHA canlı: statik 'JYSHT' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-159-10687570",
+   "vip": "0x10b7fe01",
+   "eax": "0x10687570",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ggUw",
+   "not": "GMHA canlı: statik 'ggUw' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-160-106923f4",
+   "vip": "0x10b7fe01",
+   "eax": "0x106923f4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "jaXFU",
+   "not": "GMHA canlı: statik 'jaXFU' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-161-1069cbbf",
+   "vip": "0x10b7fe01",
+   "eax": "0x1069cbbf",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetDC",
+   "not": "GMHA canlı: statik 'GetDC' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-162-1069dcd2",
+   "vip": "0x10b7fe01",
+   "eax": "0x1069dcd2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FindNextFileA",
+   "not": "GMHA canlı: statik 'FindNextFileA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-163-1069e236",
+   "vip": "0x10b7fe01",
+   "eax": "0x1069e236",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "BpjH",
+   "not": "GMHA canlı: statik 'BpjH' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-164-1069f2f6",
+   "vip": "0x10b7fe01",
+   "eax": "0x1069f2f6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LeaveCriticalSection",
+   "not": "GMHA canlı: statik 'LeaveCriticalSection' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-165-1069f3b0",
+   "vip": "0x10b7fe01",
+   "eax": "0x1069f3b0",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TerminateProcess",
+   "not": "GMHA canlı: statik 'TerminateProcess' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-166-106a2a13",
+   "vip": "0x10b7fe01",
+   "eax": "0x106a2a13",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetModuleHandleExW",
+   "not": "GMHA canlı: statik 'GetModuleHandleExW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-167-106a544a",
+   "vip": "0x10b7fe01",
+   "eax": "0x106a544a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetProcAddress",
+   "not": "GMHA canlı: statik 'GetProcAddress' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-168-106a65fc",
+   "vip": "0x10b7fe01",
+   "eax": "0x106a65fc",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LCMapStringEx",
+   "not": "GMHA canlı: statik 'LCMapStringEx' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-169-106a6fba",
+   "vip": "0x10b7fe01",
+   "eax": "0x106a6fba",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InitializeCriticalSectionAndSpinCount",
+   "not": "GMHA canlı: statik 'InitializeCriticalSectionAndSpinCount' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-170-106a929b",
+   "vip": "0x10b7fe01",
+   "eax": "0x106a929b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "o2LsI",
+   "not": "GMHA canlı: statik 'o2LsI' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-171-106a93f2",
+   "vip": "0x10b7fe01",
+   "eax": "0x106a93f2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetConsoleMode",
+   "not": "GMHA canlı: statik 'GetConsoleMode' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-172-106a9a0e",
+   "vip": "0x10b7fe01",
+   "eax": "0x106a9a0e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetEnvironmentVariableW",
+   "not": "GMHA canlı: statik 'SetEnvironmentVariableW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-173-106ab8bf",
+   "vip": "0x10b7fe01",
+   "eax": "0x106ab8bf",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "DwmExtendFrameIntoClientArea",
+   "not": "GMHA canlı: statik 'DwmExtendFrameIntoClientArea' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-174-106aba7e",
+   "vip": "0x10b7fe01",
+   "eax": "0x106aba7e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ImmSetCandidateWindow",
+   "not": "GMHA canlı: statik 'ImmSetCandidateWindow' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-175-106adc86",
+   "vip": "0x10b7fe01",
+   "eax": "0x106adc86",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetStringTypeW",
+   "not": "GMHA canlı: statik 'GetStringTypeW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-176-106aee3e",
+   "vip": "0x10b7fe01",
+   "eax": "0x106aee3e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Qdq5",
+   "not": "GMHA canlı: statik 'Qdq5' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-177-106b017c",
+   "vip": "0x10b7fe01",
+   "eax": "0x106b017c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetClipboardData",
+   "not": "GMHA canlı: statik 'GetClipboardData' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-178-106b06d5",
+   "vip": "0x10b7fe01",
+   "eax": "0x106b06d5",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetACP",
+   "not": "GMHA canlı: statik 'GetACP' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-179-106b06f5",
+   "vip": "0x10b7fe01",
+   "eax": "0x106b06f5",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetLocaleInfoEx",
+   "not": "GMHA canlı: statik 'GetLocaleInfoEx' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-180-106b1104",
+   "vip": "0x10b7fe01",
+   "eax": "0x106b1104",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "a7c7",
+   "not": "GMHA canlı: statik 'a7c7' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-181-106b29e6",
+   "vip": "0x10b7fe01",
+   "eax": "0x106b29e6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCommandLineA",
+   "not": "GMHA canlı: statik 'GetCommandLineA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-182-106b345a",
+   "vip": "0x10b7fe01",
+   "eax": "0x106b345a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCommandLineW",
+   "not": "GMHA canlı: statik 'GetCommandLineW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-183-106b34b6",
+   "vip": "0x10b7fe01",
+   "eax": "0x106b34b6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCapture",
+   "not": "GMHA canlı: statik 'GetCapture' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-184-106b3641",
+   "vip": "0x10b7fe01",
+   "eax": "0x106b3641",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnterCriticalSection",
+   "not": "GMHA canlı: statik 'EnterCriticalSection' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-185-106b4862",
+   "vip": "0x10b7fe01",
+   "eax": "0x106b4862",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "bBYV",
+   "not": "GMHA canlı: statik 'bBYV' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-186-106b682f",
+   "vip": "0x10b7fe01",
+   "eax": "0x106b682f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCurrentThreadId",
+   "not": "GMHA canlı: statik 'GetCurrentThreadId' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-187-106b6a63",
+   "vip": "0x10b7fe01",
+   "eax": "0x106b6a63",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "USER32.dll",
+   "not": "GMHA canlı: statik 'USER32.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-188-106ba5a2",
+   "vip": "0x10b7fe01",
+   "eax": "0x106ba5a2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetStringTypeW",
+   "not": "GMHA canlı: statik 'GetStringTypeW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-189-106ba9f9",
+   "vip": "0x10b7fe01",
+   "eax": "0x106ba9f9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "QueryPerformanceCounter",
+   "not": "GMHA canlı: statik 'QueryPerformanceCounter' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-190-106bade4",
+   "vip": "0x10b7fe01",
+   "eax": "0x106bade4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Ndw.",
+   "not": "GMHA canlı: statik 'Ndw.' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-191-106bb4ee",
+   "vip": "0x10b7fe01",
+   "eax": "0x106bb4ee",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FindResourceExA",
+   "not": "GMHA canlı: statik 'FindResourceExA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-192-106c016d",
+   "vip": "0x10b7fe01",
+   "eax": "0x106c016d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "tG-2",
+   "not": "GMHA canlı: statik 'tG-2' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-193-106c3492",
+   "vip": "0x10b7fe01",
+   "eax": "0x106c3492",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HeapSize",
+   "not": "GMHA canlı: statik 'HeapSize' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-194-106c5caf",
+   "vip": "0x10b7fe01",
+   "eax": "0x106c5caf",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "b2I4",
+   "not": "GMHA canlı: statik 'b2I4' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-195-106c72a2",
+   "vip": "0x10b7fe01",
+   "eax": "0x106c72a2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FindFirstFileExW",
+   "not": "GMHA canlı: statik 'FindFirstFileExW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-196-106c748c",
+   "vip": "0x10b7fe01",
+   "eax": "0x106c748c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SHELL32.dll",
+   "not": "GMHA canlı: statik 'SHELL32.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-197-106c8812",
+   "vip": "0x10b7fe01",
+   "eax": "0x106c8812",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "OpenThread",
+   "not": "GMHA canlı: statik 'OpenThread' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-198-106c8fb2",
+   "vip": "0x10b7fe01",
+   "eax": "0x106c8fb2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "KsYo",
+   "not": "GMHA canlı: statik 'KsYo' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-199-106cb97f",
+   "vip": "0x10b7fe01",
+   "eax": "0x106cb97f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ErG-",
+   "not": "GMHA canlı: statik 'ErG-' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-200-106cd6e9",
+   "vip": "0x10b7fe01",
+   "eax": "0x106cd6e9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Hm75",
+   "not": "GMHA canlı: statik 'Hm75' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-201-106d002f",
+   "vip": "0x10b7fe01",
+   "eax": "0x106d002f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "v2N$",
+   "not": "GMHA canlı: statik 'v2N$' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-202-106d4312",
+   "vip": "0x10b7fe01",
+   "eax": "0x106d4312",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "urMj",
+   "not": "GMHA canlı: statik 'urMj' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-203-106d5070",
+   "vip": "0x10b7fe01",
+   "eax": "0x106d5070",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "DeleteCriticalSection",
+   "not": "GMHA canlı: statik 'DeleteCriticalSection' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-204-106d60ba",
+   "vip": "0x10b7fe01",
+   "eax": "0x106d60ba",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FlushFileBuffers",
+   "not": "GMHA canlı: statik 'FlushFileBuffers' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-205-106d623b",
+   "vip": "0x10b7fe01",
+   "eax": "0x106d623b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CheckRemoteDebuggerPresent",
+   "not": "GMHA canlı: statik 'CheckRemoteDebuggerPresent' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-206-106d6d75",
+   "vip": "0x10b7fe01",
+   "eax": "0x106d6d75",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "DeleteCriticalSection",
+   "not": "GMHA canlı: statik 'DeleteCriticalSection' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-207-106d71b1",
+   "vip": "0x10b7fe01",
+   "eax": "0x106d71b1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetConsoleMode",
+   "not": "GMHA canlı: statik 'GetConsoleMode' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-208-106d9057",
+   "vip": "0x10b7fe01",
+   "eax": "0x106d9057",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ImmReleaseContext",
+   "not": "GMHA canlı: statik 'ImmReleaseContext' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-209-106db797",
+   "vip": "0x10b7fe01",
+   "eax": "0x106db797",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetSystemInfo",
+   "not": "GMHA canlı: statik 'GetSystemInfo' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-210-106ddd2c",
+   "vip": "0x10b7fe01",
+   "eax": "0x106ddd2c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "bhgB",
+   "not": "GMHA canlı: statik 'bhgB' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-211-106de3bb",
+   "vip": "0x10b7fe01",
+   "eax": "0x106de3bb",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetEvent",
+   "not": "GMHA canlı: statik 'SetEvent' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-212-106dfb5f",
+   "vip": "0x10b7fe01",
+   "eax": "0x106dfb5f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "kernel32.dll",
+   "not": "GMHA canlı: statik 'kernel32.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-213-106e0df9",
+   "vip": "0x10b7fe01",
+   "eax": "0x106e0df9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "DecodePointer",
+   "not": "GMHA canlı: statik 'DecodePointer' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-214-106e5460",
+   "vip": "0x10b7fe01",
+   "eax": "0x106e5460",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetWindowLongW",
+   "not": "GMHA canlı: statik 'SetWindowLongW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-215-106e7487",
+   "vip": "0x10b7fe01",
+   "eax": "0x106e7487",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TlsSetValue",
+   "not": "GMHA canlı: statik 'TlsSetValue' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-216-106ea347",
+   "vip": "0x10b7fe01",
+   "eax": "0x106ea347",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "siwvid.sys",
+   "not": "GMHA canlı: statik 'siwvid.sys' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-217-106eb9b9",
+   "vip": "0x10b7fe01",
+   "eax": "0x106eb9b9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCurrentProcessId",
+   "not": "GMHA canlı: statik 'GetCurrentProcessId' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-218-106ec2a4",
+   "vip": "0x10b7fe01",
+   "eax": "0x106ec2a4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CreateProcessW",
+   "not": "GMHA canlı: statik 'CreateProcessW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-219-106ec8c9",
+   "vip": "0x10b7fe01",
+   "eax": "0x106ec8c9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "AreFileApisANSI",
+   "not": "GMHA canlı: statik 'AreFileApisANSI' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-220-106ecc1e",
+   "vip": "0x10b7fe01",
+   "eax": "0x106ecc1e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetEndOfFile",
+   "not": "GMHA canlı: statik 'SetEndOfFile' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-221-106eda00",
+   "vip": "0x10b7fe01",
+   "eax": "0x106eda00",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InitializeCriticalSection",
+   "not": "GMHA canlı: statik 'InitializeCriticalSection' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-222-106f2197",
+   "vip": "0x10b7fe01",
+   "eax": "0x106f2197",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IsValidLocale",
+   "not": "GMHA canlı: statik 'IsValidLocale' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-223-106f5c48",
+   "vip": "0x10b7fe01",
+   "eax": "0x106f5c48",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CreateThread",
+   "not": "GMHA canlı: statik 'CreateThread' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-224-106f62d5",
+   "vip": "0x10b7fe01",
+   "eax": "0x106f62d5",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CreateToolhelp32Snapshot",
+   "not": "GMHA canlı: statik 'CreateToolhelp32Snapshot' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-225-106f73d7",
+   "vip": "0x10b7fe01",
+   "eax": "0x106f73d7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "bDuL",
+   "not": "GMHA canlı: statik 'bDuL' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-226-106f8388",
+   "vip": "0x10b7fe01",
+   "eax": "0x106f8388",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CompareStringW",
+   "not": "GMHA canlı: statik 'CompareStringW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-227-106f9456",
+   "vip": "0x10b7fe01",
+   "eax": "0x106f9456",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCurrentProcess",
+   "not": "GMHA canlı: statik 'GetCurrentProcess' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-228-106f9c94",
+   "vip": "0x10b7fe01",
+   "eax": "0x106f9c94",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetOEMCP",
+   "not": "GMHA canlı: statik 'GetOEMCP' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-229-106fa217",
+   "vip": "0x10b7fe01",
+   "eax": "0x106fa217",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "QNwl",
+   "not": "GMHA canlı: statik 'QNwl' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-230-106fa422",
+   "vip": "0x10b7fe01",
+   "eax": "0x106fa422",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "DKul",
+   "not": "GMHA canlı: statik 'DKul' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-231-106fa59a",
+   "vip": "0x10b7fe01",
+   "eax": "0x106fa59a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetModuleFileNameW",
+   "not": "GMHA canlı: statik 'GetModuleFileNameW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-232-106fc29c",
+   "vip": "0x10b7fe01",
+   "eax": "0x106fc29c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCommandLineA",
+   "not": "GMHA canlı: statik 'GetCommandLineA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-233-106fe04f",
+   "vip": "0x10b7fe01",
+   "eax": "0x106fe04f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetEnvironmentStringsW",
+   "not": "GMHA canlı: statik 'GetEnvironmentStringsW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-234-106fe0cc",
+   "vip": "0x10b7fe01",
+   "eax": "0x106fe0cc",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetHandleCount",
+   "not": "GMHA canlı: statik 'SetHandleCount' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-235-106fe81c",
+   "vip": "0x10b7fe01",
+   "eax": "0x106fe81c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnumWindows",
+   "not": "GMHA canlı: statik 'EnumWindows' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-236-107008b0",
+   "vip": "0x10b7fe01",
+   "eax": "0x107008b0",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtCreateSection",
+   "not": "GMHA canlı: statik 'NtCreateSection' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-237-107009f0",
+   "vip": "0x10b7fe01",
+   "eax": "0x107009f0",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WriteConsoleW",
+   "not": "GMHA canlı: statik 'WriteConsoleW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-238-10704392",
+   "vip": "0x10b7fe01",
+   "eax": "0x10704392",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "RaiseException",
+   "not": "GMHA canlı: statik 'RaiseException' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-239-10706667",
+   "vip": "0x10b7fe01",
+   "eax": "0x10706667",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "D3DX11CreateShaderResourceViewFromFileA",
+   "not": "GMHA canlı: statik 'D3DX11CreateShaderResourceViewFromFileA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-240-107066b7",
+   "vip": "0x10b7fe01",
+   "eax": "0x107066b7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CloseHandle",
+   "not": "GMHA canlı: statik 'CloseHandle' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-241-10706a2b",
+   "vip": "0x10b7fe01",
+   "eax": "0x10706a2b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "yNk.",
+   "not": "GMHA canlı: statik 'yNk.' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-242-1070792a",
+   "vip": "0x10b7fe01",
+   "eax": "0x1070792a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetSystemTimeAsFileTime",
+   "not": "GMHA canlı: statik 'GetSystemTimeAsFileTime' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-243-10711725",
+   "vip": "0x10b7fe01",
+   "eax": "0x10711725",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FTZVt",
+   "not": "GMHA canlı: statik 'FTZVt' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-244-107192d3",
+   "vip": "0x10b7fe01",
+   "eax": "0x107192d3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "euyR",
+   "not": "GMHA canlı: statik 'euyR' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-245-107196e9",
+   "vip": "0x10b7fe01",
+   "eax": "0x107196e9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InitializeCriticalSectionAndSpinCount",
+   "not": "GMHA canlı: statik 'InitializeCriticalSectionAndSpinCount' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-246-1071b2ec",
+   "vip": "0x10b7fe01",
+   "eax": "0x1071b2ec",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WriteFile",
+   "not": "GMHA canlı: statik 'WriteFile' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-247-1071c35f",
+   "vip": "0x10b7fe01",
+   "eax": "0x1071c35f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WriteConsoleA",
+   "not": "GMHA canlı: statik 'WriteConsoleA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-248-1071cdd3",
+   "vip": "0x10b7fe01",
+   "eax": "0x1071cdd3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetSystemMetrics",
+   "not": "GMHA canlı: statik 'GetSystemMetrics' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-249-1071e847",
+   "vip": "0x10b7fe01",
+   "eax": "0x1071e847",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "D3DCOMPILER_43.dll",
+   "not": "GMHA canlı: statik 'D3DCOMPILER_43.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-250-1071eb3d",
+   "vip": "0x10b7fe01",
+   "eax": "0x1071eb3d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FIj0",
+   "not": "GMHA canlı: statik 'FIj0' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-251-10723e13",
+   "vip": "0x10b7fe01",
+   "eax": "0x10723e13",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GlobalUnlock",
+   "not": "GMHA canlı: statik 'GlobalUnlock' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-252-10724df4",
+   "vip": "0x10b7fe01",
+   "eax": "0x10724df4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "USER32.dll",
+   "not": "GMHA canlı: statik 'USER32.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-253-10725c80",
+   "vip": "0x10b7fe01",
+   "eax": "0x10725c80",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WwCS",
+   "not": "GMHA canlı: statik 'WwCS' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-254-107278b7",
+   "vip": "0x10b7fe01",
+   "eax": "0x107278b7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetACP",
+   "not": "GMHA canlı: statik 'GetACP' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-255-10728348",
+   "vip": "0x10b7fe01",
+   "eax": "0x10728348",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "a-cj",
+   "not": "GMHA canlı: statik 'a-cj' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-256-1072a56c",
+   "vip": "0x10b7fe01",
+   "eax": "0x1072a56c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TerminateProcess",
+   "not": "GMHA canlı: statik 'TerminateProcess' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-257-1072a7c6",
+   "vip": "0x10b7fe01",
+   "eax": "0x1072a7c6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "PeekMessageA",
+   "not": "GMHA canlı: statik 'PeekMessageA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-258-1072bd90",
+   "vip": "0x10b7fe01",
+   "eax": "0x1072bd90",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HeapFree",
+   "not": "GMHA canlı: statik 'HeapFree' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-259-1072e1ba",
+   "vip": "0x10b7fe01",
+   "eax": "0x1072e1ba",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ClientToScreen",
+   "not": "GMHA canlı: statik 'ClientToScreen' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-260-1072e52f",
+   "vip": "0x10b7fe01",
+   "eax": "0x1072e52f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "VirtualProtect",
+   "not": "GMHA canlı: statik 'VirtualProtect' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-261-1073175a",
+   "vip": "0x10b7fe01",
+   "eax": "0x1073175a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "bDwSW",
+   "not": "GMHA canlı: statik 'bDwSW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-262-10731b53",
+   "vip": "0x10b7fe01",
+   "eax": "0x10731b53",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CreateWindowExA",
+   "not": "GMHA canlı: statik 'CreateWindowExA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-263-10733f7b",
+   "vip": "0x10b7fe01",
+   "eax": "0x10733f7b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FreeEnvironmentStringsW",
+   "not": "GMHA canlı: statik 'FreeEnvironmentStringsW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-264-10734789",
+   "vip": "0x10b7fe01",
+   "eax": "0x10734789",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtQuerySystemInformation",
+   "not": "GMHA canlı: statik 'NtQuerySystemInformation' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-265-1073486b",
+   "vip": "0x10b7fe01",
+   "eax": "0x1073486b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TlsFree",
+   "not": "GMHA canlı: statik 'TlsFree' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-266-10735111",
+   "vip": "0x10b7fe01",
+   "eax": "0x10735111",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TlsGetValue",
+   "not": "GMHA canlı: statik 'TlsGetValue' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-267-1073622d",
+   "vip": "0x10b7fe01",
+   "eax": "0x1073622d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetExitCodeProcess",
+   "not": "GMHA canlı: statik 'GetExitCodeProcess' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-268-10736321",
+   "vip": "0x10b7fe01",
+   "eax": "0x10736321",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetUnhandledExceptionFilter",
+   "not": "GMHA canlı: statik 'SetUnhandledExceptionFilter' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-269-1073699a",
+   "vip": "0x10b7fe01",
+   "eax": "0x1073699a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ReleaseCapture",
+   "not": "GMHA canlı: statik 'ReleaseCapture' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-270-10737d5b",
+   "vip": "0x10b7fe01",
+   "eax": "0x10737d5b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtQueryInformationProcess",
+   "not": "GMHA canlı: statik 'NtQueryInformationProcess' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-271-10737e92",
+   "vip": "0x10b7fe01",
+   "eax": "0x10737e92",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Sleep",
+   "not": "GMHA canlı: statik 'Sleep' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-272-1073a2c9",
+   "vip": "0x10b7fe01",
+   "eax": "0x1073a2c9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "MessageBoxW",
+   "not": "GMHA canlı: statik 'MessageBoxW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-273-1073aa88",
+   "vip": "0x10b7fe01",
+   "eax": "0x1073aa88",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "MessageBoxA",
+   "not": "GMHA canlı: statik 'MessageBoxA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-274-1073bdce",
+   "vip": "0x10b7fe01",
+   "eax": "0x1073bdce",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LocalFree",
+   "not": "GMHA canlı: statik 'LocalFree' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-275-1073d06c",
+   "vip": "0x10b7fe01",
+   "eax": "0x1073d06c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetConsoleOutputCP",
+   "not": "GMHA canlı: statik 'GetConsoleOutputCP' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-276-1073ed3d",
+   "vip": "0x10b7fe01",
+   "eax": "0x1073ed3d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetFocus",
+   "not": "GMHA canlı: statik 'SetFocus' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-277-10742659",
+   "vip": "0x10b7fe01",
+   "eax": "0x10742659",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetFilePointerEx",
+   "not": "GMHA canlı: statik 'SetFilePointerEx' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-278-10745399",
+   "vip": "0x10b7fe01",
+   "eax": "0x10745399",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetUserObjectInformationW",
+   "not": "GMHA canlı: statik 'GetUserObjectInformationW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-279-1074b420",
+   "vip": "0x10b7fe01",
+   "eax": "0x1074b420",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "PathStripPathA",
+   "not": "GMHA canlı: statik 'PathStripPathA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-280-1074ba85",
+   "vip": "0x10b7fe01",
+   "eax": "0x1074ba85",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CloseHandle",
+   "not": "GMHA canlı: statik 'CloseHandle' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-281-1074e8f9",
+   "vip": "0x10b7fe01",
+   "eax": "0x1074e8f9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Thread32Next",
+   "not": "GMHA canlı: statik 'Thread32Next' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-282-1074ea6e",
+   "vip": "0x10b7fe01",
+   "eax": "0x1074ea6e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ezCw",
+   "not": "GMHA canlı: statik 'ezCw' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-283-107510cc",
+   "vip": "0x10b7fe01",
+   "eax": "0x107510cc",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Sleep",
+   "not": "GMHA canlı: statik 'Sleep' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-284-10752d29",
+   "vip": "0x10b7fe01",
+   "eax": "0x10752d29",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SHLWAPI.dll",
+   "not": "GMHA canlı: statik 'SHLWAPI.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-285-10757746",
+   "vip": "0x10b7fe01",
+   "eax": "0x10757746",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "DefWindowProcA",
+   "not": "GMHA canlı: statik 'DefWindowProcA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-286-1075e420",
+   "vip": "0x10b7fe01",
+   "eax": "0x1075e420",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LDe4",
+   "not": "GMHA canlı: statik 'LDe4' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-287-1075f5a0",
+   "vip": "0x10b7fe01",
+   "eax": "0x1075f5a0",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnumResourceLanguagesW",
+   "not": "GMHA canlı: statik 'EnumResourceLanguagesW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-288-10760039",
+   "vip": "0x10b7fe01",
+   "eax": "0x10760039",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetWindowTextLengthA",
+   "not": "GMHA canlı: statik 'GetWindowTextLengthA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-289-10761da6",
+   "vip": "0x10b7fe01",
+   "eax": "0x10761da6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "YQ3B",
+   "not": "GMHA canlı: statik 'YQ3B' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-290-107625b8",
+   "vip": "0x10b7fe01",
+   "eax": "0x107625b8",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetFileSizeEx",
+   "not": "GMHA canlı: statik 'GetFileSizeEx' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-291-10766513",
+   "vip": "0x10b7fe01",
+   "eax": "0x10766513",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WTSAPI32.dll",
+   "not": "GMHA canlı: statik 'WTSAPI32.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-292-10767114",
+   "vip": "0x10b7fe01",
+   "eax": "0x10767114",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FreeEnvironmentStringsA",
+   "not": "GMHA canlı: statik 'FreeEnvironmentStringsA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-293-1076755e",
+   "vip": "0x10b7fe01",
+   "eax": "0x1076755e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SystemTimeToFileTime",
+   "not": "GMHA canlı: statik 'SystemTimeToFileTime' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-294-10768cf2",
+   "vip": "0x10b7fe01",
+   "eax": "0x10768cf2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetWindowLongA",
+   "not": "GMHA canlı: statik 'SetWindowLongA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-295-1076ac4f",
+   "vip": "0x10b7fe01",
+   "eax": "0x1076ac4f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "p#um",
+   "not": "GMHA canlı: statik 'p#um' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-296-1076b614",
+   "vip": "0x10b7fe01",
+   "eax": "0x1076b614",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetKeyState",
+   "not": "GMHA canlı: statik 'GetKeyState' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-297-1076f439",
+   "vip": "0x10b7fe01",
+   "eax": "0x1076f439",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetForegroundWindow",
+   "not": "GMHA canlı: statik 'GetForegroundWindow' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-298-1076f9fd",
+   "vip": "0x10b7fe01",
+   "eax": "0x1076f9fd",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "OpenClipboard",
+   "not": "GMHA canlı: statik 'OpenClipboard' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-299-1076fb16",
+   "vip": "0x10b7fe01",
+   "eax": "0x1076fb16",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ReleaseDC",
+   "not": "GMHA canlı: statik 'ReleaseDC' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-300-107750e9",
+   "vip": "0x10b7fe01",
+   "eax": "0x107750e9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LoadCursorA",
+   "not": "GMHA canlı: statik 'LoadCursorA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-301-1077510d",
+   "vip": "0x10b7fe01",
+   "eax": "0x1077510d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetStdHandle",
+   "not": "GMHA canlı: statik 'GetStdHandle' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-302-10778888",
+   "vip": "0x10b7fe01",
+   "eax": "0x10778888",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "mMhI",
+   "not": "GMHA canlı: statik 'mMhI' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-303-1077beed",
+   "vip": "0x10b7fe01",
+   "eax": "0x1077beed",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetDeviceCaps",
+   "not": "GMHA canlı: statik 'GetDeviceCaps' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-304-1077bf9b",
+   "vip": "0x10b7fe01",
+   "eax": "0x1077bf9b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "vVA6",
+   "not": "GMHA canlı: statik 'vVA6' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-305-1077fbbd",
+   "vip": "0x10b7fe01",
+   "eax": "0x1077fbbd",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InterlockedIncrement",
+   "not": "GMHA canlı: statik 'InterlockedIncrement' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-306-10780178",
+   "vip": "0x10b7fe01",
+   "eax": "0x10780178",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WideCharToMultiByte",
+   "not": "GMHA canlı: statik 'WideCharToMultiByte' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-307-1078327b",
+   "vip": "0x10b7fe01",
+   "eax": "0x1078327b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetWindowPos",
+   "not": "GMHA canlı: statik 'SetWindowPos' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-308-10784850",
+   "vip": "0x10b7fe01",
+   "eax": "0x10784850",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetFileInformationByHandleEx",
+   "not": "GMHA canlı: statik 'GetFileInformationByHandleEx' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-309-10784a3c",
+   "vip": "0x10b7fe01",
+   "eax": "0x10784a3c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TKUY",
+   "not": "GMHA canlı: statik 'TKUY' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-310-1078577d",
+   "vip": "0x10b7fe01",
+   "eax": "0x1078577d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetAsyncKeyState",
+   "not": "GMHA canlı: statik 'GetAsyncKeyState' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-311-10786fe3",
+   "vip": "0x10b7fe01",
+   "eax": "0x10786fe3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetEnvironmentStrings",
+   "not": "GMHA canlı: statik 'GetEnvironmentStrings' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-312-10787755",
+   "vip": "0x10b7fe01",
+   "eax": "0x10787755",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnterCriticalSection",
+   "not": "GMHA canlı: statik 'EnterCriticalSection' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-313-107877a7",
+   "vip": "0x10b7fe01",
+   "eax": "0x107877a7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetFileType",
+   "not": "GMHA canlı: statik 'GetFileType' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-314-10788135",
+   "vip": "0x10b7fe01",
+   "eax": "0x10788135",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "MultiByteToWideChar",
+   "not": "GMHA canlı: statik 'MultiByteToWideChar' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-315-1078a90a",
+   "vip": "0x10b7fe01",
+   "eax": "0x1078a90a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetModuleHandleW",
+   "not": "GMHA canlı: statik 'GetModuleHandleW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-316-1078c6a2",
+   "vip": "0x10b7fe01",
+   "eax": "0x1078c6a2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HeapAlloc",
+   "not": "GMHA canlı: statik 'HeapAlloc' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-317-10791e40",
+   "vip": "0x10b7fe01",
+   "eax": "0x10791e40",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "jpJF",
+   "not": "GMHA canlı: statik 'jpJF' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-318-107a0f07",
+   "vip": "0x10b7fe01",
+   "eax": "0x107a0f07",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HPNp",
+   "not": "GMHA canlı: statik 'HPNp' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-319-107a22df",
+   "vip": "0x10b7fe01",
+   "eax": "0x107a22df",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "QRet",
+   "not": "GMHA canlı: statik 'QRet' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-320-107a6b99",
+   "vip": "0x10b7fe01",
+   "eax": "0x107a6b99",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "KHg2",
+   "not": "GMHA canlı: statik 'KHg2' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-321-107c1a27",
+   "vip": "0x10b7fe01",
+   "eax": "0x107c1a27",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LPw0",
+   "not": "GMHA canlı: statik 'LPw0' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-322-107d876d",
+   "vip": "0x10b7fe01",
+   "eax": "0x107d876d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "UXS5",
+   "not": "GMHA canlı: statik 'UXS5' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-323-107dc188",
+   "vip": "0x10b7fe01",
+   "eax": "0x107dc188",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "jw.@6",
+   "not": "GMHA canlı: statik 'jw.@6' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-324-107e30f3",
+   "vip": "0x10b7fe01",
+   "eax": "0x107e30f3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "aNgDq",
+   "not": "GMHA canlı: statik 'aNgDq' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-325-107e989e",
+   "vip": "0x10b7fe01",
+   "eax": "0x107e989e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GqbR",
+   "not": "GMHA canlı: statik 'GqbR' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-326-107f1ffe",
+   "vip": "0x10b7fe01",
+   "eax": "0x107f1ffe",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IgwV",
+   "not": "GMHA canlı: statik 'IgwV' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-327-10803a3c",
+   "vip": "0x10b7fe01",
+   "eax": "0x10803a3c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "T2@N",
+   "not": "GMHA canlı: statik 'T2@N' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-328-1080426e",
+   "vip": "0x10b7fe01",
+   "eax": "0x1080426e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "d-c.",
+   "not": "GMHA canlı: statik 'd-c.' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-329-108114f9",
+   "vip": "0x10b7fe01",
+   "eax": "0x108114f9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "VZaE",
+   "not": "GMHA canlı: statik 'VZaE' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-330-108205f8",
+   "vip": "0x10b7fe01",
+   "eax": "0x108205f8",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "weE1",
+   "not": "GMHA canlı: statik 'weE1' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-331-10829d78",
+   "vip": "0x10b7fe01",
+   "eax": "0x10829d78",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Drch",
+   "not": "GMHA canlı: statik 'Drch' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-332-1082d8e3",
+   "vip": "0x10b7fe01",
+   "eax": "0x1082d8e3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EbPN4",
+   "not": "GMHA canlı: statik 'EbPN4' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-333-1083248a",
+   "vip": "0x10b7fe01",
+   "eax": "0x1083248a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WgaP",
+   "not": "GMHA canlı: statik 'WgaP' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-334-10838055",
+   "vip": "0x10b7fe01",
+   "eax": "0x10838055",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "dTys",
+   "not": "GMHA canlı: statik 'dTys' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-335-108416eb",
+   "vip": "0x10b7fe01",
+   "eax": "0x108416eb",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "D1g8",
+   "not": "GMHA canlı: statik 'D1g8' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-336-1085913a",
+   "vip": "0x10b7fe01",
+   "eax": "0x1085913a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "wkJW",
+   "not": "GMHA canlı: statik 'wkJW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-337-10869557",
+   "vip": "0x10b7fe01",
+   "eax": "0x10869557",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ofK9",
+   "not": "GMHA canlı: statik 'ofK9' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-338-108698ed",
+   "vip": "0x10b7fe01",
+   "eax": "0x108698ed",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EtR6",
+   "not": "GMHA canlı: statik 'EtR6' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-339-1086d9e5",
+   "vip": "0x10b7fe01",
+   "eax": "0x1086d9e5",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "r2$B@",
+   "not": "GMHA canlı: statik 'r2$B@' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-340-108825eb",
+   "vip": "0x10b7fe01",
+   "eax": "0x108825eb",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Oquk",
+   "not": "GMHA canlı: statik 'Oquk' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-341-10885a0f",
+   "vip": "0x10b7fe01",
+   "eax": "0x10885a0f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Iqba",
+   "not": "GMHA canlı: statik 'Iqba' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-342-108879a9",
+   "vip": "0x10b7fe01",
+   "eax": "0x108879a9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Km4ni",
+   "not": "GMHA canlı: statik 'Km4ni' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-343-1088cc08",
+   "vip": "0x10b7fe01",
+   "eax": "0x1088cc08",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Qdy6",
+   "not": "GMHA canlı: statik 'Qdy6' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-344-108908e4",
+   "vip": "0x10b7fe01",
+   "eax": "0x108908e4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NP#v",
+   "not": "GMHA canlı: statik 'NP#v' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-345-108933bf",
+   "vip": "0x10b7fe01",
+   "eax": "0x108933bf",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "J#7L",
+   "not": "GMHA canlı: statik 'J#7L' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-346-1089a613",
+   "vip": "0x10b7fe01",
+   "eax": "0x1089a613",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ZMLX",
+   "not": "GMHA canlı: statik 'ZMLX' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-347-108a886f",
+   "vip": "0x10b7fe01",
+   "eax": "0x108a886f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Io2qz",
+   "not": "GMHA canlı: statik 'Io2qz' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-348-108af286",
+   "vip": "0x10b7fe01",
+   "eax": "0x108af286",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Gcn2",
+   "not": "GMHA canlı: statik 'Gcn2' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-349-108b53a7",
+   "vip": "0x10b7fe01",
+   "eax": "0x108b53a7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "nm8W",
+   "not": "GMHA canlı: statik 'nm8W' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-350-108b5be2",
+   "vip": "0x10b7fe01",
+   "eax": "0x108b5be2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "i6iO5a",
+   "not": "GMHA canlı: statik 'i6iO5a' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-351-108b8644",
+   "vip": "0x10b7fe01",
+   "eax": "0x108b8644",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "jFt9",
+   "not": "GMHA canlı: statik 'jFt9' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-352-108c0745",
+   "vip": "0x10b7fe01",
+   "eax": "0x108c0745",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "MZpY",
+   "not": "GMHA canlı: statik 'MZpY' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-353-108cc8b0",
+   "vip": "0x10b7fe01",
+   "eax": "0x108cc8b0",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "QYRw",
+   "not": "GMHA canlı: statik 'QYRw' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-354-108f2bc7",
+   "vip": "0x10b7fe01",
+   "eax": "0x108f2bc7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "OZZK",
+   "not": "GMHA canlı: statik 'OZZK' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-355-10903ea4",
+   "vip": "0x10b7fe01",
+   "eax": "0x10903ea4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "RRJn",
+   "not": "GMHA canlı: statik 'RRJn' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-356-10910192",
+   "vip": "0x10b7fe01",
+   "eax": "0x10910192",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "dV#g",
+   "not": "GMHA canlı: statik 'dV#g' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-357-1091dd42",
+   "vip": "0x10b7fe01",
+   "eax": "0x1091dd42",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EpCS",
+   "not": "GMHA canlı: statik 'EpCS' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-358-1092d142",
+   "vip": "0x10b7fe01",
+   "eax": "0x1092d142",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "qYt7",
+   "not": "GMHA canlı: statik 'qYt7' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-359-1092e45c",
+   "vip": "0x10b7fe01",
+   "eax": "0x1092e45c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "r91w",
+   "not": "GMHA canlı: statik 'r91w' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-360-109381aa",
+   "vip": "0x10b7fe01",
+   "eax": "0x109381aa",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ogny",
+   "not": "GMHA canlı: statik 'ogny' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-361-109384dc",
+   "vip": "0x10b7fe01",
+   "eax": "0x109384dc",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "z8Ec",
+   "not": "GMHA canlı: statik 'z8Ec' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-362-1094e1f8",
+   "vip": "0x10b7fe01",
+   "eax": "0x1094e1f8",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Z5Pw",
+   "not": "GMHA canlı: statik 'Z5Pw' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-363-1094f937",
+   "vip": "0x10b7fe01",
+   "eax": "0x1094f937",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "jcOc",
+   "not": "GMHA canlı: statik 'jcOc' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-364-10964888",
+   "vip": "0x10b7fe01",
+   "eax": "0x10964888",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "M9i4",
+   "not": "GMHA canlı: statik 'M9i4' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-365-109676eb",
+   "vip": "0x10b7fe01",
+   "eax": "0x109676eb",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "o#zND",
+   "not": "GMHA canlı: statik 'o#zND' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-366-109726a5",
+   "vip": "0x10b7fe01",
+   "eax": "0x109726a5",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "D2hag",
+   "not": "GMHA canlı: statik 'D2hag' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-367-10973bab",
+   "vip": "0x10b7fe01",
+   "eax": "0x10973bab",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NOy0@",
+   "not": "GMHA canlı: statik 'NOy0@' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-368-1097602f",
+   "vip": "0x10b7fe01",
+   "eax": "0x1097602f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "X4Ko",
+   "not": "GMHA canlı: statik 'X4Ko' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-369-1097c084",
+   "vip": "0x10b7fe01",
+   "eax": "0x1097c084",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "j@m_",
+   "not": "GMHA canlı: statik 'j@m_' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-370-109847d6",
+   "vip": "0x10b7fe01",
+   "eax": "0x109847d6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "i_-pm",
+   "not": "GMHA canlı: statik 'i_-pm' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-371-10987e51",
+   "vip": "0x10b7fe01",
+   "eax": "0x10987e51",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NUWs",
+   "not": "GMHA canlı: statik 'NUWs' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-372-10994fe1",
+   "vip": "0x10b7fe01",
+   "eax": "0x10994fe1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "U1V7",
+   "not": "GMHA canlı: statik 'U1V7' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-373-1099dcf2",
+   "vip": "0x10b7fe01",
+   "eax": "0x1099dcf2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "z#RZ",
+   "not": "GMHA canlı: statik 'z#RZ' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-374-109acb52",
+   "vip": "0x10b7fe01",
+   "eax": "0x109acb52",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "VtE2",
+   "not": "GMHA canlı: statik 'VtE2' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-375-109afb84",
+   "vip": "0x10b7fe01",
+   "eax": "0x109afb84",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ZSjX",
+   "not": "GMHA canlı: statik 'ZSjX' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-376-109cc042",
+   "vip": "0x10b7fe01",
+   "eax": "0x109cc042",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ivFgI",
+   "not": "GMHA canlı: statik 'ivFgI' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-377-109ccbf4",
+   "vip": "0x10b7fe01",
+   "eax": "0x109ccbf4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "bwcN",
+   "not": "GMHA canlı: statik 'bwcN' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-378-109cf295",
+   "vip": "0x10b7fe01",
+   "eax": "0x109cf295",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "PB5EkL",
+   "not": "GMHA canlı: statik 'PB5EkL' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-379-109d2e8e",
+   "vip": "0x10b7fe01",
+   "eax": "0x109d2e8e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "l3-Rq",
+   "not": "GMHA canlı: statik 'l3-Rq' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-380-109d3552",
+   "vip": "0x10b7fe01",
+   "eax": "0x109d3552",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "j7k07",
+   "not": "GMHA canlı: statik 'j7k07' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-381-109ea474",
+   "vip": "0x10b7fe01",
+   "eax": "0x109ea474",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "m_R58K",
+   "not": "GMHA canlı: statik 'm_R58K' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-382-109f930c",
+   "vip": "0x10b7fe01",
+   "eax": "0x109f930c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "uYGF",
+   "not": "GMHA canlı: statik 'uYGF' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-383-109ff034",
+   "vip": "0x10b7fe01",
+   "eax": "0x109ff034",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "KMie",
+   "not": "GMHA canlı: statik 'KMie' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-384-10a0298c",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a0298c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "fdKq",
+   "not": "GMHA canlı: statik 'fdKq' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-385-10a1416a",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a1416a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "U549W",
+   "not": "GMHA canlı: statik 'U549W' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-386-10a14ce0",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a14ce0",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "N8BM",
+   "not": "GMHA canlı: statik 'N8BM' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-387-10a17000",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a17000",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "K#gR",
+   "not": "GMHA canlı: statik 'K#gR' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-388-10a1ff32",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a1ff32",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Zzpu1",
+   "not": "GMHA canlı: statik 'Zzpu1' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-389-10a23f47",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a23f47",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "i@Mf",
+   "not": "GMHA canlı: statik 'i@Mf' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-390-10a43a79",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a43a79",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HRtN",
+   "not": "GMHA canlı: statik 'HRtN' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-391-10a5fcc6",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a5fcc6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "wb9X",
+   "not": "GMHA canlı: statik 'wb9X' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-392-10a6fe8f",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a6fe8f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "JqkV",
+   "not": "GMHA canlı: statik 'JqkV' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-393-10a79764",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a79764",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "m.cb",
+   "not": "GMHA canlı: statik 'm.cb' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-394-10a8185a",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a8185a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Ig8g",
+   "not": "GMHA canlı: statik 'Ig8g' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-395-10a83c2d",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a83c2d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "yyCm",
+   "not": "GMHA canlı: statik 'yyCm' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-396-10a98940",
+   "vip": "0x10b7fe01",
+   "eax": "0x10a98940",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "N#@d",
+   "not": "GMHA canlı: statik 'N#@d' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-397-10aa926a",
+   "vip": "0x10b7fe01",
+   "eax": "0x10aa926a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ZshA",
+   "not": "GMHA canlı: statik 'ZshA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-398-10aab0d7",
+   "vip": "0x10b7fe01",
+   "eax": "0x10aab0d7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "momMc_",
+   "not": "GMHA canlı: statik 'momMc_' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-399-10acdd4b",
+   "vip": "0x10b7fe01",
+   "eax": "0x10acdd4b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "lD@d",
+   "not": "GMHA canlı: statik 'lD@d' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-400-10ad513e",
+   "vip": "0x10b7fe01",
+   "eax": "0x10ad513e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "m$O3",
+   "not": "GMHA canlı: statik 'm$O3' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-401-10aec0bc",
+   "vip": "0x10b7fe01",
+   "eax": "0x10aec0bc",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "R1-c",
+   "not": "GMHA canlı: statik 'R1-c' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-402-10af202e",
+   "vip": "0x10b7fe01",
+   "eax": "0x10af202e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "vfo3",
+   "not": "GMHA canlı: statik 'vfo3' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-403-10af31ed",
+   "vip": "0x10b7fe01",
+   "eax": "0x10af31ed",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "BVAm",
+   "not": "GMHA canlı: statik 'BVAm' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-404-10af8755",
+   "vip": "0x10b7fe01",
+   "eax": "0x10af8755",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "BKIk",
+   "not": "GMHA canlı: statik 'BKIk' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-405-10affb38",
+   "vip": "0x10b7fe01",
+   "eax": "0x10affb38",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "jzsk",
+   "not": "GMHA canlı: statik 'jzsk' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-406-10b01877",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b01877",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CaEM",
+   "not": "GMHA canlı: statik 'CaEM' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-407-10b242aa",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b242aa",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "q@Gb",
+   "not": "GMHA canlı: statik 'q@Gb' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-408-10b2667c",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b2667c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Z-K#",
+   "not": "GMHA canlı: statik 'Z-K#' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-409-10b42f39",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b42f39",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WriteProcessMemory",
+   "not": "GMHA canlı: statik 'WriteProcessMemory' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-410-10b42f6d",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b42f6d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SuspendThread",
+   "not": "GMHA canlı: statik 'SuspendThread' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-411-10b45b37",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b45b37",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "KERNEL32.dll",
+   "not": "GMHA canlı: statik 'KERNEL32.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-412-10b46105",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b46105",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FlushFileBuffers",
+   "not": "GMHA canlı: statik 'FlushFileBuffers' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-413-10b46150",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b46150",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GlobalAlloc",
+   "not": "GMHA canlı: statik 'GlobalAlloc' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-414-10b49836",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b49836",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtQueryVirtualMemory",
+   "not": "GMHA canlı: statik 'NtQueryVirtualMemory' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-415-10b499ce",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b499ce",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LCMapStringW",
+   "not": "GMHA canlı: statik 'LCMapStringW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-416-10b4bdd9",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b4bdd9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "dIqd",
+   "not": "GMHA canlı: statik 'dIqd' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-417-10b4e06f",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b4e06f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "d3d11.dll",
+   "not": "GMHA canlı: statik 'd3d11.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-418-10b4ea27",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b4ea27",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EncodePointer",
+   "not": "GMHA canlı: statik 'EncodePointer' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-419-10b4ef72",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b4ef72",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetConsoleOutputCP",
+   "not": "GMHA canlı: statik 'GetConsoleOutputCP' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-420-10b4fdbd",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b4fdbd",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "VirtualProtect",
+   "not": "GMHA canlı: statik 'VirtualProtect' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-421-10b50b86",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b50b86",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetCursor",
+   "not": "GMHA canlı: statik 'SetCursor' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-422-10b511ab",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b511ab",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetFileType",
+   "not": "GMHA canlı: statik 'GetFileType' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-423-10b65703",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b65703",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IMM32.dll",
+   "not": "GMHA canlı: statik 'IMM32.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-424-10b65aea",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b65aea",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WriteConsoleW",
+   "not": "GMHA canlı: statik 'WriteConsoleW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-425-10b65b74",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b65b74",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "RtlUnwind",
+   "not": "GMHA canlı: statik 'RtlUnwind' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-426-10b65bb7",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b65bb7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HeapReAlloc",
+   "not": "GMHA canlı: statik 'HeapReAlloc' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-427-10b6747a",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b6747a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FindFirstFileW",
+   "not": "GMHA canlı: statik 'FindFirstFileW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-428-10b6812a",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b6812a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IsDebuggerPresent",
+   "not": "GMHA canlı: statik 'IsDebuggerPresent' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-429-10b6a24e",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b6a24e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "AllocConsole",
+   "not": "GMHA canlı: statik 'AllocConsole' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-430-10b6eb38",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b6eb38",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "QueryPerformanceCounter",
+   "not": "GMHA canlı: statik 'QueryPerformanceCounter' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-431-10b6eb94",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b6eb94",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCPInfo",
+   "not": "GMHA canlı: statik 'GetCPInfo' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-432-10b6ec86",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b6ec86",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GlobalLock",
+   "not": "GMHA canlı: statik 'GlobalLock' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-433-10b6ed7d",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b6ed7d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "wL92",
+   "not": "GMHA canlı: statik 'wL92' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-434-10b6ff60",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b6ff60",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LocalAlloc",
+   "not": "GMHA canlı: statik 'LocalAlloc' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-435-10b766b3",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b766b3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "bDp.",
+   "not": "GMHA canlı: statik 'bDp.' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-436-10b7892b",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b7892b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetFilePointer",
+   "not": "GMHA canlı: statik 'SetFilePointer' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-437-10b7aec5",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b7aec5",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WTSSendMessageW",
+   "not": "GMHA canlı: statik 'WTSSendMessageW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-438-10b7b5d2",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b7b5d2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "RaiseException",
+   "not": "GMHA canlı: statik 'RaiseException' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-439-10b7daef",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b7daef",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "RegisterClassExA",
+   "not": "GMHA canlı: statik 'RegisterClassExA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-440-10b7dcd4",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b7dcd4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GDI32.dll",
+   "not": "GMHA canlı: statik 'GDI32.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-441-10b7f894",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b7f894",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EmptyClipboard",
+   "not": "GMHA canlı: statik 'EmptyClipboard' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-442-10b80ade",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b80ade",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Xx.x",
+   "not": "GMHA canlı: statik 'Xx.x' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-443-10b8ac2a",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b8ac2a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetOEMCP",
+   "not": "GMHA canlı: statik 'GetOEMCP' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-444-10b8b15c",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b8b15c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetTickCount",
+   "not": "GMHA canlı: statik 'GetTickCount' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-445-10b8dff2",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b8dff2",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FreeLibrary",
+   "not": "GMHA canlı: statik 'FreeLibrary' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-446-10b8f0f6",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b8f0f6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "yj4vGMX",
+   "not": "GMHA canlı: statik 'yj4vGMX' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-447-10b90bc5",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b90bc5",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetConsoleWindow",
+   "not": "GMHA canlı: statik 'GetConsoleWindow' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-448-10b90bfd",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b90bfd",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetDateFormatW",
+   "not": "GMHA canlı: statik 'GetDateFormatW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-449-10b91312",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b91312",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InitializeSListHead",
+   "not": "GMHA canlı: statik 'InitializeSListHead' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-450-10b9133a",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b9133a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetTickCount64",
+   "not": "GMHA canlı: statik 'GetTickCount64' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-451-10b93233",
+   "vip": "0x10b7fe01",
+   "eax": "0x10b93233",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HeapSize",
+   "not": "GMHA canlı: statik 'HeapSize' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-452-10ba05e1",
+   "vip": "0x10b7fe01",
+   "eax": "0x10ba05e1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetModuleFileNameA",
+   "not": "GMHA canlı: statik 'GetModuleFileNameA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-453-10ba4e67",
+   "vip": "0x10b7fe01",
+   "eax": "0x10ba4e67",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetProcessAffinityMask",
+   "not": "GMHA canlı: statik 'SetProcessAffinityMask' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-454-10ba8535",
+   "vip": "0x10b7fe01",
+   "eax": "0x10ba8535",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WideCharToMultiByte",
+   "not": "GMHA canlı: statik 'WideCharToMultiByte' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-455-10babc3e",
+   "vip": "0x10b7fe01",
+   "eax": "0x10babc3e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetWindowThreadProcessId",
+   "not": "GMHA canlı: statik 'GetWindowThreadProcessId' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-456-10bac6b1",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bac6b1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetStdHandle",
+   "not": "GMHA canlı: statik 'SetStdHandle' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-457-10baecb9",
+   "vip": "0x10b7fe01",
+   "eax": "0x10baecb9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InitOnceBeginInitialize",
+   "not": "GMHA canlı: statik 'InitOnceBeginInitialize' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-458-10baf15b",
+   "vip": "0x10b7fe01",
+   "eax": "0x10baf15b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "VirtualQuery",
+   "not": "GMHA canlı: statik 'VirtualQuery' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-459-10bb0068",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bb0068",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "UnhandledExceptionFilter",
+   "not": "GMHA canlı: statik 'UnhandledExceptionFilter' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-460-10bb0174",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bb0174",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GlobalFree",
+   "not": "GMHA canlı: statik 'GlobalFree' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-461-10bb0f53",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bb0f53",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetTimeZoneInformation",
+   "not": "GMHA canlı: statik 'GetTimeZoneInformation' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-462-10bb169d",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bb169d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetEnvironmentStringsW",
+   "not": "GMHA canlı: statik 'GetEnvironmentStringsW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-463-10bb1de4",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bb1de4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetStdHandle",
+   "not": "GMHA canlı: statik 'SetStdHandle' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-464-10bb2b18",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bb2b18",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CreateEventA",
+   "not": "GMHA canlı: statik 'CreateEventA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-465-10bb57da",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bb57da",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "VirtualQuery",
+   "not": "GMHA canlı: statik 'VirtualQuery' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-466-10bb583f",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bb583f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "PostQuitMessage",
+   "not": "GMHA canlı: statik 'PostQuitMessage' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-467-10bb7f74",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bb7f74",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "iceext.sys",
+   "not": "GMHA canlı: statik 'iceext.sys' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-468-10bb86da",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bb86da",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ResetEvent",
+   "not": "GMHA canlı: statik 'ResetEvent' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-469-10bba0a3",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bba0a3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "wine_get_version",
+   "not": "GMHA canlı: statik 'wine_get_version' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-470-10bba33f",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bba33f",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetLastError",
+   "not": "GMHA canlı: statik 'GetLastError' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-471-10bbc119",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bbc119",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InitOnceComplete",
+   "not": "GMHA canlı: statik 'InitOnceComplete' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-472-10bbc197",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bbc197",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ImmSetCompositionWindow",
+   "not": "GMHA canlı: statik 'ImmSetCompositionWindow' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-473-10bbdd5c",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bbdd5c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetMonitorInfoA",
+   "not": "GMHA canlı: statik 'GetMonitorInfoA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-474-10bc12bf",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bc12bf",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "DispatchMessageA",
+   "not": "GMHA canlı: statik 'DispatchMessageA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-475-10bc15e9",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bc15e9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetForegroundWindow",
+   "not": "GMHA canlı: statik 'SetForegroundWindow' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-476-10bc2190",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bc2190",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "BringWindowToTop",
+   "not": "GMHA canlı: statik 'BringWindowToTop' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-477-10bc2916",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bc2916",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FindNextFileW",
+   "not": "GMHA canlı: statik 'FindNextFileW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-478-10bc53e3",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bc53e3",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "K32GetProcessImageFileNameA",
+   "not": "GMHA canlı: statik 'K32GetProcessImageFileNameA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-479-10bc837d",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bc837d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetModuleHandleA",
+   "not": "GMHA canlı: statik 'GetModuleHandleA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-480-10bc97cb",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bc97cb",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IsChild",
+   "not": "GMHA canlı: statik 'IsChild' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-481-10bca58d",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bca58d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "PostMessageA",
+   "not": "GMHA canlı: statik 'PostMessageA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-482-10bccddf",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bccddf",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetSystemFirmwareTable",
+   "not": "GMHA canlı: statik 'GetSystemFirmwareTable' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-483-10bcce32",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bcce32",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IsDebuggerPresent",
+   "not": "GMHA canlı: statik 'IsDebuggerPresent' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-484-10bcf84c",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bcf84c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FileTimeToSystemTime",
+   "not": "GMHA canlı: statik 'FileTimeToSystemTime' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-485-10bcfdd1",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bcfdd1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetWindowTextA",
+   "not": "GMHA canlı: statik 'GetWindowTextA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-486-10bd2919",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd2919",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetLastError",
+   "not": "GMHA canlı: statik 'SetLastError' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-487-10bd2fa9",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd2fa9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LCMapStringW",
+   "not": "GMHA canlı: statik 'LCMapStringW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-488-10bd3af0",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd3af0",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetLocaleInfoW",
+   "not": "GMHA canlı: statik 'GetLocaleInfoW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-489-10bd4733",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd4733",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetConsoleTextAttribute",
+   "not": "GMHA canlı: statik 'SetConsoleTextAttribute' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-490-10bd490c",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd490c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ntdll.dll",
+   "not": "GMHA canlı: statik 'ntdll.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-491-10bd5be1",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd5be1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "RtlUnwind",
+   "not": "GMHA canlı: statik 'RtlUnwind' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-492-10bd5e5c",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd5e5c",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetTimeFormatW",
+   "not": "GMHA canlı: statik 'GetTimeFormatW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-493-10bd5eb7",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd5eb7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "K32GetModuleInformation",
+   "not": "GMHA canlı: statik 'K32GetModuleInformation' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-494-10bd6cc9",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd6cc9",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetUserDefaultLCID",
+   "not": "GMHA canlı: statik 'GetUserDefaultLCID' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-495-10bd6e5e",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd6e5e",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IsProcessorFeaturePresent",
+   "not": "GMHA canlı: statik 'IsProcessorFeaturePresent' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-496-10bd886a",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd886a",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "d3dx11_43.dll",
+   "not": "GMHA canlı: statik 'd3dx11_43.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-497-10bd9071",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bd9071",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "EnumResourceNamesW",
+   "not": "GMHA canlı: statik 'EnumResourceNamesW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-498-10bda411",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bda411",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "D3DCompile",
+   "not": "GMHA canlı: statik 'D3DCompile' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-499-10bdafd1",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bdafd1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FormatMessageA",
+   "not": "GMHA canlı: statik 'FormatMessageA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-500-10bdc8dc",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bdc8dc",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetStdHandle",
+   "not": "GMHA canlı: statik 'GetStdHandle' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-501-10bddec7",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bddec7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "MessageBoxW",
+   "not": "GMHA canlı: statik 'MessageBoxW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-502-10be01c4",
+   "vip": "0x10b7fe01",
+   "eax": "0x10be01c4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetUnhandledExceptionFilter",
+   "not": "GMHA canlı: statik 'SetUnhandledExceptionFilter' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-503-10be0565",
+   "vip": "0x10b7fe01",
+   "eax": "0x10be0565",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InterlockedFlushSList",
+   "not": "GMHA canlı: statik 'InterlockedFlushSList' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-504-10be0818",
+   "vip": "0x10b7fe01",
+   "eax": "0x10be0818",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "sbiedll.dll",
+   "not": "GMHA canlı: statik 'sbiedll.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-505-10be09e4",
+   "vip": "0x10b7fe01",
+   "eax": "0x10be09e4",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "DestroyWindow",
+   "not": "GMHA canlı: statik 'DestroyWindow' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-506-10be13cf",
+   "vip": "0x10b7fe01",
+   "eax": "0x10be13cf",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Nv2n",
+   "not": "GMHA canlı: statik 'Nv2n' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-507-10be1cd8",
+   "vip": "0x10b7fe01",
+   "eax": "0x10be1cd8",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetLastError",
+   "not": "GMHA canlı: statik 'SetLastError' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-508-10be3cca",
+   "vip": "0x10b7fe01",
+   "eax": "0x10be3cca",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "KERNEL32.dll",
+   "not": "GMHA canlı: statik 'KERNEL32.dll' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-509-10be91e7",
+   "vip": "0x10b7fe01",
+   "eax": "0x10be91e7",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TlsFree",
+   "not": "GMHA canlı: statik 'TlsFree' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-510-10bea852",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bea852",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ShowWindow",
+   "not": "GMHA canlı: statik 'ShowWindow' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-511-10bea897",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bea897",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LoadLibraryA",
+   "not": "GMHA canlı: statik 'LoadLibraryA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-512-10beb7c6",
+   "vip": "0x10b7fe01",
+   "eax": "0x10beb7c6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtSetInformationThread",
+   "not": "GMHA canlı: statik 'NtSetInformationThread' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-513-10bef3c1",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bef3c1",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ImmAssociateContextEx",
+   "not": "GMHA canlı: statik 'ImmAssociateContextEx' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-514-10bf2b9d",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bf2b9d",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetCPInfo",
+   "not": "GMHA canlı: statik 'GetCPInfo' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-515-10bf2eea",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bf2eea",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetStartupInfoW",
+   "not": "GMHA canlı: statik 'GetStartupInfoW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-516-10bf6013",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bf6013",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CharUpperBuffW",
+   "not": "GMHA canlı: statik 'CharUpperBuffW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-517-10bf7d1b",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bf7d1b",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LoadLibraryA",
+   "not": "GMHA canlı: statik 'LoadLibraryA' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-518-10bf8f24",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bf8f24",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "VerSetConditionMask",
+   "not": "GMHA canlı: statik 'VerSetConditionMask' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-519-10bf94f0",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bf94f0",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FreeEnvironmentStringsW",
+   "not": "GMHA canlı: statik 'FreeEnvironmentStringsW' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gmha-520-10bf96c6",
+   "vip": "0x10b7fe01",
+   "eax": "0x10bf96c6",
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetProcessDPIAware",
+   "not": "GMHA canlı: statik 'SetProcessDPIAware' [V406a-2: giriş düzeltildi 0x10b7fdf3→0x10b7fe01]"
+  },
+  {
+   "ad": "gpa-000-1055068b",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x1055068b"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "KkW65",
+   "not": "GPA canlı: statik 'KkW65' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-010-1056360e",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x1056360e"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetModuleHandleA",
+   "not": "GPA canlı: statik 'GetModuleHandleA' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-020-1057769f",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x1057769f"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HeapCreate",
+   "not": "GPA canlı: statik 'HeapCreate' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-030-1058b24e",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x1058b24e"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetStringTypeA",
+   "not": "GPA canlı: statik 'GetStringTypeA' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-040-1059b1a6",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x1059b1a6"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "InitializeCriticalSectionEx",
+   "not": "GPA canlı: statik 'InitializeCriticalSectionEx' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-050-105a911b",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x105a911b"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "wtsapi32.dll",
+   "not": "GPA canlı: statik 'wtsapi32.dll' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-060-105ba0b6",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x105ba0b6"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetCursorPos",
+   "not": "GPA canlı: statik 'SetCursorPos' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-070-105c0670",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x105c0670"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LoadLibraryExW",
+   "not": "GPA canlı: statik 'LoadLibraryExW' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-080-105d1dc1",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x105d1dc1"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetProcessWindowStation",
+   "not": "GPA canlı: statik 'GetProcessWindowStation' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-090-105dc606",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x105dc606"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TrackMouseEvent",
+   "not": "GPA canlı: statik 'TrackMouseEvent' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-100-105ee78a",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x105ee78a"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetConsoleCP",
+   "not": "GPA canlı: statik 'GetConsoleCP' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-110-105ff810",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x105ff810"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TlsSetValue",
+   "not": "GPA canlı: statik 'TlsSetValue' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-120-10609680",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10609680"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Ag_.",
+   "not": "GPA canlı: statik 'Ag_.' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-130-10614627",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10614627"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "WindowFromPoint",
+   "not": "GPA canlı: statik 'WindowFromPoint' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-140-1061fd0a",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x1061fd0a"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "TlsAlloc",
+   "not": "GPA canlı: statik 'TlsAlloc' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-150-1062b8cf",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x1062b8cf"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "AISA",
+   "not": "GPA canlı: statik 'AISA' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-160-106923f4",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x106923f4"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "jaXFU",
+   "not": "GPA canlı: statik 'jaXFU' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-170-106a929b",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x106a929b"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "o2LsI",
+   "not": "GPA canlı: statik 'o2LsI' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-180-106b1104",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x106b1104"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "a7c7",
+   "not": "GPA canlı: statik 'a7c7' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-190-106bade4",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x106bade4"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Ndw.",
+   "not": "GPA canlı: statik 'Ndw.' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-200-106cd6e9",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x106cd6e9"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Hm75",
+   "not": "GPA canlı: statik 'Hm75' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-210-106ddd2c",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x106ddd2c"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "bhgB",
+   "not": "GPA canlı: statik 'bhgB' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-220-106ecc1e",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x106ecc1e"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetEndOfFile",
+   "not": "GPA canlı: statik 'SetEndOfFile' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-230-106fa422",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x106fa422"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "DKul",
+   "not": "GPA canlı: statik 'DKul' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-240-107066b7",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x107066b7"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CloseHandle",
+   "not": "GPA canlı: statik 'CloseHandle' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-250-1071eb3d",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x1071eb3d"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "FIj0",
+   "not": "GPA canlı: statik 'FIj0' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-260-1072e52f",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x1072e52f"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "VirtualProtect",
+   "not": "GPA canlı: statik 'VirtualProtect' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-270-10737d5b",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10737d5b"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "NtQueryInformationProcess",
+   "not": "GPA canlı: statik 'NtQueryInformationProcess' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-280-1074ba85",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x1074ba85"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "CloseHandle",
+   "not": "GPA canlı: statik 'CloseHandle' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-290-107625b8",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x107625b8"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetFileSizeEx",
+   "not": "GPA canlı: statik 'GetFileSizeEx' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-300-107750e9",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x107750e9"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "LoadCursorA",
+   "not": "GPA canlı: statik 'LoadCursorA' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-310-1078577d",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x1078577d"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetAsyncKeyState",
+   "not": "GPA canlı: statik 'GetAsyncKeyState' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-320-107a6b99",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x107a6b99"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "KHg2",
+   "not": "GPA canlı: statik 'KHg2' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-330-108205f8",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x108205f8"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "weE1",
+   "not": "GPA canlı: statik 'weE1' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-340-108825eb",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x108825eb"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "Oquk",
+   "not": "GPA canlı: statik 'Oquk' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-350-108b5be2",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x108b5be2"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "i6iO5a",
+   "not": "GPA canlı: statik 'i6iO5a' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-360-109381aa",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x109381aa"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ogny",
+   "not": "GPA canlı: statik 'ogny' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-370-109847d6",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x109847d6"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "i_-pm",
+   "not": "GPA canlı: statik 'i_-pm' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-380-109d3552",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x109d3552"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "j7k07",
+   "not": "GPA canlı: statik 'j7k07' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-390-10a43a79",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10a43a79"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "HRtN",
+   "not": "GPA canlı: statik 'HRtN' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-400-10ad513e",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10ad513e"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "m$O3",
+   "not": "GPA canlı: statik 'm$O3' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-410-10b42f6d",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10b42f6d"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SuspendThread",
+   "not": "GPA canlı: statik 'SuspendThread' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-420-10b4fdbd",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10b4fdbd"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "VirtualProtect",
+   "not": "GPA canlı: statik 'VirtualProtect' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-430-10b6eb38",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10b6eb38"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "QueryPerformanceCounter",
+   "not": "GPA canlı: statik 'QueryPerformanceCounter' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-440-10b7dcd4",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10b7dcd4"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GDI32.dll",
+   "not": "GPA canlı: statik 'GDI32.dll' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-450-10b9133a",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10b9133a"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetTickCount64",
+   "not": "GPA canlı: statik 'GetTickCount64' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-460-10bb0174",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10bb0174"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GlobalFree",
+   "not": "GPA canlı: statik 'GlobalFree' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-470-10bba33f",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10bba33f"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetLastError",
+   "not": "GPA canlı: statik 'GetLastError' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-480-10bc97cb",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10bc97cb"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "IsChild",
+   "not": "GPA canlı: statik 'IsChild' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-490-10bd490c",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10bd490c"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ntdll.dll",
+   "not": "GPA canlı: statik 'ntdll.dll' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-500-10bdc8dc",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10bdc8dc"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "GetStdHandle",
+   "not": "GPA canlı: statik 'GetStdHandle' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-510-10bea852",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10bea852"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "ShowWindow",
+   "not": "GPA canlı: statik 'ShowWindow' (handle=0x75000000)"
+  },
+  {
+   "ad": "gpa-520-10bf96c6",
+   "vip": "0x107180bc",
+   "ebp": "0x2f7600",
+   "edi": "0x10000000",
+   "yaz": [
+    [
+     "0x2f760c",
+     "0x10bf96c6"
+    ]
+   ],
+   "push_ret": 1,
+   "butce": 20000,
+   "statik_isim": "SetProcessDPIAware",
+   "not": "GPA canlı: statik 'SetProcessDPIAware' (handle=0x75000000)"
+  },
+  {
+   "ad": "ok-00-106da258",
+   "vip": "0x106da258",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: referans-0x106da258) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-01-10bca97f",
+   "vip": "0x10bca97f",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: referans-0x10bca97f) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-02-105824db",
+   "vip": "0x105824db",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-03-105824de",
+   "vip": "0x105824de",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-04-105824df",
+   "vip": "0x105824df",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-05-105824e1",
+   "vip": "0x105824e1",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-06-105824e4",
+   "vip": "0x105824e4",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-07-105824ea",
+   "vip": "0x105824ea",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-08-105824ed",
+   "vip": "0x105824ed",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-09-105824ee",
+   "vip": "0x105824ee",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-10-105824f5",
+   "vip": "0x105824f5",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-11-105824fa",
+   "vip": "0x105824fa",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-12-105824fd",
+   "vip": "0x105824fd",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-13-105824fe",
+   "vip": "0x105824fe",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-14-10582500",
+   "vip": "0x10582500",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-15-10582502",
+   "vip": "0x10582502",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-16-1060b347",
+   "vip": "0x1060b347",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-17-1060b348",
+   "vip": "0x1060b348",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-18-1060b34e",
+   "vip": "0x1060b34e",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-19-1060b34f",
+   "vip": "0x1060b34f",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x3306) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-20-10bc73e7",
+   "vip": "0x10bc73e7",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x391) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-21-10bc73eb",
+   "vip": "0x10bc73eb",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x391) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-22-10bc73ed",
+   "vip": "0x10bc73ed",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x391) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-23-106db84c",
+   "vip": "0x106db84c",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x391) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-24-106db84d",
+   "vip": "0x106db84d",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x391) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-25-10be9670",
+   "vip": "0x10be9670",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x378) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-26-10be9674",
+   "vip": "0x10be9674",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x378) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-27-10be9676",
+   "vip": "0x10be9676",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x378) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-28-10613cd9",
+   "vip": "0x10613cd9",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x378) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-29-10613cda",
+   "vip": "0x10613cda",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x378) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-30-10b77b24",
+   "vip": "0x10b77b24",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-31-10b77b27",
+   "vip": "0x10b77b27",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-32-10b77b2a",
+   "vip": "0x10b77b2a",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-33-10b77b2c",
+   "vip": "0x10b77b2c",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-34-10b77b32",
+   "vip": "0x10b77b32",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-35-10b77b33",
+   "vip": "0x10b77b33",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-36-10b77b3a",
+   "vip": "0x10b77b3a",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-37-10b77b3b",
+   "vip": "0x10b77b3b",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-38-10b77b41",
+   "vip": "0x10b77b41",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-39-10b77b44",
+   "vip": "0x10b77b44",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-40-10b77b49",
+   "vip": "0x10b77b49",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-41-10b77b4a",
+   "vip": "0x10b77b4a",
+   "butce": 60000,
+   "not": "OK-yol adayı (v388: handler-x291) — kayıt-okuyucu avı"
+  },
+  {
+   "ad": "ok-fn2",
+   "vip": "0x106e4c96",
+   "butce": 60000,
+   "not": "fn2 doğal giriş — kayıt yazıcı (referans)"
+  },
+  {
+   "ad": "ok-fn2-eax-edi",
+   "vip": "0x106e4c96",
+   "eax": "0x2f7104",
+   "butce": 60000,
+   "not": "fn2 EAX=iş-listesi varyantı (referans)"
+  }
+ ]
+}
