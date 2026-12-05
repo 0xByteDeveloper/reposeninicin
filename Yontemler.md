@@ -3571,3 +3571,84 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   1.7M'ye; v409s2 IZPMAX=1M ile 1.47M (doğal faz sonu).
 - Ders: kanal sınırları koşuun parçasıdır — planlanmazsa sessiz veri
   kaybı olur; raporda 'iz kapsaması' her zaman belirtilir.
+
+## YÖNTEM Y257 — LEHÇE-BAĞIMSIZ GRAMER (anahtar-güncellemesi evrensel sinyal)
+- Sorun: V409-1f olay-grameri (xor eax,ebx / add esi) yalnız ana lehçeyi
+  yakalıyordu; S0/S5/S14 tamamen, S3/S8'in bir kısmı kayıptı — VM'de
+  YAZMAÇ-ROL DÖNÜŞÜMÜ var (S0/S5: EBP=akış işaretçisi, ESI=çerçeve, ECX=değer,
+  EDI=zincir; S14: EDI=akış, ESI=akümülatör; ana: EBP=çerçeve, ESI=zincir).
+- Çare: grameri yazmaç-isimlerinden arındır — evrensel sinyaller:
+  (1) `xor ebx,REG` / `xor bl,REG8` ANAHTAR-GÜNCELLEMESİ: REG'in o anki değeri
+  = ÇÖZÜLMÜŞ değer (17 formül ailesinin tamamında çözülen değer anahtara
+  XOR'lanır — bu adım kaçınılmaz); 8-bit = bayt-adımı, 32-bit = dword-adımı.
+  (2) `mov [esp+REG],REG2` = slot yazımı (indeks = GERÇEK indeks yazmacından,
+  sabit EAX'tan değil). (3) `add {esi,edi},REG` + `jmp` = zincir-dispatch.
+- Kanıt: ana lehçede 15/16 segment birebir (yerleşik doğrulama); S2/S4 63 adım
+  = haritayla birebir (V409 61 eksikti); S0=69/S5=76/S14=64/S3=64/S8=40
+  hepsi haritayla eşleşti → 1.475 adım (V409: 1.103).
+- Ders: polimorfik sistemlerde grameri YAZMAÇ ROLLERİNE değil, ZORUNLU
+  YAN-ETKİLERE kur (anahtar-güncellemesi gibi) — rol dönüşümü savunması
+  çözülebilirliği etkilemez.
+
+## YÖNTEM Y258 — BÜTÇE-ARTEFAKTI YASASI ("N olay toplamı" iddiaları)
+- Sorun: "161 CRC bölgesi" iddiası 113M bütçenin kesme noktasıydı — v410k1
+  (120M) 193, v410k3 (128.1M) 197 yazım buldu; son yazım #120,489,889, sonra
+  7.6M talimat sıfır. Bütçe bitişine yakın son olay, toplam DEĞİLDİR.
+- Çare: "N tane X olayı oldu" iddiası ancak şu üçlüyle savunulur: (1) olay
+  aralıklarının duvar-zamanı benzeri sağlaması (son olaydan sonra kayda değer
+  sessizlik izlendi mi?); (2) bütçeyi son-olay + güvenlik marjı kadar aşan
+  ikinci koşu; (3) determinizm (ortak önek birebir).
+- Kanıt: ilk 161 EAX üç koşuda birebir; 197. yazım sonrası 7.6M talimat
+  sessizlik → 197 gerçek toplam.
+- Ders: olay-sayısı iddialarında bütçe kesinti noktasını her zaman raporla;
+  "son olay = bütçe sonuna yakınsa" toplam şüphelidir.
+
+## YÖNTEM Y259 — İNDEKS-YAZMAÇ DOĞRULAMASI (kayıt şeması hataları)
+- Sorun: V409-2b (SING) her slot yazımında indeks=EAX kaydetti; SING lehçesinde
+  indeks yazmacı değişiyordu → 3.025/3.725 kayıt çöp indeksli "slot" üretti
+  (777751, 1073741822 gibi) ve slot-rol tablosu yanlış çıktı.
+- Çare: "slot = REG/4" kaydı yazıyorken REG'in GERÇEKTEN talimatın indeks
+  işleneni olduğunu her lehçede doğrula: talimat metnini çözümle ([esp+edx]
+  mi [esp+eax] mı), yazmacın DEĞERİNİ o kayıttan al; hepsini bir filtreyle
+  doğrula (indeks%4==0 ve <64 değilse gramer o lehçeye uymuyor demektir).
+- Kanıt: düzeltilmiş çıkarımda 3.725/3.725 yazım 16-slot alanına oturdu ve
+  değer sözlüğü MOB'la örtüştü.
+- Ders: kayıt şemaları lehçe-varsayımı taşır; varsayım kırıldığında veri
+  "çöp" değil YANLIŞ-ETİKETLİ görünür — en tehlikeli hata türü.
+
+## YÖNTEM Y260 — HALKA-SONDASI YÖNTEMİ (bilinmeyen fazın kod kimliği)
+- Sorun: 62.6M talimatlık "boşluk" fazında hangi kod çalışıyor bilinmiyordu;
+  IZP penceresi tetik üretemedi (hariç-listeli motor okuyucusu tek okuyucuydu).
+- Çare: koşunun BÜTÇESİNİ bilinmeyen fazın ortasında bitir → RINGEIP halkası
+  (son 400k EIP) fazın kod kimliğini taşır; sayfa sayaçları + koşu-sonu
+  yazmaçları çapraz kanıttır.
+- Kanıt: v410k2 (bütçe 45M) halkası #44.88M'de motor-1 döngüsünü gösterdi →
+  "boşluk" = dev CRC bölgesi (~4.17M bayt; 3 bağımsız kanıtla).
+- Ders: iz penceresi tetik üretemiyorsa, koşuyu fazın içine bitirip halkayı
+  oku — halka, tetik gerektirmeyen pasif kanaldır.
+
+## YÖNTEM Y261 — KARDEŞ-MOTOR TÜRETME YASASI (master⊕maske ailesi)
+- Sorun: süpürme-sonrası fazda iki YENİ CRC motoru bulundu (tablo 0x10780a9c /
+  0x10572628) — sıfırdan mı çözülecek?
+- Çare: kardeş motorları tek hamlede aileye bağla: (1) S[0] yasası —
+  tablo[0] == döngüdeki maske sabiti (üç motorda da doğrulandı);
+  (2) tabloA ⊕ tabloB = K sabiti tüm girdilerde → aynı master tablonun
+  farklı XOR-maskeli kopyaları (motor-2 = master⊕0x3c791347, motor-3 =
+  master⊕0x6426319e; tablo1⊕tablo3 = 0x47a47f44).
+- Kanıt: statik dosyadan üç tablo da çözüldü; her üçünde tablo[i]⊕tablo[j]
+  girdi-bağımsız sabit.
+- Ders: yeni şifreli tablo bulunca önce mevcut tablolarla XOR farkı dene —
+  sabitse yeni motor değil, maskeli kopya (V407 master-tablo yasasının
+  uzantısı: maske = aile üyelik kartı).
+
+## YÖNTEM Y262 — AYNI-PROGRAM-FARKLI-VERİ TESTİ (şablon yasası)
+- Sorun: "S2==S4 aynı program" iddiası yanlıştı; hangi segment çiftleri GERÇEK
+  şablon kardeşi?
+- Çare: üç katmanlı test: (1) statik gövde bayt-bayt (aynı adresten çift-geçişte
+  EŞİT olmalı); (2) çözüm-akışı (dec_bayt/dec_dword/esi_delta) — anahtar durumu
+  giriş anında aynıysa eşit; (3) slot-HEDEF dizisi eşit + değer-dizisi FARKLI →
+  "aynı program, farklı veri" (değerler çerçeveden geliyor).
+- Kanıt: S1a/S1b, S6a/S6b, S12a/S12b üçü de (1)+(2)+(3) geçti; S2/S4 hiçbirini
+  geçemedi (302/315 bayt farklı, dec_bayt 0/61).
+- Ders: program-kimliği = gövde ∪ çözüm-akışı; değerler kimlik DEĞİLDİR —
+  aynı gövde farklı veriyle yeniden çalışmak VM'nin normal modus operandi'si.

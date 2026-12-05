@@ -1,0 +1,28 @@
+{
+ "gorev1": {
+  "etki_matrisi": "work/v392/v410_1f_etki_matrisi_tam.json (1.475 adım)",
+  "is_anlamlari": "work/v392/v410_1d_is_anlamlari.json",
+  "tam_program": "work/v392/v410_1e_tam_program.json",
+  "kanitli_vakalar": {
+   "S13": "CRC-geçit çağrısı: slot5+slot0←0x93c(2364), slot10←BASE, slot6←0x10747efb, sonuç slot15←0x835c2f9b",
+   "S15": "bölge-1 çağrısı: son adım slot15←0x105d9984, beklenen-CRC slot7←0xba42e463 (hesaptan önce)"
+  }
+ },
+ "gorev2": {
+  "sweep_sonu": "#120,489,889 (197. yazım) — 128.1M bütçesine kadar 7.6M talimat sıfır yazım",
+  "bolge_listesi": "v410k3_crc_write.json (197 kayıt, EAX uç-işaretçileri)",
+  "dev_bolge": "#29.32M-#91.94M = ~4.17M bayt tek-pass CRC (motor-1)",
+  "sonrasi_faz": "IAT patlamaları (#110.16M 24-slot, #120.55M LoadLibraryA, #127.48M, #128.03M) + motor-2 (0x10780a9c/0x3c791347) + motor-3 (0x10572628/0x6426319e, baskın)"
+ },
+ "gorev3": {
+  "sing_slot": "3.725/3.725 düzeltildi — 16 slot, değerler MOB sözlüğü",
+  "tanimlayici_aday": "[0x10ae344f,0x10ae35d1) 76 çift × 3 geçiş; ikinci aday 0x10603f6a+",
+  "akis_yonu": "(dword,byte) aşağı-yürüyen — MOB aynası"
+ },
+ "gorev4": {
+  "yeni": "Joe Sandbox 1413717 (metin2-mobware-v3.dll raporu) — insan-oturum hedefi",
+  "yazar": ".back — elitepvpers 5149223 s.22/58/88 yeniden doğrulama",
+  "ozellik": "metin2hub 3096: Auto Login, Auto Revive, WaitHack Hit Players/Stones + kontrol",
+  "durum": "tüm indirmeler insan-oturumu gerektiriyor"
+ }
+}

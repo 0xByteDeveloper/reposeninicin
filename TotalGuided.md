@@ -1025,3 +1025,58 @@ akıştır) · Y256 kanal-sınırı yapılandırması (IZPMAX + kapasite planı)
 3. SING akış-semantiği segment-segment (MOB S-haritası muadili) + SING
    tanımlayıcı-akışı arayışı.
 4. Orijinal dosya (insan oturumu) → Δk tam bayt-atfı.
+
+# V410 — SÜPÜRME 197 BÖLGEDE KAPANDI · 3-MOTOR KASKAD · LEHÇE-BAĞIMSIZ GRAMER · SING DÜZELTMESİ (5 Aralık 2026)
+
+## 1. Süpürme tamamen kapandı (Görev 2)
+"161 bölge" bütçe artefaktıydı: 197 bölge (son yazım #120,489,889; ardından
+7.6M talimat sıfır). "62.6M boşluk" = ~4.17M baytlık TEK dev CRC bölgesi
+(halka-sondası kanıtı: motor-1 #44.88M'de kesintisiz). Süpürme-sonrası faz =
+ÇOKLU-MOTOR KASKADI: IAT patlamaları (#110.16M 24-slot, #120.55M LoadLibraryA,
+#127.48M, #128.03M) + motor-2 (tablo 0x10780a9c, maske 0x3c791347) + motor-3
+(tablo 0x10572628, maske 0x6426319e, geri-sayaç, #128M'de baskın). Üç motor da
+aynı master tablo (S[0] yasası + master⊕maske türetmesi üçünde doğrulandı).
+
+## 2. Alt-program iş-anlamları: ÇAĞRI-ÇERÇEVESİ KURUCULARI (Görev 1)
+13 alt-programın işi = 16-slot argüman alanı [esp+0..0x40] kurmak. Kanıtlı
+vakalar: S13 = CRC-geçit çağrısı (slot5+slot0←0x93c=2364 BİREBİR geçit
+uzunluğu; slot6←0x10747efb; sonuç slot15←0x835c2f9b); S15 = bölge-1 çağrısı
+(son adım slot15←0x105d9984; slot7←0xba42e463 = bölge-1'in hesaplanan CRC'si
+HESAPTAN ÖNCE = GÖMÜLÜ BEKLENEN-CRC). S2==S4 ÇÜRÜTÜLDÜ; doğru yasa: çift-geçiş
+aileleri = aynı program + farklı veri.
+
+## 3. Lehçe-bağımsız gramer → 1.475 adım (Görev 1)
+Yazmaç-rol dönüşümü keşfedildi (S0/S5: EBP=akış, ESI=çerçeve, EDI=zincir;
+S14: EDI=akış, ESI=akümülatör). Evrensel sinyal: xor ebx,REG anahtar-güncellemesi
+= çözülmüş değer. S0/S5/S14/S3/S8 kurtarıldı (1.103→1.475 adım); V409'un
+"S3/S8 slot-yazım YOK" düzeltildi (gramer artefaktı).
+
+## 4. SING düzeltmesi + tanımlayıcı adayı (Görev 3)
+SING slot haritası düzeltildi (V409 EAX-indeks hatası: 3.725/3.725 yazım
+16-slot alanında; MOB değer sözlüğü). Tanımlayıcı-akışı ADAYI: [0x10ae344f,
+0x10ae35d1) = 76 (dword,byte) çifti × 3 tam geçiş, geçitlerle iç içe; ikinci
+aday 0x10603f6a+ (328 çift). SING akış yönü = MOB'un aynası (aşağı-yürüyen).
+
+## 5. Orijinal dosya (Görev 4)
+YENİ: Joe Sandbox 1413717 (metin2-mobware-v3.dll tam analizi — insan-oturum
+hedefi). ".back" elitepvpers'te yeniden doğrulandı; metin2hub 3096 özellik
+güncellemeleri (Auto Revive vb.). İndirmeler hâlâ insan-oturumu gerektiriyor.
+
+## DERSLER (Y257-Y262)
+Y257 lehçe-bağımsız gramer (anahtar-güncellemesi evrensel sinyal; zorunlu
+yan-etkiye kur) · Y258 bütçe-artefaktı yasası (son-olay ≈ bütçe-sonu ise toplam
+şüpheli; ikinci koşu + sessizlik kanıtı) · Y259 indeks-yazmaç doğrulaması
+(lehçe-varsayımı taşıyan kayıt şemaları) · Y260 halka-sondası (bilinmeyen fazın
+kod kimliği: bütçeyi fazın içine bitir) · Y261 kardeş-motor türetme (master⊕maske
+= aile üyelik kartı) · Y262 aynı-program-farklı-veri testi (gövde ∪ çözüm-akışı
+= kimlik; değerler kimlik değildir).
+
+## AÇIK SORULAR (V411 gündemi)
+1. Motor-2/3 bölge listeleri + sonuç hedefleri (CRCFETCH + CRCWRITE2 kanalları).
+2. Beklenen-CRC envanteri: akışlara gömülü 32-bit değerler ↔ 197 hesaplanan
+   CRC çapraz eşlemesi (0xba42e463 kalıbı geneller mi?).
+3. SING tanımlayıcı adayı [0x10ae344f+) semantiği (bölge tanımlayıcısı mu /
+   anahtar çizelgesi mi).
+4. Dev bölgenin kesin [başlangıç,bitiş) sınırları (~4.17M bayt).
+5. Orijinal dosya insan oturumu: Joe Sandbox 1413717 + metin2resources →
+   Δk tam bayt-atfı.

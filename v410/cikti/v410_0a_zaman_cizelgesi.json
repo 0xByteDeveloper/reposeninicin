@@ -1,0 +1,56 @@
+{
+ "yazim_ilk": 840757,
+ "yazim_son": 112868645,
+ "yazim_sayi": 161,
+ "buyuk_bosluk": {
+  "aralik": 62613627,
+  "baslangic": 29322267,
+  "bitis": 91935894,
+  "oncesi_yazim": 83,
+  "sonrasi_yazim": 78
+ },
+ "ikinci_bosluk": {
+  "aralik": 7904379,
+  "baslangic": 18157719,
+  "bitis": 26062098
+ },
+ "oneri": {
+  "v410k1": {
+   "amac": "s\u00fcp\u00fcrme-sonras\u0131 t\u00fcketici \u2014 son yaz\u0131m #112,868,645 sonras\u0131 VM davran\u0131\u015f\u0131",
+   "butce": 120000000,
+   "izp": [
+    112800000,
+    114400000
+   ],
+   "izpmax": 1600000,
+   "crcwrite": "0x106141e9",
+   "okp": [
+    274006016,
+    281019168
+   ]
+  },
+  "v410k2": {
+   "amac": "bo\u015fluk-giri\u015fi \u2014 yaz\u0131m#55 (#29,322,267) sonras\u0131 ge\u00e7i\u015f: VM neye d\u00f6ner?",
+   "butce": 30500000,
+   "izp": [
+    29310000,
+    29470000
+   ],
+   "izpmax": 170000,
+   "crcwrite": "0x106141e9",
+   "okp": [
+    274006016,
+    281019168
+   ]
+  },
+  "v410k3_opsiyonel": {
+   "amac": "bo\u015fluk-\u00e7\u0131k\u0131\u015f\u0131 \u2014 yaz\u0131m#56 (#91,935,894) \u00f6ncesi: s\u00fcp\u00fcrmeye d\u00f6n\u00fc\u015f nas\u0131l?",
+   "butce": 92500000,
+   "izp": [
+    91900000,
+    92060000
+   ],
+   "izpmax": 170000
+  }
+ }
+}
