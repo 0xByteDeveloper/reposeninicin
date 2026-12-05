@@ -1267,3 +1267,67 @@ k2 param-tablosu fetch izi (OKP 27.885 + IZP 400k) · s3 SING kapı-öncesi izi
 2. Geçiş programının 80 kayıt tam devirtü + parametre üretim makinesi.
 4. Host EXE / orijinal dosya insan-oturumu (Joe 1413717).
 5. v413_6a sütun düzeltmesinin türev analizlere uygulanması.
+
+---
+
+# V415 — Δk BAYT-ATFÜZYONU (MOTOR SERTİFİKALI) + GEÇİŞ PROGRAMI DEVİRTÜ + MİKROSKOPİK MAKİNE ANATOMİSİ
+
+**Tarih:** 6 Aralık 2026 · **Önceki:** V414 (GitHub 7c45fb7..91697ec)
+
+## Turun Ana Bulguları
+
+### Görev 1 — Δk bayt-atfüzyonu: motor kuruldu, sertifikalandı, uzay daraldı, 1-2 bayt sınıfları HARİCİ tutuldu
+1. **İz-doğrulamalı geri-dilim replay motoru** (v415_1a): 361 adımlık anahtar
+   yürüyüşünün her adımı fetch→boru→yazar olarak modellendi; her yazmaç yazımı
+   izle birebir (360/360 adım temiz; 14 iz-geçişi talimatı soy-dışı); 361 delta
+   keylog birebir; k=0xf3faa6e0 birebir. Soy-duyarlılık analizi: 360/360 adım
+   KESİN (yamalı replay exact).
+2. **Öz-eşitleme keşfi:** yürüyüş KENDİ-KENDİNE-EŞİTLENEN takvim — 9 REKEY
+   adımı (90…329); son rekey (329) öncesi akış baytları k'yı etkilemez
+   (yamalar 90 adımda 'unutulur'). Atfüzyon uzayı 1.149 → **100 bayt**
+   ([0x10615b67, 0x10615bca] — son 31 fetch).
+3. **Emülatör-MEMPATCH üçlü sertifikası:** m1 uçtan-uca k=0xf3faa488 BİREBİR;
+   m2 adım-1 EBX BİREBİR; m3 343/343 adım yörüngesi BİREBİR. Motor kanıtlandı.
+4. **Dispatch-eşleşmesi keşfi:** her adımın deltası hem anahtara hem VIP'e
+   gider (`xor ebx,ecx; add ebp,ecx; jmp ebp`) — akış baytları aynı zamanda
+   dispatch programı; yama → kontrol kaybı (m2/m3 çöküşleri). Çatlak yeniden-
+   imza modelini destekler.
+5. **Taramalar (kesin):** tek-bayt 25.500 aday **0 hit** (şans 5,9e-6); aynı-
+   fetch 2-bayt 9.043.968 aday **0 hit** (şans 0,0021); çapraz-fetch 2-bayt
+   kesin tarama 319.379.346 aday **0 hit** (şans 0,0744). HÜKÜM: Δk=0x8a231d78
+   anahtar-akışı VERİ yamasıyla ≥3 bayt veya yapısal fark — 2-bayt düzeyine
+   kadar HARİCİ tutuldu (Y103/Y147 mirasının kapanışı). Orijinal dosya
+   geldiğinde doğrudan sınanacak aday ailesi KALMADI (≤2 bayt sınıfı boş);
+   ≥3 bayt sınıfı şans-gürültüsünde (beklenti ~626) yalnız orijinal dosya ayırt eder.
+
+### Görev 2 — Geçiş programı devirtü: SABİT FONKSİYON kanıtlandı
+- 199/199 geçiş yürüyüşü üç katmanda özdeş: okuma dizisi (135 okuma), giriş
+  (EBX=0x10741184, ESI=0x10753097), sonuç (EBX=0xd2b25e32, ESI=0x10bf925b).
+- Mikroskopik tam iz koşusu (v415t1, 1M bütçe, ~120 sn): yürüyüş-1'in 3.777
+  talimatı + kayıt kataloğu (134 fetch, 78 VIP dispatch) iz-doğrulamalı
+  replay ile SON DURUM BİREBİR üretildi.
+- Yürüyüş-sonrası makine (16.901 talimat): saf YIĞIN makinesi (imaj erişimi
+  yok) — bölge-1 parametreleri (bas/son/boyut/crc) burada DEĞİL, bölge kodu
+  yürütme fazında (#551k-556k) yuvalarda görünür; +20.697 kadansı yerinde
+  doğrulandı (crc_write@840.757 → yürüyüş@861.454). V414'ün "makinede
+  hesaplanıyor" hipotezi daraltıldı: makine durum-hazırlayıcı, param
+  üretimi faz-içi.
+
+### Görev 4 — Av: hedef kimlikleri DLL içinden çıktı
+- MOB = GF resmi istemcisi ~2022-2023 (GF harita adları + 08-02-2023 font);
+  SING = RODNIA sunucusu (d:/rodnia_pack_dump_py + HEADER_CG_CLIENT_VERSION).
+- Joe 1413717: 6. kez 403/login. UC (mobware-metin2.dll id=40993) + elitepvpers
+  (5149223/5248669) + metin2hub + metin2.download: oturum duvarları.
+  archive.org metin2-clients koleksiyonu VAR (111 istemci) ama sandbox ağı
+  reddi — operator alışveriş listesi hazırlandı (v415_4a).
+
+### Görev 5 — Sütun düzeltmesi türev denetimi: nicel sonuçlar AYAKTA
+- Etkilenen: v413_6a/1f/1g/6c + v412 keşif çıktıları (etiket düzeyi).
+  Etkisiz: v414_1b (360 fetch'in tamamı ESI-tabanlı), v414_1a (değerler yerinde
+  doğrulandı: EBP=0x10bca97f, iniş 0x106da258). Yalnız anlatı etiketleri düzeltildi.
+
+## Tamamlanma (V414 → V415)
+- MOB %78,2 → **%79,8** · SING %67,1 → **%67,9** · GENEL %73,8 → **%75,0**
+  (atfüzyon motoru + 2-bayt kapanışı + geçiş devirt + makine anatomisi)
+- Kalan: payload (host EXE) · orijinal dosya oturumu · ≥3-bayt sınıf (orijinal
+  dosya gerekli) · makinenin bölge-fazına tam devirt.

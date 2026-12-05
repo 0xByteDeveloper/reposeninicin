@@ -1,0 +1,27 @@
+{
+ "uzay": {
+  "bayt": 100,
+  "aralik": [
+   "0x10615b67",
+   "0x10615bca"
+  ],
+  "etkili_bayt": 100
+ },
+ "tek_bayt": {
+  "aday": 25500,
+  "hit": [],
+  "sans_beklenti": 5.9371814131736755e-06
+ },
+ "ayni_fetch": {
+  "aday": 9043968,
+  "hit": [],
+  "sans_beklenti": 0.002105712890625
+ },
+ "capraz_mitm": {
+  "aday_cift": 0,
+  "dogrulanan": [],
+  "sans_beklenti": 0.06894024845678359,
+  "eps_sifir_orani": "0/400"
+ },
+ "dk_hedef": "0x8a231d78"
+}

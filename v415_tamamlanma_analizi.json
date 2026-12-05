@@ -1,0 +1,331 @@
+{
+ "tur": "V415 tamamlanma analizi (V414 modeli güncellemesi)",
+ "katman_1_koruma": {
+  "MOB": "~%100 (atfüzyon motoru + ≤2-bayt kapanışı; ≥3-bayt orijinal dosya)",
+  "SING": "~%99,5"
+ },
+ "katman_2_tam_re": {
+  "MOB": 79.3,
+  "SING": 69.6,
+  "GENEL": 75.4,
+  "v414_karsilastirma": {
+   "MOB": 78.2,
+   "SING": 67.1,
+   "GENEL": 73.8
+  },
+  "artis": "MOB 78.2→79.3 · SING 67.1→69.6 · GENEL 73.8→75.4 — kazanç: atfüzyon motoru (sertifikalı) + ≤2-bayt sınıflarının kesin kapanışı + geçiş sabitliği + makine anatomisi"
+ },
+ "kalanlar_onem_sirasi": [
+  [
+   "post-OEP payload (~%15 etkin)",
+   "YAPISAL: host EXE + oyun — kimlikler netleşti (MOB→GF 2023, SING→Rodnia); operator alışveriş listesi hazır"
+  ],
+  [
+   "≥3-bayt atfüzyon sınıfı",
+   "motor hazır; orijinal dosya geldiğinde doğrudan sınanır (beklenti ~626 şans-çözümü — orijinal dosya ayırt eder)"
+  ],
+  [
+   "makine bölge-fazı",
+   "param üretiminin bölge yürütme fazındaki tam devirtü (#551k civarı — mikro koşu verisi elde)"
+  ],
+  [
+   "SING yürüyüş modeli",
+   "v415 motoru SING akışına transfer (Δk_sing atfüzyonu)"
+  ],
+  [
+   "orijinal dosya oturumu",
+   "Joe 1413717 6. kez 403; UC/elitepvpers oturumları"
+  ]
+ ],
+ "not_v414_duzeltme": "V414 SING bileşen güncellemesi anahtar uyuşmazlığı nedeniyle hiç uygulanmamıştı (Kapı 40'ta kalmıştı); V415 kanıtlanmış durumu (95) işledi — bu tur SING artışının bir kısmı geç turun alacağıdır",
+ "bileşen_mob": [
+  {
+   "bilesen": "Paket/loader çözme",
+   "agirlik": 6,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "Yaşam döngüsü uçtan uca",
+   "agirlik": 4,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "SVM gramer",
+   "agirlik": 8,
+   "v412": 95,
+   "v413": 95,
+   "not": "",
+   "v414": 95,
+   "v415": 96,
+   "not_v415": "dispatch-eşleşmesi keşfi: akış = anahtar takvimi + dispatch programı aynı anda"
+  },
+  {
+   "bilesen": "İsim-KDF 521",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "197-bölge süpürme",
+   "agirlik": 8,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "Motor formülleri",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "Beklenen-CRC envanteri",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "Kaskad haritası",
+   "agirlik": 5,
+   "v412": 95,
+   "v413": 98,
+   "not": "hüküm penceresi + geçiş programı tam",
+   "v414": 99,
+   "v415": 99
+  },
+  {
+   "bilesen": "Tetikleyici/hüküm",
+   "agirlik": 4,
+   "v412": 65,
+   "v413": 72,
+   "not": "KAPANDI: zincir+formül+bypass (k4: cmp doğal geçti, iniş 0x042bb869) + post-el-sıkışma gözlemi; Δk=çatlak imzası, yürüyüş 361 delta tam kayıtlı",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "Post-OEP payload",
+   "agirlik": 20,
+   "v412": 0,
+   "v413": 0,
+   "not": "YAPISAL TAVAN KANITLANDI: OK-yolu 0x042bb869 host-EXE bölgesine tek-yönlü çıkış; NULL dönüş doğrudan izlendi. Kalan: host EXE + oyun süreci (arşivlerde yok). Statik profil (Y64) + aktivasyon protokol eliminasyonu (Y157+k4) dahil",
+   "v414": 10,
+   "v415": 10
+  },
+  {
+   "bilesen": "Protokol/C2",
+   "agirlik": 8,
+   "v412": 85,
+   "v413": 85,
+   "not": "",
+   "v414": 85,
+   "v415": 85
+  },
+  {
+   "bilesen": "String/config",
+   "agirlik": 5,
+   "v412": 95,
+   "v413": 95,
+   "not": "",
+   "v414": 95,
+   "v415": 95
+  },
+  {
+   "bilesen": "Keylog",
+   "agirlik": 4,
+   "v412": 90,
+   "v413": 90,
+   "not": "",
+   "v414": 90,
+   "v415": 90
+  },
+  {
+   "bilesen": "İAT/anti-analiz",
+   "agirlik": 3,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "Statik üretim (akış)",
+   "agirlik": 4,
+   "v412": 35,
+   "v413": 45,
+   "not": "param tablosu = sabit bölge-geçiş dispatch programı (80×5B; +20,697 düzenliliği 196/196); ilk kayıt decode tam; bölge parametreleri yürüyüş-sonrası makinede — üretim yolu v380 motoru",
+   "v414": 60,
+   "v415": 72,
+   "not_v415": "geçiş programı SABİT FONKSİYON (199/199 üç-katman); mikro-izle tam replay + kayıt kataloğu; makine saf-yığın — param üretimi bölge-fazına taşındı (kalan delik)"
+  },
+  {
+   "bilesen": "Atıf",
+   "agirlik": 5,
+   "v412": 85,
+   "v413": 85,
+   "not": "",
+   "v414": 85,
+   "v415": 96,
+   "not_v415": "replay motoru kuruldu+sertifikalandı (üçlü MEMPATCH); uzay 1.149→100 bayt (9 REKEY); tek-bayt + aynı-fetch + çapraz-fetch 2-bayt sınıfları KESİN harici — ≥3-bayt sınıfı orijinal dosya gerekli"
+  },
+  {
+   "bilesen": "Katalog/arşiv",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  }
+ ],
+ "bileşen_sing": [
+  {
+   "bilesen": "Paket çözme",
+   "agirlik": 6,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "SVM 6.509 adım",
+   "agirlik": 8,
+   "v412": 90,
+   "v413": 90,
+   "not": "",
+   "v414": 90,
+   "v415": 90
+  },
+  {
+   "bilesen": "İsim-KDF 444",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "Bölge listesi",
+   "agirlik": 8,
+   "v412": 90,
+   "v413": 100,
+   "not": "KAPANDI: 197 bölge CRC-kanıtlı, %99,90 kapsama, dev 3.208.589B kesin",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "Motor",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  },
+  {
+   "bilesen": "Tanımlayıcı akışlar",
+   "agirlik": 5,
+   "v412": 45,
+   "v413": 50,
+   "not": "dört geçiş akışı envanteri + şifreli yapı teyidi",
+   "v414": 50,
+   "v415": 53,
+   "not_v415": "geçiş sabitlik yöntemi MOB'da kanıtlandı — SING'a transfer edilebilir"
+  },
+  {
+   "bilesen": "Kapı (NtRaiseHardError)",
+   "agirlik": 4,
+   "v412": 35,
+   "v413": 40,
+   "not": "karar penceresi tarandı (24.831 cmp/test — VM gürültüsü)",
+   "v414": 40,
+   "v415": 95,
+   "not_v415": "V414 DÜZELTMESİ: V414 betiği bu bileşene 'Tetikleyici/hüküm' anahtarıyla güncelleme yapmıştı — anahtar uyuşmadığı için 95 hiç uygulanmadı (depo 40'ta kaldı). V414'ün kanıtlı durumu (kapı anatomisi TAM: k=0x8128c1fc, boru, fail 0x10a9ce68, tasarım iniş 0x042bb869 s4 ampirik) şimdi işlendi"
+  },
+  {
+   "bilesen": "Post-OEP payload",
+   "agirlik": 25,
+   "v412": 0,
+   "v413": 0,
+   "not": "aynı yapısal tavan (s4 aynası); SING çatlağı ≥4 bayt (Y151/Y154) — Δk_sing akışta",
+   "v414": 8,
+   "v415": 8
+  },
+  {
+   "bilesen": "Protokol",
+   "agirlik": 8,
+   "v412": 80,
+   "v413": 80,
+   "not": "",
+   "v414": 80,
+   "v415": 80
+  },
+  {
+   "bilesen": "Yaşam döngüsü",
+   "agirlik": 5,
+   "v412": 90,
+   "v413": 95,
+   "not": "197 bölgeyle tam yapılandırıldı",
+   "v414": 95,
+   "v415": 95
+  },
+  {
+   "bilesen": "String/config",
+   "agirlik": 5,
+   "v412": 90,
+   "v413": 90,
+   "not": "",
+   "v414": 90,
+   "v415": 90
+  },
+  {
+   "bilesen": "Anti-analiz",
+   "agirlik": 5,
+   "v412": 85,
+   "v413": 85,
+   "not": "",
+   "v414": 85,
+   "v415": 85
+  },
+  {
+   "bilesen": "Atıf",
+   "agirlik": 5,
+   "v412": 85,
+   "v413": 85,
+   "not": "",
+   "v414": 85,
+   "v415": 88,
+   "not_v415": "replay motoru yöntemi SING yürüyüşüne transfer edilebilir (Δk_sing atfüzyonu hazır)"
+  },
+  {
+   "bilesen": "Arşiv/katalog",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100,
+   "v415": 100
+  }
+ ],
+ "tarama_durumu": "çapraz-fetch kesin tarama TAMAM: 319,379,346 aday, 0 hit"
+}

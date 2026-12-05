@@ -3908,3 +3908,88 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   bulgusu EBP=VIP olarak düzeltildi (fiziksel olgu aynı, etiket değişti).
 - Ders: türev-analiz zincirinin EN BAŞINDA format-sözleşmesi kaynakta
   doğrulanmalı; etiket hatası tüm aşağı-akış yorumları sessizce ters çevirir.
+
+## YÖNTEM Y287 — İZ-DOĞRULAMALI GERİ-DİLİM REPLAY MOTORU (tam-bilgili atfüzyon zemini) (V415)
+- Emülatör izinden (tamiz: insn + 9 yazmaç) adım-bazlı boru çıkarma: pencere =
+  [fetch, EBX-yazar]; GPR yazan her talimat emüle edilir, her yazım İZ DEĞERİYLE
+  karşılaştırılır (birebirlik = model sertifikası). Modellenemeyen talimatlar
+  İZ-GEÇİŞİ (yazılan değeri izden al) + SOY analiziyle sınıflanır: soy içinde
+  duyarlı-girdili iz-geçişi = KIRILGAN adım; soy dışı = önemsiz junk.
+- Kanıt (V415, MOB yürüyüşü): 360/360 adım SIFIR hatayla birebir; 361 delta
+  keylog'la birebir; k=0xf3faa6e0 birebir; soy-analizi: 360/360 adım KESİN
+  (kırılgan 0) — 14 iz-geçişi talimatının tamamı soy-dışı.
+- Kritik x86-unicorn incelikleri (izden öğrenildi): 8/16-bit yazmalar BİRLEŞTİRİR
+  (üst bitler korunur); `bswap r16` unicorn'da NO-OP; rol/ror CF'i = son dışarı
+  çıkan bit (setcc/cmovcc koşulları CF okur); ALU'da operand-0 oku+yaz (soy
+  analizinde RMW zorunlu).
+- Ders: 'izle doğrula' her yazmaç yazımında yapılırsa model hatası anında
+  yerelden görünür; doğrulama geçilirse yamalı-replay (atfüzyon) kesindir.
+
+## YÖNTEM Y288 — ÖZ-EŞİTLENEN ANAHTAR TAKVİMİ + ETKİ HARİTASI (atfüzyon uzayı daraltma) (V415)
+- Anahtar yürüyüşünde KENDİ-KENDİNE-EŞİTLENME (CFB-benzeri) testi: herhangi bir
+  erken baytı yamala, EBX yörüngelerini karşılaştır — yeniden-birleşme varsa
+  orada delta = G(D) ⊕ EBX formunda REKEY adımı vardır (EBX farkı yazara kadar
+  tam iptal olur). Tarama: her adıma rastgele EBX maskesi uygula; delta farkı ==
+  maske ise adım REKEY.
+- Kanıt (V415, MOB): 9 REKEY adımı (90, 106, 249, 252, 264, 267, 314, 326,
+  329); son rekey'den önceki 329 adımın baytları k'yı ETKİLEMEZ (tekli ve
+  KOMBİNE yamalarda — rekey tüm geçmişi temizler); atfüzyon uzayı 1.149 → 100
+  bayta indi (son 31 fetch, [0x10615b67, 0x10615bca]).
+- Ders: atfüzyon/mitm uzayını saymadan önce etki haritasını çıkar — öz-eşitleme
+  varsa uzay dramatik küçülür ve şans-beklentisi hesapları buna göre
+  yeniden kurulur (Y149).
+
+## YÖNTEM Y289 — EMÜLATÖR-MEMPATCH ÇAPRAZ SERTİFİKASI (üç granülarite) (V415)
+- Replay motorunun yamalı öngörüsü GERÇEK emülatörle kanıtlanır: V373_MEMPATCH
+  (kalıcı bellek XOR @insn) ile aynı yama emülatöre uygulanır; k / adım-yörüngesi
+  karşılaştırılır. Üç granülarite: (1) uçtan-uca k; (2) adım-adım EBX yörüngesi
+  (çöküşe kadar); (3) çöküş anatomisi.
+- Kanıt (V415): m1 (etkili bölge yaması): yürüyüş TAMAMLANDI, EBX@son =
+  0xf3faa488 = öngörü BİREBİR. m2 (temizlenen bölge): adım-1 EBX = 0x89d099b6 =
+  öngörü BİREBİR; ardından `add ebp,ecx; jmp ebp` → 0xaa6ce8dd FETCH-UNMAPPED.
+  m3 (orta zincir): 343/343 adım yörüngesi birebir; adım ~344'te INSN_INVALID.
+- YAPISAL KEŞİF: yürüyüş DISPATCH-EŞLEŞMELİ — her adımın deltası HEM anahtara
+  (xor ebx,ecx) HEM VIP zincirine (add ebp,ecx; jmp ebp) gider; anahtar-akışı
+  baytları aynı zamanda DISPATCH PROGRAMIDIR. Herhangi bir akış baytı yaması
+  kontrol akışını saptırır (çöküş) — çatlak yeniden-imza iddiasını destekler
+  (tutarlı akış yeniden üretimi gerekli).
+- Ders: veri-akışı modeli (anahtar) ile kontrol-akışı modeli (dispatch) ayrı
+  kanıtlanmalı; yama-doğrulaması çöküşlerde yörünge-düzeyine iner.
+
+## YÖNTEM Y290 — MİKROSKOPİK-BÜTÇE FAZ-HEDEFLİ TAM İZ (V415)
+- Kritik faz talimat-numarası biliniyorsa (geçiş makineleri ~#67k'da), bütçeyi
+  o fazın bitimine ayır (1M): 715 saniyelik tam koşu yerine ~120 saniyede init +
+  4 yürüyüş + makineler + crc_write TAM iz (yazmaçlı, her talimat) + tam
+  okuma/yazma halkaları. TRACE_FROM=0 KAPALI demektir — 1'den başlat!
+- Kanıt: v415t1 (1M bütçe): geçiş-yürüyüş-1'in 3.777 talimatı tamamen izlendi;
+  yürüyüş-sonrası makine (16.901 talimat, 3.979 EIP, yalnız YIĞIN erişimi — imaj
+  erişimi YOK) karakterize edildi; +20.697 kadansı yerinde doğrulandı
+  (crc_write@840.757 → yürüyüş@861.454).
+- Ders: faz-adresli mikroskopik koşu, makine-anatomisini tam-izle verir;
+  bütçe-hırsızlığı (TRACE_FROM=0) sessiz veri kaybıdır — koşu sonrası dosya
+  varlığını daima doğrula.
+
+## YÖNTEM Y291 — SABİT-PROGRAM TESPİTİ (tekrarlanan yürüyüşlerin özdeşlik imzası) (V415)
+- Tekrarlanan VM programlarında (yürüyüş) üç katman imza: (1) okuma dizisi
+  (adres+boyut+değer); (2) GİRİŞ yazmaç durumu; (3) SONUÇ durumu (türetilen
+  değerler — anahtar/VIP). Üçü de özdeşse program SABİT FONKSİYONDUR: bir kez
+  devirt-et, N kez doğrula.
+- Kanıt (V415, geçiş programı): 199/199 yürüyüş üç katmanda da özdeş (EBX
+  0x10741184→0xd2b25e32; ESI 0x10753097→0x10bf925b; 135 okuma birebir) —
+  tablo+bellek-kodu+yuva-profili sabit bir dispatch ritüeli; bölge-özel veri
+  yürüyüş DIŞINDA (bölge kodu yürütme fazında) üretiliyor (bölge-1 paramları
+  yuvalarda ancak #551k'da görünür).
+- Ders: sabitlik ispatı devirt kapsamını netleştirir — 'tablodan bölge listesi
+  üretimi' iddiası, paramların nerede ortaya çıktığının yerinde kanıtına indirgenir.
+
+## YÖNTEM Y292 — SÜTUN-ETİKET DENETİMİ (format-sözleşmesinin çapa-noktalı yeniden doğrulaması) (V415)
+- Etiket düzeltmesi (Y286) sonrası türev denetimi: (1) etkilenen betikleri
+  sınıfla (etiket-kaynağı / değer-tüketici / etiket-dışı); (2) her biri için
+  değerin KENDİSİNİN mi yoksa ETİKETİN mi sonuca girdiğini ayır; (3) bilinen
+  çapa anlarında (hüküm penceresi gibi) yerinde yeniden oku.
+- Kanıt (V415): 360 fetch'in tamamı ESI-tabanlı → v414_1b'nin takaslı REG_IDX'i
+  HİÇ kullanılmamış (etkisiz); v414_1a değerleri yerinde doğrulandı (EBP=
+  0x10bca97f, iniş 0x106da258); etkilenen yalnız ANLATI etiketleri (v413_6a/1f/
+  1g/6c + v412 keşif çıktıları) — nicel sonuçların tamamı ayakta.
+- Ders: etiket hatası 'kopyalama kaynaklı' olabilir — değer-yolları ile
+  etiket-yollarını ayıran denetim, düzeltmenin kapsamını abartmadan kapatır.

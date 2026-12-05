@@ -1,0 +1,75 @@
+{
+ "joe_sandbox_1413717": {
+  "deneme": "6. kez (V415)",
+  "sonuc": "403 (joesandbox.com) + giriş duvarı (jbxcloud.joesecurity.org → login)",
+  "hukum": "İnsan-oturumu zorunluluğu SÜRÜYOR — analiz raporuna oturumla erişim gerekiyor"
+ },
+ "yeni_istihbarat_dll_icinden": {
+  "mob_hedef": {
+   "haritalar": [
+    "metin2_map_c1",
+    "metin2_map_BayBlackSand",
+    "metin2_map_dawnmistwood",
+    "metin2_map_Mt_Thunder"
+   ],
+   "font_tarihi": "08-02-2023 (ttfautohint v1.6)",
+   "hukum": "MOB = Gameforge RESMİ istemcisi ~2022-2023 (GF harita adları + 2023 font damgası)"
+  },
+  "sing_hedef": {
+   "ipuclari": [
+    "d:/rodnia_pack_dump_py",
+    "HEADER_CG_CLIENT_VERSION",
+    "Python Injector",
+    "target_metins",
+    "Metins (Mythic)",
+    "sendrpt.exe"
+   ],
+   "hukum": "SING = RODNIA özel sunucu istemcisi (pack-dump araç izi + istemci sürüm başlığı kontrolü)"
+  }
+ },
+ "aday_kaynaklar": [
+  {
+   "kaynak": "unknowncheats Downloads — mobware-metin2.dll (id=40993)",
+   "url": "https://www.unknowncheats.me/forum/downloads.php?do=file&id=40993",
+   "durum": "JS doğrulama duvarı — oturum gerekli",
+   "deger": "ORİJİNAL (çatlak-öncesi?) mobware DLL — en yüksek öncelik"
+  },
+  {
+   "kaynak": "elitepvpers — [RELEASE] Mobware Multihack - GF (5149223)",
+   "url": "https://www.elitepvpers.com/forum/metin2-hacks-bots-cheats-exploits-macros/5149223-release-mobware-multihack-gf.html",
+   "durum": "Cloudflare insan doğrulaması",
+   "deger": "MOB orijinal eki + sürüm geçmişi"
+  },
+  {
+   "kaynak": "elitepvpers — [RODNIA] Singularity Multihack (5248669)",
+   "url": "https://www.elitepvpers.com/forum/metin2-hacks-bots-cheats-exploits-macros/5248669-free-release-rodnia-singularity-multihack.html",
+   "durum": "Cloudflare insan doğrulaması",
+   "deger": "SING orijinal eki (\"Xenos ile enjekte\" talimatı — host = oyun istemcisi)"
+  },
+  {
+   "kaynak": "metin2hub — MOBWARE UPDATED (3096)",
+   "url": "https://metin2hub.com/threads/mobware-updated-only-gameforge.3096",
+   "durum": "Cloudflare",
+   "deger": "MOB güncel sürüm ailesi"
+  },
+  {
+   "kaynak": "archive.org — Metin2 Client Collection (metin2-clients, 94.9GB, 111 istemci)",
+   "url": "https://archive.org/details/metin2-clients",
+   "durum": "Koleksiyon VAR; sandbox ağından doğrudan erişim reddedildi (bağlantı refused)",
+   "deger": "HOST EXE (metin2client.bin) kaynağı — 2005-2023 arası; MOB hedefi için 2023 SetupFull stub var (572KB çevrimiçi kurucu); SING hedefi (Rodnia) koleksiyonda YOK"
+  },
+  {
+   "kaynak": "metin2.download / metin2.dev Official Client Collection",
+   "url": "https://metin2.dev/topic/23501-official-client-collection",
+   "durum": "Cloudflare",
+   "deger": "GF istemci binarileri (MOB hedefi için sürüm eşleştirme)"
+  }
+ ],
+ "operator_alisveris_listesi": [
+  "1) UC oturumuyla mobware-metin2.dll (id=40993) indir → upload/",
+  "2) elitepvpers oturumuyla Singularity (5248669) + Mobware (5149223) ekleri → upload/",
+  "3) GF 2023 istemcisi (metin2.download veya Gameforge kurucusu) — metin2client.bin çıkar (MOB el-sıkışması 0x042bb869 = 0x400000+0x2bb869 sürüm-duyarlı)",
+  "4) Rodnia istemcisi (rodnia.to / Discord) — SING el-sıkışma adresinin sürüm eşleşmesi"
+ ],
+ "not": "Host EXE bulunduğunda ilk işlem: 0x42bb869 (VE 0x4xxxxxx bölgesi) statik analiz — el-sıkışma protokolünün host tarafı (V388 mini-host bulgusunun tamamlayıcısı). Sürüm eşleşmesi kritik: yanlış sürümde 0x2bb869 anlamsız bayta düşer."
+}

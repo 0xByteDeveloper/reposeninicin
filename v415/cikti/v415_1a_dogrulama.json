@@ -1,0 +1,17 @@
+{
+ "adim": 360,
+ "temiz_adim": 299,
+ "toplam_uyumsuzluk": 145,
+ "delta_keylog_eslesme": 360,
+ "k_hesap": "0xf3faa6e0",
+ "k_beklenen": "0xf3faa6e0",
+ "birebir": true,
+ "iz_gecisi_talimat": 14,
+ "iz_gecisi_aile": {
+  "shrd": 7,
+  "adc": 3,
+  "rcl": 2,
+  "rcr": 2
+ },
+ "stale_adim": 359
+}

@@ -1,0 +1,15 @@
+{
+ "yuruyus1": {
+  "pencere": [
+   67079,
+   70855
+  ],
+  "talimat": 3777,
+  "hata": 17,
+  "iz_gecisi": 296,
+  "ebx_son": "0xd2b25e32",
+  "esi_son": "0x10bf925b"
+ },
+ "fetch": 134,
+ "dispatch": 78
+}

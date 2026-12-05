@@ -1,0 +1,37 @@
+{
+ "gorev_1_atfuzyon": {
+  "motor": "v415_1a_boru_motoru.py — iz-doğrulamalı geri-dilim replay (360/360 KESİN)",
+  "duyarlilik": "v415_1a2_duyarlilik.py — soy analizi (kırılgan 0)",
+  "etki_haritasi": "v415_1b_etkiharitasi.py — 9 REKEY, 31 etkili adım, 100 bayt",
+  "taramalar": "v415_1b_tarama.py (tek-bayt 0 hit; aynı-fetch 0 hit; ε-MITM 0; derleyici 0 uyumsuzluk) · v415_1b2_kesin_cift.py (çapraz-fetch kesin — TAMAMLANDI)",
+  "sertifika": "v415m1/m2/m3 MEMPATCH koşuları — üç granülarite birebir",
+  "cikti": [
+   "v415_1a_boru_programlari.json",
+   "v415_1a_dogrulama.json",
+   "v415_1a2_duyarlilik.json",
+   "v415_1b_etki_haritasi.json",
+   "v415_1b_tarama_ozet.json",
+   "v415_1b_tekbayt_tablo.json",
+   "v415_1b2_kesin_cift.json"
+  ]
+ },
+ "gorev_2_gecis_devirtu": {
+  "anatomi": "v415_2a_yuruyus_anatomi.py — 199/199 üç-katman özdeşlik",
+  "replay": "v415_2b_gecis_replay.py — mikro-izle tam replay (son durum birebir) + kayıt kataloğu (134 fetch, 78 dispatch)",
+  "mikro_kosu": "v415t1 (1M bütçe tam iz) — init+4 yürüyüş+makine+crc_write",
+  "makine": "16.901 talimat saf-yığın makinesi; param üretimi bölge-fazında (#551k); +20.697 kadansı yerinde",
+  "cikti": [
+   "v415_2a_yuruyus_anatomi.json",
+   "v415_2b_kayit_katalogu.json",
+   "v415_2b_replay_sonuc.json"
+  ]
+ },
+ "gorev_3_sing_aynasi": "V414 s4 ile KAPANDI (kayıda alındı)",
+ "gorev_4_av": {
+  "rapor": "v415_4a_av_raporu.json — hedef kimlikleri + kaynak listesi + operator alışveriş listesi; Joe 1413717: 6. kez 403"
+ },
+ "gorev_5_denetim": {
+  "rapor": "v415_5a_sutun_denetimi.json — 7 betik sınıflandı, nicel sonuçlar ayakta"
+ },
+ "tarama_suruyor": false
+}

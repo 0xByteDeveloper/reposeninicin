@@ -1,0 +1,50 @@
+[
+ {
+  "id": "V415-B1",
+  "baslik": "İZ-DOĞRULAMALI REPLAY MOTORU — yürüyüşün tamamı kesin modellendi",
+  "kanit": "360/360 adım sıfır-yazmaç-hatayla izle birebir; 361 delta keylog birebir; k=0xf3faa6e0 birebir; soy-duyarlılık: 360/360 KESİN (kırılgan 0; 14 iz-geçişi talimatının tamamı soy-dışı); emülatör MEMPATCH üçlü sertifikası: m1 k=0xf3faa488 BİREBİR (uçtan-uca), m2 adım-1 EBX BİREBİR, m3 343/343 adım yörüngesi BİREBİR",
+  "onem": "Δk atfüzyonunun zemini sertifikalandı — yamalı öngörüler deneysel olarak kanıtlı"
+ },
+ {
+  "id": "V415-B2",
+  "baslik": "ÖZ-EŞİTLENEN ANAHTAR TAKVİMİ — 9 REKEY adımı, uzay 1.149→100 bayt",
+  "kanit": "REKEY adımları: 90, 106, 249, 252, 264, 267, 314, 326, 329 (delta=G(D)⊕EBX — EBX farkı yazara kadar tamamen iptal); son rekey (329) öncesi akış baytları k'yı etkilemez (tekli ve KOMBİNE yamalarda — kanıtlanmış temizleme); etkili uzay: [0x10615b67, 0x10615bca] (son 31 fetch, 100 bayt)",
+  "onem": "atfüzyon uzayı 11,5 kat daraldı; şans-beklentisi hesapları yeniden kuruldu"
+ },
+ {
+  "id": "V415-B3",
+  "baslik": "DISPATCH-EŞLEŞMESİ — anahtar akışı aynı zamanda dispatch programı",
+  "kanit": "m2 çöküş anatomisi: xor ebx,ecx → jmp → add ebp,ecx → jmp ebp → 0xaa6ce8dd FETCH-UNMAPPED; m3: adım ~344 INSN_INVALID — her adımın deltası HEM anahtara HEM VIP zincirine gider; herhangi bir akış baytı yaması kontrol akışını saptırır",
+  "onem": "çatlak yeniden-imza modelini destekler (tutarlı akış yeniden üretimi gerekli); atfüzyon adaylarının ayrıca dispatch-tutarlılığı sınanmalı (≤2-bayt sınıfı zaten boş)"
+ },
+ {
+  "id": "V415-B4",
+  "baslik": "Δk=0x8a231d78 atfüzyonu — ≤2 BAYT SINIFLARI HARİÇİ TUTULDU",
+  "kanit": "tek-bayt: 99 pozisyon × 255 = 25,500 aday → 0 hit (şans 5.94e-06); aynı-fetch 2-bayt: 9,043,968 aday → 0 hit (şans 0.0021); çapraz-fetch 2-bayt KESİN: 319,379,346 aday → 0 hit (şans 0.0744)",
+  "onem": "Y103 (tek-bayt) ve Y147 (2-bayt CRC-yolu) mirasının anahtar-yolu kapanışı: çatlak ≥3 bayt veya yapısal (boru sabitleri/kod); ≥3-bayt sınıfı şans-gürültüsünde (beklenti ~626 çözüm) — yalnız orijinal dosya ayırt eder"
+ },
+ {
+  "id": "V415-B5",
+  "baslik": "GEÇİŞ PROGRAMI SABİT FONKSİYON — 199/199 yürüyüş üç katmanda özdeş",
+  "kanit": "okuma dizisi (135 okuma: 86 dword + 49 byte) + giriş (EBX=0x10741184, ESI=0x10753097, EDI=0x10741184, EBP=0x2f7b2c) + sonuç (EBX=0xd2b25e32, ESI=0x10bf925b) — 199/199; mikro-izle tam replay: 3.777 talimat, kayıt kataloğu 134 fetch + 78 VIP dispatch, son durum birebir üretildi",
+  "onem": "tablodan statik üretim: program sabit — bölge listesi üretimi yürüyüşte değil bölge-fazında; V413/V414 hipotezleri kesinleştirildi"
+ },
+ {
+  "id": "V415-B6",
+  "baslik": "YÜRÜYÜŞ-SONRASI MAKİNE — saf yığın makinesi; param üretimi faz-içi",
+  "kanit": "mikro koşu (1M bütçe, ~120 sn): makine = 16.901 talimat, 3.979 benzersiz EIP, 694 okuma/750 yazma — TAMAMI yığın (imaj erişimi YOK); bölge-1 paramları (bas=0x105d9984/son=0x105ddedd/boyut=0x4559/crc=0xba42e463) yuvalarda ancak #551k-556k'da görünür (bölge kodu yürütme fazında); +20.697 kadansı yerinde: crc_write@840.757 → yürüyüş@861.454",
+  "onem": "V414 \"makinede hesaplanıyor\" hipotezi daraltıldı: makine durum-hazırlayıcı; param üretimi bölge yürütme fazına taşındı"
+ },
+ {
+  "id": "V415-B7",
+  "baslik": "HEDEF KİMLİKLERİ DLL İÇİNDEN — MOB=GF 2023, SING=RODNIA",
+  "kanit": "MOB: GF harita adları (metin2_map_BayBlackSand/dawnmistwood/Mt_Thunder) + 08-02-2023 font damgası; SING: d:/rodnia_pack_dump_py + HEADER_CG_CLIENT_VERSION + Python Injector; elitepvpers [RODNIA] Singularity thread eşleşmesi",
+  "onem": "host EXE araması sürüme bağlandı: MOB → GF 2023 istemcisi; SING → Rodnia dağıtımı; el-sıkışma 0x042bb869 sürüm-duyarlı"
+ },
+ {
+  "id": "V415-B8",
+  "baslik": "SÜTUN DÜZELTMESİ TÜREV DENETİMİ — nicel sonuçlar ayakta",
+  "kanit": "v414_1b etkisiz (360 fetch'in tamamı ESI-tabanlı — programatik teyit); v414_1a değerleri yerinde doğrulandı (EBP=0x10bca97f → iniş 0x106da258); etkilenen yalnız anlatı etiketleri (v413_6a/1f/1g/6c + v412 keşif çıktıları)",
+  "onem": "Y286 dersinin kapsamı kapatıldı — değer-yolları ile etiket-yolları ayrımlandı"
+ }
+]

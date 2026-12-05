@@ -1,0 +1,45 @@
+{
+ "duzeltme": "tamiz sütunları (kaynak): insn, eip, eax, ebx, ecx, edx, esi, edi, ESP, EBP — v413_6a p[7]=EBP/p[8]=ESP etiketlemesi TERSDİ (V414 bulgusu)",
+ "etkilenen_betikler": [
+  {
+   "betik": "v413_6a_vm_adimlar.py",
+   "etki": "etiket kaynağı — \"ESP=akış imleci\" iddiası aslında EBP=VIP, \"EBP=VM yığın\" aslında ESP=gerçek yığın",
+   "hukum": "MEKANİZM Doğru, YAZMAÇ ADI düzeltildi — türevler yeniden okunmalı"
+  },
+  {
+   "betik": "v413_1f_fetch_envanter.py",
+   "etki": "unpack edi/ebp/esp sırası — ebp/esp değerleri takas",
+   "hukum": "fetch envanteri ESI/EDI tabanlıydı; EBP/ESP alanları etiket-dışı — sonuçlar ayakta"
+  },
+  {
+   "betik": "v413_1g_fetch_mekanizma.py",
+   "etki": "\"ESP = akış imleci (0x10702f55)\" dersi — değer aslında EBP",
+   "hukum": "mekanizma (imleç-yazmacı + [reg+idx] fetch) doğru; imleç yazmacı EBP olarak düzeltildi"
+  },
+  {
+   "betik": "v413_6c_adim_semantik.py",
+   "etki": "IMLEC olayları 'esp,ecx' olarak etiketlendi — talimatlar aslında add ebp,ecx",
+   "hukum": "IMLEC olay akışı geçerli (VIP ilerlemesi); yazmaç etiketi düzeltildi"
+  },
+  {
+   "betik": "v412_1g/1h/1j",
+   "etki": "keşif çıktılarındaki EBP=/ESP= etiketleri takas",
+   "hukum": "nicel sonuçlara (ring/EIP analizi) etki etmedi — yalnız çıktı etiketleri"
+  },
+  {
+   "betik": "v414_1b_yuruyus_akisi.py",
+   "etki": "REG_IDX 'ebp':7/'esp':8 — takas",
+   "hukum": "ETKİSİZ: 360 fetchin TAMAMI ESI-tabanlı (v415 programatik teyit) — EA hesapları doğru"
+  },
+  {
+   "betik": "v414_1a_hukum_zinciri.py",
+   "etki": "regs[7] 'ebp' olarak okundu",
+   "hukum": "ETKİSİZ: değerler yerinde doğrulandı — hüküm anında EBP=0x10bca97f, ESP=0x002f705c, iniş 0x106da258 (v415 yerinde yeniden okuma)"
+  }
+ ],
+ "v415_yerinde_dogrulama": {
+  "hukum_penceresi": "#128,096,435-465 doğru sütunlarla yeniden okundu: EBP=0x10bca97f (VIP) → add ebp,ecx → EBP=0x106da258 (FAIL iniş) — V414 rapor değerlerinin tamamı geçerli",
+  "v415_motor": "doğru sütunlarla: 360/360 delta keylog birebir + k=0xf3faa6e0 birebir",
+  "genel_hukum": "Etiket hatası KOPYALAMA kaynaklıydı (v413_6a); tüm NİCEL sonuçlar (deltalar, anahtarlar, inişler, VIP zincirleri) doğru yazmaç değerleriyle üretilmişti — yalnız anlatı etiketleri düzeltildi"
+ }
+}
