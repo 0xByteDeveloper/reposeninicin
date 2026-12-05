@@ -3291,3 +3291,95 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Kanıt: 101 site × 101 farklı tablo; üç iz-tablosunun üçü de listede.
 - Ders: iz-tabanlı sayıları daima "≥ alt sınır" olarak raporla; mimari ölçek iddiası
   için deseni statik tarayıp iki sayıyı (site, tekil-tablo) birlikte ver.
+
+## YÖNTEM Y236 — "RASTGELE" TABLO AİLESİNDE TEK-MASTER TESTİ (S[i]^S[0] NORMALİZASYONU)
+- Sorun: V406, 101 farklı 256-girişli "rastgele dword" tablosu görmüştü ("101
+  anahtar-çizelgesi"); tablolar bağımsız rastgele sanılıyordu.
+- Çare: tablo çiftlerinde XOR-delta testi yap (B[i] == A[i] ^ d, sabit d?); d =
+  A[0]^B[0] bulunca her tabloyu S'[i] = S[i] ^ S[i-indekson0] ile normalize et —
+  TÜM tablolar tek master'a indirgeniyorsa aile TEK işlevin site-başı maskeli
+  kopyalarıdır; maske = tablo[0] ve tüketicideki `xor KEY, sabit` talimatındaki
+  sabit tam olarak bu maske → runtime'da maske İPTAL ediliyor (S[0]-kanunu).
+- Kanıt: MOB 200/200 tablo + SING 202-2 → hepsi normalize-sonrası BİREBİR aynı
+  master; master = STANDART CRC-32 tablosu (poli 0xEDB88320, 256/256 giriş);
+  MOB master == SING master; S[0]-kanunu 160/160 görünür durumda doğru.
+- Ders: "her biri farklı rastgele" görünen tablo ailelerinde önce anahtar-girdi
+  normalizasyonu dene (ilk girişe XOR'la); tüketici sabitiyle tablo[0]'ın
+  eşitliği AİLE-YAPISI kanunudur — bir kez doğrulanınca aile tamamıyla çözülür.
+
+## YÖNTEM Y237 — DISPATCH MI CRC MI? LOOKUP SONUCUNUN AKİBETİNE BAK
+- Sorun: `movzx r,[eax]; xor r,KEY; and r,0xff; mov r,[r*4+TABLO]` deseni
+  "yorumlayıcı dispatch" okundu (V406 Görev 3 hükümü); oysa lookup sonrası
+  `jmp sabit-adres` geliyorsa ve sabit-adres'te `shr KEY,8; xor KEY,r; dec CT;
+  jne fetch` varsa bu TABLO-SÜRÜKLÜ CRC döngüsüdür — opcode seçimi YOK.
+- Çare: lookup'un SONRASI statik çözümlenir: (a) jmp/call REG → gerçek dispatch;
+  (b) akümülatör katlama (shr/xor/dec/jne) → CRC/hash; (c) karşılaştırma →
+  tablo-doğrulama. 16-talimat adım = döngü gövdesi uzunluğu (dispatch hızı değil).
+- Kanıt: 0x10721d6d zinciri → 0x105813c2 (shr ecx,8; xor ecx,esi; xor ecx,S0;
+  dec edx) → 0x106141d9 (jne geri): CRC-32; canlı 31/31 bölge zincir-TAM,
+  depolanan değer zlib.crc32(bölge, 0xFFFFFFFF) ile birebir.
+- Ders: "fetch-deşifre-tablo" üçlüsü yorumlayıcı imzası DEĞİLDİR; sonuç yazmacın
+  akıbeti (jmp-reg / akümülatör / cmp) türlendirmeyi belirler.
+
+## YÖNTEM Y238 — EIP-EŞLEŞMELİ VERİ-OKUMA KANALI + INSN-PENCERE FİLTRESİ
+- Sorun: adres-pencereli kanal (OKP) yürüyüşün sadece pencere-içi kısmını görür;
+  bütçe-kapsayan bir kanal ise erken fazda kapasite doldurur (300k fetch ilk
+  6M insn'de doldu).
+- Çare: okuma-kancasında EIP'i hedef döngünün fetch talimatıyla eşleştir
+  (adres serbest — imleç nereye giderse); V373_CRCFETCHLO/HI insn penceresi ile
+  geç-faz yürüyüşüne odaklan; yazma-kancasında da aynı EIP eşleşmesi (CRCWRITE)
+  sonuç deposunu verir.
+- Kanıt: v407k erken 21 bölge; v407k2 (LO=109.5M) geç 10 bölge — 75.852-baytlık
+  kayıt-bölgesi [0x106e453e,0x106f6d89) tam sınırlarıyla yakalandı.
+- Ders: bir döngünün DAVRANIŞINI izlemek için adres penceresi değil EIP penceresi
+  aç; kapasite erken doluyorsa insn-filtreyle geç faza kay.
+
+## YÖNTEM Y239 — SONUÇ-YAZMA KAYDI BÖLGE HARİTASI VERİR (EKP = bölge-sonu)
+- Sorun: fetch kanalı kapasiteyle sınırlıyken bile döngünün İŞLEDİĞİ tüm
+  bölgelerin listesi gerekiyordu.
+- Çare: döngü çıkışındaki `mov [ebp], sonuç` talimatında yazma yakala; yazma
+  anındaki EAX (imleç) = bölge SONU+1, değer = CRC → (bölge-sonu, CRC, insn)
+  üçlüsü koşu-boyu cap'siz toplanır (161 bölge).
+- Kanıt: 161 sonucun tamamı [0x2f7b58] slotuna tek-tek yazıldı; bölge-sonları
+  .retard1 [0x10550000,0x10c00320) aralığını döşüyor + PE-başlığı bölgeleri.
+- Ders: işlenen-öğe listesi fetch'lerden değil, sonuç-yazmalarından ucuz ve
+  eksiksiz çıkar.
+
+## YÖNTEM Y240 — PROLOG DOĞRULAMASI KOŞUDAN ÖNCE (Y232'nin kurumsallaşması)
+- Sorun: V406'da GMHA girişi yanlış adresle koşulmuştu (0x10b7fdf3 → 0x10b7fe01
+  düzeltmesi pahalı bir koşudan sonra geldi).
+- Çare: yapay-çağrı hedefleri koşudan ÖNCE bayt-düzeyi çözümlenir: push ebp(55)
+  + junk + mov ebp,esp(8b ec) + sub esp,imm iskeleti + SEED literal'ı aranır;
+  aday talimat-ortasındaysa geriye gerçek girişi bulunur.
+- Kanıt: SING GMHA-eş önerisi 0x10b920ba talimat ortasıydı; gerçek giriş
+  0x10b920b6 (push ebp; mov ebp,esp; ror cl,0x26 junk; sub esp,0x104; push
+  esi/edi; mov edi,eax; lea eax,[ebp-0x104]); GPA-eş 0x1058ed5a prologu MOB
+  0x107180bc'nin aynası + `mov eax,0x343c3dc2` SING SEED literal'ı — koşu
+  öncesi doğrulandı.
+- Ders: "yanlış giriş isim-oku 0 ile ifşa olur" dersi retrospektif olmaktan
+  çıkarılıp ön-koşul listesine alındı: her yapay-çağrı VIP'i önce statik prolog
+  testinden geçer.
+
+## YÖNTEM Y241 — PENCERE-KANALI OLGUYU DEĞİL PENCEREYİ RAPOR EDER
+- Sorun: V406'nın 64-baytlık OKP penceresi yürüyüşü "64 bayt" gösterdi; geniş
+  pencere yürüyüşün HER İKİ ucundan taştı (1.792 okuma = pencere dolu).
+- Çare: pencere-dolu kanaldan ölçü çıkarılmaz; pencere bir kez büyütülür ve
+  taşma yönüne bakılır — taşma her iki uçtaysa olgu pencereden büyük demektir;
+  gerçek ölçü adres-serbest kanalla (Y238) alınır.
+- Kanıt: gerçek bölge 75.852 bayt çıktı (64'ün 1.184 katı); v406 raporundaki
+  "pencere sınırlı olduğundan yürüyüşün tam kapsamı ≥64 bayt" dürüst notu doğru
+  sınırlamaydı, V407 ölçüyü kapattı.
+- Ders: pencere-kanallarında "okuma sayısı == pencere boyu" KIRMIZI BAYRAK —
+  olgu pencere kadar büyük veya daha büyük.
+
+## YÖNTEM Y242 — ÇİFT-GEÇİŞ AYNI-DEĞER TESTİ: DEŞİFRE Mİ OKUMA MI
+- Sorun: aynı adresleri iki kez okuyan yürüyüşün "yerinde-deşifre" mi yoksa
+  deterministik yeniden-okuma mı olduğu belirsizdi.
+- Çare: iki geçişin (adres, boyut, değer) kayıtları karşılaştırılır: değerler
+  ÖZDEŞ ise deşifre yok (salt okuma — doğrulama/sayım); FARKLI ise geçiş-1
+  yazdı (yerinde deşifre) → yazma kanalıyla ara.
+- Kanıt: 0x106ea6aa yürüyüşü iki özdeş geçiş (135/135 adres aynı değer) →
+  deşifre değil çift-okuma; (dword,bayt) kayıtları şifreli kalıyor → akışın
+  deşifresi anahtar-cizelgesi yeniden-oynatımı gerektiriyor (V408).
+- Ders: "iki geçiş" bulgusu tek başına deşifre kanıtı değil; değer-özdeşliği
+  ayırt edici.

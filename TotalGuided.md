@@ -814,3 +814,59 @@ SING üçlü-çözücü haritası, orijinal dosya, fn1×521 süpürme.
 2. SING GMHA/GPA eşdeğerlerinin canlı süpürmesi (0x10b920ba / 0x1058ed5a).
 3. Kayıt-bayt-kodunun deşifresi (0x10721d6d yürüyüşünü izleyip opcode dizisi).
 4. Orijinal dosya (insan oturumu) → Δk bayt-atfı.
+
+---
+
+# V407 — TEK MASTER: MASKELİ CRC-32 · 161-BÖLGE HARİTASI · SING ÜÇLÜSÜ CANLI
+
+## 1. Tablo mimarisi (Görev 1 — V406 revizyonu)
+- Desen-ailesi taraması: MOB 223 ham site → 200 CRC ailesi (100 .retard1 + 100
+  .retard0); SING 202 (101+100+1). V406'nın 101 sayımı tek kodlamanın alt kümesiydi.
+- TEK MASTER KANUNU: tüm tablo çiftleri XOR-delta ilişkili (780/780); normalize
+  S[i]^S[0] sonrası BİREBİR aynı master = STANDART CRC-32 TABLOSU (poli
+  0xEDB88320, 256/256). MOB master == SING master.
+- S[0]-KANUNU: tüketicideki `xor KEY, sabit` sabiti == tablo[0] (maske) —
+  MOB 90/90 + SING 70/70 %100; runtime'da maske iptal → her site saf CRC-32:
+  c'=(c>>8)^CRC32[(b^c)&0xff], c0=0, sonuç=~c = zlib.crc32(veri, 0xFFFFFFFF).
+- Anahtar yazmaçlar: EAX/ECX/EDX (EBX 1 istisna); imleç: EAX/ECX/EDX.
+- CRC-dışı kalıntılar: MOB 22 gerçek veri/switch tablosu; SING 2 ikiz-yanılsama
+  (0x1097fc8a — .UzA0/.UzA2 aynı baytlar) + 1 adres tablosu.
+
+## 2. Kayıt desifresi (Görev 3)
+- 0x10721d6d = CRC-32 BÜTÜNLÜK döngüsü (dispatch değil): canlı 31/31 bölge
+  zincir-TAM; depolanan değer zlib ile birebir.
+- 161-bölge bütünlük haritası (CRCWRITE kanalı): sonuçlar [0x2f7b58]'e tek-tek;
+  .retard1 + PE-başlığı; bölge-sonları yazma anındaki EAX'tan okundu.
+- KAYIT-BÖLGESİ: [0x106e453e, 0x106f6d89) = 75.852 bayt (fn2 girişi + 12-dword
+  kayıt + 75KB çevre), CRC=0x06b4bc93, #110.9-112.1M. V406'nın "64 bayt"ı OKP
+  pencere boyuydu.
+- YENİ — GERÇEK SVM AKIŞI: [0x106ea6aa, 0x106ea829) — 76×(dword,bayt) kaydı,
+  77 tekil polimorfik EIP zinciri, taşima-cebirsli deşifre (dword: xor ebx; ror 1;
+  sub 0x31b03663 / bayt: xor bl; ror al,1; …), İKİ ÖZDEŞ geçiş (deşifre değil
+  çift-okuma). EBP +4/kayıt (VM çerçeveleri). Tam deşifre V408'de (xor-anı EBX
+  kanalı gerekiyor).
+
+## 3. SING üç-çözücü canlı (Görev 2)
+- Giriş düzeltmesi KOŞUDAN ÖNCE: GMHA-eş 0x10b920ba→**0x10b920b6** (Y240);
+  GPA-eş 0x1058ed5a ✓ (`mov eax,0x343c3dc2` SING SEED).
+- v407s (δ_sing ✓, 1.313 senaryo): GMHA-eş **1.172/1.172** · GPA-eş **118/118**
+  · fn1-eş sağlama **20/20** — 1.313/1.313 temiz dönüş.
+- fn1es-ctrl ≡ gmhaes-ctrl keystream (c2850a14…) — SING'de de tek KDF + ortak
+  tablo; gpaes-ctrl arg0=MZ ✓.
+
+## 4. Orijinal dosya (Görev 4)
+- Tüm duvarlar sürüyor (UC JS / elitepvpers CF / metin2hub CF / Discord-kapılı);
+  2026 YouTube aynaları mobware değil. İnsan oturumu sınırı değişmedi.
+
+## DERSLER (Y236-Y242)
+Y236 tek-master testi · Y237 dispatch-CRC ayrımı (lookup sonucunun akıbeti) ·
+Y238 EIP-eşleşmeli kanal + insn-pencere · Y239 sonuç-yazma = bölge haritası ·
+Y240 prolog doğrulaması koşu-öncesi · Y241 pencere kanalı olguyu değil pencereyi
+raporlar · Y242 çift-geçiş aynı-değer testi.
+
+## AÇIK SORULAR (V408 gündemi)
+1. SVM akışı [0x106ea6aa+) tam deşifresi: (dword,bayt) semantiği + xor-anı EBX
+   kanalı + 77 zincirin çözücü-ailesiyle eşlemesi.
+2. 161 CRC sonucunun tüketimi: karşılaştırma noktası + Δk bağlantısı.
+3. SING CRC-bölge haritası (MOB'un 161'inin karşılığı).
+4. Orijinal dosya (insan oturumu) → Δk bayt-atfı.

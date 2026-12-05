@@ -1,0 +1,25 @@
+{
+ "istatistik": {
+  "gmhaes": {
+   "tam": 1172,
+   "farkli": 0,
+   "yok": 0
+  },
+  "gpaes": {
+   "tam": 118,
+   "farkli": 0,
+   "yok": 0
+  },
+  "fn1es": {
+   "tam": 20,
+   "farkli": 0,
+   "yok": 0
+  }
+ },
+ "api_dagilimi": {
+  "GetModuleHandleA": 1176,
+  "LoadLibraryA": 21,
+  "GetProcAddress": 119
+ },
+ "senaryo": 1313
+}
