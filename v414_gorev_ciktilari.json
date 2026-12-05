@@ -1,0 +1,46 @@
+{
+ "tur": "V414 görev çıktıları",
+ "kosular": {
+  "v414k1": {
+   "butce": "128,300,000 → doğal bitiş 128,178,817 (5. birebir)",
+   "kanallar": "TRACEREG 110k@#128.05M (91.565 satır) · KEYLOG[127.9M,128.18M]=8.378 · EIPS 52 · YAZP",
+   "sonuc": "hüküm penceresi tam izi: yürüyüş+motor3+hüküm zinciri+fail yolu 0x106da258+mesaj makinesi"
+  },
+  "v414k2": {
+   "butce": "120,600,000",
+   "kanallar": "OKP[0x10741000,0x10741400)=27.885 · OKPREG 27.885 · IZP 15.060 tetik/400k iz",
+   "sonuc": "param tablosu = sabit bölge-geçiş dispatch programı; +20.697 düzenliliği 196/196; ilk kayıt decode zinciri tam"
+  },
+  "v414s3": {
+   "butce": "141,400,000 → kapı #141,307,785 (v412s3 birebir) + crash 142,988,310",
+   "kanallar": "TRACEREG 215k@#141.1M (207.785 satır) · KEYLOG 7.653 · YAZP",
+   "sonuc": "SING hüküm zinciri tam: k=0x8128c1fc, delta 0x0057a4af → fail 0x10a9ce68 → NtRaiseHardError; tasarım iniş 0x042bb869"
+  },
+  "v414k4": {
+   "butce": "128,300,000 → mesajsız bitiş #128,102,513",
+   "cesitleme": "REGPATCH EBX^=0x8a231d78@128066700 (tutarlı-durum)",
+   "sonuc": "★ BYPASS: cmp ECX=0x5c454bb9 doğal geçti; iniş 0x042bb869 el-sıkışma; 'File corrupted!' YOK; post-el-sıkışma NULL dönüş + sıfır-kayma → yapısal tavan"
+  },
+  "v414s4": {
+   "butce": "141,400,000 → #142,980,964 (UC_ERR_INSN_INVALID @0x002f7fb4)",
+   "cesistleme": "REGPATCH EBX^=0x862a063d@141307685 (SING tutarlı-durum)",
+   "sonuc": "★ SING BYPASS AMPİRİK: EBX 0x8128c1fc→0x0702c7c1 (tasarım); delta 0xf3d98eb0; EL-SIKIŞMA 0x042bb869 @#141,307,707 (v403s öngörüsü adres+talimat-no BİREBİR); NtRaiseHardError HİÇ OLMADI; kapı sonrası 1,67M talimat SEH-devamı (ret→0x2f78e0→handler 0x101d51a0) — API çağrısı YOK, payload aktivasyonu yok — DLL-dışı tavan SING için de kanıtlı"
+  }
+ },
+ "gorev_1_hukum_kaynagi": {
+  "sonuc": "KAPANDI: hüküm karşılaştırması kimliği = w⊕k → sub/rol/not → sahte-cmp 0x5c454bb9 → GERÇEK tüketim add ebp,ecx (VIP iniş seçimi); biriktirici = M2/M3 [slot]+[slot+4] ADD (ikisi de geçiyor — V412); anahtar formülü k=0x10615fe0⊕XOR(361 delta) birebir; w statik sabit; sapma %100 anahtarda (Δk=0x8a231d78 = çatlak imzası, akış [0x10615b63,0x10615fe0) bölge-136 içinde yeniden-imzalı)",
+  "bypass_noktasi": "güvenli pencere [128,066,654, 128,096,460) — tek 32-bit REGPATCH yeterli"
+ },
+ "gorev_2_bypass": {
+  "sonuc": "ÇALIŞTI (k4 MOB + s4 SING): tutarlı-durum üretimi — MOB: cmp doğal geçiş + iniş 0x042bb869 + mesaj yok + NULL dönüş; SING: iniş 0x042bb869 @#141,307,707 birebir + NtRaiseHardError yok + SEH-devamı. İki DLL de: OK-yolu DLL-dışı tek-yönlü — payload host EXE gerektirir (Y157 + doğrudan gözlem ×2)."
+ },
+ "gorev_3_param_tablosu": {
+  "sonuc": "DÜZELTME + YAPISAL ÇÖZÜM: tablo = sabit bölge-geçiş dispatch programı (80×5B kayıt; 198 özdeş yürüyüş; +20,697 düzenliliği 196/196); ilk kayıt decode'u tam (anahtar=imleç; ror1/sub/bswap/dec borusu); baskın boru ailesi (+0x43cb2bf6/rol1/inc); VIP zinciri karşılaştırma sitelerinden geçer. Bölge parametreleri yürüyüş-sonrası makinede VM-yuva durumundan hesaplanır — statik üretim = v380 motoru."
+ },
+ "gorev_4_sing_kapi": {
+  "sonuc": "TAM + AMPİRİK: k=0x8128c1fc, Δk_sing=0x862a063d; doğal iniş 0x10a9ce68→NtRaiseHardError; s4 bypass: tasarım iniş 0x042bb869 @#141,307,707 BİREBİR (v403s öngörüsü), mesaj yok, SEH-devamı 1,67M talimat sonra ölüm — yapısal tavan SING için de kanıtlandı."
+ },
+ "gorev_5_orijinal_dosya": {
+  "sonuc": "Joe Sandbox 1413717 → 5. kez 403 (curl bu tur). İnsan-oturumu zorunlu; Δk bayt-atfüzyonu (tam-bilgili MITM, v414_1b verisiyle) oturumdan bağımsız hazırlanabilir durumda."
+ }
+}

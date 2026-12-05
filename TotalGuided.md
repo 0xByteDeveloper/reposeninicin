@@ -1220,3 +1220,50 @@ Y263 VA→ofset bölüm-eşleme (RAW-düzen dökümler; disasm çöpü = eşleme
 3. Param tablosu [0x10741180+) kayıt-çözümü → 197 bölgenin statik üretimi.
 4. SING kapı-öncesi karar zinciri (NtRaiseHardError'ı besleyen yuva).
 5. Orijinal dosya insan-oturumu (Joe 403 devam).
+
+---
+
+## V414 — HÜKÜM KAPANDI + BYPASS ÇALIŞTI + TABLO DÜZELTMESİ (2026-12-06)
+
+**Koşular:** k1 hüküm-penceresi tam izi (91.565 satır, #128.05M-#128.14M) ·
+k2 param-tablosu fetch izi (OKP 27.885 + IZP 400k) · s3 SING kapı-öncesi izi
+(207.785 satır) · k4 Δk-bypass (mesajsız bitiş!) · s4 SING-bypass aynası.
+
+1. **Hüküm kaynağı KAPANDI:** yürüyüş (reset 0x10615fe0 + 360 saf-XOR,
+   formül birebir) → motor_3 (statik-CRC birebir) → zincir (w statik sabit;
+   sahte-cmp; gerçek tüketim add ebp,ecx) → FAIL iniş 0x106da258. Δk=
+   0x8a231d78 = çatlak imzası (akış bölge-136 içinde, CRC yeniden-imzalı).
+2. **Bypass ÇALIŞTI (k4):** EBX^=Δk @#128,066,700 → cmp doğal geçti (ECX=
+   0x5c454bb9) → iniş 0x042bb869 el-sıkışma → **"File corrupted!" YOK**.
+   Post-el-sıkışma: ret→NULL→sıfır-kayma → DLL-dışı tek-yönlü çıkış kanıtı.
+3. **Param tablosu düzeltmesi:** 400B = SABİT bölge-geçiş dispatch programı
+   (80×5B; 198 özdeş yürüyüş; crc_write→+20.697→yürüyüş 196/196). İlk kayıt
+   decode: anahtar=imleç; ror1/sub/bswap/dec borusu. Bölge parametreleri
+   yürüyüş-sonrası makinede VM-yuvalarından.
+4. **SING kapı anatomisi + AMPİRİK BYPASS (s4):** k=0x8128c1fc; boru
+   +0x3e3939ae/^0x1c005f1f/+0x69c66569/rol24; doğal iniş 0x10a9ce68→
+   NtRaiseHardError; s4: EBX→0x0702c7c1, delta 0xf3d98eb0, **el-sıkışma
+   0x042bb869 @#141,307,707 (v403s öngörüsü birebir)**, NtRaiseHardError HİÇ
+   OLMADI; post-el-sıkışma SEH-devamı 1,67M talimat → tavan SING için de kanıtlı.
+5. **İz format düzeltmesi:** sütunlar ...EDI, ESP, EBP (v413_6a tersdi) →
+   EBP=VIP. Determinizm 5. kez. Joe 5. kez 403.
+
+## Kanıt Zinciri (yeni dersler Y281-Y286)
+- Y281 yürüyüş-formülü yeniden-oynatım kanıtı
+- Y282 güvenli-pencere bypass kanıtı
+- Y283 post-el-sıkışma NULL-yorumu (ret hedefi + sıfır-kayma)
+- Y284 sabit-program tanısı (giriş-durumu özdeşliği)
+- Y285 sabit-ofset olay-zincirlemesi (+20.697, 196/196)
+- Y286 iz sütun etiketlerinin kaynak-doğrulaması
+
+## Tamamlanma (V413 → V414)
+- MOB %74,6 → **%78,2** · SING %65,1 → **%67,1** · GENEL %70,0 → **%73,8**
+- Katman-1 (koruma): MOB ~%100 · SING ~%99,5 — DLL-taraflı RE tavanına ulaşıldı.
+- En büyük kalan: post-OEP payload (~%18 etkin) — YAPISAL: host EXE + oyun
+  süreci gerekli (k4 NULL-dönüş kanıtı + Y157).
+
+## V415 Önerisi
+1. Δk bayt-atfüzyonu — tam-bilgili MITM (v414_1b'nin 361 delta kaydıyla).
+2. Geçiş programının 80 kayıt tam devirtü + parametre üretim makinesi.
+4. Host EXE / orijinal dosya insan-oturumu (Joe 1413717).
+5. v413_6a sütun düzeltmesinin türev analizlere uygulanması.

@@ -1,0 +1,26 @@
+{
+ "tur": "V414-3a: SING kapı-öncesi karar penceresi (NtRaiseHardError yuva zinciri)",
+ "kaynak": "v414s3 tam iz (#141.1M-#141.308M) + keylog 7.653 EBX değişimi",
+ "sing_verdict_zinciri": {
+  "kullanilan_anahtar_olusum": "#141,307,683 xor bl,cl @0x10ba124a → k=0x8128c1fc",
+  "verdict_kullanim": "#141,307,692 xor edx,ebx @0x10ba1264",
+  "verdict_fetch": "mov edx,[esi] @0x10ba125b — ESI=0x1070ec39, D=0x328c1d26 (SING anahtar-malzeme akışı)",
+  "boru_hatti": "D^k=0xb3a4dcda → +0x3e3939ae=0xf1de1688 → ^0x1c005f1f=0xedde4997 → +0x69c66569=0x57a4af00 → rol24 → delta",
+  "dogal_delta": "0x0057a4af → iniş 0x105229b9+0x0057a4af = 0x10a9ce68 (FAIL yolu)",
+  "fail_yolu": "0x10a9ce68 → 78 talimat → NtRaiseHardError(0x50000018) @#141,307,785 (arg-itme EAX 6→0, EBX 4→0, EAX=0x50000018, EDX=0x7ffe0300, ntdll 0x77c166b2)",
+  "tasarim_delta": "0xf3d98eb0 (k_design=0x0702c7c1 ile) → iniş 0x105229b9+0xf3d98eb0 = 0x042bb869 (host el-sıkışma)",
+  "delta_k_sing": "0x862a063d (k_gözlenen ^ k_tasarım) — v403s öngörüsü birebir teyit",
+  "onceki_dispatch_ornek": {
+   "delta": "0xffa7d01b",
+   "boru": "^ebx → rol6 → neg → ^0x76e0fac → inc → ror9 → dec → not",
+   "kullanım": "xor ebx,eax + add ebp,eax @0x10acf94a/951"
+  }
+ },
+ "mimari": "MOB aynası: fetch ^ k → site-özel boru → delta → xor ebx (anahtar evrimi) + add ebp/esi (VIP seçimi) → push ebp;ret / jmp esi (dispatch). SING diyalektinde anahtar evrimi dispatch ile iç içe (MOB'in ayrık yürüyüş penceresi yok); VIP = ESI/EBP site-bazlı.",
+ "yuva_zinciri": "kapı öncesi ~30 dispatch adımı (#141,307,381-#141,307,707) — her biri 5-bayt (dword,byte) kayıt tüketir; akış ESI 0x1070ec38+ yukarı yürünür",
+ "kanitlar": {
+  "cmp_karsilastirmasi_yok": "MOB'deki gibi sahte cmp yok — SING'de delta-toplama (add ebp,edx) doğrudan iniş seçiyor; koşullu karar dalı yok (V412 bulgusuyla tutarlı)",
+  "determinizm": "kapı #141,307,785 birebir (v412s3 = v414s3)",
+  "s4_bypass_ongorusu": "REGPATCH EBX^=0x862a063d @#141,307,685 → delta 0xf3d98eb0 → 0x042bb869 (s4 koşusuyla doğrulanıyor)"
+ }
+}

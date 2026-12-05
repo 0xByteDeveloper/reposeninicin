@@ -3848,3 +3848,63 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   + dispatch tablosunun sessizleşmesi bu yolla bulundu.
 - Ders: eski koşu arşivleri 'ücretsiz koşu'lardır — sayaç-diff, pencere-içi
   yeni koşu yapmadan coğrafya çıkarır.
+
+## YÖNTEM Y281 — YÜRÜYÜŞ-FORMÜL DOĞRULAMA PROTOKOLÜ (tek izden formül kanıtı) (V414)
+- Hipotez-formülü (k = reset ⊕ XOR(deltalar)) iz-verisiyle yeniden oynat:
+  keylog'dan reset (mov ebx,REG @EIP) + tüm EBX değişimlerini sırayla XOR'la
+  → hesap k, izlenen k ile BİREBİR karşılaştır. V414: 0x10615fe0 ⊕ XOR(361
+  delta) = 0xf3faa6e0 birebir.
+- Yürüyüşün VERİ KAYNAĞI ayrıca kanıtlanmalı: her EBX-güncellemesinin geriye
+  48-talimat diliminde son imaj-fetch'i bul (etkin adres = yazmaçtan) →
+  360/361 fetch anahtar-akışından çıktı → 'zehir akışın kendisinde' tek izle
+  teyit.
+- Ders: bir formül hipotezinin en güçlü kanıtı YENİDEN-OYNATIMDIR (forward
+  replay); tek bir tam-yazmaç izi, keylog+fetch+disasm üçlüsüyle hem formülü
+  hem veri-kaynağını aynı anda kapatır.
+
+## YÖNTEM Y282 — TUTARLI-DURUM BYPASS'ININ GÜVENLİ-PENCERE KANITI (V414)
+- Yamayı uygulamadan ÖNCE hedef yazmacın 'dokunulmazlık penceresini' kanıtla:
+  keylog'da [yürüyüş-sonu, hüküm-kullanımı] aralığında hedef yazmacı değişteren
+  talimatların listesi → yalnız hüküm xor'u ise pencere GÜVENLİ.
+- V414: EBX penceresi [128,066,654, 128,096,460) — 2 değişim (yürüyüş-sonu +
+  hüküm xor'u) → REGPATCH @128,066,700 tek-atımlık XOR yeterli; cmp doğal
+  geçer, iniş tasarım el-sıkışması olur, mesaj hiç doğmaz.
+- Ders: 'tutarlı durum' = yamanın sistemın kendi durağanlığında oturması;
+  pencere-kanıtı olmadan uygulanan yama, VFORCE-a'daki gibi konum-diverjansına
+  düşer (Y59 ile birleşik).
+
+## YÖNTEM Y283 — POST-EL-SIKIŞMA NULL-YORUMU: ret hedefi + sıfır-kayma okuması (V414)
+- El-sıkışma (DLL-dışı iniş) sonrası akış ölünce: (1) ret'in çektiği yığın
+  değerini oku (NULL mu?); (2) ölüm modunu sınıflandır (sıfır-bellek kayması =
+  EIP += 2 deseni; FETCH-UNMAPPED eşiği). V414: [0x2f705c]=0 → 6.022× add
+  [eax],al → 0x3000 duvarı = 'host yok' değil 'host TAZE BAĞLAM veriyor'.
+- Y92'nin ('çöküş adresini modül-haritasıyla yorumla') uzantısı: çöküşün
+  İÇERİĞİ (ne yürütülerek öldü) protokol hakkında bilgi taşır.
+- Ders: bypass sonrası ölüm bir başarısızlık değil GÖZLEMDİR — ölüm zincirinin
+  kendisi el-sıkışmanın tek-yönlülüğünü kanıtlar.
+
+## YÖNTEM Y284 — SABİT-PROGRAM TANIMA: giriş-durumu özdeşlik testi (V414)
+- 'Tablo = parametre dizisi mi, sabit program mı?' ayrımı: tabloyu yürüyen
+  her tekrarın GİRİŞ yazmaç durumunu karşılaştır. 198/198 özdeş giriş (EBX=
+  imleç, ESI=sabit VIP) → yürüyüş her seferinde AYNI programı çözüyor;
+  bölge-farklılığı yürüyüş-dışı durumda (VM yuvaları) taşınıyor.
+- Ders: veri-benzerliği (aynı baytların tekrar okunması) tek başına 'parametre
+  tablosu' demez; GİRİŞ DURUMU özdeşse tekrar = sabit program çalıştırmasıdır.
+
+## YÖNTEM Y285 — SABİT-OFSET OLAY-ZİNCİRLEMESİ (+20.697 düzenliliği) (V414)
+- İki olay-ailesi (crc_write'ler ve tablo-yürüyüşleri) arasındaki ofsetleri
+  tam say: 196/196 bölgede crc_write(N) → TAM +20.697 talimat → yürüyüş.
+  Sabit-ofset birebirliği, iki ailenin aynı makinenin sabit fazları olduğunu
+  kanıtlar (bölge-geçiş hattı) ve herhangi bir teoriyi tek istisnayla çürütür.
+- Ders: 'yaklaşık aynı zamanlarda' değil — TAM ofset tablosu çıkar; tek bir
+  sapma bile yapısal hipotezi değiştirir (bu tur: 0 sapma → geçiş-programı
+  modeli kesinleşti).
+
+## YÖNTEM Y286 — İZ SÜTUN ETİKETLERİNİN KAYNAK-DOĞRULAMASI (V414)
+- İz-analiz betiği yazmaç etiketlerini varsayma: emülatörün YAZICI kodunu oku
+  (f-string sütun sırası) + bilinen bir talimatla (mov ebx,esi reset; add
+  ebp,ecx hüküm) ampirik çapraz-kanıtla. V414: tamiz sütunları ...EDI, ESP,
+  EBP — v413_6a'nın 'ebp,esp' etiketi tersdi → V413'ün 'ESP=akış imleci'
+  bulgusu EBP=VIP olarak düzeltildi (fiziksel olgu aynı, etiket değişti).
+- Ders: türev-analiz zincirinin EN BAŞINDA format-sözleşmesi kaynakta
+  doğrulanmalı; etiket hatası tüm aşağı-akış yorumları sessizce ters çevirir.

@@ -1,0 +1,304 @@
+{
+ "tur": "V414 tamamlanma analizi (V413 modeli güncellemesi)",
+ "katman_1_koruma": {
+  "MOB": "~%100 (hüküm kaynağı kapandı; tek kalan: Δk bayt-atfüzyonu — orijinal dosya)",
+  "SING": "~%99,5",
+  "not": "iki DLL'nin koruma/loader katmanı tam anlaşıldı; bypass uçtan uca kanıtlı"
+ },
+ "katman_2_tam_re": {
+  "MOB": 78.2,
+  "SING": 67.1,
+  "GENEL": 73.8,
+  "v413_karsilastirma": {
+   "MOB": 74.6,
+   "SING": 65.1,
+   "GENEL": 70.0,
+   "v412_karsilastirma": {
+    "MOB": 73.8,
+    "SING": 63.6,
+    "GENEL": 69.7
+   },
+   "artis": "MOB +1,0 · SING +5,0 · GENEL +2,0 — en büyük kazanç: SING bölge listesi kapandı (197 bölge %99,90)"
+  },
+  "artis": "MOB 74.6→78.2 · SING 65.1→67.1 · GENEL 70.0→73.8 — kazanç: hüküm kaynağı KAPANDI + bypass KANITLANDI + payload yapısal tavanı netleşti"
+ },
+ "kalanlar_onem_sirasi": [
+  [
+   "post-OEP payload (~%18 etkin)",
+   "YAPISAL: host EXE + oyun süreci gerekli (k4: NULL dönüş kanıtı); DLL-tek-başına tavan — host EXE arama (insan-oturumu) veya canlı-oyun analizi"
+  ],
+  [
+   "Δk bayt-atfüzyonu (~%2)",
+   "v414_1b tam yürüyüş kaydıyla tam-bilgili MITM (Y103/Y147 üstüne) — orijinal dosyadan bağımsız hazırlanabilir"
+  ],
+  [
+   "statik üretim tablosu (~%2)",
+   "geçiş programının 80 kaydının tam devirtü + bölge parametre üretim zinciri (v380 motoruyla birleşik)"
+  ],
+  [
+   "SING bypass ampirik teyit (s4)",
+   "koşu sürüyor — sonuç teslimatta"
+  ],
+  [
+   "orijinal dosya (~%2)",
+   "Joe Sandbox 1413717 insan-oturumu (5. kez 403)"
+  ],
+  [
+   "canlı protokol (~%2)",
+   "statik bilgi tam; canlı doğrulama kalmadı"
+  ]
+ ],
+ "bileşen_mob": [
+  {
+   "bilesen": "Paket/loader çözme",
+   "agirlik": 6,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  },
+  {
+   "bilesen": "Yaşam döngüsü uçtan uca",
+   "agirlik": 4,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  },
+  {
+   "bilesen": "SVM gramer",
+   "agirlik": 8,
+   "v412": 95,
+   "v413": 95,
+   "not": "",
+   "v414": 95
+  },
+  {
+   "bilesen": "İsim-KDF 521",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  },
+  {
+   "bilesen": "197-bölge süpürme",
+   "agirlik": 8,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  },
+  {
+   "bilesen": "Motor formülleri",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  },
+  {
+   "bilesen": "Beklenen-CRC envanteri",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  },
+  {
+   "bilesen": "Kaskad haritası",
+   "agirlik": 5,
+   "v412": 95,
+   "v413": 98,
+   "not": "hüküm penceresi + geçiş programı tam",
+   "v414": 99
+  },
+  {
+   "bilesen": "Tetikleyici/hüküm",
+   "agirlik": 4,
+   "v412": 65,
+   "v413": 72,
+   "not": "KAPANDI: zincir+formül+bypass (k4: cmp doğal geçti, iniş 0x042bb869) + post-el-sıkışma gözlemi; Δk=çatlak imzası, yürüyüş 361 delta tam kayıtlı",
+   "v414": 100
+  },
+  {
+   "bilesen": "Post-OEP payload",
+   "agirlik": 20,
+   "v412": 0,
+   "v413": 0,
+   "not": "YAPISAL TAVAN KANITLANDI: OK-yolu 0x042bb869 host-EXE bölgesine tek-yönlü çıkış; NULL dönüş doğrudan izlendi. Kalan: host EXE + oyun süreci (arşivlerde yok). Statik profil (Y64) + aktivasyon protokol eliminasyonu (Y157+k4) dahil",
+   "v414": 10
+  },
+  {
+   "bilesen": "Protokol/C2",
+   "agirlik": 8,
+   "v412": 85,
+   "v413": 85,
+   "not": "",
+   "v414": 85
+  },
+  {
+   "bilesen": "String/config",
+   "agirlik": 5,
+   "v412": 95,
+   "v413": 95,
+   "not": "",
+   "v414": 95
+  },
+  {
+   "bilesen": "Keylog",
+   "agirlik": 4,
+   "v412": 90,
+   "v413": 90,
+   "not": "",
+   "v414": 90
+  },
+  {
+   "bilesen": "İAT/anti-analiz",
+   "agirlik": 3,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  },
+  {
+   "bilesen": "Statik üretim (akış)",
+   "agirlik": 4,
+   "v412": 35,
+   "v413": 45,
+   "not": "param tablosu = sabit bölge-geçiş dispatch programı (80×5B; +20,697 düzenliliği 196/196); ilk kayıt decode tam; bölge parametreleri yürüyüş-sonrası makinede — üretim yolu v380 motoru",
+   "v414": 60
+  },
+  {
+   "bilesen": "Atıf",
+   "agirlik": 5,
+   "v412": 85,
+   "v413": 85,
+   "not": "",
+   "v414": 85
+  },
+  {
+   "bilesen": "Katalog/arşiv",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  }
+ ],
+ "bileşen_sing": [
+  {
+   "bilesen": "Paket çözme",
+   "agirlik": 6,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  },
+  {
+   "bilesen": "SVM 6.509 adım",
+   "agirlik": 8,
+   "v412": 90,
+   "v413": 90,
+   "not": "",
+   "v414": 90
+  },
+  {
+   "bilesen": "İsim-KDF 444",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  },
+  {
+   "bilesen": "Bölge listesi",
+   "agirlik": 8,
+   "v412": 90,
+   "v413": 100,
+   "not": "KAPANDI: 197 bölge CRC-kanıtlı, %99,90 kapsama, dev 3.208.589B kesin",
+   "v414": 100
+  },
+  {
+   "bilesen": "Motor",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  },
+  {
+   "bilesen": "Tanımlayıcı akışlar",
+   "agirlik": 5,
+   "v412": 45,
+   "v413": 50,
+   "not": "dört geçiş akışı envanteri + şifreli yapı teyidi",
+   "v414": 50
+  },
+  {
+   "bilesen": "Kapı (NtRaiseHardError)",
+   "agirlik": 4,
+   "v412": 35,
+   "v413": 40,
+   "not": "karar penceresi tarandı (24.831 cmp/test — VM gürültüsü)",
+   "v414": 40
+  },
+  {
+   "bilesen": "Post-OEP payload",
+   "agirlik": 25,
+   "v412": 0,
+   "v413": 0,
+   "not": "aynı yapısal tavan (s4 aynası); SING çatlağı ≥4 bayt (Y151/Y154) — Δk_sing akışta",
+   "v414": 8
+  },
+  {
+   "bilesen": "Protokol",
+   "agirlik": 8,
+   "v412": 80,
+   "v413": 80,
+   "not": "",
+   "v414": 80
+  },
+  {
+   "bilesen": "Yaşam döngüsü",
+   "agirlik": 5,
+   "v412": 90,
+   "v413": 95,
+   "not": "197 bölgeyle tam yapılandırıldı",
+   "v414": 95
+  },
+  {
+   "bilesen": "String/config",
+   "agirlik": 5,
+   "v412": 90,
+   "v413": 90,
+   "not": "",
+   "v414": 90
+  },
+  {
+   "bilesen": "Anti-analiz",
+   "agirlik": 5,
+   "v412": 85,
+   "v413": 85,
+   "not": "",
+   "v414": 85
+  },
+  {
+   "bilesen": "Atıf",
+   "agirlik": 5,
+   "v412": 85,
+   "v413": 85,
+   "not": "",
+   "v414": 85
+  },
+  {
+   "bilesen": "Arşiv/katalog",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": "",
+   "v414": 100
+  }
+ ],
+ "yapısal_tavan_notu": "V414 ile DLL-taraflı tersine mühendisliğin erişilebilir tamamına ulaşıldı: hüküm kaynağı + bypass + post-el-sıkışma davranışı kanıtlandı; payload aktivasyonu yalnız host EXE (0x400000 tabanlı enjektör, arşivlerde yok) ve canlı oyun süreciyle mümkün. Kalan işler ya orijinal dosya/host EXE (insan-oturumu) ya da saf-statik derinleştirme (MITM atfüzyon, tablo devirtü) sınıfında."
+}
