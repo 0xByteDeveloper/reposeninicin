@@ -1153,3 +1153,32 @@ Y263 VA→ofset bölüm-eşleme (RAW-düzen dökümler; disasm çöpü = eşleme
 3. SING tam bölge listesi (30M+ koşu; ikinci aday 0x10603f6a+ birleşmesi).
 4. Tanımlayıcı akış şifresi → bölge listesi + beklenen-CRC'lerin STATİK üretimi.
 5. Orijinal dosya insan oturumu (Joe Sandbox 1413717 + metin2resources) → Δk.
+
+---
+
+# V412 (6 Aralık 2026) — Tetikleyici VM-Seviyeye Daraltıldı · SING Süpürmesi %93
+
+## Ne Kapandı
+1. **M2/M3 GEÇTİ (toplamlar 0x100000000→0)** — girdiler beklenen CRC'nin tümleyeni;
+   ADD-biriktirici deseni çözüldü. Tetikleyici M2/M3 değil.
+2. **LoadLibraryA = "user32.dll"** — mesaj makinesi (MZ/PE/ihracat-karma yürüyüşü
+   izlendi, MessageBoxW 0x77a02bc0 bulundu). Kontrol hipotezi elendi.
+3. **Karar native kodda YOK** — 20.765 talimat tam yazmaç izi: yalnız döngü-
+   korumaları → hüküm kaskad VM fazında (7.6M talimat bayt-kodu).
+4. **Tanımlayıcı akışı = ilk 9 bölgenin hazırlık bayt-kodu** (uç +0x3f1 birebir;
+   ~30 fetch-site çifti; sabitler [0x106f0d97]/[0x106f0f5b]) — V410 modeli düzeltildi.
+5. **M2/M3 parametre-liste yapısı**: xor-EBX aşağı-yürüyen akışlar; liste-sonu =
+   ADD toplamı 0 (geçiş sinyali).
+6. **SING süpürmesi**: 32 kesintisiz bölge + DEV ~3.4M bayt (#9.2M-#63.7M) +
+   73+ faz → imajın ~%93'ü süpürüldü (s3 = doğal bitiş koşusu).
+7. Ortam hipotezleri (TSC/YOL/WOW64/WSF) arşiv + tur kanıtıyla ELENDİ.
+
+## Tamamlanma (iki katman)
+- Koruma/loader tarafı: MOB ~%99,999 · SING ~%99,0+
+- TAM-RE (payload dahil): MOB %73,8 · SING %61,7 · GENEL ~%69
+- En büyük açık: post-OEP payload (%23 ağırlık, %0) — bypass = V413 hedefi.
+
+## V413 Önerisi
+(1) Kaskad VM-programı deşifresi → hüküm kaynağı + bypass; (2) post-OEP kapısı;
+(3) SING tam liste CRC-kanıtlı; (4) bölge 10-197 parametre kaynakları;
+(5) orijinal dosya insan-oturumu.

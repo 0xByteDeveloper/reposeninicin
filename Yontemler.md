@@ -3730,3 +3730,50 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: "bütçe yetmedi" ile "program bitti" ayrımını her zaman raporla;
   doğal bitiş, kalan tüm faz-sorularının üst sınırını verir (kaskad sonlu,
   sessizlik sonlu, mesaj tek).
+
+## YÖNTEM Y269 — ADD-BİRİKTİRİCİ KARŞILAŞTIRMA AVI (değer-akışı tersine) (V412)
+- Bulgu: M2/M3 motor sonuçları karşılaştırma talimatına hiç girmiyor; VM
+  miktop'u [slot+4] = [slot] + [slot+4] biçiminde biriktiriyor. Girdi =
+  beklenen CRC'nin ikinin-tümleyeni → toplam 0 = GEÇTİ.
+- Yöntem: (1) sonuç değerini yazımdan sonra OKUMA kayıtlarında ara (stack_rd
+  kanalı: [insn, addr, value, eip]) — tam 1 okuma = ADD girdisi; (2) ADD
+  girdisini yaz_pencere'den 50 talimat geriye izle; (3) aritmetik doğrula
+  (girdi + sonuç = 2^32).
+- Ders: VM ailelerinde 'karşılaştırma' her zaman cmp/jcc değildir —
+  tümleyen-ADD sıfır-testi deseni; değer-akışını adres-akışından önce sor.
+
+## YÖNTEM Y270 — NATİF-KARAR DIŞLAMA TESTİ (tam yazmaç iziyle karar sayımı) (V412)
+- Bulgu: karar penceresinde (M2-geçti → MessageBoxW, 20.765 talimat) döngü-
+  korumaları dışında HİÇ koşullu dal yok → hüküm VM bayt-kodunda.
+- Yöntem: TRACEREG izini al → ring'den talimat metinlerini EIP ile birleştir →
+  tüm jcc'leri say ve sınıflandır (döngü-koruması: aynı EIP 10+ kez / karar:
+  tekil) → tekil jcc yoksa karar yorumlanmış katmanda.
+- Ders: 'karar dalı bulamıyorum' bir başarısızlık değil — katman kanıtıdır;
+  VM sistemlerinde sonucu KATMAN BAZLI raporla.
+
+## YÖNTEM Y271 — AKIŞ-TÜKENİM UÇ-DOĞRULAMASI (OKP ofset yürüyüşü) (V412)
+- Bulgu: tanımlayıcı akışı [0x106f10dc+) tam +0x3f1 = 0x106f14cd'de bitti AMA
+  yalnız 9 bölge tüketti → '201 çift → 197 bölge' modeli yanlıştı.
+- Yöntem: akış bölgesine OKU-PENCERE aç → okuma ofsetlerinin maksimumu akışın
+  gerçek ucu; tüketen faz-sayılarını insn aralıklarıyla say → akış-kapsam
+  oranı; kapsam < beklenen → ek kaynaklar VAR (aramaya geç).
+- Ders: bir veri bloğunun 'bütün programa hizmet ettiği' varsayımı, uç
+  doğrulaması olmadan asla kurulmaz; blok-uçu + tüketici-sayısı çifti zorunlu.
+
+## YÖNTEM Y272 — SESSİZLİK ANALİZİYLE BÖLGE FAZLARI (yazma-yoğunluğu kutulama) (V412)
+- Bulgu: SING'te VM-dispatch yazıcısının (0x10b79d3f) 100k-talimat kutuları
+  arasındaki sessizlikler = motor fazları; 54.5M'lik sessizlik = 3.4M baytlık
+  dev bölge; 73+ faz sayıldı (bayt-yakalama CAP aşsa da).
+- Yöntem: en sık yazıcı EIP'nin yazımlarını insn//100000 kutularına say →
+  komşu-olmayan kutu çiftleri = sessizlik → sessizlik_süresi/16 ≈ bölge baytı.
+- Ders: bayt-seviye kanal CAP yediğinde bile yazma-zamanlaması faz-yapısını
+  korur; CAP'a yenilme = analizi değil KANALI değiştir.
+
+## YÖNTEM Y273 — NAMELOG İLE API-DİZESİ NİTELİĞİ (kontrol mü araç mı) (V412)
+- Bulgu: LoadLibraryA("user32.dll") = mesaj makinesi; 'sahte modül kontrolü'
+  hipotezi dize niteliğiyle elendi.
+- Yöntem: ad-taşıyan API'lerde argüman dizesini çağrı ANINDA dök (NAMELOG) →
+  dize içeriği çağrının AMACINI sınıflandırır (user32 = UI; kendi yolu =
+  bütünlük; sistem dll = araç).
+- Ders: API çağrısının 'ne yüklediği' olmadan 'neden yüklediği' spekülasyondur;
+  dize kanıtını hipotez kurulmadan önce topla.

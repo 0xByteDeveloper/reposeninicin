@@ -1,0 +1,55 @@
+{
+ "tur": "V412 görev çıktıları",
+ "kosular": [
+  {
+   "tag": "v412k1",
+   "butce": 129000000,
+   "gerceklesen": 128178817,
+   "sure_s": "dogal-bitis",
+   "kanallar": "TRACEREG 22.5k + NAMELOG + MODREAD + SNAP + YAZP",
+   "amac": "tetikleyici izi"
+  },
+  {
+   "tag": "v412k2",
+   "butce": 3000000,
+   "gerceklesen": 3000000,
+   "kanallar": "CRCFETCH(0x106db49a,0x1070008f) + OKP(akis) + IZP(140) + YAZP",
+   "amac": "akış çözücü yakalama"
+  },
+  {
+   "tag": "v412s1",
+   "butce": 35000000,
+   "gerceklesen": 35000000,
+   "kanallar": "CRCFETCH(3 EIP, 2M cap) + OKP + YAZP",
+   "amac": "SING bölge listesi"
+  },
+  {
+   "tag": "v412s2",
+   "butce": 120000000,
+   "gerceklesen": null,
+   "kanallar": "CRCFETCH(0x106ff6a6, [9.2M+])",
+   "amac": "SING dev bölge sonu + kalan bölgeler"
+  }
+ ],
+ "gorevler": {
+  "1_tetikleyici": {
+   "durum": "BUYUK ILERLEME (M2/M3 aklandı + makine tam haritalı + native karar yok → VM-seviye)",
+   "kalan": "hükmün VM kaynağı (kaskad fazı VM programının deşifresi)"
+  },
+  "2_m2m3_parametre_listesi": {
+   "durum": "YAPISAL KAPANIŞ",
+   "bulgu": "liste = aşağı-yürüyen şifreli VM-akışı; M2 anahtar 0x24e40777 (EDI=0x10747a57/EBP=0x10746a56 işaretçileri), M3 0xf3faa6e0 (EBP=0x10bca97f); sonuç ADD-biriktiriciyle tüketiliyor; liste-sonu = ADD-toplam 0 üretir (girdi = beklenen tümleyen)"
+  },
+  "3_sing_bolge_listesi": {
+   "durum": "32 BÖLGE / 2,431,886 B",
+   "kalan": "dev bölge kesin sonu (s2 verisiyle güncellendi)"
+  },
+  "4_akis_statik_uretim": {
+   "durum": "YAPI ÇÖZÜLDÜ, GRAMER KALDI",
+   "bulgu": "akış = ilk 9 bölgenin hazırlık bayt-kodu (değişken uzunluk, ~30 fetch-site); bölgeler 10-197 başka kaynak"
+  },
+  "5_orijinal_dosya": {
+   "durum": "DUVARLI (CF) — insan-oturumu"
+  }
+ }
+}

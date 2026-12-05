@@ -1,0 +1,258 @@
+[
+ {
+  "sira": 1,
+  "bas": "0x10bc2638",
+  "son": "0x10bc2644",
+  "boyut": 12,
+  "insn_bas": 535950,
+  "insn_son": 536137
+ },
+ {
+  "sira": 2,
+  "bas": "0x10509888",
+  "son": "0x1050dd7d",
+  "boyut": 17653,
+  "insn_bas": 575241,
+  "insn_son": 875325
+ },
+ {
+  "sira": 3,
+  "bas": "0x105d3cae",
+  "son": "0x105da101",
+  "boyut": 25683,
+  "insn_bas": 914429,
+  "insn_son": 1351023
+ },
+ {
+  "sira": 4,
+  "bas": "0x10bc26b0",
+  "son": "0x10bc26bc",
+  "boyut": 12,
+  "insn_bas": 1390127,
+  "insn_son": 1390314
+ },
+ {
+  "sira": 5,
+  "bas": "0x10bc2660",
+  "son": "0x10bc266c",
+  "boyut": 12,
+  "insn_bas": 1429418,
+  "insn_son": 1429605
+ },
+ {
+  "sira": 6,
+  "bas": "0x10ac67a0",
+  "son": "0x10ad8cc0",
+  "boyut": 75040,
+  "insn_bas": 1468709,
+  "insn_son": 2744372
+ },
+ {
+  "sira": 7,
+  "bas": "0x10bbbeb3",
+  "son": "0x10bbcb73",
+  "boyut": 3264,
+  "insn_bas": 2783476,
+  "insn_son": 2838947
+ },
+ {
+  "sira": 8,
+  "bas": "0x1076c93e",
+  "son": "0x1076e18e",
+  "boyut": 6224,
+  "insn_bas": 2878051,
+  "insn_son": 2983842
+ },
+ {
+  "sira": 9,
+  "bas": "0x1052923b",
+  "son": "0x10531591",
+  "boyut": 33622,
+  "insn_bas": 3022946,
+  "insn_son": 3594503
+ },
+ {
+  "sira": 10,
+  "bas": "0x10aaf9b0",
+  "son": "0x10aaf9b4",
+  "boyut": 4,
+  "insn_bas": 3633607,
+  "insn_son": 3633658
+ },
+ {
+  "sira": 11,
+  "bas": "0x106fe48c",
+  "son": "0x10700a4a",
+  "boyut": 9662,
+  "insn_bas": 3672762,
+  "insn_son": 3836999
+ },
+ {
+  "sira": 12,
+  "bas": "0x10556f74",
+  "son": "0x1055be0f",
+  "boyut": 20123,
+  "insn_bas": 3876103,
+  "insn_son": 4218177
+ },
+ {
+  "sira": 13,
+  "bas": "0x10b94767",
+  "son": "0x10b99863",
+  "boyut": 20732,
+  "insn_bas": 4257281,
+  "insn_son": 4609708
+ },
+ {
+  "sira": 14,
+  "bas": "0x10567064",
+  "son": "0x1056846c",
+  "boyut": 5128,
+  "insn_bas": 4648812,
+  "insn_son": 4735971
+ },
+ {
+  "sira": 15,
+  "bas": "0x10b34a1d",
+  "son": "0x10b36df4",
+  "boyut": 9175,
+  "insn_bas": 4814179,
+  "insn_son": 4970137
+ },
+ {
+  "sira": 16,
+  "bas": "0x105ecd5b",
+  "son": "0x105efdd4",
+  "boyut": 12409,
+  "insn_bas": 5009241,
+  "insn_son": 5220177
+ },
+ {
+  "sira": 17,
+  "bas": "0x1057402b",
+  "son": "0x1057a0ad",
+  "boyut": 24706,
+  "insn_bas": 5259281,
+  "insn_son": 5679266
+ },
+ {
+  "sira": 18,
+  "bas": "0x10568470",
+  "son": "0x105705bd",
+  "boyut": 33101,
+  "insn_bas": 5718370,
+  "insn_son": 6281070
+ },
+ {
+  "sira": 19,
+  "bas": "0x1058d9f8",
+  "son": "0x1058daa3",
+  "boyut": 171,
+  "insn_bas": 6359278,
+  "insn_son": 6362168
+ },
+ {
+  "sira": 20,
+  "bas": "0x10533b56",
+  "son": "0x10534b59",
+  "boyut": 4099,
+  "insn_bas": 6401272,
+  "insn_son": 6470938
+ },
+ {
+  "sira": 21,
+  "bas": "0x10aaf9bc",
+  "son": "0x10aaf9c0",
+  "boyut": 4,
+  "insn_bas": 6510042,
+  "insn_son": 6510093
+ },
+ {
+  "sira": 22,
+  "bas": "0x10590eff",
+  "son": "0x105919f3",
+  "boyut": 2804,
+  "insn_bas": 6549197,
+  "insn_son": 6596848
+ },
+ {
+  "sira": 23,
+  "bas": "0x10bb4321",
+  "son": "0x10bb6043",
+  "boyut": 7458,
+  "insn_bas": 6635952,
+  "insn_son": 6762721
+ },
+ {
+  "sira": 24,
+  "bas": "0x10774497",
+  "son": "0x107754da",
+  "boyut": 4163,
+  "insn_bas": 6801825,
+  "insn_son": 6872579
+ },
+ {
+  "sira": 25,
+  "bas": "0x10bc7bd9",
+  "son": "0x10bc9b79",
+  "boyut": 8096,
+  "insn_bas": 6911683,
+  "insn_son": 7049298
+ },
+ {
+  "sira": 26,
+  "bas": "0x10bd3026",
+  "son": "0x10bdd4a9",
+  "boyut": 42115,
+  "insn_bas": 7088402,
+  "insn_son": 7804340
+ },
+ {
+  "sira": 27,
+  "bas": "0x10a99d1d",
+  "son": "0x10a9e5a5",
+  "boyut": 18568,
+  "insn_bas": 7882548,
+  "insn_son": 8198187
+ },
+ {
+  "sira": 28,
+  "bas": "0x10bbabda",
+  "son": "0x10bbbeaf",
+  "boyut": 4821,
+  "insn_bas": 8237291,
+  "insn_son": 8319231
+ },
+ {
+  "sira": 29,
+  "bas": "0x1054d893",
+  "son": "0x10550ec0",
+  "boyut": 13869,
+  "insn_bas": 8358335,
+  "insn_son": 8594091
+ },
+ {
+  "sira": 30,
+  "bas": "0x106288cd",
+  "son": "0x1062b487",
+  "boyut": 11194,
+  "insn_bas": 8633195,
+  "insn_son": 8823476
+ },
+ {
+  "sira": 31,
+  "bas": "0x105f19cf",
+  "son": "0x105f5ff9",
+  "boyut": 17962,
+  "insn_bas": 8862580,
+  "insn_son": 9167917
+ },
+ {
+  "sira": 32,
+  "bas": "0x1078a78c",
+  "son": "0x108150af",
+  "boyut": 567587,
+  "insn_bas": 9207021,
+  "insn_son": 18855983
+ }
+]

@@ -1,0 +1,34 @@
+{
+ "bolge": "[0x106f10dc, 0x106f14cd) = 1009 bayt",
+ "tuketim": {
+  "insn_aralik": [
+   840759,
+   1976161
+  ],
+  "bölge_sayisi": 9,
+  "bayt_bolge_basi": 112,
+  "son_okuma_ofset": "+0x3f1 (uç birebir)"
+ },
+ "kayit_yapisi": "değişken uzunluk: 1B opcode + 4B operand (+ ek 4B anlık); ~30 polimorfik fetch-site çifti",
+ "fetch_siteleri_ornek": [
+  "0x105f1b31(1B)+0x105f1b78(4B)",
+  "0x10759627(1B)+0x10759676(4B)",
+  "0x106dcf0a(1B)+0x106b613b(4B)",
+  "0x10bf925b(1B)+0x10bf92c2(4B)",
+  "0x10b86ede(1B)+0x10b86f47(4B)",
+  "0x105d163f(1B)+0x105d1691(4B)"
+ ],
+ "sabit_fetchler": {
+  "0x106f0d97": {
+   "cipher": "0xb0bf870e",
+   "ebx": "0x8f673de3",
+   "adet": 9
+  },
+  "0x106f0f5b": {
+   "cipher": "0xea424f86",
+   "ebx": "0xd59576cc",
+   "adet": 9
+  }
+ },
+ "düzeltme": "V410 '201 (dword,byte) çifti → bölge listesi' modeli düzeltildi: akış = VM hazırlık bayt-kodu, yalnız bölge 1-9"
+}

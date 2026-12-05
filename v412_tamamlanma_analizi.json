@@ -1,0 +1,242 @@
+{
+ "tarih": "2026-12-06",
+ "tur": "V412 tamamlanma analizi",
+ "not": "Yüzdeler iki katmanlı bildirilir: (1) KORUMA/LOADER TARAFI (gözlemlenen her şeyin anlaşılırlığı — raporların 'anlayış payı'), (2) TAM-RE (payload dahil tüm DLL'in tersine mühendisliği — ağırlıklı model).",
+ "mob_koruma_tarafi": "~%99,999 (gözlemlenen akışın tamamı açık; kalan: hüküm VM-bayt-kodunun kimliği)",
+ "sing_koruma_tarafi": "~%99,3+ (doğal döngü + kapı zamanlandı)",
+ "mob_tam_re": 73.8,
+ "sing_tam_re": 63.6,
+ "genel_tam_re": 69.7,
+ "kalan_isler_onem_sirasi": [
+  {
+   "is": "Post-OEP payload (iki DLL)",
+   "pay": "%23",
+   "neden": "kapı arkası — toplam işin en büyük bloğu; bypass = hüküm VM-programının deşifresi veya değer-yaması"
+  },
+  {
+   "is": "MOB hüküm kaynağı (kaskad VM fazı)",
+   "pay": "%3",
+   "neden": "7.6M talimatlık VM programının bayt-kod deşifresi — tetikleyicinin kesin kimliği"
+  },
+  {
+   "is": "SING tam bölge listesi + CRC kanıtları",
+   "pay": "%2",
+   "neden": "s3 doğal bitiş + bölge-başı adres kesinleştirme"
+  },
+  {
+   "is": "Tanıflayıcı akış grameri + statik üretim",
+   "pay": "%3",
+   "neden": "ilk 9 bölge çözüldü; bölge 10-197 kaynakları + beklenen-CRC dosyadan üretimi"
+  },
+  {
+   "is": "SING kapısı (NtRaiseHardError) izleme",
+   "pay": "%2",
+   "neden": "MOB motor analizi SING'e taşınacak"
+  },
+  {
+   "is": "İkinci SING tanımlayıcı adayı (328 çift)",
+   "pay": "%1",
+   "neden": "0x10603f6a+ semantiği"
+  },
+  {
+   "is": "Orijinal dosya insan-oturumu → Δk",
+   "pay": "%2",
+   "neden": "Joe Sandbox 1413717 + metin2resources CF-duvarlı"
+  },
+  {
+   "is": "Canlı protokol doğrulama",
+   "pay": "%2",
+   "neden": "emüle ortamda kapalı; gerçek oyun istemcisi gerekli"
+  }
+ ],
+ "mob_bilesenler": [
+  {
+   "bilesen": "Paket çözme / VMP loader açılması",
+   "agirlik": 6,
+   "tamamlanma": 100,
+   "not": "UNPACKED bölüm-eşlemeli; retard0/1 runtime inşası çözüldü"
+  },
+  {
+   "bilesen": "Uçtan uca yaşam döngüsü",
+   "agirlik": 4,
+   "tamamlanma": 100,
+   "not": "giriş→SVM→süpürme→kaskad→MessageBox→epilogue+ret #128,178,817 doğal bitiş"
+  },
+  {
+   "bilesen": "SVM/VM mimarisi + gramer",
+   "agirlik": 8,
+   "tamamlanma": 95,
+   "not": "1.475 adım / 22 segment / 13 alt program; kalan: hazırlık-dialekti tam semantiği"
+  },
+  {
+   "bilesen": "İsim-KDF + 521 isim",
+   "agirlik": 5,
+   "tamamlanma": 100,
+   "not": "521/521 yuva; SEED 0x37a93a62 cebiri kapalı"
+  },
+  {
+   "bilesen": "197-bölge süpürme envanteri",
+   "agirlik": 8,
+   "tamamlanma": 100,
+   "not": "197/197 [başl,son)+boyut+CRC-kanıtlı; 7.011.992 B"
+  },
+  {
+   "bilesen": "CRC motor formülleri (M1/M2/M3/SING)",
+   "agirlik": 5,
+   "tamamlanma": 100,
+   "not": "CRC-32(init=0,final=NOT); tablo⊕maske; statik birebir"
+  },
+  {
+   "bilesen": "Gömülü beklenen-CRC envanteri",
+   "agirlik": 5,
+   "tamamlanma": 100,
+   "not": "197/197 erken yazım + zamanlama modeli (hata %0,03)"
+  },
+  {
+   "bilesen": "Kaskad haritası",
+   "agirlik": 5,
+   "tamamlanma": 95,
+   "not": "SONLU 7.69M; 2 VM-kod kontrolü; ADD-biriktirici kanıtlandı; kalan: VM hüküm mantığı bayt-kodu"
+  },
+  {
+   "bilesen": "File-corrupted tetikleyicisi",
+   "agirlik": 4,
+   "tamamlanma": 65,
+   "not": "V412: M2/M3 GEÇTİ (toplamlar 0) + LoadLibraryA=user32 (kontrol değil) + native karar YOK → VM-seviye; kalan: hükmün VM kaynağı"
+  },
+  {
+   "bilesen": "Post-OEP fazı (asıl hile payload'ı)",
+   "agirlik": 20,
+   "tamamlanma": 0,
+   "not": "kapı arkası — bypass/VM-program deşifresi gerekiyor (V413+)"
+  },
+  {
+   "bilesen": "Protokol / C2 ailesi",
+   "agirlik": 8,
+   "tamamlanma": 85,
+   "not": "0x0X0080XX ailesi + tohum cebiri + IZP; kalan: canlı oturum doğrulama"
+  },
+  {
+   "bilesen": "String/config deşifre",
+   "agirlik": 5,
+   "tamamlanma": 95,
+   "not": "envanter çıkık; kalan: nadir bloklar"
+  },
+  {
+   "bilesen": "Keylog bileşeni",
+   "agirlik": 4,
+   "tamamlanma": 90,
+   "not": "tohum 0x10615fe1 + kanal; kalan: tam kayıt formatı"
+  },
+  {
+   "bilesen": "İAT / anti-analiz envanteri",
+   "agirlik": 3,
+   "tamamlanma": 100,
+   "not": "11 API çağrısı + 4 İAT turu + MZ/PE/ihracat doğrulama makinesi tam izlendi"
+  },
+  {
+   "bilesen": "Tanımlayıcı akışı statik üretim",
+   "agirlik": 4,
+   "tamamlanma": 35,
+   "not": "V412: akış=ilk 9 bölgenin hazırlık bayt-kodu (uç +0x3f1 birebir); fetch-site envanteri; kalan: gramer + bölge 10-197 kaynakları"
+  },
+  {
+   "bilesen": "Atıf / yazar / dağıtım",
+   "agirlik": 5,
+   "tamamlanma": 85,
+   "not": "'Mobware by back'·v2.mobwa.re·UC/metin2hub; kalan: orijinal dosya insan-oturumu"
+  },
+  {
+   "bilesen": "Yöntem kataloğu + arşiv disiplini",
+   "agirlik": 5,
+   "tamamlanma": 100,
+   "not": "Y1-Y268 → Y269+; her tur GitHub"
+  }
+ ],
+ "sing_bilesenler": [
+  {
+   "bilesen": "Paket çözme",
+   "agirlik": 6,
+   "tamamlanma": 100,
+   "not": "UNPACKED eşlemeli"
+  },
+  {
+   "bilesen": "SVM 6.509 adım / 43 alt akış",
+   "agirlik": 8,
+   "tamamlanma": 90,
+   "not": "gramer büyük ölçüde çözülü; kalan: dar alt akış semantiği"
+  },
+  {
+   "bilesen": "İsim-KDF + 444 isim",
+   "agirlik": 5,
+   "tamamlanma": 100,
+   "not": "444/444; SEED 0x343c3dc2; δ_sing 0xf3d98eb0"
+  },
+  {
+   "bilesen": "Bölge süpürme listesi",
+   "agirlik": 8,
+   "tamamlanma": 90,
+   "not": "V412: 32 bayt-kesin + dev ~3.4M + 92 faz = ~125 bölge; kapı zamanlandı; kalan: bölge-başı adreslerin CRC-kanıtı"
+  },
+  {
+   "bilesen": "CRC motoru",
+   "agirlik": 5,
+   "tamamlanma": 100,
+   "not": "aile üyesi: okuyucu 0x1076e177 düzeltmesiyle birlikte; tablo 0x10bc4210/maske 0x384a30e7"
+  },
+  {
+   "bilesen": "Tanımlayıcı akışları (76+328 çift)",
+   "agirlik": 5,
+   "tamamlanma": 45,
+   "not": "birinci aday=bölge tanımlayıcı akışı kanıtlı; ikinci aday 0x10603f6a+ 328 çift çözülmemiş"
+  },
+  {
+   "bilesen": "File-corrupted kapısı (NtRaiseHardError)",
+   "agirlik": 4,
+   "tamamlanma": 35,
+   "not": "SING'in kendi tetikleyicisi henüz izlenmedi (MOB motoru V412'de kapandı)"
+  },
+  {
+   "bilesen": "Post-OEP fazı (payload)",
+   "agirlik": 25,
+   "tamamlanma": 0,
+   "not": "kapı arkası"
+  },
+  {
+   "bilesen": "Protokol",
+   "agirlik": 8,
+   "tamamlanma": 80,
+   "not": "0x0X0080XX ailesi ayna; kalan: SING'e özgü oturum doğrulama"
+  },
+  {
+   "bilesen": "Yaşam döngüsü / doğal bitiş",
+   "agirlik": 5,
+   "tamamlanma": 90,
+   "not": "s3: doğal akış kapıya kadar (NtRaiseHardError @#141.3M); kapı-sonrası kontrol kaybı emülasyon kusuru"
+  },
+  {
+   "bilesen": "String/config",
+   "agirlik": 5,
+   "tamamlanma": 90,
+   "not": "isim envanteri 1.172 yuva"
+  },
+  {
+   "bilesen": "Anti-analiz",
+   "agirlik": 5,
+   "tamamlanma": 85,
+   "not": "kapı-okuyucular + gecikme bölgeleri"
+  },
+  {
+   "bilesen": "Atıf",
+   "agirlik": 5,
+   "tamamlanma": 85,
+   "not": "elitepvpers/UC kaynakları; kalan: orijinal dosya"
+  },
+  {
+   "bilesen": "Arşiv/katalog",
+   "agirlik": 5,
+   "tamamlanma": 100,
+   "not": "her tur GitHub + Yontemler"
+  }
+ ]
+}
