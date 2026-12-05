@@ -1,0 +1,58 @@
+{
+ "tur": "V413 görev çıktıları",
+ "kosular": {
+  "v413k1": {
+   "butce": "127.5M→doğal bitiş 128,178,817 (3. birebir)",
+   "kanallar": "KEYLOG[120.5M,127.5M]=161.725 · IMGRING2=2.21M · SAYFAHARITA=1.717 sayfa · TRACEREG 5k@#123.5M · EIPS 2.920 · YAZP 208.563"
+  },
+  "v413k2": {
+   "butce": "120,550,000 (birebir durdu)",
+   "kanallar": "IMGRING IMGSZ=1 = 6.072.718 kayıt NPZ · KEYLOG=276.093 · TRACEREG 4k@#3.018M · YAZP 342.809"
+  },
+  "v413k3": {
+   "butce": "128,219,149 (doğal)",
+   "cesitleme": "V370_TSC=fast (0.75)",
+   "sonuc": "mesaj AYNI — yol +46.592 sabit ofsetle kaydı"
+  },
+  "v413k4": {
+   "butce": "128,187,753 (doğal)",
+   "cesitleme": "V370_TSC=8",
+   "sonuc": "mesaj AYNI; yol +2.736 sabit (süpürme+gizemli faz) → M3 -11.484 → mesaj +7.616 — TSC hükümden bağımsız KANITLANDI"
+  },
+  "v413k5": {
+   "butce": "128,178,817 (doğal, 4. birebir)",
+   "kanallar": "TRACEREG 120k@#123.3M · IZP akış-A 9.925 tetik × 40 talimat (300k kayıt) · OKP 50.579",
+   "sonuc": "döngü testere-dişi [390,1537)×127 yürüyüş ~33k talimat; adım çıkarımı 1.433 adım/120k (~83 insn/adım, 2 anahtar-XOR/adım); döngüde bellek-ADD YOK; akış-A ⊂ süpürme bölgesi-15"
+  }
+ },
+ "gorev_1_kaskad_vm": {
+  "sonuc": "YAPISAL DEŞİFRE TAM: gizemli faz = 2 alt-faz; 3 paralel (dword,byte) akış bankası (A/B/C/D ~3.5KB) + ~20 küçük segment (~30KB); ESP=akış imleci (site-bazlı yazmaç-rol takası); testere-dişi döngü [390,1537) × 127 yürüyüş × ~33k talimat; döngüde bellek-ADD yok (hüküm ADD-biriktirici değil — değer semantiği); TSC hükümden bağımsız (3 çarpan); akışlar süpürülen bölge-15 içinde. Kalan: adım-dizisinin değer-semantiğiyle hüküm karşılaştırması kimliği (V414).",
+  "akislar": {
+   "A": "[0x10702d40, 0x10703350) 1.552B ≈ 310 kayıt · 49.027 okuma",
+   "B": "[0x10b86200, 0x10b86510) 784B + [0x10b865c0, 0x10b86680) 192B · 41.076",
+   "C": "[0x1057cee0, 0x1057d1e0) 768B + [0x1057d290, 0x1057d350) 192B · 40.194",
+   "D": "[0x10607a70, 0x10607b80) 272B · 11.592",
+   "kucuk_segmentler": "~20 adet 0.7-2.5KB (0x10569940, 0x10571cd0, 0x1059c1e0, 0x105a1810, 0x105ade40, 0x105b7f70, 0x105ba370, 0x105c62a0, 0x105d4b80, 0x105e5aa0, 0x106035f0, 0x106295a0, 0x106b58c0, 0x106cf780, 0x106d1ec0, 0x1076fe00, 0x10778bd0, 0x10b72860, 0x10b82100, 0x10b852a0, 0x10bd62f0, 0x10becc00)"
+  }
+ },
+ "gorev_2_bypass": {
+  "sonuc": "TSC-eşiği elendi (k3 fast=0.75 + V375 arşivi 4.5/5: üç çarpan da mesaj veriyor; yol ofsetleri TSC'ye duyarlı ama hüküm duyarlı değil). Hüküm = VM-program semantiği; k5 tam-döngü izi → hüküm karşılaştırmasının kimliği (V414 adayı).",
+  "tsc_diferansiyeli": {
+   "SVM": "+12.882",
+   "sabit_1": "+18.558",
+   "sabit_2": "+46.592 (süpürme+gizemli faz boyunca SABİT)",
+   "M3_penceresi": "-7.200 (46.592→39.392)",
+   "mesaj": "+40.632"
+  }
+ },
+ "gorev_3_sing_bolge": {
+  "sonuc": "KAPANDI — 197 bölge CRC-kanıtlı; %99,90 kapsama; dev bölge 3.208.589B kesin; s1 çapraz 31/31; MOB'la aynı bölge sayısı (aile yasası)."
+ },
+ "gorev_4_param_kaynak": {
+  "sonuc": "YAPISAL CEVAP: MOB bölgeler 10-197 parametre tablosu = [0x10741180, 0x10741310) 400B şifreli (16B bloklar, 125'in katları okuma); dev bölge yürüyüşü 3.910.883B #29.4M-#91.9M; tabanlar düz-metin 0/197. SING dört geçiş akışı tamamen şifreli. Kayıt-düzeyi çözüm (dword fetch'ler) = k5/V414 iz-pencere işi.",
+  "param_tablosu": "[0x10741180, 0x10741310) — 25×16B blok · okuma sayıları 500/375/250/125"
+ },
+ "gorev_5_orijinal_dosya": {
+  "sonuc": "Joe Sandbox 1413717 yine 403 (bot-duvarı; genel erişim açık). İnsan-oturumu zorunlu."
+ }
+}

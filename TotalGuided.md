@@ -1182,3 +1182,41 @@ Y263 VA→ofset bölüm-eşleme (RAW-düzen dökümler; disasm çöpü = eşleme
 (1) Kaskad VM-programı deşifresi → hüküm kaynağı + bypass; (2) post-OEP kapısı;
 (3) SING tam liste CRC-kanıtlı; (4) bölge 10-197 parametre kaynakları;
 (5) orijinal dosya insan-oturumu.
+
+# V413 (6 Aralık 2026) — SING 197 Bölge Kanıtlandı · Gizemli Fazın VM Mimarisi · TSC Elendi
+
+## Ne Kapandı
+1. **SING tam bölge listesi (Görev 3) — TARİHİ İLK:** 197 bölge CRC-kanıtlı;
+   birleşim 7.273.450 B = runtime imajın %99,90'ı; dev bölge 3.208.589 B kesin;
+   s1 çapraz 31/31. **MOB da 197 — aile bölge-sayısı yasası.**
+2. **Gizemli fazın VM mimarisi (Görev 1):** üç paralel (dword,byte) akış bankası
+   (A 310 kayıt / B / C / D) + ~20 küçük segment; ESP=akış imleci (site-bazlı
+   yazmaç-rol takası!); testere-dişi döngü [390,1537)×127 yürüyüş; döngüde
+   bellek-ADD yok; akışlar süpürülen bölge-15'in içi (CRC'lenip çalıştırılıyor).
+3. **TSC hükümden bağımsız (Görev 2 adımı):** üç çarpan (0.75/4/8) üç farklı
+   yol-ofleti ama hüküm aynı — yol-oflet okuması TSC-tüketim yerlerini
+   haritaladı (SVM + M3 penceresi + mesaj makinesi).
+4. **MOB param tablosu (Görev 4 yapısal):** [0x10741180, 0x10741310) 400B
+   şifreli; dev bölge yürüyüşü 3.910.883 B #29.4M-#91.9M; tabanlar düz-metin 0/197.
+
+## Kanıt Zinciri (yeni dersler Y274-Y280)
+- Y274 koşan-CRC uzunluk çözümü (taban+CRC+imaj+formül → uzunluk)
+- Y275 aile-sabiti doğrulaması (197=197)
+- Y276 TSC çarpan diferansiyeli (oflet stabilizasyon okuması)
+- Y277 yazmaç-rol takası (etkin-adres zorunluluğu)
+- Y278 testere-dişi imleç analizi (döngü yapısı oku-pencereden)
+- Y279 sandbox-yenilenmesi kurtarma protokolü
+- Y280 bütçe-farklı sayfa-harita diferansiyeli
+
+## Tamamlanma (V412 → V413)
+- MOB %73,8 → **%74,6** · SING %63,6 → **%65,1** · GENEL ~%69,7 → **%70,0**
+- En büyük açık: post-OEP payload (~%23) — kapı = hüküm kaynağı çözümü.
+
+## V414 Önerisi
+1. k5 izinden VM adım dizisinin tam çözümü → hüküm karşılaştırması kimliği
+   (değer-akışı semantiği; ADD-biriktirici dışı).
+2. Bypass: tutarlı-durum üretimi (Y59 konum-diverjans dersi: tek-değer
+   zorlama çöker; akış kayıt çözümünden tasarım-değerleri türet).
+3. Param tablosu [0x10741180+) kayıt-çözümü → 197 bölgenin statik üretimi.
+4. SING kapı-öncesi karar zinciri (NtRaiseHardError'ı besleyen yuva).
+5. Orijinal dosya insan-oturumu (Joe 403 devam).

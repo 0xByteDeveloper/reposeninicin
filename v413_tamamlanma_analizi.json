@@ -1,0 +1,270 @@
+{
+ "tur": "V413 tamamlanma analizi (V412 modeli güncellemesi)",
+ "katman_1_koruma": {
+  "MOB": "~%99,999",
+  "SING": "~%99,3+",
+  "not": "gözlemlenen akışın anlaşılırlığı — MOB'da kalan tek bilinmeyen: hükmün VM-bayt-kod kimliği"
+ },
+ "katman_2_tam_re": {
+  "MOB": 74.6,
+  "SING": 65.1,
+  "GENEL": 70.0,
+  "v412_karsilastirma": {
+   "MOB": 73.8,
+   "SING": 63.6,
+   "GENEL": 69.7
+  },
+  "artis": "MOB +1,0 · SING +5,0 · GENEL +2,0 — en büyük kazanç: SING bölge listesi kapandı (197 bölge %99,90)"
+ },
+ "kalanlar_onem_sirasi": [
+  [
+   "post-OEP payload (iki DLL, ~%23)",
+   "hüküm kaynağı çözümü + bypass → V414 ana hedef"
+  ],
+  [
+   "MOB hüküm kaynağı (~%3)",
+   "k5 tam-döngü izi işleniyor; VM-program deşifresi (akış bankaları A/B/C/D + param tablosu kayıt-çözümü)"
+  ],
+  [
+   "statik üretim (~%3)",
+   "akış coğrafyası çözüldü; kayıt-düzeyi dword çözümü ESP-imleç izlerinden"
+  ],
+  [
+   "SING kapı izleme (~%2)",
+   "NtRaiseHardError öncesi karar penceresi VM gürültülü"
+  ],
+  [
+   "orijinal dosya (~%2)",
+   "insan-oturumu (Joe 403)"
+  ],
+  [
+   "canlı protokol (~%2)",
+   "statik protokol bilgisi tam; canlı doğrulama kalmadı"
+  ],
+  [
+   "ikinci SING adayı (~%1)",
+   "dört geçiş akışından üçü envanterde; kayıt çözümü kaldı"
+  ]
+ ],
+ "bileşen_mob": [
+  {
+   "bilesen": "Paket/loader çözme",
+   "agirlik": 6,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  },
+  {
+   "bilesen": "Yaşam döngüsü uçtan uca",
+   "agirlik": 4,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  },
+  {
+   "bilesen": "SVM gramer",
+   "agirlik": 8,
+   "v412": 95,
+   "v413": 95,
+   "not": ""
+  },
+  {
+   "bilesen": "İsim-KDF 521",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  },
+  {
+   "bilesen": "197-bölge süpürme",
+   "agirlik": 8,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  },
+  {
+   "bilesen": "Motor formülleri",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  },
+  {
+   "bilesen": "Beklenen-CRC envanteri",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  },
+  {
+   "bilesen": "Kaskad haritası",
+   "agirlik": 5,
+   "v412": 95,
+   "v413": 98,
+   "not": "gizemli fazın akış mimarisi çözüldü (3 banka + 20 segment + ESP-imleç)"
+  },
+  {
+   "bilesen": "Tetikleyici/hüküm",
+   "agirlik": 4,
+   "v412": 65,
+   "v413": 72,
+   "not": "TSC elendi (3 çarpan); hüküm VM-program semantiğinde — k5 iziyle daraltıldı"
+  },
+  {
+   "bilesen": "Post-OEP payload",
+   "agirlik": 20,
+   "v412": 0,
+   "v413": 0,
+   "not": "kapı arkası — bypass = hüküm kaynağı çözümü (V414)"
+  },
+  {
+   "bilesen": "Protokol/C2",
+   "agirlik": 8,
+   "v412": 85,
+   "v413": 85,
+   "not": ""
+  },
+  {
+   "bilesen": "String/config",
+   "agirlik": 5,
+   "v412": 95,
+   "v413": 95,
+   "not": ""
+  },
+  {
+   "bilesen": "Keylog",
+   "agirlik": 4,
+   "v412": 90,
+   "v413": 90,
+   "not": ""
+  },
+  {
+   "bilesen": "İAT/anti-analiz",
+   "agirlik": 3,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  },
+  {
+   "bilesen": "Statik üretim (akış)",
+   "agirlik": 4,
+   "v412": 35,
+   "v413": 45,
+   "not": "akış coğrafyası + param tablosu [0x10741180+) çözüldü; kayıt-çözümü kaldı"
+  },
+  {
+   "bilesen": "Atıf",
+   "agirlik": 5,
+   "v412": 85,
+   "v413": 85,
+   "not": ""
+  },
+  {
+   "bilesen": "Katalog/arşiv",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  }
+ ],
+ "bileşen_sing": [
+  {
+   "bilesen": "Paket çözme",
+   "agirlik": 6,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  },
+  {
+   "bilesen": "SVM 6.509 adım",
+   "agirlik": 8,
+   "v412": 90,
+   "v413": 90,
+   "not": ""
+  },
+  {
+   "bilesen": "İsim-KDF 444",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  },
+  {
+   "bilesen": "Bölge listesi",
+   "agirlik": 8,
+   "v412": 90,
+   "v413": 100,
+   "not": "KAPANDI: 197 bölge CRC-kanıtlı, %99,90 kapsama, dev 3.208.589B kesin"
+  },
+  {
+   "bilesen": "Motor",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  },
+  {
+   "bilesen": "Tanımlayıcı akışlar",
+   "agirlik": 5,
+   "v412": 45,
+   "v413": 50,
+   "not": "dört geçiş akışı envanteri + şifreli yapı teyidi"
+  },
+  {
+   "bilesen": "Kapı (NtRaiseHardError)",
+   "agirlik": 4,
+   "v412": 35,
+   "v413": 40,
+   "not": "karar penceresi tarandı (24.831 cmp/test — VM gürültüsü)"
+  },
+  {
+   "bilesen": "Post-OEP payload",
+   "agirlik": 25,
+   "v412": 0,
+   "v413": 0,
+   "not": "kapı arkası"
+  },
+  {
+   "bilesen": "Protokol",
+   "agirlik": 8,
+   "v412": 80,
+   "v413": 80,
+   "not": ""
+  },
+  {
+   "bilesen": "Yaşam döngüsü",
+   "agirlik": 5,
+   "v412": 90,
+   "v413": 95,
+   "not": "197 bölgeyle tam yapılandırıldı"
+  },
+  {
+   "bilesen": "String/config",
+   "agirlik": 5,
+   "v412": 90,
+   "v413": 90,
+   "not": ""
+  },
+  {
+   "bilesen": "Anti-analiz",
+   "agirlik": 5,
+   "v412": 85,
+   "v413": 85,
+   "not": ""
+  },
+  {
+   "bilesen": "Atıf",
+   "agirlik": 5,
+   "v412": 85,
+   "v413": 85,
+   "not": ""
+  },
+  {
+   "bilesen": "Arşiv/katalog",
+   "agirlik": 5,
+   "v412": 100,
+   "v413": 100,
+   "not": ""
+  }
+ ]
+}

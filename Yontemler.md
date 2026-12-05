@@ -3777,3 +3777,74 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   bütünlük; sistem dll = araç).
 - Ders: API çağrısının 'ne yüklediği' olmadan 'neden yüklediği' spekülasyondur;
   dize kanıtını hipotez kurulmadan önce topla.
+
+## YÖNTEM Y274 — KOŞAN-CRC UZUNLUK ÇÖZÜMÜ (taban+CRC'den uzunluk statik üretimi) (V413)
+- Durum: SING'in 197 bölgesinin (taban, CRC) çiftleri yaz_pencere imzalarından
+  çıkarıldı ([0x2f78ec]←CRC @0x10b4988e · ←taban @0x10549235) ama UZUNLUKLAR
+  bilinmiyordu; CRCFETCH bayt-izleri CAP doluyordu.
+- Yöntem: statik imajdan tabandan KOŞAN CRC hesapla (motor formülü: poly
+  0xEDB88320, init=0, final-NOT — önce bir bilinen bölgeyle KANITLA); yazılan
+  CRC'ye EŞİTLENEN ofset = uzunluk. Tarama üst sınırını süpürme süresi ÷
+  (talimat/bayt oranı ~17) ile bağla — saf 4M-tarama saatler sürer, oran-bağlı
+  sınır dakikalar.
+- Sonuç: 197/197 bölge kanıtlı; s1'in 32 bayt-kesin bölgesiyle 31/31 birebir.
+- Ders: uzunluk verisi ayrı kanaldan İZLENMEK ZORUNDA DEĞİL — (taban, CRC,
+  imaj, motor formülü) üçlüsünden STATİK olarak GERİ ÇÖZÜLEBİLİR.
+
+## YÖNTEM Y275 — AİLE-SABİTİ DOĞRULAMASI (aynı sayı iki üyede) (V413)
+- Bulgu: SING'in bölge sayısı TAM 197 — MOB'un 197 crc_write'ıyla AYNI.
+- Yöntem: bir üyede bulunan yapısal sabiti (bölge sayısı, kayıt formatı,
+  motor formülü) diğer üyelerde BAĞIMSIZ kanıtla doğrula; eşleşme = aile
+  mimari sabiti (derleyici/üretici imzası), sapma = üye-özelleştirmesi.
+- Ders: tek üyeden çıkarılan 'yasa' aile yasası olamaz; ikinci üye kanıtı
+  olmadan 'aile yasası' deme.
+
+## YÖNTEM Y276 — TSC ÇARPAN DİFERANSİYELİ (yol-ofset stabilizasyonu okuması) (V413)
+- Durum: gizemli fazda 10 rdtsc okuması bulundu; 'hüküm zamanlama eşiği mi?'
+- Yöntem: TSC çarpanını değiştir (0.75 / 4 / 8) ve API zaman çizelgesini
+  satır-satır DIFF et. Ofletin FAZLAR ARASI DAVRANIŞI yorumlar: sabit ofset =
+  o fazın yolu TSC'den bağımsız; değişen ofset = TSC-bağımlı döngü sayıları.
+- Sonuç: SVM'de diverjans (+12.882/+3.572) → süpürme+gizemli fazda SABİT
+  (+46.592/+2.736) → M3 penceresinde değişir → hüküm ÜÇ çarpana da aynı:
+  TSC-eşiği elendi; TSC yol-uzunluklarını etkiler ama hükmü belirlemez.
+- Ders: diferansiyelde 'sonuç değişmedi' kadar 'ofletin nerede sabitlendiği'
+  da kanıttır — faz-bazlı oflet okuması TSC-tüketim yerlerini haritalar.
+
+## YÖNTEM Y277 — YAZMAÇ-ROLİ TAKASINI ETKİN-ADRESLE ELE (ESP=akış imleci) (V413)
+- Tuzak: VM analizinde kanonik yazmaç rolleri varsaymak (ESP=yığın,
+  ESI/EBP=yuvalar). MOB'un gizemli fazında roller TERS: ESP akış imleci
+  (0x10702f55 = akış içi!), ESI/EBP VM yuva işaretçileri — ve bu ROL ATAMASI
+  SİTE-BAZLI DEĞİŞİR (başka sitelerde ESP=gerçek yığın + ECX=akış adresi).
+- Yöntem: capstone detail ile gerçek etkın-adresi (base+index×scale+disp)
+  yazmaç değerlerinden hesapla; hedefi akış bölgesine düşen talimatları
+  listele; hiçbir yazmacı 'rol' varsayma.
+- Ders: 'ESP yığındır' önkabulu fetch-site envanterini gizler; polimorfik
+  VM'lerde yazmaç-rolü de obfuscasyon katmanıdır.
+
+## YÖNTEM Y278 — TESTERE-DİŞİ İMLEÇ ANALİZİ (döngü yapısını oku-pencereden) (V413)
+- Durum: gizemli fazın 4M-talimatlık sabit fazında döngü yapısı bilinmiyordu.
+- Yöntem: akış-adres pencereli okumaları (OKP) insn sırasına diz; imleç
+  konumunu zamana karşı çiz. Büyük geri dönüşler (>100B düşüş) = iterasyon
+  sınırları; pencere [min, maks) = döngü gövdesi; yürüyüş sayısı = iterasyon.
+- Sonuç: [390, 1537) penceresi (229 kayıt) × 127 yürüyüş, ~33k talimat/yürüyüş.
+- Ders: döngü yapısı için iz gerekmez — adres-pencere okumalarının KONUM
+  ZAMAN-SERİSİ yeterli; CAP'sız, ucuz, tam-faz kapsamalı.
+
+## YÖNTEM Y279 — SANDBOX-YENİLENMESİ KURTARMA PROTOKOLÜ (V413)
+- Durum: sandbox yenilendi; binaries/ + 61 betik modülü kaybolmuştu (eski
+  konum /tmp/my-project'te duruyordu).
+- Protokol: (1) eski konumu ara (ls -laR + glob); (2) dosya-bayt karşılaştır-
+  masıyla AYNILIĞI doğrula (cmp); (3) geri yükle; (4) DUMAN TESTİ: küçük
+  bütçeli koşu + bilinen kontrol noktasıyla determinizmi doğrula (LocalAlloc
+  #59,079 argümanlarıyla birebir) — sürüm farkı (unicorn 2.1.4) olsa bile.
+- Ders: uzun deney dizilerinde ortam-kimlik doğrulaması olmadan hiçbir
+  'devam' koşusuna güvenme; kontrol noktası = koşu-öncesi zorunlu adım.
+
+## YÖNTEM Y280 — BÜTÇE-FARKLI SAYFA-HARİTA DİFERANSİYELİ (faz coğrafyası) (V413)
+- Yöntem: farklı bütçelerle biten koşuların sayfa-okuma SAYAÇLARINI diff et:
+  Δsayaç(bütçe1→bütçe2) = aradaki pencerenin veri-okuma coğrafyası
+  (UC_HOOK_MEM_READ talimat-fetch tetiklemez → yalnız VERİ okumaları).
+- Sonuç: gizemli fazın üç akış bankası (0x10702xxx/0x10b86xxx/0x1057cxxx)
+  + dispatch tablosunun sessizleşmesi bu yolla bulundu.
+- Ders: eski koşu arşivleri 'ücretsiz koşu'lardır — sayaç-diff, pencere-içi
+  yeni koşu yapmadan coğrafya çıkarır.
