@@ -954,3 +954,74 @@ Y249 çift-kanal kayıt semantiği ((bayt,dword) adım yapısı).
    kendi SVM akışı (MOB aynası [0x106ea6aa+ bölgesinin SING karşılığı).
 3. Orijinal dosya: metin2resources.com kayıt-gizli indirme (insan oturumu).
 4. Δk tam bayt-atfı (orijinal dosyaya bağlı).
+
+# V409 — SVM = KALICI ÇEKİRDEK YORUMLAYICI · 22+43 AKIŞ AİLESİ · CRC MOTORU TAM ÇÖZÜM · SING AYNI VM DİLİ (5 Aralık 2026)
+
+## 1. Mimari hüküm değişikliği (Görev 1)
+
+SVM bootloader DEĞİL — DLL'in KALICI ÇEKİRDEK YORUMLAYICISI. Kanıt: aynı
+polimorfik zincir düğümleri (0x1074b147, 0x10b69a8a, 0x105f1b25, 0x1075038f)
+erken fazda (#406k-556k) VE geç fazda (#10.8M-112.9M) çerçeveyi okuyor;
+[0x2f7b58] geç fazda 10.163 okuma. MOB'un 'SVM fazı' aslında 22 akış-segmenti
+(1.369 çift, 13 alt-program: S1 51×2, S2==S4 61, S6 50×2, S12 49×2, S15
+184…) + ŞİFRELİ TANIMLAYICI-AKIŞI [0x106f10dc, 0x106f14cd). V408'in 102
+adımlık programı = S1'in iki geçişi (51+51) — adım 50==101 tekrarının çözümü.
+Akışlar STATİK dosyada (120/120 bayt birebir).
+
+## 2. CRC motoru + orkestrasyon (Görev 1/4)
+
+Motor talimat-talimat: 0x10721d6d movzx esi,byte[eax] → xor esi,ecx →
+and esi,0xff → 0x10721d7f mov esi,[esi*4+0x1075d7e0] (MASKED) → 0x105813c2
+shr ecx,8 → xor ecx,esi → xor ecx,0x23824eda (maske=tablo[0], S[0]-yasası
+canlı) → dec edx → 0x106141d9 jne. Tablo-okuyucu EIP bölgeye göre değişir
+(bölge-1 0x105813c2, 2+ 0x10721d7f). TANIMLAYICI-AKIŞI KANUNU: bölge
+listesi de (bayt,dword) VM diliyle işlenir — bölge geçişinde VM tanımlayıcı
+baytını çözer, anahtarı günceller, slot'a yazar, motoru çağırır (#880,012-56
+dökümü). S13 ile 2.364-B CRC geçidi SIRALI (iç içe değil).
+
+## 3. SING aynı VM yazılımı (Görev 2)
+
+SING'in kendi SVM'i: 6.509 adım / 5.684 çift / 43 alt-akış / 6 makro-segment
+(#150k-1.47M+). Slot-değer sözlüğü MOB'la 23 ORTAK değer (0x200800a/
+0x3008016 protokol, 0x2f7fa4/0x2f7fc4 AYNI yığın adresleri, 0x1db0/0x1db1,
+0x46/0x82/0x86…) — aynı yazılım. EBP çerçevesi 21 konum her ikisinde (MOB
+0x2f7b24+ / SING 0x2f78c4+). Fark: SING 83.001-okumalı dev bütünlük geçidi
+(0x106ff6a6+0x10b44055, tablo 0x10563f3c) akışlarla döngüsel-iç içe; MOB
+sıralı. Geçitler: 560 (#154k) · 1048 (#184k) · 2424 (#451k) · 83K (#535k+).
+
+## 4. Dal haritası (Görev 4)
+
+Tam akış kısmında (156.925 iz kaydı): 19.603 jmp-imm · 3.289 koşullu-ALINDI
+· 1.587 ret · 808 dispatch (jmp esi×608/edi×146/ebp×54, 145 benzersiz EIP) ·
+3 düşüş. Tek koşullu aile: döngü-devam (ja ×636 ana döngü — cmp ebp,0x2f7ac4
+alt-sınır, EBP aşağı yürür; jne ×2.363 CRC geçidi). VERİ-BAĞIMLI KARAR DALI
+YOK — V402 cmp-dışı yasası tüm VM geneline genişledi: karar değerlerde.
+Yazmaç-etkisi çapraz doğrulaması: 7.565/7.650 (%98,9) statik=canlı.
+
+## 5. Orijinal dosya (Görev 3)
+
+metin2resources thread 762 TAM OKUNDU: 'HACK METIN2 GAMEFORGE SERVERS',
+RESOURCES HUB, 30 Tem 2025, çok-dilli (EN/IT/ES/AR); maps_points.zip +
+mobware-external/mobware-v3-loader.exe (YÖNETİCİ, DLL adı sabit); indirme
+kayıt-gizli. Kullanıcı raporu: yükleyici penceresi 'Mobware by back' (yazar
+imzası: back). YENİ kaynaklar: inforge 615742 (CF; özellikler: WaitHack,
+AutoPickup, Radar, GM Detector, SpeedHack, Auto Login) · cheatglobal 47913
+(CF, 151 sayfa, v3-EOL) · v2.mobwa.re (CF — yazarın MOBWARE++ v2 alan adı) ·
+UC id=40993 'mobware-metin2.dll'.
+
+## DERSLER (Y250-Y256)
+Y250 tam-faz akış haritası (bitişiklik testi + polimorfik-okuyucu) · Y251
+ikiz-geçiş ayrımı (tekrar=döngü değil yeniden-okuma) · Y252 hariç-tutma EIP
+kümesi tamlığı (tablo-okuyucu dersi) · Y253 yazmaç-etkisi çapraz doğrulaması
+(statik=canlı) · Y254 sözlük-kesişimi aynı-yazılım testi (0x2f7fa4 yığın
+adresi birebir!) · Y255 tanımlayıcı-akışı kanunu (operand kaynakları da
+akıştır) · Y256 kanal-sınırı yapılandırması (IZPMAX + kapasite planı).
+
+## AÇIK SORULAR (V410 gündemi)
+1. 13 alt-programın İŞ-anlamları: slot+çerçeve etkisi ne kuruyor (CRC çağrı
+   hazırlığı / iş-listesi büyüsü / protokol paketi)? S2==S4 şablon eşitliği.
+2. Bölge-161-sonrası tüketici: budget ~45M — süpürme bitince (≈#42M) VM ne
+   yapar (geç-faz köprüsünün başlangıcı)?
+3. SING akış-semantiği segment-segment (MOB S-haritası muadili) + SING
+   tanımlayıcı-akışı arayışı.
+4. Orijinal dosya (insan oturumu) → Δk tam bayt-atfı.

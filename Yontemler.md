@@ -3476,3 +3476,98 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   rekonstrüksiyonu; slot kullanımı 16 slot dengeli.
 - Ders: çok-kanallı VM akışında 'kayıt' birimi ardışık-olay dizisinden
   türetilir; okuma sırası (bayt→dword) formül-sırasının ta kendisi.
+
+## YÖNTEM Y250 — TAM-FAZ AKIŞ HARİTASI (bölge-kümeleme + bitişiklik testi)
+- Sorun: tek bilinen akış adresinden (0x106ea6aa) fazın bütününü çıkarmak
+  mümkün değil; 'SVM akışı' sandığı şey başka okuma desenleriyle karışır
+  (CRC motoru da bayt-bayt okur!).
+- Çare: (1) OKP penceresini TÜM büyük veri bölümüne aç (.retard1 / .UzA);
+  (2) tetik adreslerini zaman-sıralı kümele (≥48 B boşluk = yeni bölge);
+  (3) SVM-çift testi: 1-bayt @a hemen ardından 4-bayt @a+1 (bitişik) —
+  CRC'de veri-bayt ile tablo-dword FARKLI bölgelerdedir, SVM'de aynı
+  bölgede bitişiktir; (4) okuyucu EIP sayısı: SVM akışı polimorfik
+  (22-27 farklı EIP), CRC motoru tek-EIP.
+- Kanıt: MOB 22 segment / 1.369 çift; SING 43 alt-akış / 5.684 çift;
+  CRC bölgeleri (17.707 B + 2.364 B) ayıklandı.
+- Ders: 'akış' tanımı desenle yapılır: bitişik (bayt,dword) çifti +
+  polimorfik okuyucu = VM akışı; ardışık bayt + ayrı tablo bölgesi =
+  CRC/süpürme. Fazın tamamı ancak tüm-bölüm penceresiyle görünür.
+
+## YÖNTEM Y251 — İKİZ-GEÇİŞ AYRIMI (yinelenen adımların kaynağı)
+- Sorun: V408'in 102-adımlık rekonstrüksiyonunda adım 50 == adım 101
+  (birebir aynı değerler) — 'döngü' sanılıp geçildi.
+- Çare: adım tablosundaki birebir tekrar bloklarını akış HARİTASIyla
+  karşılaştır: aynı akış bölgesinin farklı insn aralıklarında İKİ kez
+  okunduğunu kümeleme gösterir (S1a #406k-409.8k + S1b #421k-424.8k);
+  tekrar = döngü değil, YENİDEN OKUMA.
+- Kanıt: S1a/S1b adım tabloları birebir (51+51); S6a/S6b, S12a/S12b,
+  S2==S4 (farklı adreste aynı program) aynı desen.
+- Ders: program rekonstrüksiyonunda değer-tekrarı görünce önce akışın
+  yeniden-okunmasını ele; yapay 'döngü' varsayımı kanıt olmadan kurulmaz.
+
+## YÖNTEM Y252 — HARIÇ-TUTMA EIP KÜMESİNİN TAMLIĞI (tablo-okuyucu dersi)
+- Sorun: CRC motorundan yalız veri-okuma EIP'ini (0x10721d6d) hariç
+  tutmak yetmez — tablo-okuma başka EIP'tedir (bölge-1: 0x105813c2,
+  bölge-2+: 0x10721d7f) ve iz bütçesini doldurur (15.211+36.511 tetik).
+- Çare: koşu-öncesi OKP verisinden (EIP → okunan-adres-bölgesi)
+  çapraz-tablo çıkar: her sık-okuyucu EIP'in okuduğu bölgeyi sınıfla
+  (veri / tablo / tanımlayıcı); hariç-tutma listesine TÜM gürültü
+  okuyucularını yaz; iz sınırını (IZPMAX) bütçeyle planla.
+- Kanıt: v409k2 düzeltilmiş hariç-listeyle temiz orkestrasyon izi;
+  0x10721d7f = mov esi,[esi*4+0x1075d7e0] tespiti.
+- Ders: hariç-tutma kanal düzeyinde değil OKUYUCU düzeyinde tasarlanır;
+  tek-EIP hariç tutma polimorfik çok-EIP üreticilerde hep eksiktir.
+
+## YÖNTEM Y253 — YAZMAÇ-ETKİSİ ÇAPRAZ DOĞRULAMASI (statik=canlı kanıtı)
+- Sorun: izdeki EIP'lerin statik dosyadaki baytlarla aynı talimatları
+  içerdiği varsayılır ama kanıtlanmaz (kendini-değiştiren kod riski).
+- Çare: her iz kaydındaki EIP'i statik bayttan çöz (capstone), talimatın
+  yazmaç etkisini modelle (mov/xor/add/not/rol/pop…), SONRAKİ kayıtla
+  gözlenen deltayla karşılaştır; 'uyuşmazlık' görünenleri değer-bağımlı
+  değişmezlik için ayıkla (or x,x · shl x,0 · lea aynı-değer · x-x).
+- Kanıt: 7.650 kayıtta 7.565 tutarlı (%98,9); 85 'uyuşmaz'ın tamamı
+  değer-bağımlı değişmezlik — statik bayt = çalışma-anı bayt.
+- Ders: iz↔statik çapraz doğrulama hem kod-bütünlüğü kanıtı verir hem
+  model hatalarını (etkisiz-tutarlı sınıfı) ayıklamayı öğretir.
+
+## YÖNTEM Y254 — SÖZLÜK-KESİŞİMİ AYNI-YAZILIM TESTİ
+- Sorun: 'iki örnek aynı üretici yazılımı' iddiası mimari benzerlikten
+  güç alır ama ölçülebilir kanıt gerekir.
+- Çare: her iki örnekten aynı kanaldan değer-sözlükleri topla (slot'a
+  yazılan benzersiz değerler + çerçeve konumlarına yazılanlar); kesişimi
+  ve kesişimlerin TÜRÜNÜ incele (protokol ailesi, yığın adresleri,
+  sabitler — rastgele eşleşme olamaz türden değerler).
+- Kanıt: MOB↔SING 23 ortak slot-değeri: 0x200800a/0x3008016 (protokol),
+  0x2f7fa4/0x2f7fc4 (AYNI yığın adresleri!), 0x1db0/0x1db1, 0x46/0x82/
+  0x86/0x13/0x92/0x96; çerçeve her ikisinde 21+ konum aynı yapıda.
+- Ders: aynı-yazılım hükmü için en güçlü kanat değer-sözlüğü kesişimidir;
+  yığın adreslerinin birebir eşleşmesi (0x2f7fa4) tesadüf olasılığını
+  sıfıra indirir.
+
+## YÖNTEM Y255 — TANIMLAYICI-AKIŞI KANUNU (operand kaynakları da akıştır)
+- Sorun: CRC bölge listesinin nerede/how işlendiği belirsizdi; 'sürücü
+  tablosu' arandı (statik dwordlar rastgele görünümlü çıktı).
+- Çare: bölge-geçiş anını (CRC yazımı ±) izde aç; tanımlayıcı bölgesini
+  okuyan EIP'lerin kimliğini çıkar — VM zincir düğümleri iseler
+  tanımlayıcılar da (bayt,dword) diliyle çözülüyordur.
+- Kanıt: #880,012-56 dökümü: movzx eax,byte[edi] (edi=0x106f10c8,
+  tanımlayıcı alanı) → bayt-ailesi çözüm zinciri (xor al,bl → ror →
+  inc → xor 0x8b → sub 0x68 → xor 0xb → neg → add 0x91 → ror) →
+  xor bl,al (anahtar) → mov [esp+eax],edx (slot); okuyucular
+  0x105f1b31, 0x10759627… = zincir düğümleri.
+- Ders: VM'nin operand kaynakları (iş-listesi, tanımlayıcı, akış) hepsi
+  aynı şifreli-akış muamelesi görür; 'tablo' aramak yerine okuyucunun
+  KİM olduğuna bak (zincir düğümü mü, tek-EIP motor mu).
+
+## YÖNTEM Y256 — KANAL-SINIRI YAPILANDIRMASI (IZPMAX + kapasite planı)
+- Sorun: iz kanalının sabit sınırı (400k) büyük fazlarda erken dolar;
+  hangi aralığın kaybolduğu raporda görünmez.
+- Çare: (1) sınırı ortam-değişkenine bağla (V373_IZPMAX); (2) koşu
+  öncesi kapasite planı: tetik yoğunluğu × pencere ≈ kayıt sayısı;
+  (3) iz insn-aralığını her zaman raporla — son insn, sınırın nerede
+  kestiğini söyler; (4) hariç-liste (Y252) ile gürültüyü önce azalt,
+  sonra sınırı yükselt (bellek ölçülü).
+- Kanıt: v409k1 400k sınırrında 800k'da kesti; v409k2 IZPMAX=900k ile
+  1.7M'ye; v409s2 IZPMAX=1M ile 1.47M (doğal faz sonu).
+- Ders: kanal sınırları koşuun parçasıdır — planlanmazsa sessiz veri
+  kaybı olur; raporda 'iz kapsaması' her zaman belirtilir.

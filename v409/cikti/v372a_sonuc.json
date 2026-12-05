@@ -1,0 +1,70 @@
+{
+ "insn": 12000000,
+ "crash": "None",
+ "gecis": 0,
+ "eax": "0x84bbda4f",
+ "dispatch": 0,
+ "veh": [],
+ "syscall": [],
+ "sec_writes": {},
+ "nt_okuma_son": [],
+ "seh": [
+  [
+   16710,
+   "0x0",
+   "0x2f7fb4"
+  ]
+ ],
+ "map_olay": [],
+ "iat": [
+  [
+   54726,
+   "0x10505098"
+  ],
+  [
+   101192,
+   "0x105050bc"
+  ],
+  [
+   114608,
+   "0x105050bc"
+  ]
+ ],
+ "img_yaz": [],
+ "api": [
+  [
+   "LocalAlloc",
+   "kernel32.dll",
+   [
+    "0x0",
+    "0xb0"
+   ],
+   "0x1056bf65"
+  ],
+  [
+   "GetModuleHandleA",
+   "kernel32.dll",
+   [
+    "0x2f77e8"
+   ],
+   "0x10bc76f6"
+  ],
+  [
+   "GetModuleHandleA",
+   "kernel32.dll",
+   [
+    "0x2f77e8"
+   ],
+   "0x10bc76f6"
+  ],
+  [
+   "IsWow64Process",
+   "kernel32.dll",
+   [
+    "0xffffffff",
+    "0x2f7f7c"
+   ],
+   "0x105197a8"
+  ]
+ ]
+}

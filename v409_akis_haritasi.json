@@ -1,0 +1,219 @@
+{
+ "mob_segmentler": [
+  {
+   "ad": "S0",
+   "bolge": "0x105732af-0x105734f8",
+   "cift": 69,
+   "insn": "#400,012-406,018"
+  },
+  {
+   "ad": "S1a",
+   "bolge": "0x106ea6aa-0x106ea829",
+   "cift": 51,
+   "insn": "#406,061-409,841"
+  },
+  {
+   "ad": "S2",
+   "bolge": "0x105a4fa8-0x105a531b",
+   "cift": 63,
+   "insn": "#409,907-414,979"
+  },
+  {
+   "ad": "S2b",
+   "bolge": "0x105a526e-0x105a531e",
+   "cift": 29,
+   "insn": "#415,041-416,840"
+  },
+  {
+   "ad": "S3",
+   "bolge": "0x105af504-0x105af6c7",
+   "cift": 64,
+   "insn": "#416,914-420,990"
+  },
+  {
+   "ad": "S1b",
+   "bolge": "0x106ea6aa-0x106ea829",
+   "cift": 51,
+   "insn": "#421,053-424,810"
+  },
+  {
+   "ad": "S4",
+   "bolge": "0x10b8bfd6-0x10b8c1e2",
+   "cift": 63,
+   "insn": "#424,876-429,938"
+  },
+  {
+   "ad": "S4b",
+   "bolge": "0x10b8c29c-0x10b8c34c",
+   "cift": 29,
+   "insn": "#430,001-431,786"
+  },
+  {
+   "ad": "S5",
+   "bolge": "0x10b533a5-0x10b535b4",
+   "cift": 76,
+   "insn": "#431,862-437,543"
+  },
+  {
+   "ad": "S6a",
+   "bolge": "0x10bd2b8c-0x10bd2d0d",
+   "cift": 50,
+   "insn": "#437,612-441,376"
+  },
+  {
+   "ad": "S7",
+   "bolge": "0x10b87143-0x10b8740e",
+   "cift": 94,
+   "insn": "#441,441-448,491"
+  },
+  {
+   "ad": "S8",
+   "bolge": "0x10608ca7-0x10608dce",
+   "cift": 40,
+   "insn": "#448,552-451,392"
+  },
+  {
+   "ad": "S6b",
+   "bolge": "0x10bd2b8c-0x10bd2d0d",
+   "cift": 50,
+   "insn": "#451,458-455,222"
+  },
+  {
+   "ad": "S9",
+   "bolge": "0x106f7bdc-0x106f7da3",
+   "cift": 56,
+   "insn": "#455,286-459,614"
+  },
+  {
+   "ad": "S10",
+   "bolge": "0x106b0549-0x106b06ca",
+   "cift": 50,
+   "insn": "#459,676-463,434"
+  },
+  {
+   "ad": "S11",
+   "bolge": "0x106de63c-0x106de8b2",
+   "cift": 71,
+   "insn": "#463,496-469,404"
+  },
+  {
+   "ad": "S12a",
+   "bolge": "0x10741188-0x1074130c",
+   "cift": 49,
+   "insn": "#469,472-473,225"
+  },
+  {
+   "ad": "S13",
+   "bolge": "0x10bc3152-0x10bc346b",
+   "cift": 88,
+   "insn": "#473,294-521,067 (2.364-B CRC geçidi #474k-514k arada)"
+  },
+  {
+   "ad": "S13b",
+   "bolge": "0x10bc3525-0x10bc35d5",
+   "cift": 29,
+   "insn": "#521,131-522,903"
+  },
+  {
+   "ad": "S14",
+   "bolge": "0x105d1319-0x105d14d8",
+   "cift": 64,
+   "insn": "#533,684-537,859"
+  },
+  {
+   "ad": "S12b",
+   "bolge": "0x10741188-0x1074130c",
+   "cift": 49,
+   "insn": "#537,930-541,683"
+  },
+  {
+   "ad": "S15",
+   "bolge": "0x106f0ae8-0x106f10db",
+   "cift": 184,
+   "insn": "#541,750-556,660 (bitiş→CRC bölge-1 0x105d9984 başlar)"
+  }
+ ],
+ "mob_tanimlayici_akisi": {
+  "bolge": "0x106f10dc-0x106f14cd (1.009 B)",
+  "okuma": 2538,
+  "rol": "CRC bölge tanımlayıcıları — (bayt,dword) VM diliyle işlenir"
+ },
+ "mob_crc_bolgeleri": {
+  "bolge1": "[0x105d9984,0x105ddeae) 17.707 B #556,704-840k",
+  "toplam": 161,
+  "ilkyazim": "#840,757",
+  "tablo": "0x1075d7e0 (maskeli CRC-32, maske 0x23824eda)"
+ },
+ "sing_makro_segmentler": [
+  {
+   "ad": "M1",
+   "insn": "150,021-154,285",
+   "adim": 36,
+   "slot_yazim": 0,
+   "nott": "başlatma (slot-yazım yok)"
+  },
+  {
+   "ad": "M2",
+   "insn": "165,570-184,082",
+   "adim": 222,
+   "slot_yazim": 1,
+   "nott": "560-geçit (#154k) ve 1048-geçit (#184k) çevresinde"
+  },
+  {
+   "ad": "M3",
+   "insn": "203,023-451,274",
+   "adim": 3172,
+   "slot_yazim": 249,
+   "nott": "ana akış ailesi (43 alt-akışın çoğu)"
+  },
+  {
+   "ad": "M4",
+   "insn": "497,438-575,179",
+   "adim": 1023,
+   "slot_yazim": 83,
+   "nott": "2424-geçit (#451k) + 83K-geçit (#535k) başlangıcıyla iç içe"
+  },
+  {
+   "ad": "M5",
+   "insn": "875,382-914,367",
+   "adim": 514,
+   "slot_yazim": 9,
+   "nott": "83K-geçit sırasında (döngüsel-iç içe)"
+  },
+  {
+   "ad": "M6",
+   "insn": "1,351,080-1,468,647",
+   "adim": 1542,
+   "slot_yazim": 29,
+   "nott": "iz sonu — akış fazı sürüyor; 1.47M sonrası tetik yok (faz sonu ya da hariç-tutulan okuyucular)"
+  }
+ ],
+ "sing_gecitler": [
+  {
+   "ad": "560",
+   "veri_eip": "0x10ab64a3",
+   "tablo_eip": "0x10ab64b8",
+   "insn": "#154,345"
+  },
+  {
+   "ad": "1048",
+   "veri_eip": "0x1076e177",
+   "tablo_eip": "0x1076e18b",
+   "insn": "#184,133"
+  },
+  {
+   "ad": "2424",
+   "veri_eip": "0x10764761",
+   "tablo_eip": "0x1058723f",
+   "insn": "#451,341"
+  },
+  {
+   "ad": "83K",
+   "veri_eip": "0x106ff6a6",
+   "tablo_eip": "0x10b44055",
+   "tablo": "0x10563f3c",
+   "insn": "#535,950-2.14M+"
+  }
+ ],
+ "not": "MOB 22 segmentte 1.369 çift; SING 43 alt-akışta 5.684 çift — aynı (bayt,dword) dili"
+}
