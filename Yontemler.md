@@ -4383,3 +4383,28 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: 'her tur arşivle' disiplini yalnız kanıt zinciri değil, süreklilik
   sigortasıdır; arşivde OLMAYAN her şey geri-dönüşümde yok olur — betikler,
   orijinal ikililer ve ham koşu çıktıları da arşive girer.
+
+## YÖNTEM Y336 — ARŞİV YOL DENETİMİ VE KAYNAK-TARAFLI TAMLIK (V421)
+- Push scriptinde yol kurulumu hatası: `kopyala_gz(rel=HD)` çağrısında rel
+  zaten mutlak `{WORK}/repo/ham_veri/...` yoluydu; fonksiyon içi
+  `dst={WORK}/repo/{rel}` öneki ikinci kez birleşti → 38 dosya
+  `tmp/push_v421_ham/repo/ham_veri/...` iç içe yolunda commit edildi
+  (2e98bf4). Klon-geri bağımsız doğrulaması yakaladı (atlanacak adım
+  değildi).
+- Düzeltme (6e0fa74): git mv ile doğru yola taşıma — içerik blob'u
+  değişmez; düzeltme ÖNCESİ veri bütünlüğü kanıtlandı (gzip -t ·
+  7.999.999 satır · SHA-256 kaynakla özdeş).
+- Tamlık denetimi KAYNAK taraflı yapılır: yereldeki her koşu çıktısı
+  envanterlenir (glob), arşivdeki karşılığı (düz/.gz/alt-dizin) aranır;
+  'hatırladığım liste' değil, dosya sistemi denetim kaynağıdır. Bulgu:
+  8b listesi v418 arşiv deseninden eksikti (yaz_pencere·snap·canli·
+  blob_sira·sayfa_*) → tamamlayıcı push (5199473).
+- Ders 1: push scriptlerinde rel parametresi DEĞİŞMEZ şekilde
+  repo-göreli olmalı; mutlak yol parametresi alan kopyalayıcıda önek
+  birleşmesi derleyicide değil yalnız klon-geri testinde görünür.
+- Ders 2: 'bağımsız doğrulama' adımı teslimatın parçasıdır —
+  kesintide yarım kalan doğrulama, tamamlanmamış teslimat demektir.
+- Ders 3: süreç çifte-başlatma riski: oturum devam ederken (sandbox
+  geri-dönüşümü YOKSA) arka plan işleri yaşıyor olabilir; yeniden
+  başlatmadan önce ps ile süreç envanteri alınır (V421 kapanışında 60
+  saniyelik çift-shard olayı: kontrol noktasına yazmadan yakalandı).

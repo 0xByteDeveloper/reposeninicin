@@ -197,3 +197,28 @@ bitti).
 5. **Orijinal dosya** — ağ 429 (8. tur listesi hazır)
 6. **SING bölge-faz aynası** — MOB bölge döngüsünün SING diyalektindeki
    karşılığı (kapı-öncesi üretim penceresi izleme)
+
+## 10. OTURUM SONU ARŞİV DÜZELTMESİ VE NİHAİ DOĞRULAMA (Y336)
+
+Teslimat sonrası bağımsız doğrulama (klon-geri) ham arşiv commitinde
+(2e98bf4) yol hatası buldu: 38 dosya `tmp/push_v421_ham/repo/ham_veri/…`
+iç içe yolunda (kopyala_gz rel-parametresi mutlak yoldu × fonksiyon içi
+`{WORK}/repo/` öneki). Üç adımlı kapanış:
+
+| Commit | İçerik |
+|---|---|
+| 6e0fa74 | 38 dosya doğru `ham_veri/v393/` yoluna taşındı — içerik blob değişmedi (düzeltme öncesi kanıt: gzip -t ✓ · 7.999.999 satır ✓ · SHA-256 `c8bd8d49…` kaynakla özdeş ✓) |
+| 5199473 | Kaynak-taraflı tamlık denetimi bulgusu: 8b listesi v418 deseninden eksikti → s5/s5b tam set (yaz_pencere 76 MB→gz · snap · canli · blob_sira · sayfa_okuma/yazma) + t7 olay_yigin/sayfa_yazma + başlatma logları + betikler 8c/8d/8e |
+| (bu) | DURUM_RAPORU ek + Yontemler Y336 + 8d nihai sürüm |
+
+**Nihai bağımsız doğrulama (temiz klon): 14/14** — HEAD 5199473 · tmp/
+ağacı yok · kaynak tamlığı 67/67 v421 çıktısı arşivde · 8M iz gzip -t +
+7.999.999 satır + baş/son satır spotu · ana teslimatlar + Y330-Y335 ·
+kampanya kontrol noktaları.
+
+**Süreç envanteri (kapanış anı):** sandbox geri-dönüşümü OLMADI (oturum
+bağlam doldu, makine devam etti) — kampanya shard'ları 21:02'den beri
+kesintisiz; son tamamlanan birim s0 #19:39 / s1 #17:01 (canavar birimler
+sürüyor, hit 0). 60 saniyelik çift-shard olayı kontrol noktasına
+yazılmadan yakalandı ve temizlendi (Y336 ders 3). İndirme döngüsü canlı:
+7. tur deneme 6 (hâlâ 429); deneme 7 ~22:55.

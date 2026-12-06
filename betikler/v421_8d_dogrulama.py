@@ -35,7 +35,10 @@ os.chdir(R)
 head = subprocess.run(['git', 'rev-parse', 'HEAD'], capture_output=True, text=True,
                       cwd=R).stdout.strip()
 print('KLON OK, HEAD:', head[:7])
-kontrol('HEAD = 6e0fa74 (düzeltme commiti)', head.startswith('6e0fa74'))
+kontrol('HEAD = 5199473 (düzeltme + tamamlama)', head.startswith('5199473'))
+log_c = subprocess.run(['git', 'log', '--oneline', '-5'], capture_output=True,
+                       text=True, cwd=R).stdout
+print(log_c)
 
 # 1) tmp/ ağacı yok
 tum = subprocess.run(['git', 'ls-tree', '-r', '--name-only', 'HEAD'],
@@ -50,9 +53,11 @@ kaynak = ([os.path.basename(p) for p in _glob.glob(f'{KAYNAK_DIZIN}/v421*')]
           + [os.path.basename(p) for p in _glob.glob(f'{KAYNAK_DIZIN}/log/v421*.log')])
 eksik = []
 for ad in sorted(set(kaynak)):
-    rel_duz = f'ham_veri/v393/{ad}'
-    rel_gz = rel_duz + '.gz'
-    if rel_duz in tum or rel_gz in tum:
+    # ham konum: ham_veri/v393/<ad> (log/ alt diziniyle) veya v393_ciktilar/<ad>
+    adaylar = [f'ham_veri/v393/{ad}', f'ham_veri/v393/{ad}.gz',
+               f'ham_veri/v393/log/{ad}', f'ham_veri/v393/log/{ad}.gz',
+               f'v393_ciktilar/{ad}']
+    if any(a in tum for a in adaylar):
         continue
     eksik.append(ad)
 kontrol('kaynak tamlığı: yereldeki her v421 çıktısı arşivde', not eksik,
