@@ -1,0 +1,31 @@
+{
+ "mod": "V419 tamamlanma analizi (V418 modeli güncellemesi)",
+ "genel": {
+  "v418": 76.6,
+  "v419": 77.4,
+  "agirlik": "MOB %60 + SING %40"
+ },
+ "mob": {
+  "v418": 80.3,
+  "v419": 80.7,
+  "bilesen_degisim": {
+   "atif": "93→95 (4-bayt fizibilitesi kapandı — sınıf erişilmez: W4=1,802e14, 5.561 saat; beklenen 4.565 çözüm yapısal bilgi olarak kataloğa girdi)",
+   "statik_uretim": "85→87 (426k emülasyon regresyonu + #10 ile motor kanıtı güçlendi)",
+   "vm_emulasyon": "91→92 (#10 talimat-bazlı döndürme-OF + regresyon sapma-sıfır)"
+  }
+ },
+ "sing": {
+  "v418": 71.5,
+  "v419": 73.3,
+  "bilesen_degisim": {
+   "capraz_emulasyon": "0→85 (bölge-üretim penceresi 207.766/207.784 birebir + yazım 4.740/4.741 + CRC döngüsü üretimde — V419'un en büyük açığı kapandı)",
+   "svm": "97→98 (2D motor: doğum kafesi + doğrudan-v + bayrak-canlılık — bit-exact)",
+   "atif": "95→96 (yığın dizisi 'rity_final.dll' + PF-bsf pini + anahtar konumu #141.307.684)"
+  }
+ },
+ "notlar": [
+  "SING çapraz emülasyon V419 öncesi %0 idi (öneri #3 'ayna' henüz yoktu) — şimdi bölge penceresi tam",
+  "3-bayt kampanyası %0,88 — sonucu V420+ (2D motorla süreklilik)",
+  "post-OEP payload hâlâ açık (MOB ~%10 · SING ~%8) — orijinal dosya operasyonu ağa bağlı (429, 5. tur)"
+ ]
+}

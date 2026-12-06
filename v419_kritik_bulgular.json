@@ -1,0 +1,84 @@
+{
+ "Y315_2D_KARDES_PAYLASIMI_MOTORU": {
+  "baslik": "3-bayt tarayıcısı kardeş-paylaşımı (2D) mimarisiyle yeniden yazıldı — bit-exact doğrulanıp sıcak-takas edildi",
+  "profil": "calistir %37,7 · bz4_yap %31,8 · flush %10,0 · fork kurulumu %20,5 — calistir_adim=41/birim: tüm maliyet ~41 vektör çağrıda, ~50M çocuk ilk inişte ölüyor (ölü şeritler materialize ediliyordu)",
+  "mimari": [
+   "doğrudan-v: (n,4) bayt matrisi yok — BASE32 + yama sütunları tek geçişte",
+   "grup sabitleri: pos1=p1 · pos2=p2 · p3 — tüm geçerlilik filtreleri SKALER (p3==pos1 imkânsız: min(kapsam) monotonluğu yapısal kanıt)",
+   "p3 doğum kafesi: [ebeveyn×255] 2D yayın (ebeveyn ekseni val1@p1+val2@p2, çocuk ekseni v3@p3) — ilk inişe dek; ölüler kafeste, sağkalanlar resume-durumlu kuyrukta",
+   "bayrak-canlılık: mikro-programda ölü bayrak yazmaları statik ters-taramayla atlanır (6 blok + koşul→bayrak haritası)"
+  ],
+  "dogrulama": {
+   "calistir_v_esdegerlik": "819/819 adım",
+   "birim_0x1070e213": "10/10 alan bit-exact (lane=50150145, fork2=260100, fork3=199081050, c1_olen=255, c2_olen=195075, c3_olen=49848675, biten=0/0/0, hit=0)",
+   "birim_0x1070e219": "7/7 bit-exact (lane=731335236, fork2=586500, fork3=708953805, c2_biten=163, c3_biten=546456, hit=0) — zengin birim: 1553 flush grubu, sağkalan yolları",
+   "pozitif_kontrol": "TEK hit (0x1070e202:69 + 0x1070e21e:78 + 0x1070ec38:36 → k=0x8128c102) skalar ✓ · c1/c2 çapraz 0 · j_dogum=818 inişsiz kenar-durum ✓"
+  },
+  "hiz": "ucuz birim 21,1→5,4 sn (3,9×) · zengin birim 128,3→89,3 sn (1,44×) — çekirdek-paylaşımlı",
+  "sicak_takas": "eski shardlar kapatıldı (s0=39, s1=18 birim) → 2D shardlar AYNI kontrol-noktasından kayıpsız",
+  "kampanya": "83 birim · 7,30e10 şerit-adımı · model W3'in %0,88'i · hit=0 (beklenti ~3,03)"
+ },
+ "Y316_KONI_VE_C2_S": {
+  "koni_tamlama": "atfüzyon uzayı 2.606 cep × 2.606 ampirik canlı — ölü uç yok (44 sn)",
+  "c2_s_olcum": "aynı-adım c=2 S eğrileri — 24 birim örneklemi: anında-ölen / dengeli / ara kohortları ayrıştı"
+ },
+ "Y317_MOB_4BAYT_FIZIBILITESI": {
+  "yontem": "Y307/Y308 deseninin MOB'ya aktarımı: enstrümanlı 1-bayt (25.500 şerit, 4.327 biten, k-hit çapraz 0) → S_j(d) → kohort-DP (bütçe 2/3/4) → B=3 kalibrasyonu",
+  "kalibrasyon": "B=3 model 3,193e11 vs V418 ölçüm 9,679e10 → oran 0,303",
+  "sonuc": "B=4 düzeltilmiş: W4=1,802e14 şerit-adımı · C4=1,961e13 biten · beklenen k-hit 4.565 · 5.561 saat (2 shard) ≈ 231 gün",
+  "hukum": "PRATİK-ERİŞİLMEZ — MOB Δk=0x8a231d78'in ≤4-bayt açıklaması taranamaz; sınıf kapanışı ancak cebirsel/kanıt yöntemleriyle gelir",
+  "not": "beklenen 4.565 çözüm — varlık yüksek, erişim yok: yapısal bilgi olarak kataloğa işlendi"
+ },
+ "Y318_MOTOR_10_DONDERME_OF": {
+  "baslik": "Döndürme-OF semantiği talimat-bazında düzeltildi (motor #10)",
+  "iz_pini": "SING #141.100.065 rcr al,cl (al=0xC1, cl=7, CF=0) → iz: sonuc=0x05, CF=1, sonraki cmovl ALINDI → gerçek OF=1; eski formül OF=0 → #066'da edx sapması",
+  "olcum": "unicorn 504 nokta: ROL of=sonuc[MSB]^CF_çıkış 84/84 · ROR of=sonuc[MSB]^sonuc[MSB-1] 84/84 (eski formül — yalnız ROR doğruydu) · RCL of=orig[MSB]^sonuc[MSB] 432/432 · RCR aynı 432/432",
+  "ozdeslik": "α (orig^sonuc) sayı=1'de Intel tanımıyla özdeş: RCR-1'de sonuc[MSB]=CF_giriş → α=orig[MSB]^CF_giriş",
+  "regresyon": "MOB v418_4a: 426.143 oynatım · 426.142 birebir · sapma YOK · 6/6 bölge paramı aynı — #10 MOB iziyle çelişmiyor",
+  "ders": "tanımsız-bölge (multi-count rotate OF) semantiği talimat-bazlı ölçülmeli — tek formül tüm aileye genellenmez"
+ },
+ "Y319_SING_CAPRAZ_EMULASYON": {
+  "baslik": "SING bölge-üretim penceresi uçtan-uca emüle edildi — 207.766/207.784 birebir",
+  "pencere": "[141100000, 141307784] · 207.784 talimat · 9-düzeltmeli motor + SING imajı",
+  "sonuclar": {
+   "birebir": "207.766 (%99,99)",
+   "yazim_dogrulama": "4.740/4.741 doğru · 0 yanlış",
+   "crc_dongusu": "tablo 4.116 + süpürme 4.116 okuma üretimde — V416 bulgusu (4.116 iterasyon) emülasyonda birebir yeniden üretildi · EIP kümesi {0x1070dbb0}",
+   "anahtar_noktasi": "ebx=0x8128c1fc ilk kez #141.307.684'te — pencere anahtar üretiminin hemen ardından kapanıyor; TASARIM anahtarı (0x0702c7c1) o noktada YOK → tasarım-anahtar konum hipotezi reddedildi",
+   "kalan_18": "14 tohum-boşluğu + 1 PF-pin + 1 rdtsc + 2 pencere-çıkışı — tamamı açıklandı"
+  },
+  "mekanizmalar": "oracle-güdümlü: tohum-boşluğu doldurma (dokunulmamış bellek okuma sapması → iz değerinden doldur + yeniden çalıştır) · rdtsc enjeksiyonu (dış saat girişi) · PF-pin toplama (bsf sonrası okuyucu)"
+ },
+ "Y320_RITY_FINAL_DLL": {
+  "baslik": "Yığında '…rity_final.dll' dizisi — modül adı bölge fazında işleniyor",
+  "bulgu": "14 tohum-boşluğu ardışık adreslerde (0x2f76ca→0x2f76e4) TAM 5.790-talimat periyotla · mov ax,word ptr [ecx] · baytlar: 72 00 69 00 74 00 79 00 5F 00 66 00 69 00 6E 00 61 00 6C 00 2E 00 64 00 6C 00 6C 00",
+  "dizi": "rity_final.dll (UTF-16LE) — Singularity_final.dll kuyruğu",
+  "anlam": "bölge-üretim fazı kendi modül adını geniş-karakter karakter işliyor — ad baytları yürüyüşe giriyor (bölge parametreleri/CRC ile ilişki V420 izinde)",
+  "not": "pencere döngünün ortasında başlıyor — 'Singula…' kısmı pencere öncesi"
+ },
+ "Y321_PF_BSF_SAPMASI": {
+  "baslik": "Gerçek CPU bsf-sonrası PF unicorn'dan AYRIYOR — ilk iz pini",
+  "pin": "#141.193.085 bsf dx,di (di=0x6da8→dx=1) sonrası #141.193.086 setp dh izde dh=1 (PF=1); motor/unicorn PF=0 (V418-#9: EFLAGS=0)",
+  "zincir": "add al,0xc8 (sonuç 0x01, tek-parite → PF=0, izle uyumlu) → bsf → setp: gerçek PF=1",
+  "adaylar": "H2: kaynak-16-bit paritesi (di=0x6da8: 8 bit=çift→PF=1 ✓) · H4: PF=1 her zaman — 1 pinle ayrışmaz",
+  "onedeki": "MOB izinde bsf/bsr→PF-okuyucu taraması (V420) — motor #11 adayı",
+  "ders": "unicorn'un tanımsız-bölge modeli gerçek CPU'yla örtüşmeyebilir (V418-#9'dan TERS yön) — iz pini nihai otorite"
+ },
+ "Y322_KOD_FARKI_ENVANTERI": {
+  "sing_pencere": "207.784 talimat — kod-farkı YOK (tüm sapmalar semantik/tohum/rdtsc/PF sınıflarıyla çözüldü)",
+  "mob": "1 bilinen (0x10be804f, Y311, overlay 0x09) — v415t1 izinin 0-546.900 ve 973.042-999.999 aralıkları emüle edilmedi (V420)",
+  "rdtsc": "SING penceresinde tek saat okuması #141.214.332 (eax=0x21ab19f5, edx=0) — Y311 rdtsc-tohumlu polimorfizm hipoteziyle tutarlı"
+ },
+ "Y323_AG_5TUR": {
+  "durum": "ia801605 metadata API HTTP 429 (IP kısıtlaması) — 5. tur",
+  "liste": "operatör listesi hazır (8 parça + stub MD5'li) — ağ açılırsa anında"
+ },
+ "KAMPANYA_2D": {
+  "birim": 83,
+  "serit_adim": 7.30e10,
+  "model_yuzde": 0.88,
+  "hit": 0,
+  "motor": "v419_2d (sıcak-takas edildi)",
+  "not": "oturum-hız ölçümü kirletilmiş (geliştirme işleri CPU paylaştı) — temiz ölçüm sürüyor"
+ }
+}

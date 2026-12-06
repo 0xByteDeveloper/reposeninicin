@@ -1,0 +1,433 @@
+{
+ "mod": "V419-3b rev2 SING \u00e7apraz em\u00fclasyon",
+ "pencere": [
+  141100000,
+  141307784
+ ],
+ "talimat": 207785,
+ "sapma": {
+  "insn": 141307780,
+  "tur": "KOD-OKUMA",
+  "adres": "0x77c0fbe0"
+ },
+ "eslesme": 207766,
+ "tohum_boslugu": [
+  {
+   "insn": 141105055,
+   "adres": "0x2f76ca",
+   "boyut": 2,
+   "deger": "0x72",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141110845,
+   "adres": "0x2f76cc",
+   "boyut": 2,
+   "deger": "0x69",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141116635,
+   "adres": "0x2f76ce",
+   "boyut": 2,
+   "deger": "0x74",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141122425,
+   "adres": "0x2f76d0",
+   "boyut": 2,
+   "deger": "0x79",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141128215,
+   "adres": "0x2f76d2",
+   "boyut": 2,
+   "deger": "0x5f",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141134005,
+   "adres": "0x2f76d4",
+   "boyut": 2,
+   "deger": "0x66",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141139795,
+   "adres": "0x2f76d6",
+   "boyut": 2,
+   "deger": "0x69",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141145585,
+   "adres": "0x2f76d8",
+   "boyut": 2,
+   "deger": "0x6e",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141151375,
+   "adres": "0x2f76da",
+   "boyut": 2,
+   "deger": "0x61",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141157165,
+   "adres": "0x2f76dc",
+   "boyut": 2,
+   "deger": "0x6c",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141162955,
+   "adres": "0x2f76de",
+   "boyut": 2,
+   "deger": "0x2e",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141168745,
+   "adres": "0x2f76e0",
+   "boyut": 2,
+   "deger": "0x64",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141174535,
+   "adres": "0x2f76e2",
+   "boyut": 2,
+   "deger": "0x6c",
+   "talimat": "mov ax, word ptr [ecx]"
+  },
+  {
+   "insn": 141180325,
+   "adres": "0x2f76e4",
+   "boyut": 2,
+   "deger": "0x6c",
+   "talimat": "mov ax, word ptr [ecx]"
+  }
+ ],
+ "rdtsc_injeksiyon": [
+  {
+   "insn": 141214332,
+   "eax": "0x21ab19f5",
+   "edx": "0x0"
+  }
+ ],
+ "pf_pin": [
+  {
+   "insn": 141193086,
+   "bsf_insn": 141193085,
+   "bsf_talimat": "bsf dx, di",
+   "okuyucu": "setp",
+   "motor_pf": 0,
+   "gercek_pf": 1
+  }
+ ],
+ "son_12_talimat": [
+  {
+   "n": 141307768,
+   "talimat": "push eax",
+   "pf": 0,
+   "cf": 0,
+   "sf": 0,
+   "zf": 0,
+   "of": 0
+  },
+  {
+   "n": 141307769,
+   "talimat": "sub ebx, 1",
+   "pf": 0,
+   "cf": 0,
+   "sf": 0,
+   "zf": 0,
+   "of": 0
+  },
+  {
+   "n": 141307770,
+   "talimat": "jmp 0x10b31f5b",
+   "pf": 0,
+   "cf": 0,
+   "sf": 0,
+   "zf": 0,
+   "of": 0
+  },
+  {
+   "n": 141307771,
+   "talimat": "jne 0x1070ddaf",
+   "pf": 0,
+   "cf": 0,
+   "sf": 0,
+   "zf": 0,
+   "of": 0
+  },
+  {
+   "n": 141307772,
+   "talimat": "mov eax, dword ptr [ebp + ebx*4]",
+   "pf": 0,
+   "cf": 0,
+   "sf": 0,
+   "zf": 0,
+   "of": 0
+  },
+  {
+   "n": 141307773,
+   "talimat": "push eax",
+   "pf": 0,
+   "cf": 0,
+   "sf": 0,
+   "zf": 0,
+   "of": 0
+  },
+  {
+   "n": 141307774,
+   "talimat": "sub ebx, 1",
+   "pf": 1,
+   "cf": 0,
+   "sf": 0,
+   "zf": 1,
+   "of": 0
+  },
+  {
+   "n": 141307775,
+   "talimat": "jmp 0x10b31f5b",
+   "pf": 1,
+   "cf": 0,
+   "sf": 0,
+   "zf": 1,
+   "of": 0
+  },
+  {
+   "n": 141307776,
+   "talimat": "jne 0x1070ddaf",
+   "pf": 1,
+   "cf": 0,
+   "sf": 0,
+   "zf": 1,
+   "of": 0
+  },
+  {
+   "n": 141307777,
+   "talimat": "mov eax, dword ptr [ebp]",
+   "pf": 1,
+   "cf": 0,
+   "sf": 0,
+   "zf": 1,
+   "of": 0
+  },
+  {
+   "n": 141307778,
+   "talimat": "jmp 0x105282d6",
+   "pf": 1,
+   "cf": 0,
+   "sf": 0,
+   "zf": 1,
+   "of": 0
+  },
+  {
+   "n": 141307779,
+   "talimat": "call eax",
+   "pf": 1,
+   "cf": 0,
+   "sf": 0,
+   "zf": 1,
+   "of": 0
+  }
+ ],
+ "tohum": {
+  "son_yazim_bayt": 274,
+  "toplam_bayt": 282,
+  "okuma_olay": 4278
+ },
+ "numaralandirma_kaymas\u0131": {
+  "dogrulama": 2000,
+  "ihlal": 0
+ },
+ "yazim": {
+  "beklenen": 4741,
+  "dogru": 4740,
+  "yanlis": 0,
+  "ornekler": []
+ },
+ "crc_dongusu": {
+  "tablo_okuma": 4116,
+  "supurme_okuma": 4116,
+  "eip_kumesi": [
+   "0x1070dbb0"
+  ]
+ },
+ "edx_yorunge_son_50": [
+  "0x817f0000",
+  "0x817f0000",
+  "0x817f0000",
+  "0x817f0000",
+  "0x817f0000",
+  "0x6",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18",
+  "0x18"
+ ],
+ "tasarim_anahtari": {
+  "insn": 141307685,
+  "ebx": "0x8128c1fc",
+  "esit": false
+ },
+ "isa_aralik": {
+  "141100000": {
+   "xor": 2139,
+   "jmp": 2044,
+   "mov": 1596,
+   "add": 1068,
+   "cmp": 962,
+   "neg": 763,
+   "not": 752,
+   "test": 711
+  },
+  "141120000": {
+   "xor": 2160,
+   "jmp": 2045,
+   "mov": 1579,
+   "add": 1067,
+   "cmp": 926,
+   "neg": 794,
+   "not": 728,
+   "test": 727
+  },
+  "141140000": {
+   "xor": 2142,
+   "jmp": 2052,
+   "mov": 1595,
+   "add": 1069,
+   "cmp": 959,
+   "neg": 762,
+   "not": 747,
+   "test": 718
+  },
+  "141160000": {
+   "xor": 2155,
+   "jmp": 2050,
+   "mov": 1584,
+   "add": 1071,
+   "cmp": 931,
+   "neg": 790,
+   "not": 734,
+   "test": 716
+  },
+  "141180000": {
+   "jmp": 2111,
+   "xor": 2103,
+   "mov": 1576,
+   "add": 1206,
+   "cmp": 1174,
+   "test": 939,
+   "lea": 725,
+   "neg": 708
+  },
+  "141200000": {
+   "jmp": 2243,
+   "xor": 1929,
+   "mov": 1701,
+   "add": 1656,
+   "cmp": 1376,
+   "test": 1252,
+   "stc": 901,
+   "clc": 827
+  },
+  "141220000": {
+   "jmp": 4690,
+   "xor": 2833,
+   "cmp": 2820,
+   "test": 1885,
+   "mov": 974,
+   "stc": 953,
+   "inc": 938,
+   "movzx": 935
+  },
+  "141240000": {
+   "jmp": 4762,
+   "cmp": 2858,
+   "xor": 2857,
+   "test": 1904,
+   "dec": 953,
+   "jne": 953,
+   "movzx": 953,
+   "and": 952
+  },
+  "141260000": {
+   "jmp": 4761,
+   "cmp": 2857,
+   "xor": 2857,
+   "test": 1905,
+   "and": 953,
+   "stc": 953,
+   "mov": 953,
+   "shr": 953
+  },
+  "141280000": {
+   "jmp": 4764,
+   "xor": 2857,
+   "cmp": 2856,
+   "test": 1905,
+   "inc": 953,
+   "dec": 953,
+   "jne": 952,
+   "movzx": 952
+  },
+  "141300000": {
+   "jmp": 1753,
+   "xor": 1069,
+   "cmp": 1049,
+   "test": 715,
+   "mov": 405,
+   "stc": 371,
+   "movzx": 345,
+   "inc": 343
+  }
+ },
+ "sure_sn": 9.1
+}

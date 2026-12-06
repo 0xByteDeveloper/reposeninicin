@@ -4242,3 +4242,84 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   alanı 'değer' sanmış. 3 'başarısız' yazım aslında kontrol hatasıydı.
 - Ders: türetilmiş tablolar ham günlükten en az bir kez değer-düzeyinde
   geri doğrulanır; türetilmiş veri hata taşıyabilir.
+
+## YÖNTEM Y315 — KARDEŞ-PAYLAŞIMI (2D) MOTOR MİMARİSİ (V419)
+- Tarama motorunun maliyeti YERİ ve ŞEKLİYLE ölçülür (faz profili): vektör
+  çağrı SAYISI × çağrı başına lane — maliyet ~41 çağrıda toplanıyorsa
+  problem İÇ-döngü değil, ÖLÜ ŞERİT MATERIALİZASYONU'dur.
+- Mimari: (1) doğrudan-v (bayt matrisi yok — temel u32 + yama sütunları);
+  (2) grup sabitleri (pos1/pos2/p3 → geçerlilik SKALER); (3) doğum kafesi
+  [ebeveyn×255] 2D yayın — ilk inişe dek, ölüler kafeste ayıklanır,
+  sağkalanlar resume-durumlu kuyruklanır; (4) bayrak-canlılık (statik
+  ters-tarama — ölü yazmalar atlanır).
+- Kanıt (V419): calistir_v 819/819 · birim 0x1070e213 10/10 bit-exact ·
+  birim 0x1070e219 7/7 (546.456 c3-biten'li zengin birim) · pozitif kontrol
+  TEK hit + j_dogum=818 kenar-durum. Uç hızlar 1,44-3,9×.
+- Ders: bit-exact doğrulama, YENİ motorla eski motorun KONTROL-NOKTASI
+  satır delta'ları üzerinde yapılır (lane/fork/biten alanları deterministik —
+  tek lane farkı bile uyumsuzluk).
+
+## YÖNTEM Y316 — SAYAÇ-GERİ-YÜKLEME HIZ TUZAĞI (V419)
+- Kontrol-noktasından sürdülen taramada ISTAT lane sayacı geri yüklenir:
+  'toplam_lane / oturum_süresi' GERİ-YÜKLENEN kısmı da bölerek hızı ŞİŞİRİR.
+- Kanıt (V419): s0 log'u 6,05e7/sn gösteriyordu; gerçek oturum-hızı yalnız
+  YENİ birimlerin lane ARTIŞINDAN 1,49e7/sn çıktı (geliştirme işlerinin
+  CPU paylaşımı da ayrı kirlilik kaynağı — temiz pencerede ölçülür).
+- Ders: hız iddiası yalnız temiz pencerede, yalnız delta'lardan.
+
+## YÖNTEM Y317 — FİZİBİLİTE MODELI KALİBRASYON ZORUNLULUĞU (V419)
+- Ağaç-maliyet modeli (kohort-DP) bir ALT-BÜTÇEDE ÖLÇÜMLE kalibre edilmeden
+  üst-bütçe projeksiyonuna GÜVENİLMEZ (V418 Y306 dersinin MOB uygulaması).
+- Kanıt (V419): MOB B=3 model 3,193e11 vs ölçüm 9,679e10 → oran 0,303;
+  B=4 düzeltilmiş W4=1,802e14 · 5.561 saat → erişilmez hükmü kalibreli.
+- Ders: 'kaç saat' iddiası bir alt-bütçe ölçümüne orana bağlanarak verilir.
+
+## YÖNTEM Y318 — TANIMSIZ BÖLGE TALİMAT-BAZLI ÖLÇÜLÜR (V419)
+- Bir bayrak ailesinin (döndürme-OF) 'tanımsız' bölgesi TALİMAT BAŞINA
+  farklı kurallara düşebilir — tek formül aileye genellenmez:
+  ROL: sonuc^CF · ROR: sonuc[MSB]^sonuc[MSB-1] · RCL/RCR: orig^sonuc.
+- Kanıt (V419): unicorn 504 nokta (talimat×genişlik×sayı×değer×CF) her
+  satırda talimat-bazlı kural 100%; SING iz pini rcr(0xC1,7,CF=0)→OF=1 α'yla
+  uyumlu; MOB 426k regresyon sapma-sıfır (#10).
+- Ders: ölçüm matrisi talimat ekseniyle açılır; sayı=1 özdeşliği kanıtla
+  desteklenir (RCR-1: sonuc[MSB]=CF_giriş → α=Intel tanımı).
+
+## YÖNTEM Y319 — ORACLE-GÜDÜMLÜ EMÜLASYON DOLDURMA (V419)
+- Tam-iz emülasyonunda sapmanın SINIFI ayrıştırılır: (a) semantik hatası
+  (motor düzeltmesi), (b) tohum boşluğu (günlüğün görmediği bellek), (c)
+  dış giriş (rdtsc), (d) gerçek kod-farkı. (b)/(c) ORACLE ile doldurulur:
+  hedef baytlar tohum+emülasyon-yazımı DIŞINDAYSÁ iz değerinden doldur ve
+  talimatı YENİDEN çalıştır — doldurma KAYDEDİLİR (veri değil, bulgu).
+- Kanıt (V419): 14 tohum-boşluğu '…rity_final.dll' dizisini açığa çıkardı
+  (5.790-periyotlu modül-adı döngüsü); 1 rdtsc enjeksiyonu; sonuç
+  207.766/207.784 birebir + 4.740/4.741 yazım.
+- Ders: doldurma yalnız DOKUNULMAMIŞ baytlara — emülasyonun kendi yazdığı
+  adrese dokunmak gerçek hatayı maskeleyebilir (dokunulmuşluk kümesi izlenir).
+
+## YÖNTEM Y320 — İZ-PİNİ EMÜLATÖR-AYRIMI (V419)
+- İz, gerçek donanımın tanımsız-bölge seçimini taşır; unicorn da bir modeldir
+  — ÇAKIŞMAYABİLİR (V418-#9 unicorn=iz idi; V419 PF-bsf'de unicorn≠iz).
+  Nihai otorite İZ PİNİDİR; unicorn yalnız hipotez üreticisi.
+- Kanıt (V419): bsf dx,di sonrası setp dh izde PF=1; motor/unicorn PF=0.
+  Adaylar: kaynak-16-bit paritesi / her-zaman-1 — 1 pinle ayrışmaz; MOB izi
+  taraması (V420) formülü belirleyecek.
+- Ders: 'unicorn ölçtü' ≠ 'gerçek CPU' — iz pini yoksa bulgu 'ayrım' olarak
+  kataloglanır, formül iddiası bekletilir.
+
+## YÖNTEM Y321 — KAYNAK CERRAHİSİ VE GÖRÜNTÜ KATMANI TUZAĞI (V419)
+- inspect.getsource ile yöntem kopyalarken: (a) textwrap.dedent ÖNCE;
+  (b) blok metinlerinde satır-sonu `\` Python satır-birleştirmedir — dosyada
+  `\\` yazılmalı; (c) `[hex(` / `[m` önekleri terminal görüntü katmanında
+  ANSI kaçışı sanılıp YUTULUR — kopyalanan metin AST/parse ile doğrulanır.
+- Kanıt (V419): 3 ayrı hata bu sınıftan; hepsi assert/parse yakaladı,
+  yanlış motor davranışı ÜRETİLMEDİ düzeltildi.
+- Ders: kod-üreten-kodun çıktısı mutlaka parse + davranış-testiyle
+  doğrulanır (calistir_v 819/819 eşdeğerlik öz-denetimi).
+
+## YÖNTEM Y322 — SAPMA KÖK-NEDENİ ADIM-ADIM GERİ SARMASI (V419)
+- Bir sapmanın kökü SAPMANIN OLDUĞU talimatta DEĞİL, önceki görünmez-etkide
+  olabilir (bayraklar oracleda YOK — yazmaç sapması bayrak sapmasını GECİKMEYLE
+  gösterir). Sapma noktasından geriye: talimat disasm + iz değerleriyle elle
+  hesap → hangi girdi farkı? (V419: cmovl sapması → 2 adım önce rcr-OF).
+- Ders: 'sapma talimatı' ≠ 'hata talimatı' — kök neden her zaman el ile
+  doğrulanır; iz değeriyle bağımsız hesap pindir.

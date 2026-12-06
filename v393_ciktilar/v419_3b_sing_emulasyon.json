@@ -1,0 +1,114 @@
+{
+ "mod": "V419-3b rev2 SING \u00e7apraz em\u00fclasyon",
+ "pencere": [
+  141100000,
+  141307784
+ ],
+ "talimat": 207785,
+ "sapma": {
+  "insn": 141193086,
+  "tur": "YAZMA\u00c7",
+  "yazmaclar": [
+   "edx"
+  ],
+  "talimat": "setp dh @0x10546b6d",
+  "motor": [
+   "0x10546b70",
+   "0x1",
+   "0xef9abfc0",
+   "0x1032f",
+   "0x98000001",
+   "0x2f6ea0",
+   "0x10546b36",
+   "0x2f6da8",
+   "0x10638e18"
+  ],
+  "iz": [
+   "0x10546b70",
+   "0x1",
+   "0xef9abfc0",
+   "0x1032f",
+   "0x98000101",
+   "0x2f6ea0",
+   "0x10546b36",
+   "0x2f6da8",
+   "0x10638e18"
+  ]
+ },
+ "eslesme": 93072,
+ "tohum": {
+  "son_yazim_bayt": 274,
+  "toplam_bayt": 282,
+  "okuma_olay": 4278
+ },
+ "numaralandirma_kaymas\u0131": {
+  "dogrulama": 2000,
+  "ihlal": 0
+ },
+ "yazim": {
+  "beklenen": 4741,
+  "dogru": 3334,
+  "yanlis": 0,
+  "ornekler": []
+ },
+ "crc_dongusu": {
+  "tablo_okuma": 0,
+  "supurme_okuma": 0,
+  "eip_kumesi": []
+ },
+ "edx_yorunge_son_50": [],
+ "tasarim_anahtari": null,
+ "isa_aralik": {
+  "141100000": {
+   "xor": 2139,
+   "jmp": 2044,
+   "mov": 1596,
+   "add": 1068,
+   "cmp": 962,
+   "neg": 763,
+   "not": 752,
+   "test": 711
+  },
+  "141120000": {
+   "xor": 2160,
+   "jmp": 2045,
+   "mov": 1579,
+   "add": 1067,
+   "cmp": 926,
+   "neg": 794,
+   "not": 728,
+   "test": 727
+  },
+  "141140000": {
+   "xor": 2142,
+   "jmp": 2052,
+   "mov": 1595,
+   "add": 1069,
+   "cmp": 959,
+   "neg": 762,
+   "not": 747,
+   "test": 718
+  },
+  "141160000": {
+   "xor": 2155,
+   "jmp": 2050,
+   "mov": 1584,
+   "add": 1071,
+   "cmp": 931,
+   "neg": 790,
+   "not": 734,
+   "test": 716
+  },
+  "141180000": {
+   "xor": 1406,
+   "jmp": 1357,
+   "mov": 1022,
+   "add": 716,
+   "cmp": 652,
+   "neg": 518,
+   "test": 501,
+   "not": 480
+  }
+ },
+ "sure_sn": 4.8
+}
