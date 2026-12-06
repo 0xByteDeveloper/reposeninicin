@@ -1,0 +1,2492 @@
+[
+ {
+  "dosya": "baglam_once-kapi1.bin",
+  "kategori": "A1",
+  "ham": 8192,
+  "gz": 411
+ },
+ {
+  "dosya": "baglam_sonra-kapi6.bin",
+  "kategori": "A1",
+  "ham": 8192,
+  "gz": 554
+ },
+ {
+  "dosya": "sing_runtime_dump.bin",
+  "kategori": "A1",
+  "ham": 12554240,
+  "gz": 7176944
+ },
+ {
+  "dosya": "stack_okuma_karar.json",
+  "kategori": "A1",
+  "ham": 1566064,
+  "gz": 255579
+ },
+ {
+  "dosya": "tam_iz_dispatch.txt",
+  "kategori": "A1",
+  "ham": 5040000,
+  "gz": 220332
+ },
+ {
+  "dosya": "v372a_sonuc.json",
+  "kategori": "A1",
+  "ham": 21124,
+  "gz": 3025
+ },
+ {
+  "dosya": "v411k1_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10080066,
+  "gz": 1796877
+ },
+ {
+  "dosya": "v411k1_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4370356,
+  "gz": 814389
+ },
+ {
+  "dosya": "v411k1_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3182581,
+  "gz": 561595
+ },
+ {
+  "dosya": "v411k1_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 861
+ },
+ {
+  "dosya": "v411k1_snap.bin",
+  "kategori": "A1",
+  "ham": 262144,
+  "gz": 4190
+ },
+ {
+  "dosya": "v411k1_snap_idx.json",
+  "kategori": "A1",
+  "ham": 846,
+  "gz": 266
+ },
+ {
+  "dosya": "v411k3_snap.bin",
+  "kategori": "A1",
+  "ham": 1015808,
+  "gz": 7327
+ },
+ {
+  "dosya": "v412k1_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10080066,
+  "gz": 1796877
+ },
+ {
+  "dosya": "v412k1_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4370356,
+  "gz": 814389
+ },
+ {
+  "dosya": "v412k1_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3182581,
+  "gz": 561595
+ },
+ {
+  "dosya": "v412k1_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 861
+ },
+ {
+  "dosya": "v412k1_snap.bin",
+  "kategori": "A1",
+  "ham": 368640,
+  "gz": 4019
+ },
+ {
+  "dosya": "v412k1_snap_idx.json",
+  "kategori": "A1",
+  "ham": 1197,
+  "gz": 338
+ },
+ {
+  "dosya": "v412k2_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 1562519,
+  "gz": 292032
+ },
+ {
+  "dosya": "v412k2_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 264,
+  "gz": 260
+ },
+ {
+  "dosya": "v412k2_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 1740547,
+  "gz": 319095
+ },
+ {
+  "dosya": "v412k2_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 415
+ },
+ {
+  "dosya": "v412s1_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 3663945,
+  "gz": 677741
+ },
+ {
+  "dosya": "v412s1_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 260,
+  "gz": 255
+ },
+ {
+  "dosya": "v412s1_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3063427,
+  "gz": 556608
+ },
+ {
+  "dosya": "v412s1_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 429
+ },
+ {
+  "dosya": "v412s2_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 9994010,
+  "gz": 1784917
+ },
+ {
+  "dosya": "v412s2_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4701426,
+  "gz": 427580
+ },
+ {
+  "dosya": "v412s2_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3187426,
+  "gz": 556150
+ },
+ {
+  "dosya": "v412s2_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 431
+ },
+ {
+  "dosya": "v412s2_snap.bin",
+  "kategori": "A1",
+  "ham": 65536,
+  "gz": 728
+ },
+ {
+  "dosya": "v412s2_snap_idx.json",
+  "kategori": "A1",
+  "ham": 203,
+  "gz": 126
+ },
+ {
+  "dosya": "v412s3_olay_buf.json",
+  "kategori": "A1",
+  "ham": 77,
+  "gz": 102
+ },
+ {
+  "dosya": "v412s3_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 9999695,
+  "gz": 1780743
+ },
+ {
+  "dosya": "v412s3_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4528355,
+  "gz": 588791
+ },
+ {
+  "dosya": "v412s3_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3143128,
+  "gz": 486231
+ },
+ {
+  "dosya": "v412s3_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 893
+ },
+ {
+  "dosya": "v412s3_snap.bin",
+  "kategori": "A1",
+  "ham": 819200,
+  "gz": 7422
+ },
+ {
+  "dosya": "v412s3_snap_idx.json",
+  "kategori": "A1",
+  "ham": 2682,
+  "gz": 695
+ },
+ {
+  "dosya": "v413_kritik_bulgular.json",
+  "kategori": "A1",
+  "ham": 6942,
+  "gz": 3774
+ },
+ {
+  "dosya": "v413k1_keylog.json",
+  "kategori": "A1",
+  "ham": 9008724,
+  "gz": 2361379
+ },
+ {
+  "dosya": "v413k1_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10080066,
+  "gz": 1796877
+ },
+ {
+  "dosya": "v413k1_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 324,
+  "gz": 285
+ },
+ {
+  "dosya": "v413k1_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3182581,
+  "gz": 561595
+ },
+ {
+  "dosya": "v413k1_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 861
+ },
+ {
+  "dosya": "v413k1_snap.bin",
+  "kategori": "A1",
+  "ham": 65536,
+  "gz": 1821
+ },
+ {
+  "dosya": "v413k1_snap_idx.json",
+  "kategori": "A1",
+  "ham": 203,
+  "gz": 121
+ },
+ {
+  "dosya": "v413k2_keylog.json",
+  "kategori": "A1",
+  "ham": 15152278,
+  "gz": 3937627
+ },
+ {
+  "dosya": "v413k2_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10037015,
+  "gz": 1789056
+ },
+ {
+  "dosya": "v413k2_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 251,
+  "gz": 246
+ },
+ {
+  "dosya": "v413k2_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3189345,
+  "gz": 552354
+ },
+ {
+  "dosya": "v413k2_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 409
+ },
+ {
+  "dosya": "v413k2_snap.bin",
+  "kategori": "A1",
+  "ham": 90112,
+  "gz": 1100
+ },
+ {
+  "dosya": "v413k2_snap_idx.json",
+  "kategori": "A1",
+  "ham": 281,
+  "gz": 142
+ },
+ {
+  "dosya": "v413k3_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10080066,
+  "gz": 1796713
+ },
+ {
+  "dosya": "v413k3_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 324,
+  "gz": 285
+ },
+ {
+  "dosya": "v413k3_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3182581,
+  "gz": 561227
+ },
+ {
+  "dosya": "v413k3_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 859
+ },
+ {
+  "dosya": "v413k3_snap.bin",
+  "kategori": "A1",
+  "ham": 335872,
+  "gz": 4722
+ },
+ {
+  "dosya": "v413k3_snap_idx.json",
+  "kategori": "A1",
+  "ham": 1089,
+  "gz": 321
+ },
+ {
+  "dosya": "v413k4_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10080069,
+  "gz": 1796472
+ },
+ {
+  "dosya": "v413k4_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 324,
+  "gz": 285
+ },
+ {
+  "dosya": "v413k4_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3182584,
+  "gz": 561239
+ },
+ {
+  "dosya": "v413k4_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 859
+ },
+ {
+  "dosya": "v413k4_snap.bin",
+  "kategori": "A1",
+  "ham": 335872,
+  "gz": 4632
+ },
+ {
+  "dosya": "v413k4_snap_idx.json",
+  "kategori": "A1",
+  "ham": 1089,
+  "gz": 321
+ },
+ {
+  "dosya": "v413k5_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10080066,
+  "gz": 1796877
+ },
+ {
+  "dosya": "v413k5_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 324,
+  "gz": 285
+ },
+ {
+  "dosya": "v413k5_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3182581,
+  "gz": 561595
+ },
+ {
+  "dosya": "v413k5_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 861
+ },
+ {
+  "dosya": "v413k5_snap.bin",
+  "kategori": "A1",
+  "ham": 335872,
+  "gz": 4645
+ },
+ {
+  "dosya": "v413k5_snap_idx.json",
+  "kategori": "A1",
+  "ham": 1089,
+  "gz": 321
+ },
+ {
+  "dosya": "v414k1_keylog.json",
+  "kategori": "A1",
+  "ham": 468554,
+  "gz": 125023
+ },
+ {
+  "dosya": "v414k1_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10080066,
+  "gz": 1796877
+ },
+ {
+  "dosya": "v414k1_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4370356,
+  "gz": 814389
+ },
+ {
+  "dosya": "v414k1_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3182581,
+  "gz": 561595
+ },
+ {
+  "dosya": "v414k1_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 861
+ },
+ {
+  "dosya": "v414k1_snap.bin",
+  "kategori": "A1",
+  "ham": 335872,
+  "gz": 4645
+ },
+ {
+  "dosya": "v414k1_snap_idx.json",
+  "kategori": "A1",
+  "ham": 1089,
+  "gz": 321
+ },
+ {
+  "dosya": "v414k2_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10038612,
+  "gz": 1787954
+ },
+ {
+  "dosya": "v414k2_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4328825,
+  "gz": 992378
+ },
+ {
+  "dosya": "v414k2_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3188823,
+  "gz": 551199
+ },
+ {
+  "dosya": "v414k2_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 462
+ },
+ {
+  "dosya": "v414k2_snap.bin",
+  "kategori": "A1",
+  "ham": 90112,
+  "gz": 1100
+ },
+ {
+  "dosya": "v414k2_snap_idx.json",
+  "kategori": "A1",
+  "ham": 281,
+  "gz": 142
+ },
+ {
+  "dosya": "v414k4_keylog.json",
+  "kategori": "A1",
+  "ham": 322774,
+  "gz": 87192
+ },
+ {
+  "dosya": "v414k4_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10080046,
+  "gz": 1796797
+ },
+ {
+  "dosya": "v414k4_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4416849,
+  "gz": 825525
+ },
+ {
+  "dosya": "v414k4_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3182651,
+  "gz": 561357
+ },
+ {
+  "dosya": "v414k4_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 822
+ },
+ {
+  "dosya": "v414k4_snap.bin",
+  "kategori": "A1",
+  "ham": 335872,
+  "gz": 4645
+ },
+ {
+  "dosya": "v414k4_snap_idx.json",
+  "kategori": "A1",
+  "ham": 1089,
+  "gz": 321
+ },
+ {
+  "dosya": "v414s3_keylog.json",
+  "kategori": "A1",
+  "ham": 437556,
+  "gz": 65310
+ },
+ {
+  "dosya": "v414s3_olay_buf.json",
+  "kategori": "A1",
+  "ham": 77,
+  "gz": 102
+ },
+ {
+  "dosya": "v414s3_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 9999695,
+  "gz": 1780743
+ },
+ {
+  "dosya": "v414s3_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4528355,
+  "gz": 588791
+ },
+ {
+  "dosya": "v414s3_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3143128,
+  "gz": 486231
+ },
+ {
+  "dosya": "v414s3_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 893
+ },
+ {
+  "dosya": "v414s3_snap.bin",
+  "kategori": "A1",
+  "ham": 819200,
+  "gz": 7422
+ },
+ {
+  "dosya": "v414s3_snap_idx.json",
+  "kategori": "A1",
+  "ham": 2682,
+  "gz": 695
+ },
+ {
+  "dosya": "v414s4_keylog.json",
+  "kategori": "A1",
+  "ham": 43580,
+  "gz": 12413
+ },
+ {
+  "dosya": "v414s4_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 9999708,
+  "gz": 1780763
+ },
+ {
+  "dosya": "v414s4_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 5525739,
+  "gz": 597386
+ },
+ {
+  "dosya": "v414s4_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3143052,
+  "gz": 486207
+ },
+ {
+  "dosya": "v414s4_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 909
+ },
+ {
+  "dosya": "v414s4_snap.bin",
+  "kategori": "A1",
+  "ham": 819200,
+  "gz": 7391
+ },
+ {
+  "dosya": "v414s4_snap_idx.json",
+  "kategori": "A1",
+  "ham": 2682,
+  "gz": 695
+ },
+ {
+  "dosya": "v415_2b_replay_sonuc.json",
+  "kategori": "A1",
+  "ham": 198,
+  "gz": 192
+ },
+ {
+  "dosya": "v415m1_keylog.json",
+  "kategori": "A1",
+  "ham": 33405,
+  "gz": 9709
+ },
+ {
+  "dosya": "v415m1_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10080045,
+  "gz": 1796813
+ },
+ {
+  "dosya": "v415m1_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4339261,
+  "gz": 995593
+ },
+ {
+  "dosya": "v415m1_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3181961,
+  "gz": 560774
+ },
+ {
+  "dosya": "v415m1_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 830
+ },
+ {
+  "dosya": "v415m1_snap.bin",
+  "kategori": "A1",
+  "ham": 335872,
+  "gz": 4645
+ },
+ {
+  "dosya": "v415m1_snap_idx.json",
+  "kategori": "A1",
+  "ham": 1089,
+  "gz": 321
+ },
+ {
+  "dosya": "v415m2_keylog.json",
+  "kategori": "A1",
+  "ham": 12576,
+  "gz": 3647
+ },
+ {
+  "dosya": "v415m2_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10080058,
+  "gz": 1796737
+ },
+ {
+  "dosya": "v415m2_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4330356,
+  "gz": 995154
+ },
+ {
+  "dosya": "v415m2_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3182679,
+  "gz": 561122
+ },
+ {
+  "dosya": "v415m2_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 806
+ },
+ {
+  "dosya": "v415m2_snap.bin",
+  "kategori": "A1",
+  "ham": 335872,
+  "gz": 4645
+ },
+ {
+  "dosya": "v415m2_snap_idx.json",
+  "kategori": "A1",
+  "ham": 1089,
+  "gz": 321
+ },
+ {
+  "dosya": "v415m3_keylog.json",
+  "kategori": "A1",
+  "ham": 32270,
+  "gz": 9394
+ },
+ {
+  "dosya": "v415m3_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 10080047,
+  "gz": 1796807
+ },
+ {
+  "dosya": "v415m3_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4333543,
+  "gz": 996211
+ },
+ {
+  "dosya": "v415m3_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3182682,
+  "gz": 561387
+ },
+ {
+  "dosya": "v415m3_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 825
+ },
+ {
+  "dosya": "v415m3_snap.bin",
+  "kategori": "A1",
+  "ham": 335872,
+  "gz": 4645
+ },
+ {
+  "dosya": "v415m3_snap_idx.json",
+  "kategori": "A1",
+  "ham": 1089,
+  "gz": 321
+ },
+ {
+  "dosya": "v415t1_keylog.json",
+  "kategori": "A1",
+  "ham": 1035980,
+  "gz": 283636
+ },
+ {
+  "dosya": "v415t1_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 1076137,
+  "gz": 202710
+ },
+ {
+  "dosya": "v415t1_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4057003,
+  "gz": 779215
+ },
+ {
+  "dosya": "v415t1_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 1207842,
+  "gz": 223488
+ },
+ {
+  "dosya": "v415t1_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 416
+ },
+ {
+  "dosya": "v416_4b_eski_hatali_sonuc.json",
+  "kategori": "A1",
+  "ham": 156,
+  "gz": 177
+ },
+ {
+  "dosya": "v416_4b_ucbayt_sonuc.json",
+  "kategori": "A1",
+  "ham": 156,
+  "gz": 172
+ },
+ {
+  "dosya": "v416_4c_kisitli_sonuc.json",
+  "kategori": "A1",
+  "ham": 163,
+  "gz": 178
+ },
+ {
+  "dosya": "v416_gorev_ciktilari.json",
+  "kategori": "A1",
+  "ham": 2140,
+  "gz": 1255
+ },
+ {
+  "dosya": "v416_kritik_bulgular.json",
+  "kategori": "A1",
+  "ham": 6863,
+  "gz": 3656
+ },
+ {
+  "dosya": "v416_s12_gercek_ongoru.json",
+  "kategori": "A1",
+  "ham": 117,
+  "gz": 122
+ },
+ {
+  "dosya": "v416_tamamlanma_analizi.json",
+  "kategori": "A1",
+  "ham": 1795,
+  "gz": 972
+ },
+ {
+  "dosya": "v416s1_keylog.json",
+  "kategori": "A1",
+  "ham": 1102,
+  "gz": 406
+ },
+ {
+  "dosya": "v416s1_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 9999713,
+  "gz": 1780730
+ },
+ {
+  "dosya": "v416s1_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 4528164,
+  "gz": 588212
+ },
+ {
+  "dosya": "v416s1_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3143126,
+  "gz": 486230
+ },
+ {
+  "dosya": "v416s1_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 888
+ },
+ {
+  "dosya": "v416s1_ongoru.json",
+  "kategori": "A1",
+  "ham": 405,
+  "gz": 242
+ },
+ {
+  "dosya": "v416s1_snap.bin",
+  "kategori": "A1",
+  "ham": 770048,
+  "gz": 7140
+ },
+ {
+  "dosya": "v416s1_snap_idx.json",
+  "kategori": "A1",
+  "ham": 2520,
+  "gz": 656
+ },
+ {
+  "dosya": "v416s2_keylog.json",
+  "kategori": "A1",
+  "ham": 406,
+  "gz": 203
+ },
+ {
+  "dosya": "v416s2_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 9999705,
+  "gz": 1780784
+ },
+ {
+  "dosya": "v416s2_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 5523551,
+  "gz": 597327
+ },
+ {
+  "dosya": "v416s2_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 2996264,
+  "gz": 373008
+ },
+ {
+  "dosya": "v416s2_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 943
+ },
+ {
+  "dosya": "v416s2_ongoru.json",
+  "kategori": "A1",
+  "ham": 140,
+  "gz": 144
+ },
+ {
+  "dosya": "v416s2_snap.bin",
+  "kategori": "A1",
+  "ham": 819200,
+  "gz": 7433
+ },
+ {
+  "dosya": "v416s2_snap_idx.json",
+  "kategori": "A1",
+  "ham": 2682,
+  "gz": 695
+ },
+ {
+  "dosya": "v416smoke_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 90672,
+  "gz": 17220
+ },
+ {
+  "dosya": "v416smoke_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 1591405,
+  "gz": 404384
+ },
+ {
+  "dosya": "v416smoke_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 103983,
+  "gz": 19079
+ },
+ {
+  "dosya": "v416smoke_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 267
+ },
+ {
+  "dosya": "v417A_keylog.json",
+  "kategori": "A1",
+  "ham": 507,
+  "gz": 229
+ },
+ {
+  "dosya": "v417A_olay_okuma.json",
+  "kategori": "A1",
+  "ham": 9999413,
+  "gz": 1781200
+ },
+ {
+  "dosya": "v417A_olay_ring.txt",
+  "kategori": "A1",
+  "ham": 5520273,
+  "gz": 596477
+ },
+ {
+  "dosya": "v417A_olay_yazma.json",
+  "kategori": "A1",
+  "ham": 3142788,
+  "gz": 486719
+ },
+ {
+  "dosya": "v417A_olay_yigin.bin",
+  "kategori": "A1",
+  "ham": 16384,
+  "gz": 892
+ },
+ {
+  "dosya": "v417A_snap.bin",
+  "kategori": "A1",
+  "ham": 851968,
+  "gz": 7519
+ },
+ {
+  "dosya": "v417A_snap_idx.json",
+  "kategori": "A1",
+  "ham": 2790,
+  "gz": 719
+ },
+ {
+  "dosya": "v417_1a_ckpt_s0.jsonl",
+  "kategori": "A1",
+  "ham": 10417,
+  "gz": 1669
+ },
+ {
+  "dosya": "v417_1a_ckpt_s1.jsonl",
+  "kategori": "A1",
+  "ham": 10450,
+  "gz": 1739
+ },
+ {
+  "dosya": "v417_1a_kontrol_sonuc.json",
+  "kategori": "A1",
+  "ham": 203,
+  "gz": 182
+ },
+ {
+  "dosya": "v417_2b_fizibilite.json",
+  "kategori": "A1",
+  "ham": 385,
+  "gz": 295
+ },
+ {
+  "dosya": "v417_2b_kontrol_sonuc.json",
+  "kategori": "A1",
+  "ham": 194,
+  "gz": 179
+ },
+ {
+  "dosya": "v417_ongoru_AB.json",
+  "kategori": "A1",
+  "ham": 263,
+  "gz": 183
+ },
+ {
+  "dosya": "log/k1_kosucu.log",
+  "kategori": "A1",
+  "ham": 303,
+  "gz": 276
+ },
+ {
+  "dosya": "log/k3_kosucu.log",
+  "kategori": "A1",
+  "ham": 476,
+  "gz": 385
+ },
+ {
+  "dosya": "log/v411k1.log",
+  "kategori": "A1",
+  "ham": 9277,
+  "gz": 3368
+ },
+ {
+  "dosya": "log/v411k3.log",
+  "kategori": "A1",
+  "ham": 8381,
+  "gz": 3164
+ },
+ {
+  "dosya": "log/v412k1.log",
+  "kategori": "A1",
+  "ham": 9937,
+  "gz": 3609
+ },
+ {
+  "dosya": "log/v412k1_kosucu.log",
+  "kategori": "A1",
+  "ham": 815,
+  "gz": 562
+ },
+ {
+  "dosya": "log/v412k2.log",
+  "kategori": "A1",
+  "ham": 6189,
+  "gz": 2359
+ },
+ {
+  "dosya": "log/v412k2_kosucu.log",
+  "kategori": "A1",
+  "ham": 361,
+  "gz": 306
+ },
+ {
+  "dosya": "log/v412s1.log",
+  "kategori": "A1",
+  "ham": 6314,
+  "gz": 2409
+ },
+ {
+  "dosya": "log/v412s1_kosucu.log",
+  "kategori": "A1",
+  "ham": 612,
+  "gz": 445
+ },
+ {
+  "dosya": "log/v412s2.log",
+  "kategori": "A1",
+  "ham": 7732,
+  "gz": 2780
+ },
+ {
+  "dosya": "log/v412s2_kosucu.log",
+  "kategori": "A1",
+  "ham": 493,
+  "gz": 388
+ },
+ {
+  "dosya": "log/v412s3.log",
+  "kategori": "A1",
+  "ham": 20069,
+  "gz": 5105
+ },
+ {
+  "dosya": "log/v412s3_kosucu.log",
+  "kategori": "A1",
+  "ham": 429,
+  "gz": 403
+ },
+ {
+  "dosya": "log/v413_3c.log",
+  "kategori": "A1",
+  "ham": 44,
+  "gz": 81
+ },
+ {
+  "dosya": "log/v413_k5_bekle.log",
+  "kategori": "A1",
+  "ham": 713,
+  "gz": 504
+ },
+ {
+  "dosya": "log/v413_zincir34.log",
+  "kategori": "A1",
+  "ham": 1090,
+  "gz": 516
+ },
+ {
+  "dosya": "log/v413k1.log",
+  "kategori": "A1",
+  "ham": 9859,
+  "gz": 3636
+ },
+ {
+  "dosya": "log/v413k1_kosucu.log",
+  "kategori": "A1",
+  "ham": 667,
+  "gz": 492
+ },
+ {
+  "dosya": "log/v413k2.log",
+  "kategori": "A1",
+  "ham": 8003,
+  "gz": 3073
+ },
+ {
+  "dosya": "log/v413k2_bekle.log",
+  "kategori": "A1",
+  "ham": 672,
+  "gz": 517
+ },
+ {
+  "dosya": "log/v413k3.log",
+  "kategori": "A1",
+  "ham": 9271,
+  "gz": 3384
+ },
+ {
+  "dosya": "log/v413k4.log",
+  "kategori": "A1",
+  "ham": 9163,
+  "gz": 3318
+ },
+ {
+  "dosya": "log/v413k5.log",
+  "kategori": "A1",
+  "ham": 9516,
+  "gz": 3469
+ },
+ {
+  "dosya": "log/v414k1.log",
+  "kategori": "A1",
+  "ham": 9544,
+  "gz": 3491
+ },
+ {
+  "dosya": "log/v414k1_kosucu.log",
+  "kategori": "A1",
+  "ham": 767,
+  "gz": 535
+ },
+ {
+  "dosya": "log/v414k2.log",
+  "kategori": "A1",
+  "ham": 7814,
+  "gz": 2950
+ },
+ {
+  "dosya": "log/v414k2_kosucu.log",
+  "kategori": "A1",
+  "ham": 366,
+  "gz": 296
+ },
+ {
+  "dosya": "log/v414k4.log",
+  "kategori": "A1",
+  "ham": 10008,
+  "gz": 3326
+ },
+ {
+  "dosya": "log/v414k4_kosucu.log",
+  "kategori": "A1",
+  "ham": 882,
+  "gz": 600
+ },
+ {
+  "dosya": "log/v414s3.log",
+  "kategori": "A1",
+  "ham": 20336,
+  "gz": 5222
+ },
+ {
+  "dosya": "log/v414s3_kosucu.log",
+  "kategori": "A1",
+  "ham": 760,
+  "gz": 554
+ },
+ {
+  "dosya": "log/v414s4.log",
+  "kategori": "A1",
+  "ham": 14522,
+  "gz": 4561
+ },
+ {
+  "dosya": "log/v414s4_kosucu.log",
+  "kategori": "A1",
+  "ham": 788,
+  "gz": 560
+ },
+ {
+  "dosya": "log/v415_1b2.log",
+  "kategori": "A1",
+  "ham": 6542,
+  "gz": 1834
+ },
+ {
+  "dosya": "log/v415m1.log",
+  "kategori": "A1",
+  "ham": 10162,
+  "gz": 3232
+ },
+ {
+  "dosya": "log/v415m1_kosu.txt",
+  "kategori": "A1",
+  "ham": 619,
+  "gz": 409
+ },
+ {
+  "dosya": "log/v415m2.log",
+  "kategori": "A1",
+  "ham": 9350,
+  "gz": 3402
+ },
+ {
+  "dosya": "log/v415m2_kosu.txt",
+  "kategori": "A1",
+  "ham": 619,
+  "gz": 410
+ },
+ {
+  "dosya": "log/v415m3.log",
+  "kategori": "A1",
+  "ham": 9372,
+  "gz": 3412
+ },
+ {
+  "dosya": "log/v415m3_kosu.txt",
+  "kategori": "A1",
+  "ham": 627,
+  "gz": 420
+ },
+ {
+  "dosya": "log/v415t1.log",
+  "kategori": "A1",
+  "ham": 6153,
+  "gz": 2378
+ },
+ {
+  "dosya": "log/v415t1_kosu.txt",
+  "kategori": "A1",
+  "ham": 425,
+  "gz": 347
+ },
+ {
+  "dosya": "log/v416_4b.log",
+  "kategori": "A1",
+  "ham": 540,
+  "gz": 453
+ },
+ {
+  "dosya": "log/v416_4c.log",
+  "kategori": "A1",
+  "ham": 704,
+  "gz": 548
+ },
+ {
+  "dosya": "log/v416s1.log",
+  "kategori": "A1",
+  "ham": 12501,
+  "gz": 4093
+ },
+ {
+  "dosya": "log/v416s1_kosucu.log",
+  "kategori": "A1",
+  "ham": 676,
+  "gz": 455
+ },
+ {
+  "dosya": "log/v416s2.log",
+  "kategori": "A1",
+  "ham": 14252,
+  "gz": 4449
+ },
+ {
+  "dosya": "log/v416s2_kosucu.log",
+  "kategori": "A1",
+  "ham": 685,
+  "gz": 468
+ },
+ {
+  "dosya": "log/v417A.log",
+  "kategori": "A1",
+  "ham": 15393,
+  "gz": 4461
+ },
+ {
+  "dosya": "log/v417A_kosucu.log",
+  "kategori": "A1",
+  "ham": 583,
+  "gz": 425
+ },
+ {
+  "dosya": "log/v417_1a_s0.log",
+  "kategori": "A1",
+  "ham": 1059,
+  "gz": 571
+ },
+ {
+  "dosya": "log/v417_1a_s1.log",
+  "kategori": "A1",
+  "ham": 1061,
+  "gz": 567
+ },
+ {
+  "dosya": "log/v417_2b.log",
+  "kategori": "A1",
+  "ham": 931,
+  "gz": 608
+ },
+ {
+  "dosya": "v411k1_api_insn.json",
+  "kategori": "A2",
+  "ham": 1007,
+  "gz": 544
+ },
+ {
+  "dosya": "v411k1_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126775,
+  "gz": 241946
+ },
+ {
+  "dosya": "v411k1_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 104
+ },
+ {
+  "dosya": "v411k1_crc_fetch.json",
+  "kategori": "A2",
+  "ham": 555077,
+  "gz": 75701
+ },
+ {
+  "dosya": "v411k1_crc_write.json",
+  "kategori": "A2",
+  "ham": 28394,
+  "gz": 4120
+ },
+ {
+  "dosya": "v411k1_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34350,
+  "gz": 5186
+ },
+ {
+  "dosya": "v411k1_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v411k1_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10079804,
+  "gz": 1796227
+ },
+ {
+  "dosya": "v411k1_son_yazma.json",
+  "kategori": "A2",
+  "ham": 10615478,
+  "gz": 1862703
+ },
+ {
+  "dosya": "v411k1_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 12645494,
+  "gz": 2200833
+ },
+ {
+  "dosya": "v411k3_api_insn.json",
+  "kategori": "A2",
+  "ham": 453,
+  "gz": 295
+ },
+ {
+  "dosya": "v411k3_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126731,
+  "gz": 241914
+ },
+ {
+  "dosya": "v411k3_crc_fetch.json",
+  "kategori": "A2",
+  "ham": 4828292,
+  "gz": 657670
+ },
+ {
+  "dosya": "v411k3_crc_write.json",
+  "kategori": "A2",
+  "ham": 28394,
+  "gz": 4120
+ },
+ {
+  "dosya": "v411k3_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34344,
+  "gz": 5024
+ },
+ {
+  "dosya": "v411k3_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v412k1_api_insn.json",
+  "kategori": "A2",
+  "ham": 1007,
+  "gz": 544
+ },
+ {
+  "dosya": "v412k1_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126775,
+  "gz": 241946
+ },
+ {
+  "dosya": "v412k1_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34350,
+  "gz": 5186
+ },
+ {
+  "dosya": "v412k1_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v412k1_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10079804,
+  "gz": 1796227
+ },
+ {
+  "dosya": "v412k1_son_yazma.json",
+  "kategori": "A2",
+  "ham": 21213327,
+  "gz": 3688512
+ },
+ {
+  "dosya": "v412k1_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 331272,
+  "gz": 58090
+ },
+ {
+  "dosya": "v412k2_api_insn.json",
+  "kategori": "A2",
+  "ham": 354,
+  "gz": 248
+ },
+ {
+  "dosya": "v412k2_blob_sira.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 50
+ },
+ {
+  "dosya": "v412k2_crc_fetch.json",
+  "kategori": "A2",
+  "ham": 2648,
+  "gz": 487
+ },
+ {
+  "dosya": "v412k2_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 2526,
+  "gz": 631
+ },
+ {
+  "dosya": "v412k2_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v412k2_son_okuma.json",
+  "kategori": "A2",
+  "ham": 1562519,
+  "gz": 292031
+ },
+ {
+  "dosya": "v412k2_son_yazma.json",
+  "kategori": "A2",
+  "ham": 1740547,
+  "gz": 319094
+ },
+ {
+  "dosya": "v412s1_api_insn.json",
+  "kategori": "A2",
+  "ham": 357,
+  "gz": 248
+ },
+ {
+  "dosya": "v412s1_blob_sira.json",
+  "kategori": "A2",
+  "ham": 224216,
+  "gz": 62531
+ },
+ {
+  "dosya": "v412s1_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 11718,
+  "gz": 2033
+ },
+ {
+  "dosya": "v412s1_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v412s1_son_okuma.json",
+  "kategori": "A2",
+  "ham": 3663945,
+  "gz": 677740
+ },
+ {
+  "dosya": "v412s1_son_yazma.json",
+  "kategori": "A2",
+  "ham": 4044231,
+  "gz": 738389
+ },
+ {
+  "dosya": "v412s1_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 3852801,
+  "gz": 703245
+ },
+ {
+  "dosya": "v412s2_api_insn.json",
+  "kategori": "A2",
+  "ham": 357,
+  "gz": 248
+ },
+ {
+  "dosya": "v412s2_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1029323,
+  "gz": 282986
+ },
+ {
+  "dosya": "v412s2_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 32751,
+  "gz": 4881
+ },
+ {
+  "dosya": "v412s2_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v412s2_son_okuma.json",
+  "kategori": "A2",
+  "ham": 9994010,
+  "gz": 1784916
+ },
+ {
+  "dosya": "v412s2_son_yazma.json",
+  "kategori": "A2",
+  "ham": 17757588,
+  "gz": 3160350
+ },
+ {
+  "dosya": "v412s2_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 17566158,
+  "gz": 3125268
+ },
+ {
+  "dosya": "v412s3_api_insn.json",
+  "kategori": "A2",
+  "ham": 642,
+  "gz": 345
+ },
+ {
+  "dosya": "v412s3_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1171436,
+  "gz": 322719
+ },
+ {
+  "dosya": "v412s3_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 101
+ },
+ {
+  "dosya": "v412s3_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 35649,
+  "gz": 5524
+ },
+ {
+  "dosya": "v412s3_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 17,
+  "gz": 67
+ },
+ {
+  "dosya": "v412s3_son_okuma.json",
+  "kategori": "A2",
+  "ham": 9999695,
+  "gz": 1780768
+ },
+ {
+  "dosya": "v412s3_son_yazma.json",
+  "kategori": "A2",
+  "ham": 21130495,
+  "gz": 3690398
+ },
+ {
+  "dosya": "v412s3_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 94245607,
+  "gz": 12138170
+ },
+ {
+  "dosya": "v413k1_api_insn.json",
+  "kategori": "A2",
+  "ham": 1007,
+  "gz": 544
+ },
+ {
+  "dosya": "v413k1_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126775,
+  "gz": 241946
+ },
+ {
+  "dosya": "v413k1_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 103
+ },
+ {
+  "dosya": "v413k1_crc_write.json",
+  "kategori": "A2",
+  "ham": 28394,
+  "gz": 4120
+ },
+ {
+  "dosya": "v413k1_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34350,
+  "gz": 5186
+ },
+ {
+  "dosya": "v413k1_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v413k1_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10079804,
+  "gz": 1796227
+ },
+ {
+  "dosya": "v413k1_son_yazma.json",
+  "kategori": "A2",
+  "ham": 21213327,
+  "gz": 3688512
+ },
+ {
+  "dosya": "v413k1_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 11065676,
+  "gz": 1921374
+ },
+ {
+  "dosya": "v413k2_api_insn.json",
+  "kategori": "A2",
+  "ham": 354,
+  "gz": 248
+ },
+ {
+  "dosya": "v413k2_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126731,
+  "gz": 241914
+ },
+ {
+  "dosya": "v413k2_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 101
+ },
+ {
+  "dosya": "v413k2_crc_write.json",
+  "kategori": "A2",
+  "ham": 28394,
+  "gz": 4120
+ },
+ {
+  "dosya": "v413k2_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34343,
+  "gz": 4945
+ },
+ {
+  "dosya": "v413k2_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v413k2_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10037015,
+  "gz": 1789055
+ },
+ {
+  "dosya": "v413k2_son_yazma.json",
+  "kategori": "A2",
+  "ham": 18901251,
+  "gz": 3330999
+ },
+ {
+  "dosya": "v413k2_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 17954649,
+  "gz": 3155711
+ },
+ {
+  "dosya": "v413k3_api_insn.json",
+  "kategori": "A2",
+  "ham": 1008,
+  "gz": 545
+ },
+ {
+  "dosya": "v413k3_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126775,
+  "gz": 241971
+ },
+ {
+  "dosya": "v413k3_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 102
+ },
+ {
+  "dosya": "v413k3_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34350,
+  "gz": 5185
+ },
+ {
+  "dosya": "v413k3_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v413k3_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10079800,
+  "gz": 1796041
+ },
+ {
+  "dosya": "v413k3_son_yazma.json",
+  "kategori": "A2",
+  "ham": 5306359,
+  "gz": 932870
+ },
+ {
+  "dosya": "v413k3_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 1791013,
+  "gz": 317036
+ },
+ {
+  "dosya": "v413k4_api_insn.json",
+  "kategori": "A2",
+  "ham": 1007,
+  "gz": 545
+ },
+ {
+  "dosya": "v413k4_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126907,
+  "gz": 241857
+ },
+ {
+  "dosya": "v413k4_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 102
+ },
+ {
+  "dosya": "v413k4_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34350,
+  "gz": 5187
+ },
+ {
+  "dosya": "v413k4_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v413k4_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10079804,
+  "gz": 1795863
+ },
+ {
+  "dosya": "v413k4_son_yazma.json",
+  "kategori": "A2",
+  "ham": 5306363,
+  "gz": 932833
+ },
+ {
+  "dosya": "v413k4_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 1691654,
+  "gz": 299900
+ },
+ {
+  "dosya": "v413k5_api_insn.json",
+  "kategori": "A2",
+  "ham": 1007,
+  "gz": 544
+ },
+ {
+  "dosya": "v413k5_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126775,
+  "gz": 241946
+ },
+ {
+  "dosya": "v413k5_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 102
+ },
+ {
+  "dosya": "v413k5_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34350,
+  "gz": 5186
+ },
+ {
+  "dosya": "v413k5_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v413k5_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10079804,
+  "gz": 1796227
+ },
+ {
+  "dosya": "v413k5_son_yazma.json",
+  "kategori": "A2",
+  "ham": 5306364,
+  "gz": 933124
+ },
+ {
+  "dosya": "v413k5_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 1685181,
+  "gz": 298975
+ },
+ {
+  "dosya": "v414k1_api_insn.json",
+  "kategori": "A2",
+  "ham": 1007,
+  "gz": 544
+ },
+ {
+  "dosya": "v414k1_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126775,
+  "gz": 241946
+ },
+ {
+  "dosya": "v414k1_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 102
+ },
+ {
+  "dosya": "v414k1_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34350,
+  "gz": 5186
+ },
+ {
+  "dosya": "v414k1_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v414k1_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10079804,
+  "gz": 1796227
+ },
+ {
+  "dosya": "v414k1_son_yazma.json",
+  "kategori": "A2",
+  "ham": 21213327,
+  "gz": 3688512
+ },
+ {
+  "dosya": "v414k1_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 214468,
+  "gz": 37895
+ },
+ {
+  "dosya": "v414k2_api_insn.json",
+  "kategori": "A2",
+  "ham": 453,
+  "gz": 295
+ },
+ {
+  "dosya": "v414k2_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126731,
+  "gz": 241914
+ },
+ {
+  "dosya": "v414k2_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 101
+ },
+ {
+  "dosya": "v414k2_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34343,
+  "gz": 4950
+ },
+ {
+  "dosya": "v414k2_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v414k2_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10038612,
+  "gz": 1787953
+ },
+ {
+  "dosya": "v414k2_son_yazma.json",
+  "kategori": "A2",
+  "ham": 5315639,
+  "gz": 919609
+ },
+ {
+  "dosya": "v414k4_api_insn.json",
+  "kategori": "A2",
+  "ham": 732,
+  "gz": 418
+ },
+ {
+  "dosya": "v414k4_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126775,
+  "gz": 241946
+ },
+ {
+  "dosya": "v414k4_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 102
+ },
+ {
+  "dosya": "v414k4_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34350,
+  "gz": 5155
+ },
+ {
+  "dosya": "v414k4_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v414k4_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10080046,
+  "gz": 1796796
+ },
+ {
+  "dosya": "v414k4_son_yazma.json",
+  "kategori": "A2",
+  "ham": 21210427,
+  "gz": 3688368
+ },
+ {
+  "dosya": "v414k4_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 303996,
+  "gz": 49753
+ },
+ {
+  "dosya": "v414s3_api_insn.json",
+  "kategori": "A2",
+  "ham": 642,
+  "gz": 345
+ },
+ {
+  "dosya": "v414s3_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1171436,
+  "gz": 322719
+ },
+ {
+  "dosya": "v414s3_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 101
+ },
+ {
+  "dosya": "v414s3_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 35649,
+  "gz": 5524
+ },
+ {
+  "dosya": "v414s3_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 17,
+  "gz": 67
+ },
+ {
+  "dosya": "v414s3_son_okuma.json",
+  "kategori": "A2",
+  "ham": 9999695,
+  "gz": 1780768
+ },
+ {
+  "dosya": "v414s3_son_yazma.json",
+  "kategori": "A2",
+  "ham": 21130495,
+  "gz": 3690398
+ },
+ {
+  "dosya": "v414s3_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 4582587,
+  "gz": 510954
+ },
+ {
+  "dosya": "v414s4_api_insn.json",
+  "kategori": "A2",
+  "ham": 642,
+  "gz": 345
+ },
+ {
+  "dosya": "v414s4_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1171436,
+  "gz": 322719
+ },
+ {
+  "dosya": "v414s4_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 101
+ },
+ {
+  "dosya": "v414s4_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 35649,
+  "gz": 5523
+ },
+ {
+  "dosya": "v414s4_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 17,
+  "gz": 67
+ },
+ {
+  "dosya": "v414s4_son_okuma.json",
+  "kategori": "A2",
+  "ham": 9999708,
+  "gz": 1780762
+ },
+ {
+  "dosya": "v414s4_son_yazma.json",
+  "kategori": "A2",
+  "ham": 15818023,
+  "gz": 2763869
+ },
+ {
+  "dosya": "v414s4_yaz_pencere.json",
+  "kategori": "A2",
+  "ham": 4850445,
+  "gz": 677021
+ },
+ {
+  "dosya": "v415m1_api_insn.json",
+  "kategori": "A2",
+  "ham": 732,
+  "gz": 418
+ },
+ {
+  "dosya": "v415m1_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126775,
+  "gz": 241946
+ },
+ {
+  "dosya": "v415m1_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 102
+ },
+ {
+  "dosya": "v415m1_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34350,
+  "gz": 5153
+ },
+ {
+  "dosya": "v415m1_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v415m1_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10080045,
+  "gz": 1796812
+ },
+ {
+  "dosya": "v415m1_son_yazma.json",
+  "kategori": "A2",
+  "ham": 5305633,
+  "gz": 932613
+ },
+ {
+  "dosya": "v415m2_api_insn.json",
+  "kategori": "A2",
+  "ham": 732,
+  "gz": 418
+ },
+ {
+  "dosya": "v415m2_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126775,
+  "gz": 241946
+ },
+ {
+  "dosya": "v415m2_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 102
+ },
+ {
+  "dosya": "v415m2_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34350,
+  "gz": 5145
+ },
+ {
+  "dosya": "v415m2_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v415m2_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10080058,
+  "gz": 1796736
+ },
+ {
+  "dosya": "v415m2_son_yazma.json",
+  "kategori": "A2",
+  "ham": 5306560,
+  "gz": 932947
+ },
+ {
+  "dosya": "v415m3_api_insn.json",
+  "kategori": "A2",
+  "ham": 732,
+  "gz": 418
+ },
+ {
+  "dosya": "v415m3_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1126775,
+  "gz": 241946
+ },
+ {
+  "dosya": "v415m3_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 102
+ },
+ {
+  "dosya": "v415m3_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 34350,
+  "gz": 5152
+ },
+ {
+  "dosya": "v415m3_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v415m3_son_okuma.json",
+  "kategori": "A2",
+  "ham": 10080047,
+  "gz": 1796806
+ },
+ {
+  "dosya": "v415m3_son_yazma.json",
+  "kategori": "A2",
+  "ham": 5306467,
+  "gz": 933133
+ },
+ {
+  "dosya": "v415t1_api_insn.json",
+  "kategori": "A2",
+  "ham": 354,
+  "gz": 248
+ },
+ {
+  "dosya": "v415t1_blob_sira.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 50
+ },
+ {
+  "dosya": "v415t1_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 1947,
+  "gz": 539
+ },
+ {
+  "dosya": "v415t1_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v415t1_son_okuma.json",
+  "kategori": "A2",
+  "ham": 1076137,
+  "gz": 202709
+ },
+ {
+  "dosya": "v415t1_son_yazma.json",
+  "kategori": "A2",
+  "ham": 1207842,
+  "gz": 223487
+ },
+ {
+  "dosya": "v416s1_api_insn.json",
+  "kategori": "A2",
+  "ham": 642,
+  "gz": 345
+ },
+ {
+  "dosya": "v416s1_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1171436,
+  "gz": 322719
+ },
+ {
+  "dosya": "v416s1_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 101
+ },
+ {
+  "dosya": "v416s1_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 35649,
+  "gz": 5523
+ },
+ {
+  "dosya": "v416s1_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 52
+ },
+ {
+  "dosya": "v416s1_son_okuma.json",
+  "kategori": "A2",
+  "ham": 9999713,
+  "gz": 1780729
+ },
+ {
+  "dosya": "v416s1_son_yazma.json",
+  "kategori": "A2",
+  "ham": 5254281,
+  "gz": 872669
+ },
+ {
+  "dosya": "v416s2_api_insn.json",
+  "kategori": "A2",
+  "ham": 642,
+  "gz": 345
+ },
+ {
+  "dosya": "v416s2_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1171436,
+  "gz": 322719
+ },
+ {
+  "dosya": "v416s2_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 101
+ },
+ {
+  "dosya": "v416s2_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 35666,
+  "gz": 5527
+ },
+ {
+  "dosya": "v416s2_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 17,
+  "gz": 67
+ },
+ {
+  "dosya": "v416s2_son_okuma.json",
+  "kategori": "A2",
+  "ham": 9999705,
+  "gz": 1780783
+ },
+ {
+  "dosya": "v416s2_son_yazma.json",
+  "kategori": "A2",
+  "ham": 4993764,
+  "gz": 621447
+ },
+ {
+  "dosya": "v416smoke_blob_sira.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 53
+ },
+ {
+  "dosya": "v416smoke_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 242,
+  "gz": 147
+ },
+ {
+  "dosya": "v416smoke_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 2,
+  "gz": 55
+ },
+ {
+  "dosya": "v416smoke_son_okuma.json",
+  "kategori": "A2",
+  "ham": 90672,
+  "gz": 17219
+ },
+ {
+  "dosya": "v416smoke_son_yazma.json",
+  "kategori": "A2",
+  "ham": 103983,
+  "gz": 19078
+ },
+ {
+  "dosya": "v417A_api_insn.json",
+  "kategori": "A2",
+  "ham": 642,
+  "gz": 344
+ },
+ {
+  "dosya": "v417A_blob_sira.json",
+  "kategori": "A2",
+  "ham": 1171436,
+  "gz": 322718
+ },
+ {
+  "dosya": "v417A_canli.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 100
+ },
+ {
+  "dosya": "v417A_sayfa_okuma.json",
+  "kategori": "A2",
+  "ham": 35690,
+  "gz": 5529
+ },
+ {
+  "dosya": "v417A_sayfa_yazma.json",
+  "kategori": "A2",
+  "ham": 82,
+  "gz": 98
+ },
+ {
+  "dosya": "v417A_son_okuma.json",
+  "kategori": "A2",
+  "ham": 9999413,
+  "gz": 1781199
+ },
+ {
+  "dosya": "v417A_son_yazma.json",
+  "kategori": "A2",
+  "ham": 5253972,
+  "gz": 873405
+ }
+]
