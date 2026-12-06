@@ -1,0 +1,14 @@
+{
+ "canli_son": 3352,
+ "toplam_aday": 664530,
+ "olum_orani_ilk_inis_tahmin": "~%95,4 (\u00f6l\u00e7\u00fclm\u00fc\u015f: 661178/664530 toplam \u00f6l\u00fcm)",
+ "fork_serit_toplami": 1442878995,
+ "budali_gerceklesen": {
+  "fork": 2076872745,
+  "sure_sn": 927,
+  "hit": 0
+ },
+ "budasiz_tahmin_serit_adim": 580000000000.0,
+ "budasiz_cpu_saat": "~40",
+ "k_bilesik_kontrol": "0x8704a541"
+}
