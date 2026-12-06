@@ -1,0 +1,73 @@
+{
+ "Y298_SING_INIS_MODELI": {
+  "baslik": "SING iniş modeli türetildi — MOB formülüyle BİREBİR AYNI (Y293 aynası TAM)",
+  "model": "EBP_j = EBP_{j-1} + delta_{j-1}·[j ∈ iniş-adımları]",
+  "dogrulama": "818/818 (sıfır ihlal) · 517 iniş adımı · iniş noktaları 820/820 imaj-içi",
+  "anatomi": "dağıtım: add ebp,<delta>; jmp ebp (veya push ebp; ret varyantı) — iniş = göreli zıplama; delta HEM anahtar HEM iniş besler (çift-besleme)",
+  "süreklilik": "bölge-faz CRC süpürme penceresinden (adım 793→795) geçişte model sürekl",
+  "ders": "iz sütun sırası: p[9]=EBP (p[7]=EDI!) — sütun eşleme hatası yanlış model üretir; boru-kayması dersinin iz-hali"
+ },
+ "Y299_SING_1BAYT_KAPANISI": {
+  "baslik": "SING 1-bayt sınıf kapanışı: BOŞ (0 hit)",
+  "uzay": "2606 bayt × 255 değer = 664.530 aday (tam)",
+  "sonuc_budasiz": "0 hit / 664530 aday — saf Δk=0x862a063d karşıolgusal",
+  "sonuc_inis_budali": "0 hit · inişte ölen 661178 (%99,5) · bitiş 3352",
+  "kontroller": "s1 k-uzantısı 0x031244e6 ✓ · s2 0xd2de0f0d ✓ · yamasız 0x8128c1fc ✓ · derleyici↔skalar 0 uyumsuzluk (819 adım × 12 şerit)",
+  "anlam": "Δk_sing Tek baytla açıklanamaz — sınıf ≥2-bayta kaydı"
+ },
+ "Y300_SING_2BAYT_KAPANISI": {
+  "baslik": "SING 2-bayt sınıf kapanışı (iniş-budalı): BOŞ (0 hit)",
+  "uzay": "C(2606,2)×255² ≈ 2,2e11 · iniş-budası ile 2,08 milyar fork şeridine indi",
+  "istatistik": {
+   "fork_serit": 2076872745,
+   "sonek_adim": 3648774511,
+   "blok": 1502,
+   "seviye1_olen": 661178
+  },
+  "sure_sn": 926.8,
+  "kontrol": "s1+s2 bileşik 2-bayt yama TEK hit olarak bulundu (0x1070ec00:0x5a + 0x1070ec23:0x5a → k=0x8704a541, skalar doğrulamalı) — tarayıcı mekaniği kanıtlı",
+  "budali_olcum": "iniş-budası gücü: ilk inişte ~%95,4 ölüm (sürükleme tam-32-bit rastgele → P(iniş∈imaj)≈%4,6) — seviye-2 ortalama ömür ~2 adım",
+  "kalan": "budasız (saf cebirsel) kapanış: ~5,8e11 şerit-adım (~40 CPU-saat) — beklenen ~50 cebirsel çözüm (2,2e11/2³²) ama tamamı gerçekleştirilemez (dağıtım sapması) — V418 kontrol-noktalı arka plan işi"
+ },
+ "Y301_DAĞITIM_SAPMASI_KANITI": {
+  "baslik": "Erken yama gerçek yürüyüşü İLK ADIMDA saptırıyor (run A zemin gerçekliği)",
+  "deney": "MEMPATCH 0x1070e200: 0x30→0x95 @#141.198.249 (yürüyüş başı, en sert test)",
+  "sonuc": "gerçek koşu: ilk yazıcı #141.198.271 EBX=0xefedabc4 (= reset⊕δ₀(yamalı) ✓ model öngörüsü) — SONRA hiç EBX değişimi yok (#143.869.819 a kadar, crash=YOK — kontrol akışı dağıtımdan saptı)",
+  "anlam": "motor k_A=0x9581b41c saf karşıolgusal; iniş-budası = fiziksel geçerlilik filtresi (MOB metodolojisiyle aynı — m1 analojisi: yalnız son-adım yamaları dizilim-tutarlı)",
+  "not": "s1 çöküşü @0x32ae14b6 FETCH-UNMAPPED ile tutarlı — yamalı iniş geçersiz adrese"
+ },
+ "Y302_BOLGE_FAZ_URETIM_EMULASYONU": {
+  "baslik": "Bölge-1 param üretimi İCRA DÜZEYİNDE DOĞRULANDI (Görev 4)",
+  "yontem": "iz-güdümlü replay: IV @#546.900 + 84-bayt tohum → v380 saf-Python motoru",
+  "sonuc": "10,301 talimat · 10,300 birebir · SIFIR sapma",
+  "paramlar": "boyut=0x4559 @#551.260 ✓ · crc=0xba42e463 @#552.959 ✓ · bas=0x105d9984 @#556.432 ✓ — ÜÇÜ de birebir üretildi",
+  "yuvalar": "iki-yuvalı yığın makinesi icra teyidi: boyut yuva₀=0xa08f1a82 (V416 geriye-dilim girdisi!) · crc yuva₀=0x45ad0808 ✓ · bas yuva₀=0x5d9984 (+0x10000000 imaj-tabanı sabiti icra-teyitli)",
+  "isa": "{'MOV-yuva': 330, 'NOT': 334} — NOR/ADD yığın ISA çalışıyor"
+ },
+ "Y303_MOTOR_DUZELTMELERI": {
+  "baslik": "v380 motoruna 7 iz-pinli/ölçüm-pinli düzeltme (yeni ISA bilgisi)",
+  "duzeltmeler": [
+   "ROL CF = kaynak (bits-g). biti (@#547.043 sbb sapması-pinli)",
+   "ROR CF = kaynak (g-1). biti",
+   "CWD (66 99) unicorn/qemu: DX←sext(AX), EDX üst-16 KORUNUR (@#547.112: 0x104009c4→0x10400000)",
+   "16-bit SHLD/SHRD tanımsız-sayı bölgesi: değer YAZILIR, yön TERSİNE döner, sayı=32-c (unicorn 32×2 ölçüm: shld,0x17 ≡ shrd,0x09; T1 @#547.663 iz-pinli)",
+   "LAHF bit-5 (0x20) SIFIR okunur (@#551.252: AH=0x17 değil 0x37)",
+   "RCL CF = v'nin (bits-g2). biti (@#552.484: rcl eax,0xdf → CF=bit1)",
+   "CBW tüm AX'i yeniler — AH yok olur (@#553.854: 0xff14→0x0014)"
+  ],
+  "anlam": "bu düzeltmeler olmadan üretim penceresi 144 talimatta sapıyordu; sonuç: 10.300/10.301 birebir"
+ },
+ "Y304_ARŞİV_DURUMU": {
+  "baslik": "Orijinal dosya operasyonu üçüncü turda da engelli",
+  "ana_sunucu": "archive.org (207.241.224.2): bağlantı reddi (HTTP 000 — politika)",
+  "ia_sunucular": "ia801605/ia801504: HTTP 429 (IP-temelli kısıtlama — 3 deneme/3 dk)",
+  "liste": "metadata API teyitli: 8 parça + stub MD5'li (1a=4c39218f... 349.413.248 B; stub 9cbaa99a... 586.362 B) · sunucu=ia801605 · dizin=/15/items",
+  "not": "work/v378 ham koşu yapıtları ortam geri-dönüşümünde KAYBOLDU (GitHub arşvinde raporlar var, ham veri yok) — ders: ham koşu çıktıları da arşivlenmeli"
+ },
+ "Y305_4B_SURVIVOR_CHUNK": {
+  "baslik": "MOB 3-bayt kesin taraması: survivor-chunk iyileştirmesi + kontrol-noktası",
+  "iyilesme": "ölçülen 5,85e7 şerit-adım/sn (v416_4c: 3,5e6/sn — 17×)",
+  "kontrol": "m1 pozitif kontrolü yeniden GEÇTİ (tek hit: 0x10615b67→0xe3, skalar doğrulamalı)",
+  "durum": "sınıf-A (92 birim) tamam · sınıf-B/C sürüyor (kontrol-noktalı — geri dönüşüme dayanıklı) · bugünedek 0 hit · ~1,3e10 şerit-adımı tarandı"
+ }
+}

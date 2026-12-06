@@ -1415,3 +1415,55 @@ yeniden üretildi; tam tarama yeniden koşuldu).
 - Düzeltme: V415 bölüm taslak sayıları otoriter JSON ile hizalandı.
 - Kalan: payload (host EXE) · orijinal dosya (2023 set operatör hazır) ·
   SING Δk_sing taraması (uzay 2606B) · bölge formülü (VM emülasyonu).
+
+---
+
+# V417 — SING İNİŞ MODELİ + SINIF KAPANIŞLARI + ÜRETİM EMÜLASYONU
+
+## Görev 3 — SING iniş-modeli aynası (Y298): TAM BAŞARI
+- **EBP_j = EBP_{j-1} + delta_{j-1}·[j ∈ iniş]** — 818/818, sıfır ihlal.
+  MOB formülüyle (360/360) BİREBİR AYNI — iniş grameri aile-yasası.
+- 517 iniş adımı; iniş noktaları 820/820 imaj-içi; bölge-faz süpürme
+  penceresinden (adım 793→795) sürekl.
+- **Dağıtım anatomisi:** `add ebp, <delta>; jmp ebp` (veya `push ebp; ret`)
+  — göreli zıplama; delta HEM anahtar HEM iniş besler (çift-besleme).
+- Sütun dersi: iz p[9]=EBP (p[7]=EDI) — eşleme `add edi,4` ile sabitlendi.
+
+## Görev 2 — SING sınıf kapanışları (Δk_sing=0x862a063d)
+- **1-bayt (tam): 0 hit / 664.530** — budasız ve iniş-budalı; kontroller
+  s1 0x031244e6 ✓ s2 0xd2de0f0d ✓ derleyici↔skalar 0 uyumsuzluk.
+- **2-bayt (iniş-budalı, tam): 0 hit** — 2,08e9 fork şeridi, 3,65e9 sonek
+  adımı, 927 sn; pozitif kontrol: s1+s2 bileşik TEK hit (k=0x8704a541).
+- İniş-budası gücü: ilk inişte ~%95,4 ölüm → seviye-2 ömür ~2 adım.
+- Kalan: budsız cebirsel 2-bayt (~5,8e11 şerit-adım, ~50 beklenen çözüm,
+  tamamı gerçekleşemez — V418); ≥3-bayt fizibilitesi.
+- **Run A kanıtı:** erken yama gerçek yürüyüşü ilk adımda saptırdı —
+  motor k'sı karşıolgusal; iniş-budası = fiziksel geçerlilik filtresi.
+
+## Görev 4 — Bölge-faz üretim emülasyonu (Y302): İCRA DOĞRULAMASI
+- İz-güdümlü replay (IV + 84-bayt tohum): **10.301 talimat, 10.300
+  birebir, sıfır sapma** (#547k-557k, v415t1 izi).
+- **3/3 param üretim düzeyinde:** boyut 0x4559 @#551.260 · crc 0xba42e463
+  @#552.959 · bas 0x105d9984 @#556.432.
+- İki-yuvalı yığın girdileri V416 geriye-dilimle birebir (0xa08f1a82 /
+  0x45ad0808 / 0x5d9984+0x10000000). ISA: 330 MOV-yuva + 334 NOT.
+- **v380 motoruna 7 iz-pinli/ölçüm-pinli düzeltme** (ROL/ROR CF, CWD
+  DX-korumalı, 16-bit SHLD/SHRD yön-çevirmeli ölçümlü, LAHF bit-5, RCL
+  CF, CBW) — pencere 144→10.300 birebir.
+
+## Görev 5 — MOB 3-bayt kesin taraması (4b sürüyor)
+- Survivor-chunk + kontrol-noktası + 2 shard: **5,85e7 şerit-adım/sn**
+  (17×). m1 kontrolü ✓. Sınıf-A tamam (0 hit); sınıf-B/C kontrol-noktalı
+  sürüyor (~1,3e10 şerit-adımı, 0 hit).
+
+## Görev 1 — Arşiv: üçüncü turda da engelli
+- Ana sunucu: bağlantı reddi (000 — politika, 3 tur). ia-sunucuları:
+  429 (IP kısıtlaması). Metadata API çalışıyor: 8 parça + stub MD5'li
+  (sunucu=ia801605, dizin=/15/items). Liste indirilemeye hazır.
+- work/v378 ham verisi kayboldu (ders: ham koşu çıktıları da arşive — Y304).
+
+## Tamamlanma (V416 → V417)
+- MOB %79,5 → **%79,9** · SING %70,4 → **%70,9** · GENEL %75,9 → **%76,3**
+  (iniş modeli aile-yasası + üretim icra-doğrulaması + kapanışlar)
+- Kalan: payload (orijinal dosya) · 4b sınıf-B/C bitişi · SING cebirsel
+  2-bayt + ≥3-bayt fizibilite · bölge LİSTESİ üretim döngüsü.

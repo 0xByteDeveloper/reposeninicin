@@ -1,0 +1,20 @@
+{
+ "mob": 79.9,
+ "sing": 70.9,
+ "genel": 76.3,
+ "v416_karsilastirma": {
+  "MOB": 79.5,
+  "SING": 70.4,
+  "GENEL": 75.9
+ },
+ "mob_guncellenen": {
+  "SVM gramer": "97→98 — iniş modeli iki diyalektte de aynı kapalı formül (aile yasası)",
+  "Statik üretim": "74→82 — param üretimi İCRA DÜZEYİNDE doğrulandı (10.300 birebir replay; 3/3 param; iki-yuvalı yığın ISA teyitli; 7 motor düzeltmesi)"
+ },
+ "sing_guncellenen": {
+  "SVM 6.509 adım": "93→96 — iniş modeli 818/818 + dağıtım anatomisi + iniş-budası",
+  "Tanımlayıcı akışlar": "58→60 — dağıtım zıplama biçimleri (jmp ebp / push ebp;ret)",
+  "Atıf": "90→93 — 1-bayt ve 2-bayt sınıf kapanışları (pozitif kontrollü, 0 hit)"
+ },
+ "model_notu": "başlık = Σ(ağırlık×puan)/Σağırlık (MOB Σ104 · SING Σ99) — V415 modeliyle süreklilik"
+}

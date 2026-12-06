@@ -1,0 +1,56 @@
+{
+ "gorev_1_orijinal_dosya": {
+  "durum": "ENGELLENDİ (politika + kısıtlama)",
+  "denemeler": [
+   "archive.org ana: bağlantı reddi (000)",
+   "ia801605: 429 ×3",
+   "metadata API: ÇALIŞIYOR (WebFetch) — checksum listesi teyitli"
+  ],
+  "v418": "operatör indirme listesi hazır; ağ politikası değişirse anında indirilebilir"
+ },
+ "gorev_2a_sing_1bayt": {
+  "durum": "TAMAMLANDI — KAPANIŞ BOŞ",
+  "aday": 664530,
+  "hit": 0,
+  "kontroller": {
+   "yamasiz_k": "0x8128c1fc",
+   "s1_k": "0x31244e6",
+   "s2_k": "0xd2de0f0d"
+  }
+ },
+ "gorev_2b_sing_2bayt": {
+  "durum": "TAMAMLANDI (iniş-budalı) — KAPANIŞ BOŞ",
+  "istat": {
+   "fork_serit": 2076872745,
+   "sonek_adim": 3648774511,
+   "blok": 1502,
+   "seviye1_olen": 661178
+  },
+  "hit": 0,
+  "pozitif_kontrol": "s1+s2 bileşik tek hit ✓ (k=0x8704a541)",
+  "kalan": "budasız cebirsel kapanış ~5,8e11 şerit-adım — V418 kontrol-noktalı"
+ },
+ "gorev_3_sing_inis_modeli": {
+  "durum": "TAMAMLANDI — 818/818, Y293 transferi TAM BAŞARI",
+  "iniş_adım": 517,
+  "yan_ürün": "dağıtım anatomisi (add ebp,delta; jmp ebp / push ebp;ret) + run A sapma kanıtı"
+ },
+ "gorev_4_bolge_faz_emulasyon": {
+  "durum": "TAMAMLANDI — 10.300 birebir, 3/3 param üretimi doğrulandı",
+  "pencere": [
+   546900,
+   557200
+  ],
+  "isa": {
+   "MOV-yuva": 330,
+   "NOT": 334
+  },
+  "motor_duzeltme": 7
+ },
+ "gorev_5_4b_kesin_tarama": {
+  "durum": "SÜRÜYOR (kontrol-noktalı, 2 shard)",
+  "hiz": "5,85e7 şerit-adım/sn (17× iyileşme)",
+  "sinif_A": "tamamlandı (0 hit)"
+ },
+ "ortam": "üçüncü geri-dönüşüm: pip paketleri yeniden yüklendi; v416 iddiaları bağımsız yeniden üretildi (2b: delta 819/819 + k birebir; 2d: 19/19 + 7/7); work/v378 ham verisi kayıp (ders kataloğa işlendi)"
+}

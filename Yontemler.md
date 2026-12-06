@@ -4058,3 +4058,95 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: envanter iddiası 'erişilebilir'den öteye gitmeli — checksum'lı
   dosya düzeyinde doğrulanmalı; operatör listesi doğrudan URL + MD5 ile
   yazılır.
+
+## YÖNTEM Y298 — SÜTUN-EŞLEME ÇAPRAZ-DOĞRULAMASI (iz-tabanlı model kurmadan önce) (V417)
+- İz dosyasından yazmaç okuyarak model kuruluyorsa sütun eşlemesi ÖNCE
+  talimat düzeyinde kanıtlanır: p[9]=EBP, p[7]=EDI eşlemesi `add edi,4`
+  talimatının iz değerindeki +4 değişimiyle sabitlendi. İlk analiz p[7]'yi
+  EBP sanıp 'yığın-dilbilgisi' türetmişti — yanlış yazmaç, tutarlı-görünen
+  yanlış model üretir.
+- Kanıt (V417): p[9] ile SING iniş modeli 818/818 kapandı (EBP_j =
+  EBP_{j-1} + delta_{j-1}·[iniş]) — MOB formülüyle (360/360) birebir aynı;
+  517 iniş adımı, 820/820 imaj-içi.
+- Ders: boru-kayması dersinin (Y294) iz-hali — her eşleme bağımsız
+  doğrulanmadan modele dönüştürülmez; 'tutarlı görünen' dağılım yanlış
+  sütunda da üretilir.
+
+## YÖNTEM Y299 — SESSİZ DONDURMA TAMAMI (kayıt eksikse yapısal türetim) (V417)
+- Skalar motorun istisna-yakalama KAYDI (gecis sözlüğü) yazmaç DEĞİŞMEDİĞİ
+  durumlarda eksiktir: talimat yine de donar ama kayda geçmez. Vektörel
+  ayna kayıt-kümesine güvenilmez — dondurma planı YAPISAL türetilir:
+  adc/sbb/rcl/rcr bayrak-yoksunluk yürüyüşüyle, shld/shrd IMM-sayı >
+  genişlikle, bsf/bsr koşullu-dondurmayla.
+- Kanıt (V417): #141.208.085 donmuş (kayıtta) ama #141.208.086 AYNI
+  nedenden donmuş (kayıtta YOK — ch değeri zaten donmuş değere eşitti);
+  yapısal planla vektörel derleyici 0 uyumsuzluk (819 adım × 12 şerit),
+  s1/s2 kontrolleri geçti.
+- Ders: davranış-kaydı (log) ≠ davranış-tanımı; ayna kuruluyorsa tanım
+  türetilir, kayıt yalnız çapraz-denetimde kullanılır.
+
+## YÖNTEM Y300 — İNİŞ-BUDASI GÜCÜNÜN ÖLÇÜLMESİ (tarama öncesi fizibilite) (V417)
+- Yapısal budalı tarama tasarlanırken buda gücü ADAY PROFİLİNDEN ölçülür:
+  SING iniş-budası ilk inişte ~%95,4 öldürüyor (sürükleme tam-32-bit
+  rastgele → P(iniş∈imaj)≈195MB/4GB≈%4,6) → seviye-2 ortalama ömür ~2
+  adım. 2-bayt uzay 2,2e11'den 2,08e9 fork şeridine indi (927 sn'de bitti).
+- Kanıt (V417): 1-bayt taramasında 664.530 adayın 661.178'i inişte öldü
+  (%99,5); 2-bayt taraması kontrollü (s1+s2 bileşik tek hit) ve 0 hit.
+- Ders: 'uzay büyük' değil 'budalı ağaç küçük' — maliyet tahmini ham
+  kombinasyonla değil ölçülmüş hayatta kalma profiliyle yapılır.
+
+## YÖNTEM Y301 — KARŞIOĞUSAL / GERÇEKLEŞTİRİLEBİLİR AYRIMI (sapma kanıtıyla) (V417)
+- Sabit-dizilim motoru (fixed-sequence counterfactual) ile gerçek koşu
+  ayrımı deneysel kanıtla konur: erken yama (run A) gerçek yürüyüşü İLK
+  ADIMDA saptırdı (ilk yazıcı birebir ✓, sonra iz boş) — motor k'sı saf
+  karşıolgusal. Tarama sonuçları iki katmanla raporlanır: budasız (cebirsel
+  kapanış) ve iniş-budalı (gerçekleşebilir alt küme).
+- Kanıt (V417): run A — 0x1070e200: 0x30→0x95 → #141.198.271'de
+  EBX=0xefedabc4 (=reset⊕δ₀(yamalı) ✓) sonra #143,87M'ye kadar EBX değişimi
+  yok; s1 çöküşü @0x32ae14b6 FETCH-UNMAPPED ile tutarlı.
+- Ders: 'k = X bulunamadı' sonucu hangi katmanda söylendiyse o katmanın
+  anlamını taşır; katman etiketi olmadan olumsuz sonuç raporlanmaz.
+
+## YÖNTEM Y302 — İZ-GÜDÜMLÜ EMÜLASYON (IV + tohum + satır-satır orak) (V417)
+- VM üretim penceresi doğrulaması: (1) IV = iz satırındaki yazmaçlar;
+  (2) tohum = pencere okuma olaylarından bayt-bazlı ilk-kapsayan; (3) saf-
+  Python yorumlayıcıyla oynatım; (4) ORAK = her talimat sonrası 8 yazmaç +
+  EIP izin sonraki satırıyla. Sapma noktası = bir sonraki model düzeltmesi.
+- Kanıt (V417): #547k-557k penceresi — 144→763→4.352→5.585→6.954→10.300
+  birebir (5 düzeltme dalgası, her biri iz-pinli); 3/3 bölge parametresi
+  üretim düzeyinde doğrulandı; iki-yuvalı yığın girdileri V416 geriye-dilimle
+  birebir.
+- Ders: oracle'a sahipken hata ayıklama iteratiftir — her sapma bir talimat
+  semantiği dersi; 'çalışmıyor' değil 'şu talimatta şu fark' raporlanır.
+
+## YÖNTEM Y303 — TANIMSIZ-BÖLGE SEMANTİĞİ DOĞRUDAN ÖLÇÜMLE (V417)
+- Talimatın tanımsız bölgesi (sayı > genişlik, ayrılmış bit) için akıl
+  yürütme değil DOĞRUDAN unicorn ölçümü: sentetik kod + bilinen yazmaçlar +
+  tüm sayı taraması. 16-bit SHLD/SHRD: değer YAZILIR, yön TERSİNE döner,
+  sayı=32-c (32×2 ölçüm; shld,0x17 ≡ shrd,0x09).
+- Kanıt (V417): T1 @#547.663 shld ax,sp,0x77 → 0x3259 birebir; eski V381
+  ölçümü ('değer yazılmaz') hatalı kodlamadan kaynaklanıyordu (ModRM rm/reg
+  karışıklığı — 0xE4≠0xE0).
+- Ders: ölçüm betiğinin KENDİSİ de doğrulanır (doğru kodlama = capstone
+  çıktısıyla bayt karşılaştırması); ölçüm aracı hatası, model hatasından
+  ayırt edilmeden kataloğa işlenmez.
+
+## YÖNTEM Y304 — HAM VERİ ARŞİV KAPSAMI (geri dönüşüm sigortası) (V417)
+- Sandbox geri dönüşümü yalnız betik/rapor değil HAM KOŞU çıktılarını da
+  silebilir (work/v378 kayboldu; GitHub arşivinde raporlar vardı, iz
+  yok). Bundan sonra iz/keylog/olay dosyaları da push kapsamına.
+- Kanıt (V417): bölge-faz emülasyonu work/v378'e değil HAYATTA KALAN
+  v415t1 izine (v393) kuruldu — pencere seçimi verinin hayatta kalmasına
+  uyarlandı.
+- Ders: 'her tur arşivle' disiplini ham veri boyutunu da kapsamalı;
+  aksi halde ilerideki analizler kalan veriyle sınırlanır.
+
+## YÖNTEM Y305 — KONTROL-NOKTALI UZUN TARAMA (birim = seviye-1 dalı) (V417)
+- Saat-ölçekli taramalar birim-bazlı kontrol-noktasıyla koşar: her seviye-1
+  dalı (j1, c1, pk1) bağımsız iş birimi; JSONL'e yaz, yeniden başlatmada
+  atla. Survivor-chunk (aynı-j sonekleri tek partide) ile 17× hız
+  (5,85e7 şerit-adım/sn).
+- Kanıt (V417): m1 kontrolü ✓; sınıf-A 92 birim tamam; geri dönüşümde
+  checkpoint kaldığı yerden devam etti.
+- Ders: uzun işin birimi 'tamamlanabilir en küçük bağımsız parça' olmalı;
+  hız iyileştirmesi ölçülmüş raporlanır (17×), varsayılan değil.

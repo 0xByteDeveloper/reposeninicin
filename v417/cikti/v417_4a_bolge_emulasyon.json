@@ -1,0 +1,45 @@
+{
+ "pencere": [
+  546900,
+  557200
+ ],
+ "oynatilan_insn": 10301,
+ "birebir": 10300,
+ "sapma": null,
+ "isa_gunluk": {
+  "MOV-yuva": 330,
+  "NOT": 334
+ },
+ "param_uretim": {
+  "boyut": {
+   "insn": 551260,
+   "beklenen": "0x4559",
+   "ecx": "0x4559",
+   "eax": "0xa08f5fdb",
+   "ebp": "0x2f7b54",
+   "yuva_0": "0xa08f1a82",
+   "yuva_4": "0x4559"
+  },
+  "crc": {
+   "insn": 552959,
+   "beklenen": "0xba42e463",
+   "ecx": "0xba42e463",
+   "eax": "0xffefec6b",
+   "ebp": "0x2f7b54",
+   "yuva_0": "0x45ad0808",
+   "yuva_4": "0xba42e463"
+  },
+  "bas": {
+   "insn": 556432,
+   "beklenen": "0x105d9984",
+   "ecx": "0x105d9984",
+   "eax": "0x31397",
+   "ebp": "0x2f7b54",
+   "yuva_0": "0x5d9984",
+   "yuva_4": "0x105d9984"
+  }
+ },
+ "tohum_bayt": 84,
+ "pencere_okuma": 437,
+ "sure_sn": 1.1
+}

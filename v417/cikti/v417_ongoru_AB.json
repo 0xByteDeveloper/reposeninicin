@@ -1,0 +1,18 @@
+{
+ "A": {
+  "p": "0x1070e200",
+  "orig": 48,
+  "hedef": 149,
+  "direktif": 165,
+  "at_insn": 141198249,
+  "k_motor": "0x9581b41c"
+ },
+ "B": {
+  "p": "0x1070e298",
+  "orig": 88,
+  "hedef": 2,
+  "direktif": 90,
+  "at_insn": 141199544,
+  "k_motor": "0xc6e0ab50"
+ }
+}
