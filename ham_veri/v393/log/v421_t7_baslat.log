@@ -1,0 +1,10 @@
+KOSU: v421t7 — 8M iz-ufku (bölge 17+ öngörü testi) 22:16:50
+bitti (0) 22:23:33
+[V375] KEYLOG: EBX zinciri [0,8,000,000] + rdtsc siteleri
+[V373] TAM İZ AÇIK @#1 → v421t7_tamiz.txt
+[K] Bitti: 8,000,000 talimat, 397.6s, crash=None
+[V372] bitti: insn=8,000,000 (398s) crash=None geçiş=0 atlanan-seg=0
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#8,000,000 metin='' — yığın+ring+yazma döküldü (EIP=0x105813d1 ESP=0x002f7a60) ***
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=8000000 metin=''
+[V375] KEYLOG: 54629 EBX değişimi → v421t7_keylog.json

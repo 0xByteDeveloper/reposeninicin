@@ -1,0 +1,8 @@
+KOSU: v421s5b — SING post-kapı tam iz 21:49:32
+bitti (0) 22:09:16
+[V373] TAM İZ AÇIK @#141,308,000 → v421s5b_tamiz.txt
+[V372i] TAM İZ AÇIK @insn#141,309,294 (dispatch sonrası)
+[K] Bitti: 141,315,897 talimat, 1173.0s, crash=FETCH-UNMAPPED 0x00003000 (EIP 0x00002f3f) — kontrol kaybı
+[V372] bitti: insn=141,315,897 (1173s) crash=FETCH-UNMAPPED 0x00003000 (EIP 0x00002f3f) — kontrol kaybı geçiş=6 atlanan-seg=6
+[V373] OLAY ÖZETİ: tipi='NtRaiseHardError(0x50000018)' insn=141307785 metin="File corrupted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. Thi"
+[V396] OLAY-BUF: 2 UNICODE_STRING → v421s5b_olay_buf.json
