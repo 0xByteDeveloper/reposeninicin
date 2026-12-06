@@ -3993,3 +3993,68 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   1g/6c + v412 keşif çıktıları) — nicel sonuçların tamamı ayakta.
 - Ders: etiket hatası 'kopyalama kaynaklı' olabilir — değer-yolları ile
   etiket-yollarını ayıran denetim, düzeltmenin kapsamını abartmadan kapatır.
+
+## YÖNTEM Y293 — İNİŞ MODELİ: DISPATCH'İN KAPALI YİNELEMESİ (V416)
+- VIP/iniş yazmacının (EBP) yürüyüş içindeki evrimi izden kural çıkarımıyla
+  modellenir: EBP_fark_j = delta_(j-1) — yani EBP-değiştiren adım KÜMESİ
+  yapısal (izden sabit), güncelleme miktarı bir adım önceki delta.
+- Kanıt (V416): orijinal yürüyüş 360/360 EBP yörüngesi birebir; m3 yamalı
+  koşu 343/343 birebir; çöküş noktası ADIM-344 + kesin adres 0x105bda2a
+  öngörüsü (güçlü denetim: iniş ∈ 3.683 gözlenen site kümesi ihlali aynı
+  adımda). Budama kısıtı olarak 3-bayt tarayıcıya taşındı (iniş ∈ imaj).
+- Ders: yineleme kuralını VARSAYIMDAN değil İZDEN türet — ilk deneme
+  ('önceki dword adımının deltası') yanlıştı; doğru kural EBP-fark/delta
+  hizalamasının bire-kayması çözülünce bulundu. Yamalı koşuyla çapraz
+  doğrulama, modelin çöküş-bölgelerinde de geçerli olduğunu kanıtlar.
+
+## YÖNTEM Y294 — POZİTİF KONTROL ZORUNLULUĞU (bilinen-cevap sınaması) (V416)
+- Her tümlenen arama aracı, tam tarama ÖNCESİ bilinen bir cevapla
+  sınanmalı: aracın bulması KESİN bilinen bir yama (örn. daha önce
+  emülatörde uçtan-uca doğrulanmış m1: 0x10615b67→0xe3, k=0xf3faa488)
+  taratılır; tek hit olarak bulunmadan tarama sonucu GEÇERSİZDİR.
+- Kanıt (V416): ilk 3-bayt taraması 26,8 sn'de '0 hit' verdi (477M şerit-
+  adım) — pozitif kontrol BAŞARISIZ oldu; boru kayması hatası bulundu
+  (kayıt j+1'in EBP güncellemesi kayıt j'nin deltasını kullanır —
+  pending-delta durum düzeltmesi). Düzeltme sonrası pozitif kontrol TEK
+  hit ile geçti; ancak o andan itibaren tarama sonucu geçerli.
+- Ders: 'çok hızlı biten 0-hit taraması' aşırı-budama belirtisidir;
+  bilinen-cevap sınaması olmadan hiçbir olumsuz sonuç (0 hit) raporlanmaz.
+
+## YÖNTEM Y295 — TAKVİM DİYALEKTİ KARAKTERİZASYONU (motor transferi protokolü) (V416)
+- Bir hedefe transfer edilen replay motoru için takvim grameri YENİDEN
+  türetilmelidir: etki haritası (hangi adımlar etkili), REKEY/öz-eşitleme
+  adımları, bağımlılık profili (hangi EBX bitleri deltaya girer), atfüzyon
+  uzayı. Motor mekaniği taşınır; takvim grameri taşınmaz.
+- Kanıt (V416): aynı VM ailesi, zıt takvimler — MOB: 31/360 etkili adım,
+  9 REKEY (yamalar ~90 adımda 'unutulur'), uzay 100 bayt; SING: 819/819
+  etkili, REKEY 0 (tam-geçmişli takvim — hiçbir yama unutulmaz), uzay
+  2606 bayt. Bit-bağımlılık profili: dword adımlar tam-32-bit, bayt
+  adımları yalnız BL.
+- Ders: 'aynı aile' motoru transfer edilebilir; ama atfüzyon uzayı ve
+  yama-omuru analizi hedef-başına yeniden yapılmalı — SING'de MOB'un
+  100-bayt pencere varsayımı 26 kat büyür.
+
+## YÖNTEM Y296 — ARAÇ-SEMANTİK DOĞRULAMASI (öngörü uyuşmazlığında ilk adım) (V416)
+- Emülatör öngörüsü 'kaçtı'ğında önce MODELİ değil ARACIN GİRDİ SEMANTİĞİ
+  sorgulanır: MEMPATCH direktifi hedef-değer değil XOR-maskesiymiş
+  (0x78→0x5A, direktif 0x22). Gerçek yamayı okumadan (bayt düzeyi)
+  öngörü karşılaştırması yapılmaz.
+- Kanıt (V416): s1 öngörüsü hedef-semantiğiyle 0x5efc25fa hesaplandı;
+  emülatör 0x78→0x5A uygulayınca öngörü gerçek-semantikle yeniden
+  hesaplandı (k-uzantısı 0x031244e6) ve yörünge 19/19 birebir çıktı;
+  s2 aynı düzeltmeyle 7/7 (v416_2d bağımsız teyit).
+- Ders: öngörü-hata ayıklama sırası: (1) aracın gerçek girdi etkisi
+  (bayt düzeyi oku), (2) karşılaştırma dizinlemesi (bire-kayma), (3) ancak
+  sonra model kendisi.
+
+## YÖNTEM Y297 — METADATA-API ENVANTERİ (sayfa kazıma yerine makine-okur uç) (V416)
+- Arşiv/koleksiyon envanteri HTML sayfa kazımakla değil metadata JSON
+  ucuyla alınır: tam dosya listesi + boyut + MD5/SHA1 checksum tek
+  yanıtta; sayfa gösterimi bölükli/özet kalır.
+- Kanıt (V416): archive.org metin2-clients — sayfa düzeyinde önceki tur
+  yalnız 572,6K stub gördü; metadata API 128 dosyayı ve 2023-12-26 TAM
+  SETİ (8 doğrudan parça, ~2,29 GB, checksum'lı) açığa çıkardı — hedef
+  değerlemesi değişti (stub değil, tam istemci indirilebilir durumda).
+- Ders: envanter iddiası 'erişilebilir'den öteye gitmeli — checksum'lı
+  dosya düzeyinde doğrulanmalı; operatör listesi doğrudan URL + MD5 ile
+  yazılır.

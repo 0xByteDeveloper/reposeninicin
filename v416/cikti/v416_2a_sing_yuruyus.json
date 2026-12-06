@@ -1,0 +1,8202 @@
+[
+ {
+  "insn": 141198249,
+  "yazar": "0x10babed6",
+  "yeni_ebx": "0x1070e1ff",
+  "delta": "0x0",
+  "fetch_insn": null,
+  "fetch_ea": null,
+  "fetch_d": null,
+  "fetch_boyut": null
+ },
+ {
+  "insn": 141198271,
+  "yazar": "0x10babf22",
+  "yeni_ebx": "0xef80abc4",
+  "delta": "0xfff04a3b",
+  "fetch_insn": 141198258,
+  "fetch_ea": "0x1070e1ff",
+  "fetch_d": "0x5a603009",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198289,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0xef80abdc",
+  "delta": "0x18",
+  "fetch_insn": 141198278,
+  "fetch_ea": "0x1070e203",
+  "fetch_d": "0x88",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141198309,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0xef8c9ba7",
+  "delta": "0xc307b",
+  "fetch_insn": 141198294,
+  "fetch_ea": "0x1070e204",
+  "fetch_d": "0x6fb1bb06",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198335,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0xef8c9bbb",
+  "delta": "0x1c",
+  "fetch_insn": 141198322,
+  "fetch_ea": "0x1070e208",
+  "fetch_d": "0xec",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141198351,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0x102ec711",
+  "delta": "0xffa25caa",
+  "fetch_insn": 141198337,
+  "fetch_ea": "0x1070e209",
+  "fetch_d": "0x9d07b60",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198376,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0x102ec735",
+  "delta": "0x24",
+  "fetch_insn": 141198360,
+  "fetch_ea": "0x1070e20d",
+  "fetch_d": "0x5c",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141198394,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0xefd6545e",
+  "delta": "0xfff8936b",
+  "fetch_insn": 141198380,
+  "fetch_ea": "0x1070e20e",
+  "fetch_d": "0x44bad8ee",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198418,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0xefd6546a",
+  "delta": "0x34",
+  "fetch_insn": 141198405,
+  "fetch_ea": "0x1070e212",
+  "fetch_d": "0xf",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141198436,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0xefd67dc4",
+  "delta": "0x29ae",
+  "fetch_insn": 141198424,
+  "fetch_ea": "0x1070e213",
+  "fetch_d": "0xa3ff89b0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198465,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0xefd67dc0",
+  "delta": "0x4",
+  "fetch_insn": 141198446,
+  "fetch_ea": "0x1070e217",
+  "fetch_d": "0x81",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141198489,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0xefda4496",
+  "delta": "0xc3956",
+  "fetch_insn": 141198472,
+  "fetch_ea": "0x1070e218",
+  "fetch_d": "0x6fef081a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198510,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0xefda44b6",
+  "delta": "0x20",
+  "fetch_insn": 141198496,
+  "fetch_ea": "0x1070e21c",
+  "fetch_d": "0xd8",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141198526,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0xefd83fce",
+  "delta": "0x27b78",
+  "fetch_insn": 141198513,
+  "fetch_ea": "0x1070e21d",
+  "fetch_d": "0xa9a6576c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198552,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0xefd83fda",
+  "delta": "0x14",
+  "fetch_insn": 141198535,
+  "fetch_ea": "0x1070e221",
+  "fetch_d": "0x87",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141198575,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0x10208931",
+  "delta": "0xfff8b6eb",
+  "fetch_insn": 141198557,
+  "fetch_ea": "0x1070e222",
+  "fetch_d": "0xbb6fa001",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198599,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0x10208909",
+  "delta": "0x38",
+  "fetch_insn": 141198585,
+  "fetch_ea": "0x1070e226",
+  "fetch_d": "0x65",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141198612,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0xefdc8d4a",
+  "delta": "0xfffc0443",
+  "fetch_insn": 141198602,
+  "fetch_ea": "0x1070e227",
+  "fetch_d": "0x4024ced2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198649,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0xefc0c96c",
+  "delta": "0x1c4426",
+  "fetch_insn": 141198637,
+  "fetch_ea": "0x1070e22c",
+  "fetch_d": "0x9f98e890",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198676,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0xefc0c964",
+  "delta": "0x8",
+  "fetch_insn": 141198663,
+  "fetch_ea": "0x1070e230",
+  "fetch_d": "0x24",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141198693,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0xefc07f97",
+  "delta": "0xb6f3",
+  "fetch_insn": 141198680,
+  "fetch_ea": "0x1070e231",
+  "fetch_d": "0xa37751be",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198721,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0xefc07f9f",
+  "delta": "0x8",
+  "fetch_insn": 141198706,
+  "fetch_ea": "0x1070e235",
+  "fetch_d": "0xdf",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141198743,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0x101f25e8",
+  "delta": "0xffdf5a77",
+  "fetch_insn": 141198727,
+  "fetch_ea": "0x1070e236",
+  "fetch_d": "0xc49b6c44",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198765,
+  "yazar": "0x10521922",
+  "yeni_ebx": "0x101f25f4",
+  "delta": "0x1c",
+  "fetch_insn": 141198749,
+  "fetch_ea": "0x1070e23a",
+  "fetch_d": "0x46",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141198787,
+  "yazar": "0x10b670ce",
+  "yeni_ebx": "0x1073a375",
+  "delta": "0x6c8681",
+  "fetch_insn": 141198773,
+  "fetch_ea": "0x1070e23b",
+  "fetch_d": "0x7bb0d8a8",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198841,
+  "yazar": "0x105ae63c",
+  "yeni_ebx": "0xef83b67b",
+  "delta": "0xfff0150e",
+  "fetch_insn": 141198821,
+  "fetch_ea": "0x1070e240",
+  "fetch_d": "0x6e8ba9f2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198875,
+  "yazar": "0x10aeb4cc",
+  "yeni_ebx": "0x6e619e2c",
+  "delta": "0x81e22857",
+  "fetch_insn": 141198852,
+  "fetch_ea": "0x1070e244",
+  "fetch_d": "0x60101540",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198896,
+  "yazar": "0x105e84ea",
+  "yeni_ebx": "0x91ce156d",
+  "delta": "0xffaf8b41",
+  "fetch_insn": 141198883,
+  "fetch_ea": "0x1070e248",
+  "fetch_d": "0xc62721d0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198918,
+  "yazar": "0x105e3fe7",
+  "yeni_ebx": "0x81bcc159",
+  "delta": "0x1072d434",
+  "fetch_insn": 141198906,
+  "fetch_ea": "0x1070e24c",
+  "fetch_d": "0xef24998",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198938,
+  "yazar": "0x105e4027",
+  "yeni_ebx": "0x81e1af67",
+  "delta": "0x5d6e3e",
+  "fetch_insn": 141198925,
+  "fetch_ea": "0x1070e250",
+  "fetch_d": "0xe5e56c94",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141198991,
+  "yazar": "0x10b88fc4",
+  "yeni_ebx": "0x7e1d63fc",
+  "delta": "0xfffccc9b",
+  "fetch_insn": 141198971,
+  "fetch_ea": "0x1070e255",
+  "fetch_d": "0x7f1fc92a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199024,
+  "yazar": "0x10bbb7b6",
+  "yeni_ebx": "0x88f87b17",
+  "delta": "0xf6e518eb",
+  "fetch_insn": 141199003,
+  "fetch_ea": "0x1070e259",
+  "fetch_d": "0x380442ff",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199047,
+  "yazar": "0x10543524",
+  "yeni_ebx": "0x770e51a2",
+  "delta": "0xfff62ab5",
+  "fetch_insn": 141199032,
+  "fetch_ea": "0x1070e25d",
+  "fetch_d": "0x74be5d8b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199077,
+  "yazar": "0x10aea58c",
+  "yeni_ebx": "0x677c859a",
+  "delta": "0x1072d438",
+  "fetch_insn": 141199058,
+  "fetch_ea": "0x1070e261",
+  "fetch_d": "0xe8320b57",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199103,
+  "yazar": "0x10577cc4",
+  "yeni_ebx": "0x6777829b",
+  "delta": "0xb0701",
+  "fetch_insn": 141199085,
+  "fetch_ea": "0x1070e265",
+  "fetch_d": "0x602efef7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199133,
+  "yazar": "0x10b9ac84",
+  "yeni_ebx": "0x67778283",
+  "delta": "0x18",
+  "fetch_insn": 141199116,
+  "fetch_ea": "0x1070e269",
+  "fetch_d": "0x73",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141199162,
+  "yazar": "0x1055f6aa",
+  "yeni_ebx": "0x67759124",
+  "delta": "0x213a7",
+  "fetch_insn": 141199141,
+  "fetch_ea": "0x1070e26a",
+  "fetch_d": "0x18768b50",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199206,
+  "yazar": "0x10b4b7c4",
+  "yeni_ebx": "0x989ad814",
+  "delta": "0xffef4930",
+  "fetch_insn": 141199188,
+  "fetch_ea": "0x1070e26e",
+  "fetch_d": "0xd012609a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199225,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x989ad804",
+  "delta": "0x10",
+  "fetch_insn": 141199214,
+  "fetch_ea": "0x1070e272",
+  "fetch_d": "0x5e",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141199245,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0x672a74c1",
+  "delta": "0xffb0acc5",
+  "fetch_insn": 141199230,
+  "fetch_ea": "0x1070e273",
+  "fetch_d": "0x8437dddf",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199273,
+  "yazar": "0x10550fd6",
+  "yeni_ebx": "0x674aa65b",
+  "delta": "0x60d29a",
+  "fetch_insn": 141199259,
+  "fetch_ea": "0x1070e277",
+  "fetch_d": "0xd62f45b7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199312,
+  "yazar": "0x10758ca3",
+  "yeni_ebx": "0x98b01747",
+  "delta": "0xfffab11c",
+  "fetch_insn": 141199291,
+  "fetch_ea": "0x1070e27b",
+  "fetch_d": "0xd0829685",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199337,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0x98b0174f",
+  "delta": "0x8",
+  "fetch_insn": 141199324,
+  "fetch_ea": "0x1070e27f",
+  "fetch_d": "0xf",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141199353,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0x674308b5",
+  "delta": "0xfff31ffa",
+  "fetch_insn": 141199339,
+  "fetch_ea": "0x1070e280",
+  "fetch_d": "0xcf908794",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199393,
+  "yazar": "0x10acf94a",
+  "yeni_ebx": "0x98ec3405",
+  "delta": "0xffaf3cb0",
+  "fetch_insn": 141199373,
+  "fetch_ea": "0x1070e284",
+  "fetch_d": "0xd227550b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199421,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0x98ec342d",
+  "delta": "0x28",
+  "fetch_insn": 141199405,
+  "fetch_ea": "0x1070e288",
+  "fetch_d": "0x55",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141199439,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0x6714a746",
+  "delta": "0xfff8936b",
+  "fetch_insn": 141199425,
+  "fetch_ea": "0x1070e289",
+  "fetch_d": "0xcc782bf6",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199463,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0x6714a74e",
+  "delta": "0x8",
+  "fetch_insn": 141199450,
+  "fetch_ea": "0x1070e28d",
+  "fetch_d": "0xe",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141199481,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0x6713d217",
+  "delta": "0x77559",
+  "fetch_insn": 141199469,
+  "fetch_ea": "0x1070e28e",
+  "fetch_d": "0x2461d594",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199502,
+  "yazar": "0x105f661c",
+  "yeni_ebx": "0x6713d20f",
+  "delta": "0x18",
+  "fetch_insn": 141199487,
+  "fetch_ea": "0x1070e292",
+  "fetch_d": "0xff",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141199524,
+  "yazar": "0x10639420",
+  "yeni_ebx": "0x674705ab",
+  "delta": "0x54d7a4",
+  "fetch_insn": 141199510,
+  "fetch_ea": "0x1070e293",
+  "fetch_d": "0x983ab9dd",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199572,
+  "yazar": "0x105d8d90",
+  "yeni_ebx": "0x98e4d91a",
+  "delta": "0xffa3dcb1",
+  "fetch_insn": 141199552,
+  "fetch_ea": "0x1070e297",
+  "fetch_d": "0xd244581d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199601,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0x98e4d932",
+  "delta": "0x28",
+  "fetch_insn": 141199582,
+  "fetch_ea": "0x1070e29b",
+  "fetch_d": "0x4a",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141199625,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0x98f57b4d",
+  "delta": "0x11a27f",
+  "fetch_insn": 141199608,
+  "fetch_ea": "0x1070e29c",
+  "fetch_d": "0xe547d5e8",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199656,
+  "yazar": "0x10aebf3d",
+  "yeni_ebx": "0x6703a870",
+  "delta": "0xfff6d33d",
+  "fetch_insn": 141199640,
+  "fetch_ea": "0x1070e2a0",
+  "fetch_d": "0x45f30238",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199693,
+  "yazar": "0x10bc9adc",
+  "yeni_ebx": "0x67006bea",
+  "delta": "0x3c39a",
+  "fetch_insn": 141199672,
+  "fetch_ea": "0x1070e2a4",
+  "fetch_d": "0xdf000c86",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199715,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0x67006bfa",
+  "delta": "0x10",
+  "fetch_insn": 141199701,
+  "fetch_ea": "0x1070e2a8",
+  "fetch_d": "0xa0",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141199731,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0x98ffc721",
+  "delta": "0xffffacdb",
+  "fetch_insn": 141199718,
+  "fetch_ea": "0x1070e2a9",
+  "fetch_d": "0x2cac8421",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199775,
+  "yazar": "0x10615cf9",
+  "yeni_ebx": "0x98fd09bc",
+  "delta": "0x2ce9d",
+  "fetch_insn": 141199753,
+  "fetch_ea": "0x1070e2ad",
+  "fetch_d": "0x20f40bff",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199801,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0x98fd09a0",
+  "delta": "0x1c",
+  "fetch_insn": 141199784,
+  "fetch_ea": "0x1070e2b1",
+  "fetch_d": "0xf7",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141199824,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0x98ede7d0",
+  "delta": "0x10ee70",
+  "fetch_insn": 141199806,
+  "fetch_ea": "0x1070e2b2",
+  "fetch_d": "0xe412127a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199850,
+  "yazar": "0x10b5f8a2",
+  "yeni_ebx": "0x98ab1d61",
+  "delta": "0x46fab1",
+  "fetch_insn": 141199839,
+  "fetch_ea": "0x1070e2b6",
+  "fetch_d": "0x488e23f7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199875,
+  "yazar": "0x10b8f18f",
+  "yeni_ebx": "0xd48694c",
+  "delta": "0x95e3742d",
+  "fetch_insn": 141199856,
+  "fetch_ea": "0x1070e2ba",
+  "fetch_d": "0x3e42bd54",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199895,
+  "yazar": "0x1063d276",
+  "yeni_ebx": "0xf2e89a02",
+  "delta": "0xffa0f34e",
+  "fetch_insn": 141199882,
+  "fetch_ea": "0x1070e2be",
+  "fetch_d": "0xb806d820",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199944,
+  "yazar": "0x10597f4a",
+  "yeni_ebx": "0xd1f21ea",
+  "delta": "0xfff7bbe8",
+  "fetch_insn": 141199928,
+  "fetch_ea": "0x1070e2c3",
+  "fetch_d": "0x8c1347f6",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199972,
+  "yazar": "0x1051a0ba",
+  "yeni_ebx": "0x1f5044c",
+  "delta": "0xcea25a6",
+  "fetch_insn": 141199956,
+  "fetch_ea": "0x1070e2c7",
+  "fetch_d": "0xee890216",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141199994,
+  "yazar": "0x10bc39fc",
+  "yeni_ebx": "0x19cfa2f",
+  "delta": "0x69fe63",
+  "fetch_insn": 141199980,
+  "fetch_ea": "0x1070e2cb",
+  "fetch_d": "0x68acde11",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200025,
+  "yazar": "0x10bb9f28",
+  "yeni_ebx": "0x11ee2e6f",
+  "delta": "0x1072d440",
+  "fetch_insn": 141200006,
+  "fetch_ea": "0x1070e2cf",
+  "fetch_d": "0x96a0a4da",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200046,
+  "yazar": "0x10bb126a",
+  "yeni_ebx": "0xee57c4a5",
+  "delta": "0xffb9eaca",
+  "fetch_insn": 141200032,
+  "fetch_ea": "0x1070e2d3",
+  "fetch_d": "0xd0a81433",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200072,
+  "yazar": "0x107589e0",
+  "yeni_ebx": "0xee57c4bd",
+  "delta": "0x18",
+  "fetch_insn": 141200058,
+  "fetch_ea": "0x1070e2d7",
+  "fetch_d": "0x4d",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141200102,
+  "yazar": "0x1059a7d1",
+  "yeni_ebx": "0xee109259",
+  "delta": "0x4756e4",
+  "fetch_insn": 141200080,
+  "fetch_ea": "0x1070e2d8",
+  "fetch_d": "0x11756fcf",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200133,
+  "yazar": "0x10bce0cd",
+  "yeni_ebx": "0xee109251",
+  "delta": "0x8",
+  "fetch_insn": 141200114,
+  "fetch_ea": "0x1070e2dc",
+  "fetch_d": "0xb5",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141200159,
+  "yazar": "0x105ae899",
+  "yeni_ebx": "0x11ec1aba",
+  "delta": "0xfffc88eb",
+  "fetch_insn": 141200140,
+  "fetch_ea": "0x1070e2dd",
+  "fetch_d": "0x10eed624",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200223,
+  "yazar": "0x106ff34a",
+  "yeni_ebx": "0xee4fea4b",
+  "delta": "0xffa3f0f1",
+  "fetch_insn": 141200200,
+  "fetch_ea": "0x1070e2e2",
+  "fetch_d": "0xef3de2c2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200253,
+  "yazar": "0x105d5ab3",
+  "yeni_ebx": "0x95a2fea3",
+  "delta": "0x7bed14e8",
+  "fetch_insn": 141200234,
+  "fetch_ea": "0x1070e2e6",
+  "fetch_d": "0xac51488e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200273,
+  "yazar": "0x106ff3ec",
+  "yeni_ebx": "0x95a047c8",
+  "delta": "0x2b96b",
+  "fetch_insn": 141200261,
+  "fetch_ea": "0x1070e2ea",
+  "fetch_d": "0x84f62dbe",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200297,
+  "yazar": "0x1060140e",
+  "yeni_ebx": "0x85d293f4",
+  "delta": "0x1072d43c",
+  "fetch_insn": 141200283,
+  "fetch_ea": "0x1070e2ee",
+  "fetch_d": "0xa9c1f3d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200324,
+  "yazar": "0x10789c6a",
+  "yeni_ebx": "0x85c7642d",
+  "delta": "0x15f7d9",
+  "fetch_insn": 141200306,
+  "fetch_ea": "0x1070e2f2",
+  "fetch_d": "0x9a81d5a9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200354,
+  "yazar": "0x10760bf3",
+  "yeni_ebx": "0x85c76435",
+  "delta": "0x18",
+  "fetch_insn": 141200335,
+  "fetch_ea": "0x1070e2f6",
+  "fetch_d": "0xc5",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141200385,
+  "yazar": "0x1062cdbd",
+  "yeni_ebx": "0x7a3b56f0",
+  "delta": "0xfffc32c5",
+  "fetch_insn": 141200367,
+  "fetch_ea": "0x1070e2f7",
+  "fetch_d": "0x7b397d57",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200429,
+  "yazar": "0x105959bc",
+  "yeni_ebx": "0x85dcd66e",
+  "delta": "0xffe7809e",
+  "fetch_insn": 141200407,
+  "fetch_ea": "0x1070e2fb",
+  "fetch_d": "0xcd1aea3e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200454,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0x85dcd646",
+  "delta": "0x28",
+  "fetch_insn": 141200440,
+  "fetch_ea": "0x1070e2ff",
+  "fetch_d": "0x3e",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141200467,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0x858883d3",
+  "delta": "0x545595",
+  "fetch_insn": 141200457,
+  "fetch_ea": "0x1070e300",
+  "fetch_d": "0x3d8ae09c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200495,
+  "yazar": "0x10aed799",
+  "yeni_ebx": "0x7a3ca422",
+  "delta": "0xffb427f1",
+  "fetch_insn": 141200479,
+  "fetch_ea": "0x1070e304",
+  "fetch_d": "0xd22762a6",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200544,
+  "yazar": "0x105386fa",
+  "yeni_ebx": "0x85cf229f",
+  "delta": "0xfff386bd",
+  "fetch_insn": 141200522,
+  "fetch_ea": "0x1070e308",
+  "fetch_d": "0xcdbd29f4",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200567,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0x85cf228f",
+  "delta": "0x10",
+  "fetch_insn": 141200555,
+  "fetch_ea": "0x1070e30c",
+  "fetch_d": "0xd5",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141200583,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0x85cf07fc",
+  "delta": "0x2573",
+  "fetch_insn": 141200571,
+  "fetch_ea": "0x1070e30d",
+  "fetch_d": "0xc9e93a55",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200632,
+  "yazar": "0x1072a71c",
+  "yeni_ebx": "0x85d3194f",
+  "delta": "0x1c1eb3",
+  "fetch_insn": 141200607,
+  "fetch_ea": "0x1070e311",
+  "fetch_d": "0x3d324a52",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200658,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0x85d3197f",
+  "delta": "0x30",
+  "fetch_insn": 141200645,
+  "fetch_ea": "0x1070e315",
+  "fetch_d": "0x1d",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141200675,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0x7a347c86",
+  "delta": "0xffe765f9",
+  "fetch_insn": 141200662,
+  "fetch_ea": "0x1070e316",
+  "fetch_d": "0xa6b588a4",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200700,
+  "yazar": "0x10596db8",
+  "yeni_ebx": "0x85cff813",
+  "delta": "0xfffb8495",
+  "fetch_insn": 141200689,
+  "fetch_ea": "0x1070e31a",
+  "fetch_d": "0xe496cc39",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200741,
+  "yazar": "0x1077222b",
+  "yeni_ebx": "0x85d23476",
+  "delta": "0x1dcc65",
+  "fetch_insn": 141200721,
+  "fetch_ea": "0x1070e31e",
+  "fetch_d": "0x3d3c230d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200768,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0x85d2347a",
+  "delta": "0xc",
+  "fetch_insn": 141200753,
+  "fetch_ea": "0x1070e322",
+  "fetch_d": "0x31",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141200790,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0x85d0fef0",
+  "delta": "0x2ca8a",
+  "fetch_insn": 141200774,
+  "fetch_ea": "0x1070e323",
+  "fetch_d": "0xc31975a0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200819,
+  "yazar": "0x10758944",
+  "yeni_ebx": "0x7a36b503",
+  "delta": "0xffe64bf3",
+  "fetch_insn": 141200805,
+  "fetch_ea": "0x1070e327",
+  "fetch_d": "0x3e271b85",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200861,
+  "yazar": "0x10adcfb7",
+  "yeni_ebx": "0x7a798133",
+  "delta": "0x4f3430",
+  "fetch_insn": 141200837,
+  "fetch_ea": "0x1070e32b",
+  "fetch_d": "0xc052ac45",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200883,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x7a798123",
+  "delta": "0x10",
+  "fetch_insn": 141200872,
+  "fetch_ea": "0x1070e32f",
+  "fetch_d": "0x79",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141200903,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0x7a6937f3",
+  "delta": "0x10b6d0",
+  "fetch_insn": 141200888,
+  "fetch_ea": "0x1070e330",
+  "fetch_d": "0x6cf7af9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200942,
+  "yazar": "0x10b4b7c4",
+  "yeni_ebx": "0x85924e58",
+  "delta": "0xfffb79ab",
+  "fetch_insn": 141200924,
+  "fetch_ea": "0x1070e334",
+  "fetch_d": "0xcdaf4295",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141200965,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0x85924e44",
+  "delta": "0x1c",
+  "fetch_insn": 141200952,
+  "fetch_ea": "0x1070e338",
+  "fetch_d": "0x13",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141200981,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0x7a28b881",
+  "delta": "0xffbaf6c5",
+  "fetch_insn": 141200967,
+  "fetch_ea": "0x1070e339",
+  "fetch_d": "0x8b654b9f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201016,
+  "yazar": "0x1072c0b5",
+  "yeni_ebx": "0x85cfdd64",
+  "delta": "0xffe765e5",
+  "fetch_insn": 141200994,
+  "fetch_ea": "0x1070e33d",
+  "fetch_d": "0x1e910f97",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201044,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0x85cfdd74",
+  "delta": "0x10",
+  "fetch_insn": 141201028,
+  "fetch_ea": "0x1070e341",
+  "fetch_d": "0x2e",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141201062,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0x85941422",
+  "delta": "0x5bc956",
+  "fetch_insn": 141201048,
+  "fetch_ea": "0x1070e342",
+  "fetch_d": "0x2a06a8ae",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201091,
+  "yazar": "0x10b55fe5",
+  "yeni_ebx": "0x95e6c066",
+  "delta": "0x1072d444",
+  "fetch_insn": 141201067,
+  "fetch_ea": "0x1070e346",
+  "fetch_d": "0x12a848d7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201114,
+  "yazar": "0x10b7cd3e",
+  "yeni_ebx": "0x95e4d6a4",
+  "delta": "0x216c2",
+  "fetch_insn": 141201099,
+  "fetch_ea": "0x1070e34a",
+  "fetch_d": "0x9db4f21b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201146,
+  "yazar": "0x10b7769c",
+  "yeni_ebx": "0x95e4d6bc",
+  "delta": "0x18",
+  "fetch_insn": 141201126,
+  "fetch_ea": "0x1070e34e",
+  "fetch_d": "0x4c",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141201177,
+  "yazar": "0x10aa71ec",
+  "yeni_ebx": "0x95e1c49e",
+  "delta": "0x51222",
+  "fetch_insn": 141201158,
+  "fetch_ea": "0x1070e34f",
+  "fetch_d": "0x6ae55fad",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201226,
+  "yazar": "0x10758ca3",
+  "yeni_ebx": "0x6a7465af",
+  "delta": "0xff95a131",
+  "fetch_insn": 141201205,
+  "fetch_ea": "0x1070e353",
+  "fetch_d": "0x21517528",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201251,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0x6a746593",
+  "delta": "0x3c",
+  "fetch_insn": 141201238,
+  "fetch_ea": "0x1070e357",
+  "fetch_d": "0xfc",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141201269,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0x6a52ef61",
+  "delta": "0x268af2",
+  "fetch_insn": 141201257,
+  "fetch_ea": "0x1070e358",
+  "fetch_d": "0x8fffc49",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201295,
+  "yazar": "0x105a0f85",
+  "yeni_ebx": "0x6a634b92",
+  "delta": "0x31a4f3",
+  "fetch_insn": 141201282,
+  "fetch_ea": "0x1070e35c",
+  "fetch_d": "0x38fb0c17",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201334,
+  "yazar": "0x10acf94a",
+  "yeni_ebx": "0x95c4b25b",
+  "delta": "0xffa7f9c9",
+  "fetch_insn": 141201314,
+  "fetch_ea": "0x1070e360",
+  "fetch_d": "0xdf413de4",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201365,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0x95c4b247",
+  "delta": "0x1c",
+  "fetch_insn": 141201346,
+  "fetch_ea": "0x1070e364",
+  "fetch_d": "0x10",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141201389,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0x95e0ee9b",
+  "delta": "0x245cdc",
+  "fetch_insn": 141201372,
+  "fetch_ea": "0x1070e365",
+  "fetch_d": "0xfd985d9d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201411,
+  "yazar": "0x1076b070",
+  "yeni_ebx": "0x95e0ee8b",
+  "delta": "0x10",
+  "fetch_insn": 141201394,
+  "fetch_ea": "0x1070e369",
+  "fetch_d": "0x71",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141201434,
+  "yazar": "0x105fd69a",
+  "yeni_ebx": "0x95a701ba",
+  "delta": "0x47ef31",
+  "fetch_insn": 141201417,
+  "fetch_ea": "0x1070e36a",
+  "fetch_d": "0xeac31913",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201461,
+  "yazar": "0x10be9f9c",
+  "yeni_ebx": "0x95a701aa",
+  "delta": "0x10",
+  "fetch_insn": 141201446,
+  "fetch_ea": "0x1070e36e",
+  "fetch_d": "0x50",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141201489,
+  "yazar": "0x105ae63c",
+  "yeni_ebx": "0x6a3f669c",
+  "delta": "0xff986736",
+  "fetch_insn": 141201469,
+  "fetch_ea": "0x1070e36f",
+  "fetch_d": "0xeb6b3231",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201539,
+  "yazar": "0x1063a6d7",
+  "yeni_ebx": "0x6a38e08f",
+  "delta": "0x78613",
+  "fetch_insn": 141201520,
+  "fetch_ea": "0x1070e373",
+  "fetch_d": "0x2075135f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201559,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0x6a38e0a3",
+  "delta": "0x2c",
+  "fetch_insn": 141201545,
+  "fetch_ea": "0x1070e377",
+  "fetch_d": "0xc0",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141201575,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0x6a77095a",
+  "delta": "0x4fe9f9",
+  "fetch_insn": 141201562,
+  "fetch_ea": "0x1070e378",
+  "fetch_d": "0xd1d27279",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201615,
+  "yazar": "0x105d8d90",
+  "yeni_ebx": "0x95c59825",
+  "delta": "0xffb2917f",
+  "fetch_insn": 141201595,
+  "fetch_ea": "0x1070e37c",
+  "fetch_d": "0xdffe3a9c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201642,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0x95c59839",
+  "delta": "0x1c",
+  "fetch_insn": 141201625,
+  "fetch_ea": "0x1070e380",
+  "fetch_d": "0x6e",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141201665,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0x6a3ca93f",
+  "delta": "0xfff93106",
+  "fetch_insn": 141201647,
+  "fetch_ea": "0x1070e381",
+  "fetch_d": "0xc0f45ce2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201697,
+  "yazar": "0x105952d5",
+  "yeni_ebx": "0x6a67ef56",
+  "delta": "0x5b4669",
+  "fetch_insn": 141201679,
+  "fetch_ea": "0x1070e385",
+  "fetch_d": "0xb84fa331",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201735,
+  "yazar": "0x10ad92d3",
+  "yeni_ebx": "0x95dc4390",
+  "delta": "0xffbbacc6",
+  "fetch_insn": 141201717,
+  "fetch_ea": "0x1070e389",
+  "fetch_d": "0xa1a4f9a4",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201782,
+  "yazar": "0x10b421e6",
+  "yeni_ebx": "0x6a34d126",
+  "delta": "0xffe892b6",
+  "fetch_insn": 141201762,
+  "fetch_ea": "0x1070e38d",
+  "fetch_d": "0xac666382",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201808,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0x6a34d12e",
+  "delta": "0x8",
+  "fetch_insn": 141201794,
+  "fetch_ea": "0x1070e391",
+  "fetch_d": "0x6e",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141201821,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0x95c8d56d",
+  "delta": "0xfffc0443",
+  "fetch_insn": 141201811,
+  "fetch_ea": "0x1070e392",
+  "fetch_d": "0x3a3096f5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201842,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0x95c8d565",
+  "delta": "0x8",
+  "fetch_insn": 141201830,
+  "fetch_ea": "0x1070e396",
+  "fetch_d": "0x25",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141201858,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0x95ad3ffb",
+  "delta": "0x65ea9e",
+  "fetch_insn": 141201846,
+  "fetch_ea": "0x1070e397",
+  "fetch_d": "0x3423f8bf",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201877,
+  "yazar": "0x10bbae25",
+  "yeni_ebx": "0x95ad3ff3",
+  "delta": "0x8",
+  "fetch_insn": 141201866,
+  "fetch_ea": "0x1070e39b",
+  "fetch_d": "0x17",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141201906,
+  "yazar": "0x10b88fc4",
+  "yeni_ebx": "0x6a3b1f5e",
+  "delta": "0xff9620ad",
+  "fetch_insn": 141201886,
+  "fetch_ea": "0x1070e39c",
+  "fetch_d": "0x6b662fa5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201936,
+  "yazar": "0x1051cee0",
+  "yeni_ebx": "0x88df5bef",
+  "delta": "0xe2e444b1",
+  "fetch_insn": 141201918,
+  "fetch_ea": "0x1070e3a0",
+  "fetch_d": "0x34b83953",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201962,
+  "yazar": "0x10ba1a24",
+  "yeni_ebx": "0x8883be3b",
+  "delta": "0x5ce5d4",
+  "fetch_insn": 141201946,
+  "fetch_ea": "0x1070e3a4",
+  "fetch_d": "0xd28e16a2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141201999,
+  "yazar": "0x10aeb4cc",
+  "yeni_ebx": "0x98f16a73",
+  "delta": "0x1072d448",
+  "fetch_insn": 141201976,
+  "fetch_ea": "0x1070e3a8",
+  "fetch_d": "0x1fbfe4ce",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202020,
+  "yazar": "0x105e84ea",
+  "yeni_ebx": "0x98fb9da3",
+  "delta": "0xaf7d0",
+  "fetch_insn": 141202007,
+  "fetch_ea": "0x1070e3ac",
+  "fetch_d": "0x9ea2212e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202047,
+  "yazar": "0x10b9ac84",
+  "yeni_ebx": "0x98fb9dbb",
+  "delta": "0x18",
+  "fetch_insn": 141202030,
+  "fetch_ea": "0x1070e3b0",
+  "fetch_d": "0x4b",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141202076,
+  "yazar": "0x1055f6aa",
+  "yeni_ebx": "0x675a816a",
+  "delta": "0xffa11cd1",
+  "fetch_insn": 141202055,
+  "fetch_ea": "0x1070e3b1",
+  "fetch_d": "0x662b13d3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202120,
+  "yazar": "0x10bc9adc",
+  "yeni_ebx": "0x674dbf0c",
+  "delta": "0x173e66",
+  "fetch_insn": 141202099,
+  "fetch_ea": "0x1070e3b5",
+  "fetch_d": "0xdffeca7c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202145,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0x674dbf1c",
+  "delta": "0x10",
+  "fetch_insn": 141202132,
+  "fetch_ea": "0x1070e3b9",
+  "fetch_d": "0x46",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141202162,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0x98abac2b",
+  "delta": "0xffe61337",
+  "fetch_insn": 141202149,
+  "fetch_ea": "0x1070e3ba",
+  "fetch_d": "0x455eecc7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202187,
+  "yazar": "0x10581af9",
+  "yeni_ebx": "0x98adb2f3",
+  "delta": "0x61ed8",
+  "fetch_insn": 141202172,
+  "fetch_ea": "0x1070e3be",
+  "fetch_d": "0x6336015d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202231,
+  "yazar": "0x10615cf9",
+  "yeni_ebx": "0x98b93617",
+  "delta": "0x1484e4",
+  "fetch_insn": 141202209,
+  "fetch_ea": "0x1070e3c2",
+  "fetch_d": "0x20142dd5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202258,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0x98b9363b",
+  "delta": "0x2c",
+  "fetch_insn": 141202243,
+  "fetch_ea": "0x1070e3c6",
+  "fetch_d": "0x58",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141202280,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0x6746b63d",
+  "delta": "0xffff8006",
+  "fetch_insn": 141202264,
+  "fetch_ea": "0x1070e3c7",
+  "fetch_d": "0xd339f2e0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202320,
+  "yazar": "0x105959bc",
+  "yeni_ebx": "0x677e7c9a",
+  "delta": "0x38caa7",
+  "fetch_insn": 141202298,
+  "fetch_ea": "0x1070e3cb",
+  "fetch_d": "0xde9d5b33",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202341,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x677e7c96",
+  "delta": "0xc",
+  "fetch_insn": 141202330,
+  "fetch_ea": "0x1070e3cf",
+  "fetch_d": "0xdd",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141202361,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0x6770b0c9",
+  "delta": "0xecc5f",
+  "fetch_insn": 141202346,
+  "fetch_ea": "0x1070e3d0",
+  "fetch_d": "0x1db2104c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202388,
+  "yazar": "0x10b44ff2",
+  "yeni_ebx": "0x98d7c99f",
+  "delta": "0xffa77956",
+  "fetch_insn": 141202374,
+  "fetch_ea": "0x1070e3d4",
+  "fetch_d": "0xe2ef7a9a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202422,
+  "yazar": "0x105d49dc",
+  "yeni_ebx": "0x98d9030c",
+  "delta": "0xeca93",
+  "fetch_insn": 141202404,
+  "fetch_ea": "0x1070e3d8",
+  "fetch_d": "0xef9baca6",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202464,
+  "yazar": "0x10bbcbea",
+  "yeni_ebx": "0x989e233f",
+  "delta": "0x472033",
+  "fetch_insn": 141202446,
+  "fetch_ea": "0x1070e3dc",
+  "fetch_d": "0xdae632cf",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202489,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0x989e2313",
+  "delta": "0x2c",
+  "fetch_insn": 141202476,
+  "fetch_ea": "0x1070e3e0",
+  "fetch_d": "0x70",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141202505,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0x673c7fb9",
+  "delta": "0xffa25caa",
+  "fetch_insn": 141202491,
+  "fetch_ea": "0x1070e3e1",
+  "fetch_d": "0x7ec2c3c8",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202530,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0x673c7f8d",
+  "delta": "0x34",
+  "fetch_insn": 141202514,
+  "fetch_ea": "0x1070e3e5",
+  "fetch_d": "0xe8",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141202548,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0x673c7749",
+  "delta": "0x8c4",
+  "fetch_insn": 141202534,
+  "fetch_ea": "0x1070e3e6",
+  "fetch_d": "0x2b34b857",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202568,
+  "yazar": "0x105f661c",
+  "yeni_ebx": "0x673c7745",
+  "delta": "0xc",
+  "fetch_insn": 141202553,
+  "fetch_ea": "0x1070e3ea",
+  "fetch_d": "0xa2",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141202590,
+  "yazar": "0x10639420",
+  "yeni_ebx": "0x673c32d7",
+  "delta": "0x4592",
+  "fetch_insn": 141202576,
+  "fetch_ea": "0x1070e3eb",
+  "fetch_d": "0x98c3568c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202618,
+  "yazar": "0x1059e4ce",
+  "yeni_ebx": "0x673c32db",
+  "delta": "0xc",
+  "fetch_insn": 141202603,
+  "fetch_ea": "0x1070e3ef",
+  "fetch_d": "0x3c",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141202641,
+  "yazar": "0x10597f4a",
+  "yeni_ebx": "0x6735c5e7",
+  "delta": "0x9f73c",
+  "fetch_insn": 141202625,
+  "fetch_ea": "0x1070e3f0",
+  "fetch_d": "0x983fc945",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202693,
+  "yazar": "0x1077f6dc",
+  "yeni_ebx": "0x98db883e",
+  "delta": "0xffee4dd9",
+  "fetch_insn": 141202674,
+  "fetch_ea": "0x1070e3f4",
+  "fetch_d": "0xde828363",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202719,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0x98db8836",
+  "delta": "0x8",
+  "fetch_insn": 141202706,
+  "fetch_ea": "0x1070e3f8",
+  "fetch_d": "0x76",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141202737,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0x98d79e3c",
+  "delta": "0xc160a",
+  "fetch_insn": 141202725,
+  "fetch_ea": "0x1070e3f9",
+  "fetch_d": "0x18cd49ec",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202755,
+  "yazar": "0x105e3fe7",
+  "yeni_ebx": "0xe45756c1",
+  "delta": "0x7c80c8fd",
+  "fetch_insn": 141202743,
+  "fetch_ea": "0x1070e3fd",
+  "fetch_d": "0xd891ce7f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202775,
+  "yazar": "0x105e4027",
+  "yeni_ebx": "0xe40d6c18",
+  "delta": "0x5a3ad9",
+  "fetch_insn": 141202762,
+  "fetch_ea": "0x1070e401",
+  "fetch_d": "0xbb011c5c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202809,
+  "yazar": "0x10bbb7b6",
+  "yeni_ebx": "0xf47fb854",
+  "delta": "0x1072d44c",
+  "fetch_insn": 141202788,
+  "fetch_ea": "0x1070e405",
+  "fetch_d": "0x733134ed",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202832,
+  "yazar": "0x10543524",
+  "yeni_ebx": "0xbc2b749",
+  "delta": "0xffbd0f1d",
+  "fetch_insn": 141202817,
+  "fetch_ea": "0x1070e409",
+  "fetch_d": "0x30353528",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202857,
+  "yazar": "0x107589e0",
+  "yeni_ebx": "0xbc2b751",
+  "delta": "0x18",
+  "fetch_insn": 141202843,
+  "fetch_ea": "0x1070e40d",
+  "fetch_d": "0xa1",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141202887,
+  "yazar": "0x1059a7d1",
+  "yeni_ebx": "0xf42e05bc",
+  "delta": "0xffecb2ed",
+  "fetch_insn": 141202865,
+  "fetch_ea": "0x1070e40e",
+  "fetch_d": "0xf534ee27",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202941,
+  "yazar": "0x105386fa",
+  "yeni_ebx": "0xbde137d",
+  "delta": "0xfff016c1",
+  "fetch_insn": 141202919,
+  "fetch_ea": "0x1070e412",
+  "fetch_d": "0x43b30b8a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141202970,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0xbde1355",
+  "delta": "0x28",
+  "fetch_insn": 141202951,
+  "fetch_ea": "0x1070e416",
+  "fetch_d": "0x2d",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141202994,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0xbd79635",
+  "delta": "0x98560",
+  "fetch_insn": 141202977,
+  "fetch_ea": "0x1070e417",
+  "fetch_d": "0x4e5b788f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203021,
+  "yazar": "0x1058c514",
+  "yeni_ebx": "0xf42d863a",
+  "delta": "0xfffa100f",
+  "fetch_insn": 141203006,
+  "fetch_ea": "0x1070e41b",
+  "fetch_d": "0xe8578b40",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203067,
+  "yazar": "0x1072a71c",
+  "yeni_ebx": "0xf42525dd",
+  "delta": "0x8a3e7",
+  "fetch_insn": 141203042,
+  "fetch_ea": "0x1070e41f",
+  "fetch_d": "0x4c752134",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203090,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0xf42525c1",
+  "delta": "0x1c",
+  "fetch_insn": 141203076,
+  "fetch_ea": "0x1070e423",
+  "fetch_d": "0x96",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141203106,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0xf4325c10",
+  "delta": "0x1779d1",
+  "fetch_insn": 141203093,
+  "fetch_ea": "0x1070e424",
+  "fetch_d": "0x875cdf1b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203148,
+  "yazar": "0x10b45852",
+  "yeni_ebx": "0xbd95db7",
+  "delta": "0xffeb01a7",
+  "fetch_insn": 141203131,
+  "fetch_ea": "0x1070e428",
+  "fetch_d": "0xb1c89e53",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203176,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0xbd95d9f",
+  "delta": "0x28",
+  "fetch_insn": 141203159,
+  "fetch_ea": "0x1070e42c",
+  "fetch_d": "0xe7",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141203199,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0xb8285f7",
+  "delta": "0x5bd868",
+  "fetch_insn": 141203181,
+  "fetch_ea": "0x1070e42d",
+  "fetch_d": "0xa4007e45",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203223,
+  "yazar": "0x10bce0cd",
+  "yeni_ebx": "0xb8285db",
+  "delta": "0x2c",
+  "fetch_insn": 141203204,
+  "fetch_ea": "0x1070e431",
+  "fetch_d": "0x14",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141203249,
+  "yazar": "0x105ae899",
+  "yeni_ebx": "0xf473416f",
+  "delta": "0xfff1c4b4",
+  "fetch_insn": 141203230,
+  "fetch_ea": "0x1070e432",
+  "fetch_d": "0x757a6781",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203280,
+  "yazar": "0x10aea58c",
+  "yeni_ebx": "0xfff49800",
+  "delta": "0xb87d96f",
+  "fetch_insn": 141203261,
+  "fetch_ea": "0x1070e436",
+  "fetch_d": "0xf0cd8e14",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203306,
+  "yazar": "0x10577cc4",
+  "yeni_ebx": "0x5a2d28",
+  "delta": "0xffaeb528",
+  "fetch_insn": 141203288,
+  "fetch_ea": "0x1070e43a",
+  "fetch_d": "0x50b4072c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203338,
+  "yazar": "0x105d5ab3",
+  "yeni_ebx": "0x1028f978",
+  "delta": "0x1072d450",
+  "fetch_insn": 141203319,
+  "fetch_ea": "0x1070e43e",
+  "fetch_d": "0x8f6673dd",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203358,
+  "yazar": "0x106ff3ec",
+  "yeni_ebx": "0x1074f677",
+  "delta": "0x5c0f0f",
+  "fetch_insn": 141203346,
+  "fetch_ea": "0x1070e442",
+  "fetch_d": "0x75728515",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203390,
+  "yazar": "0x10b969c5",
+  "yeni_ebx": "0x1074f66f",
+  "delta": "0x18",
+  "fetch_insn": 141203368,
+  "fetch_ea": "0x1070e446",
+  "fetch_d": "0x9f",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141203420,
+  "yazar": "0x106ff34a",
+  "yeni_ebx": "0xefef7ee0",
+  "delta": "0xff9b888f",
+  "fetch_insn": 141203397,
+  "fetch_ea": "0x1070e447",
+  "fetch_d": "0xeeb93228",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203467,
+  "yazar": "0x1077222b",
+  "yeni_ebx": "0xefebb3e9",
+  "delta": "0x4cd09",
+  "fetch_insn": 141203447,
+  "fetch_ea": "0x1070e44b",
+  "fetch_d": "0x57d4ae9e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203491,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0xefebb3f9",
+  "delta": "0x10",
+  "fetch_insn": 141203477,
+  "fetch_ea": "0x1070e44f",
+  "fetch_d": "0xa3",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141203504,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0xef882746",
+  "delta": "0x6394bf",
+  "fetch_insn": 141203494,
+  "fetch_ea": "0x1070e450",
+  "fetch_d": "0x487f7f23",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203527,
+  "yazar": "0x10551ef4",
+  "yeni_ebx": "0x1016a65c",
+  "delta": "0xff9e811a",
+  "fetch_insn": 141203515,
+  "fetch_ea": "0x1070e454",
+  "fetch_d": "0xc3ea1433",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203570,
+  "yazar": "0x10adcfb7",
+  "yeni_ebx": "0xefef4836",
+  "delta": "0xfff9ee6a",
+  "fetch_insn": 141203546,
+  "fetch_ea": "0x1070e458",
+  "fetch_d": "0xa7c46d32",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203594,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0xefef4826",
+  "delta": "0x10",
+  "fetch_insn": 141203582,
+  "fetch_ea": "0x1070e45c",
+  "fetch_d": "0x7c",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141203610,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0xefe78a88",
+  "delta": "0x8c2ae",
+  "fetch_insn": 141203598,
+  "fetch_ea": "0x1070e45d",
+  "fetch_d": "0xab2d95fc",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203658,
+  "yazar": "0x10bdd392",
+  "yeni_ebx": "0xeff40bf0",
+  "delta": "0x138178",
+  "fetch_insn": 141203642,
+  "fetch_ea": "0x1070e461",
+  "fetch_d": "0x562621fb",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203682,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0xeff40bd8",
+  "delta": "0x28",
+  "fetch_insn": 141203669,
+  "fetch_ea": "0x1070e465",
+  "fetch_d": "0xa0",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141203699,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0x1011abf3",
+  "delta": "0xffe5a02b",
+  "fetch_insn": 141203686,
+  "fetch_ea": "0x1070e466",
+  "fetch_d": "0xc6545403",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203725,
+  "yazar": "0x10aca0a8",
+  "yeni_ebx": "0x1074ab35",
+  "delta": "0x6500c6",
+  "fetch_insn": 141203711,
+  "fetch_ea": "0x1070e46a",
+  "fetch_d": "0xb3e12204",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203762,
+  "yazar": "0x1051b65c",
+  "yeni_ebx": "0xefd7ee62",
+  "delta": "0xffa34557",
+  "fetch_insn": 141203747,
+  "fetch_ea": "0x1070e46e",
+  "fetch_d": "0xf8b55c15",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203797,
+  "yazar": "0x10775416",
+  "yeni_ebx": "0xefc53ec9",
+  "delta": "0x12d0ab",
+  "fetch_insn": 141203783,
+  "fetch_ea": "0x1070e472",
+  "fetch_d": "0xd616ed7e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203825,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0xefc53ef5",
+  "delta": "0x3c",
+  "fetch_insn": 141203810,
+  "fetch_ea": "0x1070e476",
+  "fetch_d": "0x9a",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141203847,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0xef8c3f88",
+  "delta": "0x49017d",
+  "fetch_insn": 141203831,
+  "fetch_ea": "0x1070e477",
+  "fetch_d": "0x6ac7302f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203885,
+  "yazar": "0x10b4b7c4",
+  "yeni_ebx": "0x106376b8",
+  "delta": "0xffef4930",
+  "fetch_insn": 141203867,
+  "fetch_ea": "0x1070e47b",
+  "fetch_d": "0x58ebce36",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203904,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x106376a4",
+  "delta": "0x1c",
+  "fetch_insn": 141203893,
+  "fetch_ea": "0x1070e47f",
+  "fetch_d": "0xf3",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141203924,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0x106f46df",
+  "delta": "0xc307b",
+  "fetch_insn": 141203909,
+  "fetch_ea": "0x1070e480",
+  "fetch_d": "0x9052667e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203950,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0x106f46e3",
+  "delta": "0x3c",
+  "fetch_insn": 141203937,
+  "fetch_ea": "0x1070e484",
+  "fetch_d": "0x8c",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141203966,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0x106ef151",
+  "delta": "0x1b7b2",
+  "fetch_insn": 141203952,
+  "fetch_ea": "0x1070e485",
+  "fetch_d": "0x5dd89f39",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141203990,
+  "yazar": "0x10b8f18f",
+  "yeni_ebx": "0x153298b6",
+  "delta": "0x55c69e7",
+  "fetch_insn": 141203971,
+  "fetch_ea": "0x1070e489",
+  "fetch_d": "0xd21f1a2b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204010,
+  "yazar": "0x1063d276",
+  "yeni_ebx": "0xeacef6f8",
+  "delta": "0xfffc6e4e",
+  "fetch_insn": 141203997,
+  "fetch_ea": "0x1070e48d",
+  "fetch_d": "0x107b246b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204045,
+  "yazar": "0x10b55fe5",
+  "yeni_ebx": "0xfabc2288",
+  "delta": "0x1072d470",
+  "fetch_insn": 141204021,
+  "fetch_ea": "0x1070e491",
+  "fetch_d": "0x95f2a80d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204068,
+  "yazar": "0x10b7cd3e",
+  "yeni_ebx": "0x57c8e91",
+  "delta": "0xffc0ac19",
+  "fetch_insn": 141204053,
+  "fetch_ea": "0x1070e495",
+  "fetch_d": "0x2afba394",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204099,
+  "yazar": "0x10760bf3",
+  "yeni_ebx": "0x57c8e89",
+  "delta": "0x18",
+  "fetch_insn": 141204080,
+  "fetch_ea": "0x1070e499",
+  "fetch_d": "0x79",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141204130,
+  "yazar": "0x1062cdbd",
+  "yeni_ebx": "0x53af242",
+  "delta": "0x467ccb",
+  "fetch_insn": 141204112,
+  "fetch_ea": "0x1070e49a",
+  "fetch_d": "0x7a5fb0ec",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204175,
+  "yazar": "0x10758ca3",
+  "yeni_ebx": "0xfac01f9c",
+  "delta": "0xfffaedde",
+  "fetch_insn": 141204154,
+  "fetch_ea": "0x1070e49e",
+  "fetch_d": "0xb2f0248c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204201,
+  "yazar": "0x10b7769c",
+  "yeni_ebx": "0xfac01fa8",
+  "delta": "0x34",
+  "fetch_insn": 141204181,
+  "fetch_ea": "0x1070e4a2",
+  "fetch_d": "0x7d",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141204232,
+  "yazar": "0x10aa71ec",
+  "yeni_ebx": "0x579d2b8",
+  "delta": "0xffb9cd10",
+  "fetch_insn": 141204213,
+  "fetch_ea": "0x1070e4a3",
+  "fetch_d": "0x841cf920",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204261,
+  "yazar": "0x10546fab",
+  "yeni_ebx": "0x5796287",
+  "delta": "0xb03f",
+  "fetch_insn": 141204246,
+  "fetch_ea": "0x1070e4a7",
+  "fetch_d": "0x93f5",
+  "fetch_boyut": 2
+ },
+ {
+  "insn": 141204281,
+  "yazar": "0x10546fdf",
+  "yeni_ebx": "0xfa97b2e9",
+  "delta": "0xffeed06e",
+  "fetch_insn": 141204268,
+  "fetch_ea": "0x1070e4a9",
+  "fetch_d": "0x331d3510",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204307,
+  "yazar": "0x1060140e",
+  "yeni_ebx": "0xeae566bd",
+  "delta": "0x1072d454",
+  "fetch_insn": 141204293,
+  "fetch_ea": "0x1070e4ad",
+  "fetch_d": "0x75abee1c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204334,
+  "yazar": "0x10789c6a",
+  "yeni_ebx": "0xeaf3fae2",
+  "delta": "0x169c5f",
+  "fetch_insn": 141204316,
+  "fetch_ea": "0x1070e4b1",
+  "fetch_d": "0xcfb2a040",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204362,
+  "yazar": "0x1076b070",
+  "yeni_ebx": "0xeaf3fafa",
+  "delta": "0x18",
+  "fetch_insn": 141204345,
+  "fetch_ea": "0x1070e4b5",
+  "fetch_d": "0xa",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141204385,
+  "yazar": "0x105fd69a",
+  "yeni_ebx": "0xeac053a1",
+  "delta": "0x33a95b",
+  "fetch_insn": 141204368,
+  "fetch_ea": "0x1070e4b6",
+  "fetch_d": "0x95ea2e57",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204432,
+  "yazar": "0x10acf94a",
+  "yeni_ebx": "0x156f6f11",
+  "delta": "0xffaf3cb0",
+  "fetch_insn": 141204412,
+  "fetch_ea": "0x1070e4ba",
+  "fetch_d": "0x5fa40e1f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204460,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0x156f6f01",
+  "delta": "0x10",
+  "fetch_insn": 141204444,
+  "fetch_ea": "0x1070e4be",
+  "fetch_d": "0x5b",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141204478,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0xea94b8b2",
+  "delta": "0xfffbd7b3",
+  "fetch_insn": 141204464,
+  "fetch_ea": "0x1070e4bf",
+  "fetch_d": "0x5ab8b8da",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204516,
+  "yazar": "0x10bb576b",
+  "yeni_ebx": "0xeaf52c72",
+  "delta": "0x6194c0",
+  "fetch_insn": 141204495,
+  "fetch_ea": "0x1070e4c3",
+  "fetch_d": "0xd377871c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204551,
+  "yazar": "0x10ba873f",
+  "yeni_ebx": "0x156e0a8a",
+  "delta": "0xff9b26f8",
+  "fetch_insn": 141204531,
+  "fetch_ea": "0x1070e4c7",
+  "fetch_d": "0x2fc1dc41",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204581,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0x156e0aa2",
+  "delta": "0x28",
+  "fetch_insn": 141204568,
+  "fetch_ea": "0x1070e4cb",
+  "fetch_d": "0xda",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141204599,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0x1570c446",
+  "delta": "0x1ecee4",
+  "fetch_insn": 141204587,
+  "fetch_ea": "0x1070e4cc",
+  "fetch_d": "0x7fa0ed78",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204632,
+  "yazar": "0x105491cb",
+  "yeni_ebx": "0x1570c47a",
+  "delta": "0x3c",
+  "fetch_insn": 141204605,
+  "fetch_ea": "0x1070e4d0",
+  "fetch_d": "0xf6",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141204661,
+  "yazar": "0x10b78fa8",
+  "yeni_ebx": "0xea9ff0c7",
+  "delta": "0xffef34bd",
+  "fetch_insn": 141204644,
+  "fetch_ea": "0x1070e4d1",
+  "fetch_d": "0x8d6ebfd1",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204693,
+  "yazar": "0x10a9af1a",
+  "yeni_ebx": "0xea9ff0fb",
+  "delta": "0x3c",
+  "fetch_insn": 141204672,
+  "fetch_ea": "0x1070e4d5",
+  "fetch_d": "0x77",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141204722,
+  "yazar": "0x10564e01",
+  "yeni_ebx": "0xea87f3f3",
+  "delta": "0x180308",
+  "fetch_insn": 141204705,
+  "fetch_ea": "0x1070e4d6",
+  "fetch_d": "0x9b359a7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204773,
+  "yazar": "0x1054a280",
+  "yeni_ebx": "0x155dd0f6",
+  "delta": "0xffda2305",
+  "fetch_insn": 141204755,
+  "fetch_ea": "0x1070e4da",
+  "fetch_d": "0x4c743236",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204807,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0x155dd0fe",
+  "delta": "0x8",
+  "fetch_insn": 141204788,
+  "fetch_ea": "0x1070e4de",
+  "fetch_d": "0xbe",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141204831,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0x157de017",
+  "delta": "0x2030e9",
+  "fetch_insn": 141204814,
+  "fetch_ea": "0x1070e4df",
+  "fetch_d": "0x796c7224",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204852,
+  "yazar": "0x1050f393",
+  "yeni_ebx": "0x157d729a",
+  "delta": "0x928d",
+  "fetch_insn": 141204836,
+  "fetch_ea": "0x1070e4e3",
+  "fetch_d": "0x2f7c",
+  "fetch_boyut": 2
+ },
+ {
+  "insn": 141204873,
+  "yazar": "0x105c6f82",
+  "yeni_ebx": "0xeaa26ea6",
+  "delta": "0xffdf1c3c",
+  "fetch_insn": 141204861,
+  "fetch_ea": "0x1070e4e5",
+  "fetch_d": "0x29410504",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204900,
+  "yazar": "0x1051a0ba",
+  "yeni_ebx": "0xfad0baf0",
+  "delta": "0x1072d456",
+  "fetch_insn": 141204884,
+  "fetch_ea": "0x1070e4e9",
+  "fetch_d": "0x659e3553",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204922,
+  "yazar": "0x10bc39fc",
+  "yeni_ebx": "0xfabc4418",
+  "delta": "0x6cfee8",
+  "fetch_insn": 141204908,
+  "fetch_ea": "0x1070e4ed",
+  "fetch_d": "0x948ae7ad",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141204949,
+  "yazar": "0x10be9f9c",
+  "yeni_ebx": "0xfabc4400",
+  "delta": "0x18",
+  "fetch_insn": 141204934,
+  "fetch_ea": "0x1070e4f1",
+  "fetch_d": "0xf0",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141204977,
+  "yazar": "0x105ae63c",
+  "yeni_ebx": "0x5539342",
+  "delta": "0xffefd742",
+  "fetch_insn": 141204957,
+  "fetch_ea": "0x1070e4f2",
+  "fetch_d": "0x844bafa1",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205023,
+  "yazar": "0x105d8d90",
+  "yeni_ebx": "0xfae38545",
+  "delta": "0xffb01607",
+  "fetch_insn": 141205003,
+  "fetch_ea": "0x1070e4f6",
+  "fetch_d": "0xb0ce9b44",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205045,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0xfae3856d",
+  "delta": "0x28",
+  "fetch_insn": 141205031,
+  "fetch_ea": "0x1070e4fa",
+  "fetch_d": "0x15",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141205061,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0xfab7d6e9",
+  "delta": "0x545384",
+  "fetch_insn": 141205048,
+  "fetch_ea": "0x1070e4fb",
+  "fetch_d": "0x42b782b7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205091,
+  "yazar": "0x10b2e089",
+  "yeni_ebx": "0x5170261",
+  "delta": "0xffa0d488",
+  "fetch_insn": 141205076,
+  "fetch_ea": "0x1070e4ff",
+  "fetch_d": "0x3360e543",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205130,
+  "yazar": "0x10aa549c",
+  "yeni_ebx": "0x51a510d",
+  "delta": "0xd536c",
+  "fetch_insn": 141205108,
+  "fetch_ea": "0x1070e503",
+  "fetch_d": "0xb422d4a9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205163,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0x51a5105",
+  "delta": "0x8",
+  "fetch_insn": 141205146,
+  "fetch_ea": "0x1070e507",
+  "fetch_d": "0x45",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141205186,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0xfaeaf646",
+  "delta": "0xfff0a743",
+  "fetch_insn": 141205168,
+  "fetch_ea": "0x1070e508",
+  "fetch_d": "0x59bd16de",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205230,
+  "yazar": "0x10781ce5",
+  "yeni_ebx": "0xfae2f9ee",
+  "delta": "0x80fa8",
+  "fetch_insn": 141205210,
+  "fetch_ea": "0x1070e50c",
+  "fetch_d": "0x5c672360",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205261,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0xfae2f9de",
+  "delta": "0x30",
+  "fetch_insn": 141205247,
+  "fetch_ea": "0x1070e510",
+  "fetch_d": "0xbc",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141205274,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0xfae3f3dd",
+  "delta": "0x10a03",
+  "fetch_insn": 141205264,
+  "fetch_ea": "0x1070e511",
+  "fetch_d": "0xb7e87104",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205310,
+  "yazar": "0x10bc9adc",
+  "yeni_ebx": "0x519099d",
+  "delta": "0xfffafa40",
+  "fetch_insn": 141205289,
+  "fetch_ea": "0x1070e515",
+  "fetch_d": "0x4d2999e3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205333,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0x519098d",
+  "delta": "0x10",
+  "fetch_insn": 141205321,
+  "fetch_ea": "0x1070e519",
+  "fetch_d": "0xd7",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141205349,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0x51990c3",
+  "delta": "0x994e",
+  "fetch_insn": 141205337,
+  "fetch_ea": "0x1070e51a",
+  "fetch_d": "0x49807457",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205377,
+  "yazar": "0x10b88f2c",
+  "yeni_ebx": "0xfae53e2a",
+  "delta": "0xfffcaee9",
+  "fetch_insn": 141205362,
+  "fetch_ea": "0x1070e51e",
+  "fetch_d": "0xbd531aed",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205414,
+  "yazar": "0x10abde82",
+  "yeni_ebx": "0xfa84f622",
+  "delta": "0x61c808",
+  "fetch_insn": 141205396,
+  "fetch_ea": "0x1070e522",
+  "fetch_d": "0xe2ac7aa0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205457,
+  "yazar": "0x1051d913",
+  "yeni_ebx": "0x539c5c5",
+  "delta": "0xffbd33e7",
+  "fetch_insn": 141205438,
+  "fetch_ea": "0x1070e526",
+  "fetch_d": "0xd6848c61",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205481,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0x539c5ed",
+  "delta": "0x28",
+  "fetch_insn": 141205468,
+  "fetch_ea": "0x1070e52a",
+  "fetch_d": "0x95",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141205498,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0x570528b",
+  "delta": "0x499766",
+  "fetch_insn": 141205485,
+  "fetch_ea": "0x1070e52b",
+  "fetch_d": "0x80a1e037",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205523,
+  "yazar": "0x10bb9f28",
+  "yeni_ebx": "0xe0f9d221",
+  "delta": "0xe58980aa",
+  "fetch_insn": 141205504,
+  "fetch_ea": "0x1070e52f",
+  "fetch_d": "0x66918304",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205544,
+  "yazar": "0x10bb126a",
+  "yeni_ebx": "0x1f048046",
+  "delta": "0xfffd5267",
+  "fetch_insn": 141205530,
+  "fetch_ea": "0x1070e533",
+  "fetch_d": "0x1eb40fed",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205575,
+  "yazar": "0x10b8f18f",
+  "yeni_ebx": "0xf76541e",
+  "delta": "0x1072d458",
+  "fetch_insn": 141205556,
+  "fetch_ea": "0x1070e537",
+  "fetch_d": "0x9038dab3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205595,
+  "yazar": "0x1063d276",
+  "yeni_ebx": "0xf74e8b5",
+  "delta": "0x2bcab",
+  "fetch_insn": 141205582,
+  "fetch_ea": "0x1070e53b",
+  "fetch_d": "0x1e2e4703",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205617,
+  "yazar": "0x10bbae25",
+  "yeni_ebx": "0xf74e8ad",
+  "delta": "0x18",
+  "fetch_insn": 141205606,
+  "fetch_ea": "0x1070e53f",
+  "fetch_d": "0x5d",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141205646,
+  "yazar": "0x10b88fc4",
+  "yeni_ebx": "0xf0d6633a",
+  "delta": "0xffa28b97",
+  "fetch_insn": 141205626,
+  "fetch_ea": "0x1070e540",
+  "fetch_d": "0xf1a5ad66",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205697,
+  "yazar": "0x10615cf9",
+  "yeni_ebx": "0xf0c2e7de",
+  "delta": "0x1484e4",
+  "fetch_insn": 141205675,
+  "fetch_ea": "0x1070e544",
+  "fetch_d": "0x486ffc1c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205724,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0xf0c2e7c2",
+  "delta": "0x1c",
+  "fetch_insn": 141205709,
+  "fetch_ea": "0x1070e548",
+  "fetch_d": "0x95",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141205746,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0xf2b5049",
+  "delta": "0xffe9b78b",
+  "fetch_insn": 141205730,
+  "fetch_ea": "0x1070e549",
+  "fetch_d": "0xd57ad819",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205775,
+  "yazar": "0x10b75e36",
+  "yeni_ebx": "0xf3e9832",
+  "delta": "0x15c87b",
+  "fetch_insn": 141205761,
+  "fetch_ea": "0x1070e54d",
+  "fetch_d": "0x15dba33f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205815,
+  "yazar": "0x105959bc",
+  "yeni_ebx": "0xf065295",
+  "delta": "0x38caa7",
+  "fetch_insn": 141205793,
+  "fetch_ea": "0x1070e551",
+  "fetch_d": "0xb6e5753c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205836,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0xf0652a5",
+  "delta": "0x30",
+  "fetch_insn": 141205825,
+  "fetch_ea": "0x1070e555",
+  "fetch_d": "0xc7",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141205856,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0xf0b161d8",
+  "delta": "0xffb7337d",
+  "fetch_insn": 141205841,
+  "fetch_ea": "0x1070e556",
+  "fetch_d": "0x1c325f7e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205905,
+  "yazar": "0x105386fa",
+  "yeni_ebx": "0xf0e59d26",
+  "delta": "0x54fcfe",
+  "fetch_insn": 141205883,
+  "fetch_ea": "0x1070e55a",
+  "fetch_d": "0x4a0b3e0e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205930,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0xf0e59d36",
+  "delta": "0x10",
+  "fetch_insn": 141205917,
+  "fetch_ea": "0x1070e55e",
+  "fetch_d": "0x6c",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141205946,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0xf0e7ef98",
+  "delta": "0x272ae",
+  "fetch_insn": 141205932,
+  "fetch_ea": "0x1070e55f",
+  "fetch_d": "0xb69740ec",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141205968,
+  "yazar": "0x10b9ac84",
+  "yeni_ebx": "0xf0e7efac",
+  "delta": "0x34",
+  "fetch_insn": 141205951,
+  "fetch_ea": "0x1070e563",
+  "fetch_d": "0x79",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141205997,
+  "yazar": "0x1055f6aa",
+  "yeni_ebx": "0xf7bd328",
+  "delta": "0xff9c3c84",
+  "fetch_insn": 141205976,
+  "fetch_ea": "0x1070e564",
+  "fetch_d": "0x8e29f1ee",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206050,
+  "yazar": "0x1072a71c",
+  "yeni_ebx": "0xf787e50",
+  "delta": "0x3ad78",
+  "fetch_insn": 141206025,
+  "fetch_ea": "0x1070e568",
+  "fetch_d": "0xb77b00ae",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206077,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0xf787e5c",
+  "delta": "0xc",
+  "fetch_insn": 141206061,
+  "fetch_ea": "0x1070e56c",
+  "fetch_d": "0x17",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141206095,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0xf080ed37",
+  "delta": "0xfff8936b",
+  "fetch_insn": 141206081,
+  "fetch_ea": "0x1070e56d",
+  "fetch_d": "0x5bec6187",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206119,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0xf080ed07",
+  "delta": "0x30",
+  "fetch_insn": 141206106,
+  "fetch_ea": "0x1070e571",
+  "fetch_d": "0x65",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141206137,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0xf087985e",
+  "delta": "0x77559",
+  "fetch_insn": 141206125,
+  "fetch_ea": "0x1070e572",
+  "fetch_d": "0xb3f59fdd",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206158,
+  "yazar": "0x105f661c",
+  "yeni_ebx": "0xf0879852",
+  "delta": "0xc",
+  "fetch_insn": 141206143,
+  "fetch_ea": "0x1070e576",
+  "fetch_d": "0xb5",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141206180,
+  "yazar": "0x10639420",
+  "yeni_ebx": "0xf087ddc0",
+  "delta": "0x4592",
+  "fetch_insn": 141206166,
+  "fetch_ea": "0x1070e577",
+  "fetch_d": "0xf78b99b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206231,
+  "yazar": "0x10597f4a",
+  "yeni_ebx": "0xf0d94838",
+  "delta": "0x5e95f8",
+  "fetch_insn": 141206215,
+  "fetch_ea": "0x1070e57c",
+  "fetch_d": "0xfa9973c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206264,
+  "yazar": "0x10bbb7b6",
+  "yeni_ebx": "0x6be1b432",
+  "delta": "0x9b38fc0a",
+  "fetch_insn": 141206243,
+  "fetch_ea": "0x1070e580",
+  "fetch_d": "0x44f7b189",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206287,
+  "yazar": "0x10543524",
+  "yeni_ebx": "0x94179e87",
+  "delta": "0xfff62ab5",
+  "fetch_insn": 141206272,
+  "fetch_ea": "0x1070e584",
+  "fetch_d": "0x97a792ae",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206317,
+  "yazar": "0x10aea58c",
+  "yeni_ebx": "0x84654ae3",
+  "delta": "0x1072d464",
+  "fetch_insn": 141206298,
+  "fetch_ea": "0x1070e588",
+  "fetch_d": "0x132bc272",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206343,
+  "yazar": "0x10577cc4",
+  "yeni_ebx": "0x7ba3ae8b",
+  "delta": "0xffc6e468",
+  "fetch_insn": 141206325,
+  "fetch_ea": "0x1070e58c",
+  "fetch_d": "0x4b2a9dbf",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206370,
+  "yazar": "0x107589e0",
+  "yeni_ebx": "0x7ba3ae93",
+  "delta": "0x18",
+  "fetch_insn": 141206356,
+  "fetch_ea": "0x1070e590",
+  "fetch_d": "0x63",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141206400,
+  "yazar": "0x1059a7d1",
+  "yeni_ebx": "0x847cc6cd",
+  "delta": "0xffdf685e",
+  "fetch_insn": 141206378,
+  "fetch_ea": "0x1070e591",
+  "fetch_d": "0x54c1abc",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206448,
+  "yazar": "0x1077222b",
+  "yeni_ebx": "0x7b81a79d",
+  "delta": "0xfffd6150",
+  "fetch_insn": 141206428,
+  "fetch_ea": "0x1070e595",
+  "fetch_d": "0x338a7473",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206476,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0x7b81a7b5",
+  "delta": "0x28",
+  "fetch_insn": 141206457,
+  "fetch_ea": "0x1070e599",
+  "fetch_d": "0xcd",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141206500,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0x7b90a27f",
+  "delta": "0x1105ca",
+  "fetch_insn": 141206483,
+  "fetch_ea": "0x1070e59a",
+  "fetch_d": "0x687a66f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206524,
+  "yazar": "0x10635962",
+  "yeni_ebx": "0x8468d9b7",
+  "delta": "0xfff87bc8",
+  "fetch_insn": 141206509,
+  "fetch_ea": "0x1070e59e",
+  "fetch_d": "0x9bc72d0a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206568,
+  "yazar": "0x10adcfb7",
+  "yeni_ebx": "0x84695c37",
+  "delta": "0x18580",
+  "fetch_insn": 141206544,
+  "fetch_ea": "0x1070e5a2",
+  "fetch_d": "0x3c794a71",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206594,
+  "yazar": "0x105d5ab3",
+  "yeni_ebx": "0x68569094",
+  "delta": "0xec3fcca3",
+  "fetch_insn": 141206575,
+  "fetch_ea": "0x1070e5a6",
+  "fetch_d": "0xe4af213e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206614,
+  "yazar": "0x106ff3ec",
+  "yeni_ebx": "0x685429ff",
+  "delta": "0x2b96b",
+  "fetch_insn": 141206602,
+  "fetch_ea": "0x1070e5aa",
+  "fetch_d": "0x79024389",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206638,
+  "yazar": "0x1060140e",
+  "yeni_ebx": "0x7826fd97",
+  "delta": "0x1072d468",
+  "fetch_insn": 141206624,
+  "fetch_ea": "0x1070e5ae",
+  "fetch_d": "0xef68730a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206665,
+  "yazar": "0x10789c6a",
+  "yeni_ebx": "0x787a312e",
+  "delta": "0x5cccb9",
+  "fetch_insn": 141206647,
+  "fetch_ea": "0x1070e5b2",
+  "fetch_d": "0x277ed0ba",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206695,
+  "yazar": "0x10bce0cd",
+  "yeni_ebx": "0x787a3136",
+  "delta": "0x18",
+  "fetch_insn": 141206676,
+  "fetch_ea": "0x1070e5b6",
+  "fetch_d": "0xc6",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141206721,
+  "yazar": "0x105ae899",
+  "yeni_ebx": "0x8784ee6a",
+  "delta": "0xfffedf5c",
+  "fetch_insn": 141206702,
+  "fetch_ea": "0x1070e5b7",
+  "fetch_d": "0x6855e98",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206765,
+  "yazar": "0x10b4b7c4",
+  "yeni_ebx": "0x782622ae",
+  "delta": "0xffa2ccc4",
+  "fetch_insn": 141206747,
+  "fetch_ea": "0x1070e5bb",
+  "fetch_d": "0x328f3074",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206785,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0x7826229a",
+  "delta": "0x34",
+  "fetch_insn": 141206771,
+  "fetch_ea": "0x1070e5bf",
+  "fetch_d": "0xff",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141206801,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0x78255f94",
+  "delta": "0x37d0e",
+  "fetch_insn": 141206788,
+  "fetch_ea": "0x1070e5c0",
+  "fetch_d": "0x3f5b9f40",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206824,
+  "yazar": "0x105b9743",
+  "yeni_ebx": "0x787f2129",
+  "delta": "0x5a7ebd",
+  "fetch_insn": 141206813,
+  "fetch_ea": "0x1070e5c4",
+  "fetch_d": "0xdc7828e2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206863,
+  "yazar": "0x10758ca3",
+  "yeni_ebx": "0x87db5e84",
+  "delta": "0xffa47fad",
+  "fetch_insn": 141206842,
+  "fetch_ea": "0x1070e5c8",
+  "fetch_d": "0xcd41647f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206890,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0x87db5eb0",
+  "delta": "0x34",
+  "fetch_insn": 141206873,
+  "fetch_ea": "0x1070e5cc",
+  "fetch_d": "0xd5",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141206913,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0x87833fe3",
+  "delta": "0x586153",
+  "fetch_insn": 141206895,
+  "fetch_ea": "0x1070e5cd",
+  "fetch_d": "0x33ba266a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141206940,
+  "yazar": "0x10b969c5",
+  "yeni_ebx": "0x87833fd3",
+  "delta": "0x30",
+  "fetch_insn": 141206918,
+  "fetch_ea": "0x1070e5d1",
+  "fetch_d": "0x1",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141206970,
+  "yazar": "0x106ff34a",
+  "yeni_ebx": "0x783f9de6",
+  "delta": "0xffbca235",
+  "fetch_insn": 141206947,
+  "fetch_ea": "0x1070e5d2",
+  "fetch_d": "0x795d6ec9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207000,
+  "yazar": "0x10760bf3",
+  "yeni_ebx": "0x783f9dd6",
+  "delta": "0x30",
+  "fetch_insn": 141206981,
+  "fetch_ea": "0x1070e5d6",
+  "fetch_d": "0x4",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141207031,
+  "yazar": "0x1062cdbd",
+  "yeni_ebx": "0x87d70c08",
+  "delta": "0xffe891de",
+  "fetch_insn": 141207013,
+  "fetch_ea": "0x1070e5d7",
+  "fetch_d": "0x6cbd539",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207075,
+  "yazar": "0x105e9df9",
+  "yeni_ebx": "0x782c2d8d",
+  "delta": "0xfffb2185",
+  "fetch_insn": 141207057,
+  "fetch_ea": "0x1070e5db",
+  "fetch_d": "0x3e1ad762",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207101,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0x782c2d91",
+  "delta": "0x1c",
+  "fetch_insn": 141207087,
+  "fetch_ea": "0x1070e5df",
+  "fetch_d": "0xc6",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141207114,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0x87da89ee",
+  "delta": "0xfff6a47f",
+  "fetch_insn": 141207104,
+  "fetch_ea": "0x1070e5e0",
+  "fetch_d": "0x2a89264a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207156,
+  "yazar": "0x10bb813c",
+  "yeni_ebx": "0x87dfd62a",
+  "delta": "0x55fc4",
+  "fetch_insn": 141207138,
+  "fetch_ea": "0x1070e5e4",
+  "fetch_d": "0xc2dc740d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207179,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0x87dfd622",
+  "delta": "0x8",
+  "fetch_insn": 141207167,
+  "fetch_ea": "0x1070e5e8",
+  "fetch_d": "0x62",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141207195,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0x87c39204",
+  "delta": "0x1c4426",
+  "fetch_insn": 141207183,
+  "fetch_ea": "0x1070e5e9",
+  "fetch_d": "0xf79bb3f8",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207222,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0x87c39214",
+  "delta": "0x10",
+  "fetch_insn": 141207209,
+  "fetch_ea": "0x1070e5ed",
+  "fetch_d": "0x4e",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141207239,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0x87c324e7",
+  "delta": "0xb6f3",
+  "fetch_insn": 141207226,
+  "fetch_ea": "0x1070e5ee",
+  "fetch_d": "0xcb740ace",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207267,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0x87c324cf",
+  "delta": "0x28",
+  "fetch_insn": 141207252,
+  "fetch_ea": "0x1070e5f2",
+  "fetch_d": "0xb7",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141207289,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0x87f4bfed",
+  "delta": "0x379b22",
+  "fetch_insn": 141207273,
+  "fetch_ea": "0x1070e5f3",
+  "fetch_d": "0x14588d15",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207330,
+  "yazar": "0x10acf94a",
+  "yeni_ebx": "0x87f41066",
+  "delta": "0xaf8b",
+  "fetch_insn": 141207310,
+  "fetch_ea": "0x1070e5f7",
+  "fetch_d": "0x3fec7b83",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207353,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x87f4106e",
+  "delta": "0x8",
+  "fetch_insn": 141207342,
+  "fetch_ea": "0x1070e5fb",
+  "fetch_d": "0x2e",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141207373,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0x87f82015",
+  "delta": "0xc307b",
+  "fetch_insn": 141207358,
+  "fetch_ea": "0x1070e5fc",
+  "fetch_d": "0x7c500b4",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207399,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0x87f82029",
+  "delta": "0x3c",
+  "fetch_insn": 141207386,
+  "fetch_ea": "0x1070e600",
+  "fetch_d": "0x46",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141207415,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0x78060629",
+  "delta": "0xfffe2600",
+  "fetch_insn": 141207401,
+  "fetch_ea": "0x1070e601",
+  "fetch_d": "0xcddeaaf2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207444,
+  "yazar": "0x10b55fe5",
+  "yeni_ebx": "0xd309b62",
+  "delta": "0x75369d4b",
+  "fetch_insn": 141207420,
+  "fetch_ea": "0x1070e605",
+  "fetch_d": "0x6d5fff68",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207467,
+  "yazar": "0x10b7cd3e",
+  "yeni_ebx": "0xf2acf468",
+  "delta": "0xff9c6f0a",
+  "fetch_insn": 141207452,
+  "fetch_ea": "0x1070e609",
+  "fetch_d": "0xac7ae7be",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207497,
+  "yazar": "0x1051cee0",
+  "yeni_ebx": "0xe2de2034",
+  "delta": "0x1072d45c",
+  "fetch_insn": 141207479,
+  "fetch_ea": "0x1070e60d",
+  "fetch_d": "0x7d90ac9d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207523,
+  "yazar": "0x10ba1a24",
+  "yeni_ebx": "0xe2bb878c",
+  "delta": "0x65a7b8",
+  "fetch_insn": 141207507,
+  "fetch_ea": "0x1070e611",
+  "fetch_d": "0x8c8d0639",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207557,
+  "yazar": "0x10b7769c",
+  "yeni_ebx": "0xe2bb8794",
+  "delta": "0x18",
+  "fetch_insn": 141207537,
+  "fetch_ea": "0x1070e615",
+  "fetch_d": "0x64",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141207588,
+  "yazar": "0x10aa71ec",
+  "yeni_ebx": "0x1d4c87c4",
+  "delta": "0xfff70050",
+  "fetch_insn": 141207569,
+  "fetch_ea": "0x1070e616",
+  "fetch_d": "0x9c4007bc",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207637,
+  "yazar": "0x105d8d90",
+  "yeni_ebx": "0xe2e7985c",
+  "delta": "0xffab1f98",
+  "fetch_insn": 141207617,
+  "fetch_ea": "0x1070e61a",
+  "fetch_d": "0xa809c33a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207663,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0xe2e7986c",
+  "delta": "0x30",
+  "fetch_insn": 141207647,
+  "fetch_ea": "0x1070e61e",
+  "fetch_d": "0xe",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141207681,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0xe2e587cc",
+  "delta": "0x21fa0",
+  "fetch_insn": 141207667,
+  "fetch_ea": "0x1070e61f",
+  "fetch_d": "0xa4c7b3b6",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207707,
+  "yazar": "0x10550fd6",
+  "yeni_ebx": "0x1d1a94f9",
+  "delta": "0xffff1335",
+  "fetch_insn": 141207693,
+  "fetch_ea": "0x1070e623",
+  "fetch_d": "0xf63eeb9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207743,
+  "yazar": "0x10bc9adc",
+  "yeni_ebx": "0xe2edf46f",
+  "delta": "0xfff76096",
+  "fetch_insn": 141207722,
+  "fetch_ea": "0x1070e627",
+  "fetch_d": "0xaabc2877",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207768,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0xe2edf467",
+  "delta": "0x8",
+  "fetch_insn": 141207755,
+  "fetch_ea": "0x1070e62b",
+  "fetch_d": "0x27",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141207786,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0xe2cd885b",
+  "delta": "0x207c3c",
+  "fetch_insn": 141207774,
+  "fetch_ea": "0x1070e62c",
+  "fetch_d": "0x8e91bbbd",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207828,
+  "yazar": "0x1054b8d7",
+  "yeni_ebx": "0x1d122529",
+  "delta": "0xffdfad72",
+  "fetch_insn": 141207812,
+  "fetch_ea": "0x1070e630",
+  "fetch_d": "0xdb721d2b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207856,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0x1d122521",
+  "delta": "0x8",
+  "fetch_insn": 141207837,
+  "fetch_ea": "0x1070e634",
+  "fetch_d": "0x61",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141207880,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0x1d14361f",
+  "delta": "0x6133e",
+  "fetch_insn": 141207863,
+  "fetch_ea": "0x1070e635",
+  "fetch_d": "0x5f0168fb",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207910,
+  "yazar": "0x105ca0e7",
+  "yeni_ebx": "0xe2efa23d",
+  "delta": "0xfffb9422",
+  "fetch_insn": 141207893,
+  "fetch_ea": "0x1070e639",
+  "fetch_d": "0x63defc7f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207951,
+  "yazar": "0x10568252",
+  "yeni_ebx": "0xe2f3b02a",
+  "delta": "0x1c1217",
+  "fetch_insn": 141207930,
+  "fetch_ea": "0x1070e63d",
+  "fetch_d": "0x5da14675",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141207990,
+  "yazar": "0x1062faf2",
+  "yeni_ebx": "0x1d1dcff5",
+  "delta": "0xffee7fdf",
+  "fetch_insn": 141207974,
+  "fetch_ea": "0x1070e641",
+  "fetch_d": "0x5b449fad",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208011,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0x1d1dcfdd",
+  "delta": "0x28",
+  "fetch_insn": 141207997,
+  "fetch_ea": "0x1070e645",
+  "fetch_d": "0xa5",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141208027,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0x1d05ec5b",
+  "delta": "0x182386",
+  "fetch_insn": 141208014,
+  "fetch_ea": "0x1070e646",
+  "fetch_d": "0x69398a07",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208049,
+  "yazar": "0x1076b070",
+  "yeni_ebx": "0x1d05ec57",
+  "delta": "0xc",
+  "fetch_insn": 141208032,
+  "fetch_ea": "0x1070e64a",
+  "fetch_d": "0xb0",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141208072,
+  "yazar": "0x105fd69a",
+  "yeni_ebx": "0x1d3de868",
+  "delta": "0x38043f",
+  "fetch_insn": 141208055,
+  "fetch_ea": "0x1070e64b",
+  "fetch_d": "0x6219ee48",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208107,
+  "yazar": "0x10aeb4cc",
+  "yeni_ebx": "0x1f0c45a9",
+  "delta": "0x231adc1",
+  "fetch_insn": 141208084,
+  "fetch_ea": "0x1070e64f",
+  "fetch_d": "0xcaee9610",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208128,
+  "yazar": "0x105e84ea",
+  "yeni_ebx": "0xe0a3cee8",
+  "delta": "0xffaf8b41",
+  "fetch_insn": 141208115,
+  "fetch_ea": "0x1070e653",
+  "fetch_d": "0xb74afa55",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208150,
+  "yazar": "0x105e3fe7",
+  "yeni_ebx": "0xf0d11a88",
+  "delta": "0x1072d460",
+  "fetch_insn": 141208138,
+  "fetch_ea": "0x1070e657",
+  "fetch_d": "0x679f901d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208170,
+  "yazar": "0x105e4027",
+  "yeni_ebx": "0xf0b14539",
+  "delta": "0x605fb1",
+  "fetch_insn": 141208157,
+  "fetch_ea": "0x1070e65b",
+  "fetch_d": "0x978a3a35",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208198,
+  "yazar": "0x10be9f9c",
+  "yeni_ebx": "0xf0b14521",
+  "delta": "0x18",
+  "fetch_insn": 141208183,
+  "fetch_ea": "0x1070e65f",
+  "fetch_d": "0xd1",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141208226,
+  "yazar": "0x105ae63c",
+  "yeni_ebx": "0xf2edf05",
+  "delta": "0xff9f9a24",
+  "fetch_insn": 141208206,
+  "fetch_ea": "0x1070e660",
+  "fetch_d": "0x8e7e8833",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208276,
+  "yazar": "0x10615cf9",
+  "yeni_ebx": "0xf2c1198",
+  "delta": "0x2ce9d",
+  "fetch_insn": 141208254,
+  "fetch_ea": "0x1070e664",
+  "fetch_d": "0xb72513db",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208302,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0xf2c11ac",
+  "delta": "0x34",
+  "fetch_insn": 141208285,
+  "fetch_ea": "0x1070e668",
+  "fetch_d": "0xc9",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141208325,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0xf2efc1d",
+  "delta": "0x2edb1",
+  "fetch_insn": 141208307,
+  "fetch_ea": "0x1070e669",
+  "fetch_d": "0x49c1cb76",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208356,
+  "yazar": "0x10aebf3d",
+  "yeni_ebx": "0xf20b481",
+  "delta": "0xe489c",
+  "fetch_insn": 141208340,
+  "fetch_ea": "0x1070e66d",
+  "fetch_d": "0x4dfc96b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208395,
+  "yazar": "0x105959bc",
+  "yeni_ebx": "0xf69dbfe",
+  "delta": "0x496f7f",
+  "fetch_insn": 141208373,
+  "fetch_ea": "0x1070e671",
+  "fetch_d": "0xb576774f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208412,
+  "yazar": "0x10bbae25",
+  "yeni_ebx": "0xf69dbc2",
+  "delta": "0x3c",
+  "fetch_insn": 141208401,
+  "fetch_ea": "0x1070e675",
+  "fetch_d": "0x21",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141208441,
+  "yazar": "0x10b88fc4",
+  "yeni_ebx": "0xf0942593",
+  "delta": "0xfffdfe51",
+  "fetch_insn": 141208421,
+  "fetch_ea": "0x1070e676",
+  "fetch_d": "0xf19724ea",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208499,
+  "yazar": "0x1055f6aa",
+  "yeni_ebx": "0xf0bd753",
+  "delta": "0xff9ff2c0",
+  "fetch_insn": 141208478,
+  "fetch_ea": "0x1070e67b",
+  "fetch_d": "0x8e5bdcf3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208548,
+  "yazar": "0x10639420",
+  "yeni_ebx": "0xf0f3f8cf",
+  "delta": "0xfff82f9c",
+  "fetch_insn": 141208534,
+  "fetch_ea": "0x1070e680",
+  "fetch_d": "0x71f7c09d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208579,
+  "yazar": "0x1051cee0",
+  "yeni_ebx": "0x6ca6cf3a",
+  "delta": "0x9c5537f5",
+  "fetch_insn": 141208561,
+  "fetch_ea": "0x1070e684",
+  "fetch_d": "0x4efd94fc",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208605,
+  "yazar": "0x10ba1a24",
+  "yeni_ebx": "0x6cfa2aee",
+  "delta": "0x5ce5d4",
+  "fetch_insn": 141208589,
+  "fetch_ea": "0x1070e688",
+  "fetch_d": "0x36f78277",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208642,
+  "yazar": "0x10aeb4cc",
+  "yeni_ebx": "0x7c88fe9a",
+  "delta": "0x1072d474",
+  "fetch_insn": 141208619,
+  "fetch_ea": "0x1070e68c",
+  "fetch_d": "0x13c6761b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208663,
+  "yazar": "0x105e84ea",
+  "yeni_ebx": "0x8323ceb8",
+  "delta": "0xffab3022",
+  "fetch_insn": 141208650,
+  "fetch_ea": "0x1070e690",
+  "fetch_d": "0xd5c36536",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208688,
+  "yazar": "0x1059e4ce",
+  "yeni_ebx": "0x8323cea0",
+  "delta": "0x18",
+  "fetch_insn": 141208673,
+  "fetch_ea": "0x1070e694",
+  "fetch_d": "0x50",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141208711,
+  "yazar": "0x10597f4a",
+  "yeni_ebx": "0x832b96a2",
+  "delta": "0x85802",
+  "fetch_insn": 141208695,
+  "fetch_ea": "0x1070e695",
+  "fetch_d": "0x7c20e2a1",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208765,
+  "yazar": "0x105386fa",
+  "yeni_ebx": "0x7cdc14d8",
+  "delta": "0xfff7827a",
+  "fetch_insn": 141208743,
+  "fetch_ea": "0x1070e699",
+  "fetch_d": "0x348a3d4c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208790,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0x7cdc14fc",
+  "delta": "0x24",
+  "fetch_insn": 141208776,
+  "fetch_ea": "0x1070e69d",
+  "fetch_d": "0x95",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141208803,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0x7c884169",
+  "delta": "0x545595",
+  "fetch_insn": 141208793,
+  "fetch_ea": "0x1070e69e",
+  "fetch_d": "0xc48a2226",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208831,
+  "yazar": "0x10aed799",
+  "yeni_ebx": "0x832f9548",
+  "delta": "0xffa7d421",
+  "fetch_insn": 141208815,
+  "fetch_ea": "0x1070e6a2",
+  "fetch_d": "0x4380001c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208879,
+  "yazar": "0x1072a71c",
+  "yeni_ebx": "0x7cd04fc5",
+  "delta": "0xffffda8d",
+  "fetch_insn": 141208854,
+  "fetch_ea": "0x1070e6a6",
+  "fetch_d": "0x34ccf91e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208903,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0x7cd04fe1",
+  "delta": "0x24",
+  "fetch_insn": 141208891,
+  "fetch_ea": "0x1070e6aa",
+  "fetch_d": "0x88",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141208919,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0x832f6155",
+  "delta": "0xffff2eb4",
+  "fetch_insn": 141208907,
+  "fetch_ea": "0x1070e6ab",
+  "fetch_d": "0x37fe993a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208963,
+  "yazar": "0x1077222b",
+  "yeni_ebx": "0x83327427",
+  "delta": "0x1d1572",
+  "fetch_insn": 141208943,
+  "fetch_ea": "0x1070e6af",
+  "fetch_d": "0x3bda72e3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141208987,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0x8332742f",
+  "delta": "0x8",
+  "fetch_insn": 141208974,
+  "fetch_ea": "0x1070e6b3",
+  "fetch_d": "0x6f",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209004,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0x8332c2dc",
+  "delta": "0xb6f3",
+  "fetch_insn": 141208991,
+  "fetch_ea": "0x1070e6b4",
+  "fetch_d": "0xcf85ecf5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209032,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0x8332c2f8",
+  "delta": "0x24",
+  "fetch_insn": 141209017,
+  "fetch_ea": "0x1070e6b8",
+  "fetch_d": "0x91",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209054,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0x7cec20e8",
+  "delta": "0xffdee210",
+  "fetch_insn": 141209038,
+  "fetch_ea": "0x1070e6b9",
+  "fetch_d": "0xa9d07823",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209076,
+  "yazar": "0x1051a0ba",
+  "yeni_ebx": "0xeb77811",
+  "delta": "0x725b58f9",
+  "fetch_insn": 141209060,
+  "fetch_ea": "0x1070e6bd",
+  "fetch_d": "0x46174aab",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209098,
+  "yazar": "0x10bc39fc",
+  "yeni_ebx": "0xede8672",
+  "delta": "0x69fe63",
+  "fetch_insn": 141209084,
+  "fetch_ea": "0x1070e6c1",
+  "fetch_d": "0x67eea24c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209129,
+  "yazar": "0x10bb9f28",
+  "yeni_ebx": "0x1eac521e",
+  "delta": "0x1072d46c",
+  "fetch_insn": 141209110,
+  "fetch_ea": "0x1070e6c5",
+  "fetch_d": "0x89e2de87",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209150,
+  "yazar": "0x10bb126a",
+  "yeni_ebx": "0xe115b8d4",
+  "delta": "0xffb9eaca",
+  "fetch_insn": 141209136,
+  "fetch_ea": "0x1070e6c9",
+  "fetch_d": "0xdfea6842",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209176,
+  "yazar": "0x107589e0",
+  "yeni_ebx": "0xe115b8cc",
+  "delta": "0x18",
+  "fetch_insn": 141209162,
+  "fetch_ea": "0x1070e6cd",
+  "fetch_d": "0x3c",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209206,
+  "yazar": "0x1059a7d1",
+  "yeni_ebx": "0x1ef3f38c",
+  "delta": "0xffe64b40",
+  "fetch_insn": 141209184,
+  "fetch_ea": "0x1070e6ce",
+  "fetch_d": "0x9fe69d6c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209255,
+  "yazar": "0x10adcfb7",
+  "yeni_ebx": "0x1ebcc7bc",
+  "delta": "0x4f3430",
+  "fetch_insn": 141209231,
+  "fetch_ea": "0x1070e6d2",
+  "fetch_d": "0xa497eaca",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209277,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x1ebcc7a0",
+  "delta": "0x1c",
+  "fetch_insn": 141209266,
+  "fetch_ea": "0x1070e6d6",
+  "fetch_d": "0xf7",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209297,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0xe176b87d",
+  "delta": "0xffca7fdd",
+  "fetch_insn": 141209282,
+  "fetch_ea": "0x1070e6d7",
+  "fetch_d": "0x20c32a7b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209327,
+  "yazar": "0x10758944",
+  "yeni_ebx": "0xe1308e8e",
+  "delta": "0x4636f3",
+  "fetch_insn": 141209313,
+  "fetch_ea": "0x1070e6db",
+  "fetch_d": "0x9abb5b0b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209364,
+  "yazar": "0x10b4b7c4",
+  "yeni_ebx": "0x1ecbf725",
+  "delta": "0xfffb79ab",
+  "fetch_insn": 141209346,
+  "fetch_ea": "0x1070e6df",
+  "fetch_d": "0x56f6fbe8",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209387,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0x1ecbf719",
+  "delta": "0x3c",
+  "fetch_insn": 141209374,
+  "fetch_ea": "0x1070e6e3",
+  "fetch_d": "0x76",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209403,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0x1eceb9fd",
+  "delta": "0x54ee4",
+  "fetch_insn": 141209389,
+  "fetch_ea": "0x1070e6e4",
+  "fetch_d": "0x578510c3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209443,
+  "yazar": "0x10758ca3",
+  "yeni_ebx": "0xe153b43b",
+  "delta": "0xff9d0dc6",
+  "fetch_insn": 141209422,
+  "fetch_ea": "0x1070e6e8",
+  "fetch_d": "0xaa3b6ff3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209469,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0xe153b433",
+  "delta": "0x8",
+  "fetch_insn": 141209453,
+  "fetch_ea": "0x1070e6ec",
+  "fetch_d": "0x73",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209487,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0xe10f24b1",
+  "delta": "0x5c9082",
+  "fetch_insn": 141209473,
+  "fetch_ea": "0x1070e6ed",
+  "fetch_d": "0x51c2bde9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209512,
+  "yazar": "0x10b3d92a",
+  "yeni_ebx": "0x1e932658",
+  "delta": "0xff9c02e9",
+  "fetch_insn": 141209498,
+  "fetch_ea": "0x1070e6f1",
+  "fetch_d": "0x7fe89b86",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209537,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0x1e932650",
+  "delta": "0x8",
+  "fetch_insn": 141209524,
+  "fetch_ea": "0x1070e6f5",
+  "fetch_d": "0x10",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209555,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0x1efbeafb",
+  "delta": "0x68ccab",
+  "fetch_insn": 141209543,
+  "fetch_ea": "0x1070e6f6",
+  "fetch_d": "0xba5fc68a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209599,
+  "yazar": "0x1055edcd",
+  "yeni_ebx": "0xe16cb7f8",
+  "delta": "0xff975d03",
+  "fetch_insn": 141209582,
+  "fetch_ea": "0x1070e6fa",
+  "fetch_d": "0x26bc7d38",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209628,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0xe16cb7d0",
+  "delta": "0x28",
+  "fetch_insn": 141209609,
+  "fetch_ea": "0x1070e6fe",
+  "fetch_d": "0xa8",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209652,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0xe100ae91",
+  "delta": "0x6c1941",
+  "fetch_insn": 141209635,
+  "fetch_ea": "0x1070e6ff",
+  "fetch_d": "0x175fd0a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209696,
+  "yazar": "0x10bc0932",
+  "yeni_ebx": "0x1ea08e84",
+  "delta": "0xffa02015",
+  "fetch_insn": 141209678,
+  "fetch_ea": "0x1070e703",
+  "fetch_d": "0xd89f9a92",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209719,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0x1ea08eb8",
+  "delta": "0x3c",
+  "fetch_insn": 141209705,
+  "fetch_ea": "0x1070e707",
+  "fetch_d": "0xd7",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209735,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0x1ea2f5c0",
+  "delta": "0x27b78",
+  "fetch_insn": 141209722,
+  "fetch_ea": "0x1070e708",
+  "fetch_d": "0x58dc9d62",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209761,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0x1ea2f5fc",
+  "delta": "0x3c",
+  "fetch_insn": 141209744,
+  "fetch_ea": "0x1070e70c",
+  "fetch_d": "0x93",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209784,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0xe15a4317",
+  "delta": "0xfff8b6eb",
+  "fetch_insn": 141209766,
+  "fetch_ea": "0x1070e70d",
+  "fetch_d": "0x4a156a27",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209808,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0xe15a4323",
+  "delta": "0x34",
+  "fetch_insn": 141209794,
+  "fetch_ea": "0x1070e711",
+  "fetch_d": "0x46",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209821,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0xe144b6a8",
+  "delta": "0x1ef58b",
+  "fetch_insn": 141209811,
+  "fetch_ea": "0x1070e712",
+  "fetch_d": "0x8bac03f9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209845,
+  "yazar": "0x105a0f85",
+  "yeni_ebx": "0xe175125b",
+  "delta": "0x31a4f3",
+  "fetch_insn": 141209832,
+  "fetch_ea": "0x1070e716",
+  "fetch_d": "0xb3ed55de",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209884,
+  "yazar": "0x10acf94a",
+  "yeni_ebx": "0x1ede7b9e",
+  "delta": "0xffab69c5",
+  "fetch_insn": 141209864,
+  "fetch_ea": "0x1070e71a",
+  "fetch_d": "0x5433e44d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209909,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0x1ede7b82",
+  "delta": "0x1c",
+  "fetch_insn": 141209897,
+  "fetch_ea": "0x1070e71e",
+  "fetch_d": "0xd5",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209925,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0x1eb966b8",
+  "delta": "0x671d3a",
+  "fetch_insn": 141209913,
+  "fetch_ea": "0x1070e71f",
+  "fetch_d": "0xbdc32a58",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141209952,
+  "yazar": "0x10bce0cd",
+  "yeni_ebx": "0x1eb966a8",
+  "delta": "0x10",
+  "fetch_insn": 141209933,
+  "fetch_ea": "0x1070e723",
+  "fetch_d": "0x52",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141209978,
+  "yazar": "0x105ae899",
+  "yeni_ebx": "0xe148f0b1",
+  "delta": "0xfff19619",
+  "fetch_insn": 141209959,
+  "fetch_ea": "0x1070e724",
+  "fetch_d": "0xe041ada4",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210025,
+  "yazar": "0x105d8d90",
+  "yeni_ebx": "0x1e8b6062",
+  "delta": "0xffc390d3",
+  "fetch_insn": 141210005,
+  "fetch_ea": "0x1070e728",
+  "fetch_d": "0x5749ce17",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210050,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0x1e8b6052",
+  "delta": "0x30",
+  "fetch_insn": 141210037,
+  "fetch_ea": "0x1070e72c",
+  "fetch_d": "0x30",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141210067,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0x1e8bd6a1",
+  "delta": "0xb6f3",
+  "fetch_insn": 141210054,
+  "fetch_ea": "0x1070e72d",
+  "fetch_d": "0x523cf888",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210095,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0x1e8bd6bd",
+  "delta": "0x1c",
+  "fetch_insn": 141210080,
+  "fetch_ea": "0x1070e731",
+  "fetch_d": "0xea",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141210117,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0x1ecd7db1",
+  "delta": "0x46ab0c",
+  "fetch_insn": 141210101,
+  "fetch_ea": "0x1070e732",
+  "fetch_d": "0x9c206967",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210145,
+  "yazar": "0x10b969c5",
+  "yeni_ebx": "0x1ecd7d95",
+  "delta": "0x24",
+  "fetch_insn": 141210123,
+  "fetch_ea": "0x1070e736",
+  "fetch_d": "0x54",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141210175,
+  "yazar": "0x106ff34a",
+  "yeni_ebx": "0xe169abae",
+  "delta": "0xffa4d63b",
+  "fetch_insn": 141210152,
+  "fetch_ea": "0x1070e737",
+  "fetch_d": "0xe01f1688",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210198,
+  "yazar": "0x105e3fe7",
+  "yeni_ebx": "0xa3ba335",
+  "delta": "0xeb52089b",
+  "fetch_insn": 141210186,
+  "fetch_ea": "0x1070e73b",
+  "fetch_d": "0x8ecf42a5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210218,
+  "yazar": "0x105e4027",
+  "yeni_ebx": "0xa6199ec",
+  "delta": "0x5a3ad9",
+  "fetch_insn": 141210205,
+  "fetch_ea": "0x1070e73f",
+  "fetch_d": "0x556de9a8",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210252,
+  "yazar": "0x10bbb7b6",
+  "yeni_ebx": "0x1a134d94",
+  "delta": "0x1072d478",
+  "fetch_insn": 141210231,
+  "fetch_ea": "0x1070e743",
+  "fetch_d": "0x755dc319",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210275,
+  "yazar": "0x10543524",
+  "yeni_ebx": "0xe5aedcb5",
+  "delta": "0xffbd9121",
+  "fetch_insn": 141210260,
+  "fetch_ea": "0x1070e747",
+  "fetch_d": "0xa25fd398",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210305,
+  "yazar": "0x10760bf3",
+  "yeni_ebx": "0xe5aedcad",
+  "delta": "0x18",
+  "fetch_insn": 141210286,
+  "fetch_ea": "0x1070e74b",
+  "fetch_d": "0x5d",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141210336,
+  "yazar": "0x1062cdbd",
+  "yeni_ebx": "0x1a4a61cb",
+  "delta": "0xffe4bd66",
+  "fetch_insn": 141210318,
+  "fetch_ea": "0x1070e74c",
+  "fetch_d": "0x9b5c821e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210378,
+  "yazar": "0x10bc9adc",
+  "yeni_ebx": "0x1a1a21cd",
+  "delta": "0x504006",
+  "fetch_insn": 141210357,
+  "fetch_ea": "0x1070e750",
+  "fetch_d": "0xa0d5d9dd",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210399,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x1a1a21c5",
+  "delta": "0x8",
+  "fetch_insn": 141210388,
+  "fetch_ea": "0x1070e754",
+  "fetch_d": "0x85",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141210419,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0xe5b73052",
+  "delta": "0xffad1197",
+  "fetch_insn": 141210404,
+  "fetch_ea": "0x1070e755",
+  "fetch_d": "0x3b08121e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210445,
+  "yazar": "0x10581af9",
+  "yeni_ebx": "0xe5b12e8a",
+  "delta": "0x61ed8",
+  "fetch_insn": 141210430,
+  "fetch_ea": "0x1070e759",
+  "fetch_d": "0x1e2a9d24",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210489,
+  "yazar": "0x10615cf9",
+  "yeni_ebx": "0xe5e82e86",
+  "delta": "0x59000c",
+  "fetch_insn": 141210467,
+  "fetch_ea": "0x1070e75d",
+  "fetch_d": "0x5f6496ec",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210513,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0xe5e82e8e",
+  "delta": "0x8",
+  "fetch_insn": 141210500,
+  "fetch_ea": "0x1070e761",
+  "fetch_d": "0xce",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141210529,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0xe5e8124c",
+  "delta": "0x3cc2",
+  "fetch_insn": 141210515,
+  "fetch_ea": "0x1070e762",
+  "fetch_d": "0xa9d4e754",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210554,
+  "yazar": "0x10b7769c",
+  "yeni_ebx": "0xe5e81250",
+  "delta": "0x1c",
+  "fetch_insn": 141210534,
+  "fetch_ea": "0x1070e766",
+  "fetch_d": "0xab",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141210585,
+  "yazar": "0x10aa71ec",
+  "yeni_ebx": "0x1a572b8d",
+  "delta": "0xffbf39dd",
+  "fetch_insn": 141210566,
+  "fetch_ea": "0x1070e767",
+  "fetch_d": "0x1b378ebe",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210639,
+  "yazar": "0x105fd69a",
+  "yeni_ebx": "0x1a10c4bc",
+  "delta": "0x47ef31",
+  "fetch_insn": 141210622,
+  "fetch_ea": "0x1070e76c",
+  "fetch_d": "0x6574dc15",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210694,
+  "yazar": "0x105ae63c",
+  "yeni_ebx": "0xe5b1b0cc",
+  "delta": "0xffa17470",
+  "fetch_insn": 141210674,
+  "fetch_ea": "0x1070e771",
+  "fetch_d": "0x64c07e84",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210719,
+  "yazar": "0x1060140e",
+  "yeni_ebx": "0xcf82a5c6",
+  "delta": "0x2a33150a",
+  "fetch_insn": 141210705,
+  "fetch_ea": "0x1070e775",
+  "fetch_d": "0xd2aec921",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210746,
+  "yazar": "0x10789c6a",
+  "yeni_ebx": "0x3073296e",
+  "delta": "0xfff18ca8",
+  "fetch_insn": 141210728,
+  "fetch_ea": "0x1070e779",
+  "fetch_d": "0x30cab43a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210773,
+  "yazar": "0x1051a0ba",
+  "yeni_ebx": "0x2001fdee",
+  "delta": "0x1072d480",
+  "fetch_insn": 141210757,
+  "fetch_ea": "0x1070e77d",
+  "fetch_d": "0x474f779b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210795,
+  "yazar": "0x10bc39fc",
+  "yeni_ebx": "0x206bf09b",
+  "delta": "0x6a0d75",
+  "fetch_insn": 141210781,
+  "fetch_ea": "0x1070e781",
+  "fetch_d": "0x4b591783",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210818,
+  "yazar": "0x10bbae25",
+  "yeni_ebx": "0x206bf083",
+  "delta": "0x18",
+  "fetch_insn": 141210807,
+  "fetch_ea": "0x1070e785",
+  "fetch_d": "0x73",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141210847,
+  "yazar": "0x10b88fc4",
+  "yeni_ebx": "0xdfdd6002",
+  "delta": "0xffb69081",
+  "fetch_insn": 141210827,
+  "fetch_ea": "0x1070e786",
+  "fetch_d": "0xdeb0b8c3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210893,
+  "yazar": "0x105959bc",
+  "yeni_ebx": "0x203a37ce",
+  "delta": "0xffe757cc",
+  "fetch_insn": 141210871,
+  "fetch_ea": "0x1070e78a",
+  "fetch_d": "0x68fa665c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210919,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0x203a37de",
+  "delta": "0x10",
+  "fetch_insn": 141210903,
+  "fetch_ea": "0x1070e78e",
+  "fetch_d": "0x84",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141210937,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0x203875a7",
+  "delta": "0x24279",
+  "fetch_insn": 141210923,
+  "fetch_ea": "0x1070e78f",
+  "fetch_d": "0x66792504",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141210964,
+  "yazar": "0x1058c514",
+  "yeni_ebx": "0x203e1678",
+  "delta": "0x663df",
+  "fetch_insn": 141210949,
+  "fetch_ea": "0x1070e793",
+  "fetch_d": "0xdc1fced1",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211011,
+  "yazar": "0x105386fa",
+  "yeni_ebx": "0xdfd1fb6b",
+  "delta": "0xffefed13",
+  "fetch_insn": 141210989,
+  "fetch_ea": "0x1070e797",
+  "fetch_d": "0x975cc6de",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211036,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0xdfd1fb7b",
+  "delta": "0x10",
+  "fetch_insn": 141211023,
+  "fetch_ea": "0x1070e79b",
+  "fetch_d": "0x21",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141211054,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0xdfd24466",
+  "delta": "0x3bf1d",
+  "fetch_insn": 141211042,
+  "fetch_ea": "0x1070e79c",
+  "fetch_d": "0x986e55a1",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211101,
+  "yazar": "0x1072a71c",
+  "yeni_ebx": "0x202e2ef7",
+  "delta": "0xfffc6a91",
+  "fetch_insn": 141211076,
+  "fetch_ea": "0x1070e7a0",
+  "fetch_d": "0x682ca8d0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211131,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0x202e2efb",
+  "delta": "0xc",
+  "fetch_insn": 141211112,
+  "fetch_ea": "0x1070e7a4",
+  "fetch_d": "0xb0",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141211155,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0x202217ad",
+  "delta": "0xc3956",
+  "fetch_insn": 141211138,
+  "fetch_ea": "0x1070e7a5",
+  "fetch_d": "0xa0175b21",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211176,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0x20221785",
+  "delta": "0x28",
+  "fetch_insn": 141211162,
+  "fetch_ea": "0x1070e7a9",
+  "fetch_d": "0xfd",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141211192,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0x20720f11",
+  "delta": "0x501894",
+  "fetch_insn": 141211179,
+  "fetch_ea": "0x1070e7aa",
+  "fetch_d": "0x9c3b205f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211216,
+  "yazar": "0x10aea58c",
+  "yeni_ebx": "0x7d462a99",
+  "delta": "0x5d342588",
+  "fetch_insn": 141211197,
+  "fetch_ea": "0x1070e7ae",
+  "fetch_d": "0xd6e7f5c5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211242,
+  "yazar": "0x10577cc4",
+  "yeni_ebx": "0x82e89fb1",
+  "delta": "0xffaeb528",
+  "fetch_insn": 141211224,
+  "fetch_ea": "0x1070e7b2",
+  "fetch_d": "0xd206b5b5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211274,
+  "yazar": "0x105d5ab3",
+  "yeni_ebx": "0x929a4bcd",
+  "delta": "0x1072d47c",
+  "fetch_insn": 141211255,
+  "fetch_ea": "0x1070e7b6",
+  "fetch_d": "0xfdd4c744",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211294,
+  "yazar": "0x106ff3ec",
+  "yeni_ebx": "0x92c61a14",
+  "delta": "0x5c51d9",
+  "fetch_insn": 141211282,
+  "fetch_ea": "0x1070e7ba",
+  "fetch_d": "0xcdc70770",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211321,
+  "yazar": "0x10b9ac84",
+  "yeni_ebx": "0x92c61a0c",
+  "delta": "0x18",
+  "fetch_insn": 141211304,
+  "fetch_ea": "0x1070e7be",
+  "fetch_d": "0xfc",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141211350,
+  "yazar": "0x1055f6aa",
+  "yeni_ebx": "0x6d5d5fc9",
+  "delta": "0xff9b45c5",
+  "fetch_insn": 141211329,
+  "fetch_ea": "0x1070e7bf",
+  "fetch_d": "0x6c0bb8ee",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211398,
+  "yazar": "0x1077222b",
+  "yeni_ebx": "0x6d5149d7",
+  "delta": "0xc161e",
+  "fetch_insn": 141211378,
+  "fetch_ea": "0x1070e7c3",
+  "fetch_d": "0xd520571f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211424,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0x6d5149df",
+  "delta": "0x8",
+  "fetch_insn": 141211407,
+  "fetch_ea": "0x1070e7c7",
+  "fetch_d": "0x9f",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141211447,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0x6d0d0275",
+  "delta": "0x5c4baa",
+  "fetch_insn": 141211429,
+  "fetch_ea": "0x1070e7c8",
+  "fetch_d": "0xdd1aa805",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211471,
+  "yazar": "0x10551ef4",
+  "yeni_ebx": "0x9293836f",
+  "delta": "0xff9e811a",
+  "fetch_insn": 141211459,
+  "fetch_ea": "0x1070e7cc",
+  "fetch_d": "0x416f3100",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211514,
+  "yazar": "0x10adcfb7",
+  "yeni_ebx": "0x6d6e6948",
+  "delta": "0xfffdea27",
+  "fetch_insn": 141211490,
+  "fetch_ea": "0x1070e7d0",
+  "fetch_d": "0x25616a69",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211540,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0x6d6e6940",
+  "delta": "0x8",
+  "fetch_insn": 141211526,
+  "fetch_ea": "0x1070e7d4",
+  "fetch_d": "0x0",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141211553,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0x6d0c6999",
+  "delta": "0x6200d9",
+  "fetch_insn": 141211543,
+  "fetch_ea": "0x1070e7d5",
+  "fetch_d": "0xcb6e9b9a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211589,
+  "yazar": "0x10b4b7c4",
+  "yeni_ebx": "0x92966af3",
+  "delta": "0xff9a036a",
+  "fetch_insn": 141211571,
+  "fetch_ea": "0x1070e7d9",
+  "fetch_d": "0xd9c1caf7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211610,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0x92966afb",
+  "delta": "0x8",
+  "fetch_insn": 141211598,
+  "fetch_ea": "0x1070e7dd",
+  "fetch_d": "0xbb",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141211626,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0x9291eaa7",
+  "delta": "0x7805c",
+  "fetch_insn": 141211614,
+  "fetch_ea": "0x1070e7de",
+  "fetch_d": "0xd1160521",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211656,
+  "yazar": "0x105ffcba",
+  "yeni_ebx": "0x6d6db1f4",
+  "delta": "0xfffc5b53",
+  "fetch_insn": 141211641,
+  "fetch_ea": "0x1070e7e2",
+  "fetch_d": "0xc37029c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211677,
+  "yazar": "0x105f661c",
+  "yeni_ebx": "0x6d6db1dc",
+  "delta": "0x28",
+  "fetch_insn": 141211662,
+  "fetch_ea": "0x1070e7e6",
+  "fetch_d": "0x10",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141211699,
+  "yazar": "0x10639420",
+  "yeni_ebx": "0x6d0c4e01",
+  "delta": "0x61ffdd",
+  "fetch_insn": 141211685,
+  "fetch_ea": "0x1070e7e7",
+  "fetch_d": "0x125d4e32",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211731,
+  "yazar": "0x10bb9f28",
+  "yeni_ebx": "0xde360a8e",
+  "delta": "0xb33a448f",
+  "fetch_insn": 141211712,
+  "fetch_ea": "0x1070e7eb",
+  "fetch_d": "0x1e8eb924",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211752,
+  "yazar": "0x10bb126a",
+  "yeni_ebx": "0x21cb58e9",
+  "delta": "0xfffd5267",
+  "fetch_insn": 141211738,
+  "fetch_ea": "0x1070e7ef",
+  "fetch_d": "0x207bd742",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211783,
+  "yazar": "0x10b8f18f",
+  "yeni_ebx": "0x31b98c6d",
+  "delta": "0x1072d484",
+  "fetch_insn": 141211764,
+  "fetch_ea": "0x1070e7f3",
+  "fetch_d": "0x56f7041c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211803,
+  "yazar": "0x1063d276",
+  "yeni_ebx": "0xce197f23",
+  "delta": "0xffa0f34e",
+  "fetch_insn": 141211790,
+  "fetch_ea": "0x1070e7f7",
+  "fetch_d": "0x84f73d01",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211829,
+  "yazar": "0x1059e4ce",
+  "yeni_ebx": "0xce197f3b",
+  "delta": "0x18",
+  "fetch_insn": 141211814,
+  "fetch_ea": "0x1070e7fb",
+  "fetch_d": "0xcb",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141211852,
+  "yazar": "0x10597f4a",
+  "yeni_ebx": "0xce7bdcdf",
+  "delta": "0x62a3e4",
+  "fetch_insn": 141211836,
+  "fetch_ea": "0x1070e7fc",
+  "fetch_d": "0x31292ec9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211899,
+  "yazar": "0x10758ca3",
+  "yeni_ebx": "0x31cea3de",
+  "delta": "0xffb57f01",
+  "fetch_insn": 141211878,
+  "fetch_ea": "0x1070e800",
+  "fetch_d": "0x7bcd9ce9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211924,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0x31cea3c2",
+  "delta": "0x1c",
+  "fetch_insn": 141211911,
+  "fetch_ea": "0x1070e804",
+  "fetch_d": "0x95",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141211941,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0xce24cdbc",
+  "delta": "0xffea6e7e",
+  "fetch_insn": 141211928,
+  "fetch_ea": "0x1070e805",
+  "fetch_d": "0x6fa1af19",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141211970,
+  "yazar": "0x10b75e36",
+  "yeni_ebx": "0xce692e2b",
+  "delta": "0x4de397",
+  "fetch_insn": 141211956,
+  "fetch_ea": "0x1070e809",
+  "fetch_d": "0x4503e6ca",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212011,
+  "yazar": "0x10acf94a",
+  "yeni_ebx": "0x31a14af5",
+  "delta": "0xffc864de",
+  "fetch_insn": 141211991,
+  "fetch_ea": "0x1070e80d",
+  "fetch_d": "0x7837b0e5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212041,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0x31a14ac1",
+  "delta": "0x34",
+  "fetch_insn": 141212026,
+  "fetch_ea": "0x1070e811",
+  "fetch_d": "0xa4",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141212063,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0x31e3ebe9",
+  "delta": "0x42a128",
+  "fetch_insn": 141212047,
+  "fetch_ea": "0x1070e812",
+  "fetch_d": "0xb700291b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212093,
+  "yazar": "0x10b55fe5",
+  "yeni_ebx": "0xf5de9fcb",
+  "delta": "0xc43d7422",
+  "fetch_insn": 141212069,
+  "fetch_ea": "0x1070e816",
+  "fetch_d": "0x90099674",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212116,
+  "yazar": "0x10b7cd3e",
+  "yeni_ebx": "0xa42f0c1",
+  "delta": "0xff9c6f0a",
+  "fetch_insn": 141212101,
+  "fetch_ea": "0x1070e81a",
+  "fetch_d": "0x5494e317",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212146,
+  "yazar": "0x1051cee0",
+  "yeni_ebx": "0x1a302449",
+  "delta": "0x1072d488",
+  "fetch_insn": 141212128,
+  "fetch_ea": "0x1070e81e",
+  "fetch_d": "0x7d7eaa34",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212172,
+  "yazar": "0x10ba1a24",
+  "yeni_ebx": "0x1a139f42",
+  "delta": "0x23bb0b",
+  "fetch_insn": 141212156,
+  "fetch_ea": "0x1070e822",
+  "fetch_d": "0x2b665054",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212200,
+  "yazar": "0x107589e0",
+  "yeni_ebx": "0x1a139f5a",
+  "delta": "0x18",
+  "fetch_insn": 141212186,
+  "fetch_ea": "0x1070e826",
+  "fetch_d": "0xaa",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141212230,
+  "yazar": "0x1059a7d1",
+  "yeni_ebx": "0x1a2b73a7",
+  "delta": "0x38ecfd",
+  "fetch_insn": 141212208,
+  "fetch_ea": "0x1070e827",
+  "fetch_d": "0x650fe924",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212277,
+  "yazar": "0x105d8d90",
+  "yeni_ebx": "0xe5d7e1d4",
+  "delta": "0xfffc9273",
+  "fetch_insn": 141212257,
+  "fetch_ea": "0x1070e82b",
+  "fetch_d": "0xadd25801",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212298,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0xe5d7e1c8",
+  "delta": "0x1c",
+  "fetch_insn": 141212287,
+  "fetch_ea": "0x1070e82f",
+  "fetch_d": "0x9f",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141212318,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0x1a6fb1c0",
+  "delta": "0xffb85008",
+  "fetch_insn": 141212303,
+  "fetch_ea": "0x1070e830",
+  "fetch_d": "0xf1872313",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212344,
+  "yazar": "0x10635962",
+  "yeni_ebx": "0xe598de32",
+  "delta": "0xfff76ff2",
+  "fetch_insn": 141212329,
+  "fetch_ea": "0x1070e834",
+  "fetch_d": "0xc45052b5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212383,
+  "yazar": "0x10bc9adc",
+  "yeni_ebx": "0xe5c4aeb3",
+  "delta": "0x5c7081",
+  "fetch_insn": 141212362,
+  "fetch_ea": "0x1070e838",
+  "fetch_d": "0x5f66e20c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212408,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0xe5c4aebb",
+  "delta": "0x8",
+  "fetch_insn": 141212395,
+  "fetch_ea": "0x1070e83c",
+  "fetch_d": "0xfb",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141212424,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0x1a33d465",
+  "delta": "0xfff77ade",
+  "fetch_insn": 141212410,
+  "fetch_ea": "0x1070e83d",
+  "fetch_d": "0xb6be4260",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212452,
+  "yazar": "0x10aeb4cc",
+  "yeni_ebx": "0xb06a35b2",
+  "delta": "0xaa59e1d7",
+  "fetch_insn": 141212429,
+  "fetch_ea": "0x1070e841",
+  "fetch_d": "0xd184bf4b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212473,
+  "yazar": "0x105e84ea",
+  "yeni_ebx": "0x4fc5bef3",
+  "delta": "0xffaf8b41",
+  "fetch_insn": 141212460,
+  "fetch_ea": "0x1070e845",
+  "fetch_d": "0x182c8a4e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212495,
+  "yazar": "0x105e3fe7",
+  "yeni_ebx": "0x5fb76a7f",
+  "delta": "0x1072d48c",
+  "fetch_insn": 141212483,
+  "fetch_ea": "0x1070e849",
+  "fetch_d": "0x38f9e606",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212515,
+  "yazar": "0x105e4027",
+  "yeni_ebx": "0x5fe9caa5",
+  "delta": "0x5ea0da",
+  "fetch_insn": 141212502,
+  "fetch_ea": "0x1070e84d",
+  "fetch_d": "0x3feb2572",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212547,
+  "yazar": "0x10bce0cd",
+  "yeni_ebx": "0x5fe9cabd",
+  "delta": "0x18",
+  "fetch_insn": 141212528,
+  "fetch_ea": "0x1070e851",
+  "fetch_d": "0x4d",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141212573,
+  "yazar": "0x105ae899",
+  "yeni_ebx": "0xa0489246",
+  "delta": "0xffa158fb",
+  "fetch_insn": 141212554,
+  "fetch_ea": "0x1070e852",
+  "fetch_d": "0xa13966c0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212624,
+  "yazar": "0x10615cf9",
+  "yeni_ebx": "0x5fb3cef0",
+  "delta": "0xfffb5cb6",
+  "fetch_insn": 141212602,
+  "fetch_ea": "0x1070e856",
+  "fetch_d": "0x178fcfc8",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212649,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0x5fb3cef8",
+  "delta": "0x8",
+  "fetch_insn": 141212633,
+  "fetch_ea": "0x1070e85a",
+  "fetch_d": "0xb8",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141212667,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0x5fbbbd85",
+  "delta": "0x8737d",
+  "fetch_insn": 141212653,
+  "fetch_ea": "0x1070e85b",
+  "fetch_d": "0x1bc7c022",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212690,
+  "yazar": "0x105b9743",
+  "yeni_ebx": "0x5fab8932",
+  "delta": "0x1034b7",
+  "fetch_insn": 141212679,
+  "fetch_ea": "0x1070e85f",
+  "fetch_d": "0x5072d6f3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212728,
+  "yazar": "0x105959bc",
+  "yeni_ebx": "0xa0746205",
+  "delta": "0xffdfeb37",
+  "fetch_insn": 141212706,
+  "fetch_ea": "0x1070e863",
+  "fetch_d": "0xe94968b4",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212753,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0xa0746215",
+  "delta": "0x10",
+  "fetch_insn": 141212740,
+  "fetch_ea": "0x1070e867",
+  "fetch_d": "0x4f",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141212771,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0xa07f52d5",
+  "delta": "0xb30c0",
+  "fetch_insn": 141212759,
+  "fetch_ea": "0x1070e868",
+  "fetch_d": "0xdf44a9cf",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212796,
+  "yazar": "0x105d5ab3",
+  "yeni_ebx": "0x1428d247",
+  "delta": "0xb4578092",
+  "fetch_insn": 141212777,
+  "fetch_ea": "0x1070e86c",
+  "fetch_d": "0xcc9d3f72",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212816,
+  "yazar": "0x106ff3ec",
+  "yeni_ebx": "0x142a6b2c",
+  "delta": "0x2b96b",
+  "fetch_insn": 141212804,
+  "fetch_ea": "0x1070e870",
+  "fetch_d": "0x57c015a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212840,
+  "yazar": "0x1060140e",
+  "yeni_ebx": "0x458bfb8",
+  "delta": "0x1072d494",
+  "fetch_insn": 141212826,
+  "fetch_ea": "0x1070e874",
+  "fetch_d": "0x7b1637d9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212867,
+  "yazar": "0x10789c6a",
+  "yeni_ebx": "0x401ea1c",
+  "delta": "0x5955a4",
+  "fetch_insn": 141212849,
+  "fetch_ea": "0x1070e878",
+  "fetch_d": "0x5e09a605",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212900,
+  "yazar": "0x10b969c5",
+  "yeni_ebx": "0x401ea04",
+  "delta": "0x18",
+  "fetch_insn": 141212878,
+  "fetch_ea": "0x1070e87c",
+  "fetch_d": "0xf4",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141212930,
+  "yazar": "0x106ff34a",
+  "yeni_ebx": "0xfbbd4831",
+  "delta": "0xffbca235",
+  "fetch_insn": 141212907,
+  "fetch_ea": "0x1070e87d",
+  "fetch_d": "0xfadfbb1e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141212960,
+  "yazar": "0x10760bf3",
+  "yeni_ebx": "0xfbbd4835",
+  "delta": "0x4",
+  "fetch_insn": 141212941,
+  "fetch_ea": "0x1070e881",
+  "fetch_d": "0xdc",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141212991,
+  "yazar": "0x1062cdbd",
+  "yeni_ebx": "0xfbfc229c",
+  "delta": "0x416aa9",
+  "fetch_insn": 141212973,
+  "fetch_ea": "0x1070e882",
+  "fetch_d": "0x849dfd61",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213052,
+  "yazar": "0x10aa71ec",
+  "yeni_ebx": "0xfbfd26aa",
+  "delta": "0x10436",
+  "fetch_insn": 141213033,
+  "fetch_ea": "0x1070e887",
+  "fetch_d": "0x403a387",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213087,
+  "yazar": "0x10bbb7b6",
+  "yeni_ebx": "0xd6a3f7b3",
+  "delta": "0x2d5ed119",
+  "fetch_insn": 141213066,
+  "fetch_ea": "0x1070e88b",
+  "fetch_d": "0xd2c0ccc5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213110,
+  "yazar": "0x10543524",
+  "yeni_ebx": "0x2955dd06",
+  "delta": "0xfff62ab5",
+  "fetch_insn": 141213095,
+  "fetch_ea": "0x1070e88f",
+  "fetch_d": "0x2ae5d12f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213140,
+  "yazar": "0x10aea58c",
+  "yeni_ebx": "0x39270996",
+  "delta": "0x1072d490",
+  "fetch_insn": 141213121,
+  "fetch_ea": "0x1070e893",
+  "fetch_d": "0x466983f3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213166,
+  "yazar": "0x10577cc4",
+  "yeni_ebx": "0xc6ef0364",
+  "delta": "0xffc80af2",
+  "fetch_insn": 141213148,
+  "fetch_ea": "0x1070e897",
+  "fetch_d": "0xf06161ea",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213196,
+  "yazar": "0x1076b070",
+  "yeni_ebx": "0xc6ef037c",
+  "delta": "0x18",
+  "fetch_insn": 141213179,
+  "fetch_ea": "0x1070e89b",
+  "fetch_d": "0x8c",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141213219,
+  "yazar": "0x105fd69a",
+  "yeni_ebx": "0x39048f1f",
+  "delta": "0xffeb8c63",
+  "fetch_insn": 141213202,
+  "fetch_ea": "0x1070e89c",
+  "fetch_d": "0x381ac54d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213273,
+  "yazar": "0x105386fa",
+  "yeni_ebx": "0xc6f499de",
+  "delta": "0xfff016c1",
+  "fetch_insn": 141213251,
+  "fetch_ea": "0x1070e8a0",
+  "fetch_d": "0x8e998129",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213302,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0xc6f499e2",
+  "delta": "0x3c",
+  "fetch_insn": 141213283,
+  "fetch_ea": "0x1070e8a4",
+  "fetch_d": "0x8d",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141213326,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0xc6fdfb65",
+  "delta": "0x96287",
+  "fetch_insn": 141213309,
+  "fetch_ea": "0x1070e8a5",
+  "fetch_d": "0x8397dd38",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213352,
+  "yazar": "0x10550fd6",
+  "yeni_ebx": "0x3907c98d",
+  "delta": "0xfffa32e8",
+  "fetch_insn": 141213338,
+  "fetch_ea": "0x1070e8a9",
+  "fetch_d": "0x25383410",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213397,
+  "yazar": "0x1072a71c",
+  "yeni_ebx": "0x390f6a6a",
+  "delta": "0x8a3e7",
+  "fetch_insn": 141213372,
+  "fetch_ea": "0x1070e8ad",
+  "fetch_d": "0x815f6e83",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213420,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0x390f6a62",
+  "delta": "0x8",
+  "fetch_insn": 141213406,
+  "fetch_ea": "0x1070e8b1",
+  "fetch_d": "0x22",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141213436,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0xc6f90f38",
+  "delta": "0xfff6655a",
+  "fetch_insn": 141213423,
+  "fetch_ea": "0x1070e8b2",
+  "fetch_d": "0x6b6a1ab9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213477,
+  "yazar": "0x1077222b",
+  "yeni_ebx": "0xc6f51926",
+  "delta": "0xc161e",
+  "fetch_insn": 141213457,
+  "fetch_ea": "0x1070e8b6",
+  "fetch_d": "0x7e8407ee",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213503,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0xc6f5191a",
+  "delta": "0x3c",
+  "fetch_insn": 141213486,
+  "fetch_ea": "0x1070e8ba",
+  "fetch_d": "0x75",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141213526,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0xc6a7aad0",
+  "delta": "0x52b3ca",
+  "fetch_insn": 141213508,
+  "fetch_ea": "0x1070e8bb",
+  "fetch_d": "0x704118c0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213556,
+  "yazar": "0x10b81f08",
+  "yeni_ebx": "0x390fb22a",
+  "delta": "0xffa818fa",
+  "fetch_insn": 141213539,
+  "fetch_ea": "0x1070e8bf",
+  "fetch_d": "0x5868c1d9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213599,
+  "yazar": "0x10adcfb7",
+  "yeni_ebx": "0xc6f2580d",
+  "delta": "0xfffdea27",
+  "fetch_insn": 141213575,
+  "fetch_ea": "0x1070e8c3",
+  "fetch_d": "0x8efd5b2c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213625,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0xc6f25801",
+  "delta": "0xc",
+  "fetch_insn": 141213611,
+  "fetch_ea": "0x1070e8c7",
+  "fetch_d": "0x4a",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141213638,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0xc6f86ec7",
+  "delta": "0xa36c6",
+  "fetch_insn": 141213628,
+  "fetch_ea": "0x1070e8c8",
+  "fetch_d": "0xb8c55ddb",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213668,
+  "yazar": "0x10aebf3d",
+  "yeni_ebx": "0xc6afa4d4",
+  "delta": "0x57ca13",
+  "fetch_insn": 141213652,
+  "fetch_ea": "0x1070e8cc",
+  "fetch_d": "0x580c4db1",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213705,
+  "yazar": "0x10b4b7c4",
+  "yeni_ebx": "0x3935a7be",
+  "delta": "0xff9a036a",
+  "fetch_insn": 141213687,
+  "fetch_ea": "0x1070e8d0",
+  "fetch_d": "0x726207ba",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213726,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0x3935a782",
+  "delta": "0x3c",
+  "fetch_insn": 141213714,
+  "fetch_ea": "0x1070e8d4",
+  "fetch_d": "0xed",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141213742,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0x395d7b93",
+  "delta": "0x68dc11",
+  "fetch_insn": 141213730,
+  "fetch_ea": "0x1070e8d5",
+  "fetch_d": "0x9de91d58",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213793,
+  "yazar": "0x105ae63c",
+  "yeni_ebx": "0xc6ce7a8b",
+  "delta": "0xff930118",
+  "fetch_insn": 141213773,
+  "fetch_ea": "0x1070e8da",
+  "fetch_d": "0x4794fb1f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213820,
+  "yazar": "0x1051a0ba",
+  "yeni_ebx": "0x59ed562",
+  "delta": "0xc350afe9",
+  "fetch_insn": 141213804,
+  "fetch_ea": "0x1070e8de",
+  "fetch_d": "0xe9c909c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213842,
+  "yazar": "0x10bc39fc",
+  "yeni_ebx": "0x5f72b01",
+  "delta": "0x69fe63",
+  "fetch_insn": 141213828,
+  "fetch_ea": "0x1070e8e2",
+  "fetch_d": "0x6cc70f3f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213873,
+  "yazar": "0x10bb9f28",
+  "yeni_ebx": "0x1585ff99",
+  "delta": "0x1072d498",
+  "fetch_insn": 141213854,
+  "fetch_ea": "0x1070e8e6",
+  "fetch_d": "0x6acb71f4",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213894,
+  "yazar": "0x10bb126a",
+  "yeni_ebx": "0x1585f08b",
+  "delta": "0xf12",
+  "fetch_insn": 141213880,
+  "fetch_ea": "0x1070e8ea",
+  "fetch_d": "0x1ddf7ff4",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213917,
+  "yazar": "0x10bbae25",
+  "yeni_ebx": "0x1585f093",
+  "delta": "0x18",
+  "fetch_insn": 141213906,
+  "fetch_ea": "0x1070e8ee",
+  "fetch_d": "0x63",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141213946,
+  "yazar": "0x10b88fc4",
+  "yeni_ebx": "0x15852a14",
+  "delta": "0xda87",
+  "fetch_insn": 141213926,
+  "fetch_ea": "0x1070e8ef",
+  "fetch_d": "0x6a859dd0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141213993,
+  "yazar": "0x10758ca3",
+  "yeni_ebx": "0xea305515",
+  "delta": "0xffb57f01",
+  "fetch_insn": 141213972,
+  "fetch_ea": "0x1070e8f3",
+  "fetch_d": "0xa0336a22",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214018,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0xea305521",
+  "delta": "0x34",
+  "fetch_insn": 141214005,
+  "fetch_ea": "0x1070e8f7",
+  "fetch_d": "0x44",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141214035,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0xea0c580d",
+  "delta": "0x3c0d2c",
+  "fetch_insn": 141214022,
+  "fetch_ea": "0x1070e8f8",
+  "fetch_d": "0x7a3d0afb",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214065,
+  "yazar": "0x10aed799",
+  "yeni_ebx": "0x15f01ce4",
+  "delta": "0xfffc44e9",
+  "fetch_insn": 141214049,
+  "fetch_ea": "0x1070e8fc",
+  "fetch_d": "0xde58978",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214107,
+  "yazar": "0x10acf94a",
+  "yeni_ebx": "0xea38783a",
+  "delta": "0xffc864de",
+  "fetch_insn": 141214087,
+  "fetch_ea": "0x1070e900",
+  "fetch_d": "0xa3ae822a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214137,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0xea387806",
+  "delta": "0x3c",
+  "fetch_insn": 141214122,
+  "fetch_ea": "0x1070e904",
+  "fetch_d": "0x69",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141214159,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0xea03c03c",
+  "delta": "0x3bb83a",
+  "fetch_insn": 141214143,
+  "fetch_ea": "0x1070e905",
+  "fetch_d": "0x658029dc",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214200,
+  "yazar": "0x105d8d90",
+  "yeni_ebx": "0x15ff524f",
+  "delta": "0xfffc9273",
+  "fetch_insn": 141214180,
+  "fetch_ea": "0x1070e909",
+  "fetch_d": "0x5dfaeb9a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214221,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x15ff525f",
+  "delta": "0x10",
+  "fetch_insn": 141214210,
+  "fetch_ea": "0x1070e90d",
+  "fetch_d": "0x5",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141214241,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0xea5a8fce",
+  "delta": "0xffa5dd91",
+  "fetch_insn": 141214226,
+  "fetch_ea": "0x1070e90e",
+  "fetch_d": "0xf4216b84",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214269,
+  "yazar": "0x10bdd0ac",
+  "yeni_ebx": "0xea324a56",
+  "delta": "0x68c598",
+  "fetch_insn": 141214255,
+  "fetch_ea": "0x1070e912",
+  "fetch_d": "0x6a16bd9b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214291,
+  "yazar": "0x10b9ac84",
+  "yeni_ebx": "0xea324a6e",
+  "delta": "0x38",
+  "fetch_insn": 141214274,
+  "fetch_ea": "0x1070e916",
+  "fetch_d": "0xb6",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141214320,
+  "yazar": "0x1055f6aa",
+  "yeni_ebx": "0x159690aa",
+  "delta": "0xffa4dac4",
+  "fetch_insn": 141214299,
+  "fetch_ea": "0x1070e917",
+  "fetch_d": "0x94e0270c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214356,
+  "yazar": "0x10558f96",
+  "yeni_ebx": "0xea6ad2a7",
+  "delta": "0xfffc420d",
+  "fetch_insn": 141214339,
+  "fetch_ea": "0x1070e91b",
+  "fetch_d": "0x7cae912",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214400,
+  "yazar": "0x10bc9adc",
+  "yeni_ebx": "0xea36a226",
+  "delta": "0x5c7081",
+  "fetch_insn": 141214379,
+  "fetch_ea": "0x1070e91f",
+  "fetch_d": "0x5094ee99",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214425,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0xea36a21a",
+  "delta": "0x3c",
+  "fetch_insn": 141214412,
+  "fetch_ea": "0x1070e923",
+  "fetch_d": "0x75",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141214441,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0xea3715a8",
+  "delta": "0x1b7b2",
+  "fetch_insn": 141214427,
+  "fetch_ea": "0x1070e924",
+  "fetch_d": "0xa7817bc0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214465,
+  "yazar": "0x10b8f18f",
+  "yeni_ebx": "0x9328c6e0",
+  "delta": "0x791fd348",
+  "fetch_insn": 141214446,
+  "fetch_ea": "0x1070e928",
+  "fetch_d": "0xfa8f1f6e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214485,
+  "yazar": "0x1063d276",
+  "yeni_ebx": "0x6cd4a8ae",
+  "delta": "0xfffc6e4e",
+  "fetch_insn": 141214472,
+  "fetch_ea": "0x1070e92c",
+  "fetch_d": "0x96617a3d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214520,
+  "yazar": "0x10b55fe5",
+  "yeni_ebx": "0x7ca67c32",
+  "delta": "0x1072d49c",
+  "fetch_insn": 141214496,
+  "fetch_ea": "0x1070e930",
+  "fetch_d": "0x3e8f05b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214543,
+  "yazar": "0x10b7cd3e",
+  "yeni_ebx": "0x8302435c",
+  "delta": "0xffa43f6e",
+  "fetch_insn": 141214528,
+  "fetch_ea": "0x1070e934",
+  "fetch_d": "0xc9eca89e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214570,
+  "yazar": "0x105f661c",
+  "yeni_ebx": "0x83024344",
+  "delta": "0x18",
+  "fetch_insn": 141214555,
+  "fetch_ea": "0x1070e938",
+  "fetch_d": "0xb4",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141214592,
+  "yazar": "0x10639420",
+  "yeni_ebx": "0x8306d9c2",
+  "delta": "0x49a86",
+  "fetch_insn": 141214578,
+  "fetch_ea": "0x1070e939",
+  "fetch_d": "0x7c030e07",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214644,
+  "yazar": "0x10615cf9",
+  "yeni_ebx": "0x7cfd8574",
+  "delta": "0xfffb5cb6",
+  "fetch_insn": 141214622,
+  "fetch_ea": "0x1070e93d",
+  "fetch_d": "0x34c1844c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214669,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0x7cfd8540",
+  "delta": "0x34",
+  "fetch_insn": 141214653,
+  "fetch_ea": "0x1070e941",
+  "fetch_d": "0x25",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141214687,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0x7ce677f8",
+  "delta": "0x1bf2b8",
+  "fetch_insn": 141214673,
+  "fetch_ea": "0x1070e942",
+  "fetch_d": "0x130f569a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214715,
+  "yazar": "0x10758944",
+  "yeni_ebx": "0x831ac284",
+  "delta": "0xfffcb57c",
+  "fetch_insn": 141214701,
+  "fetch_ea": "0x1070e946",
+  "fetch_d": "0x942c808d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214754,
+  "yazar": "0x105959bc",
+  "yeni_ebx": "0x7cc529b3",
+  "delta": "0xffdfeb37",
+  "fetch_insn": 141214732,
+  "fetch_ea": "0x1070e94a",
+  "fetch_d": "0x35f82302",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214779,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0x7cc529bb",
+  "delta": "0x8",
+  "fetch_insn": 141214766,
+  "fetch_ea": "0x1070e94e",
+  "fetch_d": "0xfb",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141214797,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0x7cd53b56",
+  "delta": "0x1012ed",
+  "fetch_insn": 141214785,
+  "fetch_ea": "0x1070e94f",
+  "fetch_d": "0xd6b761",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214845,
+  "yazar": "0x105386fa",
+  "yeni_ebx": "0x83252d97",
+  "delta": "0xfff016c1",
+  "fetch_insn": 141214823,
+  "fetch_ea": "0x1070e953",
+  "fetch_d": "0xcb483560",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214874,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0x83252d87",
+  "delta": "0x10",
+  "fetch_insn": 141214855,
+  "fetch_ea": "0x1070e957",
+  "fetch_d": "0xdd",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141214898,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0x832914d1",
+  "delta": "0xc3956",
+  "fetch_insn": 141214881,
+  "fetch_ea": "0x1070e958",
+  "fetch_d": "0x31c585d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214919,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0x832914ed",
+  "delta": "0x3c",
+  "fetch_insn": 141214905,
+  "fetch_ea": "0x1070e95c",
+  "fetch_d": "0x82",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141214935,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0x7cd6a7eb",
+  "delta": "0xffffb306",
+  "fetch_insn": 141214922,
+  "fetch_ea": "0x1070e95d",
+  "fetch_d": "0xc89ad036",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214952,
+  "yazar": "0x105e3fe7",
+  "yeni_ebx": "0x583e00f1",
+  "delta": "0x24e8a71a",
+  "fetch_insn": 141214940,
+  "fetch_ea": "0x1070e961",
+  "fetch_d": "0x50848607",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141214972,
+  "yazar": "0x105e4027",
+  "yeni_ebx": "0x586e744e",
+  "delta": "0x5074bf",
+  "fetch_insn": 141214959,
+  "fetch_ea": "0x1070e965",
+  "fetch_d": "0x3d6e202c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215008,
+  "yazar": "0x10aeb4cc",
+  "yeni_ebx": "0x481ca0ee",
+  "delta": "0x1072d4a0",
+  "fetch_insn": 141214985,
+  "fetch_ea": "0x1070e969",
+  "fetch_d": "0x3f522abb",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215029,
+  "yazar": "0x105e84ea",
+  "yeni_ebx": "0xb7b790cc",
+  "delta": "0xffab3022",
+  "fetch_insn": 141215016,
+  "fetch_ea": "0x1070e96d",
+  "fetch_d": "0xe1573b42",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215054,
+  "yazar": "0x1059e4ce",
+  "yeni_ebx": "0xb7b790d4",
+  "delta": "0x18",
+  "fetch_insn": 141215039,
+  "fetch_ea": "0x1070e971",
+  "fetch_d": "0x24",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141215077,
+  "yazar": "0x10597f4a",
+  "yeni_ebx": "0x484b94e6",
+  "delta": "0xfffc0432",
+  "fetch_insn": 141215061,
+  "fetch_ea": "0x1070e972",
+  "fetch_d": "0xc94992cd",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215130,
+  "yazar": "0x1072a71c",
+  "yeni_ebx": "0x48408bb9",
+  "delta": "0xb1f5f",
+  "fetch_insn": 141215105,
+  "fetch_ea": "0x1070e976",
+  "fetch_d": "0xf00ed628",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215158,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0x48408bb1",
+  "delta": "0x8",
+  "fetch_insn": 141215141,
+  "fetch_ea": "0x1070e97a",
+  "fetch_d": "0xf1",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141215181,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0x485727c7",
+  "delta": "0x17ac76",
+  "fetch_insn": 141215163,
+  "fetch_ea": "0x1070e97b",
+  "fetch_d": "0x3bed9e6b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215206,
+  "yazar": "0x105a0f85",
+  "yeni_ebx": "0xb78b1aab",
+  "delta": "0xffdc3d6c",
+  "fetch_insn": 141215193,
+  "fetch_ea": "0x1070e97f",
+  "fetch_d": "0xef8df0b2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215246,
+  "yazar": "0x1077222b",
+  "yeni_ebx": "0xb78fd7a2",
+  "delta": "0x4cd09",
+  "fetch_insn": 141215226,
+  "fetch_ea": "0x1070e983",
+  "fetch_d": "0xfb0cad5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215270,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0xb78fd7be",
+  "delta": "0x1c",
+  "fetch_insn": 141215256,
+  "fetch_ea": "0x1070e987",
+  "fetch_d": "0xe9",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141215283,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0xb7941d27",
+  "delta": "0x1bca99",
+  "fetch_insn": 141215273,
+  "fetch_ea": "0x1070e988",
+  "fetch_d": "0xd844e564",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215301,
+  "yazar": "0x107589e0",
+  "yeni_ebx": "0xb7941d1b",
+  "delta": "0x3c",
+  "fetch_insn": 141215287,
+  "fetch_ea": "0x1070e98c",
+  "fetch_d": "0xf8",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141215331,
+  "yazar": "0x1059a7d1",
+  "yeni_ebx": "0xb7d6edf8",
+  "delta": "0x42f0e3",
+  "fetch_insn": 141215309,
+  "fetch_ea": "0x1070e98d",
+  "fetch_d": "0xc8b5656a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215364,
+  "yazar": "0x10bbb7b6",
+  "yeni_ebx": "0xa372142",
+  "delta": "0xbde1ccba",
+  "fetch_insn": 141215343,
+  "fetch_ea": "0x1070e991",
+  "fetch_d": "0xe8134c59",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215387,
+  "yazar": "0x10543524",
+  "yeni_ebx": "0xf5c10bf7",
+  "delta": "0xfff62ab5",
+  "fetch_insn": 141215372,
+  "fetch_ea": "0x1070e995",
+  "fetch_d": "0xf67107de",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215417,
+  "yazar": "0x10aea58c",
+  "yeni_ebx": "0xe5b3df53",
+  "delta": "0x1072d4a4",
+  "fetch_insn": 141215398,
+  "fetch_ea": "0x1070e999",
+  "fetch_d": "0x92fd5702",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215443,
+  "yazar": "0x10577cc4",
+  "yeni_ebx": "0xe5bde41f",
+  "delta": "0xe3b4c",
+  "fetch_insn": 141215425,
+  "fetch_ea": "0x1070e99d",
+  "fetch_d": "0xf7e561ce",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215475,
+  "yazar": "0x10bce0cd",
+  "yeni_ebx": "0xe5bde407",
+  "delta": "0x18",
+  "fetch_insn": 141215456,
+  "fetch_ea": "0x1070e9a1",
+  "fetch_d": "0xf7",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141215501,
+  "yazar": "0x105ae899",
+  "yeni_ebx": "0x1a23105b",
+  "delta": "0xff9ef45c",
+  "fetch_insn": 141215482,
+  "fetch_ea": "0x1070e9a2",
+  "fetch_d": "0x9b729e29",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215550,
+  "yazar": "0x10adcfb7",
+  "yeni_ebx": "0xe5dafe31",
+  "delta": "0xfff9ee6a",
+  "fetch_insn": 141215526,
+  "fetch_ea": "0x1070e9a6",
+  "fetch_d": "0xadf1db35",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215574,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0xe5dafe3d",
+  "delta": "0xc",
+  "fetch_insn": 141215562,
+  "fetch_ea": "0x1070e9aa",
+  "fetch_d": "0x76",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141215590,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0xe5d8a960",
+  "delta": "0x2575d",
+  "fetch_insn": 141215578,
+  "fetch_ea": "0x1070e9ab",
+  "fetch_d": "0xa38d90e7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215617,
+  "yazar": "0x10581af9",
+  "yeni_ebx": "0xe5bb0c59",
+  "delta": "0x63a539",
+  "fetch_insn": 141215602,
+  "fetch_ea": "0x1070e9af",
+  "fetch_d": "0x5372c616",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215654,
+  "yazar": "0x10b4b7c4",
+  "yeni_ebx": "0x1a0d4bc9",
+  "delta": "0xffb64790",
+  "fetch_insn": 141215636,
+  "fetch_ea": "0x1070e9b3",
+  "fetch_d": "0x501488e7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215677,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0x1a0d4be5",
+  "delta": "0x2c",
+  "fetch_insn": 141215664,
+  "fetch_ea": "0x1070e9b7",
+  "fetch_d": "0x86",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141215694,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0xe5e3d80e",
+  "delta": "0xffee93eb",
+  "fetch_insn": 141215681,
+  "fetch_ea": "0x1070e9b8",
+  "fetch_d": "0x4099d43e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215742,
+  "yazar": "0x10bcc60e",
+  "yeni_ebx": "0xe5f1fb06",
+  "delta": "0x122308",
+  "fetch_insn": 141215725,
+  "fetch_ea": "0x1070e9bc",
+  "fetch_d": "0xc639ddb0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215770,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0xe5f1fb32",
+  "delta": "0x34",
+  "fetch_insn": 141215755,
+  "fetch_ea": "0x1070e9c0",
+  "fetch_d": "0x57",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141215792,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0x1a1b60cf",
+  "delta": "0xffea9bfd",
+  "fetch_insn": 141215776,
+  "fetch_ea": "0x1070e9c1",
+  "fetch_d": "0xbb6d76e9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215817,
+  "yazar": "0x105d5ab3",
+  "yeni_ebx": "0xd0fd9cf3",
+  "delta": "0xcae6fc3c",
+  "fetch_insn": 141215798,
+  "fetch_ea": "0x1070e9c5",
+  "fetch_d": "0x87344056",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215837,
+  "yazar": "0x106ff3ec",
+  "yeni_ebx": "0xd0ff2598",
+  "delta": "0x2b96b",
+  "fetch_insn": 141215825,
+  "fetch_ea": "0x1070e9c9",
+  "fetch_d": "0xc1a94fee",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215861,
+  "yazar": "0x1060140e",
+  "yeni_ebx": "0xc08df130",
+  "delta": "0x1072d4a8",
+  "fetch_insn": 141215847,
+  "fetch_ea": "0x1070e9cd",
+  "fetch_d": "0xb7c37f6d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215888,
+  "yazar": "0x10789c6a",
+  "yeni_ebx": "0xc0d4a494",
+  "delta": "0x5955a4",
+  "fetch_insn": 141215870,
+  "fetch_ea": "0x1070e9d1",
+  "fetch_d": "0x9adce88d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215921,
+  "yazar": "0x10b969c5",
+  "yeni_ebx": "0xc0d4a48c",
+  "delta": "0x18",
+  "fetch_insn": 141215899,
+  "fetch_ea": "0x1070e9d5",
+  "fetch_d": "0x7c",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141215951,
+  "yazar": "0x106ff34a",
+  "yeni_ebx": "0xc0d7bb8c",
+  "delta": "0x31f00",
+  "fetch_insn": 141215928,
+  "fetch_ea": "0x1070e9d6",
+  "fetch_d": "0x3fd42b0c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141215997,
+  "yazar": "0x10758ca3",
+  "yeni_ebx": "0x3f393b2d",
+  "delta": "0xffee80a1",
+  "fetch_insn": 141215976,
+  "fetch_ea": "0x1070e9da",
+  "fetch_d": "0x77be06ba",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216018,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x3f393b3d",
+  "delta": "0x10",
+  "fetch_insn": 141216007,
+  "fetch_ea": "0x1070e9de",
+  "fetch_d": "0x67",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216038,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0xc089f4a3",
+  "delta": "0xffb0cf9e",
+  "fetch_insn": 141216023,
+  "fetch_ea": "0x1070e9df",
+  "fetch_d": "0x23e917e6",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216067,
+  "yazar": "0x1058c514",
+  "yeni_ebx": "0xc0c77474",
+  "delta": "0x4e80d7",
+  "fetch_insn": 141216052,
+  "fetch_ea": "0x1070e9e3",
+  "fetch_d": "0x4ce85fd5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216107,
+  "yazar": "0x10acf94a",
+  "yeni_ebx": "0xc0cb9472",
+  "delta": "0xce006",
+  "fetch_insn": 141216087,
+  "fetch_ea": "0x1070e9e7",
+  "fetch_d": "0x78bdcc62",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216134,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0xc0cb9446",
+  "delta": "0x34",
+  "fetch_insn": 141216121,
+  "fetch_ea": "0x1070e9eb",
+  "fetch_d": "0x23",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216150,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0x3f6d8a32",
+  "delta": "0xffa61e74",
+  "fetch_insn": 141216136,
+  "fetch_ea": "0x1070e9ec",
+  "fetch_d": "0x22d4829d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216183,
+  "yazar": "0x105e396e",
+  "yeni_ebx": "0xc091b404",
+  "delta": "0xfffc3e36",
+  "fetch_insn": 141216173,
+  "fetch_ea": "0x1070e9f0",
+  "fetch_d": "0xc0b672c3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216214,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0xc091b430",
+  "delta": "0x34",
+  "fetch_insn": 141216198,
+  "fetch_ea": "0x1070e9f4",
+  "fetch_d": "0x55",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216232,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0x3f69275b",
+  "delta": "0xfff8936b",
+  "fetch_insn": 141216218,
+  "fetch_ea": "0x1070e9f5",
+  "fetch_d": "0x9405abeb",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216256,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0x3f692753",
+  "delta": "0x8",
+  "fetch_insn": 141216243,
+  "fetch_ea": "0x1070e9f9",
+  "fetch_d": "0x13",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216274,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0x3f690efd",
+  "delta": "0x29ae",
+  "fetch_insn": 141216262,
+  "fetch_ea": "0x1070e9fa",
+  "fetch_d": "0x7340fa89",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216303,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0x3f690ec9",
+  "delta": "0x34",
+  "fetch_insn": 141216284,
+  "fetch_ea": "0x1070e9fe",
+  "fetch_d": "0xac",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216327,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0x3f65379f",
+  "delta": "0xc3956",
+  "fetch_insn": 141216310,
+  "fetch_ea": "0x1070e9ff",
+  "fetch_d": "0xbf507b13",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216348,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0x3f6537b3",
+  "delta": "0x2c",
+  "fetch_insn": 141216334,
+  "fetch_ea": "0x1070ea03",
+  "fetch_d": "0xd0",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216364,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0x3f7248b3",
+  "delta": "0x177f00",
+  "fetch_insn": 141216351,
+  "fetch_ea": "0x1070ea04",
+  "fetch_d": "0x4c1abc69",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216388,
+  "yazar": "0x10760bf3",
+  "yeni_ebx": "0x3f724887",
+  "delta": "0x34",
+  "fetch_insn": 141216369,
+  "fetch_ea": "0x1070ea08",
+  "fetch_d": "0x52",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216419,
+  "yazar": "0x1062cdbd",
+  "yeni_ebx": "0x3f30ad1e",
+  "delta": "0x42e599",
+  "fetch_insn": 141216401,
+  "fetch_ea": "0x1070ea09",
+  "fetch_d": "0x40533a4b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216448,
+  "yazar": "0x10b8f18f",
+  "yeni_ebx": "0x5a71e0bc",
+  "delta": "0x65414da2",
+  "fetch_insn": 141216429,
+  "fetch_ea": "0x1070ea0d",
+  "fetch_d": "0xd73158d6",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216468,
+  "yazar": "0x1063d276",
+  "yeni_ebx": "0x5a734d25",
+  "delta": "0x2ad99",
+  "fetch_insn": 141216455,
+  "fetch_ea": "0x1070ea11",
+  "fetch_d": "0x5528e3b1",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216498,
+  "yazar": "0x10bb9f28",
+  "yeni_ebx": "0x4a019989",
+  "delta": "0x1072d4ac",
+  "fetch_insn": 141216479,
+  "fetch_ea": "0x1070ea15",
+  "fetch_d": "0x3d4f15d0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216519,
+  "yazar": "0x10bb126a",
+  "yeni_ebx": "0xb5fa4efe",
+  "delta": "0xfffbd777",
+  "fetch_insn": 141216505,
+  "fetch_ea": "0x1070ea19",
+  "fetch_d": "0xb44375c5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216551,
+  "yazar": "0x10b7769c",
+  "yeni_ebx": "0xb5fa4ee6",
+  "delta": "0x18",
+  "fetch_insn": 141216531,
+  "fetch_ea": "0x1070ea1d",
+  "fetch_d": "0x16",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216582,
+  "yazar": "0x10aa71ec",
+  "yeni_ebx": "0x4a0d4eb6",
+  "delta": "0xfff70050",
+  "fetch_insn": 141216563,
+  "fetch_ea": "0x1070ea1e",
+  "fetch_d": "0xcb01cece",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216631,
+  "yazar": "0x105d8d90",
+  "yeni_ebx": "0xb5bfdfc9",
+  "delta": "0xffb2917f",
+  "fetch_insn": 141216611,
+  "fetch_ea": "0x1070ea22",
+  "fetch_d": "0xff847d70",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216658,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0xb5bfdfe5",
+  "delta": "0x2c",
+  "fetch_insn": 141216641,
+  "fetch_ea": "0x1070ea26",
+  "fetch_d": "0x86",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216681,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0xb5e3944f",
+  "delta": "0x5c4baa",
+  "fetch_insn": 141216663,
+  "fetch_ea": "0x1070ea27",
+  "fetch_d": "0x5f43e3f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216705,
+  "yazar": "0x10551ef4",
+  "yeni_ebx": "0x4a7ee10b",
+  "delta": "0xff9d7544",
+  "fetch_insn": 141216693,
+  "fetch_ea": "0x1070ea2b",
+  "fetch_d": "0x9fa9133a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216743,
+  "yazar": "0x10bc9adc",
+  "yeni_ebx": "0xb58014f6",
+  "delta": "0xfffef5fd",
+  "fetch_insn": 141216722,
+  "fetch_ea": "0x1070ea2f",
+  "fetch_d": "0xfd94f6dd",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216768,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0xb58014ea",
+  "delta": "0x1c",
+  "fetch_insn": 141216754,
+  "fetch_ea": "0x1070ea33",
+  "fetch_d": "0xbd",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216781,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0xb59ce5c9",
+  "delta": "0x1cf123",
+  "fetch_insn": 141216771,
+  "fetch_ea": "0x1070ea34",
+  "fetch_d": "0xc571bc30",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216802,
+  "yazar": "0x1076b070",
+  "yeni_ebx": "0xb59ce5d1",
+  "delta": "0x18",
+  "fetch_insn": 141216785,
+  "fetch_ea": "0x1070ea38",
+  "fetch_d": "0x21",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216825,
+  "yazar": "0x105fd69a",
+  "yeni_ebx": "0x4a7b6c84",
+  "delta": "0xffe78955",
+  "fetch_insn": 141216808,
+  "fetch_ea": "0x1070ea39",
+  "fetch_d": "0x4b6f217b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216876,
+  "yazar": "0x10615cf9",
+  "yeni_ebx": "0xb58ce54f",
+  "delta": "0xfff789cb",
+  "fetch_insn": 141216854,
+  "fetch_ea": "0x1070ea3d",
+  "fetch_d": "0xfdda9ae2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216898,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0xb58ce543",
+  "delta": "0xc",
+  "fetch_insn": 141216886,
+  "fetch_ea": "0x1070ea41",
+  "fetch_d": "0x8",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216914,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0xb5909e5c",
+  "delta": "0x1c7b1f",
+  "fetch_insn": 141216902,
+  "fetch_ea": "0x1070ea42",
+  "fetch_d": "0xc5f74999",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216956,
+  "yazar": "0x105959bc",
+  "yeni_ebx": "0x4a6f575b",
+  "delta": "0xffffc907",
+  "fetch_insn": 141216934,
+  "fetch_ea": "0x1070ea46",
+  "fetch_d": "0x2736e5a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141216981,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0x4a6f5777",
+  "delta": "0x2c",
+  "fetch_insn": 141216968,
+  "fetch_ea": "0x1070ea4a",
+  "fetch_d": "0x14",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141216998,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0x4a6fe184",
+  "delta": "0xb6f3",
+  "fetch_insn": 141216985,
+  "fetch_ea": "0x1070ea4b",
+  "fetch_d": "0x6d8cfad",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217026,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0x4a6fe18c",
+  "delta": "0x8",
+  "fetch_insn": 141217011,
+  "fetch_ea": "0x1070ea4f",
+  "fetch_d": "0xcc",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141217048,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0x4a240174",
+  "delta": "0x4be0f8",
+  "fetch_insn": 141217032,
+  "fetch_ea": "0x1070ea50",
+  "fetch_d": "0xf58e7256",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217069,
+  "yazar": "0x10be9f9c",
+  "yeni_ebx": "0x4a24017c",
+  "delta": "0x8",
+  "fetch_insn": 141217054,
+  "fetch_ea": "0x1070ea54",
+  "fetch_d": "0x98",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141217097,
+  "yazar": "0x105ae63c",
+  "yeni_ebx": "0xb5d2c14c",
+  "delta": "0xfff6c030",
+  "fetch_insn": 141217077,
+  "fetch_ea": "0x1070ea55",
+  "fetch_d": "0x34df6164",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217132,
+  "yazar": "0x10b55fe5",
+  "yeni_ebx": "0x96579853",
+  "delta": "0x2385591f",
+  "fetch_insn": 141217108,
+  "fetch_ea": "0x1070ea59",
+  "fetch_d": "0x98280e27",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217155,
+  "yazar": "0x10b7cd3e",
+  "yeni_ebx": "0x69cbf759",
+  "delta": "0xff9c6f0a",
+  "fetch_insn": 141217140,
+  "fetch_ea": "0x1070ea5d",
+  "fetch_d": "0x371de48f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217185,
+  "yazar": "0x1051cee0",
+  "yeni_ebx": "0x79b923e9",
+  "delta": "0x1072d4b0",
+  "fetch_insn": 141217167,
+  "fetch_ea": "0x1070ea61",
+  "fetch_d": "0x36f7a9ac",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217211,
+  "yazar": "0x10ba1a24",
+  "yeni_ebx": "0x79d0fcba",
+  "delta": "0x69df53",
+  "fetch_insn": 141217195,
+  "fetch_ea": "0x1070ea65",
+  "fetch_d": "0x10e3e9d4",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217236,
+  "yazar": "0x10bbae25",
+  "yeni_ebx": "0x79d0fca2",
+  "delta": "0x18",
+  "fetch_insn": 141217225,
+  "fetch_ea": "0x1070ea69",
+  "fetch_d": "0x52",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141217265,
+  "yazar": "0x10b88fc4",
+  "yeni_ebx": "0x86767207",
+  "delta": "0xffa68ea5",
+  "fetch_insn": 141217245,
+  "fetch_ea": "0x1070ea6a",
+  "fetch_d": "0x8703bbf0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217319,
+  "yazar": "0x105386fa",
+  "yeni_ebx": "0x863ebe84",
+  "delta": "0x48cc83",
+  "fetch_insn": 141217297,
+  "fetch_ea": "0x1070ea6e",
+  "fetch_d": "0x3c2dae29",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217340,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x863ebeb0",
+  "delta": "0x34",
+  "fetch_insn": 141217329,
+  "fetch_ea": "0x1070ea72",
+  "fetch_d": "0xd5",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141217360,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0x798fd26e",
+  "delta": "0xffb16cde",
+  "fetch_insn": 141217345,
+  "fetch_ea": "0x1070ea73",
+  "fetch_d": "0x9b52526b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217390,
+  "yazar": "0x10b75e36",
+  "yeni_ebx": "0x8676a0a1",
+  "delta": "0xfff972cf",
+  "fetch_insn": 141217376,
+  "fetch_ea": "0x1070ea77",
+  "fetch_d": "0x9bca4f1b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217437,
+  "yazar": "0x1072a71c",
+  "yeni_ebx": "0x8617f06f",
+  "delta": "0x6150ce",
+  "fetch_insn": 141217412,
+  "fetch_ea": "0x1070ea7b",
+  "fetch_d": "0x3d619ef7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217463,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0x8617f043",
+  "delta": "0x2c",
+  "fetch_insn": 141217450,
+  "fetch_ea": "0x1070ea7f",
+  "fetch_d": "0x20",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141217479,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0x798a4830",
+  "delta": "0xff9db873",
+  "fetch_insn": 141217465,
+  "fetch_ea": "0x1070ea80",
+  "fetch_d": "0x77aee798",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217520,
+  "yazar": "0x1077222b",
+  "yeni_ebx": "0x798eec07",
+  "delta": "0x4a437",
+  "fetch_insn": 141217500,
+  "fetch_ea": "0x1070ea84",
+  "fetch_d": "0xc1b2d1be",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217545,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0x798eec1b",
+  "delta": "0x1c",
+  "fetch_insn": 141217529,
+  "fetch_ea": "0x1070ea88",
+  "fetch_d": "0x4c",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141217563,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0x79872ef8",
+  "delta": "0x9c2e3",
+  "fetch_insn": 141217549,
+  "fetch_ea": "0x1070ea89",
+  "fetch_d": "0x3c4c04c1",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217587,
+  "yazar": "0x10635962",
+  "yeni_ebx": "0x866969a3",
+  "delta": "0xffee475b",
+  "fetch_insn": 141217572,
+  "fetch_ea": "0x1070ea8d",
+  "fetch_d": "0xb2699b8d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217610,
+  "yazar": "0x1051a0ba",
+  "yeni_ebx": "0x9479e9c",
+  "delta": "0x8f2ef73f",
+  "fetch_insn": 141217594,
+  "fetch_ea": "0x1070ea91",
+  "fetch_d": "0x9f45969f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217632,
+  "yazar": "0x10bc39fc",
+  "yeni_ebx": "0x959c256",
+  "delta": "0x1e5cca",
+  "fetch_insn": 141217618,
+  "fetch_ea": "0x1070ea95",
+  "fetch_d": "0x291fa021",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217673,
+  "yazar": "0x1072dde2",
+  "yeni_ebx": "0x91263cf",
+  "delta": "0x4ba199",
+  "fetch_insn": 141217652,
+  "fetch_ea": "0x1070ea99",
+  "fetch_d": "0xb2eec854",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217704,
+  "yazar": "0x10bb9f28",
+  "yeni_ebx": "0x91263cb",
+  "delta": "0x4",
+  "fetch_insn": 141217685,
+  "fetch_ea": "0x1070ea9d",
+  "fetch_d": "0xb1b6f730",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217725,
+  "yazar": "0x10bb126a",
+  "yeni_ebx": "0xf6b255c1",
+  "delta": "0xffa0360a",
+  "fetch_insn": 141217711,
+  "fetch_ea": "0x1070eaa1",
+  "fetch_d": "0xb8531367",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217774,
+  "yazar": "0x10adcfb7",
+  "yeni_ebx": "0x9440101",
+  "delta": "0xfff654c0",
+  "fetch_insn": 141217750,
+  "fetch_ea": "0x1070eaa5",
+  "fetch_d": "0x411d4bff",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217800,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0x944010d",
+  "delta": "0xc",
+  "fetch_insn": 141217787,
+  "fetch_ea": "0x1070eaa9",
+  "fetch_d": "0x46",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141217818,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0x95504fd",
+  "delta": "0x1105f0",
+  "fetch_insn": 141217806,
+  "fetch_ea": "0x1070eaaa",
+  "fetch_d": "0x74429ad7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217850,
+  "yazar": "0x10bc9316",
+  "yeni_ebx": "0xf6aaf516",
+  "delta": "0xfffff1eb",
+  "fetch_insn": 141217832,
+  "fetch_ea": "0x1070eaae",
+  "fetch_d": "0x5aef726b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217890,
+  "yazar": "0x1058c655",
+  "yeni_ebx": "0x945c4c5",
+  "delta": "0xffef31d3",
+  "fetch_insn": 141217874,
+  "fetch_ea": "0x1070eab2",
+  "fetch_d": "0x4f1d2597",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217918,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0x945c4f9",
+  "delta": "0x3c",
+  "fetch_insn": 141217899,
+  "fetch_ea": "0x1070eab6",
+  "fetch_d": "0x96",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141217942,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0x9235916",
+  "delta": "0x669def",
+  "fetch_insn": 141217925,
+  "fetch_ea": "0x1070eab7",
+  "fetch_d": "0xabdb5823",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217966,
+  "yazar": "0x10b8f18f",
+  "yeni_ebx": "0x79f251d6",
+  "delta": "0x70d108c0",
+  "fetch_insn": 141217947,
+  "fetch_ea": "0x1070eabb",
+  "fetch_d": "0x510777d5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141217986,
+  "yazar": "0x1063d276",
+  "yeni_ebx": "0x866a8f3f",
+  "delta": "0xff98dee9",
+  "fetch_insn": 141217973,
+  "fetch_ea": "0x1070eabf",
+  "fetch_d": "0xd9b8089a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218023,
+  "yazar": "0x10557af8",
+  "yeni_ebx": "0x8609005a",
+  "delta": "0x638f65",
+  "fetch_insn": 141218002,
+  "fetch_ea": "0x1070eac3",
+  "fetch_d": "0x465b8530",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218061,
+  "yazar": "0x10b55fe5",
+  "yeni_ebx": "0x86090052",
+  "delta": "0x8",
+  "fetch_insn": 141218037,
+  "fetch_ea": "0x1070eac7",
+  "fetch_d": "0x3ead92a5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218084,
+  "yazar": "0x10b7cd3e",
+  "yeni_ebx": "0x860f6007",
+  "delta": "0x66055",
+  "fetch_insn": 141218069,
+  "fetch_ea": "0x1070eacb",
+  "fetch_d": "0x8d52c69f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218128,
+  "yazar": "0x10b4b7c4",
+  "yeni_ebx": "0x79adacc3",
+  "delta": "0xffa2ccc4",
+  "fetch_insn": 141218110,
+  "fetch_ea": "0x1070eacf",
+  "fetch_d": "0x3304be19",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218148,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0x79adacdf",
+  "delta": "0x1c",
+  "fetch_insn": 141218134,
+  "fetch_ea": "0x1070ead3",
+  "fetch_d": "0x88",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141218164,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0x79f0ed0a",
+  "delta": "0x5d41d5",
+  "fetch_insn": 141218151,
+  "fetch_ea": "0x1070ead4",
+  "fetch_d": "0xc8ec5a05",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218198,
+  "yazar": "0x10b38cfa",
+  "yeni_ebx": "0x8666ff5c",
+  "delta": "0xff961256",
+  "fetch_insn": 141218177,
+  "fetch_ea": "0x1070ead8",
+  "fetch_d": "0x730fa4a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218232,
+  "yazar": "0x10b2d369",
+  "yeni_ebx": "0x860edb67",
+  "delta": "0x68243b",
+  "fetch_insn": 141218214,
+  "fetch_ea": "0x1070eadc",
+  "fetch_d": "0xdc893546",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218269,
+  "yazar": "0x10b4d398",
+  "yeni_ebx": "0x79990fe0",
+  "delta": "0xff97d487",
+  "fetch_insn": 141218251,
+  "fetch_ea": "0x1070eae0",
+  "fetch_d": "0xd0b12d9d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218308,
+  "yazar": "0x1058afba",
+  "yeni_ebx": "0x7996216b",
+  "delta": "0xf2e8b",
+  "fetch_insn": 141218289,
+  "fetch_ea": "0x1070eae4",
+  "fetch_d": "0x32d86923",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218335,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0x79962157",
+  "delta": "0x3c",
+  "fetch_insn": 141218318,
+  "fetch_ea": "0x1070eae8",
+  "fetch_d": "0x38",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141218358,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0x79cbe44f",
+  "delta": "0x5dc518",
+  "fetch_insn": 141218340,
+  "fetch_ea": "0x1070eae9",
+  "fetch_d": "0xc853928d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218400,
+  "yazar": "0x105491a5",
+  "yeni_ebx": "0x8651159c",
+  "delta": "0xff9af1d3",
+  "fetch_insn": 141218381,
+  "fetch_ea": "0x1070eaed",
+  "fetch_d": "0xc05614ce",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218425,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0x865115a8",
+  "delta": "0x34",
+  "fetch_insn": 141218411,
+  "fetch_ea": "0x1070eaf1",
+  "fetch_d": "0xcd",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141218438,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0x86017a1a",
+  "delta": "0x506fb2",
+  "fetch_insn": 141218428,
+  "fetch_ea": "0x1070eaf2",
+  "fetch_d": "0x3a3ecc72",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218482,
+  "yazar": "0x1053d249",
+  "yeni_ebx": "0x79aaee8b",
+  "delta": "0xffab9491",
+  "fetch_insn": 141218464,
+  "fetch_ea": "0x1070eaf6",
+  "fetch_d": "0x3f94dbfa",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218503,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0x79aaeebf",
+  "delta": "0x34",
+  "fetch_insn": 141218491,
+  "fetch_ea": "0x1070eafa",
+  "fetch_d": "0xda",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141218519,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0x79a84fd7",
+  "delta": "0x2a168",
+  "fetch_insn": 141218507,
+  "fetch_ea": "0x1070eafb",
+  "fetch_d": "0x3f08cd65",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218556,
+  "yazar": "0x1056498b",
+  "yeni_ebx": "0x86512634",
+  "delta": "0xfff969e3",
+  "fetch_insn": 141218536,
+  "fetch_ea": "0x1070eaff",
+  "fetch_d": "0x302305e7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218586,
+  "yazar": "0x1051cee0",
+  "yeni_ebx": "0x86512630",
+  "delta": "0x4",
+  "fetch_insn": 141218568,
+  "fetch_ea": "0x1070eb03",
+  "fetch_d": "0x3ef5b2cb",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218612,
+  "yazar": "0x10ba1a24",
+  "yeni_ebx": "0x863b9fea",
+  "delta": "0x6ab9da",
+  "fetch_insn": 141218596,
+  "fetch_ea": "0x1070eb07",
+  "fetch_d": "0xf6046d2d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218661,
+  "yazar": "0x10758ca3",
+  "yeni_ebx": "0x798ee0eb",
+  "delta": "0xffb57f01",
+  "fetch_insn": 141218640,
+  "fetch_ea": "0x1070eb0b",
+  "fetch_d": "0x338ddfdc",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218686,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0x798ee0f7",
+  "delta": "0x1c",
+  "fetch_insn": 141218673,
+  "fetch_ea": "0x1070eb0f",
+  "fetch_d": "0xa0",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141218703,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0x8668afea",
+  "delta": "0xffe64f1d",
+  "fetch_insn": 141218690,
+  "fetch_ea": "0x1070eb10",
+  "fetch_d": "0x5bc14d2c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218734,
+  "yazar": "0x1054e925",
+  "yeni_ebx": "0x8609fa46",
+  "delta": "0x6155ac",
+  "fetch_insn": 141218715,
+  "fetch_ea": "0x1070eb14",
+  "fetch_d": "0x6187d47",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218757,
+  "yazar": "0x10b9ac84",
+  "yeni_ebx": "0x8609fa4e",
+  "delta": "0x8",
+  "fetch_insn": 141218740,
+  "fetch_ea": "0x1070eb18",
+  "fetch_d": "0xaa",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141218786,
+  "yazar": "0x1055f6aa",
+  "yeni_ebx": "0x79a1a737",
+  "delta": "0xffa85d79",
+  "fetch_insn": 141218765,
+  "fetch_ea": "0x1070eb19",
+  "fetch_d": "0x78ddd4f2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218816,
+  "yazar": "0x105b9743",
+  "yeni_ebx": "0x79ed0d80",
+  "delta": "0x4caab7",
+  "fetch_insn": 141218805,
+  "fetch_ea": "0x1070eb1d",
+  "fetch_d": "0xf114cc41",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218843,
+  "yazar": "0x10aeb4cc",
+  "yeni_ebx": "0xf6c3fabf",
+  "delta": "0x8f2ef73f",
+  "fetch_insn": 141218820,
+  "fetch_ea": "0x1070eb21",
+  "fetch_d": "0x60c1f2bc",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218864,
+  "yazar": "0x105e84ea",
+  "yeni_ebx": "0x9720fa9",
+  "delta": "0xffb1f516",
+  "fetch_insn": 141218851,
+  "fetch_ea": "0x1070eb25",
+  "fetch_d": "0x4b8378d3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218894,
+  "yazar": "0x1053f61c",
+  "yeni_ebx": "0xf68f9982",
+  "delta": "0xfffd962b",
+  "fetch_insn": 141218880,
+  "fetch_ea": "0x1070eb29",
+  "fetch_d": "0x373845f7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218916,
+  "yazar": "0x105e3fe7",
+  "yeni_ebx": "0xf68f9986",
+  "delta": "0x4",
+  "fetch_insn": 141218904,
+  "fetch_ea": "0x1070eb2d",
+  "fetch_d": "0x4e2b0d7d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218936,
+  "yazar": "0x105e4027",
+  "yeni_ebx": "0xf6c3805d",
+  "delta": "0x4c19db",
+  "fetch_insn": 141218923,
+  "fetch_ea": "0x1070eb31",
+  "fetch_d": "0xa7dad5fb",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141218984,
+  "yazar": "0x10acf94a",
+  "yeni_ebx": "0x90be483",
+  "delta": "0xffc864de",
+  "fetch_insn": 141218964,
+  "fetch_ea": "0x1070eb35",
+  "fetch_d": "0x409d1e93",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219014,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0x90be48f",
+  "delta": "0xc",
+  "fetch_insn": 141218999,
+  "fetch_ea": "0x1070eb39",
+  "fetch_d": "0xc4",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141219036,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0xf6eb23fe",
+  "delta": "0xffe0c771",
+  "fetch_insn": 141219020,
+  "fetch_ea": "0x1070eb3a",
+  "fetch_d": "0x25c3fd54",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219072,
+  "yazar": "0x10b3670c",
+  "yeni_ebx": "0xf6f7a532",
+  "delta": "0x1c86cc",
+  "fetch_insn": 141219051,
+  "fetch_ea": "0x1070eb3e",
+  "fetch_d": "0x46a5e74f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219107,
+  "yazar": "0x1070ae5b",
+  "yeni_ebx": "0x917442b",
+  "delta": "0xffe0e119",
+  "fetch_insn": 141219087,
+  "fetch_ea": "0x1070eb42",
+  "fetch_d": "0x5d662f50",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219146,
+  "yazar": "0x1050b3c1",
+  "yeni_ebx": "0x9183a7a",
+  "delta": "0xf7e51",
+  "fetch_insn": 141219128,
+  "fetch_ea": "0x1070eb46",
+  "fetch_d": "0x685a60eb",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219186,
+  "yazar": "0x10a9f41c",
+  "yeni_ebx": "0x952a77c",
+  "delta": "0x4a9d06",
+  "fetch_insn": 141219167,
+  "fetch_ea": "0x1070eb4a",
+  "fetch_d": "0x48f7ac59",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219206,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x952a740",
+  "delta": "0x3c",
+  "fetch_insn": 141219195,
+  "fetch_ea": "0x1070eb4e",
+  "fetch_d": "0x2f",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141219226,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0xf6f894fb",
+  "delta": "0xffaa33bb",
+  "fetch_insn": 141219211,
+  "fetch_ea": "0x1070eb4f",
+  "fetch_d": "0x1761689b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219266,
+  "yazar": "0x105ac200",
+  "yeni_ebx": "0xf699683b",
+  "delta": "0x61fcc0",
+  "fetch_insn": 141219250,
+  "fetch_ea": "0x1070eb53",
+  "fetch_d": "0xb7630b98",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219290,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0xf6996837",
+  "delta": "0xc",
+  "fetch_insn": 141219277,
+  "fetch_ea": "0x1070eb57",
+  "fetch_d": "0x7c",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141219306,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0xf69828cf",
+  "delta": "0x140f8",
+  "fetch_insn": 141219292,
+  "fetch_ea": "0x1070eb58",
+  "fetch_d": "0xbbd8fbed",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219332,
+  "yazar": "0x10bbb7b6",
+  "yeni_ebx": "0x8649200f",
+  "delta": "0x70d108c0",
+  "fetch_insn": 141219311,
+  "fetch_ea": "0x1070eb5c",
+  "fetch_d": "0xaebc060c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219355,
+  "yazar": "0x10543524",
+  "yeni_ebx": "0x79e89e90",
+  "delta": "0xffa1be9f",
+  "fetch_insn": 141219340,
+  "fetch_ea": "0x1070eb60",
+  "fetch_d": "0x30032223",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219393,
+  "yazar": "0x105952d5",
+  "yeni_ebx": "0x79bcf286",
+  "delta": "0x546c16",
+  "fetch_insn": 141219375,
+  "fetch_ea": "0x1070eb64",
+  "fetch_d": "0xf11c5773",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219425,
+  "yazar": "0x10aea58c",
+  "yeni_ebx": "0x79bcf28e",
+  "delta": "0x8",
+  "fetch_insn": 141219406,
+  "fetch_ea": "0x1070eb68",
+  "fetch_d": "0xc1186079",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219451,
+  "yazar": "0x10577cc4",
+  "yeni_ebx": "0x864323eb",
+  "delta": "0xffffd165",
+  "fetch_insn": 141219433,
+  "fetch_ea": "0x1070eb6c",
+  "fetch_d": "0x85f012c2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219499,
+  "yazar": "0x105d8d90",
+  "yeni_ebx": "0x79e83c73",
+  "delta": "0xffab1f98",
+  "fetch_insn": 141219479,
+  "fetch_ea": "0x1070eb70",
+  "fetch_d": "0x33066715",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219525,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0x79e83c6f",
+  "delta": "0x1c",
+  "fetch_insn": 141219509,
+  "fetch_ea": "0x1070eb74",
+  "fetch_d": "0x38",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141219543,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0x79f0a674",
+  "delta": "0x189a1b",
+  "fetch_insn": 141219529,
+  "fetch_ea": "0x1070eb75",
+  "fetch_d": "0xd728cb5",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219578,
+  "yazar": "0x1072c0b5",
+  "yeni_ebx": "0x860ef571",
+  "delta": "0xfffe5305",
+  "fetch_insn": 141219556,
+  "fetch_ea": "0x1070eb79",
+  "fetch_d": "0xfe4a101e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219626,
+  "yazar": "0x10788c8e",
+  "yeni_ebx": "0x79ef533a",
+  "delta": "0xffe1a64b",
+  "fetch_insn": 141219610,
+  "fetch_ea": "0x1070eb7d",
+  "fetch_d": "0xb7809bb2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219652,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0x79ef532a",
+  "delta": "0x10",
+  "fetch_insn": 141219639,
+  "fetch_ea": "0x1070eb81",
+  "fetch_d": "0x70",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141219670,
+  "yazar": "0x10ba1281",
+  "yeni_ebx": "0x79eb8fdb",
+  "delta": "0x4dcf1",
+  "fetch_insn": 141219658,
+  "fetch_ea": "0x1070eb82",
+  "fetch_d": "0x3132c9f0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219715,
+  "yazar": "0x1063a6d7",
+  "yeni_ebx": "0x8610c366",
+  "delta": "0xfffb4cbd",
+  "fetch_insn": 141219696,
+  "fetch_ea": "0x1070eb86",
+  "fetch_d": "0x3a2e10d8",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219742,
+  "yazar": "0x10bbd6c1",
+  "yeni_ebx": "0x8610c37a",
+  "delta": "0x1c",
+  "fetch_insn": 141219723,
+  "fetch_ea": "0x1070eb8a",
+  "fetch_d": "0x2d",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141219766,
+  "yazar": "0x10b85a03",
+  "yeni_ebx": "0x8677415b",
+  "delta": "0x678221",
+  "fetch_insn": 141219749,
+  "fetch_ea": "0x1070eb8b",
+  "fetch_d": "0x259269a0",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219791,
+  "yazar": "0x10b44ff2",
+  "yeni_ebx": "0x79d4c5aa",
+  "delta": "0xffa384f1",
+  "fetch_insn": 141219777,
+  "fetch_ea": "0x1070eb8f",
+  "fetch_d": "0x44978b77",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219821,
+  "yazar": "0x105d5ab3",
+  "yeni_ebx": "0x79d4c5ae",
+  "delta": "0x4",
+  "fetch_insn": 141219802,
+  "fetch_ea": "0x1070eb93",
+  "fetch_d": "0xc1705155",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219841,
+  "yazar": "0x106ff3ec",
+  "yeni_ebx": "0x8629ab04",
+  "delta": "0xfffd6eaa",
+  "fetch_insn": 141219829,
+  "fetch_ea": "0x1070eb97",
+  "fetch_d": "0x789ed873",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219883,
+  "yazar": "0x10bc9adc",
+  "yeni_ebx": "0x862a689e",
+  "delta": "0x3c39a",
+  "fetch_insn": 141219862,
+  "fetch_ea": "0x1070eb9b",
+  "fetch_d": "0x3e2a0ff2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219905,
+  "yazar": "0x10b6408a",
+  "yeni_ebx": "0x862a6892",
+  "delta": "0xc",
+  "fetch_insn": 141219891,
+  "fetch_ea": "0x1070eb9f",
+  "fetch_d": "0xd9",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141219921,
+  "yazar": "0x1061643a",
+  "yeni_ebx": "0x862a2767",
+  "delta": "0x4ff5",
+  "fetch_insn": 141219908,
+  "fetch_ea": "0x1070eba0",
+  "fetch_d": "0xca7afe48",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219949,
+  "yazar": "0x10782756",
+  "yeni_ebx": "0x8665f0b7",
+  "delta": "0x4fd7d0",
+  "fetch_insn": 141219936,
+  "fetch_ea": "0x1070eba4",
+  "fetch_d": "0x617f1a2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219976,
+  "yazar": "0x10aeb4cc",
+  "yeni_ebx": "0x4ce9f816",
+  "delta": "0xca8c08a1",
+  "fetch_insn": 141219953,
+  "fetch_ea": "0x1070eba8",
+  "fetch_d": "0xe4c2a6ac",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141219997,
+  "yazar": "0x105e84ea",
+  "yeni_ebx": "0xb3467357",
+  "delta": "0xffaf8b41",
+  "fetch_insn": 141219984,
+  "fetch_ea": "0x1070ebac",
+  "fetch_d": "0xe4af47ea",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220019,
+  "yazar": "0x105e3fe7",
+  "yeni_ebx": "0xa334a7e3",
+  "delta": "0x1072d4b4",
+  "fetch_insn": 141220007,
+  "fetch_ea": "0x1070ebb0",
+  "fetch_d": "0xec7a2fa2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220039,
+  "yazar": "0x105e4027",
+  "yeni_ebx": "0x5ccff8ac",
+  "delta": "0xfffb5f4f",
+  "fetch_insn": 141220026,
+  "fetch_ea": "0x1070ebb4",
+  "fetch_d": "0xa57e1c2e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220067,
+  "yazar": "0x105f661c",
+  "yeni_ebx": "0x5ccff8b4",
+  "delta": "0x18",
+  "fetch_insn": 141220052,
+  "fetch_ea": "0x1070ebb8",
+  "fetch_d": "0x44",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141220089,
+  "yazar": "0x10639420",
+  "yeni_ebx": "0x5ccb6232",
+  "delta": "0x49a86",
+  "fetch_insn": 141220075,
+  "fetch_ea": "0x1070ebb9",
+  "fetch_d": "0xa3ceb5f7",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220141,
+  "yazar": "0x10615cf9",
+  "yeni_ebx": "0x5cc9acaf",
+  "delta": "0x2ce9d",
+  "fetch_insn": 141220119,
+  "fetch_ea": "0x1070ebbd",
+  "fetch_d": "0xe4c0aeec",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220167,
+  "yazar": "0x1061086e",
+  "yeni_ebx": "0x5cc9aca3",
+  "delta": "0xc",
+  "fetch_insn": 141220150,
+  "fetch_ea": "0x1070ebc1",
+  "fetch_d": "0xe8",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141220190,
+  "yazar": "0x105622b3",
+  "yeni_ebx": "0xa333011a",
+  "delta": "0xfffaadb9",
+  "fetch_insn": 141220172,
+  "fetch_ea": "0x1070ebc2",
+  "fetch_d": "0x12647d78",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220216,
+  "yazar": "0x10550fd6",
+  "yeni_ebx": "0xa325898e",
+  "delta": "0x168894",
+  "fetch_insn": 141220202,
+  "fetch_ea": "0x1070ebc6",
+  "fetch_d": "0xbf42246c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220254,
+  "yazar": "0x105959bc",
+  "yeni_ebx": "0x5cc20910",
+  "delta": "0xffe7809e",
+  "fetch_insn": 141220232,
+  "fetch_ea": "0x1070ebca",
+  "fetch_d": "0x14043540",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220279,
+  "yazar": "0x107836b0",
+  "yeni_ebx": "0x5cc20924",
+  "delta": "0x34",
+  "fetch_insn": 141220265,
+  "fetch_ea": "0x1070ebce",
+  "fetch_d": "0x41",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141220292,
+  "yazar": "0x10b980e3",
+  "yeni_ebx": "0x5cc22ca0",
+  "delta": "0x2584",
+  "fetch_insn": 141220282,
+  "fetch_ea": "0x1070ebcf",
+  "fetch_d": "0x10e40efe",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220311,
+  "yazar": "0x1059e4ce",
+  "yeni_ebx": "0x5cc22cb8",
+  "delta": "0x18",
+  "fetch_insn": 141220296,
+  "fetch_ea": "0x1070ebd3",
+  "fetch_d": "0x48",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141220334,
+  "yazar": "0x10597f4a",
+  "yeni_ebx": "0x5cca74ba",
+  "delta": "0x85802",
+  "fetch_insn": 141220318,
+  "fetch_ea": "0x1070ebd4",
+  "fetch_d": "0xa3c100b9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220388,
+  "yazar": "0x105386fa",
+  "yeni_ebx": "0xa339f207",
+  "delta": "0xfff386bd",
+  "fetch_insn": 141220366,
+  "fetch_ea": "0x1070ebd8",
+  "fetch_d": "0xeb4bf96c",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220411,
+  "yazar": "0x1055c38f",
+  "yeni_ebx": "0xa339f233",
+  "delta": "0x34",
+  "fetch_insn": 141220399,
+  "fetch_ea": "0x1070ebdc",
+  "fetch_d": "0x56",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141220427,
+  "yazar": "0x105daacc",
+  "yeni_ebx": "0xa339d740",
+  "delta": "0x2573",
+  "fetch_insn": 141220415,
+  "fetch_ea": "0x1070ebdd",
+  "fetch_d": "0xef1feae9",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220476,
+  "yazar": "0x1072a71c",
+  "yeni_ebx": "0xa325c9f3",
+  "delta": "0x1c1eb3",
+  "fetch_insn": 141220451,
+  "fetch_ea": "0x1070ebe1",
+  "fetch_d": "0x1bc49aee",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141220502,
+  "yazar": "0x1063fdc4",
+  "yeni_ebx": "0xa325c9cf",
+  "delta": "0x3c",
+  "fetch_insn": 141220489,
+  "fetch_ea": "0x1070ebe5",
+  "fetch_d": "0xa0",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141220519,
+  "yazar": "0x10aa7117",
+  "yeni_ebx": "0xa3129275",
+  "delta": "0x375bba",
+  "fetch_insn": 141220506,
+  "fetch_ea": "0x1070ebe6",
+  "fetch_d": "0x307e1815",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141306990,
+  "yazar": "0x1062ace0",
+  "yeni_ebx": "0x5cdeb403",
+  "delta": "0xffcc2676",
+  "fetch_insn": 141306979,
+  "fetch_ea": "0x1070ebea",
+  "fetch_d": "0x6dcd6bf6",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307010,
+  "yazar": "0x107589e0",
+  "yeni_ebx": "0x5cdeb40b",
+  "delta": "0x8",
+  "fetch_insn": 141306996,
+  "fetch_ea": "0x1070ebee",
+  "fetch_d": "0xef",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141307040,
+  "yazar": "0x1059a7d1",
+  "yeni_ebx": "0x5c9c44e8",
+  "delta": "0x42f0e3",
+  "fetch_insn": 141307018,
+  "fetch_ea": "0x1070ebef",
+  "fetch_d": "0x23ffcc7a",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307073,
+  "yazar": "0x10bbb7b6",
+  "yeni_ebx": "0x91177cd7",
+  "delta": "0xcd8b383f",
+  "fetch_insn": 141307052,
+  "fetch_ea": "0x1070ebf3",
+  "fetch_d": "0xc7918bf3",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307096,
+  "yazar": "0x10543524",
+  "yeni_ebx": "0x6ee15662",
+  "delta": "0xfff62ab5",
+  "fetch_insn": 141307081,
+  "fetch_ea": "0x1070ebf7",
+  "fetch_d": "0x6d515a4b",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307126,
+  "yazar": "0x10aea58c",
+  "yeni_ebx": "0x7e9382da",
+  "delta": "0x1072d4b8",
+  "fetch_insn": 141307107,
+  "fetch_ea": "0x1070ebfb",
+  "fetch_d": "0x31dd0c97",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307152,
+  "yazar": "0x10577cc4",
+  "yeni_ebx": "0x7e9db996",
+  "delta": "0xe3b4c",
+  "fetch_insn": 141307134,
+  "fetch_ea": "0x1070ebff",
+  "fetch_d": "0x6cc53c47",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307184,
+  "yazar": "0x10bce0cd",
+  "yeni_ebx": "0x7e9db98e",
+  "delta": "0x18",
+  "fetch_insn": 141307165,
+  "fetch_ea": "0x1070ec03",
+  "fetch_d": "0x7e",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141307210,
+  "yazar": "0x105ae899",
+  "yeni_ebx": "0x8105a8f4",
+  "delta": "0xff98117a",
+  "fetch_insn": 141307191,
+  "fetch_ea": "0x1070ec04",
+  "fetch_d": "0x51b133",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307258,
+  "yazar": "0x1077222b",
+  "yeni_ebx": "0x81186491",
+  "delta": "0x1dcc65",
+  "fetch_insn": 141307238,
+  "fetch_ea": "0x1070ec08",
+  "fetch_d": "0x39f673ea",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307285,
+  "yazar": "0x10bc5115",
+  "yeni_ebx": "0x8118648d",
+  "delta": "0x1c",
+  "fetch_insn": 141307270,
+  "fetch_ea": "0x1070ec0c",
+  "fetch_d": "0xda",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141307307,
+  "yazar": "0x10770194",
+  "yeni_ebx": "0x7ee953e7",
+  "delta": "0xfff1376a",
+  "fetch_insn": 141307291,
+  "fetch_ea": "0x1070ec0d",
+  "fetch_d": "0xdc204456",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307339,
+  "yazar": "0x10aebf3d",
+  "yeni_ebx": "0x811e8cf4",
+  "delta": "0xfff7df13",
+  "fetch_insn": 141307323,
+  "fetch_ea": "0x1070ec11",
+  "fetch_d": "0xa1f77692",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307381,
+  "yazar": "0x10adcfb7",
+  "yeni_ebx": "0x8151b8c4",
+  "delta": "0x4f3430",
+  "fetch_insn": 141307357,
+  "fetch_ea": "0x1070ec15",
+  "fetch_d": "0x3b7a95b2",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307403,
+  "yazar": "0x10bc9af2",
+  "yeni_ebx": "0x8151b8c8",
+  "delta": "0xc",
+  "fetch_insn": 141307392,
+  "fetch_ea": "0x1070ec19",
+  "fetch_d": "0x83",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141307423,
+  "yazar": "0x10bc9b32",
+  "yeni_ebx": "0x81410e18",
+  "delta": "0x10b6d0",
+  "fetch_insn": 141307408,
+  "fetch_ea": "0x1070ec1a",
+  "fetch_d": "0xfde74312",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307462,
+  "yazar": "0x10b4b7c4",
+  "yeni_ebx": "0x7eba77b3",
+  "delta": "0xfffb79ab",
+  "fetch_insn": 141307444,
+  "fetch_ea": "0x1070ec1e",
+  "fetch_d": "0x36877b7e",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307485,
+  "yazar": "0x10a9cf65",
+  "yeni_ebx": "0x7eba77a3",
+  "delta": "0x10",
+  "fetch_insn": 141307472,
+  "fetch_ea": "0x1070ec22",
+  "fetch_d": "0xf9",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141307501,
+  "yazar": "0x105c00c6",
+  "yeni_ebx": "0x814cacb2",
+  "delta": "0xfff6db11",
+  "fetch_insn": 141307487,
+  "fetch_ea": "0x1070ec23",
+  "fetch_d": "0x2c61ce78",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307530,
+  "yazar": "0x10aed799",
+  "yeni_ebx": "0x8142df61",
+  "delta": "0xe73d3",
+  "fetch_insn": 141307514,
+  "fetch_ea": "0x1070ec27",
+  "fetch_d": "0x8d0b0fc4",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307572,
+  "yazar": "0x10758ca3",
+  "yeni_ebx": "0x7edfd2a7",
+  "delta": "0xff9d0dc6",
+  "fetch_insn": 141307551,
+  "fetch_ea": "0x1070ec2b",
+  "fetch_d": "0x35b7096f",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307598,
+  "yazar": "0x1059967f",
+  "yeni_ebx": "0x7edfd28b",
+  "delta": "0x2c",
+  "fetch_insn": 141307582,
+  "fetch_ea": "0x1070ec2f",
+  "fetch_d": "0xe8",
+  "fetch_boyut": 1
+ },
+ {
+  "insn": 141307616,
+  "yazar": "0x105996b6",
+  "yeni_ebx": "0x7e8f11db",
+  "delta": "0x50c350",
+  "fetch_insn": 141307602,
+  "fetch_ea": "0x1070ec30",
+  "fetch_d": "0xc21ca951",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307656,
+  "yazar": "0x10acf94a",
+  "yeni_ebx": "0x8128c1c0",
+  "delta": "0xffa7d01b",
+  "fetch_insn": 141307636,
+  "fetch_ea": "0x1070ec34",
+  "fetch_d": "0xcbac293d",
+  "fetch_boyut": 4
+ },
+ {
+  "insn": 141307683,
+  "yazar": "0x10ba124a",
+  "yeni_ebx": "0x8128c1fc",
+  "delta": "0x3c",
+  "fetch_insn": 141307670,
+  "fetch_ea": "0x1070ec38",
+  "fetch_d": "0x93",
+  "fetch_boyut": 1
+ }
+]

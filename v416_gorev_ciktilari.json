@@ -1,0 +1,50 @@
+{
+ "gorev_1_dosya_operasyonu": {
+  "arsiv_envanter": "archive.org metin2-clients: 128 dosya (metadata API) · 2023-12-26 TAM SET keşfi: 8 parça + stub",
+  "engel": "ikili indirme sandbox-ağ politikası (HTTP:000 yeniden teyit) · UC 7. kez oturum duvarı",
+  "operator_listesi": [
+   "HİDEF #1: archive.org/download/metin2-clients/BR/Metin2_Brasil_v23/ — 8 parça Metin2_SetupFull_20231226-1a..3b.bin (~2,29 GB; MD5'li — örn 1a: 4c39218f04540385544a8efcfbceddf0) + stub 586.362 B",
+   "unknowncheats downloads.php?do=file&id=40993 (mobware-metin2.dll ORİJİNAL adayı)",
+   "archive.org/download/metin2-clients/GF 2015.07/ — 16 dil gflive tam istemcisi (~1,3 GB; örn TR: b29e09d325fc79c8992d64640332b051)"
+  ]
+ },
+ "gorev_2_sing_yuruyusu": {
+  "adim_cikarimi": "v416_2a — 820 adım · 819 akış-içi fetch · XOR zinciri birebir",
+  "motor": "v416_2b — delta 819/819 · k=0x8128c1fc birebir · iz-geçişli 29/29",
+  "etki_haritasi": "v416_2c — 819/819 etkili · REKEY 0 · kısmi-EBX 819 · uzay 2606B",
+  "sertifika": "v416s1/s2 MEMPATCH — 19/19 ve 7/7 yörünge birebir",
+  "cikti": [
+   "v416_2a_sing_yuruyus.json",
+   "v416_2b_sing_boru_programlari.json",
+   "v416_2b_sing_dogrulama.json",
+   "v416_2c_sing_etki_haritasi.json",
+   "v416s1_ongoru.json",
+   "v416s2_ongoru.json",
+   "v416_s12_gercek_ongoru.json",
+   "v416_2d_yorunge_kanit.json"
+  ]
+ },
+ "gorev_3_makine_bolge_fazi": {
+  "mob": "iki-yuvalı yığın makinesi ([ebp]/[ebp+4]; NOR/ADD) · son=bas+boyut · paramlar hesaplanır (gömülü değil)",
+  "sing": "yürüyüş-içi üretim (bas/boyut dispatch sitelerinde) + CRC-32 döngü anatomisi",
+  "cikti": [
+   "v416_3a_param_zinciri.json",
+   "v416_3b_zincir_derin.json"
+  ]
+ },
+ "gorev_4_ucbayt": {
+  "inis_modeli": "Y293 — 360/360 + m3 343/343 + çöküş adresi birebir",
+  "pozitif_kontrol": "m1 tek hit olarak bulundu",
+  "ana_tarama": "BEKLENİYOR",
+  "cikti": [
+   "v416_4b_ucbayt_sonuc.json"
+  ]
+ },
+ "gorev_5_sing_aynasi": {
+  "determinizm": "753/753 çapraz-koşu birebir (s3-s4)",
+  "kayit_grameri": "MOB≡SING 5-bayt kayıt ailesi",
+  "cikti": [
+   "v416_5a_gecis_ayna.json"
+  ]
+ }
+}

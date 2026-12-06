@@ -1,0 +1,25 @@
+{
+ "zemin": {
+  "adim": 819,
+  "k": "0x8128c1fc",
+  "birebir": true
+ },
+ "s1": {
+  "yama": "0x1070ec23: 0x78→0x5a (direktif 0x22, XOR semantiği)",
+  "yurunru_birebir": "19/19",
+  "tumetilen_keylog": 19,
+  "k_motor_uzantisi": "0x31244e6",
+  "ilk_fark_adim": 812,
+  "farklar": [],
+  "anlami": "motor, yamalı yürüyüşte çöküş/donma noktasına kadar emülatörle satır-satır birebir; k-uzantısı = dondurulmuş pencerenin ötesi motor öngörüsü"
+ },
+ "s2": {
+  "yama": "0x1070ec00: 0x3c→0x5a (direktif 0x66, XOR semantiği)",
+  "yurunru_birebir": "7/7",
+  "tumetilen_keylog": 7,
+  "k_motor_uzantisi": "0xd2de0f0d",
+  "ilk_fark_adim": 800,
+  "farklar": [],
+  "anlami": "motor, yamalı yürüyüşte çöküş/donma noktasına kadar emülatörle satır-satır birebir; k-uzantısı = dondurulmuş pencerenin ötesi motor öngörüsü"
+ }
+}

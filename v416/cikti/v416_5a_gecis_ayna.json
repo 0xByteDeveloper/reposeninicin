@@ -1,0 +1,22 @@
+{
+ "mob_tablo": {
+  "aralik": "[0x10741180, 0x10741310)",
+  "boyut_bayt": 400,
+  "kayit_yapisi": "80 × 5B (dword+byte)",
+  "yuruyus_sayisi": 199,
+  "sabit_fonksiyon": "199/199 üç-katman özdeş (V415)",
+  "rol": "bölge-geçiş dispatch programı (sabit)"
+ },
+ "sing_akis": {
+  "aralik": "[0x1070e1ff, 0x1070ec3e)",
+  "boyut_bayt": 2623,
+  "kayit_yapisi": "~524 × 5B karışık (dword+byte / dword-dizileri)",
+  "yuruyus_sayisi": 1,
+  "adim_sayisi": 820,
+  "sabit_fonksiyon": "753/753 çapraz-koşu birebir (s3-s4) + motor 819/819",
+  "rol": "anahtar takvimi + dispatch + param üretimi (yürüyüş-içi)"
+ },
+ "ortak_aile": "5-bayt kayıtlar · statik imaj baytları · delta→anahtar+VIP çift-besleme",
+ "fark": "MOB ayrık fazlar (yürüyüş→makine→bölge-fazı) · SING yürüyüş-içe-dökümlü",
+ "bolge_uretim": "her iki DLL: paramlar HESAPLANIR (gömülü değil) — T3 devirtü"
+}

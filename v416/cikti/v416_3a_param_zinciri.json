@@ -1,0 +1,108 @@
+{
+ "boyut_0x4559": {
+  "param": "0x4559",
+  "uretim": "#551,260 @0x1059f405 and ecx,eax",
+  "girdi_zinciri": [
+   {
+    "deger": "0xa08f1a82",
+    "izde_ilk": {
+     "insn": 549362,
+     "kol": "ecx",
+     "eip": "0x10bb1713",
+     "yazar_eip": "0x10bb1711",
+     "yazar_insn": 549361
+    },
+    "oku_olay_say": 1,
+    "oku_ilk": [
+     551252,
+     "0x2f7b54",
+     "0x1059f3f3"
+    ]
+   },
+   {
+    "deger": "0x5f70a024",
+    "izde_ilk": {
+     "insn": 549160,
+     "kol": "ecx",
+     "eip": "0x105c2775",
+     "yazar_eip": "0x105c2773",
+     "yazar_insn": 549159
+    },
+    "oku_olay_say": 1,
+    "oku_ilk": [
+     551256,
+     "0x2f7b58",
+     "0x1059f3fd"
+    ]
+   }
+  ]
+ },
+ "crc_0xba42e463": {
+  "param": "0xba42e463",
+  "uretim": "#552,959 @0x106db47f (mov [ebp+4],ecx)",
+  "girdi_zinciri": [
+   {
+    "deger": "0xba52f7f7",
+    "izde_ilk": {
+     "insn": 552955,
+     "kol": "ecx",
+     "eip": "0x106db475",
+     "yazar_eip": "0x106db473",
+     "yazar_insn": 552954
+    },
+    "oku_olay_say": 0,
+    "oku_ilk": null
+   },
+   {
+    "deger": "0xffefec6b",
+    "izde_ilk": {
+     "insn": 552956,
+     "kol": "eax",
+     "eip": "0x106db477",
+     "yazar_eip": "0x106db475",
+     "yazar_insn": 552955
+    },
+    "oku_olay_say": 0,
+    "oku_ilk": null
+   }
+  ]
+ },
+ "bas_0x105d9984": {
+  "param": "0x105d9984",
+  "uretim": "#556,432 @0x105da89a (mov [ebp+4],ecx)",
+  "girdi_zinciri": [
+   {
+    "deger": "0x5d9984",
+    "izde_ilk": {
+     "insn": 547767,
+     "kol": "ecx",
+     "eip": "0x105c5972",
+     "yazar_eip": "0x105c5970",
+     "yazar_insn": 547766
+    },
+    "oku_olay_say": 9,
+    "oku_ilk": [
+     547855,
+     "0x2f7b58",
+     "0x1075038f"
+    ]
+   },
+   {
+    "deger": "0x10000000",
+    "izde_ilk": {
+     "insn": 29312,
+     "kol": "ecx",
+     "eip": "0x1078a25d",
+     "yazar_eip": "0x1078a25b",
+     "yazar_insn": 29311
+    },
+    "oku_olay_say": 145,
+    "oku_ilk": [
+     29443,
+     "0x2f7b54",
+     "0x10b49855"
+    ]
+   }
+  ]
+ }
+}

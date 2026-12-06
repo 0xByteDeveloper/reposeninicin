@@ -1,0 +1,18 @@
+{
+ "adim": 819,
+ "temiz_adim": 697,
+ "toplam_uyumsuzluk": 381,
+ "delta_keylog_eslesme": 819,
+ "k_hesap": "0x8128c1fc",
+ "k_beklenen": "0x8128c1fc",
+ "birebir": true,
+ "iz_gecisi_talimat": 36,
+ "iz_gecisi_aile": {
+  "shld": 1,
+  "adc": 16,
+  "sbb": 6,
+  "rcr": 7,
+  "shrd": 6
+ },
+ "stale_adim": 818
+}

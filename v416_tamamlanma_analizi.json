@@ -1,0 +1,64 @@
+{
+ "mob": 79.5,
+ "sing": 70.4,
+ "genel": 75.9,
+ "v415_karsilastirma": {
+  "MOB": 79.3,
+  "SING": 69.6,
+  "GENEL": 75.4
+ },
+ "mob_bilesen": [
+  {
+   "bilesen": "SVM gramer",
+   "agirlik": 8,
+   "v415": 96,
+   "v416": 97,
+   "not": "iniş modeli (Y293): dispatch = kapalı yineleme; delta→VIP beslemesi tam formül"
+  },
+  {
+   "bilesen": "Statik üretim",
+   "agirlik": 4,
+   "v415": 72,
+   "v416": 74,
+   "not": "T3: üretim makinesi ISA çözüldü (iki-yuvalı yığın; NOR/ADD); paramlar HESAPLANIR — mekanizma kapalı"
+  },
+  {
+   "bilesen": "Atıf",
+   "agirlik": 5,
+   "v415": 96,
+   "v416": 97,
+   "not": "iniş modeli + pozitif-kontrollü tarayıcı kuruldu; kısıtlı tarama (gözlenen-site) 0 hit / 5,13M şerit-adım; kesin tarama (imaj-içi, süper-set) sürüyor"
+  }
+ ],
+ "sing_bilesen": [
+  {
+   "bilesen": "Kapı (NtRaiseHardError)",
+   "agirlik": 4,
+   "v415": 95,
+   "v416": 100,
+   "not": "KAPANDI: yürüyüş 820 adım tam model + k birebir + çift MEMPATCH sertifikası (v416_2d bağımsız teyit 19/19+7/7)"
+  },
+  {
+   "bilesen": "SVM 6.509 adım",
+   "agirlik": 8,
+   "v415": 90,
+   "v416": 93,
+   "not": "yürüyüş-içi param üretimi + CRC-32 döngü anatomisi + 753/753 determinizm"
+  },
+  {
+   "bilesen": "Tanımlayıcı akışlar",
+   "agirlik": 5,
+   "v415": 53,
+   "v416": 58,
+   "not": "geçiş aynası: kayıt grameri ailesi (5B) iki DLL'de ortak + 197 bölge karşılaştırma zemini"
+  },
+  {
+   "bilesen": "Atıf",
+   "agirlik": 5,
+   "v415": 88,
+   "v416": 90,
+   "not": "v415 motoru SING'e transfer edildi; takvim diyalekti karakterize (REKEY 0, tam-geçmişli)"
+  }
+ ],
+ "model_notu": "başlık = Σ(ağırlık×puan)/Σağırlık — V415 modeliyle süreklilik (MOB Σ104 · SING Σ99); yeni bileşen eklenmedi, mevcut bileşenler güncellendi"
+}

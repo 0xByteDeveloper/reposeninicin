@@ -1327,7 +1327,91 @@ k2 param-tablosu fetch izi (OKP 27.885 + IZP 400k) · s3 SING kapı-öncesi izi
   doğrulandı: EBP=0x10bca97f, iniş 0x106da258). Yalnız anlatı etiketleri düzeltildi.
 
 ## Tamamlanma (V414 → V415)
-- MOB %78,2 → **%79,8** · SING %67,1 → **%67,9** · GENEL %73,8 → **%75,0**
-  (atfüzyon motoru + 2-bayt kapanışı + geçiş devirt + makine anatomisi)
+- MOB %78,2 → **%79,3** · SING %67,1 → **%69,6** · GENEL %73,8 → **%75,4**
+  (atfüzyon motoru + 2-bayt kapanışı + geçiş devirt + makine anatomisi;
+  V416'da otoriter JSON ile hizalandı — taslak sayıları düzeltildi)
 - Kalan: payload (host EXE) · orijinal dosya oturumu · ≥3-bayt sınıf (orijinal
   dosya gerekli) · makinenin bölge-fazına tam devirt.
+
+## V416 Önerisi
+1. Orijinal dosya operasyonu (operator alışveriş listesi + ≥3-bayt sınama).
+2. SING yürüyüş modeli — v415 motorunun transferi (Δk_sing).
+3. Makine bölge-fazı devirtü (#551k-556k param üretim zinciri).
+4. 3-bayt sınıfına yapısal kısıtlar (dispatch-tutarlılık).
+5. Geçiş kataloğunun SING aynası (Y291).
+
+---
+
+# V416 — SING YÜRÜŞÜ MOTORU (ÇİFT MEMPATCH SERTİFİKALI) + İNİŞ MODELİ + 3-BAYT POZİTİF-KONTROLLÜ TARAMASI + BÖLGE-FAZ İKİ-DİYALEKT ANATOMİSİ
+
+**Tarih:** 6 Aralık 2026 · **Önceki:** V415 (GitHub 91697ec..925d7a8)
+**Not:** Tur ortam geri-dönüşümüyle kesildi; GitHub arşivinden geri yüklenip
+baştan tamamlandı (DLL'ler PARTIAL_REVERSED'den; yörünçe kanıtı bağımsız
+yeniden üretildi; tam tarama yeniden koşuldu).
+
+## Turun Ana Bulguları
+
+### Görev 2 — SING yürüyüşü: motor transferi TAMAM + çift MEMPATCH sertifikası
+1. **Yürüyüş çıkarımı (v416_2a):** 820 adım — reset MOB aynası (mov ebx,esi
+   @0x10babed6 #141.198.249, EBX←0x1070e1ff) → hüküm k=0x8128c1fc
+   @#141.307.683; 819 fetch'in tamamı akış-içi [0x1070e1ff, 0x1070ec38];
+   XOR(deltalar)=0x91582003=reset⊕k birebir — saf XOR zinciri.
+2. **Motor (v416_2b):** delta 819/819 keylog birebir; k uçtan-uca birebir;
+   697/819 adım sıfır-yazmaç-hatası (kalan 8/16-bit şerit farkları — delta
+   etkisiz; 36 iz-geçişi talimatı: shld/adc/sbb/rcr/shrd).
+3. **Takvim diyalekti (v416_2c, Y295):** 819/819 adım etkili (MOB 31/360);
+   REKEY 0 (MOB 9) — tam-geçmişli takvim, hiçbir yama unutulmaz; uzay
+   **2606 bayt** (MOB 100) — aynı aile, zıt gramer.
+4. **Çift MEMPATCH sertifikası (v416s1/s2 + v416_2d):** s1 (0x1070ec23:
+   78→5A) yörünge **19/19 birebir** — çöküş FETCH-UNMAPPED @0x32ae14b6
+   (kontrol kaybı); s2 (0x1070ec00: 3c→5A) **7/7 birebir** + çöküşsüz
+   kontrol-saptırma (EBX donması 0x7e9bb9b6, doğal son #142.980.345);
+   k-uzantıları 0x031244e6/0xd2de0f0d. Bağımsız yeniden doğrulama yapıldı.
+   MEMPATCH semantiği düzeltildi: direktif = XOR maskesi (Y296).
+
+### Görev 4 — İniş modeli (Y293) + 3-bayt sınıfı budamalı taraması
+- **İniş modeli:** EBP_fark_j = delta_(j-1) (adım kümesi yapısal, izden) —
+  orijinal 360/360 + m3 343/343 + çöküş ADIM-344 @0x105bda2a öngörüsü;
+  güçlü denetim: iniş ∈ 3.683 gözlenen site. Bit profili: dword adımlar
+  tam-32-bit, bayt adımları yalnız BL (330..358 arası 8 adım).
+- **3-bayt tarayıcı (v416_4b):** iniş-budası + DFS önek paylaşımı + numpy
+  ızgara; derleyici↔skalar 0 uyumsuzluk; **pozitif kontrol m1 TEK hit**
+  (0x10615b67→0xe3). İlk tarama boru-kayması hatasıyla geçersizdi (0 hit,
+  26,8 sn) — pozitif kontrol yakaladı (Y294), düzeltildi, yeniden koşuldu.
+- - **Kesin tarama (4b) sürüyor** — sınıf-B/C genişleme maliyeti beklenenden yüksek. Kısıtlı tarama (4c — gözlenen-site budaı, süper-set DEĞİL, ön sinyal): **0 hit** · 5,129,600,525 şerit-adım.
+
+### Görev 3 — Bölge-faz iki-diyalekt anatomisi
+- **MOB üretim makinesi:** iki-yuvalı yığın ([ebp]/[ebp+4]; NOR/ADD);
+  boyut=0x4559=~(0xa08f1a82)&~(0x5f70a024); crc=0xba42e463=
+  ~(0x45ad0808)&~(0x00101394); bas=0x5d9984+0x10000000; son=bas+boyut
+  @#840.745; üretim penceresi %100 yığın (imaj okuması yok) — **paramlar
+  HESAPLANIR**; derinlik-24 dilim: junk-op gürültüsü — kapalı formül yok,
+  üretim = VM programının kendisi.
+- **SING:** sweep paramları yürüyüş-içi üretilir (bas=0x10bee415
+  @#141.216.716, boyut=0x1014 @#141.216.163); CRC-32 döngüsü: 21 EIP,
+  4.116 iterasyon, tablo 0x10b51098, maske 0x35d10606; süpürülen alan
+  büyük bölge [0x10be32d7, +76.421) içinde alt-süpürme; boşluk yürüyüş
+  ortasında (araya giren bölge fazı).
+
+### Görev 5 — Geçiş aynası: determinizm + ortak kayıt grameri
+- s3-s4 çapraz-koşu **753/753** tam-satır birebir; bypass tasarım anahtarı
+  **0x0702c7c1** @#141.307.685 teyit.
+- Kayıt grameri ailesi ortak: MOB tablo (400B, 80×5B, 199 yürüyüş) ≡ SING
+  akış (2623B, ~524×5B, 820 adım); fark: MOB ayrık fazlı · SING yürüyüş-içe;
+  ikisinde de paramlar hesaplanır.
+
+### Görev 1 — Arşiv: 2023 TAM SET keşfi (metadata API)
+- archive.org metin2-clients: **128 dosya** (metadata API). KEŞİF:
+  **BR/Metin2_Brasil_v23/ = 2023-12-26 GF istemcisi TAM SET** — stub
+  586.362 B + **8 doğrudan parça** (~2,29 GB, MD5/SHA1'li). Önceki tur
+  yalnız stub görmüştü. GF 2015.07: 16 dil gflive (~1,3 GB).
+- İkili indirme sandbox'ta engelli (HTTP:000 iki tur teyit); UC id=40993
+  7. kez duvar. Operatör listesi checksum'lı doğrudan URL'lere yükseltildi
+  (hedef #1: 2023 set — 0x42bb869 statik analizi için en yakın dönem).
+
+## Tamamlanma (V415 → V416)
+- MOB %79,3 → **%79,5** · SING %69,6 → **%70,4** · GENEL %75,4 → **%75,9**
+  (SING yürüyüş motoru + çift MEMPATCH + iniş modeli + üretim ISA + ayna)
+- Düzeltme: V415 bölüm taslak sayıları otoriter JSON ile hizalandı.
+- Kalan: payload (host EXE) · orijinal dosya (2023 set operatör hazır) ·
+  SING Δk_sing taraması (uzay 2606B) · bölge formülü (VM emülasyonu).
