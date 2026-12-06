@@ -1,0 +1,46 @@
+motor: MOB imajı + overlay 0x10be804f→0x09
+yazma olayı: 46,847 · okuma olayı: 44,604
+beklenen commit (1M sonrası): 13 crc · 13 0xffbc
+tohum: yazma-tekrarı 512 bayt · okuma-ilk 4 bayt · 0 sn
+iz: 1,000,000 satır atlandı → #N0 (eip=0x10721d6d) · 2 sn
+#1,199,999 · eşleşme 200,000 · sapma 0 · commit 90 · 11 sn
+#1,399,999 · eşleşme 400,000 · sapma 0 · commit 193 · 20 sn
+#1,599,999 · eşleşme 600,000 · sapma 0 · commit 450 · 29 sn
+#1,799,999 · eşleşme 800,000 · sapma 0 · commit 450 · 37 sn
+#1,999,999 · eşleşme 1,000,000 · sapma 0 · commit 522 · 46 sn
+#2,199,999 · eşleşme 1,200,000 · sapma 0 · commit 540 · 54 sn
+#2,399,999 · eşleşme 1,400,000 · sapma 0 · commit 540 · 63 sn
+#2,599,999 · eşleşme 1,600,000 · sapma 0 · commit 540 · 72 sn
+#2,799,999 · eşleşme 1,800,000 · sapma 0 · commit 540 · 80 sn
+#2,999,999 · eşleşme 2,000,000 · sapma 0 · commit 540 · 90 sn
+#3,199,999 · eşleşme 2,200,000 · sapma 0 · commit 953 · 98 sn
+#3,399,999 · eşleşme 2,400,000 · sapma 0 · commit 1170 · 108 sn
+#3,599,999 · eşleşme 2,600,000 · sapma 0 · commit 1170 · 116 sn
+#3,799,999 · eşleşme 2,800,000 · sapma 0 · commit 1170 · 126 sn
+
+===== SONUÇ (134 sn · 2,999,999 talimat) =====
+  1M-1.5M               : 500,000/500,000 birebir
+  1.5M-2M               : 500,000/500,000 birebir
+  2M-2.5M               : 500,000/500,000 birebir
+  2.5M-3M               : 500,000/500,000 birebir
+  3M-3.34M(yazma-ufku)  : 340,000/340,000 birebir
+  3.34M+(öğütme)        : 659,999/659,999 birebir
+API kapısı: 0 (beklenen 0) · rdtsc: 0 (beklenen 0) · fs-TEB: 0 · tohum-boşluğu: 83
+çözümsüz sapma: 0 · kod-fark adayı: 0
+
+BÖLGE COMMIT DOĞRULAMASI (5-16):
+  crc: 13/13 · 0xffbc dizisi eşleşti: True
+   insn 1,030,390: 0x9088cb2c ✓
+   insn 1,356,417: 0xb4954996 ✓
+   insn 1,396,044: 0xffffffff ✓
+   insn 1,435,751: 0xcaf5bc0f ✓
+   insn 1,477,554: 0x8b5cdefe ✓
+   insn 1,968,125: 0xd675ed38 ✓
+   insn 3,018,904: 0x80542708 ✓
+   insn 3,058,595: 0xc6849549 ✓
+   insn 3,098,110: 0xbf20f499 ✓
+   insn 3,137,881: 0xea532b86 ✓
+   insn 3,177,572: 0x4108f219 ✓
+   insn 3,253,423: 0xc4081fa2 ✓
+   insn 3,294,058: 0x610f767 ✓
+→ v421_3a_mob_1m4m.json
