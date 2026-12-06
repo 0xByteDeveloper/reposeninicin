@@ -4243,83 +4243,81 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: türetilmiş tablolar ham günlükten en az bir kez değer-düzeyinde
   geri doğrulanır; türetilmiş veri hata taşıyabilir.
 
-## YÖNTEM Y315 — KARDEŞ-PAYLAŞIMI (2D) MOTOR MİMARİSİ (V419)
-- Tarama motorunun maliyeti YERİ ve ŞEKLİYLE ölçülür (faz profili): vektör
-  çağrı SAYISI × çağrı başına lane — maliyet ~41 çağrıda toplanıyorsa
-  problem İÇ-döngü değil, ÖLÜ ŞERİT MATERIALİZASYONU'dur.
-- Mimari: (1) doğrudan-v (bayt matrisi yok — temel u32 + yama sütunları);
-  (2) grup sabitleri (pos1/pos2/p3 → geçerlilik SKALER); (3) doğum kafesi
-  [ebeveyn×255] 2D yayın — ilk inişe dek, ölüler kafeste ayıklanır,
-  sağkalanlar resume-durumlu kuyruklanır; (4) bayrak-canlılık (statik
-  ters-tarama — ölü yazmalar atlanır).
-- Kanıt (V419): calistir_v 819/819 · birim 0x1070e213 10/10 bit-exact ·
-  birim 0x1070e219 7/7 (546.456 c3-biten'li zengin birim) · pozitif kontrol
-  TEK hit + j_dogum=818 kenar-durum. Uç hızlar 1,44-3,9×.
-- Ders: bit-exact doğrulama, YENİ motorla eski motorun KONTROL-NOKTASI
-  satır delta'ları üzerinde yapılır (lane/fork/biten alanları deterministik —
-  tek lane farkı bile uyumsuzluk).
+## YÖNTEM Y324 — TANIMSIZ-BAYRAK ÖLÇÜMÜ TAM MATRİS ŞARTI (V420)
+- Tanımsız-bölge bayrak semantiği ölçümü eksik örneklenirse "emülatör ≠ iz"
+  yanılgısı üretir: V418-#9 bsf/bsr için CF=0 doğru ama 'PF/SF de sıfır'
+  genellemesi yalnız tek-parite alt-baytlı kaynaklarla test edilmişti;
+  Y321 buna dayanarak 'gerçek CPU ayrılıyor' dedi — izler unicorn'ün KENDİ
+  ürünü olduğundan bu imkânsızdı.
+- Kanıt (V420-2b/2c): unicorn bsf/bsr bayrakları MANTIK-işlem modeliyle
+  KAYNAK üzerinden kurar (PF=çift-parite(kaynak&0xFF) · SF=kaynak-MSB ·
+  ZF=(kaynak==0) · CF=OF=AF=0 · kaynak=0'da hedef korunur) — 24 nokta;
+  iz-pinleri 10/10 (3 PF + 7 SF).
+- Ders: 'emülatör izden ayrılıyor' iddiasından ÖNCE (a) izin üreticisi kim,
+  (b) ölçüm matrisi tüm değer sınıflarını kapsıyor mu, (c) iz-pinindeki
+  operand değerleri doğru okundu mu — üçü denetlenir.
 
-## YÖNTEM Y316 — SAYAÇ-GERİ-YÜKLEME HIZ TUZAĞI (V419)
-- Kontrol-noktasından sürdülen taramada ISTAT lane sayacı geri yüklenir:
-  'toplam_lane / oturum_süresi' GERİ-YÜKLENEN kısmı da bölerek hızı ŞİŞİRİR.
-- Kanıt (V419): s0 log'u 6,05e7/sn gösteriyordu; gerçek oturum-hızı yalnız
-  YENİ birimlerin lane ARTIŞINDAN 1,49e7/sn çıktı (geliştirme işlerinin
-  CPU paylaşımı da ayrı kirlilik kaynağı — temiz pencerede ölçülür).
-- Ders: hız iddiası yalnız temiz pencerede, yalnız delta'lardan.
+## YÖNTEM Y325 — İZ-PİNİ OPERAND OKUMA DOĞRULAMASI (V420)
+- Y321'deki 'di=0x6da8' ESP değerinden okunmuştu (doğrusu di=0x6b36, EDI'daki
+  dönüş adresi) — hipotez adayları (16-bit kaynak paritesi) yanlış değere
+  kurulmuştu; doğru değerle tek sağ kalan aday kaynak-DÜŞÜK-BAYT paritesi
+  oldu.
+- Kanıt (V420-2a): pin tarayıcı her iki değeri de hipotez bataryasında
+  sınadı — 0x6da8 16-bit paritesi 'uyumlu' görünüyordu (çift→PF=1 ✓) ama
+  gerçek kaynak 0x6b36 idi (16-bit paritesi tek → elenir; düşük-bayt
+  0x36 çift → PF=1 ✓).
+- Ders: iz-pininden operand türetirken yazmaç-SLOTLARI tek tek doğrulanır
+  (satır formatı: eip eax ebx ecx edx esi edi esp ebp — EDI 7., ESP 8.);
+  komşu sütun değeri yanlış hipotez ailesi besler.
 
-## YÖNTEM Y317 — FİZİBİLİTE MODELI KALİBRASYON ZORUNLULUĞU (V419)
-- Ağaç-maliyet modeli (kohort-DP) bir ALT-BÜTÇEDE ÖLÇÜMLE kalibre edilmeden
-  üst-bütçe projeksiyonuna GÜVENİLMEZ (V418 Y306 dersinin MOB uygulaması).
-- Kanıt (V419): MOB B=3 model 3,193e11 vs ölçüm 9,679e10 → oran 0,303;
-  B=4 düzeltilmiş W4=1,802e14 · 5.561 saat → erişilmez hükmü kalibreli.
-- Ders: 'kaç saat' iddiası bir alt-bütçe ölçümüne orana bağlanarak verilir.
+## YÖNTEM Y326 — HARNESS İMAJ TOHUMU (V420)
+- Emülasyonda tohum-boşlukları doldurmak yerine harness'in DETERMİNİSTİK
+  inşasını aynen yeniden üret: build_win7_ntdll (98.304 B) +
+  make_module_image kernel32/user32 — iz-pinleriyle doğrula (MZ,
+  e_lfanew, export RVA/boyut, API stub adresleri). V420-4a'da tohum-boşluğu
+  45→2'ye düştü, PE-yürüyüşü doğallaştı.
+- Kanıt (V420-4a): 3 API stub adresi (0x77802e80/0x77802b50/0x77802e10)
+  yeniden inşayla birebir; ntdll export boyutu 0xd80e iz #151.396'daki
+  EDX değeriyle özdeş.
+- Ders: oracle-doldurma (izden değer yaz) son çare; harness parçaları
+  deterministikse İNŞA EDİP tohumlamak hem daha ilkeli hem sapma
+  sınıflarını azaltır (cmp-üzerinden-bayrak dallanmaları doldurulamaz —
+  imaj tohumu bunları da çözer).
 
-## YÖNTEM Y318 — TANIMSIZ BÖLGE TALİMAT-BAZLI ÖLÇÜLÜR (V419)
-- Bir bayrak ailesinin (döndürme-OF) 'tanımsız' bölgesi TALİMAT BAŞINA
-  farklı kurallara düşebilir — tek formül aileye genellenmez:
-  ROL: sonuc^CF · ROR: sonuc[MSB]^sonuc[MSB-1] · RCL/RCR: orig^sonuc.
-- Kanıt (V419): unicorn 504 nokta (talimat×genişlik×sayı×değer×CF) her
-  satırda talimat-bazlı kural 100%; SING iz pini rcr(0xC1,7,CF=0)→OF=1 α'yla
-  uyumlu; MOB 426k regresyon sapma-sıfır (#10).
-- Ders: ölçüm matrisi talimat ekseniyle açılır; sayı=1 özdeşliği kanıtla
-  desteklenir (RCR-1: sonuc[MSB]=CF_giriş → α=Intel tanımı).
+## YÖNTEM Y327 — SAYI-KENARI BAYRAK SEMANTİĞİ (V420)
+- Rotasyon/shift sayı-kenarında QEMU ile naïve Intel-okuması ayrışır —
+  hedef izler olduğundan QEMU modeli esas: ROL/ROR sayı≠0 & efektif-0'da CF
+  YAZILIR (ROR→MSB, ROL→bit0); SHL sayı=genişlikte CF=kaynak bit0 (son
+  dışarı çıkan bit = bit(w-k)); SHR sayı>1'de OF=0.
+- Kanıt (V420-4b/4c/4d): tam sayı taraması (8/16/32 × 0..31) + 3 iz-pini
+  (#123.339/#161.892/#164.758 — her biri bir sapmayı değer-düzeyinde
+  kapattı).
+- Ders: 'sayı=0 → bayraklar korunur' kuralı yalnız MASKELİ sayı 0 için
+  geçerli; maskeli sayı≠0 & efektif-0 ayrı bir sınıftır ve bayrak YAZAR.
+  Ayrıca yanlış-pozitif kod-fark adaylarının kökü çoğunlukla yukarıdaki
+  bayrak hatasıdır (0x10623e4a dersi): kod-fark iddiasından önce bayrak
+  modeli tükenir.
 
-## YÖNTEM Y319 — ORACLE-GÜDÜMLÜ EMÜLASYON DOLDURMA (V419)
-- Tam-iz emülasyonunda sapmanın SINIFI ayrıştırılır: (a) semantik hatası
-  (motor düzeltmesi), (b) tohum boşluğu (günlüğün görmediği bellek), (c)
-  dış giriş (rdtsc), (d) gerçek kod-farkı. (b)/(c) ORACLE ile doldurulur:
-  hedef baytlar tohum+emülasyon-yazımı DIŞINDAYSÁ iz değerinden doldur ve
-  talimatı YENİDEN çalıştır — doldurma KAYDEDİLİR (veri değil, bulgu).
-- Kanıt (V419): 14 tohum-boşluğu '…rity_final.dll' dizisini açığa çıkardı
-  (5.790-periyotlu modül-adı döngüsü); 1 rdtsc enjeksiyonu; sonuç
-  207.766/207.784 birebir + 4.740/4.741 yazım.
-- Ders: doldurma yalnız DOKUNULMAMIŞ baytlara — emülasyonun kendi yazdığı
-  adrese dokunmak gerçek hatayı maskeleyebilir (dokunulmuşluk kümesi izlenir).
+## YÖNTEM Y328 — MÜDAHALE DENEYİ DOLDURMA-KOŞULU DİSİPLİNİ (V420)
+- Oracle-güdümlü emülasyonda müdahale (değer değiştirme) deneyi yaparken,
+  değiştirilmeyen boşlukların doldurma koşulları senaryodan BAĞIMSIZ
+  korunmalı — yoksa yapay EIP sapmaları üretilir (V420-3a ilk koşusu:
+  A/B/E senaryoları 'isim yürüyüşü sapıtıyor' gösterdi; düzeltince gerçek
+  sonuç 'değerler ölü' çıktı).
+- Kanıt (V420-3a rev2): 22 senaryo — 14 konum × +1, 0xFFFF, tüm-harfler
+  XOR 0x20, NUL ×2 konum; değer sınıfı 0 etki, NUL +4.529-periyodik sapma.
+- Ders: deney sonuçlarını 'etki VAR' yönünde okumadan önce kontrol
+  senaryosunun ve doldurma-mekanizmasının deney koşullarında da işlemeyi
+  sürdürdüğü doğrulanır (kontrol-dizi yolu).
 
-## YÖNTEM Y320 — İZ-PİNİ EMÜLATÖR-AYRIMI (V419)
-- İz, gerçek donanımın tanımsız-bölge seçimini taşır; unicorn da bir modeldir
-  — ÇAKIŞMAYABİLİR (V418-#9 unicorn=iz idi; V419 PF-bsf'de unicorn≠iz).
-  Nihai otorite İZ PİNİDİR; unicorn yalnız hipotez üreticisi.
-- Kanıt (V419): bsf dx,di sonrası setp dh izde PF=1; motor/unicorn PF=0.
-  Adaylar: kaynak-16-bit paritesi / her-zaman-1 — 1 pinle ayrışmaz; MOB izi
-  taraması (V420) formülü belirleyecek.
-- Ders: 'unicorn ölçtü' ≠ 'gerçek CPU' — iz pini yoksa bulgu 'ayrım' olarak
-  kataloglanır, formül iddiası bekletilir.
-
-## YÖNTEM Y321 — KAYNAK CERRAHİSİ VE GÖRÜNTÜ KATMANI TUZAĞI (V419)
-- inspect.getsource ile yöntem kopyalarken: (a) textwrap.dedent ÖNCE;
-  (b) blok metinlerinde satır-sonu `\` Python satır-birleştirmedir — dosyada
-  `\\` yazılmalı; (c) `[hex(` / `[m` önekleri terminal görüntü katmanında
-  ANSI kaçışı sanılıp YUTULUR — kopyalanan metin AST/parse ile doğrulanır.
-- Kanıt (V419): 3 ayrı hata bu sınıftan; hepsi assert/parse yakaladı,
-  yanlış motor davranışı ÜRETİLMEDİ düzeltildi.
-- Ders: kod-üreten-kodun çıktısı mutlaka parse + davranış-testiyle
-  doğrulanır (calistir_v 819/819 eşdeğerlik öz-denetimi).
-
-## YÖNTEM Y322 — SAPMA KÖK-NEDENİ ADIM-ADIM GERİ SARMASI (V419)
-- Bir sapmanın kökü SAPMANIN OLDUĞU talimatta DEĞİL, önceki görünmez-etkide
-  olabilir (bayraklar oracleda YOK — yazmaç sapması bayrak sapmasını GECİKMEYLE
-  gösterir). Sapma noktasından geriye: talimat disasm + iz değerleriyle elle
-  hesap → hangi girdi farkı? (V419: cmovl sapması → 2 adım önce rcr-OF).
-- Ders: 'sapma talimatı' ≠ 'hata talimatı' — kök neden her zaman el ile
-  doğrulanır; iz değeriyle bağımsız hesap pindir.
+## YÖNTEM Y329 — İZ-UFKU UZATMA EKONOMİSİ (V420)
+- İz bütçesini 4× artırmak (1M→4M) 144 sn maliyetle: (a) yeni üretim
+  evreleri (bölge 5-16), (b) determinizm çapraz-kanıtı (ilk 1M 0 fark),
+  (c) okuma-olay ufku 3.4× (973k→3.33M), (d) evre sınıflandırması (1M+
+  API/rdtsc yok — emülasyon-dostu) kazandırır.
+- Kanıt (V420-6a/6b): 16 commit döngüsü; bölge 2-4 paramları önceki
+  envanterle birebir (yöntem kendi kendini doğrular); bölge-12 crc =
+  bölge-2 crc (yeniden-doğrulama mimarisi ipucu).
+- Ders: iz-ufku kesintileri her zaman bütçe kaynaklıdır ve uzatma koşusu
+  ucuzdur; envanter doğrulaması (bilinen değerlerin yeniden görünümü)
+  uzatma izinin geçerliliğini anında kanıtlar.

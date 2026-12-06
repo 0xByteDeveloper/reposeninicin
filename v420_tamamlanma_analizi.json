@@ -1,0 +1,40 @@
+{
+ "mod": "V420 tamamlanma analizi (V419 modeli güncellemesi)",
+ "genel": {
+  "v419": 77.4,
+  "v420": 78.9,
+  "agirlik": "MOB %60 + SING %40"
+ },
+ "mob": {
+  "v419": 80.7,
+  "v420": 82.1,
+  "bilesen_degisim": {
+   "vm_emulasyon": "92→97 (TAM İZ KAPALI: baş+kuyruk emülasyonu çözümsüz-sapma-0 — 1M talimatın tamamı tek motorda üretilebilir; motor #11/#12/#12b/#12c iz-pinli)",
+   "atif": "95→96 (4M iz-ufku: bölge 5-16 tablosu + 4M determinizm kanıtı + okuma-olay ufku 3.33M)",
+   "statik_uretim": "87→88 (kod-fark envanteri TAMAMLANDI: 0x10be804f tek; veri-fark yok)"
+  }
+ },
+ "sing": {
+  "v419": 73.3,
+  "v420": 74.2,
+  "bilesen_degisim": {
+   "atif": "96→97 (Y320 zinciri müdahale-kanıtlı çözüldü: isim-değerler ölü, uzunluk/sonlandırma canlı — 22 senaryo)",
+   "capraz_emulasyon": "85→87 (PF-pin oracle mekanizması emekli — #11 doğal; rep-modeli ve FS/TEB mekanizmaları MOB'dan SING'e taşınabilir)",
+   "svm": "98→98 (2D motor sürüyor — değişiklik yok)"
+  }
+ },
+ "kampanya": {
+  "birim": 98,
+  "serit": 143000000000.0,
+  "model_yuzde": 1.7,
+  "hit": 0,
+  "beklenti": "~3",
+  "motor": "v419_2d (2 shard)"
+ },
+ "notlar": [
+  "MOB'nin en büyük açık kalan bileşeni artık iz-ufku ötesi (4M+) — bilinen 1M+3M izleri %100 kapatıldı",
+  "3-bayt kampanyası %1,7 — 2D motorla sürekli (temiz hız 2.2e7/sn)",
+  "post-OEP payload hâlâ açık (MOB ~%8 · SING ~%8) — orijinal dosya ağa bağlı (429, 6. tur)",
+  "bölge 5-16 keşfi ile bölge-listesi üretim döngüsü 4× genişledi (4→16 döngü kanıtlı)"
+ ]
+}

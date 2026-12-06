@@ -1,0 +1,216 @@
+{
+ "eslesme": {
+  "ba\u015f": 546895,
+  "orta(V418)": 426142,
+  "kuyruk": 26957
+ },
+ "toplam": {
+  "ba\u015f": 546899,
+  "orta(V418)": 426142,
+  "kuyruk": 26958
+ },
+ "api_kapi": [
+  {
+   "insn": 59078,
+   "adres": "0x77802e80"
+  },
+  {
+   "insn": 87852,
+   "adres": "0x77802b50"
+  },
+  {
+   "insn": 106238,
+   "adres": "0x77802b50"
+  },
+  {
+   "insn": 227180,
+   "adres": "0x77802e10"
+  }
+ ],
+ "rdtsc": [
+  {
+   "insn": 57510,
+   "eax": "0x392a2",
+   "edx": "0x0"
+  },
+  {
+   "insn": 79294,
+   "eax": "0x4e702",
+   "edx": "0x0"
+  },
+  {
+   "insn": 89731,
+   "eax": "0x58a16",
+   "edx": "0x0"
+  },
+  {
+   "insn": 92540,
+   "eax": "0x5b5f5",
+   "edx": "0x0"
+  },
+  {
+   "insn": 93599,
+   "eax": "0x5c683",
+   "edx": "0x0"
+  },
+  {
+   "insn": 98150,
+   "eax": "0x60da0",
+   "edx": "0x0"
+  },
+  {
+   "insn": 104861,
+   "eax": "0x6767a",
+   "edx": "0x0"
+  },
+  {
+   "insn": 108510,
+   "eax": "0x6af80",
+   "edx": "0x0"
+  },
+  {
+   "insn": 118997,
+   "eax": "0x7535d",
+   "edx": "0x0"
+  },
+  {
+   "insn": 124519,
+   "eax": "0x7a9a4",
+   "edx": "0x0"
+  },
+  {
+   "insn": 165895,
+   "eax": "0xa3023",
+   "edx": "0x0"
+  },
+  {
+   "insn": 249792,
+   "eax": "0xf4f09",
+   "edx": "0x0"
+  },
+  {
+   "insn": 257180,
+   "eax": "0xfc275",
+   "edx": "0x0"
+  },
+  {
+   "insn": 260536,
+   "eax": "0xff6e8",
+   "edx": "0x0"
+  },
+  {
+   "insn": 262337,
+   "eax": "0x10130e",
+   "edx": "0x0"
+  },
+  {
+   "insn": 267830,
+   "eax": "0x1068e0",
+   "edx": "0x0"
+  },
+  {
+   "insn": 269858,
+   "eax": "0x10888e",
+   "edx": "0x0"
+  },
+  {
+   "insn": 271616,
+   "eax": "0x10a407",
+   "edx": "0x0"
+  },
+  {
+   "insn": 281930,
+   "eax": "0x114532",
+   "edx": "0x0"
+  },
+  {
+   "insn": 318095,
+   "eax": "0x137a42",
+   "edx": "0x0"
+  },
+  {
+   "insn": 321997,
+   "eax": "0x13b73d",
+   "edx": "0x0"
+  },
+  {
+   "insn": 322736,
+   "eax": "0x13c2c6",
+   "edx": "0x0"
+  },
+  {
+   "insn": 324305,
+   "eax": "0x13db4b",
+   "edx": "0x0"
+  },
+  {
+   "insn": 328759,
+   "eax": "0x1420e5",
+   "edx": "0x0"
+  },
+  {
+   "insn": 344914,
+   "eax": "0x151d50",
+   "edx": "0x0"
+  },
+  {
+   "insn": 348492,
+   "eax": "0x155539",
+   "edx": "0x0"
+  },
+  {
+   "insn": 349601,
+   "eax": "0x156689",
+   "edx": "0x0"
+  },
+  {
+   "insn": 351166,
+   "eax": "0x157f01",
+   "edx": "0x0"
+  },
+  {
+   "insn": 527155,
+   "eax": "0x203cd0",
+   "edx": "0x0"
+  },
+  {
+   "insn": 532453,
+   "eax": "0x208f9e",
+   "edx": "0x0"
+  }
+ ],
+ "fs_enjeksiyon": [
+  {
+   "insn": 16729,
+   "talimat": "mov eax, dword ptr fs:[edx]"
+  },
+  {
+   "insn": 17283,
+   "talimat": "mov dword ptr fs:[edx], eax"
+  },
+  {
+   "insn": 113139,
+   "talimat": "mov edx, dword ptr fs:[eax]"
+  }
+ ],
+ "bosluk": [
+  {
+   "insn": 114731,
+   "adres": "0x7ffdf0ac",
+   "boyut": 2,
+   "deger": "0x1db1",
+   "talimat": "mov ax, word ptr [ecx]",
+   "segment": "ba\u015f"
+  },
+  {
+   "insn": 353042,
+   "adres": "0x2f7f80",
+   "boyut": 4,
+   "deger": "0x1",
+   "talimat": "mov eax, dword ptr ss:[edx]",
+   "segment": "ba\u015f"
+  }
+ ],
+ "sapma_kayit": [],
+ "kod_fark": []
+}

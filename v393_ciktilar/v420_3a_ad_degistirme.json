@@ -1,0 +1,663 @@
+{
+ "kontrol": {
+  "senaryo": "kontrol",
+  "eslesme": 207780,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": null,
+  "enjeksiyon_sayisi": 0,
+  "enjeksiyonlar": [],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": null,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "anahtar_kontrol": true
+ },
+ "A_tek": {
+  "senaryo": "A_tek",
+  "eslesme": 207129,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141105055,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141105055,
+    "adres": "0x2f76ca",
+    "orijinal": "0x72",
+    "enjekte": "0x73"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141105100,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "B_nul": {
+  "senaryo": "B_nul",
+  "eslesme": 8025,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141105055,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141105055,
+    "adres": "0x2f76ca",
+    "orijinal": "0x72",
+    "enjekte": "0x0"
+   }
+  ],
+  "eip_sapti_insn": 141109584,
+  "iyilesme_insn": 141105102,
+  "stop": {
+   "insn": 141109584,
+   "tur": "EIP-SAPMA",
+   "motor": "0x1077609a",
+   "iz": "0x10aad23d"
+  },
+  "anahtar_uretildi": null,
+  "son_insn": null,
+  "edx_ilk_fark_insn": null
+ },
+ "C_tum": {
+  "senaryo": "C_tum",
+  "eslesme": 198652,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141105055,
+  "enjeksiyon_sayisi": 14,
+  "enjeksiyonlar": [
+   {
+    "insn": 141105055,
+    "adres": "0x2f76ca",
+    "orijinal": "0x72",
+    "enjekte": "0x52"
+   },
+   {
+    "insn": 141110845,
+    "adres": "0x2f76cc",
+    "orijinal": "0x69",
+    "enjekte": "0x49"
+   },
+   {
+    "insn": 141116635,
+    "adres": "0x2f76ce",
+    "orijinal": "0x74",
+    "enjekte": "0x54"
+   },
+   {
+    "insn": 141122425,
+    "adres": "0x2f76d0",
+    "orijinal": "0x79",
+    "enjekte": "0x59"
+   },
+   {
+    "insn": 141128215,
+    "adres": "0x2f76d2",
+    "orijinal": "0x5f",
+    "enjekte": "0x7f"
+   },
+   {
+    "insn": 141134005,
+    "adres": "0x2f76d4",
+    "orijinal": "0x66",
+    "enjekte": "0x46"
+   },
+   {
+    "insn": 141139795,
+    "adres": "0x2f76d6",
+    "orijinal": "0x69",
+    "enjekte": "0x49"
+   },
+   {
+    "insn": 141145585,
+    "adres": "0x2f76d8",
+    "orijinal": "0x6e",
+    "enjekte": "0x4e"
+   },
+   {
+    "insn": 141151375,
+    "adres": "0x2f76da",
+    "orijinal": "0x61",
+    "enjekte": "0x41"
+   },
+   {
+    "insn": 141157165,
+    "adres": "0x2f76dc",
+    "orijinal": "0x6c",
+    "enjekte": "0x4c"
+   },
+   {
+    "insn": 141162955,
+    "adres": "0x2f76de",
+    "orijinal": "0x2e",
+    "enjekte": "0xe"
+   },
+   {
+    "insn": 141168745,
+    "adres": "0x2f76e0",
+    "orijinal": "0x64",
+    "enjekte": "0x44"
+   },
+   {
+    "insn": 141174535,
+    "adres": "0x2f76e2",
+    "orijinal": "0x6c",
+    "enjekte": "0x4c"
+   },
+   {
+    "insn": 141180325,
+    "adres": "0x2f76e4",
+    "orijinal": "0x6c",
+    "enjekte": "0x4c"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141105102,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "D_ikinci": {
+  "senaryo": "D_ikinci",
+  "eslesme": 207395,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141110845,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141110845,
+    "adres": "0x2f76cc",
+    "orijinal": "0x69",
+    "enjekte": "0x6a"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141110890,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "E_geri": {
+  "senaryo": "E_geri",
+  "eslesme": 207395,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141105055,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141105055,
+    "adres": "0x2f76ca",
+    "orijinal": "0x72",
+    "enjekte": "0x71"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141105100,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "F_ffff": {
+  "senaryo": "F_ffff",
+  "eslesme": 207127,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141105055,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141105055,
+    "adres": "0x2f76ca",
+    "orijinal": "0x72",
+    "enjekte": "0xffff"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141105102,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "N5_nul": {
+  "senaryo": "N5_nul",
+  "eslesme": 36976,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141134005,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141134005,
+    "adres": "0x2f76d4",
+    "orijinal": "0x66",
+    "enjekte": "0x0"
+   }
+  ],
+  "eip_sapti_insn": 141138534,
+  "iyilesme_insn": 141134052,
+  "stop": {
+   "insn": 141138534,
+   "tur": "EIP-SAPMA",
+   "motor": "0x1077609a",
+   "iz": "0x10aad23d"
+  },
+  "anahtar_uretildi": null,
+  "son_insn": null,
+  "edx_ilk_fark_insn": null
+ },
+ "P0": {
+  "senaryo": "P0",
+  "eslesme": 207129,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141105055,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141105055,
+    "adres": "0x2f76ca",
+    "orijinal": "0x72",
+    "enjekte": "0x73"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141105100,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P1": {
+  "senaryo": "P1",
+  "eslesme": 207395,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141110845,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141110845,
+    "adres": "0x2f76cc",
+    "orijinal": "0x69",
+    "enjekte": "0x6a"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141110890,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P2": {
+  "senaryo": "P2",
+  "eslesme": 207129,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141116635,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141116635,
+    "adres": "0x2f76ce",
+    "orijinal": "0x74",
+    "enjekte": "0x75"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141116680,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P3": {
+  "senaryo": "P3",
+  "eslesme": 207396,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141122425,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141122425,
+    "adres": "0x2f76d0",
+    "orijinal": "0x79",
+    "enjekte": "0x7a"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141122470,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P4": {
+  "senaryo": "P4",
+  "eslesme": 207394,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141128215,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141128215,
+    "adres": "0x2f76d2",
+    "orijinal": "0x5f",
+    "enjekte": "0x60"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141128262,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P5": {
+  "senaryo": "P5",
+  "eslesme": 207129,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141134005,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141134005,
+    "adres": "0x2f76d4",
+    "orijinal": "0x66",
+    "enjekte": "0x67"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141134050,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P6": {
+  "senaryo": "P6",
+  "eslesme": 207395,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141139795,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141139795,
+    "adres": "0x2f76d6",
+    "orijinal": "0x69",
+    "enjekte": "0x6a"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141139840,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P7": {
+  "senaryo": "P7",
+  "eslesme": 207129,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141145585,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141145585,
+    "adres": "0x2f76d8",
+    "orijinal": "0x6e",
+    "enjekte": "0x6f"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141145630,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P8": {
+  "senaryo": "P8",
+  "eslesme": 207396,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141151375,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141151375,
+    "adres": "0x2f76da",
+    "orijinal": "0x61",
+    "enjekte": "0x62"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141151420,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P9": {
+  "senaryo": "P9",
+  "eslesme": 207129,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141157165,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141157165,
+    "adres": "0x2f76dc",
+    "orijinal": "0x6c",
+    "enjekte": "0x6d"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141157210,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P10": {
+  "senaryo": "P10",
+  "eslesme": 207129,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141162955,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141162955,
+    "adres": "0x2f76de",
+    "orijinal": "0x2e",
+    "enjekte": "0x2f"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141163000,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P11": {
+  "senaryo": "P11",
+  "eslesme": 207130,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141168745,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141168745,
+    "adres": "0x2f76e0",
+    "orijinal": "0x64",
+    "enjekte": "0x65"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141168790,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P12": {
+  "senaryo": "P12",
+  "eslesme": 207129,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141174535,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141174535,
+    "adres": "0x2f76e2",
+    "orijinal": "0x6c",
+    "enjekte": "0x6d"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141174580,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ },
+ "P13": {
+  "senaryo": "P13",
+  "eslesme": 207129,
+  "toplam": 207784,
+  "ilk_kasitli_enjeksiyon": 141180325,
+  "enjeksiyon_sayisi": 1,
+  "enjeksiyonlar": [
+   {
+    "insn": 141180325,
+    "adres": "0x2f76e4",
+    "orijinal": "0x6c",
+    "enjekte": "0x6d"
+   }
+  ],
+  "eip_sapti_insn": null,
+  "iyilesme_insn": 141180370,
+  "stop": {
+   "insn": 141307780,
+   "tur": "KOD-OKUMA",
+   "adres": "0x77c0fbe0"
+  },
+  "anahtar_uretildi": true,
+  "son_insn": 141307779,
+  "edx_ilk_fark_insn": null,
+  "edx_son": "0x18",
+  "edx_son_taban": "0x18"
+ }
+}

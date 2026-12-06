@@ -1,0 +1,162 @@
+[
+ {
+  "commit_insn": 840868,
+  "boyut": "0x6",
+  "boyut_insn": 527016,
+  "crc": "0xba42e463",
+  "crc_insn": 840757,
+  "bas_aday": "0x105d9984",
+  "bas_aday_insn": 556658,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 880383,
+  "boyut": "0x6",
+  "boyut_insn": 841139,
+  "crc": "0xbf20f499",
+  "crc_insn": 880272,
+  "bas_aday": "0x10589791",
+  "bas_aday_insn": 880205,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 933674,
+  "boyut": "0x6",
+  "boyut_insn": 880654,
+  "crc": "0xc0ce978a",
+  "crc_insn": 933563,
+  "bas_aday": "0x106a886e",
+  "bas_aday_insn": 919720,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 1030501,
+  "boyut": "0x6",
+  "boyut_insn": 933945,
+  "crc": "0x9088cb2c",
+  "crc_insn": 1030390,
+  "bas_aday": "0x10b6e579",
+  "bas_aday_insn": 973011,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 1356528,
+  "boyut": "0x6",
+  "boyut_insn": 1030772,
+  "crc": "0xb4954996",
+  "crc_insn": 1356417,
+  "bas_aday": "0x10735bf8",
+  "bas_aday_insn": 1069838,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 1396155,
+  "boyut": "0x6",
+  "boyut_insn": 1356799,
+  "crc": "0xffffffff",
+  "crc_insn": 1396044,
+  "bas_aday": "0x10c002a0",
+  "bas_aday_insn": 1395865,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 1435862,
+  "boyut": "0x6",
+  "boyut_insn": 1396426,
+  "crc": "0xcaf5bc0f",
+  "crc_insn": 1435751,
+  "bas_aday": "0x1061a30b",
+  "bas_aday_insn": 1435492,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 1477665,
+  "boyut": "0x6",
+  "boyut_insn": 1436133,
+  "crc": "0x8b5cdefe",
+  "crc_insn": 1477554,
+  "bas_aday": "0x10000024",
+  "bas_aday_insn": 1475199,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 1968236,
+  "boyut": "0x6",
+  "boyut_insn": 1477936,
+  "crc": "0xd675ed38",
+  "crc_insn": 1968125,
+  "bas_aday": "0x1073a1f0",
+  "bas_aday_insn": 1517002,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 3019015,
+  "boyut": "0x6",
+  "boyut_insn": 1968507,
+  "crc": "0x80542708",
+  "crc_insn": 3018904,
+  "bas_aday": "0x1077ac4d",
+  "bas_aday_insn": 2007573,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 3058706,
+  "boyut": "0x6",
+  "boyut_insn": 3019286,
+  "crc": "0xc6849549",
+  "crc_insn": 3058595,
+  "bas_aday": "0x10bba168",
+  "bas_aday_insn": 3058352,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 3098221,
+  "boyut": "0x6",
+  "boyut_insn": 3058977,
+  "crc": "0xbf20f499",
+  "crc_insn": 3098110,
+  "bas_aday": "0x105a06a7",
+  "bas_aday_insn": 3098043,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 3137992,
+  "boyut": "0x6",
+  "boyut_insn": 3098492,
+  "crc": "0xea532b86",
+  "crc_insn": 3137881,
+  "bas_aday": "0x106c4346",
+  "bas_aday_insn": 3137558,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 3177683,
+  "boyut": "0x6",
+  "boyut_insn": 3138263,
+  "crc": "0x4108f219",
+  "crc_insn": 3177572,
+  "bas_aday": "0x10bba12c",
+  "bas_aday_insn": 3177329,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 3253534,
+  "boyut": "0x6",
+  "boyut_insn": 3177954,
+  "crc": "0xc4081fa2",
+  "crc_insn": 3253423,
+  "bas_aday": "0x10701afd",
+  "bas_aday_insn": 3217020,
+  "bas_aday_adres": "0x2f7b54"
+ },
+ {
+  "commit_insn": 3294169,
+  "boyut": "0x6",
+  "boyut_insn": 3253805,
+  "crc": "0x610f767",
+  "crc_insn": 3294058,
+  "bas_aday": "0x106b3cb0",
+  "bas_aday_insn": 3292871,
+  "bas_aday_adres": "0x2f7b54"
+ }
+]

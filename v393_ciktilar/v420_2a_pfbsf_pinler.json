@@ -1,0 +1,89 @@
+{
+ "pinler": [
+  {
+   "insn": 171305,
+   "eip": "0x10b8b0a4",
+   "op": "bsf dx, di",
+   "okuyucu_insn": 171307,
+   "okuyucu": "cmovp dx, di",
+   "aradaki_guvenli": 1,
+   "pf_gozlenen": 0,
+   "yontem": "cmovp dx, di",
+   "belirsiz": false,
+   "src_op": "di",
+   "src16": "0x3dfb",
+   "src32": "0x106a3dfb",
+   "dst_yeni": "0x0",
+   "sifir_kaynak": false,
+   "overlay_yakin": false
+  },
+  {
+   "insn": 303520,
+   "eip": "0x10b8b0a4",
+   "op": "bsf dx, di",
+   "okuyucu_insn": 303522,
+   "okuyucu": "cmovp dx, di",
+   "aradaki_guvenli": 1,
+   "pf_gozlenen": 1,
+   "yontem": "cmovp dx, di",
+   "belirsiz": false,
+   "src_op": "di",
+   "src16": "0xfda6",
+   "src32": "0x1075fda6",
+   "dst_yeni": "0x1",
+   "sifir_kaynak": false,
+   "overlay_yakin": false
+  }
+ ],
+ "hipotezler": {
+  "H1_sonuc8": {
+   "uyum": 0,
+   "toplam": 2,
+   "gecti": false
+  },
+  "H1_sonuc16": {
+   "uyum": 0,
+   "toplam": 2,
+   "gecti": false
+  },
+  "H1_sonuc32": {
+   "uyum": 0,
+   "toplam": 2,
+   "gecti": false
+  },
+  "H2a_kaynak16": {
+   "uyum": 0,
+   "toplam": 2,
+   "gecti": false
+  },
+  "H2b_kaynak32": {
+   "uyum": 1,
+   "toplam": 2,
+   "gecti": false
+  },
+  "H2c_kaynak8": {
+   "uyum": 2,
+   "toplam": 2,
+   "gecti": true
+  },
+  "H4_herzaman1": {
+   "uyum": 1,
+   "toplam": 2,
+   "gecti": false
+  },
+  "H0_herzaman0": {
+   "uyum": 1,
+   "toplam": 2,
+   "gecti": false
+  }
+ },
+ "istat": {
+  "bsfbsr_toplam": 3680,
+  "pin": 2,
+  "net_pin": 2,
+  "olu_bayrakyazan": 3678,
+  "pencere_bitti": 0,
+  "dis": 0,
+  "sifir_kaynak": 0
+ }
+}

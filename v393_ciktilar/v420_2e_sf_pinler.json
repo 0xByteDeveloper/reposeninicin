@@ -1,0 +1,75 @@
+{
+ "sf_pinler": [
+  {
+   "insn": 256649,
+   "op": "bsf ax, dx",
+   "okuyucu": "cmovns cx, dx",
+   "sf_gozlenen": 0,
+   "kaynak": "0x2f7ac4",
+   "bits": 16,
+   "hip_sf_kaynakMSB": 0,
+   "uyum": true
+  },
+  {
+   "insn": 352547,
+   "op": "bsf ecx, ecx",
+   "okuyucu": "setns ch",
+   "sf_gozlenen": 0,
+   "kaynak": "0x406e",
+   "bits": 32,
+   "hip_sf_kaynakMSB": 0,
+   "uyum": true
+  },
+  {
+   "insn": 356403,
+   "op": "bsf ecx, ecx",
+   "okuyucu": "setns ch",
+   "sf_gozlenen": 0,
+   "kaynak": "0x100051",
+   "bits": 32,
+   "hip_sf_kaynakMSB": 0,
+   "uyum": true
+  },
+  {
+   "insn": 358316,
+   "op": "bsf ecx, ecx",
+   "okuyucu": "setns ch",
+   "sf_gozlenen": 0,
+   "kaynak": "0x146",
+   "bits": 32,
+   "hip_sf_kaynakMSB": 0,
+   "uyum": true
+  },
+  {
+   "insn": 359681,
+   "op": "bsf ecx, ecx",
+   "okuyucu": "setns ch",
+   "sf_gozlenen": 0,
+   "kaynak": "0x10000b5",
+   "bits": 32,
+   "hip_sf_kaynakMSB": 0,
+   "uyum": true
+  },
+  {
+   "insn": 360409,
+   "op": "bsf ecx, ecx",
+   "okuyucu": "setns ch",
+   "sf_gozlenen": 0,
+   "kaynak": "0x10005b",
+   "bits": 32,
+   "hip_sf_kaynakMSB": 0,
+   "uyum": true
+  },
+  {
+   "insn": 450948,
+   "op": "bsf ecx, ecx",
+   "okuyucu": "setns ch",
+   "sf_gozlenen": 1,
+   "kaynak": "0x80017bad",
+   "bits": 32,
+   "hip_sf_kaynakMSB": 1,
+   "uyum": true
+  }
+ ],
+ "hipotez_sf_kaynakMSB": "7/7"
+}

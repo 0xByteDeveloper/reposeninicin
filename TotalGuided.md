@@ -1510,42 +1510,40 @@ yeniden üretildi; tam tarama yeniden koşuldu).
 - Kalan: 3-bayt kampanyası (sürüyor) · MOB 4-bayt fizibilite · iki-DLL çapraz
   emülasyon · orijinal dosya (ağ) · iz-ufku uzantısı (bölge 5-8).
 
----
+### V420 (2026-12-06) — MOTOR #11/#12 DÖRTLÜSÜ + MOB TAM-İZ KAPANIŞI + İSİM ZİNCİRİ + BÖLGE 5-16
 
-# V419 (2026-12-06) — KARDEŞ-PAYLAŞIMI MOTORU + ÇAPRAZ EMÜLASYON TAMAMLANDI
-
-## Kanıtlanmış başlıklar
-- **2D motor (Y315):** doğum kafesi + doğrudan-v + bayrak-canlılık —
-  calistir_v 819/819 · 0x1070e213 10/10 · 0x1070e219 7/7 bit-exact · pozitif
-  kontrol TEK hit ✓ — SICAK-TAKAS edildi (aynı kontrol-noktası, kayıpsız).
-  Uç hızlar 1,44-3,9× (birim tipine göre).
-- **MOB 4-bayt fizibilitesi (Y317):** B=3 kalibrasyon oranı 0,303 →
-  W4(düzeltilmiş)=1,802e14 · 5.561 saat → PRATİK-ERİŞİLMEZ (beklenen 4.565
-  çözüm yapısal bilgi: varlık yüksek, erişim yok).
-- **Motor #10 (Y318):** döndürme-OF talimat-bazlı: ROL sonuc^CF · ROR sonuc↑
-  · RCL/RCR orig^sonuc — unicorn 504/504 + SING iz pini + MOB 426k regresyon
-  sapma-sıfır.
-- **SING çapraz emülasyon TAMAMLANDI (Y319):** 207.766/207.784 birebir ·
-  yazım 4.740/4.741 · CRC döngüsü 4.116+4.116 üretimde (V416 bulgusu
-  emülasyonda yeniden üretildi) · anahtar ilk kez #141.307.684'te (tasarım
-  anahtarı o noktada YOK → konum hipotezi reddedildi).
-- **'…rity_final.dll' (Y320):** 14 tohum-boşluğu = modül adının bölge
-  fazında işlenişi (UTF-16LE, 5.790-talimat periyot) — ad baytları
-  yürüyüşe giriyor.
-- **PF-bsf ayrımı (Y321):** gerçek CPU PF=1 · unicorn/motor 0 — ilk iz pini;
-  unicorn≠gerçek CPU sınıfı kataloğa girdi (formül V420'da MOB taramasıyla).
-- **Kod-farkı envanteri (Y322):** SING penceresi 0 fark · MOB 1 bilinen
-  (0x10be804f+overlay) · rdtsc @#141.214.332 polimorfizm tohum adayı.
-- **Ağ (5. tur):** ia 429 sürüyor — operatör listesi hazır.
-
-## Kampanya
-- 83 birim · 7,30e10 şerit-adımı · modelin %0,88'i · hit=0 (beklenti ~3,03) —
-  2D motorla sürüyor.
-
-## Tamamlanma (V418 → V419)
-- MOB %80,3 → **%80,7** (4-bayt kapandı-erişilmez; VM 92 — #10)
-- SING %71,5 → **%73,3** (çapraz emülasyon 0→85 — V419'un en büyük açığı
-  kapandı; SVM 98; Atıf 96)
-- GENEL %76,6 → **%77,4**
-- Kalan: 3-bayt kampanyası (sürüyor) · PF-bsf formülü · modül-adı zinciri ·
-  MOB tam-iz emülasyonu · orijinal dosya (ağ) · iz-ufku (bölge 5-8).
+- **Motor #11 (Y324):** BSF/BSR bayrakları çözüldü — QEMU MANTIK-modeli
+  kaynak üzerinden: PF=çift-parite(kaynak&0xFF) · SF=kaynak-MSB ·
+  ZF=(kaynak==0) · CF=OF=AF=0 · kaynak=0→hedef korunur. 24 unicorn noktası +
+  10 iz-pini (3 PF + 7 SF). Y321'in kökü: V418-#9 eksik örneklenmişti ve
+  kaynak değeri yanlış okunmuştu (0x6da8→doğrusu 0x6b36). PF-pin oracle
+  mekanizması emekli.
+- **Motor #12/#12b/#12c (Y327):** sayı-kenarı semantiği — ROL/ROR sayı≠0 &
+  efektif-0'da CF yazılır (ROR→MSB · ROL→bit0); SHL sayı=genişlikte
+  CF=kaynak-bit0; SHR sayı>1'de OF=0. Üç iz-pini (#123.339 · #161.892 ·
+  #164.758) — her biri bir sapma sınıfını kapattı.
+- **İsim zinciri (Y325):** 22-senaryo müdahale deneyi — harf DEĞERLERİ ölü
+  (14 konum × +1, 0xFFFF, tüm-harfler büyük: EIP/anahtar/CRC aynı); NUL
+  her konumda +4.529 talimat sonraki dağıtım bölgesinden sapıyor (hedef hep
+  0x1077609a). DLL kendi modül adını C-dizgisi gibi DOLAŞIYOR — bölge
+  üretimi ad UZUNLUĞUNU tüketir, içeriğini değil.
+- **MOB TAM-İZ KAPALI (Y326):** 1M talimat çözümsüz-sapma-0 — baş
+  546.899/546.899 · orta 426.142/426.142 · kuyruk 26.958/26.958.
+  Mekanizmalar: 4 API kapısı · 30 rdtsc · 3 fs-TEB · rep-movsb iz-modeli
+  (N+1 satır) · IAT + NTDLL/KERNEL32/USER32 imaj tohumu (harness inşası
+  iz-pinleriyle doğrulandı). **KOD-FARK ENVANTERİ TAMAM: 0x10be804f TEK**
+  (0x10623e4a adayı #12b'nin yanlış-pozitifiydi).
+- **4M iz-ufku (Y328):** v420t2 — 4M talimat 144 sn, çökme yok; ilk 1M
+  v415t1 ile 0 fark. **Bölge 5-16 bulundu** (crc+taban+commit tablosu;
+  bölge-6 crc=-1 özel; bölge-8 taban=PE başlık; bölge-12 crc=bölge-2 —
+  yeniden-doğrulama). Okuma-olay ufku 973k→3.33M; 1M+ API/rdtsc yok.
+- **Kampanya (Y329):** 98 birim · 1,43e11 şerit · %1,72 · hit=0 (beklenti
+  ~3) · temiz hız 2,2e7 lane/sn (canavar birim 6,2e10 lane/58 dk). 2 shard.
+- **Ağ:** 6. tur — 5 deneme 429.
+- MOB %80,7 → **%82,1** (VM-emülasyon 92→97 · atıf 95→96 · statik üretim
+  87→88)
+- SING %73,3 → **%74,2** (atıf 96→97 · çapraz emülasyon 85→87)
+- GENEL %77,4 → **%78,9**
+- Kalan: kampanya (ilk hit) · MOB 1M-4M emülasyonu · bölge tablosu
+  derinleştirme (boyutlar + bölge-12 mimarisi) · SING iz-ufku aynası ·
+  orijinal dosya (ağ) · iz-ufku 8M+ (bölge 17+).

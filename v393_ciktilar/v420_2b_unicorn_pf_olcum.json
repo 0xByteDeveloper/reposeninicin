@@ -1,0 +1,10 @@
+{
+ "olcum": "unicorn 2.1.4 bsf/bsr PF (V420-2b)",
+ "notlar": [
+  "A: 16-bit bsf matrisi (do\u011frudan EFLAGS + setp-dolayl\u0131)",
+  "B: 32-bit \u00fcst-yar\u0131 etkisi",
+  "C: bsr",
+  "D: giri\u015f-PF korunumu",
+  "F: tembel-bayrak fark\u0131"
+ ]
+}

@@ -320,11 +320,22 @@ def calistir(cpu, insn):
                     sonuc = ((a << g) | (a >> (bits - g))) & m if g else a
                     # V417 düzeltmesi (T1 iz-pinli @#547,043): ROL CF yazar —
                     # son dışarı çıkan bit = kaynağın (bits-g). biti.
-                    if g: cpu.cf = (a >> (bits - g)) & 1
+                    # V420 düzeltmesi #12 (unicorn tam tarama 8/16/32-bit ×
+                    # sayı 0..31 + iz-pini #123,339): sayı≠0 iken efektif
+                    # döndürme 0 olsa bile CF YAZILIR — genel formül:
+                    # ROL CF = bit((w-c) mod w) · ROR CF = bit((c-1) mod w)
+                    # (c≡0 mod w iken: ROL→bit0 · ROR→MSB). Eski kod sayı≠0 &
+                    # efektif-0'da CF'yi koruyordu → #123,339 `ror al,cl`
+                    # (al=0x0b, cl=0x38→c=24) CF=0 yazmalıydı, korudu →
+                    # #123,341 `rcl eax,0xf0` CF=1 ile 0x000BFFF6 üretti, iz
+                    # 0x000B7FD3 istiyordu.
+                    if sayi: cpu.cf = (a >> ((bits - sayi) % bits)) & 1
                 elif mn == 'ror':
                     sonuc = ((a >> g) | (a << (bits - g))) & m if g else a
                     # V417: ROR CF = kaynağın (g-1). biti
-                    if g: cpu.cf = (a >> (g - 1)) & 1
+                    # V420 #12: genel formül bit((c-1) mod w) — c≡0 mod w'de
+                    # MSB (iz-pini #123,339: c=24, 8-bit → CF=bit7=0 ✓)
+                    if sayi: cpu.cf = (a >> ((sayi - 1) % bits)) & 1
                 elif mn == 'rcl':
                     v = a | (cpu.cf << bits)
                     g2 = sayi % (bits + 1)
@@ -339,7 +350,26 @@ def calistir(cpu, insn):
                     sonuc = ((v >> g2) | (v << (bits + 1 - g2))) & m if g2 else a
                     if g2: cpu.cf = (v >> (g2 - 1)) & 1
                 if g or g2:
-                    cpu.of = ((sonuc >> (bits - 1)) ^ (sonuc >> (bits - 2))) & 1 if bits > 1 else 0
+                    # V419 düzeltmesi #10 (unicorn 504/504 ölçüm + SING iz pini
+                    # @#141.100.065→066): döndürme-OF semantiği TALİMAT BAZINDA
+                    # (eski tek-formül: sonuc[MSB]^sonuc[MSB-1] — RCL/RCR/ROL
+                    # için yanlıştı; yalnız ROR doğruydu):
+                    #   ROL:     OF = sonuc[MSB] ^ CF_çıkış   (84/84)
+                    #   ROR:     OF = sonuc[MSB] ^ sonuc[MSB-1] (84/84 — değişmedi)
+                    #   RCL/RCR: OF = orig[MSB] ^ sonuc[MSB]  (432/432; sayı=1'de
+                    #     Intel tanımıyla özdeş). İZ PİNİ: SING iz @#141.100.065
+                    #     `rcr al,cl` (al=0xC1, cl=7, CF=0) → gerçek CPU OF=1
+                    #     (sonraki `cmovl dx,sp` ALINDI); eski formül 0 veriyordu
+                    #     → #141.100.066'da edx sapması.
+                    if bits > 1:
+                        if mn == 'rol':
+                            cpu.of = ((sonuc >> (bits - 1)) & 1) ^ cpu.cf
+                        elif mn == 'ror':
+                            cpu.of = ((sonuc >> (bits - 1)) ^ (sonuc >> (bits - 2))) & 1
+                        else:  # rcl / rcr
+                            cpu.of = ((a >> (bits - 1)) ^ (sonuc >> (bits - 1))) & 1
+                    else:
+                        cpu.of = 0
             else:
                 g = sayi & 31
                 if g >= bits:
@@ -350,7 +380,20 @@ def calistir(cpu, insn):
                         cpu.cf = isaret
                     else:
                         sonuc = 0
-                        cpu.cf = (a >> (bits - 1)) & 1 if g == bits else 0
+                        # V420 düzeltmesi #12b: sayı=genişlik'te SHL/SAL CF =
+                        # kaynağın bit-0'ı (son dışarı çıkan bit: kaynak bit
+                        # (w-k), k=w → bit0) — eski kod bit (w-1) yazıyordu.
+                        # Kanıt: unicorn taraması (shl ax,16: 0x8000→CF=0,
+                        # 0x0001→CF=1, 0xe1f0→CF=0, 0xB4B3→CF=1 — hepsi bit0 ✓)
+                        # + iz-pini #161.892 `sal ax,cl` (ax=0xe1f0, cl=0xf0→
+                        # sayı 16, bit0=0) → iz CF=0 (sonraki `rcl al,cl`
+                        # al=0'da 0x40 üretirdi). SHR için bit (w-1) DOĞRU
+                        # kalır (kaynak bit (k-1), k=w → bit w-1).
+                        if g == bits:
+                            cpu.cf = (a & 1) if mn in ('shl', 'sal') \
+                                else (a >> (bits - 1)) & 1
+                        else:
+                            cpu.cf = 0
                 elif mn in ('shl', 'sal'):
                     sonuc = (a << g) & m if g else a
                     if g: cpu.cf = (a >> (bits - g)) & 1
@@ -358,7 +401,13 @@ def calistir(cpu, insn):
                 elif mn == 'shr':
                     sonuc = (a >> g) if g else a
                     if g: cpu.cf = (a >> (g - 1)) & 1
-                    cpu.of = (a >> (bits - 1)) & 1
+                    # V420 düzeltmesi #12c (unicorn ölçümü 8/16/32-bit × sayı
+                    # 1..31 + iz-pini #164.758): SHR OF yalnız sayı=1'de
+                    # kaynak-MSB; sayı>1'de 0. Eski kod her zaman kaynak-MSB
+                    # yazıyordu → #164.758 `shr ax,cl` (ax=0xd63f, cl=0x84→
+                    # sayı 4) OF=1 üretüyor, iz #164.760 `setl cl` SF≠OF=1
+                    # istemiyordu (iz cl=0).
+                    cpu.of = (a >> (bits - 1)) & 1 if g == 1 else 0
                 else:  # sar
                     isaretli = a | (-(a & (1 << (bits - 1))))
                     sonuc = (isaretli >> g) & m if g else a
@@ -470,22 +519,33 @@ def calistir(cpu, insn):
                 if hedef_reg: cpu.set(par[0], sonuc)
                 else: bellek_yaz(par[0], cpu, sonuc)
         elif mn in ('bsf', 'bsr'):
+            bits = boyut_bul(par[1]); m = (1 << bits) - 1
+            v = deger(par[1], cpu, eip) & m
             cpu.af = 0   # V381: qemu ölçümü
             # V418 düzeltmesi #9 (iz-pinli @#859.534→859.536): unicorn'da
             # BSF/BSR CF'yi TEMİZLER (ölçüm: CF_giriş=1 → EFLAGS'CF=0; Intel
             # 'tanımsız' der, qemu sıfırlar). Eski kod CF'yi koruyordu →
             # `bsr ecx,ebp` sonrası CF=1 taşıyor, 2 talimat sonra `rcl ecx,0xdb`
-            # 0xAC000000 üretirken iz 0xA8000000 istiyordu. SF/OF/PF de sıfır.
+            # 0xAC000000 üretirken iz 0xA8000000 istiyordu.
             cpu.cf = 0
             cpu.of = 0
-            cpu.sf = 0
-            cpu.pf = 0
-            bits = boyut_bul(par[1]); m = (1 << bits) - 1
-            v = deger(par[1], cpu, eip) & m
-            if v == 0:
-                cpu.zf = 1
-            else:
-                cpu.zf = 0
+            # V420 düzeltmesi #11 (Y321 kökü çözüldü): QEMU bayrakları MANTIK-
+            # işlem modeliyle KAYNAK üzerinden hesaplar — V418-#9'un 'PF/SF=0'
+            # genellemesi yetersizdi: PF=0 yalnız tek-parite alt-baytlı kaynaklarda
+            # görülmüştü. Kanıt zinciri (V420-2b/2c ölçüm + V420-2a iz-pinleri):
+            #   · unicorn 2.1.4: 24 nokta (16/32-bit × bsf/bsr × yazmaç/bellek)
+            #     — ZF=(kaynak==0) · PF=çift-parite(kaynak&0xFF) · SF=kaynak-MSB
+            #     (genişlik-bazlı) · CF=OF=AF=0 · kaynak=0'da hedef DEĞİŞMEZ
+            #   · iz-pinleri (3/3): SING #141.193.085 `bsf dx,di` di=0x6b36 →
+            #     setp dh PF=1 [parite(0x36)=çift ✓]; MOB #171.305 cmovp
+            #     PF=0 [di=0x3dfb, parite(0xfb)=tek ✓]; MOB #303.520 cmovp
+            #     TIKENMİŞ PF=1 [di=0xfda6, parite(0xa6)=çift ✓]
+            #   · elenen adaylar: kaynak-16-par, kaynak-32-par, sonuç-paritesi,
+            #     hep-1, hep-0 (3 pinden elendi)
+            cpu.zf = 1 if v == 0 else 0
+            cpu.pf = 1 if bin(v & 0xFF).count('1') % 2 == 0 else 0
+            cpu.sf = (v >> (bits - 1)) & 1
+            if v:
                 # V385 motor düzeltmesi #12: bsr = EN YÜKSEK set bit'in İNDEKSİ
                 # = bit_length-1. Eski formül (bits - bit_length) hiçbir değerde
                 # doğruya eşit değil (2L=bits+1 tam sayı değil) — c-kanalı kl
