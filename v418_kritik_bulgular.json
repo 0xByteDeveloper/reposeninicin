@@ -1,0 +1,69 @@
+{
+ "Y306_V417_FIZIBILITE_DUZELTMESI": {
+  "baslik": "Budsız (cebirsel) 2-bayt maliyeti 102× büyük çıktı — V417 rapor düzeltmesi",
+  "hata": "v417_2b_fizibilite.py 'budasiz_tahmin_serit_adim' için İNİŞ-BUDALI canlılık profilini kullandı (canli sözlüğü budalı 1-bayt taramasından geliyordu)",
+  "gercek": "budsız modda hiçbir seviye-1 şerit ölmez → canlılık = kümülatif doğum (sonunda 664.530)",
+  "kesin_hesap": "fork_budasız = 2.2048e11 (C(2606,2)×255² uzayıyla birebir: pozisyon çifti 3.394.315 = C(2606,2) ✓) · şerit-adım = 5.9337e13",
+  "süre": "3,9e6/sn (v417_2b hızı) ile 4.226 saat · optimize 3e7/sn ile 549 saat · 2 çekirdek 275 saat",
+  "sonuc": "budsız 2-bayt cebirsel kapanış PRATİK-ERİŞİLMEZ (~12 gün kesintisiz) — V417'deki '~40 CPU-saat' iddiası geri alındı",
+  "ders": "maliyet modeli, taranan modun gerçek dinamiğiyle kurulmalı (budalı profil budsız maliyeti temsil etmez)"
+ },
+ "Y307_SING_SAGKALIM_EGRISI": {
+  "baslik": "S(d) sağkalım eğrisi ölçüldü — çığ-sonrası-denge fiziği",
+  "yontem": "enstrümanlı 1-bayt taraması (664.530 aday, iniş-budası açık) — her şeridin ölüm adımı kayıtlı",
+  "egri": "S(1)=0.627 · S(2)=0.430 · S(3)=0.271 · S(5)=0.064 · S(10)=0.0032 · S(20)=S(50)=0.0029 (DÜZ kuyruk)",
+  "fizik": "yama çiğı ilk ~5 inişte öldürür (%99,5+); kalan ~%0,29 'kalıcı-denge' şeritleri — EBP sapması sabitlenir (yama sonrası delta etkisi donar), orijinal yörünge imaj-içi kaldıkça hayatta kalır; P(denge)=imaj/2^32=12.55MB/4.3GB=0.292% ✓ teori-ölçüm birebir",
+  "ortalama_omur": "2.62 adım (seviye-2 için ölçülen ~2 adım ile tutarlı)",
+  "kohort_yapisi": "ℓ=0 (doğum adımı inişli, n=527.340, E[ömür]=2.70) · ℓ=1 (n=137.190, E[ömür]=2.31)"
+ },
+ "Y308_F2_KESIN_MODEL_KALIBRASYONU": {
+  "baslik": "Ağaç maliyet modeli kesin kalibrasyonla TEOREM düzeyinde",
+  "F2_kesin": "F_2_exact = Σ_j A(j)×L1_alive(j) = 2.077e9 — v417_2b'nin ölçtüğü 2.0769e9 ile ORAN 1.000",
+  "yöntem": "L1_alive(j) ölçümden kesin (enstrümanlı tarama); kohort-gruplu S(d|ℓ) ile F_3/W_3/C_3",
+  "3bayt_tahmin": "F_3=2.73e12 doğum · W_3=7.12e12 şerit-adım (kohort düzeltmeli; W2-oranıyla ~9.5e12) · C_3=1.30e10 biten · BEKLENEN k-HIT=3.03",
+  "4bayt": "W_4=8.38e15 → erişilmez (~77.581 saat optimize) — sınıf dışı",
+  "anlam": "Δk_sing'in gerçekleşebilir ≤2-bayt açıklaması yok (V417) + 3-baytta ~3 gerçek çözüm bekleniyor — 3-bayt taraması İLK KEZ pozitif-beklenen tarama"
+ },
+ "Y309_MOB_3BAYT_KAPANISI": {
+  "baslik": "MOB 3-bayt kesin taraması TAMAMLANDI — sınıf KAPANDI: 0 hit",
+  "kapsam": "165+165 birim (2 shard) · sınıf-A (V417'de 0 hit) + sınıf-B/C (bu tur bitti) · toplam ~9.68e10 şerit-adımı · süre ~5.226+5.555 sn",
+  "sonuc": "MOB Δk=0x8a231d78'in 100-bayt atfüzyon uzayında YÜRÜYÜŞ-YASAL ≤3-bayt açıklaması YOK",
+  "kontroller": "m1 pozitif kontrolü (tek hit 0x10615b67→0xe3) V417'de geçti; kontrol-noktalı sürdürme kayıpsız; derleyici↔skalar 0 uyumsuzluk",
+  "anlam": "MOB sınıf kapanışı ≥4-bayta kaydı (uzay C(100,4)×255⁴ — fizibilite V419)"
+ },
+ "Y310_MOTOR_DUZELTMELERI_8_9": {
+  "baslik": "v380 motoruna 2 yeni iz-pinli/ölçüm-pinli düzeltme (toplam 9)",
+  "8_inc_dec_CF": "inc/dec CF'yi KORUMALIYDI ama eski kod yanlışlıkla OF'yi koruyup CF'yi _arith'den bırakıyordu (yorum 'CF korur' diyordu, kod OF tutuyordu) — iz-pinli @#849.471: rol al,1 CF=1 → inc ecx → [sayı-0 rol/shr CF korur] → sbb ecx,imm 1 sapmıştı (iz 0xf4e3f607, motor 0xf4e3f608)",
+  "9_bsf_bsr_CF": "unicorn'da BSF/BSR CF'yi TEMİZLER (Intel 'tanımsız' der; ölçüm: CF_giriş=1 → çıkış CF=0, EFLAGS=0) — iz-pinli @#859.534→859.536: bsr ecx,ebp sonrası CF=1 taşıyor, rcl ecx,0xdb 0xAC000000 üretirken iz 0xA8000000 istiyordu; SF/OF/PF de sıfırlandı",
+  "etki": "düzeltmeler olmadıkça emülasyon #849.471 ve #859.536'da duruyordu; ikisiyle 426.143 talimat sıfır sapma"
+ },
+ "Y311_CALISMA_ZAMANI_KOD_FARKI": {
+  "baslik": "Statik imaj ≠ çalışma zamanı kodu — 0x10be804f bayt farkı izle pini",
+  "bulgu": "#850.341 `rcr ah,0xc8` (statik): motor+unicorn AH=0x01 üretir, iz AH'yi değiştirmiyor — kod sayfasına yazım günlükte YOK (32-bit koşunun tümü)",
+  "cozum": "img_read düzeyinde aday bayt taraması: (imm&0x1F)%9==0 no-op sınıfının 32 değerinin TÜMÜ izle birebir (yazmaç+CF özdeş — deterministik); kanonik overlay 0x09",
+  "yorum": "koşular-arası açılma farkı (VMP polimorfizm — muhtemel rdtsc-tohumlu bayt); statik döküm tek koşunun anlık görüntüsü",
+  "ders": "statik imaj tabanlı oynatım çalışma-zamanı kod farklarına karşı overlay mekanizması gerektirir; fark baytı izle sınıf-düzeyinde pinlenebilir"
+ },
+ "Y312_BOLGE_LISTESI_DONGUSU": {
+  "baslik": "Bölge LİSTESİ üretim döngüsü uçtan-uca kanıtlandı — 4 bölge, sıfır sapma",
+  "oynatim": "426.143 talimat · 426.142 birebir · SIFIR sapma (#546.900→#973.042, okuma-olay ufku) — V417'nin 10.3k penceresinin 41× genişlemesi",
+  "param_uretimi": "bölge 2: crc 0xbf20f499 @#876.505 ✓ · bas 0x10589791 @#879.978 ✓ · bölge 3: crc 0xc0ce978a @#916.020 ✓ · bas 0x106a886e @#919.493 ✓ · bölge 4: crc 0x9088cb2c @#969.311 ✓ · bas 0x10b6e579 @#972.784 ✓ (tümü ECX'te üretim anında, envanter beklentisiyle birebir)",
+  "boyut_yazimlari": "bölge 1 0x4559 @#551.261 · bölge 2 0x1 @#874.808 · bölge 3 0x35e @#914.323 · bölge 4 0xdff @#967.614 — aynı 4 yazıcı EIP (0x1059f407/0x10753c45/0x106b6135/0x10bf92be) DÖNGÜ KANITI",
+  "yazim_dogrulama": "5.657/5.657 pencere-içi yazım olayı değer-düzeyinde DOĞRULANDI (%100)",
+  "isa_dongusu": "yuva-operasyon patlamaları: [850k]=2.392 · [900k]=1.950 · [950k]=1.395 — bölge başına yinelenen iki-yuvalı yığın makinesi üretimi",
+  "zincir": "boyut → crc → bas → kayıt-commit (#840.868/#880.383/#933.674 — bölge kayıt yazımları 0xffbc@0x2f7b5a) her bölgede özdeş yapı"
+ },
+ "Y313_3BAYT_TARAMA_KAMPANYASI": {
+  "baslik": "SING 3-bayt sınıf taraması BAŞLADI — pozitif kontrollü, checkpoint'li, 2 shard",
+  "motor": "v418_2c: survivor-chunk kuyruk + parent-major repeat/tile fork kurulumu (profil güdümlü: 9.6→6.8 sn/birim-1) + JSONL kontrol-noktası + 2 shard",
+  "pozitif_kontrol": "yasal 1-bayt taban (0x1070e202:0x69) + yasal 2-bayt uzantı (0x1070e21e:0x78, vektör arama) + son-iniş-sonrası 3. yama (0x1070ec38:0x36) → k=0x8128c102 — kısıtlı tarama TEK hit, skalar doğrulamalı ✓ · çapraz: c1_hit=0 c2_hit=0 (1/2-bayt kapanışları canlı tutarlı)",
+  "beklenti": "W_3≈7-9.5e12 şerit-adım · ~3.03 gerçek k-hit · kampanya ölçeği (çok-oturumlu, kontrol-noktasından kayıpsız sürdürme)",
+  "durum": "çalışıyor (2 shard)"
+ },
+ "Y314_ARŞIV_VE_AĞ": {
+  "baslik": "Ham koşu arşivi + ağ durumu (4. tur)",
+  "ham_arsiv": "415 dosya · gzip 188MB (ham 1.068MB) — tam izler, keyloglar, olay halkaları, snapler, kontrol noktaları, pencere dökümleri, loglar → GitHub e71d81b (v378 kaybının dersi uygulandı)",
+  "ag": "ana sunucu + yansı (dn710203) bağlantı reddi (politika) · ia801605 HTTP 429 (IP kısıtlaması sürüyor) · metadata API çalışıyor — operatör listesi hazır",
+  "indirme_dongusu": "geri planda ~9.5 dk aralıklı 8 deneme — tümü 429 (tur sonu itibarıyla)"
+ }
+}

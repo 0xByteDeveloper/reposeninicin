@@ -1,0 +1,37 @@
+=== 1) MOB 3-bayt kapanışı (4b) ===
+  ✓ shard0 hit=0 lane=4.612e+10
+  ✓ shard1 hit=0 lane=5.068e+10
+  ✓ 330 birim (165+165) 165+165
+  ✓ toplam ~9.68e10 şerit-adım 9.679e+10
+=== 2) Budsız 2-bayt kesin maliyet ===
+  ✓ fork = 2.2048e11 2.2048e+11
+  ✓ şerit-adım = 5.93e13 5.9337e+13
+  ✓ V417 tahmini 102× düzeltme 102×
+=== 3) S(d) eğrisi + F2 kalibrasyonu ===
+  ✓ S(1)=0.627 0.6273
+  ✓ S(20)≈S(50)≈0.0029 düz kuyruk S(20)=0.0029
+  ✓ F2 kesin = ölçüm (oran 1.000) 2.076873e+09 vs 2.076873e+09
+  ✓ 3-bayt beklenen hit ~3.0 3.03
+=== 4) Bölge listesi emülasyonu ===
+  ✓ 426.143 talimat oynatıldı 
+  ✓ sıfır sapma 
+  ✓ bölge 2 crc @#876505 0xbf20f499
+  ✓ bölge 3 crc @#916020 0xc0ce978a
+  ✓ bölge 4 crc @#969311 0x9088cb2c
+  ✓ bölge 2/3/4 bas değerleri 
+  ✓ yazım doğrulama 5.657/5.657 5657/5657
+=== 5) 3-bayt pozitif kontrol ===
+  ✓ TEK hit 
+  ✓ hit skalar doğrulandı k=0x8128c102 hedef=0x8128c102
+  ✓ yama = kurulan kontrol yaması 
+=== 6) 3-bayt kampanyası çalışıyor ===
+  ✓ 2 shard canlı 2 süreç
+  ✓ checkpoint yazılıyor 6+1 birim
+=== 7) Ham arşiv push ===
+  ✓ uzak depo erişilebilir 
+=== 8) Motor düzeltmeleri kaynakta ===
+  ✓ #8 inc/dec CF koruması 
+  ✓ #9 BSF/BSR CF temizleme 
+
+SONUÇ: 26 doğrulama · 0 hata
+TÜM TESLİMAT İDDİALARI BAĞIMSIZ DOĞRULANDI

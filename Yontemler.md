@@ -4150,3 +4150,95 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   checkpoint kaldığı yerden devam etti.
 - Ders: uzun işin birimi 'tamamlanabilir en küçük bağımsız parça' olmalı;
   hız iyileştirmesi ölçülmüş raporlanır (17×), varsayılan değil.
+
+## YÖNTEM Y306 — MALİYET MODELİ MOD-DİNAMİĞİ UYUMU (V418)
+- Bir tarama modunun maliyeti BAŞKA bir modun dinamiğiyle tahmin edilmez:
+  v417_2b_fizibilite.py 'budasız' tahmin için İNİŞ-BUDALI canlılık profili
+  kullandı → 5,8e11 tahmin; gerçek (budsız: hiçbir şerit ölmez) 5,9337e13 —
+  102× küçük tahmin. V417 raporundaki '~40 CPU-saat' geri alındı.
+- Kanıt (V418): kesin hesap gerçek A(j)/P_ILK ile; fork=2.2048e11 pozisyon-çifti
+  sayımıyla birebir (3.394.315 = C(2606,2)).
+- Ders: 'ne tarıyorsan onun dinamiğiyle modelle' — budalı profil budsız uzayı
+  temsil etmez; maliyet iddiası kesin sayımla (uzay kardinalitesi) çapraz
+  doğrulanır.
+
+## YÖNTEM Y307 — ENSTRÜMANLI SAĞKALIM EĞRİSİ (çığ-sonrası-denge) (V418)
+- Ağaç tarama fizibilitesi için S(d)=P(doğumdan d adım sonra canlı) ölçümü:
+  enstrümanlı 1-bayt taraması (ölüm adımı kayıtlı) → S(1)=0.627, S(5)=0.064,
+  S(10)=0.0032, S(20)=S(50)=0.0029 (DÜZ kuyruk). Fizik: yama çiğı ilk ~5
+  inişte öldürür; kalan 'kalıcı-denge' şeritleri (EBP sapması sabitlenir).
+  P(denge)=imaj/2^32=0.292% — teori-ölçüm birebir.
+- Kanıt (V418): 664.530 aday · 661.178 ölü · 3.352 biten (V417 ölçümüyle
+  birebir); ortalama ömür 2.62 adım.
+- Ders: sağkalım eğrisinin ŞEKLI (üstel değil çığ+platform) mekanizma
+  taşır — platform teorik olasılıkla (imaj/2^32) eşleşiyorsa model kapalıdır.
+
+## YÖNTEM Y308 — KESİN KALİBRE AĞAÇ MODELİ (ölçüm = teorem) (V418)
+- Ağaç maliyeti tahmini ölçüm-verisiyle KESİN kurulabilir: F_2_exact =
+  Σ_j A(j)×L1_alive(j) — L1_alive enstrümanlı taramadan kesin → model 2.077e9,
+  v417_2b'nin bağımsız ölçümü 2.0769e9 (oran 1.000). Kohort-gruplu S(d|ℓ)
+  ile seviye-3 tahmini (W₃≈7-9.5e12, beklenen hit 3.03).
+- Kanıt (V418): 3a ortalama-S modeli 1.3-1.8× alt-tahmin ediyordu; 3b kesin
+  L1_alive + kohort S ile sapma kapandı.
+- Ders: modelin bir seviyesi ölçümle kesin kapatılabiliyorsa kapat —
+  kalan seviyelerin tahmin güveni o kalibrasyonla raporlanır.
+
+## YÖNTEM Y309 — SINIF KAPANIŞININ RAPORLANMASI (negatif sonuç yazımı) (V418)
+- 0-hit taraması 'boş sonuç' değil SINIF KAPANIŞIDIR: kapsam (birim/uzay),
+  kontroller (pozitif kontrol geçmiş), hız ve süre ile birlikte raporlanır.
+- Kanıt (V418): MOB 3-bayt 330/330 birim ~9.68e10 şerit-adımı 0 hit →
+  'Δk'in atfüzyon-içi yürüyüş-yasal ≤3-bayt açıklaması yok' önermesi
+  kesinleşti; sınıf ≥4-bayta kaydı.
+- Ders: negatif kapanış + pozitif kontrol + kesin kapsam = üçlü kanıt;
+  pozitif kontrol olmayan negatif sonuç raporlanamaz (Y294 dersinin sürekliliği).
+
+## YÖNTEM Y310 — DÜZELTME YORUMU KODLA DOĞRULANIR (inc/dec CF) (V418)
+- Motor düzeltmesinin YORUMU kodla birlikte doğrulanmalı: v380'ın inc/dec
+  bloğunda yorum 'inc/dec CF'yi KORUR' diyordu ama kod OF'yi tutuyordu —
+  CF _arith'den sızıyordu. 4 talimat sonra sbb 1 saptı (@#849.471).
+- Kanıt (V418): zincir `rol al,1`(CF=1) → `inc ecx` → sayı-0 `rol/shr`(CF
+  korunur) → `sbb ecx,imm`: iz 0xf4e3f607, motor 0xf4e3f608; düzeltme ile
+  +9.195 talimat ilerledi.
+- Ders: 'düzeltildi' yorumu ≠ düzeltme; her bayrak satırı izle en az bir
+  tüketici talimat üzerinden sınanır.
+
+## YÖNTEM Y311 — TANIMSIZ BAYRAK BÖLGESİ ÖLÇÜMÜ (BSF/BSR CF) (V418)
+- Intel 'tanımsız' dediği bayrak davranışı EMÜLATÖR-SPESİFİKTİR ve ölçülür:
+  unicorn'da BSF/BSR CF'yi TEMİZLER (EFLAGS=0). İz üreten emülatörün
+  davranışı referans alınır (İz = unicorn koşusundan geldi).
+- Kanıt (V418): @#859.534 `bsr ecx,ebp` CF=1 taşıyor → `rcl ecx,0xdb`
+  0xAC000000 ≠ iz 0xA8000000; ölçüm: CF_giriş=1 → CF_çıkış=0. Düzeltme #9.
+- Ders: 'tanımsız' ≠ 'önemsiz' — izle doğrulanan oynatım, izin üreticisi
+  emülatörün tanımsız-bölge seçimini ölçüp benimser.
+
+## YÖNTEM Y312 — ÇALIŞMA-ZAMANI KOD FARKININ İZLE PİNİ (V418)
+- Statik döküm ≠ koşu kodu olabilir (koşular-arası açılma farkı — VMP
+  polimorfizm). Kod sayfasına yazım günlükte yoksa fark, izle SINIF-DÜZEYİNDE
+  pinlenir: img_read aday-bayt taraması — hangi bayt değerleri izin devamını
+  birebir üretir? (0x10be804f: (imm&0x1F)%9==0 no-op sınıfı — 32 değer TÜMÜ
+  yazmaç+CF özdeş → deterministik, kanonik temsil seçilir).
+- Kanıt (V418): statik `rcr ah,0xc8` izle uyuşmaz; unicorn taze ölçümü motorla
+  aynı (0xAC000000) → talimat değil KOD FARKI; overlay ile 426k talimat sıfır
+  sapma.
+- Ders: 'talimat semantiği yanlış' ile 'kod baytı farklı' ayrımı: önce taze
+  emülatör ölçümü (semantik doğrula), sonra aday-bayt pini (farkı izole et).
+
+## YÖNTEM Y313 — ÖLÇÜM HARNESS ALTYAZMAÇ TUZAĞI (V418)
+- Alt-yazmaçlar ÜST üste biner (CL = ECX'in 0-7 biti; CX'in 0-7 biti): test
+  kurulumunda 'CL=CX_high bağımsız' kurulamaz — RCL ölçüm harness'i CL'yi
+  CX'in yüksek baytına yazarak bozdu, tüm matris anlamsız çıktı.
+- Kanıt (V418): bozuk matriste hiçbir model eşleşmedi; ECX'i TEK değerle
+  kurunca (CL CX'in düşük baytı olarak doğal) unicorn-motor birebir.
+- Ders: ölçüm harness'inin yazmaç kurulumu talimatın KENDİ kodlamasıyla
+  tutarlılığı kontrol edilir (CL'yi ayrı yazmak istiyorsan ECX'i ona göre
+  kur — çakışma her zaman var).
+
+## YÖNTEM Y314 — YAZIM-OLAY DOĞRULAMASI ETİKET DİKKATİ (V418)
+- Olay günlüğü alan sıraları tüketiciye taşınırken ETİKETLENMELİ: v411_2a
+  envanteri 'beklenen_erken_yazim' değer alanına EIP yazmıştı (son alan);
+  yazma-düzeyi doğrulama bu sayede %100'e ulaştı (5.657/5.657) — hata ham
+  günlükle karşılaştırınca yakalandı.
+- Kanıt (V418): ham kayıt [insn, adres, boyut, DEĞER, eip]; envanter 4.
+  alanı 'değer' sanmış. 3 'başarısız' yazım aslında kontrol hatasıydı.
+- Ders: türetilmiş tablolar ham günlükten en az bir kez değer-düzeyinde
+  geri doğrulanır; türetilmiş veri hata taşıyabilir.

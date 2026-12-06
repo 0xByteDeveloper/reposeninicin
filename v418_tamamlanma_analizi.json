@@ -1,0 +1,21 @@
+{
+ "mob": 80.3,
+ "sing": 71.5,
+ "genel": 76.6,
+ "v417_karsilastirma": {
+  "MOB": 79.9,
+  "SING": 70.9,
+  "GENEL": 76.3
+ },
+ "mob_guncellenen": {
+  "Atıf/saldırı yüzeyi": "93→96 — MOB 3-bayt kesin taraması TAMAMLANDI (sınıf-A+B+C: 330 birim, ~9.68e10 şerit-adımı, 0 hit) — Δk'in atfüzyon-içi yürüyüş-yasal ≤3-bayt açıklaması YOK; sınıf ≥4-bayta kapandı",
+  "Statik üretim": "82→85 — bölge LİSTESİ döngüsü uçtan-uca: 426.143 talimat sıfır sapma, bölge 2/3/4 paramları üretim anında doğrulandı, 5.657/5.657 yazım %100, döngü-yapı kanıtı (aynı yazıcı EIP'ler)",
+  "VM emülasyon": "88→91 — motor 9 düzeltmeye ulaştı (#8 inc/dec CF, #9 BSF/BSR CF) + çalışma-zamanı kod-farkı overlay mekanizması keşfedildi"
+ },
+ "sing_guncellenen": {
+  "Atıf": "93→95 — ≤2-bayt kapanışları sağlamlaştı (budsız maliyet düzeltmesi: cebirsel 2-bayt pratik-erişilmez belgelendi); 3-bayt taraması pozitif-kontrollü başladı (~3 beklenen gerçek hit)",
+  "SVM 6.509 adım": "96→97 — S(d) sağkalım eğrisi ölçüldü (çığ-sonrası-denge fiziği, teori-ölçüm 0.292% birebir); ağaç modeli kesin kalibrasyonla teorem düzeyinde (F_2 oran 1.000)"
+ },
+ "model_notu": "başlık = Σ(ağırlık×puan)/Σağırlık (MOB Σ104 · SING Σ99) — V415 modeliyle süreklilik",
+ "acik_bilesenler": "post-OEP payload (MOB ~%10 · SING ~%8 — orijinal dosya bekliyor) · SING ≥3-bayt sınıfları (tarama sürüyor) · MOB ≥4-bayt (fizibilite V419)"
+}

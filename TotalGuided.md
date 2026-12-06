@@ -1467,3 +1467,45 @@ yeniden üretildi; tam tarama yeniden koşuldu).
   (iniş modeli aile-yasası + üretim icra-doğrulaması + kapanışlar)
 - Kalan: payload (orijinal dosya) · 4b sınıf-B/C bitişi · SING cebirsel
   2-bayt + ≥3-bayt fizibilite · bölge LİSTESİ üretim döngüsü.
+
+---
+
+# V418 — MOB 3-BAYT KAPANIŞI · BÖLGE LİSTESİ DÖNGÜSÜ · MOTOR 9 DÜZELTME · SING 3-BAYT KAMPANYASI
+
+**Önceki:** V417 (GitHub c53c692..6826235 + ba59fa9) · **Talimat:** "full devam".
+
+## Turun Kanıtlanmış Sonuçları
+- **MOB 3-bayt sınıfı KAPANDI (Y309):** 4b kesin taraması 330/330 birim ·
+  ~9.68e10 şerit-adımı · **0 hit** — Δk=0x8a231d78'in atfüzyon-içi yürüyüş-yasal
+  ≤3-bayt açıklaması YOK; sınıf ≥4-bayta kaydı.
+- **V417 fizibilite düzeltmesi (Y306):** budsız 2-bayt maliyeti budalı profille
+  tahmin edilmişti — gerçek **5.9337e13 şerit-adım (102×)**; cebirsel kapanış
+  pratik-erişilmez (~12 gün kesintisiz optimize); '~40 CPU-saat' geri alındı.
+- **S(d) sağkalım eğrisi (Y307):** çığ-sonrası-DENGE fiziği — S(20)=S(50)=
+  0.0029 düz kuyruk; P(denge)=imaj/2^32=0.292% teori-ölçüm birebir; ort. ömür
+  2.62 adım; kohort yapısı ℓ=0/1.
+- **Ağaç modeli teorem-düzeyi (Y308):** F_2 kesin = 2.077e9 = ölçüm (oran
+  1.000); 3-bayt: W₃≈7-9.5e12 · C₃=1.30e10 · **beklenen k-hit 3.03** (ilk kez
+  pozitif-beklenen tarama); 4-bayt erişilmez.
+- **SING 3-bayt kampanyası BAŞLADI (Y313):** v418_2c (survivor-chunk +
+  profil-güdümlü 1.4× optimizasyon + checkpoint + 2 shard); pozitif kontrol
+  TEK hit skalar ✓ (yasal taban + yasal uzantı + geç 3. yama → k=0x8128c102);
+  c1/c2 çapraz 0.
+- **Bölge LİSTESİ döngüsü (Y312):** 426.143 talimat · 426.142 birebir · SIFIR
+  sapma (#546.900→#973.042 — 41× genişleme); bölge 2/3/4 crc+bas üretim anında
+  ✓; boyut yazımları aynı 4 yazıcı EIP ile (döngü kanıtı); **5.657/5.657 yazım
+  %100 doğrulandı**; ISA patlamaları bölge başına yineleniyor.
+- **Motor düzeltmeleri #8-#9 (Y310/Y311):** inc/dec CF koruması (yorum-kod
+  uyumsuzluğu) + BSF/BSR CF temizleme (unicorn tanımsız-bölge ölçümü).
+- **Çalışma-zamanı kod farkı (Y312):** statik döküm ≠ koşu @0x10be804f —
+  32-değerli no-op sınıfı izle tam eşleşme (deterministik) → overlay mekanizması.
+- **Ham arşiv (Y314):** 415 dosya · 188MB → GitHub e71d81b (v378 dersinin
+  uygulanması). Ağ 4. tur: ana+yansı reddi, ia 429 — indirme döngüsü arka planda.
+
+## Tamamlanma (V417 → V418)
+- MOB %79,9 → **%80,3** (Atıf 96 — 3-bayt kapandı; Statik üretim 85 — liste
+  döngüsü; VM 91 — 9 düzeltme + overlay)
+- SING %70,9 → **%71,5** (Atıf 95 — kampanya başladı; SVM 97 — S(d) + teorem)
+- GENEL %76,3 → **%76,6**
+- Kalan: 3-bayt kampanyası (sürüyor) · MOB 4-bayt fizibilite · iki-DLL çapraz
+  emülasyon · orijinal dosya (ağ) · iz-ufku uzantısı (bölge 5-8).
