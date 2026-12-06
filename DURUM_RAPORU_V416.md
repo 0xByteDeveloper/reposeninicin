@@ -234,6 +234,6 @@ Bileşen tablosu: `v416_tamamlanma_analizi.json`.
 4. **Bölge-faz param üretiminin VM emülasyonu:** v380 motoruyla #551k-556k
    penceresinin oynatılması — bölge listesinin üretim doğrulaması (iki DLL
    çapraz; MOB iki-yuvalı yığın makinesi ISA'sı elde).
-5. **3-bayt sınıfı (MOB) — durum:** 3-bayt kesin taramasının (4b) tamamlanması — class-B yakın-komşu j2 genişlemeleri için survivor-chunk iyileştirmesi (~58 şerit-adım tahmini); kısıtlı tarama (4c) ön sinyali işlendikten sonra kesin kapanış.
+5. **3-bayt sınıfı (MOB) — durum:** 3-bayt kesin taramasının (4b) tamamlanması — class-B yakın-komşu j2 genişlemeleri için survivor-chunk iyileştirmesi (~58 milyar şerit-adım tahmini); kısıtlı tarama (4c) ön sinyali işlendikten sonra kesin kapanış.
 
 Aynı disiplinle devam: her iddia kanıtla, her tur arşivle, her ders kataloğa işle.
