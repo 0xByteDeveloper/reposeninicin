@@ -1,0 +1,171 @@
+{
+ "yasa": "gap = 39499 + 16\u00b7boyut (tamsay\u0131, 15/15 + b\u00f6lge-6)",
+ "genel_gider": 39499,
+ "cevrim_bayt": 16,
+ "tam_uyum": "15/16",
+ "bolge_6_not": "all-zero b\u00f6lge (b\u00f6l\u00fcm-4 kuyruk dolgusu) \u00b7 crc=0xffffffff = all-zero i\u00e7eri\u011fin do\u011fal CRC-32 sonucu (sentinel \u00f6zel-durum DE\u011e\u0130L) \u00b7 boyut yaln\u0131z zamanlama-yasas\u0131ndan t\u00fcretilebilir",
+ "bolge_12_not": "b\u00f6lge-2 ile AYNI crc = ayn\u0131 1-bayt i\u00e7erik (0xea i\u015faret\u00e7i) FARKLI konumda (0x10589791 vs 0x105a06a7) \u2014 yeniden-do\u011frulama/\u00e7atlak-yeniden-imza mimarisi ELEND\u0130; ba\u011f\u0131ms\u0131z iki kay\u0131t-alan\u0131 i\u015faret\u00e7i do\u011frulamas\u0131",
+ "tablo": [
+  {
+   "bolge": 1,
+   "taban": "0x105d9984",
+   "boyut": 17753,
+   "son": "0x105ddedd",
+   "crc": "0xba42e463",
+   "commit_insn": 840868,
+   "crc_yazim_insn": 840757,
+   "boyut_kaynagi": "bilinen V417"
+  },
+  {
+   "bolge": 2,
+   "taban": "0x10589791",
+   "boyut": 1,
+   "son": "0x10589792",
+   "crc": "0xbf20f499",
+   "commit_insn": 880383,
+   "crc_yazim_insn": 880272,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 3,
+   "taban": "0x106a886e",
+   "boyut": 862,
+   "son": "0x106a8bcc",
+   "crc": "0xc0ce978a",
+   "commit_insn": 933674,
+   "crc_yazim_insn": 933563,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 4,
+   "taban": "0x10b6e579",
+   "boyut": 3583,
+   "son": "0x10b6f378",
+   "crc": "0x9088cb2c",
+   "commit_insn": 1030501,
+   "crc_yazim_insn": 1030390,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 5,
+   "taban": "0x10735bf8",
+   "boyut": 17908,
+   "son": "0x1073a1ec",
+   "crc": "0xb4954996",
+   "commit_insn": 1356528,
+   "crc_yazim_insn": 1356417,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 6,
+   "taban": "0x10c002a0",
+   "boyut": 8,
+   "son": "0x10c002a8",
+   "crc": "0xffffffff",
+   "commit_insn": 1396155,
+   "crc_yazim_insn": 1396044,
+   "boyut_kaynagi": "zamanlama-yasas\u0131 (all-zero: CRC her uzunlukta e\u015fle\u015fir)"
+  },
+  {
+   "bolge": 7,
+   "taban": "0x1061a30b",
+   "boyut": 13,
+   "son": "0x1061a318",
+   "crc": "0xcaf5bc0f",
+   "commit_insn": 1435862,
+   "crc_yazim_insn": 1435751,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 8,
+   "taban": "0x10000024",
+   "boyut": 144,
+   "son": "0x100000b4",
+   "crc": "0x8b5cdefe",
+   "commit_insn": 1477665,
+   "crc_yazim_insn": 1477554,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 9,
+   "taban": "0x1073a1f0",
+   "boyut": 28192,
+   "son": "0x10741010",
+   "crc": "0xd675ed38",
+   "commit_insn": 1968236,
+   "crc_yazim_insn": 1968125,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 10,
+   "taban": "0x1077ac4d",
+   "boyut": 63205,
+   "son": "0x1078a332",
+   "crc": "0x80542708",
+   "commit_insn": 3019015,
+   "crc_yazim_insn": 3018904,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 11,
+   "taban": "0x10bba168",
+   "boyut": 12,
+   "son": "0x10bba174",
+   "crc": "0xc6849549",
+   "commit_insn": 3058706,
+   "crc_yazim_insn": 3058595,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 12,
+   "taban": "0x105a06a7",
+   "boyut": 1,
+   "son": "0x105a06a8",
+   "crc": "0xbf20f499",
+   "commit_insn": 3098221,
+   "crc_yazim_insn": 3098110,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 13,
+   "taban": "0x106c4346",
+   "boyut": 17,
+   "son": "0x106c4357",
+   "crc": "0xea532b86",
+   "commit_insn": 3137992,
+   "crc_yazim_insn": 3137881,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 14,
+   "taban": "0x10bba12c",
+   "boyut": 12,
+   "son": "0x10bba138",
+   "crc": "0x4108f219",
+   "commit_insn": 3177683,
+   "crc_yazim_insn": 3177572,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 15,
+   "taban": "0x10701afd",
+   "boyut": 2272,
+   "son": "0x107023dd",
+   "crc": "0xc4081fa2",
+   "commit_insn": 3253534,
+   "crc_yazim_insn": 3253423,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  },
+  {
+   "bolge": 16,
+   "taban": "0x106b3cb0",
+   "boyut": 71,
+   "son": "0x106b3cf7",
+   "crc": "0x610f767",
+   "commit_insn": 3294169,
+   "crc_yazim_insn": 3294058,
+   "boyut_kaynagi": "CRC-y\u00fcr\u00fcy\u00fc\u015faramas\u0131"
+  }
+ ],
+ "toplam_bayt": 134054
+}

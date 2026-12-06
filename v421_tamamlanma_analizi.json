@@ -1,0 +1,45 @@
+{
+ "mod": "V421 tamamlanma analizi (V420 modeli güncellemesi)",
+ "genel": {
+  "v420": 78.9,
+  "v421": 79.6,
+  "agirlik": "MOB %60 + SING %40"
+ },
+ "mob": {
+  "v420": 82.1,
+  "v421": 83.0,
+  "bilesen_degisim": {
+   "vm_emulasyon": "97→98 (1M-4M KAPALI: 3M talimat çözümsüz-sapma-0 · yazma-tekrarı tohumu · PE-başlık boşlukları deterministik) — bilinen iz 0-8M, emüle kanıtlı 0-4M",
+   "atif": "96→98 (bölge tablosu 1-28 TAM değer-düzeyi: CRC-yürüyüşaraması + tam-sayı yasa 15/15 + 8M öngörü testi birebir + 12/12 yeni bölge)",
+   "statik_uretim": "88→89 (M1 motor anatomisi: maskeli standart tablo 256/256 + döngü-A/B yapısı + şase talimatları)"
+  }
+ },
+ "sing": {
+  "v420": 74.2,
+  "v421": 74.6,
+  "bilesen_degisim": {
+   "atif": "97→98 (post-kapı fazı KAPANDI: OEP yok, terminal dejenerasyon kanıtı — ömür döngüsü tamamen haritalı)",
+   "capraz_emulasyon": "87→87 (değişiklik yok)",
+   "svm": "98→98 (değişiklik yok)"
+  }
+ },
+ "kampanya": {
+  "birim": 98,
+  "hit": 0,
+  "beklenti": "~3",
+  "motor": "2D kardeş-paylaşımı (2 shard, kontrol-noktalı)",
+  "not": "canavar birimler (46-84 dk) ilerlemeyi birim-irisi yapar; hız ölçümü yalnız yeni-birim deltaSıyla"
+ },
+ "bolge_envanteri": {
+  "bilinen": 28,
+  "deger_kanitli": 28,
+  "toplam_bayt": 395538,
+  "not": "bölge 1-28 tümü crc değer-düzeyinde kanıtlı; bölge-29 öngörüsü kayıtlı (V422 testi)"
+ },
+ "notlar": [
+  "MOB'nin bölge listesi üretim döngüsü 28 bölgeye ulaştı — 4M koşusu 16'yı, 8M koşusu 28'i gösterdi; sonlanma davranışı (bölge sayısı ↔ imaj yüzdesi) iz-ufku uzatıldıkça netleşiyor",
+  "SING post-kapı kapanışı ile iki diyalektin de hüküm-yolu terminal olduğu kanıtlandı; kalan SING açığı yalnız meşru-yol payload (orijinal dosya bağımlı)",
+  "3-bayt kampanyası çok-günlük arka plan görevi — checkpoint disiplini geri-dönüşüme dayanıklı",
+  "8M iz 7.999.999 satır — bölge 17+ yürüyüşleri ilk kez GÖRÜLDÜ (öğütme fazı = CRC yürüyüşü)"
+ ]
+}

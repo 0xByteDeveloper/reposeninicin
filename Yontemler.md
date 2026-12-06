@@ -4321,3 +4321,65 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: iz-ufku kesintileri her zaman bütçe kaynaklıdır ve uzatma koşusu
   ucuzdur; envanter doğrulaması (bilinen değerlerin yeniden görünümü)
   uzatma izinin geçerliliğini anında kanıtlar.
+
+## YÖNTEM Y330 — YAZMA-TEKRARI TOHUMU (V421)
+- Emülasyon başlangıç durumunu kurarken ilk-kapsayan-OKUMA tohumu yerine,
+  koşunun TAM yığın-YAZMA günlüğünü sırayla tekrarla: son yazma kazanır →
+  başlangıç anında yığın HASSAS (bayat-tohum sorunu kökten yok).
+- Kanıt (V421-3a): #1M'den 4M'ye 3M talimat %100 birebir; tohum yalnız
+  512+4 bayt; 83 boşluk-doldurmanın TÜMÜ PE-başlık baytı (deterministik
+  dosya içeriği — oracle müdahalesi 0).
+- Ders: okuma-olay günlükleri 'bayt neydi?' sorusuna ilk-DOKUNUŞTA yanıt
+  verir; yazma günlükleri 'bayt şimdi ne?' sorusuna her an yanıt verir —
+  emülasyon tohumu için ikincisi doğrudur.
+
+## YÖNTEM Y331 — CRC YÜRÜYÜŞARAMASI İLE BOYUT TÜRETİMİ (V421)
+- Yazma günlüğünde boyut YAZIMI olmayan bölgelerde (EIP-izleme dışı sınıf):
+  tabandan ileri ARTIMLI CRC hesapla; commit crc'sine eşleşen uzunluk =
+  bölge boyutu (değer-düzeyi kanıt; formül önce BİLİNEN bölgeyle doğrulanır).
+- Bağımsız ikinci kanal: commit-aralık = genel-gider + çevrim/bayt × boyut
+  TAM TAMSAYI yasası (V421: 39.499 + 16×boyut — 15/15 + bölge-17 öngörüsü
+  6 talimat hatayla doğrulandı).
+- Ders: tek kanallı türetim (yalnız CRC veya yalnız zamanlama) yanılabilir;
+  iki bağımsız kanalın tamsayı-uyumu türetimi kanıt düzeyine taşır.
+
+## YÖNTEM Y332 — MASKELİ-TABLO MOTORU TANIMA (V421)
+- Koruma motorlarında tablo girdileri maskeli olabilir: TABLO_DLL[i] =
+  TABLO_STD[i] ^ M — döngü gövdesindeki sabit XOR maskeyi çözer, net etki
+  standart algoritmadır. Tanımlama yolu: (a) döngü-A/B disasm, (b) tablo
+  girdilerini aday maskelerle XOR'layıp standart tabloyla karşılaştır
+  (256/256), (c) yürüyüşaraması eşleşmeleri net formülü doğrular.
+- Kanıt (V421-4a): M1 tablosu 0x1075d7e0 = std CRC-32 XOR 0x23824eda;
+  döngü-B'de 'xor ecx,0x23824eda'; clc/stc/test çiftleri saf şase.
+- Ders: 'özel algoritma' görünümü çoğunlukla maskelenmiş standart
+  algoritmadır; maske döngü gövdesinde aranır.
+
+## YÖNTEM Y333 — OLAY-KANCASI İZ KAPANIŞI VE POST-HÜKÜM SINIRI (V421)
+- Harness olay-kancaları (API/hard-error yakalandığında döküm+kapatma
+  yapar) iz dosyasını OLAY ANINDA kapatır → olay-SONRASI faz izsiz kalır.
+  Çözüm: TRACE_FROM'u olayın sonrasına al (iz olaydan sonra açılır).
+- Kanıt (V421-5/5b): s5 ön-kapı 7.785 satır; s5b post-kapı 7.899 satır —
+  birleşik pencere kapsaması.
+- Ders 2: post-hüküm fazları harness-bağımlıdır (otomatik-harita sayfa
+  içerikleri ayrışma üretir: s5 çöke #142.988.310 vs s5b #141.315.897) —
+  anlamlı analiz sınırı HÜKÜM KAPISIDIR; kapı arkası 'gizli faz' aramak
+  yerine kapı-öncesi üretim zincirini kapat.
+
+## YÖNTEM Y334 — SAHTELENEBİLİR ÖNGÖRÜ DİSİPLİNİ (V421)
+- Türetilen modeli (yasa + formül + parametre) bir SONRAKİ koşunun bilinmeyen
+  gözlemi üzerine YAZILI öngörü olarak kaydet; koşu öngörüyü test etsin.
+- Kanıt (V421-4a→7): bölge-17 öngörüsü koşu öncesi JSON'a yazıldı (crc
+  0x84b1e915 @~#4.240.687) → 8M koşusu: crc BİREBİR, insn +6; ardından
+  bölge-29 öngörüsü kaydedildi (V422 testi).
+- Ders: 'model doğruydu' geriye-dönük hikâye olabilir; öngörü-mızrak
+  (pre-registered prediction) ileriye-dönük kanıttır — tur raporlarında
+  öngörü + sonuç çifti ayrı ayrı gösterilir.
+
+## YÖNTEM Y335 — GERİ-DÖNÜŞÜM SIGORTASI (V421)
+- Sandbox geri-dönüşümü scripts/ + binaries/ kaybettirdi: kurtarma = GitHub
+  arşivinden klon-geri (132 script + 2 orijinal DLL, md5 ile) + ham iz
+  commit'inden gzip bütünlüğüyle geri yükleme + kontrol-noktasından kampanya
+  devanı (pozitif kontrol yeniden koşularak).
+- Ders: 'her tur arşivle' disiplini yalnız kanıt zinciri değil, süreklilik
+  sigortasıdır; arşivde OLMAYAN her şey geri-dönüşümde yok olur — betikler,
+  orijinal ikililer ve ham koşu çıktıları da arşive girer.

@@ -1,0 +1,185 @@
+[
+ {
+  "bolge": 1,
+  "taban": "0x105d9984",
+  "crc": "0xba42e463",
+  "boyut": 17753,
+  "eslesen_uzunluklar": [
+   17753
+  ],
+  "yuruyen_bayt": 17816,
+  "bilinen_boyut": 17753
+ },
+ {
+  "bolge": 2,
+  "taban": "0x10589791",
+  "crc": "0xbf20f499",
+  "boyut": 1,
+  "eslesen_uzunluklar": [
+   1
+  ],
+  "yuruyen_bayt": 1199999,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 3,
+  "taban": "0x106a886e",
+  "crc": "0xc0ce978a",
+  "boyut": 862,
+  "eslesen_uzunluklar": [
+   862
+  ],
+  "yuruyen_bayt": 1199999,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 4,
+  "taban": "0x10b6e579",
+  "crc": "0x9088cb2c",
+  "boyut": 3583,
+  "eslesen_uzunluklar": [
+   3583
+  ],
+  "yuruyen_bayt": 597639,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 5,
+  "taban": "0x10735bf8",
+  "crc": "0xb4954996",
+  "boyut": 17908,
+  "eslesen_uzunluklar": [
+   17908
+  ],
+  "yuruyen_bayt": 1199999,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 6,
+  "taban": "0x10c002a0",
+  "crc": "0xffffffff",
+  "boyut": 1,
+  "eslesen_uzunluklar": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "yuruyen_bayt": 352,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 7,
+  "taban": "0x1061a30b",
+  "crc": "0xcaf5bc0f",
+  "boyut": 13,
+  "eslesen_uzunluklar": [
+   13
+  ],
+  "yuruyen_bayt": 1199999,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 8,
+  "taban": "0x10000024",
+  "crc": "0x8b5cdefe",
+  "boyut": 144,
+  "eslesen_uzunluklar": [
+   144
+  ],
+  "yuruyen_bayt": 1199999,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 9,
+  "taban": "0x1073a1f0",
+  "crc": "0xd675ed38",
+  "boyut": 28192,
+  "eslesen_uzunluklar": [
+   28192
+  ],
+  "yuruyen_bayt": 1199999,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 10,
+  "taban": "0x1077ac4d",
+  "crc": "0x80542708",
+  "boyut": 63205,
+  "eslesen_uzunluklar": [
+   63205
+  ],
+  "yuruyen_bayt": 1199999,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 11,
+  "taban": "0x10bba168",
+  "crc": "0xc6849549",
+  "boyut": 12,
+  "eslesen_uzunluklar": [
+   12
+  ],
+  "yuruyen_bayt": 287384,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 12,
+  "taban": "0x105a06a7",
+  "crc": "0xbf20f499",
+  "boyut": 1,
+  "eslesen_uzunluklar": [
+   1
+  ],
+  "yuruyen_bayt": 1199999,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 13,
+  "taban": "0x106c4346",
+  "crc": "0xea532b86",
+  "boyut": 17,
+  "eslesen_uzunluklar": [
+   17
+  ],
+  "yuruyen_bayt": 1199999,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 14,
+  "taban": "0x10bba12c",
+  "crc": "0x4108f219",
+  "boyut": 12,
+  "eslesen_uzunluklar": [
+   12
+  ],
+  "yuruyen_bayt": 287444,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 15,
+  "taban": "0x10701afd",
+  "crc": "0xc4081fa2",
+  "boyut": 2272,
+  "eslesen_uzunluklar": [
+   2272
+  ],
+  "yuruyen_bayt": 1199999,
+  "bilinen_boyut": null
+ },
+ {
+  "bolge": 16,
+  "taban": "0x106b3cb0",
+  "crc": "0x610f767",
+  "boyut": 71,
+  "eslesen_uzunluklar": [
+   71
+  ],
+  "yuruyen_bayt": 1199999,
+  "bilinen_boyut": null
+ }
+]

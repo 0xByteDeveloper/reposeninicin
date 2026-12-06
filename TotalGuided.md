@@ -1547,3 +1547,40 @@ yeniden üretildi; tam tarama yeniden koşuldu).
 - Kalan: kampanya (ilk hit) · MOB 1M-4M emülasyonu · bölge tablosu
   derinleştirme (boyutlar + bölge-12 mimarisi) · SING iz-ufku aynası ·
   orijinal dosya (ağ) · iz-ufku 8M+ (bölge 17+).
+
+### V421 (2026-12-06) — MOB 1M-4M KAPANIŞI + BÖLGE TABLOSU 1-28 + M1 MOTOR ANATOMİSİ + SING POST-KAPI
+
+- **MOB 1M-4M emülasyonu (Y330):** 3.000.000/3.000.000 birebir (%100) —
+  çözümsüz sapma 0, kod-fark adayı 0. YAZMA-TEKRARI tohumu (24.279 yazma
+  sırada tekrar → #1M yığını HASSAS; 512+4 bayt) + 83 boşluk-doldurma
+  (TÜMÜ deterministik PE-başlık baytı — img_read bölüm-eşlemesi başlığı
+  kapsamıyor). Bölge 4-16 commit'leri 13/13 DEĞER+TALİMAT düzeyinde
+  (harness sayaç geleneği: yazma-günlüğü insn = emülasyon insn + 1).
+- **Bölge boyut tablosu 1-16 (Y331):** CRC yürüyüşaraması (bölge-1
+  tek-eşleşme doğrulaması) + tam-sayı zamanlama yasası **aralık = 39.499 +
+  16×boyut** (15/15). Bölge-6 = 8 bayt all-zero (crc 0xffffffff = sıfırın
+  DOĞAL CRC'si — sentinel değil). Bölge-2/12 gizemi ÇÖZÜLDÜ: iki 1-baytlık
+  bölge aynı 0xea işaretçi baytını doğruluyor (farklı konum) — yeniden-imza
+  mimarisi YOK. Toplam 134.054 bayt.
+- **M1 motor anatomisi (Y332):** öğütme fazı = bölge-17 CRC yürüyüşü (16
+  EIP × 41.250 çevrim). Döngü-A/B söküldü; tablo 0x1075d7e0 = **standart
+  CRC-32 XOR 0x23824eda** (256/256 girdi) — döngü-içi xor maskeyi çözer;
+  clc/stc/test şase. V410 master^maske mimarisi döngü-düzeyinde kanıtlandı.
+- **SING post-kapı KAPALI (Y333):** OEP YOK — istisna kaskadı
+  (0xC0000008→0xC0000026) → SEH 0x101d51a0 → kontrol kaybı (PE-başlık
+  yürütme + 6.046 talimat sıfır-sayfa kızak + 12 çılgın-işaretçi
+  otomatik-harita) → FETCH-UNMAPPED çöke. Hüküm TERMİNAL (MOB k4 aynası).
+- **8M iz-ufku (Y334):** v421t7 (8M talimat, 397.6 sn, çökme yok) —
+  **bölge-17 öngörüsü DOĞRULANDI** (crc 0x84b1e915 birebir, insn +6);
+  bölge 18-28 KEŞFİ (12 yeni, yasa +6 sabit 12/12, CRC değer-kanıtı 12/12);
+  toplam döngü iterasyonu 261.484 = yürünen bayt ✓. Bölge-29 öngörüsü
+  kayıtlı (0x1069f65f · 8.906 B · crc 0x3032dad5 @~#8.133.785 — V422).
+- **Kampanya + çevre (Y335):** 98 birim · hit 0 (beklenti ~3) · 2 shard
+  stabil; ağ 429 7. tur; sandbox geri-dönüşümü GitHub arşivinden
+  kurtarıldı (132 script + 2 orijinal DLL + 4M iz).
+- MOB %82,1 → **%83,0** (VM-emülasyon 97→98 · atıf 96→98 · statik üretim
+  88→89)
+- SING %74,2 → **%74,6** (atıf 97→98)
+- GENEL %78,9 → **%79,6**
+- Kalan: kampanya (ilk hit) · bölge 29+ (iz-ufku 16M adayı) · meşru-yol
+  payload (orijinal dosya — ağ) · MOB 4M-8M emülasyonu (8M iz hazır).
