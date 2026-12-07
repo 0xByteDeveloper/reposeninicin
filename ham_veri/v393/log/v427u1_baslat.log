@@ -1,0 +1,8 @@
+KOSU: v427u1 — b117 testi (bütçe 100,4M, iz #99,5M'den) 16:05:22
+bitti (0) 16:19:10
+[V375] KEYLOG: EBX zinciri [0,100,400,000] + rdtsc siteleri
+[V373] TAM İZ AÇIK @#99,500,000 → v427u1_tamiz.txt
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#100,400,000 metin='' — yığın+ring+yazma döküldü (EIP=0x105813c8 ESP=0x002f7a60) ***
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=100400000 metin=''
+[V375] KEYLOG: 179051 EBX değişimi → v427u1_keylog.json

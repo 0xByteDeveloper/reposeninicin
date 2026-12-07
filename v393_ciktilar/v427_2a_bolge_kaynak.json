@@ -1,0 +1,119 @@
+{
+ "b116": {
+  "yuruyus_basi": 98216704,
+  "taban": "0x10b9262f",
+  "boyut": 80268,
+  "taban_kokeni": [
+   [
+    98216688,
+    "0x10700093",
+    "EAX",
+    "0x10b9262f",
+    "giris",
+    ""
+   ],
+   [
+    98216688,
+    "0x2f7b54",
+    "0x10b9262f",
+    "0x10b9262f",
+    "YIGIN-YAZIMI",
+    "0x2f7b54 \u2190 #98,216,659 eip 0x1055f45f de\u011fer 0x10b9262f"
+   ],
+   [
+    "\u21a9",
+    "#98,216,659",
+    "",
+    "0x10b9262f",
+    "yazan-iz",
+    "0x1055f45f"
+   ]
+  ],
+  "boyut_kokeni": [
+   [
+    98216690,
+    "0x10700099",
+    "EDX",
+    "0x1398c",
+    "giris",
+    ""
+   ],
+   [
+    98216690,
+    "0x2f7b58",
+    "0x1398c",
+    "0x1398c",
+    "YIGIN-YAZIMI",
+    "0x2f7b58 \u2190 #98,216,605 eip 0x105d6303 de\u011fer 0x1398c"
+   ],
+   [
+    "\u21a9",
+    "#98,216,605",
+    "",
+    "0x1398c",
+    "yazan-iz",
+    "0x105d6303"
+   ]
+  ]
+ },
+ "b117": {
+  "yuruyus_basi": 99540491,
+  "taban": "0x1061a31c",
+  "boyut": 44255,
+  "taban_kokeni": [
+   [
+    99540475,
+    "0x10700093",
+    "EAX",
+    "0x1061a31c",
+    "giris",
+    ""
+   ],
+   [
+    99540475,
+    "0x2f7b54",
+    "0x1061a31c",
+    "0x1061a31c",
+    "YIGIN-YAZIMI",
+    "0x2f7b54 \u2190 #99,540,446 eip 0x1055f45f de\u011fer 0x1061a31c"
+   ],
+   [
+    "\u21a9",
+    "#99,540,446",
+    "",
+    "0x1061a31c",
+    "yazan-iz",
+    "0x1055f45f"
+   ]
+  ],
+  "boyut_kokeni": [
+   [
+    99540477,
+    "0x10700099",
+    "EDX",
+    "0xacdf",
+    "giris",
+    ""
+   ],
+   [
+    99540477,
+    "0x2f7b58",
+    "0xacdf",
+    "0xacdf",
+    "YIGIN-YAZIMI",
+    "0x2f7b58 \u2190 #99,540,392 eip 0x105d6303 de\u011fer 0xacdf"
+   ],
+   [
+    "\u21a9",
+    "#99,540,392",
+    "",
+    "0xacdf",
+    "yazan-iz",
+    "0x105d6303"
+   ]
+  ]
+ },
+ "statik_arama": {
+  "hukum": "ham+3-maske: 0 e\u015fle\u015fme \u2014 runtime t\u00fcretme"
+ }
+}

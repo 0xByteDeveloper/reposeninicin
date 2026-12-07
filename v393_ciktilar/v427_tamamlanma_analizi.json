@@ -1,0 +1,42 @@
+{
+ "tur": "V427 tamamlanma analizi",
+ "mob": {
+  "onceki": 90.6,
+  "yeni": 92.0,
+  "artis": 1.4,
+  "gerekce": [
+   "b117 ÇİFT EKSEN KESİN (V427-1): denklem +0 · crc sıfır — YASA 117/117 · DENKLEM 37/37 (v427u1: 900.000 satır Δ≠1=0, 4 çapa birebir)",
+   "b118 keşfi iki-eksen-kesin: @#100.288.070 · 0x107763e3 · 13.626 · crc 0x66daaff7 · commit @#100.506.091",
+   "b118 yürüyüş gövdesi doğrulandı: 16 talimat/bayt — DONGU_A + 0x105813c2-d2 CRC alt-çevrimi (shr ecx,8 = Y361) + 0x106141d9 · EDX bayt-sayacı tutarlı",
+   "BÖLGE PROGRAMININ KAYNAĞI ÇÖZÜLDÜ (Y369): tanımlayıcılar SAKLANMIYOR — VM bytecode ÜRETİYOR; taban = RVA | 0x10000000 @0x105da89a evrensel (b114/b116/b117/b118; 128 yazım)",
+   "yükleyici paylaşılan kod: 0x1055f45f→[0x2f7b54] · 0x105d6303→[0x2f7b58] · kazıma [esp+0x3c] — üç örnekte aynı",
+   "negatif kanıtlar: statik arama 0 (ham+3 maske × 2 imaj) · öz-referans 0 (5 desen) · anahtar yalnız VM yığın bandında"
+  ]
+ },
+ "sing": {
+  "onceki": 78.0,
+  "yeni": 79.0,
+  "artis": 1.0,
+  "gerekce": [
+   "prolog STATİK semantik: poz0/1/3/4 = fetch+EBP+++xor dl,bl · poz2 deşifresiz istisna · poz5 [esi]+ESI+=4",
+   "ölü-gürültü sınıflaması kaydırma-maskelemeyle (sar 0xd9→25, sal 0x96→22, rcr 0x85→5)",
+   "prolog AMPİRİK (v427u2, 1.647.785 satır): açıklık TAM 5 bayt (278/278 %100) · sıralı 5-li 31 geçiş · BL anahtar {70,181,57,18,76} segment-başı · poz5 = .UzA2 işaretçi akışı (0x105d7709 ↔ 0x10ac227c dönüşümlü)",
+   "SING iz yeniden-üretimi: v427u2 → v421s5 4 çapa birebir (kapı/crash/keylog/olay-son-ek)",
+   "motor kurtarma #2 (Y368): özyinelemeli bağımlılık çözücü + blob-sha ikili kurtarma"
+  ]
+ },
+ "genel": {
+  "onceki": 85.6,
+  "yeni": 86.8,
+  "formul": "MOB %60 + SING %40",
+  "hesap": "92.0 × 0,6 + 79.0 × 0,4 = 86.80"
+ },
+ "crack": "YOK — çatlak bulunmadı; kanıt disiplini sürüyor",
+ "v428_onerileri": [
+  "b118 testi — bütçe ≥100,6M; commit @#100.506.091 (denklem KESİN) · crc 0x66daaff7 (yasa KESİN)",
+  "tanımlayıcı ÜRETİCİ programın tam türetimi — 0x105da89a zincirinin bytecode karşılığı (Y369 derinleştirme)",
+  "kampanya sürdürme — shard-0 (ilk hit beklentisi ~3)",
+  "SING iç-çevrim faz handler semantiği (6-handler dairesel kuyruk)",
+  "orijinal dosya — 14. tur (429 sürerse)"
+ ]
+}

@@ -1,0 +1,392 @@
+{
+ "poz0": {
+  "eip": "0x1077bdab",
+  "talimatlar": [
+   {
+    "adres": "0x1077bdab",
+    "talimat": "movzx edx, byte ptr [ebp]",
+    "sinif": "CANLI-FETCH"
+   },
+   {
+    "adres": "0x1077bdb0",
+    "talimat": "movzx ecx, sp",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1077bdb3",
+    "talimat": "sub cx, ax",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1077bdb6",
+    "talimat": "lea ebp, [ebp + 1]",
+    "sinif": "CANLI-EBP++"
+   },
+   {
+    "adres": "0x1077bdbc",
+    "talimat": "xor dl, bl",
+    "sinif": "CANLI-DEŞİFRE (dl ^= bl)"
+   },
+   {
+    "adres": "0x1077bdbe",
+    "talimat": "bt cx, di",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1077bdc2",
+    "talimat": "movzx ax, dl",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1077bdc6",
+    "talimat": "sub dl, 0x4e",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1077bdc9",
+    "talimat": "rcr cx, 0x85",
+    "sinif": "ÖLÜ-gürültü (sayı 0x85 & 0x1f = 5)"
+   },
+   {
+    "adres": "0x1077bdcd",
+    "talimat": "rol dl, 3",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1077bdd0",
+    "talimat": "cmp sp, 0x6ef7",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1077bdd5",
+    "talimat": "rol eax, cl",
+    "sinif": "ÖLÜ-gürültü"
+   }
+  ]
+ },
+ "poz1": {
+  "eip": "0x10758a52",
+  "talimatlar": [
+   {
+    "adres": "0x10758a52",
+    "talimat": "movzx edx, byte ptr [ebp]",
+    "sinif": "CANLI-FETCH"
+   },
+   {
+    "adres": "0x10758a57",
+    "talimat": "add ax, 0x357",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10758a5b",
+    "talimat": "rcr ax, 0x22",
+    "sinif": "ÖLÜ-gürültü (sayı 0x22 & 0x1f = 2)"
+   },
+   {
+    "adres": "0x10758a5f",
+    "talimat": "ror al, cl",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10758a61",
+    "talimat": "lea ebp, [ebp + 1]",
+    "sinif": "CANLI-EBP++"
+   },
+   {
+    "adres": "0x10758a67",
+    "talimat": "add ch, 0x83",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10758a6a",
+    "talimat": "mov ax, 0x4c1",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10758a6e",
+    "talimat": "rcl al, cl",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10758a70",
+    "talimat": "xor dl, bl",
+    "sinif": "CANLI-DEŞİFRE (dl ^= bl)"
+   },
+   {
+    "adres": "0x10758a72",
+    "talimat": "setle al",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10758a75",
+    "talimat": "stc",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10758a76",
+    "talimat": "sub dl, 0x4e",
+    "sinif": "ÖLÜ-gürültü"
+   }
+  ]
+ },
+ "poz2": {
+  "eip": "0x10519296",
+  "talimatlar": [
+   {
+    "adres": "0x10519296",
+    "talimat": "movzx edx, byte ptr [ebp]",
+    "sinif": "CANLI-FETCH"
+   },
+   {
+    "adres": "0x1051929b",
+    "talimat": "sar ecx, 0xd9",
+    "sinif": "ÖLÜ-gürültü (sayı 0xd9 & 0x1f = 25)"
+   },
+   {
+    "adres": "0x1051929e",
+    "talimat": "cbw",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105192a0",
+    "talimat": "sal eax, 0x96",
+    "sinif": "ÖLÜ-gürültü (sayı 0x96 & 0x1f = 22)"
+   },
+   {
+    "adres": "0x105192a3",
+    "talimat": "add ebp, 1",
+    "sinif": "CANLI-EBP++"
+   },
+   {
+    "adres": "0x105192a9",
+    "talimat": "jmp 0x1057a565",
+    "sinif": "DÖNGÜ/DİSPATCH-DÖNÜŞ"
+   },
+   {
+    "adres": "0x105192ae",
+    "talimat": "xor ebx, eax",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105192b0",
+    "talimat": "cmp esp, 0x2ac3082d",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105192b6",
+    "talimat": "test bx, ax",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105192b9",
+    "talimat": "add esi, eax",
+    "sinif": "CANLI-ESI+=4"
+   },
+   {
+    "adres": "0x105192bb",
+    "talimat": "jmp 0x10bd303e",
+    "sinif": "DÖNGÜ/DİSPATCH-DÖNÜŞ"
+   },
+   {
+    "adres": "0x105192c0",
+    "talimat": "mov eax, dword ptr [edi]",
+    "sinif": "ÖLÜ-gürültü"
+   }
+  ]
+ },
+ "poz3": {
+  "eip": "0x105c7477",
+  "talimatlar": [
+   {
+    "adres": "0x105c7477",
+    "talimat": "movzx edx, byte ptr [ebp]",
+    "sinif": "CANLI-FETCH"
+   },
+   {
+    "adres": "0x105c747c",
+    "talimat": "add ebp, 1",
+    "sinif": "CANLI-EBP++"
+   },
+   {
+    "adres": "0x105c7482",
+    "talimat": "cmc",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105c7483",
+    "talimat": "xor dl, bl",
+    "sinif": "CANLI-DEŞİFRE (dl ^= bl)"
+   },
+   {
+    "adres": "0x105c7485",
+    "talimat": "sub dl, 0x4e",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105c7488",
+    "talimat": "cwde",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105c7489",
+    "talimat": "rol dl, 3",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105c748c",
+    "talimat": "or eax, esi",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105c748e",
+    "talimat": "add dl, 0xbf",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105c7491",
+    "talimat": "xadd eax, eax",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105c7494",
+    "talimat": "neg dl",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x105c7496",
+    "talimat": "xchg ah, al",
+    "sinif": "ÖLÜ-gürültü"
+   }
+  ]
+ },
+ "poz4": {
+  "eip": "0x10566b43",
+  "talimatlar": [
+   {
+    "adres": "0x10566b43",
+    "talimat": "movzx edx, byte ptr [ebp]",
+    "sinif": "CANLI-FETCH"
+   },
+   {
+    "adres": "0x10566b48",
+    "talimat": "add ebp, 1",
+    "sinif": "CANLI-EBP++"
+   },
+   {
+    "adres": "0x10566b4e",
+    "talimat": "setge cl",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10566b51",
+    "talimat": "cmp bx, sp",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10566b54",
+    "talimat": "or ax, bp",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10566b57",
+    "talimat": "xor dl, bl",
+    "sinif": "CANLI-DEŞİFRE (dl ^= bl)"
+   },
+   {
+    "adres": "0x10566b59",
+    "talimat": "mov ch, 0x47",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10566b5c",
+    "talimat": "rcl eax, 0xb",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10566b5f",
+    "talimat": "bsf ecx, esp",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10566b62",
+    "talimat": "sub dl, 0x4e",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10566b65",
+    "talimat": "rol dl, 3",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x10566b68",
+    "talimat": "inc ax",
+    "sinif": "ÖLÜ-gürültü"
+   }
+  ]
+ },
+ "poz5": {
+  "eip": "0x1063fc4a",
+  "talimatlar": [
+   {
+    "adres": "0x1063fc4a",
+    "talimat": "mov eax, dword ptr [esi]",
+    "sinif": "CANLI-VERİ-OKU [esi]"
+   },
+   {
+    "adres": "0x1063fc4c",
+    "talimat": "adc bp, si",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1063fc4f",
+    "talimat": "sar ebp, 0x2b",
+    "sinif": "ÖLÜ-gürültü (sayı 0x2b & 0x1f = 11)"
+   },
+   {
+    "adres": "0x1063fc52",
+    "talimat": "add esi, 4",
+    "sinif": "CANLI-ESI+=4"
+   },
+   {
+    "adres": "0x1063fc58",
+    "talimat": "not bp",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1063fc5b",
+    "talimat": "jmp 0x10b52f9c",
+    "sinif": "DÖNGÜ/DİSPATCH-DÖNÜŞ"
+   },
+   {
+    "adres": "0x1063fc60",
+    "talimat": "inc ecx",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1063fc61",
+    "talimat": "push esi",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1063fc62",
+    "talimat": "dec esp",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1063fc63",
+    "talimat": "or esi, ebp",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1063fc65",
+    "talimat": "xor dword ptr [esp], ebp",
+    "sinif": "ÖLÜ-gürültü"
+   },
+   {
+    "adres": "0x1063fc68",
+    "talimat": "dec ecx",
+    "sinif": "ÖLÜ-gürültü"
+   }
+  ]
+ }
+}

@@ -4756,3 +4756,80 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders (ek, V426-8c sırasında): tam-arşiv klonu ~3,2 GB — /tmp'de bırakılan
   push klonları diske %99 doldurdu (Y357 nüks riski). Push betikleri
   artık klonu HEMEN temizliyor; her push sonrası df kontrolü şart.
+
+## YÖNTEM Y368 — SANDBOX GERİ-DÖNÜŞÜMÜ #2: KAPSAMLI KURTARMA PROTOKOLÜ (V427)
+- Geri-dönüşüm bu kez YALNIZ emulator/ klasörünü değil: 102 modül +
+  v417_2a_sing_tekbayt zincir bağımlılığı (importlib ile dinamik
+  yükleniyor — AST taraması GÖRMÜYOR) + 2 UNPACKED ikilisi +
+  .gh_token silindi. Kurtarma üç araçla: (1) v426_0b (emulator/);
+  (2) v427_0a (AST statik import tarayıcı); (3) v427_0b ÖZYİNELEMELİ
+  bağımlılık çözücü — statik import + spec_from_file_location regex,
+  eksik dosya indirilir ve KENDİ bağımlılıkları kuyruğa girer.
+- İkili kurtarma: GitHub contents API blob sha doğrulamalı (git blob
+  sha1 = 'blob {boyut}\0{içerik}') — 12,5 MB dosyalar birebir.
+- Ders: dinamik import (importlib) bağımlılıkları için regex taraması
+  şart (scripts/*.py desenleri); kurtarma prosedürü sürüm-lenkli
+  kalmalı (her yeni silinme şekli protokole eklenir).
+- Ders: motor sondası (v426_0a) her kurulum sonrası KOŞULMALI — bu kez
+  de 4/4 birebir; SING soyu için ek kanıt: kampanya pozitif kontrolü
+  (calistir_v 819 adım TAM) + v427u2'nin v421s5'e 4 çapası (kapı
+  konumu, crash, keylog 7.657, olay_yazma son-ek 60K birebir).
+
+## YÖNTEM Y369 — BÖLGE PROGRAMININ KAYNAĞI: ÇALIŞTIRILIR, SAKLANMAZ (V427-2)
+- Soru (Y365'ten açık): yükleyici (taban,boyut)'u VM yığınından okuyor
+  — tanımlayıcılar yığına NASIL geldi? Yöntem: iz-üzeri değer-temelli
+  geriye-leke (son_yazma/son_okuma günlüklerinde değerin TÜM yazma/
+  okuma geçmişi + izde yazmaç kökeni) — b115/b116/b117 üç örneği.
+- TAŞIMA ZİNCİRİ (b117, 6 adım): [0x2f7b58]←0x105da89a (#99.540.221
+  TABAN GİRİŞİ) → [0x2f7b58]→EDX 0x1074b147 → kazıma [0x2f7aa0]
+  0x1074b1a1 → EDX 0x1055f44d ([esp+0x3c]) → [0x2f7b54] 0x1055f45f
+  → EAX 0x1070008f → yürüyüş. Yükleyici PAYLAŞILAN kod: b114/b116/
+  b117'de aynı eip'ler.
+- EVRENSEL KÖKEN: taban = RVA-parça | 0x10000000 @ 0x105da89a —
+  b114/b116/b117/b118 DÖRDÜ de bu talimattan (128 yazım/v427u1).
+  RVA çözümü: RVA = ECX_girdi ^ XOR_anahtarı (anahtar VM zinciri
+  ürünü — bellekte yalnız VM yığını bandında 0x2f7a60-0x2f7c00).
+- NEGATİF KANITLAR: statik arama (ham + ^0x23824eda + ^önceki-commit
+  -crc × UNPACKED/paketli) 0 eşleşme · öz-referans (b116 verisinde
+  b117 bileşenleri: RVA/boyut/anahtar/girdi/tam-taban 5 desen) 0 ·
+  statik tek rastlantı (0x879b5c75) çalışma zamanında HİÇ okunmadı.
+- BOYUT da hesaplanmış: 0xacdf → +0x10 → 0xacef (yazmaç düzeltmesi,
+  bellekte hiç 4-bayt yazılmadan).
+- Hüküm: bölge programı imajda tablo DEĞİL — SING VM her bölge sonrası
+  sonraki tanımlayıcıyı bytecode obfuscasyon zinciriyle ÜRETİYOR.
+  'Tanımlayıcı listesi' kavramı yanlış; doğru kavram: tanımlayıcı
+  ÜRETİCİ program (VM bytecode'un kendisi).
+
+## YÖNTEM Y370 — SING DIŞ-GÖVDE PROLOG SEMANTİĞİ: 5×(FETCH+İLERLE+DEŞİFRE) (V427-4)
+- Statik (derin çözümleme, Y366'nın 4-talimat pencerelerinin ötesi):
+  poz0/1/3/4 = movzx edx,[ebp] + EBP++ + xor dl,bl (fetch + ilerle +
+  deşifre) · poz2 = fetch + ilerle (DEŞİFRESİZ — jmp çıkışlı istisna) ·
+  poz5 = mov eax,[esi] + ESI+=4 (32-bit veri akışı okuyucu). Ölü
+  gürültü sınıflaması kaydırma-maskelemeyle (x86 &0x1f: sar 0xd9→25,
+  sal 0x96→22, rcr 0x85→5) — decoy etkileri kanonikleştirilir.
+- Ampirik (v427u2: 1.647.785 satır yazmaçlı iz, VM penceresi):
+  her prolog handler açıklığı TAM 5 bytecode baytı (EBPΔ=5, 278/278
+  açıklık, %100) · sıralı 5'li (poz0→4) dispatch dizisinde 31 tam
+  geçiş · deşifre anahtarı BL kümesi {70,181,57,18,76}, 18 değişim —
+  segment-başı anahtarlama · poz5 [esi] akışı .UzA2 İÇİNE İŞARETÇİ
+  TABLOSU: 0x105cfa01 ilk, sonra 0x105d7709 ↔ 0x10ac227c dönüşümlü
+  (7/6, ~45K talimat) — DIŞ GÖVDE SEGMENT SEÇİCİSİ.
+- Katmanlı VM programı (güncellenmiş): poz5 (segment işaretçisi yükle)
+  → 5-handler prolog (5 bayt deşifre) → iç çevrim 21×12 (Y366) →
+  uzunluk-sınıfı gövdesi. Y366 düzeltmesi: '+2 bayt/tur' iç-çevrim
+  ölçüsüydü; dış-gövde prolog açıklığı 5 bayt.
+
+## YÖNTEM Y371 — b117 ÇİFT EKSEN KESİN + ARDIŞIK KOŞU DETERMİNİZMİ (V427-1)
+- b117: denklem konum farkı +0 (commit = yürüyüş-başı + 16×boyut + 5
+  @#100.248.576) VE crc 0xc47251fc sıfır fark — İLK KEZ öngörü iki
+  eksende de KESİN formüllerle (Y362 denklem + Y355 yasa). Yasa
+  117/117 · denklem 37/37 (b84-b117).
+- v427u1: iz 900.000 satır Δ≠1=0 · 4 çapa birebir (yazma 222.183 ·
+  okuma 213.476 · rdtsc 30 · keylog 179.051 — v426u2 önekleri).
+- b118 keşfi iki-eksen-kesin: @#100.288.070 · taban 0x107763e3 ·
+  13.626 bayt · crc 0x66daaff7 · commit @#100.506.091 (denklem).
+  b118 yürüyüş gövdesi de doğrulandı: 16 talimat/bayt (DONGU_A kümesi
+  + 0x105813c2-d2 CRC alt-çevrimi [shr ecx,8 = Y361] + 0x106141d9) ·
+  EDX bayt-sayacı, EAX imaj-imleç, ECX CRC — üç yazmaç rolü net.
+- Ders: öngörü hiyerarşisi artık: crc (yasa, kesin) > konum (denklem,
+  kesin) > her şey önceden bilinebilir — yalnız koşu yeterli.

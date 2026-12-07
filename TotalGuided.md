@@ -1744,3 +1744,30 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
 - Kalan: b116 örnek-dışı test (+5 yasası, @#99.500.997) · kampanya
   (1303 birim, hit 0, beklenti ~3) · orijinal dosya (429 sürüyor) ·
   SING dış-gövde semantiği.
+
+## V427 (2026-12-07) — b117 ÇİFT EKSEN KESİN, BÖLGE PROGRAMI KAYNAĞI ÇÖZÜLDÜ
+
+- b117: denklem +0 · crc sıfır fark — YASA 117/117 · DENKLEM 37/37.
+  İlk kez iki eksen de kesin formülle öngörüldü ve tuttu. b118 keşfi
+  (@#100.288.070 · 0x107763e3 · 13.626 · crc 0x66daaff7 · commit
+  @#100.506.091) — V428 iki-eksen-kesin öngörü hazır.
+- Y369 BÖLGE PROGRAMI KAYNAĞI: tanımlayıcılar SAKLANMIYOR — SING VM
+  bytecode çalıştırılıyor. Taban = RVA | 0x10000000 @0x105da89a
+  (evrensel köken; b114/b116/b117/b118 dördü de). Yükleyici paylaşılan
+  kod. Statik arama 0 (ham+3 maske × 2 imaj) · öz-referans 0 (5 desen)
+  · anahtar yalnız VM yığın bandında. Boyut bile yazmaçta düzeltilli
+  (0xacdf+0x10=0xacef).
+- Y370 SING DIŞ-GÖVDE: prolog = 5×(fetch+EBP+++xor dl,bl), poz2
+  deşifresiz istisna; açıklık 5 bayt (278/278 %100); BL anahtar kümesi
+  {70,181,57,18,76} segment-başı; poz5 [esi] = .UzA2 işaretçi akışı
+  (0x105d7709 ↔ 0x10ac227c dönüşümlü) — segment seçici.
+- Y368 kurtarma #2: 102 modül + dinamik-import zinciri + 2 UNPACKED
+  ikili (blob sha) + token; özyinelemeli çözücü v427_0b. Motor 4/4;
+  SING soyu v427u2 ile v421s5'e 4 çapa birebir üredi (kapı/crash/
+  keylog/olay-son-ek).
+- MOB 90,6→**92,0** · SING 78,0→**79,0** · GENEL 85,6→**86,8** (MOB
+  %60 + SING %40) · çatlak yok.
+- Kalan: b118 testi (@#100.506.091) · tanımlayıcı ÜRETİCİ programın
+  tam türetimi (0x105da89a zincirinin bytecode karşılığı) · kampanya
+  (shard-0 ~%14, hit 0, beklenti ~3) · SING iç-çevrim faz handler
+  semantiği · orijinal dosya (13. tur sürüyor).

@@ -1,0 +1,252 @@
+{
+ "poz0": {
+  "eip": "0x1077bdab",
+  "yurutum": 56,
+  "blok_ebp_delta": {
+   "5": 56
+  },
+  "blok_talimat_boyu": {
+   "63": 56
+  },
+  "esi_delta": {
+   "-4": 56
+  },
+  "ornekler": [
+   {
+    "insn": 139766062,
+    "ebp_bas": "0x105cf704",
+    "ebp_son": "0x105cf709",
+    "fetch_bayt": "0x76",
+    "bl": "0x3b",
+    "desifre": "0x4d"
+   },
+   {
+    "insn": 139769576,
+    "ebp_bas": "0x105cf87e",
+    "ebp_son": "0x105cf883",
+    "fetch_bayt": "0x9a",
+    "bl": "0x8f",
+    "desifre": "0x15"
+   },
+   {
+    "insn": 139772567,
+    "ebp_bas": "0x105cf9ca",
+    "ebp_son": "0x105cf9cf",
+    "fetch_bayt": "0xb1",
+    "bl": "0xef",
+    "desifre": "0x5e"
+   }
+  ]
+ },
+ "poz1": {
+  "eip": "0x10758a52",
+  "yurutum": 56,
+  "blok_ebp_delta": {
+   "5": 56
+  },
+  "blok_talimat_boyu": {
+   "63": 56
+  },
+  "esi_delta": {
+   "-4": 56
+  },
+  "ornekler": [
+   {
+    "insn": 139766127,
+    "ebp_bas": "0x105cf709",
+    "ebp_son": "0x105cf70e",
+    "fetch_bayt": "0xc9",
+    "bl": "0x84",
+    "desifre": "0x4d"
+   },
+   {
+    "insn": 139769641,
+    "ebp_bas": "0x105cf883",
+    "ebp_son": "0x105cf888",
+    "fetch_bayt": "0x3d",
+    "bl": "0x28",
+    "desifre": "0x15"
+   },
+   {
+    "insn": 139772632,
+    "ebp_bas": "0x105cf9cf",
+    "ebp_son": "0x105cf9d4",
+    "fetch_bayt": "0x59",
+    "bl": "0x60",
+    "desifre": "0x39"
+   }
+  ]
+ },
+ "poz2": {
+  "eip": "0x10519296",
+  "yurutum": 56,
+  "blok_ebp_delta": {
+   "5": 56
+  },
+  "blok_talimat_boyu": {
+   "66": 56
+  },
+  "esi_delta": {
+   "-4": 56
+  },
+  "ornekler": [
+   {
+    "insn": 139766192,
+    "ebp_bas": "0x105cf70e",
+    "ebp_son": "0x105cf713",
+    "fetch_bayt": "0x95",
+    "bl": "0xd8",
+    "desifre": "0x4d"
+   },
+   {
+    "insn": 139769885,
+    "ebp_bas": "0x105cf8a1",
+    "ebp_son": "0x105cf8a6",
+    "fetch_bayt": "0x24",
+    "bl": "0x46",
+    "desifre": "0x62"
+   },
+   {
+    "insn": 139772697,
+    "ebp_bas": "0x105cf9d4",
+    "ebp_son": "0x105cf9d9",
+    "fetch_bayt": "0x6e",
+    "bl": "0x20",
+    "desifre": "0x4e"
+   }
+  ]
+ },
+ "poz3": {
+  "eip": "0x105c7477",
+  "yurutum": 55,
+  "blok_ebp_delta": {
+   "5": 55
+  },
+  "blok_talimat_boyu": {
+   "53": 55
+  },
+  "esi_delta": {
+   "-4": 55
+  },
+  "ornekler": [
+   {
+    "insn": 139766674,
+    "ebp_bas": "0x105cf741",
+    "ebp_son": "0x105cf746",
+    "fetch_bayt": "0xf1",
+    "bl": "0x93",
+    "desifre": "0x62"
+   },
+   {
+    "insn": 139770443,
+    "ebp_bas": "0x105cf8de",
+    "ebp_son": "0x105cf8e3",
+    "fetch_bayt": "0xbf",
+    "bl": "0xdd",
+    "desifre": "0x62"
+   },
+   {
+    "insn": 139772765,
+    "ebp_bas": "0x105cf9d9",
+    "ebp_son": "0x105cf9de",
+    "fetch_bayt": "0xab",
+    "bl": "0xf9",
+    "desifre": "0x52"
+   }
+  ]
+ },
+ "poz4": {
+  "eip": "0x10566b43",
+  "yurutum": 55,
+  "blok_ebp_delta": {
+   "5": 55
+  },
+  "blok_talimat_boyu": {
+   "59": 55
+  },
+  "esi_delta": {
+   "-4": 55
+  },
+  "ornekler": [
+   {
+    "insn": 139766880,
+    "ebp_bas": "0x105cf754",
+    "ebp_son": "0x105cf759",
+    "fetch_bayt": "0xbc",
+    "bl": "0x89",
+    "desifre": "0x35"
+   },
+   {
+    "insn": 139770900,
+    "ebp_bas": "0x105cf917",
+    "ebp_son": "0x105cf91c",
+    "fetch_bayt": "0xb4",
+    "bl": "0xd6",
+    "desifre": "0x62"
+   },
+   {
+    "insn": 139772820,
+    "ebp_bas": "0x105cf9de",
+    "ebp_son": "0x105cf9e3",
+    "fetch_bayt": "0x1c",
+    "bl": "0x9",
+    "desifre": "0x15"
+   }
+  ]
+ },
+ "poz5": {
+  "eip": "0x1063fc4a",
+  "yurutum": 13,
+  "blok_ebp_delta": {
+   "248": 12,
+   "67": 1
+  },
+  "blok_talimat_boyu": {
+   "576": 12,
+   "589": 1
+  },
+  "esi_delta": {
+   "44": 13
+  },
+  "ornekler": [
+   {
+    "insn": 139773264,
+    "ebp_bas": "0x105cfa01",
+    "ebp_son": "0x105cfa44",
+    "fetch_bayt": "0x4c",
+    "bl": "0x62",
+    "desifre": "0x2e"
+   },
+   {
+    "insn": 139811744,
+    "ebp_bas": "0x105d7654",
+    "ebp_son": "0x105d774c",
+    "fetch_bayt": "0x4c",
+    "bl": "0x1b",
+    "desifre": "0x57"
+   },
+   {
+    "insn": 139861893,
+    "ebp_bas": "0x10ac21c7",
+    "ebp_son": "0x10ac22bf",
+    "fetch_bayt": "0x4c",
+    "bl": "0x22",
+    "desifre": "0x6e"
+   }
+  ]
+ },
+ "dispatch": {
+  "toplam": 1555,
+  "benzersiz": 128,
+  "prolog_cagrilari": {
+   "0x1077bdab": 0,
+   "0x10758a52": 0,
+   "0x10519296": 0,
+   "0x105c7477": 0,
+   "0x10566b43": 0,
+   "0x1063fc4a": 0
+  },
+  "tam_5li_artislik": 31,
+  "besli_herhangi_sira": 31
+ }
+}

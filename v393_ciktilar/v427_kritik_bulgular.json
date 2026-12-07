@@ -1,0 +1,105 @@
+{
+ "tur": "V427",
+ "b117_cift_eksen": {
+  "denklem_konum_farki": 0,
+  "crc_fark": 0,
+  "yasa": "117/117",
+  "denklem": "37/37",
+  "commit": 100248576,
+  "capalar": {
+   "yazma": true,
+   "okuma": true,
+   "rdtsc": true,
+   "keylog": true
+  },
+  "iz": "900,000 satır Δ≠1=0"
+ },
+ "b118_kesfi": {
+  "yuruyus_basi_insn": 100288070,
+  "taban": "0x107763e3",
+  "boyut": 13626,
+  "statik_crc": "0x66daaff7",
+  "commit_denklem": 100506091,
+  "not": "V428 testi — crc kesin (yasa) + konum KESİN (denklem Y362)"
+ },
+ "b118_yuruyus_govdesi": {
+  "hiz": "16 talimat/bayt",
+  "parcalar": [
+   "DONGU_A kümesi 0x10721d6d-86",
+   "CRC alt-çevrimi 0x105813c2-d2 (shr ecx,8 = Y361)",
+   "tablo adımı 0x106141d9"
+  ],
+  "yazmaclar": "EAX imaj-imleç · EDX kalan-bayt · ECX CRC"
+ },
+ "bolge_programi_kaynagi": {
+  "bolge_programi_kaynagi": "SING VM bytecode — ÇALIŞTIRILIR, saklanmaz",
+  "kanit_1_yukleyici_paylasilan": "taban yazıcı 0x1055f45f→[0x2f7b54] · boyut yazıcı 0x105d6303→[0x2f7b58] · okuyucu 0x1055f44d←[esp+0x3c]=0x2f7aa0 — b114/b116/b117 üçünde aynı",
+  "kanit_2_taban_formulu": "taban = RVA-parça | 0x10000000 @0x105da89a (evrensel)",
+  "kanit_3_rva_cozumu": "RVA = ECX_girdi ^ XOR_anahtarı — anahtar VM zinciri ürünü",
+  "kanit_4_statik_yok": "ham + ^K + ^önceki-crc maskeleri × 2 imaj = 0 eşleşme",
+  "kanit_5_oz_referans_yok": "b116 verisi b117 bileşenlerini içermiyor (5 desen × 0)",
+  "kanit_6_boyut_da_hesapli": "0xacdf → +0x10 → 0xacef (yazmaç düzeltmesi)",
+  "kanit_7_vm_yigini": "tüm ara değerler yalnız 0x2f7a60-0x2f7c00 bandında",
+  "sonuc": "bölge programı imajda tablo olarak DURMUYOR — SING VM her bölge sonrası sonraki tanımlayıcıyı obfuscasyon zinciriyle (xor/shift/cmc/bts) ÜRETİYOR; girdi VM bytecode akışı"
+ },
+ "sing_prolog": {
+  "statik": {
+   "poz0": [
+    "movzx edx, byte ptr [ebp]",
+    "lea ebp, [ebp + 1]",
+    "xor dl, bl"
+   ],
+   "poz1": [
+    "movzx edx, byte ptr [ebp]",
+    "lea ebp, [ebp + 1]",
+    "xor dl, bl"
+   ],
+   "poz2": [
+    "movzx edx, byte ptr [ebp]",
+    "add ebp, 1",
+    "add esi, eax"
+   ],
+   "poz3": [
+    "movzx edx, byte ptr [ebp]",
+    "add ebp, 1",
+    "xor dl, bl"
+   ],
+   "poz4": [
+    "movzx edx, byte ptr [ebp]",
+    "add ebp, 1",
+    "xor dl, bl"
+   ],
+   "poz5": [
+    "mov eax, dword ptr [esi]",
+    "add esi, 4"
+   ]
+  },
+  "ampirik": {
+   "prolog_acigi": "her prolog handler açıklığı TAM 5 bytecode baytı (EBPΔ=5 · 278/278 açıklık · %100)",
+   "prolog_sira": "poz0→poz1→poz2→poz3→poz4 sıralı 5-li — dispatch hedef dizisinde 31 tam geçiş",
+   "yurutum": {
+    "poz0": 56,
+    "poz1": 56,
+    "poz2": 56,
+    "poz3": 55,
+    "poz4": 55,
+    "poz5": 13
+   },
+   "desifre_anahtari_BL": "küme {70, 181, 57, 18, 76} · 18 değişim/55 adım — segment-başı anahtarlama",
+   "poz5_veri_akisi": ".UzA2 içine işaretçi tablosu — 0x105cfa01 ilk, sonra 0x105d7709 ↔ 0x10ac227c dönüşümlü (7/6 kez, ~45K talimat periyodu)",
+   "poz5_acigi": "EBPΔ=248 · ESIΔ=+44 dword · blok 576 talimat — uzunluk-sınıfı segment yürütümü"
+  }
+ },
+ "sing_iz_reproduksiyon": {
+  "kapı": "NtRaiseHardError @#141.307.785 — v421s5 ile özdeş",
+  "crash": "@#142.988.310 FETCH-UNMAPPED — özdeş",
+  "keylog": "7.657 — özdeş",
+  "olay_yazma": "son-ek 60K birebir (v427u2 600K halka ⊃ v421s5 60K)"
+ },
+ "motor_kurtarma": {
+  "modul": "102 + v417_2a dinamik-import zinciri (v427_0b özyinelemeli)",
+  "ikili": "2 UNPACKED DLL — blob sha birebir",
+  "motor_sonda": "4/4 (v426_0a)"
+ },
+ "crack": "YOK"
+}

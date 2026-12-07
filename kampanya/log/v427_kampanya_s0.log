@@ -1,0 +1,34 @@
+iniş adımı: 517 · model 818/818 (v417_3a)
+EBP giriş serisi izle birebir: True (819/819 beklenir)
+atfüzyon uzayı: 2606 bayt · hedef k=0x0702c7c1
+VAdim derleniyor...
+  819 adım · 1 sn
+derleyici↔skalar: 0 uyumsuzluk (0 olmalı) · 1 sn
+aday: 664530 (1-bayt)
+
+yamasız vektör yürüyüşü: k=0x8128c1fc (✓)
+s1 POZİTİF KONTROL: k=0x031244e6 (0x031244e6 beklenir) ✓
+s2 POZİTİF KONTROL: k=0xd2de0f0d (0xd2de0f0d beklenir) ✓
+
+TARAMA-A (budasız — saf Δk sınıf kapanışı)...
+  27 sn · bitiş 664530 · HIT 0
+TARAMA-B (iniş-budalı — yürüyüş-yasal alt küme)...
+  0 sn · inişte ölen 661178 · bitiş 3352 · HIT 0
+
+hit skalar doğrulama (A): 0/0
+hit skalar doğrulama (B): 0/0
+→ v417_2a_sing_tekbayt.json
+faz-2 bayrak-canlılık: 6 blok değiştirildi
+VAdimV: 819 adım · bayrak-canlılık analizi ✓ · 31 sn
+calistir_v eşdeğerlik: 819 adım TAM ✓
+checkpoint: 153 birim tamam · 0 hit
+tarama (2D): 1303 birim (shard 0) · hedef k=0x0702c7c1
+  birim 156/1303 p1=0x1070e33a lane=2.678e+11 (5.46e+08/sn) fork3=3.888e+09 hit=0 491 sn
+  birim 161/1303 p1=0x1070e344 lane=2.7e+11 (4.38e+08/sn) fork3=6.9e+09 hit=0 616 sn
+  birim 166/1303 p1=0x1070e34e lane=2.72e+11 (3.71e+08/sn) fork3=9.726e+09 hit=0 732 sn
+  birim 171/1303 p1=0x1070e358 lane=2.731e+11 (3.49e+08/sn) fork3=1.163e+10 hit=0 782 sn
+  birim 176/1303 p1=0x1070e362 lane=2.759e+11 (2.84e+08/sn) fork3=1.521e+10 hit=0 972 sn
+  birim 181/1303 p1=0x1070e36c lane=2.877e+11 (1.48e+08/sn) fork3=2.337e+10 hit=0 1949 sn
+  birim 186/1303 p1=0x1070e376 lane=2.895e+11 (1.42e+08/sn) fork3=2.585e+10 hit=0 2039 sn
+  birim 191/1303 p1=0x1070e380 lane=2.91e+11 (1.38e+08/sn) fork3=2.843e+10 hit=0 2106 sn
+  birim 196/1303 p1=0x1070e38a lane=2.92e+11 (1.34e+08/sn) fork3=3.01e+10 hit=0 2182 sn

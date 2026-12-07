@@ -1,0 +1,77 @@
+{
+ "b115": {
+  "yuruyus_basi": 98172757,
+  "taban": "0x106fe91a",
+  "boyut": 278,
+  "taban_zinciri": [
+   [
+    98172743,
+    "0x10700099",
+    "EAX",
+    "0x106fe91a",
+    "DERINLIK-SINIRI",
+    ""
+   ]
+  ],
+  "boyut_zinciri": [
+   [
+    98172743,
+    "0x10700099",
+    "EDX",
+    "0x116",
+    "DERINLIK-SINIRI",
+    ""
+   ]
+  ]
+ },
+ "b116": {
+  "yuruyus_basi": 98216704,
+  "taban": "0x10b9262f",
+  "boyut": 80268,
+  "taban_zinciri": [
+   [
+    98216690,
+    "0x10700099",
+    "EAX",
+    "0x10b9262f",
+    "DERINLIK-SINIRI",
+    ""
+   ]
+  ],
+  "boyut_zinciri": [
+   [
+    98216690,
+    "0x10700099",
+    "EDX",
+    "0x1398c",
+    "DERINLIK-SINIRI",
+    ""
+   ]
+  ]
+ },
+ "b117": {
+  "yuruyus_basi": 99540491,
+  "taban": "0x1061a31c",
+  "boyut": 44255,
+  "taban_zinciri": [
+   [
+    99540477,
+    "0x10700099",
+    "EAX",
+    "0x1061a31c",
+    "DERINLIK-SINIRI",
+    ""
+   ]
+  ],
+  "boyut_zinciri": [
+   [
+    99540477,
+    "0x10700099",
+    "EDX",
+    "0xacdf",
+    "DERINLIK-SINIRI",
+    ""
+   ]
+  ]
+ }
+}
