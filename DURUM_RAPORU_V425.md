@@ -58,8 +58,18 @@
 - Kampanya shard-0: 105 birim, hit 0 (beklenti ~3/2606 — değişmedi).
 - İndirme 11. tur: 6 deneme — HTTP 429 sürüyor.
 
+### YÜRÜYÜŞ SEMANTİĞİ ÇÖZÜLDÜ (V425-5 meyvesi, Y361)
+- Dev-bölge yürüyüş döngüsü TAMAMEN çözüldü: **XOR-kamufle tablolu
+  standart CRC32.** crc = (crc>>8) ^ T[(bayt^crc)&0xff] ^ 0x23824eda;
+  T @ 0x1075d7e0.
+- **KANIT: T[i] == MASTER_CRC32[i] ^ 0x23824eda — 256/256 giriş birebir.**
+  Döngü K yı geri xorrowlayarak kamufleyi iptal eder → yürüyüş TAM
+  standart CRC32. Öz-checksum yasasının (113/113) MİKRO-TEMELİ.
+- Kamufle desenleri: tablo-XOR + 3 ölü yem talimat (clc/stc/test-junk).
+  Ders: kamufleli tablo görülünce 'T[i]^T[0]==std[i]^std[0]' tek satır testi.
+
 ## Tamamlanma
-MOB 87,4→**88,4** · SING 76,5→**77,0** · GENEL 83,0→**%83,8** (MOB %60 +
+MOB 87,4→**89,0** · SING 76,5→**77,0** · GENEL 83,0→**%84,2** (MOB %60 +
 SING %40) · **çatlak yok**
 
 ## Dersler (Y357-Y360)
@@ -67,6 +77,7 @@ SING %40) · **çatlak yok**
 - Y358: Δ≠1 taraması zorunlu + disk marjı ≥ iz×1,2 + /tmp yarış uyarısı.
 - Y359: yürüyüş-hızı yasası — CRC kesin, konum bantlı [16,0-16,42].
 - Y360: SING dispatch yazıcı-hedef grafiği.
+- Y361: yürüyüş semantiği — XOR-kamufle CRC32 (T[i]=MASTER[i]^0x23824eda, 256/256).
 
 ## V426 Önerileri
 1. **b114 testi** — bütçe ≥98,2M; crc 0x19547699 kesin, konum bantlı.

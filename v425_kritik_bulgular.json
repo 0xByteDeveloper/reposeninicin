@@ -41,7 +41,10 @@
   "taban": "0x106c8c73",
   "boyut": 42469,
   "statik_crc": "0x19547699",
-  "commit_bant": [98133258, 98151094],
+  "commit_bant": [
+   98133258,
+   98151094
+  ],
   "test": "V426: bütçe ≥98.2M — crc kesin, konum bantlı (Y359)"
  },
  "iz_butunlugu": {
@@ -66,10 +69,22 @@
   }
  },
  "capalar": {
-  "yazma": {"yeni": 215239, "onceki": 210031, "birebir": true},
-  "okuma": {"yeni": 206788, "onceki": 201772, "birebir": true},
-  "rdtsc": {"birebir": true},
-  "keylog": {"birebir": true}
+  "yazma": {
+   "yeni": 215239,
+   "onceki": 210031,
+   "birebir": true
+  },
+  "okuma": {
+   "yeni": 206788,
+   "onceki": 201772,
+   "birebir": true
+  },
+  "rdtsc": {
+   "birebir": true
+  },
+  "keylog": {
+   "birebir": true
+  }
  },
  "v425d1_tani_kosusu": {
   "butce": 40000000,
@@ -78,14 +93,25 @@
   "capalar": "yazma 163.159 / okuma 156.628 / rdtsc 30 / keylog 131.519 — hepsi birebir"
  },
  "sing_dispatch_derinligi": {
-  "pencere": [139660645, 140337998],
+  "pencere": [
+   139660645,
+   140337998
+  ],
   "dispatch_yazmasi": 10135,
   "yazici_eip": 589,
-  "bas_site": {"0x1053b70b": {"yazma": 945, "benzersiz_hedef": 70}},
+  "bas_site": {
+   "0x1053b70b": {
+    "yazma": 945,
+    "benzersiz_hedef": 70
+   }
+  },
   "bagli_liste_degil": "blok-içi yalnız %0,7 (54/7.316) — paylaşımlı dispatch noktaları",
   "hedef_dagilimi": "düz — en sıcak 66/7.317 (%0,9)",
   "tek_hedef_yazici": 250,
-  "rdtsc_hedefleri": ["0x10bb6316", "0x10bb9fc8"]
+  "rdtsc_hedefleri": [
+   "0x10bb6316",
+   "0x10bb9fc8"
+  ]
  },
  "kampanya": {
   "birim": 105,
@@ -98,5 +124,17 @@
   "sonuc": "HTTP 429 sürüyor"
  },
  "sonlanma_seri": "4M→16 · 8M→28 · 16M→65 · 32M→83 · 97M→110 · 97.6M→113",
- " dersler": ["Y357 iz-dosyası sıçrası = disk kaybı (Y352 yorumu geri çekildi)", "Y358 Δ≠1 taraması zorunlu + disk marjı", "Y359 CRC kesin / konum bantlı [16,0-16,42]", "Y360 SING dispatch grafiği"]
+ " dersler": [
+  "Y357 iz-dosyası sıçrası = disk kaybı (Y352 yorumu geri çekildi)",
+  "Y358 Δ≠1 taraması zorunlu + disk marjı",
+  "Y359 CRC kesin / konum bantlı [16,0-16,42]",
+  "Y360 SING dispatch grafiği",
+  "Y361 yürüyüş semantiği: XOR-kamufle CRC32 (256/256 tablo kanıtı)"
+ ],
+ "yuruyus_semantigi": {
+  "bulgu": "Y361: yürüyüş döngüsü = XOR-kamufle tablolu STANDART CRC32",
+  "formul": "crc = (crc>>8) ^ T[(bayt^crc)&0xff] ^ 0x23824eda; T @0x1075d7e0",
+  "kanit": "T[i] == MASTER_CRC32[i] ^ 0x23824eda — 256/256 giriş birebir",
+  "anlam": "öz-checksum yasasının (113/113) mikro-temeli — commit crcnin statik CRC32ye eşitliği mekanizmanın kendisinden gelir; kamufle: tablo girişleri K ile xorrowlanmış, döngü K yı geri xorrowluyor + 3 ölü yem talimat (clc/stc/test)"
+ }
 }
