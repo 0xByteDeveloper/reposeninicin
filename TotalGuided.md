@@ -1584,3 +1584,45 @@ yeniden üretildi; tam tarama yeniden koşuldu).
 - GENEL %78,9 → **%79,6**
 - Kalan: kampanya (ilk hit) · bölge 29+ (iz-ufku 16M adayı) · meşru-yol
   payload (orijinal dosya — ağ) · MOB 4M-8M emülasyonu (8M iz hazır).
+
+---
+
+## V422 — MOB 0-8M UÇTAN UCA + BÖLGE 1-66 + SING AYNASI KAPANIŞI
+
+**Girdi:** V421 arşivi doğrulandı (1e266a0 · 14/14). Sandbox İKİ kez geri
+döndü — pip envanteri + 8M iz arşivden SHA-256 ile geri yüklendi (Y342
+sigorta kanıtı); kampanya ckpt'den kayıpsız.
+
+- **MOB 4M-8M emülasyonu KAPALI (Y337):** 3.999.999/3.999.999 birebir ·
+  sapma 0 · API/rdtsc/fs/boşluk 0/0/0/0 · bölge 17-28 commit 12/12 değer
+  VE talimat. **MOB 0-8M UÇTAN UCA** (0-1M V420-4a + 1M-4M V421-3a +
+  4M-8M V422-1b).
+- **Fetch-kanalı deşifremesi (Y337):** 0x10be804f üç kanal — statik 0xc8 ·
+  fetch 0x09 · veri 0xc8. V418-#9 'kod-fark' değil fetch-deşifre
+  artifact'ı; overlay fetch-only → sapma 0. Bölge CRC'leri HAM imaj
+  üzerinden.
+- **M1 motor semantiği (Y338):** maskeli faza kesilen 545. iterasyon
+  ECX=0x952f3d06 = crc_raw[0:545]^0x23824eda; 544. tam değer birebir;
+  commit = ~ECX (init=0 final=^FF; zlib.crc32 yasak — farklı init).
+- **16M iz-ufku (Y339/Y340):** 15.999.999 satır · ilk 7.999.999 satır 8M
+  iziyle BİREBİR (determinizm). YAZRING 60.000 kayıt — 16M'de döndü,
+  0-8.36M yazmaları kayboldu; telafi: izden previous-line deseni.
+  **Bölge-29 öngörüsü GEÇTİ** (0x3032dad5 @#8.133.784 birebir). **Bölge
+  30-65 keşfi 36/36 değer-kanıtlı** (b30 2.050 B · b63 PE-başlık 32 B ·
+  üç yeni 0xea 1-bayt). Bölge 1-65: 778.687 bayt. **Bölge-66 öngörüsü:**
+  0x105e644b · 30.610 B · crc 0x9d6e2a6d @~#16.073.007 (V423).
+- **SING bölge-faz aynası KAPALI (Y341):** MOB bölge-CRC mimarisi
+  SING'de YOK (0 yazma); SING'in üretim penceresi #139.66-141.31M: 683
+  girdilik işaretçi-listesi (0x2f6de8 · 10.135 yazma) + 0x43→0xffbc→0x82
+  durum imzaları; kesişim %9 — kapsamlar ayrık.
+- **Tiling:** sıfır örtüşme · +4 bayt kuralı (5 çift) · b6/b27 imaj içi
+  (bölüm-4 kuyruk sıfır-dolgusu; 0x10bf8200 sabiti düzeltildi).
+- **Kampanya:** s0 50 · s1 48 · hit 0 (beklenti ~3) · iki gerçek
+  geri-dönüşümde ckpt kayıpsız. Ağ: 429 8. tur.
+- MOB %83,0 → **%84,5** (VM-emülasyon 98→99 · atıf 98→99 · statik üretim
+  89→90)
+- SING %74,6 → **%75,2** (atıf 98→99)
+- GENEL %79,6 → **%80,8**
+- Kalan: kampanya (ilk hit) · MOB 8M-16M emülasyonu (bölge-66 testi) ·
+  iz-ufku 32M (bölge sonlanma: 4M→16 · 8M→28 · 16M→65) · SING 683-liste
+  semantiği · orijinal dosya (ağ).

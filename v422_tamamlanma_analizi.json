@@ -1,0 +1,38 @@
+{
+ "mod": "V422 tamamlanma analizi (V421 modeli güncellemesi)",
+ "genel": {
+  "v421": 79.6,
+  "v422": 80.8,
+  "agirlik": "MOB %60 + SING %40"
+ },
+ "mob": {
+  "v421": 83.0,
+  "v422": 84.5,
+  "bilesen_degisim": {
+   "vm_emulasyon": "98→99 (4M-8M KAPALI: 3.999.999/3.999.999 sapma 0; MOB 0-8M uçtan uca — bilinen iz 0-16M, emüle kanıtlı 0-8M)",
+   "atif": "98→99 (bölge tablosu 1-65 TAM değer-düzeyi: 65/65 statik=runtime; bölge-29 öngörü testi BİREBİR; tiling sıfır-örtüşme)",
+   "statik_uretim": "89→90 (M1 talimat-düzeyi semantik: maskeli/maskesiz faz izle birebir; final=^FF commit noktası; fetch-kanalı deşifreme)"
+  }
+ },
+ "sing": {
+  "v421": 74.6,
+  "v422": 75.2,
+  "bilesen_degisim": {
+   "atif": "98→99 (bölge-faz aynası KAPALI: MOB bölge mimarisi SINGde yok; üretim penceresi karakterize — 683 işaretçilik liste + durum imzaları)",
+   "capraz_emulasyon": "87→87",
+   "svm": "98→98"
+  }
+ },
+ "kampanya": {
+  "birim": 98,
+  "hit": 0,
+  "beklenti": "~3",
+  "motor": "2D (2 shard, kontrol-noktalı)"
+ },
+ "bolge_envanteri": {
+  "bilinen": 65,
+  "deger_kanitli": 65,
+  "toplam_bayt": 778687,
+  "not": "bölge 1-65 tümü değer-kanıtlı; 16M koşusu bölge-65 commitinden sonra bölge-66 yürüyüşü ortasında kesildi (V423 testi)"
+ }
+}

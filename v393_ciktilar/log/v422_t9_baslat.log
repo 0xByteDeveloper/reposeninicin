@@ -1,0 +1,10 @@
+KOSU: v422t9 — 16M iz-ufku (bölge-29 öngörü testi + bölge 30+) 00:19:53
+bitti (0) 00:33:16
+[V375] KEYLOG: EBX zinciri [0,16,000,000] + rdtsc siteleri
+[V373] TAM İZ AÇIK @#1 → v422t9_tamiz.txt
+[K] Bitti: 16,000,000 talimat, 796.0s, crash=None
+[V372] bitti: insn=16,000,000 (796s) crash=None geçiş=0 atlanan-seg=0
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#16,000,000 metin='' — yığın+ring+yazma döküldü (EIP=0x10721d86 ESP=0x002f7a60) ***
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=16000000 metin=''
+[V375] KEYLOG: 106355 EBX değişimi → v422t9_keylog.json

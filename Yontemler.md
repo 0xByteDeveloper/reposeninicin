@@ -4408,3 +4408,70 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   geri-dönüşümü YOKSA) arka plan işleri yaşıyor olabilir; yeniden
   başlatmadan önce ps ile süreç envanteri alınır (V421 kapanışında 60
   saniyelik çift-shard olayı: kontrol noktasına yazmadan yakalandı).
+
+## YÖNTEM Y337 — FETCH-KANALI DEŞİFREMESİ AYRIMI (V422)
+- Koruma motorlarında aynı adres üç farklı değer taşıyabilir: statik disk
+  baytı (ham), fetch/disasm kanalı (deşifre), veri-okuma kanalı (ham).
+  'Kod-fark' bulgusu kanal ayrımı yapılmadan sınıflandırılmaz.
+- Kanıt (V422-1a/1b): 0x10be804f statik=0xc8 · fetch=0x09 (V418-#9) ·
+  veri=0xc8 (bölge-20 yürüyüşü izdeki ESI). Overlay fetch-only yapılınca
+  4M-8M sapma 1→0.
+- Ders 1: emülatör overlay'leri EIP-fetch'e özgü uygulanır (fetch_read);
+  veri okumaları ham imajdan okur.
+- Ders 2: bölge CRC yürüyüşleri HAM imaj üzerinden hesaplanır — statik
+  hesap = runtime commit eşleşmesinin yapısal nedeni.
+
+## YÖNTEM Y338 — CRC FORMÜLÜ VE FAZ KANITI (V422)
+- Motor CRC formülü parametreleriyle birlikte kanıtlanır: M1 = CRC-32
+  init=0 final=^FF (commit yazımı ~ECX). zlib.crc32 KULLANILMAZ (init=
+  0xFFFFFFFF farklı değer üretir) — motor aynası crc_aile ile kurulur.
+- Faz kanıtı: döngü-B'de (ecx>>8)^TABLO_M[idx] MASKELİ ara değerdir; xor
+  ecx,0x23824eda ile maskesiz (standart) faza geçilir. 16M-kesinti
+  anındaki ECX=0x952f3d06 = crc_raw[0:545]^0x23824eda (maskeli fazda
+  kesildi); #7.999.984 ECX=0xcb5ee112 = crc_raw[0:544] birebir.
+- Ders: iz sütun sırası dokümante edilip sabitlenir (insn eip eax ebx ecx
+  edx esi edi esp ebp → ECX=p[4], EDX=p[5]) — V421'de ve V422'de aynı
+  sütun hatası iki kez yapıldı; üçüncüde önlem kataloğa alındı.
+
+## YÖNTEM Y339 — ÖNGÖRÜ-KANIT ZİNCİRİ (V422)
+- Model türetimi üç bağımsız kanıtla kapatılır: (1) öngörü koşu-öncesi
+  yazılır, (2) statik hesap formülle doğrulanır, (3) runtime izden değer
+  çıkarılır. Üçü eşleşmeden iddia kapanmaz.
+- Kanıt (bölge-29): öngörü 0x3032dad5 @~#8.133.785 (V421) → statik
+  crc_aile = 0x3032dad5 ✓ → 16M izi commit #8.133.784 ECX=0x3032dad5 ✓
+  (yazma-kancası +1 geleneğiyle insn da birebir).
+- Yasa netleşmesi: komşu-commit aralığı = 39.499+16×boyut; yürüyüş-başı→
+  commit = 16×boyut+~5 (genel gider yürüyüş-dışı hazırlıkta).
+
+## YÖNTEM Y340 — YAZMA-HALKASI (RING) SINIR DENETİMİ (V422)
+- Olay-halkaları kapasitelidir (YAZRING=800000 → 60.000 kayıt); uzun
+  koşuda halka DÖNER ve eski kayıtlar sessizce kaybolur — dosya boyutu
+  'tamam' görünür (60.000 kayıt), kayıp ancak min-insn kontrolüyle
+  fark edilir (16M koşusu: min #8.363.174 > beklenen ilk yazmalar).
+- Telafi: iz-determinizm testi (iki koşunun ortak penceresi satır-satır
+  karşılaştırılır) + commit değerleri izden previous-line deseniyle
+  (önceki satır EIP=commit-adresi → şu anki ECX=değer) yeniden çıkarılır.
+- Ders: koşu bütçesi uzatılırsa halka bütçesi de ölçeklenir; her koşu
+  sonrası min-insn/yazma-sayısı sağlaması yapılır.
+
+## YÖNTEM Y341 — DİYALEKT MİMARİ AYNASI (V422)
+- İki koruma diyalektinde aynı mimarinin varlığı, olay-günlük
+  adres/EIP'lerinin birebir aranmasıyla test edilir (commit hücresi,
+  commit EIP'leri, durum sabitleri). Bulunamaması NEGATİF kanıttır ve
+  'ayna yok' olarak kapanır — sessiz geçiştirilmez.
+- Kanıt (SING aynası): 0x2f7b58'e 0 yazma, MOB commit EIP'leri 0 kez →
+  SING'de bölge-CRC mimarisi yok; onun yerine kapı-öncesi 1.65M
+  talimatta 683 girdilik işaretçi-listesi (0x2f6de8 akışı) + 0x43→
+  0xffbc→0x82 durum imzaları. Kesişim %9 — kapsamlar ayrık.
+- Ders: 'aynı aile aynı mimari kullanır' varsayımı kanıtsızdır; her
+  diyalekt kendi olay-imzasıyla karakterize edilir.
+
+## YÖNTEM Y342 — GERİ-DÖNÜŞÜM SIGORTASININ ÇALIŞMA KANITI (V422)
+- Bu turda sigorta İKİ kez gerçek sahnede çalıştı: (1) pip paketleri
+  sıfırlandı → bağımlılık envanteri (capstone/unicorn/pefile/numpy)
+  hızlı geri kurulum; (2) 8M iz silindi → GitHub arşivinden SHA-256
+  doğrulamalı geri yükleme (gzip -t + satır sayısı + hash üçlüsü).
+- Kampanya kontrol-noktası: süreçler öldü ama ckpt dosyaları ayakta →
+  yeniden başlatma pozitif-kontrolüyle kayıpsız devam.
+- Ders: arşivdeki her artefakt 'geri gelebilir' olarak tasarlanır;
+  silinme anında hangi kanıttan döneceği önceden bellidir.

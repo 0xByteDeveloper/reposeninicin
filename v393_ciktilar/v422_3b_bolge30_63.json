@@ -1,0 +1,375 @@
+{
+ "bolge29": {
+  "commit_insn": 8133784,
+  "crc": "0x3032dad5",
+  "ongoru": "0x3032dad5 @#8133785",
+  "eslesti": true
+ },
+ "bolge30_plus": [
+  {
+   "bolge": 30,
+   "commit_insn": 8206083,
+   "crc": "0x89257d8f",
+   "yuruyus_basi": 8173278,
+   "taban": "0x1056f465",
+   "boyut": 2050,
+   "statik_crc": "0x89257d8f",
+   "deger_kaniti": true,
+   "not": "script 8.2M pencere e\u015fi\u011fi ilk giri\u015fi atlad\u0131; maks-EDX yeniden tespit"
+  },
+  {
+   "bolge": 31,
+   "commit_insn": 8346062,
+   "crc": "0xd6d1fecd",
+   "yuruyus_basi": 8245577,
+   "taban": "0x107023e1",
+   "boyut": 6280,
+   "statik_crc": "0xd6d1fecd",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 32,
+   "commit_insn": 8385577,
+   "crc": "0xbf20f499",
+   "yuruyus_basi": 8385556,
+   "taban": "0x106b7100",
+   "boyut": 1,
+   "statik_crc": "0xbf20f499",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 33,
+   "commit_insn": 9418212,
+   "crc": "0xd1623c46",
+   "yuruyus_basi": 8425071,
+   "taban": "0x105f2b19",
+   "boyut": 62071,
+   "statik_crc": "0xd1623c46",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 34,
+   "commit_insn": 9458031,
+   "crc": "0x64642e75",
+   "yuruyus_basi": 9457706,
+   "taban": "0x10605e20",
+   "boyut": 20,
+   "statik_crc": "0x64642e75",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 35,
+   "commit_insn": 9821946,
+   "crc": "0x9cc04f58",
+   "yuruyus_basi": 9497525,
+   "taban": "0x105edbe1",
+   "boyut": 20276,
+   "statik_crc": "0x9cc04f58",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 36,
+   "commit_insn": 9970549,
+   "crc": "0x3539ddcf",
+   "yuruyus_basi": 9861440,
+   "taban": "0x1069dbb8",
+   "boyut": 6819,
+   "statik_crc": "0x3539ddcf",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 37,
+   "commit_insn": 10082928,
+   "crc": "0x45d5bdf0",
+   "yuruyus_basi": 10010043,
+   "taban": "0x1071b511",
+   "boyut": 4555,
+   "statik_crc": "0x45d5bdf0",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 38,
+   "commit_insn": 10152971,
+   "crc": "0x61185192",
+   "yuruyus_basi": 10122422,
+   "taban": "0x1076ee6f",
+   "boyut": 1909,
+   "statik_crc": "0x61185192",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 39,
+   "commit_insn": 10360070,
+   "crc": "0x365480f7",
+   "yuruyus_basi": 10192465,
+   "taban": "0x105d7095",
+   "boyut": 10475,
+   "statik_crc": "0x365480f7",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 40,
+   "commit_insn": 10449505,
+   "crc": "0x2213dbba",
+   "yuruyus_basi": 10399564,
+   "taban": "0x10b6f37c",
+   "boyut": 3121,
+   "statik_crc": "0x2213dbba",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 41,
+   "commit_insn": 10750284,
+   "crc": "0x6c795601",
+   "yuruyus_basi": 10488999,
+   "taban": "0x1057d68c",
+   "boyut": 16330,
+   "statik_crc": "0x6c795601",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 42,
+   "commit_insn": 10817863,
+   "crc": "0x6250f921",
+   "yuruyus_basi": 10789778,
+   "taban": "0x106da2f0",
+   "boyut": 1755,
+   "statik_crc": "0x6250f921",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 43,
+   "commit_insn": 11450402,
+   "crc": "0x731e21d5",
+   "yuruyus_basi": 10857357,
+   "taban": "0x106bb1ff",
+   "boyut": 37065,
+   "statik_crc": "0x731e21d5",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 44,
+   "commit_insn": 11489917,
+   "crc": "0xbf20f499",
+   "yuruyus_basi": 11489896,
+   "taban": "0x1078a336",
+   "boyut": 1,
+   "statik_crc": "0xbf20f499",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 45,
+   "commit_insn": 11941848,
+   "crc": "0x5248b22b",
+   "yuruyus_basi": 11529411,
+   "taban": "0x10575660",
+   "boyut": 25777,
+   "statik_crc": "0x5248b22b",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 46,
+   "commit_insn": 12361795,
+   "crc": "0x2ddc4efe",
+   "yuruyus_basi": 11981342,
+   "taban": "0x10b68893",
+   "boyut": 23778,
+   "statik_crc": "0x2ddc4efe",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 47,
+   "commit_insn": 12690654,
+   "crc": "0xa9302be4",
+   "yuruyus_basi": 12401289,
+   "taban": "0x10bd7fc5",
+   "boyut": 18085,
+   "statik_crc": "0xa9302be4",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 48,
+   "commit_insn": 12730393,
+   "crc": "0x2ba3f88f",
+   "yuruyus_basi": 12730148,
+   "taban": "0x10bd7fb2",
+   "boyut": 15,
+   "statik_crc": "0x2ba3f88f",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 49,
+   "commit_insn": 12770084,
+   "crc": "0x7f986762",
+   "yuruyus_basi": 12769887,
+   "taban": "0x10bba1e0",
+   "boyut": 12,
+   "statik_crc": "0x7f986762",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 50,
+   "commit_insn": 12809599,
+   "crc": "0xbf20f499",
+   "yuruyus_basi": 12809578,
+   "taban": "0x10b45022",
+   "boyut": 1,
+   "statik_crc": "0xbf20f499",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 51,
+   "commit_insn": 12955946,
+   "crc": "0x3957a1a9",
+   "yuruyus_basi": 12849093,
+   "taban": "0x105b4155",
+   "boyut": 6678,
+   "statik_crc": "0x3957a1a9",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 52,
+   "commit_insn": 12995589,
+   "crc": "0x51abf517",
+   "yuruyus_basi": 12995440,
+   "taban": "0x10753090",
+   "boyut": 9,
+   "statik_crc": "0x51abf517",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 53,
+   "commit_insn": 13082336,
+   "crc": "0xe5328320",
+   "yuruyus_basi": 13035083,
+   "taban": "0x1069d02b",
+   "boyut": 2953,
+   "statik_crc": "0xe5328320",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 54,
+   "commit_insn": 13363739,
+   "crc": "0x79e691ef",
+   "yuruyus_basi": 13121830,
+   "taban": "0x106d67dd",
+   "boyut": 15119,
+   "statik_crc": "0x79e691ef",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 55,
+   "commit_insn": 13853654,
+   "crc": "0xa91fd015",
+   "yuruyus_basi": 13403233,
+   "taban": "0x1076f5e8",
+   "boyut": 28151,
+   "statik_crc": "0xa91fd015",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 56,
+   "commit_insn": 13903249,
+   "crc": "0xa63a5723",
+   "yuruyus_basi": 13893148,
+   "taban": "0x1058165a",
+   "boyut": 631,
+   "statik_crc": "0xa63a5723",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 57,
+   "commit_insn": 14673820,
+   "crc": "0x9f399b63",
+   "yuruyus_basi": 13942743,
+   "taban": "0x1075cab9",
+   "boyut": 45692,
+   "statik_crc": "0x9f399b63",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 58,
+   "commit_insn": 14714471,
+   "crc": "0xf3d40da7",
+   "yuruyus_basi": 14713314,
+   "taban": "0x10bb61ac",
+   "boyut": 72,
+   "statik_crc": "0xf3d40da7",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 59,
+   "commit_insn": 14754274,
+   "crc": "0xf1583b28",
+   "yuruyus_basi": 14753965,
+   "taban": "0x10703cc4",
+   "boyut": 19,
+   "statik_crc": "0xf1583b28",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 60,
+   "commit_insn": 14795533,
+   "crc": "0x3f943e60",
+   "yuruyus_basi": 14793768,
+   "taban": "0x106a8bd0",
+   "boyut": 110,
+   "statik_crc": "0x3f943e60",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 61,
+   "commit_insn": 14929608,
+   "crc": "0x6cb668f5",
+   "yuruyus_basi": 14835027,
+   "taban": "0x105824f5",
+   "boyut": 5911,
+   "statik_crc": "0x6cb668f5",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 62,
+   "commit_insn": 15224963,
+   "crc": "0x682d485c",
+   "yuruyus_basi": 14969102,
+   "taban": "0x10589796",
+   "boyut": 15991,
+   "statik_crc": "0x682d485c",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 63,
+   "commit_insn": 15264974,
+   "crc": "0x91b76ce3",
+   "yuruyus_basi": 15264457,
+   "taban": "0x100000b8",
+   "boyut": 32,
+   "statik_crc": "0x91b76ce3",
+   "deger_kaniti": true,
+   "not": "PE-ba\u015fl\u0131k: b\u00f6l\u00fcm-e\u015flemeli oku() ba\u015fl\u0131\u011f\u0131 ka\u00e7\u0131r\u0131yor; dosya-ba\u015f\u0131 okumas\u0131"
+  },
+  {
+   "bolge": 64,
+   "commit_insn": 15304665,
+   "crc": "0x4e633f99",
+   "yuruyus_basi": 15304468,
+   "taban": "0x10bba0f0",
+   "boyut": 12,
+   "statik_crc": "0x4e633f99",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 65,
+   "commit_insn": 15543748,
+   "crc": "0x3087b64c",
+   "yuruyus_basi": 15344159,
+   "taban": "0x10724666",
+   "boyut": 12474,
+   "statik_crc": "0x3087b64c",
+   "deger_kaniti": true
+  }
+ ],
+ "deger_kanitli": 36,
+ "toplam_yeni": 36,
+ "yasa_notu": "kom\u015fu-commit aral\u0131\u011f\u0131 = 39.499 + 16\u00d7boyut (b29\u2192b30: 72.299 = 39.499+16\u00d72050 \u2713); y\u00fcr\u00fcy\u00fc\u015f-ba\u015f\u0131\u2192commit = 16\u00d7boyut + ~5 (b30: 32.805 = 16\u00d72050+5) \u2014 genel gider y\u00fcr\u00fcy\u00fc\u015f-d\u0131\u015f\u0131 haz\u0131rl\u0131kta"
+}

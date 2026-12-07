@@ -1,0 +1,17 @@
+{
+ "de8_yazma": 10135,
+ "de8_benzersiz": 683,
+ "de8_img_icinde": 662,
+ "de8_img_disi": 21,
+ "aralik_medyan": 53,
+ "durum_hucreleri": {
+  "0x2f6e9c<-0x43": 3,
+  "0x2f6e9a<-0x43": 1,
+  "0x2f6e9c<-0xffbc": 1,
+  "0x2f6e9a<-0xffbc": 1,
+  "0x2f6e1c<-0x43": 1,
+  "0x2f6e96<-0x43": 1,
+  "0x2f6e94<-0x43": 1,
+  "0x2f6e96<-0xffbc": 1
+ }
+}
