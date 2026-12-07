@@ -1,0 +1,46 @@
+motor: MOB imajı · overlay 0x10be804f→0x09 YALNIZ fetch kanalı
+kaynak koşu günlükleri: yazma 163,159 · okuma 156,628
+tohum: yazma-tekrarı 512 bayt · okuma-ilk 4 bayt · 3 sn
+iz: 16,000,000 satır atlandı → #N0 (eip=0x10721d86) · 68 sn
+#16,999,999 · eşleşme 1,000,000 · sapma 0 · commit 450 · 195 sn
+#17,999,999 · eşleşme 2,000,000 · sapma 0 · commit 450 · 323 sn
+#18,999,999 · eşleşme 3,000,000 · sapma 0 · commit 540 · 450 sn
+#19,999,999 · eşleşme 4,000,000 · sapma 0 · commit 540 · 578 sn
+#20,999,999 · eşleşme 5,000,000 · sapma 0 · commit 540 · 706 sn
+#21,999,999 · eşleşme 6,000,000 · sapma 0 · commit 540 · 833 sn
+#22,999,999 · eşleşme 7,000,000 · sapma 0 · commit 540 · 967 sn
+#23,999,999 · eşleşme 8,000,000 · sapma 0 · commit 540 · 1101 sn
+#24,999,999 · eşleşme 9,000,000 · sapma 0 · commit 540 · 1234 sn
+#25,999,999 · eşleşme 10,000,000 · sapma 0 · commit 540 · 1369 sn
+#26,999,999 · eşleşme 11,000,000 · sapma 0 · commit 733 · 1497 sn
+#27,999,999 · eşleşme 12,000,000 · sapma 0 · commit 1080 · 1628 sn
+#28,999,999 · eşleşme 13,000,000 · sapma 0 · commit 1530 · 1762 sn
+#29,999,999 · eşleşme 14,000,000 · sapma 0 · commit 1620 · 1895 sn
+#30,999,999 · eşleşme 15,000,000 · sapma 0 · commit 1620 · 1986 sn
+
+===== SONUÇ (2014 sn · 15,999,999 talimat) =====
+  16-M    : 1,000,000/1,000,000 birebir
+  17-M    : 1,000,000/1,000,000 birebir
+  18-M    : 1,000,000/1,000,000 birebir
+  19-M    : 1,000,000/1,000,000 birebir
+  20-M    : 1,000,000/1,000,000 birebir
+  21-M    : 1,000,000/1,000,000 birebir
+  22-M    : 1,000,000/1,000,000 birebir
+  23-M    : 1,000,000/1,000,000 birebir
+  24-M    : 1,000,000/1,000,000 birebir
+  25-M    : 1,000,000/1,000,000 birebir
+  26-M    : 1,000,000/1,000,000 birebir
+  27-M    : 1,000,000/1,000,000 birebir
+  28-M    : 1,000,000/1,000,000 birebir
+  29-M    : 1,000,000/1,000,000 birebir
+  30-M    : 1,000,000/1,000,000 birebir
+  31-M    : 999,999/999,999 birebir
+API kapısı: 0 (beklenen 0) · rdtsc: 0 (beklenen 0) · fs-TEB: 0 · tohum-boşluğu: 0
+çözümsüz sapma: 0 · kod-fark adayı: 0
+
+BÖLGE COMMIT DOĞRULAMASI (b66-b83, 18 beklenir):
+  crc: 18/18 · ffbc: 18/18 eşleşti: True
+  v423_1e tablosuyla çapraz (b66-b83): True
+
+FAZ-1 SON (@#32M öncesi durum): {'ecx': '0xdae64229', 'eax': '0x107b2755', 'edx': '0x3928c9', 'eip': '0x106141d9', 'insn': 31999999}
+→ v424_2b_mob_16m32m.json

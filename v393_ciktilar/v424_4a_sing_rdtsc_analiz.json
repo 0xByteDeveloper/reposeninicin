@@ -1,0 +1,374 @@
+{
+ "alanlar": {
+  "0x1062c719": {
+   "tur": "B-\u00e7al\u0131\u015fan",
+   "bolum": ".UzA2",
+   "calisma_adedi": 35,
+   "disasm": [
+    "1062c719: rdtsc ",
+    "1062c71b: movzx edx, byte ptr [edi]",
+    "1062c71e: xor eax, 0xaa031e",
+    "1062c723: add edi, 1",
+    "1062c729: shl al, 0xad",
+    "1062c72c: test edi, ebp",
+    "1062c72e: and eax, 0x3cad7dfa",
+    "1062c733: xor dl, bl",
+    "1062c735: dec dl",
+    "1062c737: cmp ecx, ecx",
+    "1062c739: movsx eax, bx",
+    "1062c73c: cmovb eax, edi",
+    "1062c73f: neg dl",
+    "1062c741: mov ah, dl",
+    "1062c743: ror dl, 3",
+    "1062c746: sbb eax, 0x367c2926",
+    "1062c74b: neg dl",
+    "1062c74d: xor bl, dl",
+    "1062c74f: rol eax, cl",
+    "1062c751: sbb ah, 0xe1",
+    "1062c754: xor ah, cl",
+    "1062c756: mov dword ptr [esp + edx], ecx",
+    "1062c759: mov eax, dword ptr [edi]",
+    "1062c75b: add edi, 4"
+   ],
+   "tsc_etiket_sonu": {},
+   "tsc_bellek_yazmasi": [],
+   "tsc_yasam_izleri": []
+  },
+  "0x105e8716": {
+   "tur": "B-\u00e7al\u0131\u015fan",
+   "bolum": ".UzA2",
+   "calisma_adedi": 1,
+   "disasm": [
+    "105e8716: rdtsc ",
+    "105e8718: cmp ecx, esp",
+    "105e871a: sub edi, 8",
+    "105e8720: mov dword ptr [edi], edx",
+    "105e8722: jmp 0x105d41a7"
+   ],
+   "tsc_etiket_sonu": {
+    "eax": "TSC-lo",
+    "edx": "TSC-hi"
+   },
+   "tsc_bellek_yazmasi": [
+    [
+     "0x105e8720",
+     "dword ptr [edi]",
+     "TSC-hi"
+    ]
+   ],
+   "tsc_yasam_izleri": []
+  },
+  "0x10bb6316": {
+   "tur": "A-dispatch",
+   "bolum": ".UzA2",
+   "calisma_adedi": 1,
+   "disasm": [
+    "10bb6316: rdtsc ",
+    "10bb6318: stc ",
+    "10bb6319: cmc ",
+    "10bb631a: lea edi, [edi - 8]",
+    "10bb6320: jmp 0x105df11a"
+   ],
+   "tsc_etiket_sonu": {
+    "eax": "TSC-lo",
+    "edx": "TSC-hi"
+   },
+   "tsc_bellek_yazmasi": [],
+   "tsc_yasam_izleri": []
+  },
+  "0x10bb9fc8": {
+   "tur": "A-dispatch",
+   "bolum": ".UzA2",
+   "calisma_adedi": 1,
+   "disasm": [
+    "10bb9fc8: rdtsc ",
+    "10bb9fca: sub edi, 8",
+    "10bb9fd0: mov dword ptr [edi], edx",
+    "10bb9fd2: mov dword ptr [edi + 4], eax",
+    "10bb9fd5: sar edx, cl",
+    "10bb9fd7: lea ebp, [ebp - 4]",
+    "10bb9fdd: shl dh, cl",
+    "10bb9fdf: movzx edx, bx",
+    "10bb9fe2: bts edx, eax",
+    "10bb9fe5: mov edx, dword ptr [ebp]",
+    "10bb9fe9: stc ",
+    "10bb9fea: xor edx, ebx",
+    "10bb9fec: jmp 0x105c8b56"
+   ],
+   "tsc_etiket_sonu": {
+    "eax": "TSC-lo"
+   },
+   "tsc_bellek_yazmasi": [
+    [
+     "0x10bb9fd0",
+     "dword ptr [edi]",
+     "TSC-hi"
+    ],
+    [
+     "0x10bb9fd2",
+     "dword ptr [edi + 4]",
+     "TSC-lo"
+    ]
+   ],
+   "tsc_yasam_izleri": []
+  }
+ },
+ "dispatch_envanter": {
+  "yazan_sayisi": 589,
+  "toplam_yazma": 10135,
+  "girdiler": [
+   {
+    "eip": "0x1053b70b",
+    "adet": 945,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push edi",
+     "ret ",
+     "test cl, 0x12"
+    ],
+    "hedef_cesidi": 70
+   },
+   {
+    "eip": "0x1070d6f3",
+    "adet": 634,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push esi",
+     "ret ",
+     "dec ecx"
+    ],
+    "hedef_cesidi": 58
+   },
+   {
+    "eip": "0x10b9c77c",
+    "adet": 494,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push esi",
+     "ret ",
+     "dec edi"
+    ],
+    "hedef_cesidi": 84
+   },
+   {
+    "eip": "0x10b79d3f",
+    "adet": 430,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push ebp",
+     "ret ",
+     "push esi"
+    ],
+    "hedef_cesidi": 44
+   },
+   {
+    "eip": "0x1051fdea",
+    "adet": 378,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push ebp",
+     "ret ",
+     "inc ecx"
+    ],
+    "hedef_cesidi": 40
+   },
+   {
+    "eip": "0x10b79c50",
+    "adet": 79,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push esi",
+     "ret ",
+     "dec ebp"
+    ],
+    "hedef_cesidi": 14
+   },
+   {
+    "eip": "0x105d44af",
+    "adet": 78,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push edi",
+     "ret ",
+     "movzx dx, byte ptr [edi]"
+    ],
+    "hedef_cesidi": 10
+   },
+   {
+    "eip": "0x105d29c3",
+    "adet": 78,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push edi",
+     "ret ",
+     "inc edx"
+    ],
+    "hedef_cesidi": 13
+   },
+   {
+    "eip": "0x105a20d7",
+    "adet": 74,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push esi",
+     "ret ",
+     "movzx edx, byte ptr [edi]"
+    ],
+    "hedef_cesidi": 11
+   },
+   {
+    "eip": "0x10ae1507",
+    "adet": 74,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push esi",
+     "ret ",
+     "mov eax, dword ptr [esi]"
+    ],
+    "hedef_cesidi": 12
+   },
+   {
+    "eip": "0x105ae8df",
+    "adet": 74,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push esi",
+     "ret ",
+     "bswap edx"
+    ],
+    "hedef_cesidi": 13
+   },
+   {
+    "eip": "0x105d8f07",
+    "adet": 73,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push edi",
+     "ret ",
+     "cmc "
+    ],
+    "hedef_cesidi": 12
+   },
+   {
+    "eip": "0x10543b0e",
+    "adet": 73,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push edi",
+     "ret ",
+     "bswap edx"
+    ],
+    "hedef_cesidi": 12
+   },
+   {
+    "eip": "0x1062a1d5",
+    "adet": 72,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push esi",
+     "ret ",
+     "not cl"
+    ],
+    "hedef_cesidi": 9
+   },
+   {
+    "eip": "0x10bc509a",
+    "adet": 72,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push esi",
+     "ret ",
+     "mov ecx, dword ptr [ebp]"
+    ],
+    "hedef_cesidi": 13
+   },
+   {
+    "eip": "0x1062d519",
+    "adet": 72,
+    "bolum": ".UzA2",
+    "baglam": [
+     "push esi",
+     "ret ",
+     "ror eax, 0x1d"
+    ],
+    "hedef_cesidi": 11
+   }
+  ]
+ },
+ "mobil_rdtsc": {
+  "siteler": {
+   "0x1059623a": 4,
+   "0x106a8897": 1,
+   "0x10be1189": 8,
+   "0x105acc72": 1,
+   "0x10bb0001": 1,
+   "0x10627764": 1,
+   "0x10706700": 14
+  },
+  "toplam": 30
+ },
+ "iz_kaniti": {
+  "insn": 141214332,
+  "tsc_lo": "0x21ab19f5",
+  "tsc_hi": "0x0",
+  "edi": "0x2f6e84",
+  "esp": "0x2f6da8",
+  "vm_yazma": [
+   {
+    "adres": "0x2f6e7c",
+    "deger": "0x0",
+    "tsc_hi_ile_eslesir": true
+   }
+  ],
+  "not": "TSC-hi=0x0 \u2192 VM y\u0131\u011f\u0131na 0 yaz\u0131ld\u0131; Unicorn TSC'si deterministik (insn-saya\u00e7 t\u00fcrevli)"
+ },
+ "sonuc": [
+  "0x1062c719: TSC blok i\u00e7inde \u00d6LD\u00dc \u2014 rdtsc = \u00e7\u00f6p/junk-kar\u0131\u015ft\u0131r\u0131c\u0131 (de\u011fer kullan\u0131lm\u0131yor)",
+  "0x105e8716: TSC \u2192 BELLEK YAZMASI (i\u015flevsel \u2014 anahtar/veri ak\u0131\u015f\u0131na girer)",
+  "0x10bb6316: TSC yazma\u00e7ta ya\u015f\u0131yor (sonraki blo\u011fa ta\u015f\u0131n\u0131yor): {'eax': 'TSC-lo', 'edx': 'TSC-hi'}",
+  "0x10bb9fc8: TSC \u2192 BELLEK YAZMASI (i\u015flevsel \u2014 anahtar/veri ak\u0131\u015f\u0131na girer)"
+ ],
+ "sing_rdtsc": {
+  "siteler": {
+   "0x1062c719": 35,
+   "0x105e8716": 1
+  },
+  "deltas": [
+   1494,
+   1197,
+   848,
+   1846,
+   1494,
+   1197,
+   848,
+   1846,
+   1494,
+   1197,
+   848,
+   1846,
+   1494,
+   1197,
+   848,
+   1846,
+   1494,
+   1197,
+   848,
+   1846,
+   1494,
+   1197,
+   848,
+   1846,
+   1494,
+   1197,
+   848,
+   1846,
+   1494,
+   1197,
+   848,
+   1846,
+   1494,
+   1424,
+   167422
+  ]
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "kaynak": "v424_1b_zemin_testi.json",
+ "hizalama": 28,
+ "test": "\u00f6nc\u00fcl faz (b1-b28) y\u00fcr\u00fcy\u00fc\u015f-ba\u015f\u0131 \u2192 statik crc == commit crc",
+ "bolgeler": [
+  {
+   "bolge": 1,
+   "commit_insn": 840756,
+   "crc": "0xba42e463",
+   "taban": "0x105d9984",
+   "boyut": 17753,
+   "statik_crc": "0xba42e463",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 2,
+   "commit_insn": 880271,
+   "crc": "0xbf20f499",
+   "taban": "0x10589791",
+   "boyut": 1,
+   "statik_crc": "0xbf20f499",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 3,
+   "commit_insn": 933562,
+   "crc": "0xc0ce978a",
+   "taban": "0x106a886e",
+   "boyut": 862,
+   "statik_crc": "0xc0ce978a",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 4,
+   "commit_insn": 1030389,
+   "crc": "0x9088cb2c",
+   "taban": "0x10b6e579",
+   "boyut": 3583,
+   "statik_crc": "0x9088cb2c",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 5,
+   "commit_insn": 1356416,
+   "crc": "0xb4954996",
+   "taban": "0x10735bf8",
+   "boyut": 17908,
+   "statik_crc": "0xb4954996",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 6,
+   "commit_insn": 1396043,
+   "crc": "0xffffffff",
+   "taban": "0x10c002a0",
+   "boyut": 8,
+   "statik_crc": "0xffffffff",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 7,
+   "commit_insn": 1435750,
+   "crc": "0xcaf5bc0f",
+   "taban": "0x1061a30b",
+   "boyut": 13,
+   "statik_crc": "0xcaf5bc0f",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 8,
+   "commit_insn": 1477553,
+   "crc": "0x8b5cdefe",
+   "taban": "0x10000024",
+   "boyut": 144,
+   "statik_crc": "0x8b5cdefe",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 9,
+   "commit_insn": 1968124,
+   "crc": "0xd675ed38",
+   "taban": "0x1073a1f0",
+   "boyut": 28192,
+   "statik_crc": "0xd675ed38",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 10,
+   "commit_insn": 3018903,
+   "crc": "0x80542708",
+   "taban": "0x1077ac4d",
+   "boyut": 63205,
+   "statik_crc": "0x80542708",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 11,
+   "commit_insn": 3058594,
+   "crc": "0xc6849549",
+   "taban": "0x10bba168",
+   "boyut": 12,
+   "statik_crc": "0xc6849549",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 12,
+   "commit_insn": 3098109,
+   "crc": "0xbf20f499",
+   "taban": "0x105a06a7",
+   "boyut": 1,
+   "statik_crc": "0xbf20f499",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 13,
+   "commit_insn": 3137880,
+   "crc": "0xea532b86",
+   "taban": "0x106c4346",
+   "boyut": 17,
+   "statik_crc": "0xea532b86",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 14,
+   "commit_insn": 3177571,
+   "crc": "0x4108f219",
+   "taban": "0x10bba12c",
+   "boyut": 12,
+   "statik_crc": "0x4108f219",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 15,
+   "commit_insn": 3253422,
+   "crc": "0xc4081fa2",
+   "taban": "0x10701afd",
+   "boyut": 2272,
+   "statik_crc": "0xc4081fa2",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 16,
+   "commit_insn": 3294057,
+   "crc": "0x610f767",
+   "taban": "0x106b3cb0",
+   "boyut": 71,
+   "statik_crc": "0x610f767",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 17,
+   "commit_insn": 4240692,
+   "crc": "0x84b1e915",
+   "taban": "0x10b84760",
+   "boyut": 56696,
+   "statik_crc": "0x84b1e915",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 18,
+   "commit_insn": 4395135,
+   "crc": "0x4278947a",
+   "taban": "0x10b45027",
+   "boyut": 7184,
+   "statik_crc": "0x4278947a",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 19,
+   "commit_insn": 4890266,
+   "crc": "0xaefcf018",
+   "taban": "0x106a192d",
+   "boyut": 28477,
+   "statik_crc": "0xaefcf018",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 20,
+   "commit_insn": 5972293,
+   "crc": "0x10d8e80c",
+   "taban": "0x10be648a",
+   "boyut": 65158,
+   "statik_crc": "0x10d8e80c",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 21,
+   "commit_insn": 6475184,
+   "crc": "0xac3ad775",
+   "taban": "0x10767d39",
+   "boyut": 28962,
+   "statik_crc": "0xac3ad775",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 22,
+   "commit_insn": 6518251,
+   "crc": "0xe6f7d307",
+   "taban": "0x105ccf21",
+   "boyut": 223,
+   "statik_crc": "0xe6f7d307",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 23,
+   "commit_insn": 6624982,
+   "crc": "0xf005bf73",
+   "taban": "0x10588723",
+   "boyut": 4202,
+   "statik_crc": "0xf005bf73",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 24,
+   "commit_insn": 7433489,
+   "crc": "0xc1424857",
+   "taban": "0x105a858d",
+   "boyut": 48063,
+   "statik_crc": "0xc1424857",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 25,
+   "commit_insn": 7645804,
+   "crc": "0x76612541",
+   "taban": "0x10b81d2b",
+   "boyut": 10801,
+   "statik_crc": "0x76612541",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 26,
+   "commit_insn": 7686935,
+   "crc": "0xe7e505c5",
+   "taban": "0x10753026",
+   "boyut": 102,
+   "statik_crc": "0xe7e505c5",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 27,
+   "commit_insn": 7727778,
+   "crc": "0x25c62117",
+   "taban": "0x10c002ac",
+   "boyut": 84,
+   "statik_crc": "0x25c62117",
+   "statik_eslesti": true
+  },
+  {
+   "bolge": 28,
+   "commit_insn": 7951789,
+   "crc": "0xe211f0b8",
+   "taban": "0x10741014",
+   "boyut": 11532,
+   "statik_crc": "0xe211f0b8",
+   "statik_eslesti": true
+  }
+ ],
+ "ozet": {
+  "toplam": 28,
+  "statik_eslesti": 28,
+  "kural_disi": 0,
+  "kural_disi_liste": []
+ }
+}

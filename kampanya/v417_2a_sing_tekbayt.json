@@ -1,0 +1,23 @@
+{
+ "uzay_bayt": 2606,
+ "aday": 664530,
+ "k_tasarim": "0x702c7c1",
+ "dk_hedef": "0x862a063d",
+ "tarama_A_budasiz": {
+  "hit": [],
+  "skalar_dogrulandi": "0/0"
+ },
+ "tarama_B_inis_budali": {
+  "hit": [],
+  "inis_olen": 661178,
+  "bitis": 3352,
+  "skalar_dogrulandi": "0/0"
+ },
+ "kontroller": {
+  "yamasiz_k": "0x8128c1fc",
+  "s1_k": "0x31244e6",
+  "s2_k": "0xd2de0f0d"
+ },
+ "inis_adim_sayisi": 517,
+ "sure_sn": 30.1
+}

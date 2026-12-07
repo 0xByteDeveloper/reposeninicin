@@ -1,0 +1,278 @@
+{
+ "eslesme": {
+  "16-M": 1000000,
+  "17-M": 1000000,
+  "18-M": 1000000,
+  "19-M": 1000000,
+  "20-M": 1000000,
+  "21-M": 1000000,
+  "22-M": 1000000,
+  "23-M": 1000000,
+  "24-M": 1000000,
+  "25-M": 1000000,
+  "26-M": 1000000,
+  "27-M": 1000000,
+  "28-M": 1000000,
+  "29-M": 1000000,
+  "30-M": 1000000,
+  "31-M": 999999
+ },
+ "toplam": {
+  "16-M": 1000000,
+  "17-M": 1000000,
+  "18-M": 1000000,
+  "19-M": 1000000,
+  "20-M": 1000000,
+  "21-M": 1000000,
+  "22-M": 1000000,
+  "23-M": 1000000,
+  "24-M": 1000000,
+  "25-M": 1000000,
+  "26-M": 1000000,
+  "27-M": 1000000,
+  "28-M": 1000000,
+  "29-M": 1000000,
+  "30-M": 1000000,
+  "31-M": 999999
+ },
+ "api_kapi": [],
+ "rdtsc": [],
+ "fs_enjeksiyon": [],
+ "bosluk_sayi": 0,
+ "bosluk_ilk30": [],
+ "sapma_kayit": [],
+ "sapma_sayi": 0,
+ "kod_fark": [],
+ "beklenen_crc": [
+  [
+   16073007,
+   "0x9d6e2a6d"
+  ],
+  [
+   16212490,
+   "0x57352099"
+  ],
+  [
+   16281061,
+   "0x63c19f5c"
+  ],
+  [
+   16321584,
+   "0xd270f023"
+  ],
+  [
+   16576795,
+   "0xa63d9150"
+  ],
+  [
+   18157718,
+   "0xb7dadd28"
+  ],
+  [
+   26062097,
+   "0xabbe8e5b"
+  ],
+  [
+   26607532,
+   "0xfab399c1"
+  ],
+  [
+   26996007,
+   "0x210e76f6"
+  ],
+  [
+   27260066,
+   "0x29096bd5"
+  ],
+  [
+   27728301,
+   "0xc12aa2c3"
+  ],
+  [
+   27769320,
+   "0xa8d0523c"
+  ],
+  [
+   28156131,
+   "0xe1a3de56"
+  ],
+  [
+   28195758,
+   "0xcdf1a760"
+  ],
+  [
+   28481801,
+   "0x7e58b9e0"
+  ],
+  [
+   28526580,
+   "0xbfd88638"
+  ],
+  [
+   28566271,
+   "0x6216cc2b"
+  ],
+  [
+   29322266,
+   "0x8c001017"
+  ]
+ ],
+ "beklenen_ffbc": [
+  16073118,
+  16212601,
+  16281172,
+  16321695,
+  16576906,
+  18157829,
+  26062208,
+  26607643,
+  26996118,
+  27260177,
+  27728412,
+  27769431,
+  28156242,
+  28195869,
+  28481912,
+  28526691,
+  28566382,
+  29322377
+ ],
+ "commit_karsilastirma": [
+  {
+   "beklenen_insn": 16073007,
+   "gorulen_insn": 16073007,
+   "beklenen_crc": "0x9d6e2a6d",
+   "gorulen_crc": "0x9d6e2a6d",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 16212490,
+   "gorulen_insn": 16212490,
+   "beklenen_crc": "0x57352099",
+   "gorulen_crc": "0x57352099",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 16281061,
+   "gorulen_insn": 16281061,
+   "beklenen_crc": "0x63c19f5c",
+   "gorulen_crc": "0x63c19f5c",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 16321584,
+   "gorulen_insn": 16321584,
+   "beklenen_crc": "0xd270f023",
+   "gorulen_crc": "0xd270f023",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 16576795,
+   "gorulen_insn": 16576795,
+   "beklenen_crc": "0xa63d9150",
+   "gorulen_crc": "0xa63d9150",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 18157718,
+   "gorulen_insn": 18157718,
+   "beklenen_crc": "0xb7dadd28",
+   "gorulen_crc": "0xb7dadd28",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 26062097,
+   "gorulen_insn": 26062097,
+   "beklenen_crc": "0xabbe8e5b",
+   "gorulen_crc": "0xabbe8e5b",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 26607532,
+   "gorulen_insn": 26607532,
+   "beklenen_crc": "0xfab399c1",
+   "gorulen_crc": "0xfab399c1",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 26996007,
+   "gorulen_insn": 26996007,
+   "beklenen_crc": "0x210e76f6",
+   "gorulen_crc": "0x210e76f6",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 27260066,
+   "gorulen_insn": 27260066,
+   "beklenen_crc": "0x29096bd5",
+   "gorulen_crc": "0x29096bd5",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 27728301,
+   "gorulen_insn": 27728301,
+   "beklenen_crc": "0xc12aa2c3",
+   "gorulen_crc": "0xc12aa2c3",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 27769320,
+   "gorulen_insn": 27769320,
+   "beklenen_crc": "0xa8d0523c",
+   "gorulen_crc": "0xa8d0523c",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 28156131,
+   "gorulen_insn": 28156131,
+   "beklenen_crc": "0xe1a3de56",
+   "gorulen_crc": "0xe1a3de56",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 28195758,
+   "gorulen_insn": 28195758,
+   "beklenen_crc": "0xcdf1a760",
+   "gorulen_crc": "0xcdf1a760",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 28481801,
+   "gorulen_insn": 28481801,
+   "beklenen_crc": "0x7e58b9e0",
+   "gorulen_crc": "0x7e58b9e0",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 28526580,
+   "gorulen_insn": 28526580,
+   "beklenen_crc": "0xbfd88638",
+   "gorulen_crc": "0xbfd88638",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 28566271,
+   "gorulen_insn": 28566271,
+   "beklenen_crc": "0x6216cc2b",
+   "gorulen_crc": "0x6216cc2b",
+   "eslesti": true
+  },
+  {
+   "beklenen_insn": 29322266,
+   "gorulen_insn": 29322266,
+   "beklenen_crc": "0x8c001017",
+   "gorulen_crc": "0x8c001017",
+   "eslesti": true
+  }
+ ],
+ "ffbc_eslesti": true,
+ "capraz_1e_66_83": true,
+ "faz1_son": {
+  "ecx": "0xdae64229",
+  "eax": "0x107b2755",
+  "edx": "0x3928c9",
+  "eip": "0x106141d9",
+  "insn": 31999999
+ },
+ "sure_sn": 2013.5
+}

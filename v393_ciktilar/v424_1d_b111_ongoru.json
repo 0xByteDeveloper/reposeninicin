@@ -1,0 +1,23 @@
+{
+ "b111": {
+  "yuruyus_basi_insn": 96621769,
+  "taban": "0x10ba5fbf",
+  "boyut": 44553,
+  "statik_crc": "0x87dc6c02",
+  "ongoru_commit_insn": 97338939,
+  "ongoru_crc": "0x87dc6c02",
+  "yorum": "\u00f6z-checksum yasas\u0131 (b1-b110: 110/110) uygulan\u0131rsa b111 commit crc = statik crc"
+ },
+ "yuruyus_hizi": {
+  "talimat_per_bayt": 16.097,
+  "b107_b110_oranlari": [
+   16.0,
+   16.0,
+   16.003,
+   16.385
+  ],
+  "b111_tahmin_insn": 97338939,
+  "not": "b\u00fct\u00e7e 97.100.000 \u2014 b111 commit tahmini ~97,338,939 (b\u00fct\u00e7e ~238,939 talimat k\u0131sa kald\u0131)"
+ },
+ "test": "V425: \u226597438939 b\u00fct\u00e7eli ko\u015fuda b111 commit konumu ve crc \u00f6ng\u00f6r\u00fcyle kar\u015f\u0131la\u015ft\u0131r\u0131l\u0131r (s\u0131f\u0131r fark beklenir)"
+}

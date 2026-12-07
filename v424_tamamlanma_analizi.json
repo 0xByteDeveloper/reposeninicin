@@ -1,0 +1,45 @@
+{
+ "mod": "V424 tamamlanma analizi (V423 modeli g\u00fcncellemesi)",
+ "genel": {
+  "v423": 82.0,
+  "v424": 83.0,
+  "agirlik": "MOB %60 + SING %40"
+ },
+ "mob": {
+  "v423": 86.0,
+  "v424": 87.4,
+  "bilesen_degisim": {
+   "vm_emulasyon": "100\u2192100 (doygun: 0-16M u\u00e7tan uca; 16M-32M art\u0131k TAL\u0130MAT-d\u00fczeyi do\u011fruland\u0131 \u2014 16.000.000/16.000.000)",
+   "atif": "99\u2192100 (b\u00f6lge envanteri 110 iz-kan\u0131tl\u0131; b84-b100 zemin testiyle \u0130Z ZEM\u0130NL\u0130; birle\u015fik \u00f6z-checksum yasas\u0131 b1-b110; sonlanma 5 nokta; y\u00fcr\u00fcy\u00fc\u015f-h\u0131z\u0131 yasas\u0131 16,1 talimat/bayt)",
+   "statik_uretim": "93\u219294 (\u00f6nc\u00fcl faz b1-b28 statik haritas\u0131 28/28 \u2014 y\u00fck-do\u011frama s\u0131n\u0131flamas\u0131 ko\u015funun TAMAMINI kapsar; b111 \u00f6ng\u00f6r\u00fc kanal\u0131)"
+  }
+ },
+ "sing": {
+  "v423": 76.0,
+  "v424": 76.5,
+  "bilesen_degisim": {
+   "atif": "99\u219299.5 (rdtsc bloklar\u0131 i\u015flevsel s\u0131n\u0131fland\u0131: 2 i\u015flevsel (TSC belle\u011fe), 1 yazma\u00e7ta, 1 \u00f6l\u00fc yem; \u00fcretim penceresi iz-kan\u0131t\u0131 TSC-hi=0 \u2192 VM y\u0131\u011f\u0131na 0)",
+   "capraz_emulasyon": "88\u219288 (dispatch envanteri 589 yaz\u0131c\u0131 \u2014 derin i\u015flev analizi V425\u2019e)",
+   "svm": "98\u219298"
+  }
+ },
+ "kampanya": {
+  "birim_tamam": 51,
+  "toplam_uzay": 2606,
+  "hit": 0,
+  "beklenti": "~3",
+  "durum": "shard-0 tarama s\u00fcr\u00fcyor"
+ },
+ "bolge_envanteri": {
+  "iz_kanitli": 110,
+  "onceki": 83,
+  "yeni": "b101-b110 (10 b\u00f6lge \u2014 zemin + statik 10/10)",
+  "bekleyen": "b111 @~#97.338.939 \u00b7 crc 0x87dc6c02 (taban 0x10ba5fbf, 44.553 bayt) \u2014 V425 testi (b\u00fct\u00e7e \u226597.438.939)",
+  "toplam_kanitli_bayt": 5732511,
+  "bayt_dagilimi": {
+   "b1_b28": 395538,
+   "b29_b100": 5250948,
+   "b101_b110": 86025
+  }
+ }
+}

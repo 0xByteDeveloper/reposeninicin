@@ -4551,3 +4551,49 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Disk %98 doluyken: arşivlenmiş artefaktlar (GitHub'da SHA-doğrulamalı)
   silinir, çalışan koşunun izi korunur; koşu sonrası split+gzip+push
   döngüsü yer açar.
+
+## YÖNTEM Y352 — HG KOORDİNAT AYRIMI: SATIR ≠ h.insn (V424)
+- TAM iz yalnız 32-bit tarafı yazar; Heaven's Gate 64-bit talimatlar
+  (kopru/gz: h.insn += gz['insn']) h.insn'e girer ama izde SATIR üretmez.
+  V424-1b saha ölçümü: bütçe 97.099.999 ↔ iz 61.547.846 satır — fark
+  35.552.153 HG talimatı ve TAMAMI b84 aralığında (#29.32M-#91.94M).
+- Komşuluk karşılaştırmalarında konum daima izin kendi 1. alanından
+  (h.insn) alınır — asla satır numarasından. Teşhis sinyali: crc'ler
+  birebir + konumlar tam olarak HG toplamı kadar kaymış.
+- Yan not: b84 = 62,6M talimatlık aralık (koşunun %64'ü) — 'dev bölge'
+  boyutunun (3,9 MB) talimat maliyeti HG tarafında gizlenir.
+
+## YÖNTEM Y353 — COMMIT TARAMASI ÖNCÜL FAZI DAHİL EDER (V424)
+- Commit dizisi = [öncül faz b1-b28 (28)] + [b29-b100 (72)] + [b101+].
+  Hizalama asla 'indeks 0 = b29' varsayımıyla yapılmaz: tablonun ilk
+  girdisi iz commit listesinde ARANIR (V424-1b: k0=28 otomatik bulundu).
+- İlk yazımdaki 38'lik kayma, Y350 tarzı kanıt-çelişkisiyle yakalandı
+  (konumlar farklı + crc'ler aynı → koordinat hatası). Düzeltme + tam
+  yeniden koşu ile kapatıldı.
+
+## YÖNTEM Y354 — BİRLEŞİK ÖZ-CHECKSUM YASASI b1-b110 (V424)
+- 110/110: İLK commit'ten (#840.756) sonuncuya kadar HER bölge: yürüyüş-
+  başı (eax=taban, edx=boyut) → commit crc = CRC32(statik imaj taban/
+  boyut). 'M1-öncesi ayrı faz' ayrımı commit semantiğinde ÇÖKER —
+  b1-b28 de aynı yürüyüş→checksum→commit hattıdır (V424-1c: 28/28).
+- Corollary'ler: 1-baytlık bölgeler (b2/b12/b104 — üç farklı adreste
+  aynı bayt, crc 0xbf20f499); b6 crc 0xffffffff (0x10c002a0+8 statik);
+  b107 taban 0x10550000 (.UzA2 tabanı, 28.548 bayt).
+
+## YÖNTEM Y355 — YÜRÜYÜŞ HIZI YASASI (V424)
+- ~16,1 talimat/bayt (b107-b110: 16,0/16,0/16,003/16,385 — dört bölge
+  boyunca sıkı). Yürüyüş-başı + boyuttan commit konumu ÖNGÖRÜLEBİLİR:
+  b111 → @#97.338.939, crc 0x87dc6c02 (V424-1d). 97,1M bütçe tahminin
+  238.939 talimat kısa kaldı — kesilmenin NEDENİ nicelleşti.
+- Öngörü → sıfır-fark testi (V425, bütçe ≥97.438.939) — b29/b66/b101
+  yönteminin devamı: hipotez üret, bağımsız koşuda kır.
+
+## YÖNTEM Y356 — DÖKÜM-KAPAK YAMASI SAHA DOĞRULAMASI + TOLERANS (V424)
+- Y349'un v373 yaması ([-60000:] dilimleyicisi kaldırıldı) sahada
+  kanıtlandı: v424u1 yazma günlüğü İLK kayıttan (#1, EP yazması) TAM —
+  210.031 kayıt (32M koşusu 163.159; +46.872 yeni); çapa
+  163.159/163.159 birebir (≤#29.36M kesiti 32M koşusuyla birebir).
+- İz toleransı: tam 1 satır NF≠10 @#91.243.485 (yazmaç-okuma istisnası
+  → 2 alanlı minimal satır). Ayrıştırıcılar NF≠10 atlar; sayım
+  'satır ≠ talimat' (HG) ve 'NF≠10' iki toleransla yazılır.
+- rdtsc determinizmi: 30/30 birebir (96M koşusu = 32M koşusu).

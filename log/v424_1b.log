@@ -1,0 +1,16 @@
+A) ilk 32M satır cmp: rc=0 → BİREBİR ()
+B) tarama: 61,547,846 satır · 110 commit · 110 ffbc · 112 yürüyüş-başı · 88 sn
+C) günlük çapaları: yazma 163,159/163,159 BİREBİR (yeni +46872) · okuma 201772/156628 BİREBİR
+D) zemin: hizalama i=28 (öncül faz 28 commit) · b29-b100 tablo 72 · izden 72 · TÜMÜ EŞLEŞTİ
+D+) b101+ keşfi: 10 yeni commit
+   b101 @95,061,984 crc 0x4eb64392 taban 0x106b3d53 boyut 13225 statik 0x4eb64392 ✓
+   b102 @95,207,739 crc 0xe9f4d87d taban 0x106d4de8 boyut 6641 statik 0xe9f4d87d ✓
+   b103 @95,403,030 crc 0xb3458733 taban 0x10b77b3a boyut 9737 statik 0xb3458733 ✓
+   b104 @95,442,545 crc 0xbf20f499 taban 0x105b4150 boyut 1 statik 0xbf20f499 ✓
+   b105 @95,594,476 crc 0x5f5e84de taban 0x1057bb15 boyut 7027 statik 0x5f5e84de ✓
+   b106 @95,634,039 crc 0x2144df1c taban 0x10bb0de8 boyut 4 statik 0x2144df1c ✓
+   b107 @96,130,306 crc 0x6b2c97d3 taban 0x10550000 boyut 28548 statik 0x6b2c97d3 ✓
+   b108 @96,476,925 crc 0xfb699841 taban 0x10757fba boyut 19195 statik 0xfb699841 ✓
+E) rdtsc: 96M 30 · 32M 30 · BİREBİR
+E) sonlanma: 110 commit (b101 beklenti ~#95.06M; yeni 10 adet)
+→ v424_1b_zemin_testi.json (89 sn)

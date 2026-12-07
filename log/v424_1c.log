@@ -1,0 +1,30 @@
+öncül faz: 28 bölge · statik öz-checksum 28/28
+  b 1 @  840,756 crc 0xba42e463 taban 0x105d9984 boyut 17753 statik 0xba42e463 ✓
+  b 2 @  880,271 crc 0xbf20f499 taban 0x10589791 boyut 1 statik 0xbf20f499 ✓
+  b 3 @  933,562 crc 0xc0ce978a taban 0x106a886e boyut 862 statik 0xc0ce978a ✓
+  b 4 @1,030,389 crc 0x9088cb2c taban 0x10b6e579 boyut 3583 statik 0x9088cb2c ✓
+  b 5 @1,356,416 crc 0xb4954996 taban 0x10735bf8 boyut 17908 statik 0xb4954996 ✓
+  b 6 @1,396,043 crc 0xffffffff taban 0x10c002a0 boyut 8 statik 0xffffffff ✓
+  b 7 @1,435,750 crc 0xcaf5bc0f taban 0x1061a30b boyut 13 statik 0xcaf5bc0f ✓
+  b 8 @1,477,553 crc 0x8b5cdefe taban 0x10000024 boyut 144 statik 0x8b5cdefe ✓
+  b 9 @1,968,124 crc 0xd675ed38 taban 0x1073a1f0 boyut 28192 statik 0xd675ed38 ✓
+  b10 @3,018,903 crc 0x80542708 taban 0x1077ac4d boyut 63205 statik 0x80542708 ✓
+  b11 @3,058,594 crc 0xc6849549 taban 0x10bba168 boyut 12 statik 0xc6849549 ✓
+  b12 @3,098,109 crc 0xbf20f499 taban 0x105a06a7 boyut 1 statik 0xbf20f499 ✓
+  b13 @3,137,880 crc 0xea532b86 taban 0x106c4346 boyut 17 statik 0xea532b86 ✓
+  b14 @3,177,571 crc 0x4108f219 taban 0x10bba12c boyut 12 statik 0x4108f219 ✓
+  b15 @3,253,422 crc 0xc4081fa2 taban 0x10701afd boyut 2272 statik 0xc4081fa2 ✓
+  b16 @3,294,057 crc 0x610f767 taban 0x106b3cb0 boyut 71 statik 0x610f767 ✓
+  b17 @4,240,692 crc 0x84b1e915 taban 0x10b84760 boyut 56696 statik 0x84b1e915 ✓
+  b18 @4,395,135 crc 0x4278947a taban 0x10b45027 boyut 7184 statik 0x4278947a ✓
+  b19 @4,890,266 crc 0xaefcf018 taban 0x106a192d boyut 28477 statik 0xaefcf018 ✓
+  b20 @5,972,293 crc 0x10d8e80c taban 0x10be648a boyut 65158 statik 0x10d8e80c ✓
+  b21 @6,475,184 crc 0xac3ad775 taban 0x10767d39 boyut 28962 statik 0xac3ad775 ✓
+  b22 @6,518,251 crc 0xe6f7d307 taban 0x105ccf21 boyut 223 statik 0xe6f7d307 ✓
+  b23 @6,624,982 crc 0xf005bf73 taban 0x10588723 boyut 4202 statik 0xf005bf73 ✓
+  b24 @7,433,489 crc 0xc1424857 taban 0x105a858d boyut 48063 statik 0xc1424857 ✓
+  b25 @7,645,804 crc 0x76612541 taban 0x10b81d2b boyut 10801 statik 0x76612541 ✓
+  b26 @7,686,935 crc 0xe7e505c5 taban 0x10753026 boyut 102 statik 0xe7e505c5 ✓
+  b27 @7,727,778 crc 0x25c62117 taban 0x10c002ac boyut 84 statik 0x25c62117 ✓
+  b28 @7,951,789 crc 0xe211f0b8 taban 0x10741014 boyut 11532 statik 0xe211f0b8 ✓
+→ v424_1c_oncul_statik.json (0.1 sn)

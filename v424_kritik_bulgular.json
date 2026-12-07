@@ -1,0 +1,163 @@
+{
+ "tur": "V424 kritik bulgular",
+ "zemin_testi": {
+  "determinizm_32m": {
+   "cmp_rc": 0,
+   "birebir": true
+  },
+  "iz": {
+   "satir": 61547846,
+   "commit": 110,
+   "ffbc": 110,
+   "yuruyus_basi": 112
+  },
+  "guncel_capa": {
+   "yazma_birebir": true,
+   "yazma_kesit": 163159,
+   "yazma_32m": 163159,
+   "yazma_yeni": 46872,
+   "okuma_birebir": true,
+   "okuma_96m": 201772,
+   "okuma_32m": 156628
+  },
+  "b29_b100": {
+   "beklenen": 72,
+   "eslesen": 72,
+   "sonuc": "T\u00dcM\u00dc E\u015eLE\u015eT\u0130 \u2014 konum (h.insn) + crc s\u0131f\u0131r fark"
+  },
+  "hg_koordinat": {
+   "hg_talimat": 35552153,
+   "iz_satir": 61547846,
+   "butce": 97100000,
+   "yorum": "iz yaln\u0131z 32-bit taraf; HG (64-bit) talimatlar h.insn\u2019de var, sat\u0131r yok \u2014 tamam\u0131 b84 aral\u0131\u011f\u0131nda (Y352)"
+  },
+  "b101_ke\u015ffi": {
+   "adet": 10,
+   "b101": {
+    "commit_insn": 95061984,
+    "ongoru": "~#95.06M (Y346) \u2014 TAM \u0130SABET",
+    "crc": "0x4eb64392",
+    "statik": "\u2713"
+   },
+   "hepsi_statik": 10
+  },
+  "oncul_faz": {
+   "b1_b28": 28,
+   "statik_oz_checksum": "28/28 (V424-1c)",
+   "aralik": "#840.756-#7.951.789",
+   "b6_crc_0xffffffff": "taban 0x10c002a0, 8 bayt"
+  },
+  "birlesik_yasa": "b1-b110 = 110/110 \u00f6z-checksum (Y354)",
+  "b111_ongoru": {
+   "yuruyus_basi_insn": 96621769,
+   "taban": "0x10ba5fbf",
+   "boyut": 44553,
+   "statik_crc": "0x87dc6c02",
+   "ongoru_commit_insn": 97338939,
+   "ongoru_crc": "0x87dc6c02",
+   "yorum": "\u00f6z-checksum yasas\u0131 (b1-b110: 110/110) uygulan\u0131rsa b111 commit crc = statik crc"
+  },
+  "anomali": {
+   "nf_not10": "1 sat\u0131r @#91.243.485 (2 alanl\u0131 fallback)",
+   "rdtsc": "30/30 birebir"
+  },
+  "sonlanma": {
+   "bolge_sayisi": 110,
+   "seri": "4M\u219216 \u00b7 8M\u219228 \u00b7 16M\u219265 \u00b7 32M\u219283 \u00b7 97M\u2192110",
+   "b101_beklenti": "~#95.06M",
+   "yeni_commit_insn": [
+    95061984,
+    95207739,
+    95403030,
+    95442545,
+    95594476,
+    95634039,
+    96130306,
+    96476925,
+    96542568,
+    96582275
+   ]
+  }
+ },
+ "emulasyon_16m_32m": {
+  "birebir": "16.000.000/16.000.000",
+  "sapma": 0,
+  "commit": "18/18 e\u015fle\u015fti",
+  "ffbc": true,
+  "capraz_v423_1e": true,
+  "faz1_son": {
+   "ecx": "0xdae64229",
+   "eax": "0x107b2755",
+   "edx": "0x3928c9",
+   "eip": "0x106141d9",
+   "insn": 31999999
+  },
+  "faz1_kanit": "32M izinin son sat\u0131r\u0131yla birebir (insn 31.999.999, eip 0x106141d9, ecx 0xdae64229)",
+  "sure_sn": 2013.5
+ },
+ "sing_rdtsc": {
+  "siniflandirma": [
+   "0x1062c719: TSC blok i\u00e7inde \u00d6LD\u00dc \u2014 rdtsc = \u00e7\u00f6p/junk-kar\u0131\u015ft\u0131r\u0131c\u0131 (de\u011fer kullan\u0131lm\u0131yor)",
+   "0x105e8716: TSC \u2192 BELLEK YAZMASI (i\u015flevsel \u2014 anahtar/veri ak\u0131\u015f\u0131na girer)",
+   "0x10bb6316: TSC yazma\u00e7ta ya\u015f\u0131yor (sonraki blo\u011fa ta\u015f\u0131n\u0131yor): {'eax': 'TSC-lo', 'edx': 'TSC-hi'}",
+   "0x10bb9fc8: TSC \u2192 BELLEK YAZMASI (i\u015flevsel \u2014 anahtar/veri ak\u0131\u015f\u0131na girer)"
+  ],
+  "iz_kaniti": {
+   "insn": 141214332,
+   "tsc_lo": "0x21ab19f5",
+   "tsc_hi": "0x0",
+   "edi": "0x2f6e84",
+   "esp": "0x2f6da8",
+   "vm_yazma": [
+    {
+     "adres": "0x2f6e7c",
+     "deger": "0x0",
+     "tsc_hi_ile_eslesir": true
+    }
+   ],
+   "not": "TSC-hi=0x0 \u2192 VM y\u0131\u011f\u0131na 0 yaz\u0131ld\u0131; Unicorn TSC'si deterministik (insn-saya\u00e7 t\u00fcrevli)"
+  },
+  "delta_deseni": [
+   1494,
+   1197,
+   848,
+   1846,
+   1494,
+   1197,
+   848,
+   1846
+  ],
+  "dispatch_envanter": {
+   "yazici": 589,
+   "toplam_yazma": 10135
+  }
+ },
+ "bolge_bayt": {
+  "b1_b28": 395538,
+  "b29_b100": 5250948,
+  "b101_b110": 86025,
+  "toplam_b1_b110": 5732511,
+  "en_buyuk_5": [
+   {
+    "bolge": 84,
+    "bayt": 3910883
+   },
+   {
+    "bolge": 72,
+    "bayt": 491555
+   },
+   {
+    "bolge": 71,
+    "bayt": 96339
+   },
+   {
+    "bolge": 20,
+    "bayt": 65158
+   },
+   {
+    "bolge": 10,
+    "bayt": 63205
+   }
+  ]
+ }
+}

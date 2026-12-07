@@ -1650,3 +1650,37 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
 - Kalan: 96M iz-ufku (b84-100 zemin testi + dump-cap yaması doğrulaması)
   · MOB 16M-32M emülasyonu · kampanya (ilk hit) · SING rdtsc'li 2 blok ·
   orijinal dosya (ağ 429).
+
+## V424 (2026-12-07)
+- 96M İZ-UFKU (bütçe 97,1M · iz #1'den · 61.547.846 satır / 5,2 GB):
+  determinizm ilk 32M satır bayt-bayt (cmp rc=0, v423u1 iziyle) ·
+  yazma günlüğü İLK kayıttan TAM (210.031; Y349 yaması sahada) ·
+  okuma 156.628/156.628 · rdtsc 30/30.
+- ZEMİN 72/72 TÜMÜ EŞLEŞTİ: b29-b100 commit konumu+crc sıfır fark —
+  b84-b100 (yalnız serbest-koşu statik kanıtlıydı) artık İZ ZEMİNLİ.
+- KOORDİNAT DERSİ (Y352): iz = 32-bit taraf; HG 64-bit talimatlar
+  (35.552.153, tamamı b84 aralığında) h.insn'de var, satır yok.
+  Konumlar izin 1. alanından (h.insn) alınır.
+- b101+ KEŞFİ: 10 yeni bölge (b101-b110) — b101 @#95.061.984 (Y346
+  öngörüsü ~#95.06M TAM İSABET); 10/10 statik öz-checksum ✓.
+  Sonlanma serisi: 4M→16 · 8M→28 · 16M→65 · 32M→83 · 97M→110.
+- BİRLEŞİK YASA (Y354): b1-b110 = 110/110 öz-checksum — öncül faz
+  b1-b28 dahil (V424-1c 28/28); 'M1-öncesi ayrı faz' commit
+  semantiğinde çöktü. b1-b28 haritası: #840.756-#7.951.789.
+- YÜRÜYÜŞ HIZI YASASI (Y355): ~16,1 talimat/bayt → b111 ÖNGÖRÜSÜ:
+  @#97.338.939, crc 0x87dc6c02 (taban 0x10ba5fbf, 44.553 bayt) —
+  bütçe 238.939 talimat kısa kaldı (kesilme nedeni nicelleşti).
+- MOB 16M-32M İZ-SÜRÜLÜ EMÜLASYON: 16.000.000/16.000.000 birebir
+  (sapma 0 · 2013 sn) · commit 18/18 · ffbc ✓ · v423_1e çapraz ✓ ·
+  FAZ-1 SON = 32M izinin son satırıyla birebir (ecx 0xdae64229).
+- SING rdtsc İŞLEVSEL SINIFLANDIRMASI: 4 blok — 2 işlevsel (TSC→ bellek
+  yazması, anahtar/veri akışına girer), 1 yazmaçta taşınır, 1 ölü
+  yem (junk-karıştırıcı). Üretim penceresi iz-kanıtı @#141.214.332:
+  TSC-hi=0 → VM yığına 0 yazıldı (deterministik). Delta deseni
+  [1494,1197,848,1846]×7. Dispatch envanteri: 589 yazıcı / 10.135
+  yazma (baş 0x1053b70b: 945).
+- DERSLER: Y352-Y356.
+- MOB %86,0 → **%87,4** · SING %76,0 → **%76,5** · GENEL %82,0 → **%83,0**
+  (ağırlık MOB %60 + SING %40)
+- Kalan: b111 öngörü testi (bütçe ≥97.44M) · kampanya ilk hit (beklenti
+  ~3) · SING 662-aile işlev derinliği · orijinal dosya (ağ 429 sürüyor).
