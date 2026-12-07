@@ -32,3 +32,5 @@ tarama (2D): 1303 birim (shard 0) · hedef k=0x0702c7c1
   birim 186/1303 p1=0x1070e376 lane=2.895e+11 (1.42e+08/sn) fork3=2.585e+10 hit=0 2039 sn
   birim 191/1303 p1=0x1070e380 lane=2.91e+11 (1.38e+08/sn) fork3=2.843e+10 hit=0 2106 sn
   birim 196/1303 p1=0x1070e38a lane=2.92e+11 (1.34e+08/sn) fork3=3.01e+10 hit=0 2182 sn
+  birim 201/1303 p1=0x1070e394 lane=2.969e+11 (1.21e+08/sn) fork3=3.542e+10 hit=0 2447 sn
+  birim 206/1303 p1=0x1070e39e lane=3.008e+11 (1.11e+08/sn) fork3=3.967e+10 hit=0 2706 sn
