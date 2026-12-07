@@ -1,0 +1,14 @@
+{
+ "tag": "v425u1",
+ "dll": "metin2-mobware-v3.dll",
+ "butce": 97600000,
+ "trace_from": 40500000,
+ "satir": 57100000,
+ "delta_ne1": 0,
+ "iz_notu": "BAŞTAN SONA 1:1 — v424u1 sıçrasının (Y357 disk kaybı) temiz yeniden-üretimi; b84-b113 commit zeminli",
+ "parca_format": "gzip -9 bayt-bölme 52MB — cat p* | gunzip ile birleşir",
+ "iz_sha256": "4cc7067aecb94bfd6bde783310f3e0d3912ae385778e024bec65dbb47c6e80f8",
+ "akis_sha256": "224cff47f4d235124f7f7fed13f14e7d520d8752c022fd77e12a0a5f321ccdbd",
+ "capalar": "yazma 210.031/210.031 · okuma 201.772/201.772 · rdtsc 30/30",
+ "commitler": "b84-b113 (30) — 27/27 b84-b110 çapa + b111/b112/b113 yasa"
+}
