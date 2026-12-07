@@ -4597,3 +4597,71 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   → 2 alanlı minimal satır). Ayrıştırıcılar NF≠10 atlar; sayım
   'satır ≠ talimat' (HG) ve 'NF≠10' iki toleransla yazılır.
 - rdtsc determinizmi: 30/30 birebir (96M koşusu = 32M koşusu).
+
+## YÖNTEM Y357 — İZ-DOSYASI SIRÇASI: DİSK BASKINI VERİ KAYBI (V425)
+- Y352'nin "35.552.153 HG 64-bit talimat" yorumu GERİ ÇEKİLDİ. Gerçek:
+  v424u1 iz dosyasında TEK sıçrama var — dosya satırı 55.691.331
+  (#55.691.331, EIP 10721d73) → sonraki satır #91.243.485 (EIP 105813d1),
+  Δ=+35.552.154 TEK ADIMDA (p8 taraması: benzersiz delta = 1).
+- Kök neden: koşu sırasında eşzamanlı /tmp 32M-iz geri yüklemesi (2,7 GB)
+  diski doldurdu → tampondaki iz yazımları #55.69M-#91.24M (3,09 GB)
+  SESSİZCE kayboldu (istisna/günlük YOK) → /tmp boşalınca yazım sürdü.
+  İniş satırındaki TEK 2-alanlı fallback (#91.243.485) kriz-çıkış kenarı.
+- Kanıt zinciri: geçiş=0 + [HG] günlük satırı yok; Unicorn 2.1.4'te jmp far
+  0x33 UC_ERR_EXCEPTION (v425_0a saha testi); v425u1 koşusu 57,1M satır
+  BAŞTAN SONA 1:1; p6+p7 ↔ v425u1 çapraz doğrulaması 13.354.361 satır
+  bayt-bayt birebir (#40.5M-#53.85M); 4 günlük çapası + 27/27 commit hizası.
+- Sonuç: yürüyüş saf 32-bit, TAM 16 talimat/bayt, tamamen izlenebilir.
+  h.insn koordinatları ASLA yalan söylemedi — V424'ün tüm bölge/commit/
+  yürüyüş analizleri geçerli kalır. 'HG tarafının izi' (V425-5 orijinal
+  hedefi) gereksizleşti: dev bölge ARTIK tam izli gözlemlenebilir.
+
+## YÖNTEM Y358 — İZ TAMAMLAMA DENETİMİ: Δ≠1 TARAMASI ZORUNLU (V425)
+- Her tam iz, analizden ÖNCE tek geçişli Δ≠1 taramasından geçer: ardışık
+  satıların 1. alanı (h.insn) arasındaki fark dağılımı çıkarılır. Sağlıklı
+  iz: Δ=1 her yerde (v425u1: 57.100.000 satır, delta≠1 sayısı 0). Tek
+  sıçrama bile (v424u1: Δ=35.552.154 × 1) dosya-düzeyi kaybın imzasıdır —
+  koşu semantiğinin değil.
+- Disk disiplini: izlenebilir koşu öncesi boş alan ≥ iz-boyut × 1,2; koşu
+  sırasında /tmp'ye büyük geri-yüklemeko (Y351'in tamamlayıcısı). Yarış
+  koşulu uyarısı: wc -l + tail ikilisi AYNI anlık görüntüyü okumaz —
+  'satır ≠ h.insn−başlangıç+1' farkı ±iz-büyüme-hızı × okuma-süresi kadar
+  sanal sinyal üretir (V425 canlı dersi: ±11.592 = 150 ms'lik büyüme).
+
+## YÖNTEM Y359 — YÜRÜYÜŞ-HIZ YASASI RAFİNESYONU: CRC KESİN, KONUM BANTLI (V425)
+- b111 testi (V425-1): CRC öngörüsü TAM İSABET (0x87dc6c02 — öz-checksum
+  yasası yapısal, 111/111); konum öngörüsü −4.317 saptı (16,097 ortalama
+  oran ↔ gerçek 16,000; fark = 44.553 × 0,097 = 4.322 ✓ tam açıklandı).
+- Oran BANTTIR [16,0-16,42] (b111: 16,000 · b112: 16,417 · b113: 16,179).
+  Konum öngörüsü bantla verilir (b114: #98.133.258-#98.151.094), crc kesin
+  verilir (0x19547699). Öz-checksum uzantısı: b1-b113 = 113/113 — b113
+  taban 0x10000000 (PE başlığı!) 28 bayt: paket KENDİ başlığını da
+  checksumlıyor.
+
+## YÖNTEM Y360 — SING DİSPATCH DERİNLİĞİ: YAZICI-HEDEF GRAFİĞİ (V425)
+- 0x2f6de8 dispatch değişkeni: 10.135 yazma / 589 yazıcı EIP (pencere
+  #139,66M-#140,34M). Baş site çeşitliliği doğrulandı: 0x1053b70b 945
+  yazma / TAM 70 benzersiz hedef; üst 12 sitenin tamamı .UzA2'de, hedefleri
+  %100 imaj-içi.
+- Dispatch bağlı-liste DEĞİL: ardışık hedef çiftlerinde yalnız %0,7'si
+  (54/7.316) sonraki-yazıcı-hedef_i-blok-içi (≤512 B) — yorumlayıcı
+  PAYLAŞIMLI dispatch noktaları kullanıyor (12 üst site olayların %37'si).
+- Hedef dağılımı DÜZ: en sıcak hedef 66/7.317 (%0,9 — 662 girişe yaklaşık
+  uniform; dengeli opcode planlaması). Tek-hedef yazıcı 250 (saf röle,
+  1.163 olay — röle merkezleri küçük değerler: 0x86/0x2/0x46). rdtsc
+  hedefleri (0x10bb6316, 0x10bb9fc8) birer kez dispatch edildi. 2-gram
+  31-tekrarlı çiftler = VM-düzeyi döngü gövdeleri.
+
+## YÖNTEM Y361 — YÜRÜYÜŞ SEMANTİĞİ ÇÖZÜLDÜ: XOR-KAMUFLE CRC32 (V425)
+- Dev-bölge yürüyüş döngüsü (16 talimat/bayt) tam çözüldü:
+  crc = (crc>>8) ^ T[(bayt^crc)&0xff] ^ 0x23824eda, T = 0x1075d7e0'deki
+  1024 baytlık tablo.
+- KANIT: T[i] == MASTER_CRC32[i] ^ 0x23824eda — 256/256 giriş birebir.
+  Döngünün her baytta K=0x23824eda'yı geri xorrowlamasıyla kamufle
+  TAM İPTAL OLUR → yürüyüş TAM STANDART CRC32'dir.
+- Bu, öz-checksum yasasının (Y354, 113/113) MİKRO-TEMELİDİR: commit
+  crc'sinin statik CRC32'ye eşit olması tesadüf değil — mekanizmanın
+  kendisi standart CRC32 + tablo-kamufle + başına/sonuna 3 ölü yem
+  talimat (clc/stc/test/junk).
+- Yöntem dersi: kamufleli tablo görülünce önce 'T[i] ^ T[0] == std[i] ^ std[0]'
+  sabit-xor testi yapılır (tek satır) — tablo ailesini anında açar.

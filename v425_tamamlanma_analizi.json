@@ -1,0 +1,39 @@
+{
+ "tur": "V425 tamamlanma analizi",
+ "mob": {
+  "onceki": 87.4,
+  "yeni": 88.4,
+  "artis": 1.0,
+  "gerekce": [
+   "b111 CRC öngörüsü TAM İSABET — öz-checksum yasası 111/111 (yapısal yasa kanıtlandı)",
+   "b112/b113 keşif + statik eşleşme — yasa 113/113; b113 = PE başlığı (0x10000000, 28 bayt)",
+   "iz-bütünlüğü çözümü: dev bölge b84 artık TAM izli gözlemlenebilir (16 talimat/bayt saf 32-bit) — yanlış HG izleme süreci kapandı",
+   "b114 öngörüsü hazır (@#98.13M-98.15M bandı, crc 0x19547699 kesin)",
+   "27/27 commit çapası + 13,35M satır bayt-bayt çapraz doğrulama — iz-ufku kanıt zinciri güçlendi"
+  ]
+ },
+ "sing": {
+  "onceki": 76.5,
+  "yeni": 77.0,
+  "artis": 0.5,
+  "gerekce": [
+   "dispatch yazıcı-hedef grafiği: 589 yazıcı envanteri + baş site çeşitliliği (70 hedef doğrulandı)",
+   "bağımlı-liste olmama (%0,7) — paylaşımlı yorumlayıcı dispatch mimarisi kanıtlandı",
+   "düz hedef dağılımı (dengeli opcode planlaması) + röle yapısı (250 tek-hedef yazıcı)"
+  ]
+ },
+ "genel": {
+  "onceki": 83.0,
+  "yeni": 83.8,
+  "formul": "MOB %60 + SING %40",
+  "hesap": "88,4 × 0,6 + 77,0 × 0,4 = 83,84"
+ },
+ "crack": "YOK — çatlak bulunmadı; kanıt disiplini sürüyor",
+ "v426_onerileri": [
+  "b114 öngörü testi — bütçe ≥98,2M; crc 0x19547699 kesin, konum #98.133.258-#98.151.094 bantlı (Y359 yöntemi)",
+  "dev bölge b84 iç yapısı — TAM İZLİ analiz (v425u1 izi #40.5M-#91.94M): yürüyüş döngüsünün bayt-işleme semantiği, tablo okumaları (0x1075d7e0), commit üretim mekanizması",
+  "kampanya sürdürme — ilk hit beklentisi ~3 (değişmedi)",
+  "SING dispatch devamı — 2-gram döngü gövdelerinin VM-program haritası (31-tekrar desenleri)",
+  "orijinal dosya — 12. tur (429 sürerse)"
+ ]
+}

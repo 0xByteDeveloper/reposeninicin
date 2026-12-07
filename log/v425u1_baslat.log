@@ -1,0 +1,10 @@
+KOSU: v425u1 — b111 öngörü testi (bütçe 97.6M, iz #95M'den) 10:53:54
+bitti (0) 11:30:25
+[V375] KEYLOG: EBX zinciri [0,97,600,000] + rdtsc siteleri
+[V373] TAM İZ AÇIK @#40,500,000 → v425u1_tamiz.txt
+[K] Bitti: 97,600,000 talimat, 2184.5s, crash=None
+[V372] bitti: insn=97,600,000 (2184s) crash=None geçiş=0 atlanan-seg=0
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#97,600,000 metin='' — yığın+ring+yazma döküldü (EIP=0x10721d86 ESP=0x002f7a60) ***
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=97600000 metin=''
+[V375] KEYLOG: 173459 EBX değişimi → v425u1_keylog.json

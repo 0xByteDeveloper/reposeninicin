@@ -1,0 +1,642 @@
+{
+ "pencere": [
+  139660645,
+  140337998
+ ],
+ "olay": 10135,
+ "hedef_sinif": {
+  "imaj": 7317,
+  "kucuk": 2818,
+  "diger": 0
+ },
+ "bas_siteler": [
+  {
+   "yazici": "0x1053b70b",
+   "bolum": ".UzA2",
+   "toplam": 945,
+   "benzersiz_hedef": 70,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x10758a52",
+     52
+    ],
+    [
+     "0x10541862",
+     51
+    ],
+    [
+     "0x10abd23f",
+     45
+    ],
+    [
+     "0x1077bdab",
+     45
+    ],
+    [
+     "0x105c7477",
+     40
+    ]
+   ]
+  },
+  {
+   "yazici": "0x1070d6f3",
+   "bolum": ".UzA2",
+   "toplam": 634,
+   "benzersiz_hedef": 58,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x10b6c0c0",
+     34
+    ],
+    [
+     "0x10b7887c",
+     32
+    ],
+    [
+     "0x10aae050",
+     31
+    ],
+    [
+     "0x1058af2a",
+     31
+    ],
+    [
+     "0x10b36c5f",
+     29
+    ]
+   ]
+  },
+  {
+   "yazici": "0x10b9c77c",
+   "bolum": ".UzA2",
+   "toplam": 494,
+   "benzersiz_hedef": 84,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x106fc6b2",
+     23
+    ],
+    [
+     "0x105cbafd",
+     21
+    ],
+    [
+     "0x10b951cb",
+     20
+    ],
+    [
+     "0x10b34a64",
+     19
+    ],
+    [
+     "0x10baabbb",
+     19
+    ]
+   ]
+  },
+  {
+   "yazici": "0x10b79d3f",
+   "bolum": ".UzA2",
+   "toplam": 430,
+   "benzersiz_hedef": 44,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x10bce09d",
+     26
+    ],
+    [
+     "0x107589b9",
+     22
+    ],
+    [
+     "0x10760bbd",
+     20
+    ],
+    [
+     "0x10b77666",
+     20
+    ],
+    [
+     "0x1076b043",
+     20
+    ]
+   ]
+  },
+  {
+   "yazici": "0x1051fdea",
+   "bolum": ".UzA2",
+   "toplam": 378,
+   "benzersiz_hedef": 40,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x10515ed3",
+     18
+    ],
+    [
+     "0x105b2ea7",
+     18
+    ],
+    [
+     "0x1072c883",
+     18
+    ],
+    [
+     "0x10762a56",
+     18
+    ],
+    [
+     "0x10ba3bf2",
+     18
+    ]
+   ]
+  },
+  {
+   "yazici": "0x10b79c50",
+   "bolum": ".UzA2",
+   "toplam": 79,
+   "benzersiz_hedef": 14,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x10ab1bcb",
+     32
+    ],
+    [
+     "0x10b75e47",
+     7
+    ],
+    [
+     "0x105e4665",
+     6
+    ],
+    [
+     "0x1051b8d3",
+     6
+    ],
+    [
+     "0x10553362",
+     5
+    ]
+   ]
+  },
+  {
+   "yazici": "0x105d44af",
+   "bolum": ".UzA2",
+   "toplam": 78,
+   "benzersiz_hedef": 10,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x10595ea3",
+     38
+    ],
+    [
+     "0x10aede40",
+     7
+    ],
+    [
+     "0x10519296",
+     6
+    ],
+    [
+     "0x1076c287",
+     6
+    ],
+    [
+     "0x10b6bfff",
+     6
+    ]
+   ]
+  },
+  {
+   "yazici": "0x105d29c3",
+   "bolum": ".UzA2",
+   "toplam": 78,
+   "benzersiz_hedef": 13,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x105c8b2a",
+     26
+    ],
+    [
+     "0x10b4f232",
+     6
+    ],
+    [
+     "0x1054810c",
+     6
+    ],
+    [
+     "0x10544af3",
+     6
+    ],
+    [
+     "0x10ac0d24",
+     6
+    ]
+   ]
+  },
+  {
+   "yazici": "0x105a20d7",
+   "bolum": ".UzA2",
+   "toplam": 74,
+   "benzersiz_hedef": 11,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x105c0c0b",
+     32
+    ],
+    [
+     "0x10b50209",
+     11
+    ],
+    [
+     "0x105bb4f0",
+     6
+    ],
+    [
+     "0x10b5c375",
+     6
+    ],
+    [
+     "0x10b2f372",
+     5
+    ]
+   ]
+  },
+  {
+   "yazici": "0x10ae1507",
+   "bolum": ".UzA2",
+   "toplam": 74,
+   "benzersiz_hedef": 12,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x10aecb0b",
+     31
+    ],
+    [
+     "0x10bed4c6",
+     6
+    ],
+    [
+     "0x105b483d",
+     6
+    ],
+    [
+     "0x10b755d0",
+     6
+    ],
+    [
+     "0x10b50209",
+     6
+    ]
+   ]
+  },
+  {
+   "yazici": "0x105ae8df",
+   "bolum": ".UzA2",
+   "toplam": 74,
+   "benzersiz_hedef": 13,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x1055f930",
+     28
+    ],
+    [
+     "0x10510967",
+     6
+    ],
+    [
+     "0x10bc3bac",
+     6
+    ],
+    [
+     "0x105bb4f0",
+     6
+    ],
+    [
+     "0x107143ec",
+     6
+    ]
+   ]
+  },
+  {
+   "yazici": "0x105d8f07",
+   "bolum": ".UzA2",
+   "toplam": 73,
+   "benzersiz_hedef": 12,
+   "imaj_hedef_orani": 1.0,
+   "en_cok": [
+    [
+     "0x105e3520",
+     26
+    ],
+    [
+     "0x10bde5f6",
+     6
+    ],
+    [
+     "0x10b75805",
+     6
+    ],
+    [
+     "0x10603d65",
+     6
+    ],
+    [
+     "0x10b84bd2",
+     6
+    ]
+   ]
+  }
+ ],
+ "uzmanlasma": {
+  "tek_hedef_yazici": 250,
+  "cok_hedef_yazici": 339,
+  "tek_hedef_olay": 1163,
+  "benzersiz_sayisi_dagilimi": {
+   "1": 250,
+   "2": 144,
+   "3": 66,
+   "4": 32,
+   "5": 34,
+   "6": 16,
+   "7": 9,
+   "8": 5,
+   "9": 6,
+   "10": 5,
+   "11": 4,
+   "12": 3,
+   "13": 3,
+   "14": 4,
+   "15": 1,
+   "17": 2,
+   "40": 1,
+   "44": 1,
+   "58": 1,
+   "70": 1,
+   "84": 1
+  }
+ },
+ "role_hedef_merkezi": [
+  [
+   "0x86",
+   30
+  ],
+  [
+   "0x2",
+   26
+  ],
+  [
+   "0x46",
+   22
+  ],
+  [
+   "0x6",
+   15
+  ],
+  [
+   "0x82",
+   9
+  ],
+  [
+   "0x17",
+   8
+  ],
+  [
+   "0x57",
+   6
+  ],
+  [
+   "0x7",
+   6
+  ]
+ ],
+ "dispatch_zinciri": {
+  "imaj_cifti": 7316,
+  "blok_icinde": 54,
+  "blok_disinda": 7262,
+  "oran": 0.0074,
+  "medyan_uzaklik": 95,
+  "bolum_gecisleri": {
+   ".UzA2\u2192.UzA2": 54
+  }
+ },
+ "sicak_hedefler": [
+  {
+   "hedef": "0x10b93c5c",
+   "bolum": ".UzA2",
+   "yazma": 66,
+   "yazici_cesidi": 6
+  },
+  {
+   "hedef": "0x1055f930",
+   "bolum": ".UzA2",
+   "yazma": 60,
+   "yazici_cesidi": 6
+  },
+  {
+   "hedef": "0x10595ea3",
+   "bolum": ".UzA2",
+   "yazma": 58,
+   "yazici_cesidi": 4
+  },
+  {
+   "hedef": "0x10ad7031",
+   "bolum": ".UzA2",
+   "yazma": 57,
+   "yazici_cesidi": 5
+  },
+  {
+   "hedef": "0x10b486e8",
+   "bolum": ".UzA2",
+   "yazma": 57,
+   "yazici_cesidi": 6
+  },
+  {
+   "hedef": "0x10ab1bcb",
+   "bolum": ".UzA2",
+   "yazma": 55,
+   "yazici_cesidi": 8
+  },
+  {
+   "hedef": "0x105ffcf4",
+   "bolum": ".UzA2",
+   "yazma": 54,
+   "yazici_cesidi": 5
+  },
+  {
+   "hedef": "0x105e3520",
+   "bolum": ".UzA2",
+   "yazma": 54,
+   "yazici_cesidi": 8
+  },
+  {
+   "hedef": "0x10acfa45",
+   "bolum": ".UzA2",
+   "yazma": 53,
+   "yazici_cesidi": 8
+  },
+  {
+   "hedef": "0x10758a52",
+   "bolum": ".UzA2",
+   "yazma": 53,
+   "yazici_cesidi": 2
+  },
+  {
+   "hedef": "0x105c0c0b",
+   "bolum": ".UzA2",
+   "yazma": 52,
+   "yazici_cesidi": 5
+  },
+  {
+   "hedef": "0x10abd23f",
+   "bolum": ".UzA2",
+   "yazma": 52,
+   "yazici_cesidi": 3
+  },
+  {
+   "hedef": "0x10541862",
+   "bolum": ".UzA2",
+   "yazma": 51,
+   "yazici_cesidi": 1
+  },
+  {
+   "hedef": "0x10603d65",
+   "bolum": ".UzA2",
+   "yazma": 51,
+   "yazici_cesidi": 4
+  },
+  {
+   "hedef": "0x1077bdab",
+   "bolum": ".UzA2",
+   "yazma": 47,
+   "yazici_cesidi": 2
+  }
+ ],
+ "rdtsc_hedefler": [
+  {
+   "hedef": "0x10bb6316",
+   "yazma": 1,
+   "yazanlar": [
+    [
+     "0x10b9c77c",
+     1
+    ]
+   ]
+  },
+  {
+   "hedef": "0x10bb9fc8",
+   "yazma": 1,
+   "yazanlar": [
+    [
+     "0x105ae8df",
+     1
+    ]
+   ]
+  }
+ ],
+ "ngram2": [
+  [
+   [
+    "0x105c0c0b",
+    "0x10aecb0b"
+   ],
+   31
+  ],
+  [
+   [
+    "0x10519296",
+    "0x105c7477"
+   ],
+   31
+  ],
+  [
+   [
+    "0x10603d65",
+    "0x1077bdab"
+   ],
+   31
+  ],
+  [
+   [
+    "0x10ad7031",
+    "0x10536807"
+   ],
+   30
+  ],
+  [
+   [
+    "0x1055f930",
+    "0x10596f71"
+   ],
+   30
+  ],
+  [
+   [
+    "0x1057cb56",
+    "0x10b36c5f"
+   ],
+   29
+  ]
+ ],
+ "ngram3": [
+  [
+   [
+    "0x1077bdab",
+    "0x10758a52",
+    "0x10519296"
+   ],
+   27
+  ],
+  [
+   [
+    "0x105e5b9c",
+    "0x105ca07b",
+    "0x10527c62"
+   ],
+   26
+  ],
+  [
+   [
+    "0x105ca07b",
+    "0x10527c62",
+    "0x10541862"
+   ],
+   26
+  ],
+  [
+   [
+    "0x10527c62",
+    "0x10541862",
+    "0x10abd23f"
+   ],
+   26
+  ],
+  [
+   [
+    "0x10541862",
+    "0x10abd23f",
+    "0x10603d65"
+   ],
+   26
+  ],
+  [
+   [
+    "0x10758a52",
+    "0x10519296",
+    "0x105c7477"
+   ],
+   25
+  ]
+ ]
+}

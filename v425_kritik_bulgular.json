@@ -1,0 +1,102 @@
+{
+ "tur": "V425 kritik bulgular",
+ "b111_testi": {
+  "ongoru": {
+   "insn": 97338939,
+   "crc": "0x87dc6c02",
+   "kaynak": "V424-1d (yürüyüş-hızı 16.097 + öz-checksum yasası)"
+  },
+  "gercek": {
+   "insn": 97334622,
+   "crc": "0x87dc6c02"
+  },
+  "crc_fark": 0,
+  "crc_tam_isabet": true,
+  "konum_fark": -4317,
+  "gercek_yuruyus_orani": 16.0,
+  "hukum": "CRC TAM İSABET — öz-checksum yasası 111/111; konum −4.317 (hız-oranı bandı, Y359)"
+ },
+ "yasa_uzantisi": {
+  "b1_b110": "110/110 (Y354)",
+  "b111": true,
+  "b112": {
+   "commit_insn": 97374313,
+   "crc": "0x8cc43768",
+   "taban": "0x10bba1a4",
+   "boyut": 12,
+   "statik_eslesti": true
+  },
+  "b113": {
+   "commit_insn": 97414260,
+   "crc": "0x6db0cf02",
+   "taban": "0x10000000",
+   "boyut": 28,
+   "statik_eslesti": true,
+   "not": "taban = PE başlığı — paket kendi başlığını da checksumlıyor"
+  },
+  "toplam": "113/113"
+ },
+ "b114_ongorusu": {
+  "yuruyus_basi": 97453754,
+  "taban": "0x106c8c73",
+  "boyut": 42469,
+  "statik_crc": "0x19547699",
+  "commit_bant": [98133258, 98151094],
+  "test": "V426: bütçe ≥98.2M — crc kesin, konum bantlı (Y359)"
+ },
+ "iz_butunlugu": {
+  "v425u1": {
+   "satir": 57100000,
+   "beklenen": 57100000,
+   "delta_ne1": 0,
+   "sonuc": "BAŞTAN SONA 1:1 — SIRÇA YOK (Δ≠1 taraması, Y358)"
+  },
+  "v424u1_duzeltmesi": {
+   "bulgu": "tek sıçrama: #55.691.331 (EIP 10721d73) → #91.243.485 (EIP 105813d1), Δ=+35.552.154 tek adımda (p8: benzersiz delta 1)",
+   "kok_neden": "disk-baskını veri kaybı — koşu sırasında eşzamanlı /tmp 32M-iz geri-yüklemesi (2,7 GB) diski doldurdu; #55.69M-#91.24M (3,09 GB) iz yazımı sessizce kayboldu; /tmp boşalınca sürdü; iniş satırındaki TEK 2-alanlı fallback kriz-çıkış kenarı",
+   "kanitlar": [
+    "geçiş=0 + [HG] günlük satırı yok — köprü hiç koşmadı",
+    "Unicorn 2.1.4: jmp far 0x33 → UC_ERR_EXCEPTION (v425_0a)",
+    "v425u1: 57,1M satır 1:1 tam iz — aynı soy",
+    "p6+p7 ↔ v425u1: 13.354.361 satır bayt-bayt birebir (#40.5M-#53.85M)",
+    "4 günlük çapası birebir (yazma 210.031 / okuma 201.772 / rdtsc 30 / keylog)",
+    "27/27 commit hizası b84-b110 (konum+crc sıfır fark)"
+   ],
+   "Y352_duzeltmesi": "'35.552.153 HG 64-bit talimat' yorumu GERİ ÇEKİLDİ (Y357) — yürüyüş saf 32-bit, 16 talimat/bayt, tamamen izlenebilir; h.insn koordinatları doğrudu, V424 analizleri geçerli"
+  }
+ },
+ "capalar": {
+  "yazma": {"yeni": 215239, "onceki": 210031, "birebir": true},
+  "okuma": {"yeni": 206788, "onceki": 201772, "birebir": true},
+  "rdtsc": {"birebir": true},
+  "keylog": {"birebir": true}
+ },
+ "v425d1_tani_kosusu": {
+  "butce": 40000000,
+  "satir": 8100000,
+  "sonuc": "#40M'ye kadar 1:1 (16 benzersiz EIP × 506.250 — döngü TAM 16 talimat)",
+  "capalar": "yazma 163.159 / okuma 156.628 / rdtsc 30 / keylog 131.519 — hepsi birebir"
+ },
+ "sing_dispatch_derinligi": {
+  "pencere": [139660645, 140337998],
+  "dispatch_yazmasi": 10135,
+  "yazici_eip": 589,
+  "bas_site": {"0x1053b70b": {"yazma": 945, "benzersiz_hedef": 70}},
+  "bagli_liste_degil": "blok-içi yalnız %0,7 (54/7.316) — paylaşımlı dispatch noktaları",
+  "hedef_dagilimi": "düz — en sıcak 66/7.317 (%0,9)",
+  "tek_hedef_yazici": 250,
+  "rdtsc_hedefleri": ["0x10bb6316", "0x10bb9fc8"]
+ },
+ "kampanya": {
+  "birim": 105,
+  "hit": 0,
+  "beklenti": "~3 (2606 birim boyunca — değişmedi)"
+ },
+ "indirme": {
+  "tur": 11,
+  "deneme": 6,
+  "sonuc": "HTTP 429 sürüyor"
+ },
+ "sonlanma_seri": "4M→16 · 8M→28 · 16M→65 · 32M→83 · 97M→110 · 97.6M→113",
+ " dersler": ["Y357 iz-dosyası sıçrası = disk kaybı (Y352 yorumu geri çekildi)", "Y358 Δ≠1 taraması zorunlu + disk marjı", "Y359 CRC kesin / konum bantlı [16,0-16,42]", "Y360 SING dispatch grafiği"]
+}
