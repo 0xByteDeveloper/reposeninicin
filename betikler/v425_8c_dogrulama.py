@@ -85,7 +85,7 @@ k = json.load(open(f'{R}/v425_kritik_bulgular.json'))
 kontrol('Y352 geri çekme kaydı', 'GERİ ÇEKİLDİ' in
         k['iz_butunlugu']['v424u1_duzeltmesi']['Y352_duzeltmesi'])
 t = json.load(open(f'{R}/v425_tamamlanma_analizi.json'))
-kontrol('tamamlanma 83,8', t['genel']['yeni'] == 83.8)
+kontrol('tamamlanma 84,2 (Y361 güncellemesi)', t['genel']['yeni'] == 84.2)
 
 # ---- 6) DUMP_NOTU ----
 dn = json.load(open(f'{pd}/DUMP_NOTU_v425u1.json'))
