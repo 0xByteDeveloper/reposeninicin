@@ -1,0 +1,15 @@
+{
+ "tur": "V429",
+ "ham_commit": "ca6a885c6e6054cf1526e8c5637ccc33413903f0",
+ "bagimsiz_dogrulama": "33/33 · 0 hata (temiz klon — iz sha + b119 üç-eksen yeniden-türetme + b120 statik crc + REGPIN f1-f6 site-çapalı kanıt + SING kapalı form formül denetimleri + MOB kapanışı)",
+ "basliklar": [
+  "b119 ÜÇ EKSEN KESİN — yasa 119/119 · denklem 39/39 · zincir 4/4 · gövde 16.0000 · üçüncü ikili-katman çapa 100.000/100.000",
+  "b120 KEŞFİ — üçlü öngörü (denklem +0 · zincir +0 · statik crc) @#101.081.724 · 0x10595fb2 · 42.737 bayt",
+  "ÜRETİCİ F GİRDİ KANALI — ECX=crc tek etkin girdi (EAX etkisiz) · REGPIN ampirik kanalı (kontrol birebir) · statik/dinamik ayrışım (taban tek dinamik · geçerlilik kapısı)",
+  "SING DIŞ-GÖVDE KAPALI FORM — çapraz değişmez 680/680 · A1 (0x4fea55aa−f) · X2 ((ror17(−f)−1)^0x271E77E2) · bayt borusu · dışsallaştırılmış model 4/4",
+  "MOB 3-bayt kampanyası KAPANDI — 2×165 birim · hit 0 (negatif sonuç)",
+  "Kurtarma #3 + v414k1 deterministik yeniden üretim (birebir) + REGPIN motor eklentisi (prob 4/4)"
+ ],
+ "tamamlanma": "MOB 94,0 · SING 82,0 · GENEL %89,2 · çatlak YOK",
+ "canli": "kampanya SING shard-0 211/1303 (hit 0, beklenti ~3) · indirme 15. tur arka planda (429)"
+}
