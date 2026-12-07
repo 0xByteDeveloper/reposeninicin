@@ -1,0 +1,42 @@
+motor: MOB imajı · overlay 0x10be804f→0x09 YALNIZ fetch kanalı
+yazma olayı: 60,000 · okuma olayı: 64,668
+beklenen commit (4M sonrası): 12 crc · 12 0xffbc
+tohum: yazma-tekrarı 193 bayt · okuma-ilk 283 bayt · 0 sn
+iz: 4,000,000 satır atlandı → #N0 (eip=0x10721d70) · 6 sn
+#4,499,999 · eşleşme 500,000 · sapma 0 · commit 180 · 27 sn
+#4,999,999 · eşleşme 1,000,000 · sapma 0 · commit 270 · 48 sn
+#5,499,999 · eşleşme 1,500,000 · sapma 0 · commit 270 · 69 sn
+#5,999,999 · eşleşme 2,000,000 · sapma 0 · commit 331 · 90 sn
+#6,499,999 · eşleşme 2,500,000 · sapma 0 · commit 414 · 111 sn
+#6,999,999 · eşleşme 3,000,000 · sapma 0 · commit 630 · 132 sn
+#7,499,999 · eşleşme 3,500,000 · sapma 0 · commit 720 · 154 sn
+
+===== SONUÇ (177 sn · 3,999,999 talimat) =====
+  4.0M-4.5M             : 500,000/500,000 birebir
+  4.5M-5.0M             : 500,000/500,000 birebir
+  5.0M-5.5M             : 500,000/500,000 birebir
+  5.5M-6.0M             : 500,000/500,000 birebir
+  6.0M-6.5M             : 500,000/500,000 birebir
+  6.5M-7.0M             : 500,000/500,000 birebir
+  7.0M-7.5M             : 500,000/500,000 birebir
+  7.5M-8.0M             : 499,999/499,999 birebir
+API kapısı: 0 (beklenen 0) · rdtsc: 0 (beklenen 0) · fs-TEB: 0 · tohum-boşluğu: 0
+çözümsüz sapma: 0 · kod-fark adayı: 0
+
+BÖLGE COMMIT DOĞRULAMASI (17-28):
+  crc: 12/12 · 0xffbc dizisi eşleşti: True
+   insn 4,240,693: 0x84b1e915 ✓
+   insn 4,395,136: 0x4278947a ✓
+   insn 4,890,267: 0xaefcf018 ✓
+   insn 5,972,294: 0x10d8e80c ✓
+   insn 6,475,185: 0xac3ad775 ✓
+   insn 6,518,252: 0xe6f7d307 ✓
+   insn 6,624,983: 0xf005bf73 ✓
+   insn 7,433,490: 0xc1424857 ✓
+   insn 7,645,805: 0x76612541 ✓
+   insn 7,686,936: 0xe7e505c5 ✓
+   insn 7,727,779: 0x25c62117 ✓
+   insn 7,951,790: 0xe211f0b8 ✓
+
+8M SONU DURUM: ECX=0x952f3d06 (bölge-29 ara-CRC?) · EAX=0x1069f880 · EDX=0x20aa
+→ v422_1b_mob_4m8m.json
