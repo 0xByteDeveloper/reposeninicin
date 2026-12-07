@@ -4753,3 +4753,6 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: arşivde betikler + günlükler duruyorsa her şey YENİDEN ÜRETİLEBİLİR
   — iz dosyaları hariç (v414s3_tamiz gibi pencereler yeniden koşularak
   elde edilmeli; koşu betiği + env arşivde şart).
+- Ders (ek, V426-8c sırasında): tam-arşiv klonu ~3,2 GB — /tmp'de bırakılan
+  push klonları diske %99 doldurdu (Y357 nüks riski). Push betikleri
+  artık klonu HEMEN temizliyor; her push sonrası df kontrolü şart.
