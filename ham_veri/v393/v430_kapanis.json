@@ -1,0 +1,14 @@
+{
+ "tur": "V430",
+ "ham_commit": "60953f6c3ff5fec3f235893f355ee8719c9295f5",
+ "bagimsiz_dogrulama": "31/31 · 0 hata (temiz klon — iz sha + b120 üç-eksen + b121 statik crc + seçici/kelebek/bağlı-liste yeniden + iç-çevrim formül denetimleri + Y384 düzeltme kaydı)",
+ "basliklar": [
+  "b120 ÜÇ EKSEN KESİN — yasa 120/120 · denklem 40/40 · zincir 5/5 · gövde 16.0000 · dördüncü ikili-katman çapa 150.000/150.000",
+  "b121 KEŞFİ — @#101.805.015 · 0x105c69c5 · 24.359 bayt · crc 0x7e61bb61 · zincir 6. boşluk +0",
+  "ÜRETİCİ YAPISAL AYRIŞIM — geçerlilik seçicisi (anti-tamper decoy) + RVA kelebeği 4/4 + bağlı-liste red + EAX ölü girdi",
+  "SING İÇ-ÇEVRİM TAM SEMANTİK — 132 imza envanteri + 41-gövde talimat-seviyesi çözüm + model v2 5/5",
+  "Y384 DÜRÜST DÜZELTME — V429-3a totoloji teşhisi + gerçek kanıt 680/680 + sütun-etiket dersi"
+ ],
+ "tamamlanma": "MOB 95,0 · SING 83,5 · GENEL %90,4 · çatlak YOK",
+ "canli": "kampanya SING shard-0 211/1303 (hit 0, beklenti ~3) · indirme 16. tur arka planda"
+}
