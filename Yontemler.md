@@ -4665,3 +4665,91 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   talimat (clc/stc/test/junk).
 - Yöntem dersi: kamufleli tablo görülünce önce 'T[i] ^ T[0] == std[i] ^ std[0]'
   sabit-xor testi yapılır (tek satır) — tablo ailesini anında açar.
+
+## YÖNTEM Y362 — TAM KONUM DENKLEMİ: commit = yürüyüş-başı + 16×boyut + 5 (V426)
+- b114 testi (v426u1, bütçe 98,5M): CRC 0x19547699 SIFIR FARK — yasa
+  114/114. Konum @#98.133.263 bant başlangıcından +5'te.
+- DENKLEM KEŞFİ: commit_insn = yürüyüş_başı + 16×boyut + 5 — b84-b115
+  arası 33/33, v426u1 ekiyle 35/35 TAM SIFIR FARK. Y355'in hız-oranı
+  bandı (16,0-16,42) artık GEREKSİZ: konum öngörüsü KESİN denkleme
+  indirgendi (+5 = döngü-çıkış + sonlandırma/NOT + commit dizisi).
+- b115 KEŞİF+DOĞRULAMA (aynı koşuda): taban 0x106fe91a, 278 bayt, commit
+  @#98.177.210 crc 0x0f7d04dd — statik öngörüyle SIFIR FARK → YASA
+  115/115. Konum da denklemle TAM (+5).
+- b116 ÖRNEK-DIŞI SINAMA (v426u2, bütçe 99,6M, iz #98,2M'den — 1.400.000
+  satır Δ≠1=0, 4 çapa birebir): commit @#99.500.997 (denklem farkı +0 —
+  TAM) · crc 0x2b4aa0bb SIFIR FARK → YASA 116/116 · denklem 36/36.
+  b117 keşfi: @#99.540.491, taban 0x1061a31c, 44.255 bayt, statik crc
+  0xc47251fc, commit @#100.248.576 (denklem) — V428 öngörüsü hazır.
+- Ders: bant öngörüsü doğrulanınca kalan sapmayı (burada sabit +5)
+  aritmetik olarak ara — sabitse yasa tam denkleme yükselir; yeni yasa
+  hemen ÖRNEK-DIŞI testle sinanır (b116: her iki eksende TAM).
+
+## YÖNTEM Y363 — Y361 SEMANTİĞİ İZ-PROVA: 3.494.659 ADIM 0 UYUŞMAZLIK (V426)
+- Y361'in statik kanıtı (tablo 256/256) YÜRÜTME düzeyine taşındı: v425u1
+  izindeki HER DONGU_A (0x10721d6d) satırında ECX zinciri adım-adım
+  doğrulandı: ECX' = (ECX>>8) ^ MASTER[(bayt^ECX)&0xff].
+- Sonuç: 3.494.659 adım EŞLEŞTİ · 0 uyumsuz — b84 ikinci yarısı (3,21M
+  bayt) + b85-b113'ün TAM yürüyüşleri dahil. Bayt kaynağı statik imaj
+  (oku()) — izlenen baytlar statik imajla da örtüşüyor (Y354'ün iz-düzeyi
+  kanıtı).
+- Öz-checksum yasasının (115/115) mikro-temeli artık ÜÇ katmanlı: statik
+  tablo (Y361) + iz-yürütme (Y363) + commit değeri (Y354/Y362).
+
+## YÖNTEM Y364 — BÖLGE-BAŞI SIFIR-İNİT YASASI: ECX=0, ZİNCİR YOK (V426)
+- İzdeki 30 bölge-başının TÜMÜNDE yürüyüş ECX=0 ile başlıyor (30/30;
+  tek istisna iz-başındaki b84 yürüyüş-ortası satırı). Bölgeler ARASI
+  CRC zinciri YOK — her bölge bağımsız, init=0, final-NOT ile commit.
+- 'cur→nxt ECX devri' hipotezi (MOB tarafı) KAPANDI: commit değeri
+  sonraki bölgenin init'ini etkilemiyor.
+
+## YÖNTEM Y365 — COMMIT ÜRETİM + BÖLGE-YÜKLEYİCİ MEKANİZMASI (V426)
+- Commit: 0x106141e9 talimatı final CRC'yi (son-NOT sonrası) yığın
+  0x2f7b58'e yazıyor (b84: #91.935.894); 53 talimat sonra 0x105f1b75
+  aynı değeri 0x2f7a74'e aynalıyor. ffbc (0x105df782) her commit'ten
+  +111'de (iz-değişkeni güncellemesi).
+- Bölge-yükleyici: sonraki bölgenin (taban,boyut) tanımlayıcısı VM
+  yığınında (0x2f7b54/0x2f7b58); obfuscasyon zinciriyle çözülüyor
+  (0x1055f44d: mov edx,[esp+eax] → xor-sabit/bts/cmc kamufle katmanı →
+  0x1070008f-0x10700099: son okuma [0x2f7b54]→EAX=taban,
+  [ebp+4]→EDX=boyut). Geçiş segmenti 39.494 talimat / 9.376 benzersiz
+  EIP — push/ret dispatch (0x106d677f-80) ağırlıklı VM-opcode arası kod.
+- Statik bölge tablosu YOK: (taban,boyut) dword çiftleri imajda
+  aranmış — 0/30 (b111-b114 dahil). Bölge programı RUNTIME'da hesaplanıyor
+  (öğrenilen mekanizma: VM yığınından çözümleme).
+
+## YÖNTEM Y366 — SING VM-PROGRAM HARİTASI: 2-FAZLI İÇ ÇEVRİM + SABİT DIŞ GÖVDE (V426)
+- Dispatch hedef dizisi (7.317 imaj-içi olay) tam çözümlendi: İÇ ÇEVRİM
+  21 handler × 12 tur — TÜM turlar TAM 2 kalıpta ve SIKI A/B dönüşümlü
+  ([0,1,0,1,…] mükemmel).
+- Faz mekaniği: 6-handler alt-blok dairesel kuyruk — B fazının 6-11
+  pozisyonları A'nınkiyle 2-pozisyon kaydırılmış ([a,b,c,d,e,f]→[e,f,a,b,c,d]);
+  omurga 8 sabit pozisyon (0-5, 12-13).
+- Fetch: TÜM .UzA2 girişleri 'movzx edx, byte ptr [ebp]' ile başlıyor;
+  omurgada 2× 'add ebp,1' → tur başına 2 bytecode baytı (12 tur = 24 bayt
+  iç-çevrim bloğu).
+- DIŞ GÖVDE: iç çevrim ×~12 tur sonrası ~400-576 olaylık segment — her
+  uzunluk-sınıfında TAM 1 kalıp (400: 5/5, 490: 4/4, 525: 2/2, 576: 1),
+  hepsi aynı 5-handler prologla başlıyor (105e5b9c→105ca07b→10527c62→
+  10541862→10abd23f). Uzunluk farkı = veri-bağımlı alt-döngü sayısı.
+  Katmanlama temiz: dış segmentlerde iç-çevrim bloğu 0/12.
+- VM-program sentezi: katmanlı döngü — iç çevrim (veri işleme, 2 fazlı)
+  + dış gövde (blok hazırlama, sabit program).
+
+## YÖNTEM Y367 — SANDBOX GERİ-DÖNÜŞÜM PROTOKOLÜ: MOTOR-SOYU PROVASI (V426)
+- Sandbox geri-dönüşümü venv paketlerini (unicorn/capstone) ve 253
+  emülatör modülünü (DEEPSCAN/emulator arşivinde kalmış) + v414s3 iz
+  penceresini sildi. Kurtarma: unicorn==2.1.4 + capstone kurulumu ·
+  modüller arşivden sha-doğrulamalı geri yükleme (253/253) · v414s3
+  koşusunun birebir yeniden üretimi (13 dk).
+- REGEN DOĞRULAMASI: 7 günlük birebir (son_yazma/okuma/keylog/olay_okuma/
+  api_insn/blob_sira + olay_yazma kuyruk-uzunluğu farkı eski=yeni[-60K:]
+  TAM) + olay imzası özdeş (NtRaiseHardError @#141.307.785, crash
+  @#142.988.310, 7.653 EBX değişimi) + iz penceresi kesintisiz
+  (109.495 satır, #141.198.200-#141.307.694).
+- PROTOkol (her oturum başında): (1) kısa 3M-bütçe determinizm sondası —
+  4 günlük önek karşılaştırması v425u1'e birebir ise büyük koşu açılır;
+  (2) kampanya için pozitif kontrol (tek hit + c1/c2=0) sonra tarama.
+- Ders: arşivde betikler + günlükler duruyorsa her şey YENİDEN ÜRETİLEBİLİR
+  — iz dosyaları hariç (v414s3_tamiz gibi pencereler yeniden koşularak
+  elde edilmeli; koşu betiği + env arşivde şart).

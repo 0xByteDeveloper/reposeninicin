@@ -1684,3 +1684,63 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
   (ağırlık MOB %60 + SING %40)
 - Kalan: b111 öngörü testi (bütçe ≥97.44M) · kampanya ilk hit (beklenti
   ~3) · SING 662-aile işlev derinliği · orijinal dosya (ağ 429 sürüyor).
+
+## V425 (2026-12-07) — b111 CRC TAM İSABET, YASA 113/113, İZ-SIRRI ÇÖZÜLDÜ
+- b111 TESTİ (v425u1, bütçe 97,6M, iz #40,5M'den — 57.100.000 satır
+  baştan sona 1:1, Δ≠1=0): commit @#97.334.622 crc 0x87dc6c02 — CRC
+  öngörüsü SIFIR FARK (yasa 111/111); konum −4.317 (hız-bandı sapması,
+  44.553×0,097=4.322 tam açıklandı).
+- b112 @#97.374.313 (12 bayt) + b113 @#97.414.260 (taban 0x10000000 = PE
+  başlığı, 28 bayt) statik eşleşti → YASA 113/113 — paket kendi PE
+  başlığını da checksumlıyor. b114 öngörüsü hazırlandı.
+- İZ-BÜTÜNLÜĞÜ SIRRI (Y357): v424u1'in '35,55M HG 64-bit talimat'
+  boşluğu DOSYA-DÜZEYİ VERİ KAYBIYMIŞ — p8'de TEK sıçrama
+  (#55.691.331→#91.243.485, Δ=+35.552.154 tek adımda); kök neden disk
+  baskını (eşzamanlı /tmp geri-yüklemesi); Y352'nin HG yorumu GERİ
+  ÇEKİLDİ — yürüyüş saf 32-bit, TAM 16 talimat/bayt, h.insn hiç
+  yanılmadı. Kanıt: p6+p7 ↔ v425u1 13.354.361 satır bayt-bayt birebir.
+- Y361: YÜRÜYÜŞ SEMANTİĞİ ÇÖZÜLDÜ — XOR-kamufle CRC32 (T[i]=MASTER[i]^
+  0x23824eda, 256/256; döngü K'yı geri-xorlar + 3 ölü yem) = standart
+  CRC32. Öz-checksum yasasının mikro-temeli.
+- Y360: SING dispatch derinliği — 0x1053b70b: 945 yazma/70 hedef;
+  bağlı-liste değil (%0,7); düz dağılım; 250 saf röle.
+- Çapalar: 27/27 commit (b84-b110, konum+crc sıfır fark) + 4 günlük
+  birebir. MOB 87,4→89,0 · SING 76,5→77,0 · GENEL 83,0→**84,2** ·
+  çatlak yok. Arşiv: 50c0be6 (ham) · 241d5ec (ana) · 5b46540 (kapanış) ·
+  4105c18 — bağımsız doğrulama 29/29.
+
+## V426 (2026-12-07) — TAM KONUM DENKLEMİ, YASA 115/115, İZ-PROVA 3,49M ADIM
+- MOTOR-SOYU (Y367): sandbox geri-dönüşümü unicorn/capstone + 253 modül
+  + v414s3 izini sildi → yeniden kurulum + arşivden sha-doğrulamalı
+  geri yükleme + v414s3 birebir regen (7/7 günlük + olay imzası özdeş)
+  + 3M determinizm sondası (4/4 birebir) — koşular güvenle açıldı.
+- b114 TESTİ (v426u1, bütçe 98,5M, iz #97,4M'den — 1.100.000 satır,
+  Δ≠1=0, 4 çapa birebir): commit @#98.133.263 crc 0x19547699 — CRC
+  SIFIR FARK (yasa 114/114), konum bant içi (+5).
+- TAM KONUM DENKLEMİ (Y362): commit = yürüyüş-başı + 16×boyut + 5 —
+  b84-b115 arası 33/33 + v426u1 3/33 → 35/35 SIFIR FARK. Y355 hız-bandı
+  artık gereksiz: konum KESİN denklem. b115 aynı koşuda DOĞRULANDI:
+  @#98.177.210 crc 0x0f7d04dd → YASA 115/115.
+- b116 ÖRNEK-DIŞI SINAMA (v426u2, bütçe 99,6M): commit @#99.500.997
+  denklem farkı +0 TAM · crc 0x2b4aa0bb SIFIR FARK → YASA 116/116 ·
+  denklem 36/36. b117 keşfi: taban 0x1061a31c, 44.255 bayt, crc
+  0xc47251fc, commit @#100.248.576 (V428).
+- Y363: Y361 semantiği İZ-PROVA — v425u1 izinde HER DONGU_A satırında
+  ECX zinciri doğrulandı: 3.494.659 adım EŞLEŞTİ · 0 uyumsuz (b84 ikinci
+  yarısı + b85-b113 tam yürüyüşleri). Mikro-temel üç katmanlı kanıtlı.
+- Y364: bölge-başı ECX=0 yasaası (30/30) — bölgeler ARASI zincir YOK;
+  'cur→nxt ECX devri' MOB için kapandı.
+- Y365: commit üretim mekanizması — 0x106141e9 final CRC'yi 0x2f7b58'e
+  yazar (+53 talimatta 0x2f7a74'e ayna); ffbc her commit'ten +111.
+  Bölge-yükleyici: (taban,boyut) VM yığınından obfuscasyon zinciriyle
+  (xor/bts/cmc) çözülüyor; statik bölge tablosu YOK (0/30 arama).
+- Y366: SING VM-PROGRAM HARİTASI — iç çevrim 21 handler × 12 tur, TAM
+  2 kalıp SIKI A/B dönüşümlü; 6-handler dairesel kuyruk 2-pozisyon
+  kayması; fetch movzx edx,[ebp], tur başına 2 bayt; dış gövde her
+  uzunluk-sınıfında TEK kalıp (400/490/525/576), sabit 5-handler
+  prolog. Katmanlı VM program yapısı çözüldü.
+- MOB 89,0→**90,6** · SING 77,0→**78,0** · GENEL 84,2→**85,6** (MOB %60
+  + SING %40) · çatlak yok.
+- Kalan: b116 örnek-dışı test (+5 yasası, @#99.500.997) · kampanya
+  (1303 birim, hit 0, beklenti ~3) · orijinal dosya (429 sürüyor) ·
+  SING dış-gövde semantiği.

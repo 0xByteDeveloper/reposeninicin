@@ -1,0 +1,42 @@
+{
+ "tur": "V426 tamamlanma analizi",
+ "mob": {
+  "onceki": 89.0,
+  "yeni": 90.6,
+  "artis": 1.6,
+  "gerekce": [
+   "b114 CRC TAM İSABET — yasa 114/114 (v426u1, 4 çapa birebir, Δ≠1=0)",
+   "TAM KONUM DENKLEMİ (Y362): commit = yürüyüş-başı + 16×boyut + 5 — 35/35 sıfır fark; hız-bandı (Y355/Y359) kesin denkleme indirgendi",
+   "b115 aynı koşuda doğrulandı: @#98.177.210 crc 0x0f7d04dd — YASA 115/115",
+   "b116 ÖRNEK-DIŞI sinama (v426u2): konum denklem farkı +0 TAM + crc SIFIR FARK — YASA 116/116 · denklem 36/36; b117 keşfi + V428 öngörüsü (@#100.248.576, crc 0xc47251fc) hazır",
+   "Y363: Y361 semantiği İZ-PROVA — 3.494.659 CRC adımı 1:1, 0 uyumsuz (b84 ikinci yarısı + b85-b113 tam yürüyüşleri) — mikro-temel üç katmanlı kanıtlı (statik tablo + iz-yürütme + commit değeri)",
+   "Y364: bölge-başı ECX=0 yasası (30/30) — bölgeler arası zincir yok",
+   "Y365: commit üretim + bölge-yükleyici mekanizması çözüldü (0x2f7b58 slotu, obfuscasyon zinciri, statik tablo yok — runtime programı)"
+  ]
+ },
+ "sing": {
+  "onceki": 77.0,
+  "yeni": 78.0,
+  "artis": 1.0,
+  "gerekce": [
+   "VM-PROGRAM HARİTASI (Y366): iç çevrim 21 handler × 12 tur — TAM 2 kalıp SIKI A/B dönüşümlü; 6-handler dairesel kuyruk 2-pozisyon kayması (dönüş-kanıtıyla)",
+   "fetch mekanizması: tüm .UzA2 girişleri movzx edx,[ebp]; omurgada 2× add ebp,1 → tur başına 2 bytecode baytı",
+   "dış gövde: her uzunluk-sınıfında TEK kalıp (400:5/5, 490:4/4, 525:2/2, 576:1) + sabit 5-handler prolog — katmanlı VM programı",
+   "v414s3 birebir regen (Y367): 7/7 günlük + olay imzası özdeş — SING iz-ufku determinizmi yeniden kanıtlandı"
+  ]
+ },
+ "genel": {
+  "onceki": 84.2,
+  "yeni": 85.6,
+  "formul": "MOB %60 + SING %40",
+  "hesap": "90.6 × 0,6 + 78.0 × 0,4 = 85.56"
+ },
+ "crack": "YOK — çatlak bulunmadı; kanıt disiplini sürüyor",
+ "v427_onerileri": [
+  "b117 testi — bütçe ≥100,35M; commit @#100.248.576 (denklem KESİN) · crc 0xc47251fc (yasa kesin) — ilk defa her iki eksen de denklem/yasa",
+  "bölge programının iz-dışı statik türetimi: yükleyici mekanizması (Y365) çözüldü — VM yığınındaki tanımlayıcı kaynağını izle bul",
+  "kampanya sürdürme — 1303 birim (shard-0), hit 0, beklenti ~3",
+  "SING dış-gövde semantiği — sabit prologun 5 handler'ının işlevleri",
+  "orijinal dosya — 13. tur (429 sürüyor)"
+ ]
+}

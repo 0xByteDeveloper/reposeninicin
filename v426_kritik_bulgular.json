@@ -1,0 +1,44 @@
+{
+ "tur": "V426 kritik bulgular",
+ "yasa": {
+  "oz_checksum": "116/116 (b1-b116) — b114/b115/b116 üçü de sıfır fark",
+  "konum_denklemi": {
+   "kural": "commit_insn = yuruyus_basi + 16 × boyut + 5",
+   "kanit": "36/36 sıfır fark (b84-b116) — b116 örnek-dışı TAM",
+   "onceki_durum": "Y355/Y359 hız-bandı (16,0-16,42) → GEREKSİZ"
+  }
+ },
+ "iz_prova": {
+  "y361_semantik": "3.494.659 CRC adımı 1:1, 0 uyumsuz (v425u1 izi)",
+  "t_tablosu": "256/256 == MASTER^0x23824eda (imajdan yeniden)"
+ },
+ "bolge_mekanizmasi": {
+  "init": "ECX=0 tüm bölgelerde (30/30) — zincir yok (Y364)",
+  "commit_yazisi": "0x106141e9 → [0x2f7b58], +53 talimatta [0x2f7a74] ayna",
+  "ffbc": "her commit'ten +111",
+  "yukleyici": "(taban,boyut) VM yığınından obfuscasyon zinciriyle (xor/bts/cmc) — statik tablo YOK (0/30 arama)"
+ },
+ "sing_vm_program": {
+  "ic_cevrim": "21 handler × 12 tur · TAM 2 kalıp sıkı A/B",
+  "kuyruk": "6-handler dairesel kaydırma (-2 pozisyon/faz)",
+  "fetch": "movzx edx,[ebp] · +2 bayt/tur",
+  "dis_govde": "uzunluk-sınıfı başına TEK kalıp · sabit prolog"
+ },
+ "motor_soyu": {
+  "kurtarma": "unicorn 2.1.4 + capstone + 253 modül (sha-doğrulamalı) + v414s3 regen",
+  "regen_kanit": "7/7 günlük birebir + olay imzası özdeş",
+  "sonda": "3M bütçe 4-log önek sondası — protokol (Y367)"
+ },
+ "kosular": {
+  "v426u1": "bütçe 98,5M · iz 1,1M satır Δ≠1=0 · 4 çapa birebir",
+  "v426u2": "bütçe 99,6M · iz 1,4M satır Δ≠1=0 · 4 çapa birebir"
+ },
+ "v428_ongorusu": {
+  "b117": {
+   "taban": "0x1061a31c",
+   "boyut": 44255,
+   "commit": 100248576,
+   "crc": "0xc47251fc"
+  }
+ }
+}
