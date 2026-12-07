@@ -1,0 +1,76 @@
+{
+ "dosya": "v424u1_tamiz.txt (96M iz-ufku \u2014 TAM \u0130Z #1, b\u00fct\u00e7e 97.100.000)",
+ "toplam_satir": 61547846,
+ "birlesik_sha256": "be5f6c558236ecf928eb6ceaabc8d899d5347a0deeae7949c5c7e3391e0605b2",
+ "orijinal_sha256": "be5f6c558236ecf928eb6ceaabc8d899d5347a0deeae7949c5c7e3391e0605b2",
+ "hg_notu": "iz yaln\u0131z 32-bit taraf\u0131; 35.552.153 HG talimat\u0131 h.insn\u2019de var, sat\u0131r \u00fcretmez (Y352) \u2014 son sat\u0131r h.insn 97.099.999",
+ "nf10_istisna": "1 sat\u0131r NF\u226010 @h.insn 91.243.485 (2 alanl\u0131 fallback)",
+ "parcalar": [
+  {
+   "parca": 1,
+   "satir": 7693480,
+   "ilk_hinsn": 1,
+   "son_hinsn": 7693480,
+   "sha256": "52d7ca189f2091ae80992ab5218868ffc464d12a760f298229252a76df3e88be",
+   "gz_bayt": 54148702
+  },
+  {
+   "parca": 2,
+   "satir": 7693480,
+   "ilk_hinsn": 7693481,
+   "son_hinsn": 15386960,
+   "sha256": "5a4e2fc6280a138b6d1c121195e342c297bd992d708a41750cb03450706c043d",
+   "gz_bayt": 54370412
+  },
+  {
+   "parca": 3,
+   "satir": 7693480,
+   "ilk_hinsn": 15386961,
+   "son_hinsn": 23080440,
+   "sha256": "653e0797f2386c1ae6308d69ef5bbc8e551cfc88ec80e0544724c5d3568a7e88",
+   "gz_bayt": 52304254
+  },
+  {
+   "parca": 4,
+   "satir": 7693480,
+   "ilk_hinsn": 23080441,
+   "son_hinsn": 30773920,
+   "sha256": "b148d412a77379a1b10f2a46202fa21b62a356c5b43bd4956830bd745be3e606",
+   "gz_bayt": 52629532
+  },
+  {
+   "parca": 5,
+   "satir": 7693480,
+   "ilk_hinsn": 30773921,
+   "son_hinsn": 38467400,
+   "sha256": "3e5f7f67f0f57d57e1d0994e69dabaf53826f47152f5825f8234ef62b5a9f802",
+   "gz_bayt": 51822128
+  },
+  {
+   "parca": 6,
+   "satir": 7693480,
+   "ilk_hinsn": 38467401,
+   "son_hinsn": 46160880,
+   "sha256": "274f17f31cdb0de8f88e60fe6709c9e84ba95badc25212277b68e530dd8f37d6",
+   "gz_bayt": 51825275
+  },
+  {
+   "parca": 7,
+   "satir": 7693480,
+   "ilk_hinsn": 46160881,
+   "son_hinsn": 53854360,
+   "sha256": "fe7b3718dfc165f664f710b8b58dff4904b39e9bb19f7a6a64d3c7a7e1d6b470",
+   "gz_bayt": 51825740
+  },
+  {
+   "parca": 8,
+   "satir": 7693486,
+   "ilk_hinsn": 53854361,
+   "son_hinsn": 97099999,
+   "sha256": "d58aa4fbb0f2071fd2c0821bffee884795c3138501dec2555b8a8a8fd76490c0",
+   "gz_bayt": 53633215
+  }
+ ],
+ "geri_yukleme": "cat v424u1_tamiz.p{1..8}.txt.gz | gunzip > v424u1_tamiz.txt",
+ "dogrulama": "sha256 == be5f6c55\u2026e0605b2; wc -l == 61.547.846"
+}
