@@ -99,3 +99,6 @@ print(r.stdout[-200:], r.stderr[-200:])
 head = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=f'{WORK}/repo',
                       capture_output=True, text=True).stdout.strip()
 print('HAM PUSH HEAD:', head[:7])
+# Y357 disiplini: /tmp klonunu hemen temizle (disk baskını önleme)
+shutil.rmtree(W, ignore_errors=True)
+print('/tmp klonu temizlendi')

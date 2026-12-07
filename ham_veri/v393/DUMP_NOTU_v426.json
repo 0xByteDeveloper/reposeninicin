@@ -1,0 +1,31 @@
+{
+ "v426u1": {
+  "butce": 98500000,
+  "trace_from": 97400000,
+  "satir": 1100000,
+  "sha256": "47e3c612a4261b02e01b0c397dd1bce66a44a67b99ae6d20ea4335efa9e975d1",
+  "delta_ne1": 0,
+  "capalar": {
+   "yazma": true,
+   "okuma": true,
+   "rdtsc": true,
+   "keylog": true
+  },
+  "sonuc": "b114 crc s\u0131f\u0131r fark (yasa 114/114) + b115 do\u011frulama (yasa 115/115) + b116 ke\u015ffi"
+ },
+ "v426u2": {
+  "butce": 99600000,
+  "trace_from": 98200000,
+  "satir": 1400000,
+  "sha256": "c921a5f67e5eea78d932653b77cfa189fa9708a00ff1b05aebfec8e6f83c8918",
+  "delta_ne1": 0,
+  "capalar": {
+   "yazma": true,
+   "okuma": true,
+   "rdtsc": true,
+   "keylog": true
+  },
+  "sonuc": "b116 \u00f6rnek-d\u0131\u015f\u0131: denklem +0 TAM + crc s\u0131f\u0131r fark \u2014 yasa 116/116 \u00b7 denklem 36/36 + b117 ke\u015ffi"
+ },
+ "not": "Yerel .txt izler sha-kan\u0131t\u0131ndan sonra silinir (gzip kopyalar\u0131 ar\u015fivde + yerelde)"
+}

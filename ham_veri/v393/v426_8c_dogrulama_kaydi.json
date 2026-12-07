@@ -1,0 +1,17 @@
+{
+ "tur": "V426 bağımsız doğrulama (temiz klon)",
+ "sonuc": "58/58 GEÇTİ — arşiv bağımsız doğrulandı",
+ "ham_push": "d095835",
+ "ana_push": "bda8a40",
+ "kontroller": [
+  "HEAD = bda8a40 (ana push) + d095835 geçmişte",
+  "v426u1_tamiz.txt.gz + v426u2_tamiz.txt.gz mevcut; her ikisinin gunzip-sha'sı kayıtlı sha ile eşleşti",
+  "satır sayıları bağımsız sayıldı: 1.100.000 + 1.400.000",
+  "Δ≠1 bağımsız awk taraması: her iki izde de 0",
+  "rapor + kritik bulgular + tamamlanma analizi mevcut",
+  "Yontemler.md: Y362-Y367 tümü; TotalGuided.md: V425+V426 bölümleri",
+  "11 betik arşivde (koşu + analiz + push)",
+  "içerik spotları: b114 crc sıfır fark · b116 denklem +0 + yasa 116/116 · Y363 3.494.659 adım 0 uyumsuz · Y364 30/30 · regen 4 günlük birebir + kesintisiz pencere · VM sıkı A/B + dairesel kuyruk · tamamlanma 85,6 · V428 öngörüsü @#100.248.576"
+ ],
+ "disk_dersi": "doğrulama klonu sırasında /tmp'deki 2×3,2 GB push klonu diske %99 doldurdu (Y357 nüks riski) — klonlar temizlendi; push betiklerine otomatik /tmp temizliği eklendi"
+}
