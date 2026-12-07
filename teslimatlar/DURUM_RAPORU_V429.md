@@ -62,10 +62,10 @@ MOB 93,0→**94,0** · SING 80,5→**82,0** · GENEL 88,0→**%89.2** ·
 | koşu | EAX | ECX | boyut | crc | taban | #yazma |
 |---|---|---|---|---|---|---|
 | v429f1 | 0x10624ffb | 0xc47251fc | 0x353a | 0x66daaff7 | 0x107763e3 | 1735 |
-| v429f2 | 0x10624ffb | 0x0 | 0x353a | 0x66daaff7 | 0xffffffff | 1733 |
-| v429f3 | 0x10624ffb | 0xc47251fd | 0x353a | 0x66daaff7 | 0xffffffff | 1733 |
+| v429f2 | 0x10624ffb | 0x0 | 0x353a | 0x66daaff7 | malzemeleşmedi | 1733 |
+| v429f3 | 0x10624ffb | 0xc47251fd | 0x353a | 0x66daaff7 | malzemeleşmedi | 1733 |
 | v429f4 | 0x1062501b | 0xc47251fc | 0x353a | 0x66daaff7 | 0x107763e3 | 1735 |
-| v429f5 | 0x10624ffb | 0x447251fc | 0x353a | 0x66daaff7 | 0xffffffff | 1733 |
-| v429f6 | 0x10624ffb | 0x12345678 | 0x353a | 0x66daaff7 | 0xffffffff | 1733 |
+| v429f5 | 0x10624ffb | 0x447251fc | 0x353a | 0x66daaff7 | malzemeleşmedi | 1733 |
+| v429f6 | 0x10624ffb | 0x12345678 | 0x353a | 0x66daaff7 | malzemeleşmedi | 1733 |
 (Kontrol v429f1 = doğal girdiler → b118 birebir. f2/f3: yanlış crc →
 boyut/crc statik malzemeleşir, taban malzemeleşmez.)

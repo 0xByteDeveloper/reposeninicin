@@ -47,15 +47,15 @@
     "yuva": "0x2f7b58",
     "insn": 100282628
    },
-   "taban": {
-    "deger": "0x107763e3",
-    "yuva": "0x2f7b58",
-    "insn": 100287800
-   },
    "crc": {
     "deger": "0x66daaff7",
     "yuva": "0x2f7b58",
     "insn": 100284327
+   },
+   "taban": {
+    "deger": "0x107763e3",
+    "yuva": "0x2f7b58",
+    "insn": 100287800
    }
   }
  },
@@ -71,15 +71,15 @@
     "yuva": "0x2f7b58",
     "insn": 100284580
    },
-   "taban": {
-    "deger": "0xffffffff",
-    "yuva": "0x2f7b54",
-    "insn": 100252135
-   },
    "crc": {
     "deger": "0x66daaff7",
     "yuva": "0x2f7b58",
     "insn": 100286279
+   },
+   "taban": {
+    "deger": "malzemele\u015fmedi",
+    "yuva": "\u2014",
+    "insn": null
    }
   }
  },
@@ -95,15 +95,15 @@
     "yuva": "0x2f7b58",
     "insn": 100284580
    },
-   "taban": {
-    "deger": "0xffffffff",
-    "yuva": "0x2f7b54",
-    "insn": 100252135
-   },
    "crc": {
     "deger": "0x66daaff7",
     "yuva": "0x2f7b58",
     "insn": 100286279
+   },
+   "taban": {
+    "deger": "malzemele\u015fmedi",
+    "yuva": "\u2014",
+    "insn": null
    }
   }
  },
@@ -119,15 +119,15 @@
     "yuva": "0x2f7b58",
     "insn": 100282628
    },
-   "taban": {
-    "deger": "0x107763e3",
-    "yuva": "0x2f7b58",
-    "insn": 100287800
-   },
    "crc": {
     "deger": "0x66daaff7",
     "yuva": "0x2f7b58",
     "insn": 100284327
+   },
+   "taban": {
+    "deger": "0x107763e3",
+    "yuva": "0x2f7b58",
+    "insn": 100287800
    }
   }
  },
@@ -143,15 +143,15 @@
     "yuva": "0x2f7b58",
     "insn": 100284580
    },
-   "taban": {
-    "deger": "0xffffffff",
-    "yuva": "0x2f7b54",
-    "insn": 100252135
-   },
    "crc": {
     "deger": "0x66daaff7",
     "yuva": "0x2f7b58",
     "insn": 100286279
+   },
+   "taban": {
+    "deger": "malzemele\u015fmedi",
+    "yuva": "\u2014",
+    "insn": null
    }
   }
  },
@@ -167,15 +167,15 @@
     "yuva": "0x2f7b58",
     "insn": 100284580
    },
-   "taban": {
-    "deger": "0xffffffff",
-    "yuva": "0x2f7b54",
-    "insn": 100252135
-   },
    "crc": {
     "deger": "0x66daaff7",
     "yuva": "0x2f7b58",
     "insn": 100286279
+   },
+   "taban": {
+    "deger": "malzemele\u015fmedi",
+    "yuva": "\u2014",
+    "insn": null
    }
   }
  }

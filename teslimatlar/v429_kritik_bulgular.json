@@ -64,7 +64,8 @@
   "statik_dinamik_ayrisim": {
    "statik": "boyut[n+1] + crc[n+1] — girdi-bağımsız (yanlış crcde de malzemeleşiyor; Y361 öz-imza)",
    "dinamik": "taban[n+1] = G(crc[n]) — tek girdi-bağımlı bileşen",
-   "yanlis_crc_davranisi": "taban malzeme yazması gerçekleşmiyor (geçerlilik kapısı — f2/f3/f5: ECX=0/bit0/bit30) · adres dizisi 1733/1733 özdeş, 38 değer farkı"
+   "yanlis_crc_davranisi": "taban malzeme yazması gerçekleşmiyor (geçerlilik kapısı — f2/f3/f5: ECX=0/bit0/bit30) · adres dizisi 1733/1733 özdeş, 38 değer farkı",
+   "yanlis_crc_not": "f2/f3/f5/f6 taban sütunu: malzemeleşmedi (yuva 0x2f7b58 taban-site yazması hiç yok); önceki tablodaki 0xffffffff ilk site yazmasıydı — sunum düzeltmesi"
   },
   "bellek_izomorfizmi": {
    "yazma": "1736/1736 · okuma 1671/1671 · adres dizileri %100",
@@ -120,15 +121,15 @@
       "yuva": "0x2f7b58",
       "insn": 100282628
      },
-     "taban": {
-      "deger": "0x107763e3",
-      "yuva": "0x2f7b58",
-      "insn": 100287800
-     },
      "crc": {
       "deger": "0x66daaff7",
       "yuva": "0x2f7b58",
       "insn": 100284327
+     },
+     "taban": {
+      "deger": "0x107763e3",
+      "yuva": "0x2f7b58",
+      "insn": 100287800
      }
     }
    },
@@ -144,15 +145,15 @@
       "yuva": "0x2f7b58",
       "insn": 100284580
      },
-     "taban": {
-      "deger": "0xffffffff",
-      "yuva": "0x2f7b54",
-      "insn": 100252135
-     },
      "crc": {
       "deger": "0x66daaff7",
       "yuva": "0x2f7b58",
       "insn": 100286279
+     },
+     "taban": {
+      "deger": "malzemeleşmedi",
+      "yuva": "—",
+      "insn": null
      }
     }
    },
@@ -168,15 +169,15 @@
       "yuva": "0x2f7b58",
       "insn": 100284580
      },
-     "taban": {
-      "deger": "0xffffffff",
-      "yuva": "0x2f7b54",
-      "insn": 100252135
-     },
      "crc": {
       "deger": "0x66daaff7",
       "yuva": "0x2f7b58",
       "insn": 100286279
+     },
+     "taban": {
+      "deger": "malzemeleşmedi",
+      "yuva": "—",
+      "insn": null
      }
     }
    },
@@ -192,15 +193,15 @@
       "yuva": "0x2f7b58",
       "insn": 100282628
      },
-     "taban": {
-      "deger": "0x107763e3",
-      "yuva": "0x2f7b58",
-      "insn": 100287800
-     },
      "crc": {
       "deger": "0x66daaff7",
       "yuva": "0x2f7b58",
       "insn": 100284327
+     },
+     "taban": {
+      "deger": "0x107763e3",
+      "yuva": "0x2f7b58",
+      "insn": 100287800
      }
     }
    },
@@ -216,15 +217,15 @@
       "yuva": "0x2f7b58",
       "insn": 100284580
      },
-     "taban": {
-      "deger": "0xffffffff",
-      "yuva": "0x2f7b54",
-      "insn": 100252135
-     },
      "crc": {
       "deger": "0x66daaff7",
       "yuva": "0x2f7b58",
       "insn": 100286279
+     },
+     "taban": {
+      "deger": "malzemeleşmedi",
+      "yuva": "—",
+      "insn": null
      }
     }
    },
@@ -240,15 +241,15 @@
       "yuva": "0x2f7b58",
       "insn": 100284580
      },
-     "taban": {
-      "deger": "0xffffffff",
-      "yuva": "0x2f7b54",
-      "insn": 100252135
-     },
      "crc": {
       "deger": "0x66daaff7",
       "yuva": "0x2f7b58",
       "insn": 100286279
+     },
+     "taban": {
+      "deger": "malzemeleşmedi",
+      "yuva": "—",
+      "insn": null
      }
     }
    }
