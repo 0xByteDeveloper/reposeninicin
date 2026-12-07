@@ -1,0 +1,15 @@
+{
+ "tur": "V428",
+ "ham_commit": "1477b8c3041e31913c25f51636eda7e49a6f29ca",
+ "bagimsiz_dogrulama": "30/30 · 0 hata (temiz klon — iz sha + b118 çift eksen yeniden-türetme + b119 statik crc yeniden hesap + üretici kararlılık + zincir denklemi)",
+ "basliklar": [
+  "b118 ÇİFT EKSEN KESİN — yasa 118/118 · denklem 38/38 · gövde 16.0000",
+  "ZİNCİR DENKLEMİ: yürüyüş[n+1] = yürüyüş[n] + 16×boyut[n] + 5 + 39.494 (üç boşluk tam)",
+  "İKİLİ-KATMAN DETERMİNİZM ÇAPASI: 4 olay çapası + ham-iz 200.000/200.000 satır",
+  "ÜRETİCİ TAM TÜRETİMİ: sabit program (EIP/EDI/EBX %100) · tek girdi commit crc · 126 pencere",
+  "SING HESAPLANMIŞ DISPATCH: add edi,ecx; push edi; ret — %100 kanıt · çift yuvarlanan anahtar",
+  "b119 keşfi üçlü örtüşme (yasa+denklem+zincir)"
+ ],
+ "tamamlanma": "MOB 93,0 · SING 80,5 · GENEL %88,0 · çatlak YOK",
+ "canli": "kampanya shard-0 165 birim (hit 0) · indirme 14. tur arka planda"
+}
