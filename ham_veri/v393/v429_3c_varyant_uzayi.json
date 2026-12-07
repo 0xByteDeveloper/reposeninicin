@@ -1,0 +1,57 @@
+{
+ "dagilim": {
+  "A1_-f+K": 552,
+  "cozumlenemedi": 128
+ },
+ "toplam_atesleme": 680,
+ "cozulmeyen_ornek": [
+  {
+   "insn": 139765836,
+   "site": "0x10b6283d",
+   "ecx_final": "0xffaa50bf",
+   "ebx_pre": "0x104e7803"
+  },
+  {
+   "insn": 139765979,
+   "site": "0x10b79f82",
+   "ecx_final": "0x10d41e",
+   "ebx_pre": "0x1015b0db"
+  },
+  {
+   "insn": 139768728,
+   "site": "0x10b6283d",
+   "ecx_final": "0xc7993",
+   "ebx_pre": "0x30af4a83"
+  },
+  {
+   "insn": 139768880,
+   "site": "0x10b79f82",
+   "ecx_final": "0xfff9ebdf",
+   "ebx_pre": "0xe0a9c29"
+  },
+  {
+   "insn": 139772377,
+   "site": "0x10b6283d",
+   "ecx_final": "0x100446",
+   "ebx_pre": "0x1beee9d5"
+  },
+  {
+   "insn": 139772558,
+   "site": "0x10b79f82",
+   "ecx_final": "0x178046",
+   "ebx_pre": "0x1b9776a9"
+  },
+  {
+   "insn": 139773196,
+   "site": "0x10b6283d",
+   "ecx_final": "0xffb46b26",
+   "ebx_pre": "0xe4086f91"
+  },
+  {
+   "insn": 139773255,
+   "site": "0x10b79f82",
+   "ecx_final": "0x3bee5",
+   "ebx_pre": "0x1bbc0487"
+  }
+ ]
+}

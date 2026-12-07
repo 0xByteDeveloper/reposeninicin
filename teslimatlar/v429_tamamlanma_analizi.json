@@ -1,0 +1,29 @@
+{
+ "tur": "V429 tamamlanma analizi (Katman 2 — TAM-RE ağırlıklı, Y375 etiketi)",
+ "katman_1_not": "koruma/loader akış anlaşılırlığı: MOB ~%99,999+ · SING ~%99,3+ (V412 düzeyi, değişmedi)",
+ "katman_2": {
+  "MOB": {
+   "V428": 93.0,
+   "V429": 94.0,
+   "kazanim": "üretici F girdi kanalı çözüldü (REGPIN ampirik kanal + kontrol birebir) · statik/dinamik ayrışım (taban tek dinamik) · b119 üç-eksen + b120 keşfi · MOB 3-bayt kampanya kapanışı (negatif sonuç bilgi)"
+  },
+  "SING": {
+   "V428": 80.5,
+   "V429": 82.0,
+   "kazanim": "dış-gövde TAM KAPALI FORM (680/680 çapraz değişmez + A1/X2 varyantları + bayt borusu) · dışsallaştırılmış model (çalışır kod, 4/4 öz-doğrulama)"
+  },
+  "GENEL": {
+   "V428": 88.0,
+   "V429": 89.2,
+   "formul": "MOB×0.6 + SING×0.4"
+  }
+ },
+ "kalan_basliklar": [
+  "payload (post-OEP) — ağırlık ~%23-20 (MOB) · ~%25-23 (SING)",
+  "üretici G(crc,son)→taban tam kapalı formu (38-yazma çekirdeğinin cebiri)",
+  "SING iç-çevrim handler semantiği (prolog sonrası faz)",
+  "kampanya SING shard-0 kalan ~1090 birim (beklenti ~3 hit)",
+  "orijinal dosya indirme (15. tur, 429 sürüyor)"
+ ],
+ "crack": "YOK"
+}

@@ -1,0 +1,39 @@
+{
+ "dagilim": {
+  "A1_ana": 552,
+  "X2_istisna": 128
+ },
+ "site_varyant": {
+  "0x1060afea": {
+   "A1": 83
+  },
+  "0x1054763d": {
+   "A1": 77
+  },
+  "0x10543449": {
+   "A1": 76
+  },
+  "0x106fb6d6": {
+   "A1": 82
+  },
+  "0x105d44ad": {
+   "A1": 82
+  },
+  "0x1077542c": {
+   "A1": 76
+  },
+  "0x105ebafc": {
+   "A1": 76
+  },
+  "0x10b6283d": {
+   "X2": 61
+  },
+  "0x10b79f82": {
+   "X2": 67
+  }
+ },
+ "formuller": {
+  "A1_ana": "final = 0x4fea55aa \u2212 fetched (not,add K,neg,dec,neg)",
+  "X2_istisna": "final = (ror17(\u2212fetched) \u2212 1) ^ 0x271E77E2 (neg,ror17,dec,xor sabit)"
+ }
+}

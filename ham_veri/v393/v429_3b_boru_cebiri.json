@@ -1,0 +1,96 @@
+{
+ "D1_ozet": {
+  "dogrulanan": 552,
+  "toplam": 680,
+  "oransal": 81.18
+ },
+ "D1_dagilim": {
+  "kapali_form_uyum": 552,
+  "uyusmazlik": 128
+ },
+ "istisna_ornekleri": [
+  {
+   "insn": 139765836,
+   "ecx_final": "0xffaa50bf",
+   "tahmin_fetched": "0x504004eb",
+   "ecx_aralikta": [
+    "0x4ebdb168",
+    "0xa10c369b",
+    "0xb1424e98",
+    "0xd8b4275d",
+    "0xd8b4275e",
+    "0xffaa50bf"
+   ]
+  },
+  {
+   "insn": 139765979,
+   "ecx_final": "0x10d41e",
+   "tahmin_fetched": "0x4fd9818c",
+   "ecx_aralikta": [
+    "0x10d41e",
+    "0x270ea3fc",
+    "0x270ea3fd",
+    "0x47fa4e1d",
+    "0xa8100138",
+    "0xb805b1e3"
+   ]
+  },
+  {
+   "insn": 139768728,
+   "ecx_final": "0xc7993",
+   "tahmin_fetched": "0x4fdddc17",
+   "ecx_aralikta": [
+    "0xc7993",
+    "0x1ce44e24",
+    "0x27120e71",
+    "0x27120e72",
+    "0xd3b4fb5f",
+    "0xe31bb1dc"
+   ]
+  },
+  {
+   "insn": 139768880,
+   "ecx_final": "0xfff9ebdf",
+   "tahmin_fetched": "0x4ff069cb",
+   "ecx_aralikta": [
+    "0x387db1cf",
+    "0xc7824e31",
+    "0xc988d218",
+    "0xd8e79c3d",
+    "0xd8e79c3e",
+    "0xfff9ebdf"
+   ]
+  },
+  {
+   "insn": 139772377,
+   "ecx_final": "0x100446",
+   "tahmin_fetched": "0x4fda5164",
+   "ecx_aralikta": [
+    "0x100446",
+    "0x35b5831",
+    "0x18b5b1e4",
+    "0x270e73a4",
+    "0x270e73a5",
+    "0xe74a4e1c"
+   ]
+  },
+  {
+   "insn": 139772558,
+   "ecx_final": "0x178046",
+   "tahmin_fetched": "0x4fd2d564",
+   "ecx_aralikta": [
+    "0x178046",
+    "0xb22c744",
+    "0x10b5b1ed",
+    "0x2709f7a4",
+    "0x2709f7a5",
+    "0xef4a4e13"
+   ]
+  }
+ ],
+ "B1_dagilim": {
+  "esen_yok": 195,
+  "bl_roll_yok": 3,
+  "xor_not_C0x48": 2
+ }
+}

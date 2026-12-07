@@ -1,0 +1,182 @@
+[
+ {
+  "tag": "GAP0 (do\u011fal)",
+  "eax": 280649659,
+  "ecx": 726311099,
+  "taban": 274834204,
+  "boyut": 44255,
+  "crc": 3295826428,
+  "kaynak": "v427u1 GAP-0 (b116\u2192b117)"
+ },
+ {
+  "tag": "GAP1 (do\u011fal)",
+  "eax": 274878459,
+  "ecx": 3295826428,
+  "taban": 276259811,
+  "boyut": 13626,
+  "crc": 1725607927,
+  "kaynak": "v428u1 GAP-1 (b117\u2192b118)"
+ },
+ {
+  "tag": "GAP2 (do\u011fal)",
+  "eax": 276273437,
+  "ecx": 1725607927,
+  "taban": 274460801,
+  "boyut": 31040,
+  "crc": 501868516,
+  "kaynak": "v428u1 GAP-2 (b118\u2192b119)"
+ },
+ {
+  "tag": "GAP3 (do\u011fal)",
+  "eax": 274491841,
+  "ecx": 501868516,
+  "taban": 274292658,
+  "boyut": 42737,
+  "crc": 325487686,
+  "kaynak": "v429u1 GAP-3 (b119\u2192b120)"
+ },
+ {
+  "tag": "v429f1",
+  "kaynak": "REGPIN ko\u015fusu",
+  "yazma_sayisi": 1735,
+  "eax": 274878459,
+  "ecx": 3295826428,
+  "malzeme": {
+   "boyut": {
+    "deger": "0x353a",
+    "yuva": "0x2f7b58",
+    "insn": 100282628
+   },
+   "taban": {
+    "deger": "0x107763e3",
+    "yuva": "0x2f7b58",
+    "insn": 100287800
+   },
+   "crc": {
+    "deger": "0x66daaff7",
+    "yuva": "0x2f7b58",
+    "insn": 100284327
+   }
+  }
+ },
+ {
+  "tag": "v429f2",
+  "kaynak": "REGPIN ko\u015fusu",
+  "yazma_sayisi": 1733,
+  "eax": 274878459,
+  "ecx": 0,
+  "malzeme": {
+   "boyut": {
+    "deger": "0x353a",
+    "yuva": "0x2f7b58",
+    "insn": 100284580
+   },
+   "taban": {
+    "deger": "0xffffffff",
+    "yuva": "0x2f7b54",
+    "insn": 100252135
+   },
+   "crc": {
+    "deger": "0x66daaff7",
+    "yuva": "0x2f7b58",
+    "insn": 100286279
+   }
+  }
+ },
+ {
+  "tag": "v429f3",
+  "kaynak": "REGPIN ko\u015fusu",
+  "yazma_sayisi": 1733,
+  "eax": 274878459,
+  "ecx": 3295826429,
+  "malzeme": {
+   "boyut": {
+    "deger": "0x353a",
+    "yuva": "0x2f7b58",
+    "insn": 100284580
+   },
+   "taban": {
+    "deger": "0xffffffff",
+    "yuva": "0x2f7b54",
+    "insn": 100252135
+   },
+   "crc": {
+    "deger": "0x66daaff7",
+    "yuva": "0x2f7b58",
+    "insn": 100286279
+   }
+  }
+ },
+ {
+  "tag": "v429f4",
+  "kaynak": "REGPIN ko\u015fusu",
+  "yazma_sayisi": 1735,
+  "eax": 274878491,
+  "ecx": 3295826428,
+  "malzeme": {
+   "boyut": {
+    "deger": "0x353a",
+    "yuva": "0x2f7b58",
+    "insn": 100282628
+   },
+   "taban": {
+    "deger": "0x107763e3",
+    "yuva": "0x2f7b58",
+    "insn": 100287800
+   },
+   "crc": {
+    "deger": "0x66daaff7",
+    "yuva": "0x2f7b58",
+    "insn": 100284327
+   }
+  }
+ },
+ {
+  "tag": "v429f5",
+  "kaynak": "REGPIN ko\u015fusu",
+  "yazma_sayisi": 1733,
+  "eax": 274878459,
+  "ecx": 1148342780,
+  "malzeme": {
+   "boyut": {
+    "deger": "0x353a",
+    "yuva": "0x2f7b58",
+    "insn": 100284580
+   },
+   "taban": {
+    "deger": "0xffffffff",
+    "yuva": "0x2f7b54",
+    "insn": 100252135
+   },
+   "crc": {
+    "deger": "0x66daaff7",
+    "yuva": "0x2f7b58",
+    "insn": 100286279
+   }
+  }
+ },
+ {
+  "tag": "v429f6",
+  "kaynak": "REGPIN ko\u015fusu",
+  "yazma_sayisi": 1733,
+  "eax": 274878459,
+  "ecx": 305419896,
+  "malzeme": {
+   "boyut": {
+    "deger": "0x353a",
+    "yuva": "0x2f7b58",
+    "insn": 100284580
+   },
+   "taban": {
+    "deger": "0xffffffff",
+    "yuva": "0x2f7b54",
+    "insn": 100252135
+   },
+   "crc": {
+    "deger": "0x66daaff7",
+    "yuva": "0x2f7b58",
+    "insn": 100286279
+   }
+  }
+ }
+]

@@ -1,0 +1,12 @@
+adım: 360 · KESİN: 360 · KIRILGAN: 0
+soy boyut dağılımı: {7: 212, 8: 78, 9: 34, 10: 35, 11: 1}
+
+kırılgan adımların fetch sayısı: 0
+not: tüm deltalar ana motorla 360/360 birebir doğrulanmıştı
+→ v415_1a2_duyarlilik.json
+uzay: 100 bayt · 31 fetch-adım · EBP-adım [330,359]: 20
+derleyici↔skalar uyumsuzluk: 0 (0 olmalı) · 0 sn
+checkpoint: 165 birim tamam · 0 hit
+tarama: 165 birim (shard 0) · hedef k=0x79d9bb98
+
+SHARD 0 bitti: hit=0 · lane=4.612e+10 · 0 sn → /home/z/my-project/work/v393/v417_1a_ucbayt_sonuc_s0.json

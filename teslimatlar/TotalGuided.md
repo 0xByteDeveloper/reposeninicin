@@ -1798,3 +1798,28 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
   commit @#101.042.230 (V429 iki-eksen-kesin).
 - Tamamlanma: MOB 92,0→93,0 · SING 79,0→80,5 · GENEL 86,8→%88,0 ·
   çatlak yok.
+
+## V429 (2026-12-07/08) — b119 ÜÇ EKSEN KESİN, ÜRETİCİ F GİRDİ KANALI, SING DIŞ-GÖVDE KAPALI FORM
+- Kurtarma #3 (Y380): pip modülleri + paketli DLL + izler silindi →
+  modül zinciri + blob indirme + v414k1 deterministik yeniden üretim
+  (MessageBoxW @#128.141.565 birebir) · motor probu 4/4.
+- Koşu v429u1 (bütçe 101,15M, iz #100,5M'den 650.000 satır Δ≠1=0).
+- b119 ÜÇ EKSEN KESİN (Y376): denklem +0 · crc sıfır fark · zincir +0
+  → YASA 119/119 · DENKLEM 39/39 · ZİNCİR 4/4. Üçüncü ikili-katman
+  çapa: 100.000/100.000 ham-iz satırı birebir.
+- b120 KEŞFİ: @#101.081.724 · 0x10595fb2 · 42.737 bayt · crc
+  0x13668c46 · commit @#101.765.521 — denklem + zincir + yasa üçlüsü
+  (V430 testi).
+- ÜRETİCİ F (Y377): girdi kanalı (ECX=crc[n], EAX=taban[n]+boyut[n]
+  4/4) · REGPIN ampirik kanalı (kontrol koşusu b118'i birebir üretti)
+  · statik/dinamik ayrışım (boyut+crc girdi-bağımsız, TABAN dinamik
+  çekirdek; yanlış crc → taban malzemeleşmiyor, 38 yazmalık erken
+  sapma) · bellek izomorfizmi 1.736/1.736.
+- SING DIŞ-GÖVDE (Y378): çapraz değişmez 680/680 (EBX^ΔEDI) · A1
+  varyantı 0x4fea55aa−fetched (7 site/552) · X2 varyantı
+  (ror17(−f)−1)^0x271E77E2 (2 site/128) · bayt borusu
+  ((raw^BL)^0x48)−1 · dışsallaştırılmış model modülü 4/4 öz-doğrulama.
+- MOB 3-bayt kampanyası KAPANDI: 2×165 birim, hit 0 (negatif sonuç).
+  SING kampanyası 206→211+/1303, hit 0.
+- Tamamlanma: MOB 93,0→94,0 · SING 80,5→82,0 · GENEL 88,0→%89,2 ·
+  çatlak yok.

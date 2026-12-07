@@ -4922,3 +4922,115 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
 - Ders: her yüzdeli rapor hangi katmanı ölçtüğünü açıkça etiketlemeli
   (V412+ raporları 'Katman 1/Katman 2' etiketi taşır; bu ders kataloğa
   sabitlendi).
+
+## YÖNTEM Y376 — b119 ÜÇ EKSEN KESİN + b120 KEŞFİ + ÜÇÜNCÜ İKİLİ-KATMAN ÇAPA (V429-1)
+- b119: denklem konum farkı +0 (commit @#101.042.230 = 100.545.585 +
+  16×31.040 + 5) · crc 0x1de9e7e4 sıfır fark · ZİNCİR fark +0
+  (100.506.091 + 39.494 = 100.545.585) — ÜÇ eksen de kesin (ilk kez
+  üçlü). YASA 119/119 · DENKLEM 39/39 · ZİNCİR 4/4 boşluk.
+- b120 KEŞFİ (üçlü öngörü, V430 testi): yürüyüş-başı @#101.081.724 ·
+  taban 0x10595fb2 · 42.737 bayt · statik crc 0x13668c46 · commit
+  @#101.765.521 (denklem +0) · zincir öngörüsü 101.042.230 + 39.494
+  = 101.081.724 → fark +0 (BEŞİNCİ boşluk da tam — zincir 5/5).
+- ÜÇÜNCÜ ikili-katman determinizm çapası: 4 olay-günlüğü çapası önek
+  birebir + ham-iz örtüşmesi [100.5M,100.6M] bandı 100.000/100.000
+  satır (v428u1.gz ∩ v429u1). Üç ardışık koşu, iki katmanda satır-satır
+  özdeş.
+- İz: 650.000 satır Δ≠1=0 · gövde 496.640/31.040 = 16.0000 talimat/bayt.
+- GAP-3 malzeme kanıtı (V429-2 çapraz): b120 üç bileşeni de GAP-3
+  malzeme sitelerinde (boyut@satır 34.051 eip 0x1059f407 · crc@35.750
+  0x106db47f · taban@39.223 0x105da89a) ECX'te birebir göründü — iz
+  düzeyinde bağımsız doğrulama.
+
+## YÖNTEM Y377 — ÜRETİCİ F'İN GİRDİ KANALI + AMPİRİK TERSİNE ÇEVİRME (V429-2)
+- GİRDİ KANALI ÇÖZÜLDÜ (iki eksenli test): boşluğa iki yazmaç farklı
+  girer — ECX = önceki bölgenin commit crc'si · EAX = bölge
+  son-işaretçisi = taban[n] + boyut[n] (4/4 doğal örnekte TAM:
+  b116 0x10b9262f+0x1398c=0x10ba5fbb · b117 0x1061a31c+0xacdf=0x10624ffb
+  · b118 0x107763e3+0x353a=0x1077991d · b119 0x105bf081+0x7940=0x105c69c1).
+  ANCAK v429f4 (EAX +0x20 kaydırılmış, doğal crc) b118'i YİNE birebir
+  üretti → **EAX çıktıya ETKİSİZ; tek ETKİN dinamik girdi ECX=crc[n]**
+  (V428-2'nin 'tek girdi' özgün iddiası ampirik sağlandı).
+- REGPIN AMPİRİK KANALI (motor eklentisi, varsayılan kapalı, prob 4/4
+  ile soy-korunmuş): V373_REGPIN='REG@insn=deger' — b117 commit satırı
+  (#100.248.576) EAX/ECX sabitlenerek F(x) herhangi bir girdiyle
+  ölçülebilir. KONTROL KOŞUSU (v429f1: doğal girdiler) b118
+  tanımlayıcısını BİREBİR yeniden üretti (0x353a · 0x66daaff7 ·
+  0x107763e3) — pin kanalı sadık, (EAX,ECX) tek dinamik girdi çifti
+  KANITLANDI.
+- STATİK/DİNAMİK AYRIŞIM (yeni): yanlış crc girdilerinde (v429f2:
+  ECX=0 · f3: bit0 · f5: bit30) boyut (0x353a) ve crc (0x66daaff7)
+  YİNE malzemeleşiyor — bunlar girdi-bağımsız STATİK (bölge öz-imzası,
+  Y361 yasasıyla tutarlı). Girdiye bağımlı olan tek bileşen TABAN
+  hesabı; her yanlış crc'de taban malzeme yazması hiç gerçekleşmiyor
+  (geçerlilik kapısı — crc bit-uzayında genel) — F'in dinamik
+  çekirdeği G(crc[n]) → taban[n+1].
+- f2↔f3 yapısı: adres dizisi 1733/1733 özdeş (program aynı) · yalnız
+  38 yazmanın DEĞERİ farklı — girdi crc aritmetikte işleniyor ama taban
+  geçersiz çıkıyor. Doğal boşluklarda 323 değer-farklı yazma (tam
+  hesap çalışır) · yanlış girdide erken sapma.
+- DERS (çıkarım disiplini): sabit-DİZİN çıkarımı program akışı
+  saparsa yanlış yazmayı okur (f2/f3'te 1733≠1736 yazma — ilk
+  okumam 'yaban çıktılar' raporladı). Doğru yöntem: malzeme
+  SİTELERİNE (EIP) göre çapalama. Bu ders kataloğa sabitlendi.
+- Bellek-izomorfizmi (doğal GAP-1↔GAP-2): 1.736/1.736 yazma ·
+  1.671/1.671 okuma · adres dizileri %100 · 323 değer-farklı yazma ·
+  çıkış malzeme dizinleri 1492 (boyut) / 1566 (crc) / 1726 (taban) —
+  hepsi yuva 0x2f7b58'e.
+- NOT(crc) erken adım: ~crc ilk 100 satır içinde üretiliyor (0x3b8dae03
+  GAP-1'de görüldü); girdi crc'nin 22 birebir kopyası belleğe yazılıyor.
+
+## YÖNTEM Y378 — SING DIŞ-GÖVDE KAPALI FORMLARI + DIŞSALLAŞTIRILMIŞ MODEL (V429-3)
+- ÇAPRAZ DEĞİŞMEZ (iz-genel): EBX_yeni = EBX_eski ^ (EDI_yeni −
+  EDI_eski) — 680/680 %100 (9 add-site, 1,65M satırlık SING izinin
+  tamamı). Dispatch eden ECX_final aynı zamanda EBX anahtarını
+  yuvarlıyor — Y374'ün iki ayrı kanıtı tek denklemde birleşti.
+- DWORD BORUSU TAM KAPALI FORM (iki varyant, site-mükemmel-eşlemeli):
+  A1 (7 site, 552 ateşleme): ECX_final = 0x4fea55aa − fetched
+  (statik dizi not→add K→neg→dec→neg; net −f+K).
+  X2 (2 site — 0x10b6283d/0x10b79f82, 128 ateşleme):
+  ECX_final = (ror17(−fetched) − 1) ^ 0x271E77E2
+  (neg→ror17→dec→xor sabit).
+  680/680 çözüldü — dağılım %81,2 / %18,8, site×varyant ikili haritası
+  kusursuz (her site tek varyant kullanıyor).
+- BAYT BORUSU KAPALI FORM (pencere kanıtı #139765265): AL_final =
+  ((raw ^ BL_eski) ^ 0x48) − 1 · BL_yeni = BL_eski ^ AL_final —
+  statik dizi dec→xor 0x48→neg→not (net (x^0x48)−1). Baharatlama
+  sabitleri site-spesifik (0x48 bu handler; 0x80/0x3c ailesi Y374).
+- DIŞSALLAŞTIRILMIŞ MODEL: scripts/v429_3h_sing_disgovde_modeli.py —
+  SingDisGovdeModeli sınıfı (çift-yuvarlanan anahtar BL/EBX ·
+  [ESP+AL] malzemeleştirici · iki dword varyantı · bayt borusu) +
+  öz-doğrulama (pencere değerleriyle 4/4 ✓). Y374'ün betimsel modeli
+  ÇALIŞIR koda dönüştü — dış-gövde artık izden bağımsız simüle
+  edilebilir.
+- Y374 güncellemesi: 'xor ecx,ebx → not → +K → neg → dec?' boru
+  tanımı VARYANTLARMIIŞ: A1'de xor YOK (EBX yalız son yuvarlamada),
+  X2'de ror17+xor-sabit var. Model iki varyantla kesinleşti.
+
+## YÖNTEM Y379 — MOB 3-BAYT KAMPANYASI KAPANDI (negatif sonuç) + SING SÜRÜYOR (V429-4)
+- MOB 3-bayt kesin tarama (v417_1a, 100-bayt uzay [0x10615b67,
+  0x10615bca], hedef k=0x79d9bb98, iniş-budalı Y293 modeli):
+  shard-0 165/165 + shard-1 165/165 TAMAM · HIT 0 (lane 4,6e10 +
+  5,1e10). SONUÇ: bu uzayda 3-bayt yama crack'e ulaşmıyor — crack
+  ya daha çok bayt ya başka uzayda. Negatif sonuç kataloglandı.
+- SING 3-bayt kampanyası (v418_2c, 2.606-bayt atfüzyon uzayı, hedef
+  k=0x0702c7c1, beklenti ~3 hit): shard-0 206/1303'ten sürüyor —
+  v429 koşusunda 211+ birime ulaşıldı, hit 0.
+- v414k1 iz dosyası geri-dönüşümde silinmişti: DETERMİNİSTİK YENİDEN
+  ÜRETİM (bütçe 128,07M, iz #128,05M'den) — MessageBoxW olayı
+  @#128.141.565 birebir (arşiv v414k1_ozet ile), koşu 128.178.817
+  talimat birebir. Kampanya motoru (boru hattı 360/360 adım
+  doğrulanmış) yeniden üretimden besleniyor — determinizm disiplini
+  arşiv silsilesinin yerini tuttu.
+
+## YÖNTEM Y380 — KURTARMA #3 + MOTOR GENİŞLETMESİ (V429-0)
+- Sandbx geri-dönüşümü #3: pip modülleri (unicorn/capstone/pefile) +
+  paketli DLL + yerel izler silindi. Kurtarma zinciri: v427_0b modül
+  zinciri (3 çekirdek modül repo'dan blob-sha doğrulamalı) · pip
+  yeniden kurulum · PARTIAL_REVERSED/orijinal/metin2-mobware-v3.dll
+  blob indirme (git blob sha 26b4a3b6 ✓) · motor probu 4/4 (34.695
+  yazma · 32.900 okuma · 30 rdtsc · 28.067 keylog birebir).
+- MOTOR GENİŞLETMESİ: V373_REGPIN (REG@insn=deger) —REGPIN boşsa
+  sıfır davranış değişikliği (prob 4/4 ile doğrulandı). Deney
+  kanalları motor çekirdeğini değiştirmeden eklenir (Y368 deseninin
+  sürümü).

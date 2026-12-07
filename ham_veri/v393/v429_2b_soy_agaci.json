@@ -1,0 +1,84 @@
+{
+ "GAP1": {
+  "girdi_crc": "0xc47251fc",
+  "girdi_gorulme": 761,
+  "girdi_ilk": 100248576,
+  "girdi_son": 100273403,
+  "ciktilar": {
+   "crc": {
+    "deger": "0x66daaff7",
+    "ilk_gorunum": {
+     "satir": 35750,
+     "insn": 100284326,
+     "eip": "0x106db47f",
+     "yazmaclar": [
+      "ECX"
+     ]
+    }
+   },
+   "taban": {
+    "deger": "0x107763e3",
+    "ilk_gorunum": {
+     "satir": 39223,
+     "insn": 100287799,
+     "eip": "0x105da89a",
+     "yazmaclar": [
+      "ECX"
+     ]
+    }
+   },
+   "boyut": {
+    "deger": "0x353a",
+    "ilk_gorunum": {
+     "satir": 34051,
+     "insn": 100282627,
+     "eip": "0x1059f407",
+     "yazmaclar": [
+      "ECX"
+     ]
+    }
+   }
+  }
+ },
+ "GAP2": {
+  "girdi_crc": "0x66daaff7",
+  "girdi_gorulme": 761,
+  "girdi_ilk": 100506091,
+  "girdi_son": 100530918,
+  "ciktilar": {
+   "crc": {
+    "deger": "0x1de9e7e4",
+    "ilk_gorunum": {
+     "satir": 35750,
+     "insn": 100541841,
+     "eip": "0x106db47f",
+     "yazmaclar": [
+      "ECX"
+     ]
+    }
+   },
+   "taban": {
+    "deger": "0x105bf081",
+    "ilk_gorunum": {
+     "satir": 39223,
+     "insn": 100545314,
+     "eip": "0x105da89a",
+     "yazmaclar": [
+      "ECX"
+     ]
+    }
+   },
+   "boyut": {
+    "deger": "0x7940",
+    "ilk_gorunum": {
+     "satir": 34051,
+     "insn": 100540142,
+     "eip": "0x1059f407",
+     "yazmaclar": [
+      "ECX"
+     ]
+    }
+   }
+  }
+ }
+}

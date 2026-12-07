@@ -1,0 +1,112 @@
+[V372] DLL=metin2-mobware-v3.dll BUILD=7601 yeni-ntdll=True istisna=True bütçe=100,288,060
+[K] IAT dolduruldu: 27 slot
+    0x105cd000 d3d11.dll                      D3D11CreateDeviceAndSwapChain
+    0x105cd008 SHLWAPI.dll                    PathStripPathA
+    0x105cd010 KERNEL32.dll                   GlobalFree
+    0x105cd018 USER32.dll                     GetWindowLongA
+    0x105cd020 GDI32.dll                      GetDeviceCaps
+    0x105cd028 SHELL32.dll                    Shell_NotifyIconA
+    0x105cd030 d3dx11_43.dll                  D3DX11CreateShaderResourceViewFromFileA
+    0x105cd038 IMM32.dll                      ImmAssociateContextEx
+    0x105cd040 D3DCOMPILER_43.dll             D3DCompile
+    0x105cd048 dwmapi.dll                     DwmExtendFrameIntoClientArea
+    0x105cd050 WTSAPI32.dll                   WTSSendMessageW
+    0x105cd058 KERNEL32.dll                   VirtualQuery
+    0x105cd060 USER32.dll                     GetProcessWindowStation
+    0x105cd068 KERNEL32.dll                   LocalAlloc
+    0x105cd06c KERNEL32.dll                   LocalFree
+    0x105cd070 KERNEL32.dll                   GetModuleFileNameW
+    0x105cd074 KERNEL32.dll                   GetProcessAffinityMask
+    0x105cd078 KERNEL32.dll                   SetProcessAffinityMask
+    0x105cd07c KERNEL32.dll                   SetThreadAffinityMask
+    0x105cd080 KERNEL32.dll                   Sleep
+    0x105cd084 KERNEL32.dll                   ExitProcess
+    0x105cd088 KERNEL32.dll                   FreeLibrary
+    0x105cd08c KERNEL32.dll                   LoadLibraryA
+    0x105cd090 KERNEL32.dll                   GetModuleHandleA
+    0x105cd094 KERNEL32.dll                   GetProcAddress
+    0x105cd09c USER32.dll                     GetProcessWindowStation
+    0x105cd0a0 USER32.dll                     GetUserObjectInformationW
+[V372] LDR girdileri taşındı: 22 modül → 0x7ffe2000+
+[V372] ntdll değişti: 1149 isim / 1729 fonksiyon, KiFastSystemCall=0x77c166b0, syscall stub=644
+[V372h] .UzA0 ENJEKSİYONU: 0x154000 RVA'ya 4,177,421 bayt (ilk 64KB'de 61,814 sıfır-olmayan) — SEH handler artık CANLI
+[V373] motor=V373Motor TAG=v429f3 SNAP=118000000+250000
+[V372] syscall tablosu: 322 SSN, 28 impl
+[V373] HardError olay kancası kuruldu (SSN=0xd8)
+[V379] MINIHOST: 0x042bb000+0x2000 eşlendi, ret (0xC3) dolduruldu — el-sıkışma 0x042bb869 artık yakalanabilir
+[K] EP: 0x1078777d, talimat bütçesi: 100,288,060
+[SEH] fs:[0] → 0x002f7fb4 @insn#17,284 (Next=0xffffffff, Handler=0x10172580)
+[V429-REGPIN] #100,248,576 0x106141e9: EAX←0x10624ffb
+[V429-REGPIN] #100,248,576 0x106141e9: ECX←0xc47251fd
+[K] Bitti: 100,288,060 talimat, 511.6s, crash=None
+[K] Son EIP: 0x10753c3e
+[K] Son 25 talimat:
+    0x10b69a95 [.UzA2] rol cl, cl
+    0x10b69a97 [.UzA2] bts ax, si
+    0x10b69a9b [.UzA2] movsx ecx, ax
+    0x10b69a9e [.UzA2] movzx eax, byte ptr [edi]
+    0x10b69aa1 [.UzA2] lea edi, [edi + 1]
+    0x10b69aa7 [.UzA2] sets cl
+    0x10b69aaa [.UzA2] xor al, bl
+    0x10b69aac [.UzA2] clc 
+    0x10b69aad [.UzA2] jmp 0x1076dad0
+    0x1076dad0 [.UzA2] ror al, 1
+    0x1076dad2 [.UzA2] jmp 0x10753c1d
+    0x10753c1d [.UzA2] inc al
+    0x10753c1f [.UzA2] not ecx
+    0x10753c21 [.UzA2] rcl cx, cl
+    0x10753c24 [.UzA2] xor al, 0x8b
+    0x10753c26 [.UzA2] xor ecx, 0x42e471b9
+    0x10753c2c [.UzA2] not ch
+    0x10753c2e [.UzA2] rol cl, 0x41
+    0x10753c31 [.UzA2] sub al, 0x68
+    0x10753c33 [.UzA2] mov cx, dx
+    0x10753c36 [.UzA2] dec ecx
+    0x10753c37 [.UzA2] or ecx, ecx
+    0x10753c39 [.UzA2] xor al, 0xb
+    0x10753c3b [.UzA2] neg al
+    0x10753c3d [.UzA2] clc 
+[K] Geçmiş bölüm dağılımı: {'.UzA2': 25}
+
+[V372] bitti: insn=100,288,060 (512s) crash=None geçiş=0 atlanan-seg=0
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#100,288,060 metin='' — yığın+ring+yazma döküldü (EIP=0x10753c3e ESP=0x002f7a64) ***
+[V385] KOŞU-SONU yazma dökümü: 100,000 kayıt (son insn #100,288,013) → v429f3_son_yazma.json
+[V386] KOŞU-SONU okuma dökümü: 200,000 kayıt (son insn #100,288,033) → v429f3_son_okuma.json
+[V373] sayfa sayaçları: 1520 okunan / 0 yazılan sayfa → v429f3_sayfa_okuma.json
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=100288060 metin=''
+[V373] OEP AVI: olay sonrası .text'e giriş YOK (deşifre tetiklenmedi)
+[V375] API-INSN: 4 çağrı → v429f3_api_insn.json
+[V372] EAX (DllMain dönüş) = 0x000000d7
+[V372] İSTİSNA: dispatch=0 VEH=0 syscall=0
+[V372] BÖLÜM YAZMALARI (DEŞİFRE TESPİTİ): {}
+[V372] son API'ler: ['kernel32.dll!LocalAlloc', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!IsWow64Process']
+[V372g] KARAR PENCERESİ (100M-141.5M) imaj okumaları: {'.retard1': ('32,527 okuma', '16 sayfa')}
+[V372g] en çok okunan 15 sayfa: [('0x1075d000', '15,536'), ('0x10622000', '4,096'), ('0x10623000', '4,096'), ('0x10624000', '4,091'), ('0x10621000', '3,252'), ('0x106f0000', '444'), ('0x10bcb000', '301'), ('0x106f1000', '290'), ('0x10bca000', '141'), ('0x10741000', '135'), ('0x105d1000', '105'), ('0x106a3000', '19'), ('0x106a5000', '14'), ('0x106cf000', '3'), ('0x10748000', '3')]
+[V372f] IAT okuma/hijack olayları (3): [('#58,888', '0x105cd068'), ('#87,850', '0x105cd090'), ('#106,236', '0x105cd090')]
+[V372] otomatik-MAP olayları (139M+): 0 — []
+[V372] KSD okumaları: 0
+[V372] SEH/null-TEB yazmaları: 1 — ilk 15: [('#17,284', '0x0', '0x2f7fb4')]
+[V372] SON 20 talimat:
+    #100,288,040 10b69aa7: sets cl
+    #100,288,041 10b69aaa: xor al, bl
+    #100,288,042 10b69aac: clc 
+    #100,288,043 10b69aad: jmp 0x1076dad0
+    #100,288,044 1076dad0: ror al, 1
+    #100,288,045 1076dad2: jmp 0x10753c1d
+    #100,288,046 10753c1d: inc al
+    #100,288,047 10753c1f: not ecx
+    #100,288,048 10753c21: rcl cx, cl
+    #100,288,049 10753c24: xor al, 0x8b
+    #100,288,050 10753c26: xor ecx, 0x42e471b9
+    #100,288,051 10753c2c: not ch
+    #100,288,052 10753c2e: rol cl, 0x41
+    #100,288,053 10753c31: sub al, 0x68
+    #100,288,054 10753c33: mov cx, dx
+    #100,288,055 10753c36: dec ecx
+    #100,288,056 10753c37: or ecx, ecx
+    #100,288,057 10753c39: xor al, 0xb
+    #100,288,058 10753c3b: neg al
+    #100,288,059 10753c3d: clc 
+[V372] DllMain dönüşü (MAGIC_RET): HAYIR
+[V372] imaj durumu (RSZ=0 bölümleri için sıfırdan-farklı bayt): {'.text': 0, '.rdata': 0, '.data': 0, '.retard0': 4074806, '.retard1': 107, '.reloc': 0, '.rsrc': 0}
+[V372] sonuç: /home/z/my-project/work/v393/v372a_sonuc.json

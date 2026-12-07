@@ -1,0 +1,55 @@
+{
+ "uzunluk": 39494,
+ "gap2_bas": 100506091,
+ "gap3_bas": 101042230,
+ "satir0": {
+  "gap2": {
+   "insn": 100506091,
+   "EAX": "0x1077991d",
+   "ECX": "0x66daaff7",
+   "eip": "0x106141e9"
+  },
+  "gap3": {
+   "insn": 101042230,
+   "EAX": "0x105c69c1",
+   "ECX": "0x1de9e7e4",
+   "eip": "0x106141e9"
+  },
+  "eax3_beklenen_b119_sonu": "0x105c69c1",
+  "eax3_hipotez_uyum": true
+ },
+ "izomorfizm": {
+  "sabit_ihlal": 0,
+  "fark_satir": 9182,
+  "tam_sabit": true
+ },
+ "malzeme": {
+  "boyut": {
+   "satir": 34051,
+   "insn": 101076281,
+   "eip": "0x1059f407",
+   "eip_uyum": true,
+   "ECX": "0xa6f1",
+   "b120_beklenen": "0xa6f1",
+   "ecx_uyum": true
+  },
+  "crc": {
+   "satir": 35750,
+   "insn": 101077980,
+   "eip": "0x106db47f",
+   "eip_uyum": true,
+   "ECX": "0x13668c46",
+   "b120_beklenen": "0x13668c46",
+   "ecx_uyum": true
+  },
+  "taban": {
+   "satir": 39223,
+   "insn": 101081453,
+   "eip": "0x105da89a",
+   "eip_uyum": true,
+   "ECX": "0x10595fb2",
+   "b120_beklenen": "0x10595fb2",
+   "ecx_uyum": true
+  }
+ }
+}

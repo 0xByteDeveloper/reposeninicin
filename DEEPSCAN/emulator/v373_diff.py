@@ -833,6 +833,31 @@ def main():
     # V396: OKU-PENCERE — adres aralığı okumaları (EIP'li; .UzA1 okuyucular için)
     OKP_LO = int(os.environ.get('V373_OKPLO', '0'), 16)
     OKP_HI = int(os.environ.get('V373_OKPHI', '0'), 16)
+    # V407: OKPREG — OKU-PENCERE okumalarında yazmaçları da kaydet (CRC durumu avı)
+    OKPREG = os.environ.get('V373_OKPREG', '0') == '1'
+    # V408: IZP — iz-pencere: OKP okuması (EIP filtreli, insn penceresi) tetikler,
+    # sonraki N talimat TAM yazmaçlarla kaydedilir (xor-anı EBX + vm_yazin + esi avı)
+    IZP = os.environ.get('V373_IZP', '0') == '1'
+    IZP_N = int(os.environ.get('V373_IZPN', '48'))
+    IZP_FROM = int(os.environ.get('V373_IZPFROM', '0'))
+    IZP_TOI = int(os.environ.get('V373_IZPTO', '0'))
+    IZP_EIP_DIS = [int(x, 16) for x in
+                   os.environ.get('V373_IZPEXCL', '0x10721d6d').split(',') if x.strip()]
+    # V409: IZPMAX — iz kaydı üst sınırı (varsayılan 400k; büyük fazlar için artırılır)
+    IZP_MAX = int(os.environ.get('V373_IZPMAX', '400000'))
+    # V407: CRCFETCH — EIP-eşleşmeli veri-okuma kanalı: verilen EIP'lerde (virgülle
+    # ayrılmış hex listesi) imaj-okumaları TÜM yazmaçlarla kaydedilir (adres serbest —
+    # CRC fetch döngüsünün başka bölgelere dağılmış yürüyüşlerini de yakalar)
+    # V407b: CRCFETCH_LO/HI — insn pencere filtresi ( erken-bölge tıkanması dersi:
+    # ilk 6M insn'de 300k fetch doldu; geç-faz yürüyüşü için pencere aç)
+    CRCFETCH_EIP = [int(x, 16) for x in
+                    os.environ.get('V373_CRCFETCH', '').split(',') if x.strip()]
+    CRCFETCH_SET = frozenset(CRCFETCH_EIP)
+    CRCFETCH_ILO = int(os.environ.get('V373_CRCFETCHLO', '0'))
+    CRCFETCH_IHI = int(os.environ.get('V373_CRCFETCHHI', '0'))
+    # V407: CRCWRITE — EIP-eşleşmeli YAZMA kanalı (CRC sonuç deposu [ebp] avı)
+    CRCWRITE_SET = frozenset(int(x, 16) for x in
+                             os.environ.get('V373_CRCWRITE', '').split(',') if x.strip())
     # V396: RING-EIP kapısı — V373_RINGEIP=0 → talimat-başı ring append atlanır
     # (v396 kanal seti ring gerektirmiyor; v395a ring'le deterministik-aynı)
     RINGEIP_ACIK = os.environ.get('V373_RINGEIP', '1') == '1'
@@ -877,6 +902,14 @@ def main():
             'max': HEAPRING_MAX}),
         oku_pencere=[],              # (insn, addr, size, value, eip) — adres-pencereli okumalar
         olay_buf=[],                 # HardError UNICODE_STRING buffer adresleri (V396-4)
+        # V407 kanalları
+        oku_pencere_reg=[],          # (insn, eip, eax,ebx,ecx,edx,esi,edi,ebp,esp) — OKPREG=1
+        crc_fetch=[],                # (insn, eip, addr, size, value, eax,ebx,ecx,edx,esi,edi,ebp) — CRCFETCH
+        crc_write=[],                # (insn, eip, addr, size, value, eax,ebx,ecx,edx,esi,edi,ebp) — CRCWRITE
+        # V408 kanalları
+        izp_iz=[],                   # (insn, eip, eax..esp) — IZP iz-pencere kayıtları (kesintisiz)
+        izp_tetik=[],                # (insn, addr, size) — IZP tetik anları (OKP okuması)
+        izp_kalan=0,                 # kalan iz talimat sayısı
     )
     TRACE_FROM = int(os.environ.get('V373_TRACE_FROM', '0'))   # 0 = kapalı
     # V397: TRACEREG — tam iz satırına yazmaçları ekle (eax ebx ecx edx esi edi esp ebp)
@@ -1067,9 +1100,11 @@ def main():
                     f.write(f"#{n} 0x{a:08x}: {i2.mnemonic} {i2.op_str}\n")
                 except Exception:
                     f.write(f"#{n} 0x{a:08x}: ?\n")
-        # yığın yazma geçmişi (son 60k) — (insn, addr, size, value, eip)
+        # yığın yazma geçmişi (TAM deque — V423-8 dersi: [-60000:] dilimleyicisi
+        # 60.000 sınırını YAZRING env'inden bağımsız uyguluyordu; Y340 teşhisi
+        # ("halka kapasitesi") yanlıştı — deque 800K'ydı, döküm kısılıyordu)
         with open(os.path.join(OUTDIR, f'{TAG}_olay_yazma.json'), 'w') as f:
-            json.dump([(n, hex(a), s, hex(v & 0xFFFFFFFF), hex(e)) for n, a, s, v, e in list(V3['stack_wr'])[-60000:]], f)
+            json.dump([(n, hex(a), s, hex(v & 0xFFFFFFFF), hex(e)) for n, a, s, v, e in list(V3['stack_wr'])], f)
         # V373: yığın OKUMA geçmişi (son 200k — karşılaştırma avı)
         with open(os.path.join(OUTDIR, f'{TAG}_olay_okuma.json'), 'w') as f:
             json.dump([(n, hex(a), hex(v & 0xFFFFFFFF), hex(e)) for n, a, v, e in list(V3['stack_rd'])], f)
@@ -1239,7 +1274,38 @@ def main():
                 _ov = int.from_bytes(bytes(uc.mem_read(address, min(size, 4))), 'little')
             except Exception:
                 _ov = -1
-            V3['oku_pencere'].append((h.insn, address, size, _ov, uc.reg_read(UC_X86_REG_EIP)))
+            _eip_okp = uc.reg_read(UC_X86_REG_EIP)
+            V3['oku_pencere'].append((h.insn, address, size, _ov, _eip_okp))
+            # V407: OKPREG — pencere okumasının yazmaç anlık görüntüsü (CRC durumu)
+            if OKPREG and len(V3['oku_pencere_reg']) < 200_000:
+                V3['oku_pencere_reg'].append((h.insn, _eip_okp,
+                    uc.reg_read(UC_X86_REG_EAX), uc.reg_read(UC_X86_REG_EBX),
+                    uc.reg_read(UC_X86_REG_ECX), uc.reg_read(UC_X86_REG_EDX),
+                    uc.reg_read(UC_X86_REG_ESI), uc.reg_read(UC_X86_REG_EDI),
+                    uc.reg_read(UC_X86_REG_EBP), uc.reg_read(UC_X86_REG_ESP)))
+            # V408: IZP — iz-pencere tetiği (EIP-filtreli; CRC fetch'i dışla)
+            if IZP and _eip_okp not in IZP_EIP_DIS \
+                    and (not IZP_FROM or IZP_FROM <= h.insn) \
+                    and (not IZP_TOI or h.insn <= IZP_TOI) \
+                    and len(V3['izp_iz']) < IZP_MAX:
+                V3['izp_kalan'] = max(V3['izp_kalan'], IZP_N)
+                V3['izp_tetik'].append((h.insn, address, size))
+        # V407: CRCFETCH — EIP-eşleşmeli imaj-okuma kanalı (CRC fetch / tanımlayıcı yükü)
+        if CRCFETCH_SET and BASE <= address < BASE + 0xC100000 \
+                and len(V3['crc_fetch']) < 2_000_000 \
+                and (not CRCFETCH_ILO or CRCFETCH_ILO <= h.insn) \
+                and (not CRCFETCH_IHI or h.insn <= CRCFETCH_IHI):
+            _eip_cf = uc.reg_read(UC_X86_REG_EIP)
+            if _eip_cf in CRCFETCH_SET:
+                try:
+                    _cv = int.from_bytes(bytes(uc.mem_read(address, min(size, 4))), 'little')
+                except Exception:
+                    _cv = -1
+                V3['crc_fetch'].append((h.insn, _eip_cf, address, size, _cv,
+                    uc.reg_read(UC_X86_REG_EAX), uc.reg_read(UC_X86_REG_EBX),
+                    uc.reg_read(UC_X86_REG_ECX), uc.reg_read(UC_X86_REG_EDX),
+                    uc.reg_read(UC_X86_REG_ESI), uc.reg_read(UC_X86_REG_EDI),
+                    uc.reg_read(UC_X86_REG_EBP)))
         # V373: yığın 4-bayt okuma kaydı (rolling — karşılaştırma avı)
         if 0x2f6000 <= address < 0x2f8000 and size == 4:
             try:
@@ -1316,6 +1382,23 @@ def main():
                 ('.UzA1', 0x505000, 0x506000), ('.UzA2', 0x506000, 0xbf7000)]
 
     def on_wr(uc, access, address, size, value, ud):
+        # V407: CRCWRITE — EIP-eşleşmeli yazma kanalı (CRC sonuç deposu)
+        if CRCWRITE_SET and len(V3['crc_write']) < 100_000:
+            _eip_cw = uc.reg_read(UC_X86_REG_EIP)
+            if _eip_cw in CRCWRITE_SET:
+                V3['crc_write'].append((h.insn, _eip_cw, address, size,
+                                        value & 0xFFFFFFFF,
+                    uc.reg_read(UC_X86_REG_EAX), uc.reg_read(UC_X86_REG_EBX),
+                    uc.reg_read(UC_X86_REG_ECX), uc.reg_read(UC_X86_REG_EDX),
+                    uc.reg_read(UC_X86_REG_ESI), uc.reg_read(UC_X86_REG_EDI),
+                    uc.reg_read(UC_X86_REG_EBP)))
+        # V405: TRACEDUMP — senaryo izi: yazmalar (değer + boyut)
+        try:
+            _trw = HOST['trace'] if HOST.get('aktif') else None
+            if _trw is not None and _trw['on'] and len(_trw['wr']) < 300000:
+                _trw['wr'].append((h.insn, address, size, value & 0xFFFFFFFF))
+        except Exception:
+            pass
         # V396: YAZ-PENCERE (insn aralığı, adres sınırsız)
         if YAZP_LO and YAZP_LO <= h.insn <= YAZP_HI and len(V3['yaz_pencere']) < 2_000_000:
             V3['yaz_pencere'].append((h.insn, address, size, value & 0xFFFFFFFF,
@@ -1559,10 +1642,36 @@ def main():
                         return s if s and all(31 < ord(c) < 127 for c in s) else None
                     s0 = _str_oku(_args[0]) if _args else None
                     s1 = _str_oku(_args[1]) if len(_args) > 1 else None
+                    # V404: arg0 ham baytları (şifreli/çözülmemiş isim tamponu görünür olsun)
+                    _hex0 = ''
+                    if _args and 0x1000 < _args[0] < 0xF0000000:
+                        try:
+                            _hex0 = bytes(uc.mem_read(_args[0], 24)).hex()
+                        except Exception:
+                            _hex0 = '(okunamadi)'
                     esp_deger = uc.reg_read(UC_X86_REG_ESP)
-                    V3['namelog_kayit'].append((h.insn, ent[0], _args, s0, s1, esp_deger))
+                    # V405: FN1DUMP — senaryo içindeki çağrıda TAM 260-bayt arg0
+                    # (fn1 isim-tamponu: çözülmüş isim + kuyruk) + senaryo atfı
+                    _hex260 = ''
+                    _hex260b = ''
+                    _sen_ad = ''
+                    if _args and 0x1000 < _args[0] < 0xF0000000 and HOST.get('aktif'):
+                        try:
+                            _hex260 = bytes(uc.mem_read(_args[0], 260)).hex()
+                        except Exception:
+                            _hex260 = ''
+                        _sen_ad = (HOST['senaryolar'][HOST['idx']].get('ad', '')
+                                   if 0 <= HOST['idx'] < len(HOST['senaryolar']) else '')
+                    # V406: args[1] tamponu da dök (GPA: arg0=handle, arg1=isim!)
+                    if len(_args) > 1 and 0x1000 < _args[1] < 0xF0000000 and HOST.get('aktif'):
+                        try:
+                            _hex260b = bytes(uc.mem_read(_args[1], 260)).hex()
+                        except Exception:
+                            _hex260b = ''
+                    V3['namelog_kayit'].append((h.insn, ent[0], _args, s0, s1,
+                                                esp_deger, _hex0, _hex260, _sen_ad, _hex260b))
                     log_yaz(f"[V376-NAME] #{h.insn:,} {ent[0]} s0={s0!r} s1={s1!r} "
-                            f"arg0={_args[0]:#x}" if _args else f"[V376-NAME] #{h.insn:,} {ent[0]}")
+                            f"arg0={_args[0]:#x} hex0={_hex0} sen={_sen_ad}" if _args else f"[V376-NAME] #{h.insn:,} {ent[0]}")
                 except Exception as _e:
                     log_yaz(f"[V376-NAME] hata: {_e}")
         return _orig_disp2(uc, addr)
@@ -1589,11 +1698,15 @@ def main():
     ISIM_SAYFA = {}      # sayfa → [(lo, hi, ad), ...] — 521 isim yuvası
     if V388_HOST:
         try:
-            _env = json.load(open('/home/z/my-project/download/mob_isim_envanteri.json'))
+            # V407: V388_ISIMENV — envanter dosyası seçilebilir (SING koşuları için)
+            _isim_yol = os.environ.get(
+                'V388_ISIMENV', '/home/z/my-project/download/mob_isim_envanteri.json')
+            _env = json.load(open(_isim_yol))
             for (_a, _bolum, _ad, _uz) in _env:
                 _lo, _hi = int(_a, 16), int(_a, 16) + _uz
                 ISIM_SAYFA.setdefault(_lo >> 12, []).append((_lo, _hi, _ad))
-            log_yaz(f"[V388] isim envanteri: {len(_env)} yuva / {len(ISIM_SAYFA)} sayfa izlemeye alındı")
+            log_yaz(f"[V388] isim envanteri ({os.path.basename(_isim_yol)}): "
+                    f"{len(_env)} yuva / {len(ISIM_SAYFA)} sayfa izlemeye alındı")
         except Exception as _e:
             log_yaz(f"[V388] isim envanteri hatası: {_e}")
         try:
@@ -1657,7 +1770,26 @@ def main():
                        ('edi', UC_X86_REG_EDI), ('edx', UC_X86_REG_EDX)):
             if s.get(_r):
                 uc.reg_write(_k, int(s[_r], 16))
-        uc.reg_write(UC_X86_REG_EBP, vip)
+        # V405: push_ret — yapay-çağrı senaryoları: dönüş adresi olarak mini-host
+        # sayfa-başını yığına it (fn1 RET'i → senaryo TEMİZ biter; null-gezinti yok)
+        if s.get('push_ret'):
+            _esp = uc.reg_read(UC_X86_REG_ESP) - 4
+            uc.reg_write(UC_X86_REG_ESP, _esp)
+            uc.mem_write(_esp, struct.pack('<I', HOST['sayfa'][0]))
+        # V406: yaz — senaryo-başı adres←dword yazımları (sahte çağrı-çerçevesi:
+        # GPA-thunk [ebp+0xc]=isim-işaretçisi gibi yığın-argümanlı sözleşmeler)
+        for _ya, _yv in (s.get('yaz') or []):
+            uc.mem_write(int(_ya, 16), struct.pack('<I', int(_yv, 16)))
+        # V405: senaryo-bazlı butce override (fn1 süpürmesi kısa, fn2 uzun)
+        try:
+            HOST['butce'] = int(s.get('butce') or V388_BUTCE)
+        except Exception:
+            HOST['butce'] = V388_BUTCE
+        # V405: TRACEDUMP — senaryo-bazlı iz (EIP dizisi + yazmalar + yazmaç örnekleri)
+        HOST['trace'] = dict(eip=[], wr=[], regs=[], on=bool(s.get('trace'))) \
+            if s.get('trace') else None
+        # V406: ebp override (GPA-thunk gibi ebp-çerçeveli sözleşmeler; varsayılan vip)
+        uc.reg_write(UC_X86_REG_EBP, int(s['ebp'], 16) if s.get('ebp') else vip)
         uc.reg_write(UC_X86_REG_EIP, vip)
         HOST.update(aktif=True, idx=idx, insn=0, eip_set=set(), harita=[],
                     anlik=dict(bas_insn=h.insn, bas_t=time.time(), isim_okuma=[],
@@ -1689,6 +1821,20 @@ def main():
             except Exception:
                 pass
         HOST['harita'] = []
+        # V405: TRACEDUMP — senaryo izini dosyala (artımlı: süreç ölürse iz kalır)
+        _tr = HOST.get('trace')
+        if _tr is not None and (_tr['eip'] or _tr['wr']):
+            try:
+                json.dump(dict(
+                    ad=s.get('ad'), vip=s.get('vip'), insn=HOST['insn'],
+                    eip=[(_n, hex(_a)) for (_n, _a) in _tr['eip']],
+                    wr=[(_n, hex(_a), _sz, hex(_v)) for (_n, _a, _sz, _v) in _tr['wr']],
+                    regs=[tuple(hex(_x) for _x in _r) for _r in _tr['regs']]),
+                    open(os.path.join(OUTDIR, f'{TAG}_trace_{s.get("ad", HOST["idx"])}.json'), 'w'))
+                log_yaz(f"[V405] TRACE yazildi ({s.get('ad')}): {len(_tr['eip']):,} eip "
+                        f"· {len(_tr['wr']):,} yazma · {len(_tr['regs'])} yazmac-örnek")
+            except Exception as _e:
+                log_yaz(f"[V405] TRACE yazma hatasi: {_e}")
         kayit = dict(idx=HOST['idx'], ad=s.get('ad'), tip=s.get('tip'), vip=s.get('vip'),
                      neden=neden, insn=HOST['insn'], bas_insn=a.get('bas_insn'),
                      son_insn=h.insn,
@@ -1703,6 +1849,19 @@ def main():
         log_yaz(f"[V388] ■ bitti: {s.get('ad')} · {neden} · {HOST['insn']:,} insn · "
                 f"isim-oku {kayit['isim_okuma_say']} · mod-oku {kayit['mod_okuma']} · "
                 f"EIP çeşit {kayit['eip_cesit']}")
+        # V404: EIPDUMP — senaryonun tekil EIP kümesini dosyaya dök
+        if os.environ.get('V404_EIPDUMP', '0') == '1' and HOST['eip_set']:
+            try:
+                _mevcut = {}
+                _yol = os.path.join(OUTDIR, f'{TAG}_host_eips.json')
+                if os.path.exists(_yol):
+                    _mevcut = json.load(open(_yol))
+                _mevcut[s.get('ad', str(HOST['idx']))] = dict(
+                    vip=s.get('vip'), insn=HOST['insn'], adet=len(HOST['eip_set']),
+                    eipler=sorted(hex(e) for e in HOST['eip_set']))
+                json.dump(_mevcut, open(_yol, 'w'), indent=1)
+            except Exception as _e:
+                log_yaz(f"[V404] EIPDUMP hatasi: {_e}")
         host_rapor_yaz()          # artımlı — süreç ölürse veri kalır
         HOST['aktif'] = False
         if HOST['idx'] + 1 >= len(HOST['senaryolar']):
@@ -1712,7 +1871,30 @@ def main():
         else:
             host_senaryo_baslat(uc, HOST['idx'] + 1)
 
+    # V429: REGPIN ayrıştırma (kanca gövdesinden önce — boş sözlük = etkisiz)
+    # biçim: 'REG@insn=0xDEGER[,REG@insn=0xDEGER]' — ilgili talimat yürütülmeden
+    # yazmaca deger yazılır (ampirik üretici-F örnekleme kanalı — V429-2).
+    REGPIN_KALAN = {}
+    for _par in os.environ.get('V373_REGPIN', '').split(','):
+        if '@' in _par and '=' in _par:
+            _r, _geri = _par.split('@', 1)
+            _n, _v = _geri.split('=', 1)
+            REGPIN_KALAN[(_r.strip().upper(), int(_n))] = int(_v, 0)
+    _REGPIN_UC = {}
+
     def cb(uc, addr, size, ud):
+        # V429: REGPIN — ilgili talimat yürütülmeden yazmaca deger yaz
+        if REGPIN_KALAN:
+            _anahtar = ('EAX', h.insn)
+            if _anahtar in REGPIN_KALAN:
+                _v = REGPIN_KALAN.pop(_anahtar)
+                uc.reg_write(UC_X86_REG_EAX, _v)
+                log_yaz(f"[V429-REGPIN] #{h.insn:,} 0x{addr:08x}: EAX←0x{_v:08x}")
+            _anahtar = ('ECX', h.insn)
+            if _anahtar in REGPIN_KALAN:
+                _v = REGPIN_KALAN.pop(_anahtar)
+                uc.reg_write(UC_X86_REG_ECX, _v)
+                log_yaz(f"[V429-REGPIN] #{h.insn:,} 0x{addr:08x}: ECX←0x{_v:08x}")
         iz['ring'].append((h.insn, addr))
         if len(iz['ring']) > 400:
             iz['ring'].pop(0)
@@ -1726,6 +1908,25 @@ def main():
                     _top = (0, 0, 0, 0)
                 HOST['sozlesme'] = dict(insn=h.insn, **{k: hex(v) for k, v in regs.items()},
                                         yigin=[hex(x) for x in _top])
+                # V404: WLDUMP — el-sıkıŞma anında iş-listesi + yığın dökümü
+                if os.environ.get('V404_WLDUMP', '0') == '1':
+                    try:
+                        _wl = {}
+                        _edi = regs['EDI']
+                        for _k in range(24):
+                            _wl[f'[EDI+{_k*4}]'] = hex(struct.unpack('<I', bytes(uc.mem_read(_edi + _k * 4, 4)))[0])
+                        _st = {}
+                        for _k in range(24):
+                            _st[f'[ESP+{_k*4}]'] = hex(struct.unpack('<I', bytes(uc.mem_read(regs['ESP'] + _k * 4, 4)))[0])
+                        _kasab = _edi & ~0xF
+                        _kasa = [hex(struct.unpack('<I', bytes(uc.mem_read(a, 4)))[0])
+                                 for a in range(_kasab - 0x40, _kasab + 0x100, 4)]
+                        json.dump(dict(edi=hex(_edi), esp=hex(regs['ESP']), islistesi=_wl,
+                                       yigin=_st, kasa=_kasa),
+                                  open(os.path.join(OUTDIR, f'{TAG}_host_wl.json'), 'w'), indent=1)
+                        log_yaz(f"[V404] WLDUMP yazildi: {TAG}_host_wl.json (EDI=0x{_edi:08x})")
+                    except Exception as _e:
+                        log_yaz(f"[V404] WLDUMP hatasi: {_e}")
                 HOST['snapshot'] = host_snapshot_al(uc)
                 HOST['basladi'] = True
                 log_yaz(f"[V388] ★ EL-SIKIŞMA YAKALANDI @insn#{h.insn:,}: "
@@ -1741,8 +1942,18 @@ def main():
                 HOST['insn'] += 1
                 if HOST['eip_set'] is not None:
                     HOST['eip_set'].add(addr)
-                if HOST['insn'] >= V388_BUTCE or (time.time() - HOST['anlik']['bas_t']) > V388_SURE:
-                    host_senaryo_bitir(uc, 'butce' if HOST['insn'] >= V388_BUTCE else 'sure')
+                # V405: TRACEDUMP — EIP dizisi + her 64 talimatta yazmaç örneği
+                _tr = HOST.get('trace')
+                if _tr is not None and _tr['on']:
+                    if len(_tr['eip']) < 250000:
+                        _tr['eip'].append((HOST['insn'], addr))
+                    if HOST['insn'] % 64 == 0 and len(_tr['regs']) < 4000:
+                        _tr['regs'].append((HOST['insn'],) + tuple(
+                            uc.reg_read(_REGMAP32[_r]) for _r in
+                            ('EAX', 'EBX', 'ECX', 'EDX', 'ESI', 'EDI', 'EBP', 'ESP')))
+                if HOST['insn'] >= HOST.get('butce', V388_BUTCE) \
+                   or (time.time() - HOST['anlik']['bas_t']) > V388_SURE:
+                    host_senaryo_bitir(uc, 'butce' if HOST['insn'] >= HOST.get('butce', V388_BUTCE) else 'sure')
                     return
         # V383: rdtsc-değer kancası (32-bit taraf) — önceki talimat rdtsc ise EAX/EDX yakala
         if IMGDUMP and h.insn in IMGDUMP and h.insn not in V3.get('imgdump_yapildi', set()):
@@ -1884,6 +2095,14 @@ def main():
                         log_yaz(f"[V373] *** OEP ADAYI: 0x{addr:08x} (RVA 0x{_r:06x}) "
                                 f"@insn#{h.insn:,} — olay sonrası İLK .text kodu! ***")
                     break
+        # V408: IZP — iz-pencere kaydı (tetikten sonraki N talimat, tam yazmaçlar)
+        if IZP and V3['izp_kalan'] > 0 and len(V3['izp_iz']) < IZP_MAX:
+            V3['izp_kalan'] -= 1
+            V3['izp_iz'].append((h.insn, addr,
+                uc.reg_read(UC_X86_REG_EAX), uc.reg_read(UC_X86_REG_EBX),
+                uc.reg_read(UC_X86_REG_ECX), uc.reg_read(UC_X86_REG_EDX),
+                uc.reg_read(UC_X86_REG_ESI), uc.reg_read(UC_X86_REG_EDI),
+                uc.reg_read(UC_X86_REG_EBP), uc.reg_read(UC_X86_REG_ESP)))
         # V374e: DEĞER-İZLEME — izlenen değer yazmaçlarda göründü mü? (ilk doğuş anı avı)
         if VALWATCH and len(V3.setdefault('valwatch', [])) < VALWATCH_MAX:
             _vw = {k: uc.reg_read(getattr(sys.modules['unicorn.x86_const'], f'UC_X86_REG_{k}'))
@@ -2358,6 +2577,33 @@ def main():
         json.dump([(n, hex(a), s, hex(v), hex(e)) for n, a, s, v, e in V3['oku_pencere']],
                   open(os.path.join(OUTDIR, f'{TAG}_oku_pencere.json'), 'w'))
         log_yaz(f"[V396] OKU-PENCERE: {len(V3['oku_pencere'])} okuma → {TAG}_oku_pencere.json")
+    # V407: OKPREG + CRCFETCH dökümleri
+    if V3['oku_pencere_reg']:
+        json.dump([(n, hex(e), *[hex(x) for x in r])
+                   for (n, e, *r) in V3['oku_pencere_reg']],
+                  open(os.path.join(OUTDIR, f'{TAG}_oku_pencere_reg.json'), 'w'))
+        log_yaz(f"[V407] OKPREG: {len(V3['oku_pencere_reg'])} yazmaçlı okuma "
+                f"→ {TAG}_oku_pencere_reg.json")
+    if V3['crc_fetch']:
+        json.dump([(n, hex(e), hex(a), s, hex(v), *[hex(x) for x in r])
+                   for (n, e, a, s, v, *r) in V3['crc_fetch']],
+                  open(os.path.join(OUTDIR, f'{TAG}_crc_fetch.json'), 'w'))
+        log_yaz(f"[V407] CRCFETCH: {len(V3['crc_fetch'])} yakalama → {TAG}_crc_fetch.json")
+    if V3['crc_write']:
+        json.dump([(n, hex(e), hex(a), s, hex(v), *[hex(x) for x in r])
+                   for (n, e, a, s, v, *r) in V3['crc_write']],
+                  open(os.path.join(OUTDIR, f'{TAG}_crc_write.json'), 'w'))
+        log_yaz(f"[V407] CRCWRITE: {len(V3['crc_write'])} yakalama → {TAG}_crc_write.json")
+    # V408: IZP dökümleri (iz-pencere: tetik anları + kesintisiz talimat izleri)
+    if V3['izp_tetik']:
+        json.dump([(n, hex(a), s) for (n, a, s) in V3['izp_tetik']],
+                  open(os.path.join(OUTDIR, f'{TAG}_izp_tetik.json'), 'w'))
+        log_yaz(f"[V408] IZP-TETİK: {len(V3['izp_tetik'])} tetik → {TAG}_izp_tetik.json")
+    if V3['izp_iz']:
+        json.dump([(n, hex(e), *[hex(x) for x in r])
+                   for (n, e, *r) in V3['izp_iz']],
+                  open(os.path.join(OUTDIR, f'{TAG}_izp_iz.json'), 'w'))
+        log_yaz(f"[V408] IZP-İZ: {len(V3['izp_iz'])} talimat izi → {TAG}_izp_iz.json")
     if V3['olay_buf']:
         json.dump(V3['olay_buf'], open(os.path.join(OUTDIR, f'{TAG}_olay_buf.json'), 'w'))
         log_yaz(f"[V396] OLAY-BUF: {len(V3['olay_buf'])} UNICODE_STRING → {TAG}_olay_buf.json")

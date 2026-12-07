@@ -1,0 +1,74 @@
+{
+ "add_siteleri": {
+  "0x106fb6d6": {
+   "uyum": 82,
+   "toplam": 82,
+   "istisna_ornek": []
+  },
+  "0x1060afea": {
+   "uyum": 83,
+   "toplam": 83,
+   "istisna_ornek": []
+  },
+  "0x105d44ad": {
+   "uyum": 82,
+   "toplam": 82,
+   "istisna_ornek": []
+  },
+  "0x1054763d": {
+   "uyum": 77,
+   "toplam": 77,
+   "istisna_ornek": []
+  },
+  "0x10543449": {
+   "uyum": 76,
+   "toplam": 76,
+   "istisna_ornek": []
+  },
+  "0x1077542c": {
+   "uyum": 76,
+   "toplam": 76,
+   "istisna_ornek": []
+  },
+  "0x105ebafc": {
+   "uyum": 76,
+   "toplam": 76,
+   "istisna_ornek": []
+  },
+  "0x10b79f82": {
+   "uyum": 67,
+   "toplam": 67,
+   "istisna_ornek": []
+  },
+  "0x10b6283d": {
+   "uyum": 61,
+   "toplam": 61,
+   "istisna_ornek": []
+  }
+ },
+ "toplam": {
+  "uyum": 680,
+  "toplam": 680
+ },
+ "bl_degisim_satiri": 55179,
+ "ebp_delta_dagilimi": {
+  "0": 1610682,
+  "-4": 14734,
+  "4": 10706,
+  "-1": 4430,
+  "1": 2219,
+  "-2": 1125,
+  "2": 761,
+  "1852454": 26
+ },
+ "esi_delta_dagilimi": {
+  "0": 1601992,
+  "4": 25329,
+  "1": 11858,
+  "-4": 3036,
+  "-2": 408,
+  "2": 407,
+  "-279580530": 126,
+  "279579940": 126
+ }
+}
