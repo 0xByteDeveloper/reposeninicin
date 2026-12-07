@@ -1,0 +1,37 @@
+motor: MOB imajı · overlay 0x10be804f→0x09 YALNIZ fetch kanalı
+yazma olayı (8M koşusu): 60,000 · okuma olayı (16M koşusu): 126,532
+tohum: yazma-tekrarı 193 bayt · okuma-ilk 283 bayt · 1 sn
+iz: 8,000,000 satır atlandı → #N0 (eip=0x105813d1) · 16 sn
+#8,999,999 · eşleşme 1,000,000 · sapma 0 · commit 360 · 72 sn
+#9,999,999 · eşleşme 2,000,000 · sapma 0 · commit 695 · 128 sn
+#10,999,999 · eşleşme 3,000,000 · sapma 0 · commit 1260 · 184 sn
+#11,999,999 · eşleşme 4,000,000 · sapma 0 · commit 1530 · 241 sn
+#12,999,999 · eşleşme 5,000,000 · sapma 0 · commit 2085 · 292 sn
+#13,999,999 · eşleşme 6,000,000 · sapma 0 · commit 2520 · 332 sn
+#14,999,999 · eşleşme 7,000,000 · sapma 0 · commit 2970 · 374 sn
+FAZ-1 bitti: 7,999,999 talimat · eşleşme 7,999,999 · beklenen commit 37 crc + 37 ffbc · 415 sn
+
+===== SONUÇ (432 sn · faz-1 7,999,999 + faz-2 600,001 talimat) =====
+  8-M     : 1,000,000/1,000,000 birebir
+  9-M     : 1,000,000/1,000,000 birebir
+  10-M    : 1,000,000/1,000,000 birebir
+  11-M    : 1,000,000/1,000,000 birebir
+  12-M    : 1,000,000/1,000,000 birebir
+  13-M    : 1,000,000/1,000,000 birebir
+  14-M    : 1,000,000/1,000,000 birebir
+  15-M    : 999,999/999,999 birebir
+API kapısı: 0 (beklenen 0) · rdtsc: 0 (beklenen 0) · fs-TEB: 0 · tohum-boşluğu: 7
+çözümsüz sapma: 0 · kod-fark adayı: 0
+
+BÖLGE COMMIT DOĞRULAMASI (29-65 beklenir):
+  crc: 37/37 · ffbc dizisi eşleşti: True
+  v422_3b tablosuyla çapraz: True
+
+FAZ-1 SON (@#16M öncesi durum): {'ecx': 3738078114, 'eax': 274647562, 'edx': 4563, 'eip': 275914111, 'insn': 15999999}
+FAZ-2 SERBEST-KOŞU: commit [(16073007, 2641242733), (16212490, 1463099545), (16281061, 1673633628), (16321584, 3530616867), (16576795, 2789052752)] · ffbc [16073118, 16212601, 16281172, 16321695, 16576906]
+  döngü-A yürüyüş-başları: [(16000010, 274647563, 4562), (16112501, 280732168, 6249), (16251984, 274422639, 1817), (16320555, 275530498, 64)]
+  BÖLGE-66 TESTİ: {'commit_insn': 16073007, 'crc': '0x9d6e2a6d', 'ongoru_crc': '0x9d6e2a6d', 'ongoru_insn': 16073007, 'crc_eslesti': True, 'insn_farki': 0}
+  bölge-67 commit (bonus): {'commit_insn': 16212490, 'crc': '0x57352099'}
+  bölge-67 yürüyüş-başı: {'yuruyus_basi': 16112501, 'taban': '0x10bba208', 'boyut': 6249}
+  serbest-koşu hata: []
+→ v423_1a_mob_8m16m.json
