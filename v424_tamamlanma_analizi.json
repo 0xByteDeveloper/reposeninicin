@@ -9,7 +9,7 @@
   "v423": 86.0,
   "v424": 87.4,
   "bilesen_degisim": {
-   "vm_emulasyon": "100\u2192100 (doygun: 0-16M u\u00e7tan uca; 16M-32M art\u0131k TAL\u0130MAT-d\u00fczeyi do\u011fruland\u0131 \u2014 16.000.000/16.000.000)",
+   "vm_emulasyon": "100\u2192100 (doygun: 0-16M u\u00e7tan uca; 16M-32M art\u0131k TAL\u0130MAT-d\u00fczeyi do\u011fruland\u0131 \u2014 15.999.999/15.999.999, #16.000.001-#31.999.999)",
    "atif": "99\u2192100 (b\u00f6lge envanteri 110 iz-kan\u0131tl\u0131; b84-b100 zemin testiyle \u0130Z ZEM\u0130NL\u0130; birle\u015fik \u00f6z-checksum yasas\u0131 b1-b110; sonlanma 5 nokta; y\u00fcr\u00fcy\u00fc\u015f-h\u0131z\u0131 yasas\u0131 16,1 talimat/bayt)",
    "statik_uretim": "93\u219294 (\u00f6nc\u00fcl faz b1-b28 statik haritas\u0131 28/28 \u2014 y\u00fck-do\u011frama s\u0131n\u0131flamas\u0131 ko\u015funun TAMAMINI kapsar; b111 \u00f6ng\u00f6r\u00fc kanal\u0131)"
   }

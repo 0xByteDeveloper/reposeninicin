@@ -1670,7 +1670,7 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
 - YÜRÜYÜŞ HIZI YASASI (Y355): ~16,1 talimat/bayt → b111 ÖNGÖRÜSÜ:
   @#97.338.939, crc 0x87dc6c02 (taban 0x10ba5fbf, 44.553 bayt) —
   bütçe 238.939 talimat kısa kaldı (kesilme nedeni nicelleşti).
-- MOB 16M-32M İZ-SÜRÜLÜ EMÜLASYON: 16.000.000/16.000.000 birebir
+- MOB 16M-32M İZ-SÜRÜLÜ EMÜLASYON: 15.999.999/15.999.999 birebir (sapma 0 · #16.000.001-#31.999.999)
   (sapma 0 · 2013 sn) · commit 18/18 · ffbc ✓ · v423_1e çapraz ✓ ·
   FAZ-1 SON = 32M izinin son satırıyla birebir (ecx 0xdae64229).
 - SING rdtsc İŞLEVSEL SINIFLANDIRMASI: 4 blok — 2 işlevsel (TSC→ bellek

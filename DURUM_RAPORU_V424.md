@@ -86,7 +86,7 @@ karşılaştırılır (sıfır fark beklenir).
 32M izi GitHub ham arşivinden geri yüklendi (4 parça bayt-bayt);
 v424_2b #16.000.001'den #31.999.999'a iz-sürülı emülasyon:
 
-- **16.000.000/16.000.000 birebir · sapma 0** (2013 sn) — serbest-koşu
+- **15.999.999/15.999.999 birebir · sapma 0** (2013 sn — #16.000.001-#31.999.999) — serbest-koşu
   eşdeğerliği (Y345) artık TALİMAT-düzeyinde doğrulandı.
 - Commit 18/18 eşleşti (b66-b83) · ffbc ✓ · v423_1e çapraz ✓.
 - **FAZ-1 SON = 32M izinin son satırıyla birebir:** insn 31.999.999 ·
