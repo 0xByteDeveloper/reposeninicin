@@ -1,0 +1,184 @@
+{
+ "kaynak": "v421s5_olay_yazma.json \u00b7 dispatch 0x2f6de8 \u00b7 pencere #139,660,645-#140,337,998",
+ "olay": 10135,
+ "imaj_ici": 7317,
+ "govdeler": [
+  {
+   "uzunluk": 3,
+   "tekrar": 21,
+   "motif": [
+    "0x10ab1bcb",
+    "0x105c0c0b",
+    "0x10aecb0b"
+   ]
+  },
+  {
+   "uzunluk": 5,
+   "tekrar": 25,
+   "motif": [
+    "0x1077bdab",
+    "0x10758a52",
+    "0x10519296",
+    "0x105c7477",
+    "0x10566b43"
+   ]
+  },
+  {
+   "uzunluk": 2,
+   "tekrar": 31,
+   "motif": [
+    "0x10603d65",
+    "0x1077bdab"
+   ]
+  },
+  {
+   "uzunluk": 2,
+   "tekrar": 30,
+   "motif": [
+    "0x10ad7031",
+    "0x10536807"
+   ]
+  },
+  {
+   "uzunluk": 4,
+   "tekrar": 23,
+   "motif": [
+    "0x105c0c0b",
+    "0x10aecb0b",
+    "0x1055f930",
+    "0x10596f71"
+   ]
+  },
+  {
+   "uzunluk": 3,
+   "tekrar": 22,
+   "motif": [
+    "0x1058af2a",
+    "0x1057cb56",
+    "0x10b36c5f"
+   ]
+  }
+ ],
+ "ana_govde": {
+  "uzunluk": 5,
+  "tam_eslesme": 25,
+  "tur_araligi_dagilimi": {
+   "21": 12,
+   "400": 5,
+   "490": 4,
+   "525": 2,
+   "576": 1
+  },
+  "harita": [
+   {
+    "sira": 0,
+    "hedef": "0x1077bdab",
+    "bolum": ".UzA2",
+    "ofset": "0x77bdab",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "pencerede_toplam_dispatch": 47,
+    "govdede_tekrar": 1
+   },
+   {
+    "sira": 1,
+    "hedef": "0x10758a52",
+    "bolum": ".UzA2",
+    "ofset": "0x758a52",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "pencerede_toplam_dispatch": 53,
+    "govdede_tekrar": 1
+   },
+   {
+    "sira": 2,
+    "hedef": "0x10519296",
+    "bolum": ".UzA2",
+    "ofset": "0x519296",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "pencerede_toplam_dispatch": 40,
+    "govdede_tekrar": 1
+   },
+   {
+    "sira": 3,
+    "hedef": "0x105c7477",
+    "bolum": ".UzA2",
+    "ofset": "0x5c7477",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "pencerede_toplam_dispatch": 46,
+    "govdede_tekrar": 1
+   },
+   {
+    "sira": 4,
+    "hedef": "0x10566b43",
+    "bolum": ".UzA2",
+    "ofset": "0x566b43",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "pencerede_toplam_dispatch": 40,
+    "govdede_tekrar": 1
+   }
+  ]
+ },
+ "cevrim_disi": {
+  "olay": 7192,
+  "benzersiz": 662,
+  "en_cok": [
+   [
+    "0x10b93c5c",
+    66
+   ],
+   [
+    "0x1055f930",
+    60
+   ],
+   [
+    "0x10595ea3",
+    58
+   ],
+   [
+    "0x10ad7031",
+    57
+   ],
+   [
+    "0x10b486e8",
+    57
+   ],
+   [
+    "0x10ab1bcb",
+    55
+   ],
+   [
+    "0x105ffcf4",
+    54
+   ],
+   [
+    "0x105e3520",
+    54
+   ],
+   [
+    "0x10acfa45",
+    53
+   ],
+   [
+    "0x105c0c0b",
+    52
+   ]
+  ],
+  "govde_sonrasi_ofset_dagilimi": {
+   "5": 25,
+   "6": 25,
+   "7": 25,
+   "8": 25,
+   "9": 25,
+   "10": 25,
+   "11": 25,
+   "12": 25,
+   "13": 25,
+   "14": 25
+  }
+ },
+ "yorum": {
+  "govde_uzunlugu": 5,
+  "tam_tur": 0,
+  "sapmali_tur": 24,
+  "not": "tur aral\u0131\u011f\u0131 > g\u00f6vde uzunlu\u011fu \u2192 araya \u00e7evrim-d\u0131\u015f\u0131 dispatch girmi\u015f (VM ko\u015fullu dallanmas\u0131); = ise saf tekrar"
+ }
+}

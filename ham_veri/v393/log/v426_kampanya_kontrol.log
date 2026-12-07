@@ -1,0 +1,37 @@
+iniş adımı: 517 · model 818/818 (v417_3a)
+EBP giriş serisi izle birebir: True (819/819 beklenir)
+atfüzyon uzayı: 2606 bayt · hedef k=0x0702c7c1
+VAdim derleniyor...
+  819 adım · 0 sn
+derleyici↔skalar: 0 uyumsuzluk (0 olmalı) · 1 sn
+aday: 664530 (1-bayt)
+
+yamasız vektör yürüyüşü: k=0x8128c1fc (✓)
+s1 POZİTİF KONTROL: k=0x031244e6 (0x031244e6 beklenir) ✓
+s2 POZİTİF KONTROL: k=0xd2de0f0d (0xd2de0f0d beklenir) ✓
+
+TARAMA-A (budasız — saf Δk sınıf kapanışı)...
+  17 sn · bitiş 664530 · HIT 0
+TARAMA-B (iniş-budalı — yürüyüş-yasal alt küme)...
+  0 sn · inişte ölen 661178 · bitiş 3352 · HIT 0
+
+hit skalar doğrulama (A): 0/0
+hit skalar doğrulama (B): 0/0
+→ v417_2a_sing_tekbayt.json
+
+=== POZİTİF KONTROL KURULUMU ===
+yasal 1-bayt biten: 3352 (3352 beklenir)
+taban: p1=0x1070e202 v1=0x69 (j1=0)
+taban k: 0x8128c1fc
+2-bayt uzantı adayları: 382500 şerit — vektörel test
+yasal 2-bayt biten: 1738
+uzantı: p2=0x1070e21e v2=0x78
+son iniş borusu: 817 · geç pozisyon: 1
+3-bayt kontrol yaması: [('0x1070e202', '0x69'), ('0x1070e21e', '0x78'), ('0x1070ec38', '0x36')]
+hedef k (skalar): 0x8128c102
+kontrol yaması yasal: True · vektör k=0x8128c102
+
+KISITLI TARAMA (3 pozisyon) — TEK hit beklenir...
+KONTROL HIT: 1 (1 olmalı)
+  ★ {'p1': '0x1070e202', 'v1': 105, 'p2': '0x1070e21e', 'v2': 120, 'p3': '0x1070ec38', 'v3': 54, 'j_dogum': 818, 'k_skalar': '0x8128c102', 'dogrulandi': True}
+çapraz doğrulama: c1_hit=0 c2_hit=0 (ikisi de 0 olmalı)

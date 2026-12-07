@@ -1,0 +1,80 @@
+{
+ "capalar": {
+  "yazma": {
+   "yeni": 220447,
+   "onceki": 218711,
+   "birebir": true
+  },
+  "okuma": {
+   "yeni": 211804,
+   "onceki": 210132,
+   "birebir": true
+  },
+  "rdtsc": {
+   "yeni": 30,
+   "onceki": 30,
+   "birebir": true
+  },
+  "keylog": {
+   "yeni": 177653,
+   "onceki": 176255,
+   "birebir": true
+  }
+ },
+ "iz": {
+  "satir": 1400000,
+  "delta_ne1": 0,
+  "commit_listesi": [
+   [
+    99500997,
+    726311099
+   ]
+  ],
+  "yuruyus_listesi": [
+   [
+    98216704,
+    280569391,
+    80268
+   ],
+   [
+    99540491,
+    274834204,
+    44255
+   ]
+  ]
+ },
+ "b116_testi": {
+  "ongoru": {
+   "yuruyus_basi": 98216704,
+   "taban": "0x10b9262f",
+   "boyut": 80268,
+   "commit_denklem": 99500997,
+   "crc": "0x2b4aa0bb"
+  },
+  "gercek": {
+   "yuruyus_basi_iz": 98216704,
+   "commit_insn": 99500997,
+   "commit_crc": "0x2b4aa0bb"
+  },
+  "denklem_konum_farki": 0,
+  "crc_fark": 0,
+  "yasa_116_116": true,
+  "denklem_tam": true
+ },
+ "b117_kesfi": {
+  "yuruyus_basi_insn": 99540491,
+  "taban": "0x1061a31c",
+  "boyut": 44255,
+  "statik_crc": "0xc47251fc",
+  "commit_denklem": 100248576,
+  "not": "V428 testi \u2014 crc kesin (yasa) + konum KES\u0130N (denklem Y362)"
+ },
+ "oz_checksum_yasasi": {
+  "b1_b115": "115/115 (V426-1b)",
+  "b116": true,
+  "konum_denklemi": {
+   "kural": "commit = y\u00fcr\u00fcy\u00fc\u015f-ba\u015f\u0131 + 16\u00d7boyut + 5",
+   "b116_fark": 0
+  }
+ }
+}

@@ -1,0 +1,44 @@
+A0) T tablosu (0x1075d7e0): 256/256 == MASTER^K ✓ Y361 DOĞRULANDI
+B0) DÖNGÜ KODU (0x10721d6d çevrimi):
+    0x10721d6d: movzx esi, byte ptr [eax]
+    0x10721d70: xor esi, ecx
+    0x10721d72: clc
+    0x10721d73: and esi, 0xff
+    0x10721d79: test esi, 0x4ea65d16
+    0x10721d7f: mov esi, dword ptr [esi*4 + 0x1075d7e0]
+    0x10721d86: jmp 0x105813c2
+    0x10721d8b: inc ecx
+    0x10721d8c: test ch, 0xa9
+    0x10721d8f: dec eax
+    0x10721d90: arpl dx, dx
+    0x10721d92: test ax, 0x3551
+    0x10721d96: dec eax
+    0x10721d97: add esi, edx
+    0x10721d99: jmp 0x1073c678
+    0x10721d9e: dec eax
+    0x10721d9f: jmp 0x10bb38c1
+    0x10721da4: jmp 0x10bd1ba7
+iz parçaları: ['v425u1_tamiz.paa', 'v425u1_tamiz.pab', 'v425u1_tamiz.pac', 'v425u1_tamiz.pad', 'v425u1_tamiz.pae', 'v425u1_tamiz.paf', 'v425u1_tamiz.pag'] (tek gzip akışı)
+
+A) Y361 1:1 ZİNCİR: 3,494,659 adım eşleşti · 0 uyumsuz ✓ TAM
+   iz: 57,100,000 satır · bölge-başı: 31
+B) örnek pencere (160,000 satır): 16 benzersiz EIP (ilk 8: [('0x10721d6d', 10000), ('0x10721d70', 10000), ('0x10721d72', 10000), ('0x10721d73', 10000), ('0x10721d79', 10000), ('0x10721d7f', 10000), ('0x10721d86', 10000), ('0x105813c2', 10000)])
+D) bölge-başı ECX init dağılımı: [('0x0', 30), ('0x3c496918', 1)]
+C) GEÇİŞ SEGMENTİ: 39,494 satır (#91,935,894-#91,975,387) · 9376 benzersiz EIP
+   en çok 10 EIP: [('0x105d393a', 200), ('0x105d393e', 200), ('0x1076d2d4', 200), ('0x1076d2d6', 200), ('0x106d677f', 200), ('0x106d6780', 200), ('0x10bc73e7', 78), ('0x10bc73eb', 78), ('0x10bc73ed', 78), ('0x106db84c', 78)]
+   ffbc (#91.936.004) geçiş içinde: True
+   geçiş kodu (en sık 8):
+    0x105d393a: lea edx, [esp + 0x60]
+    0x105d393e: jmp 0x1076d2d4
+    0x1076d2d4: cmp ebp, edx
+    0x1076d2d6: ja 0x106d677f
+    0x106d677f: push esi
+    0x106d6780: ret
+    0x10bc73e7: lea eax, [esp + 0x60]
+    0x10bc73eb: cmp esi, eax
+
+COMMIT YAZISI: b84 crc (0x389ecd08) commit sonrası 2 yazmada geçiyor:
+    #91,935,894 [0x2f7b58] ← 0x389ecd08 (yazan 0x106141e9)
+    #91,935,947 [0x2f7a74] ← 0x389ecd08 (yazan 0x105f1b75)
+
+→ v426_2b_b84_derin.json (119 sn)

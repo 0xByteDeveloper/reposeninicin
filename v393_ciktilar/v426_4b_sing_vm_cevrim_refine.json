@@ -1,0 +1,380 @@
+{
+ "girdi": "v421s5 \u00b7 imaj-i\u00e7i 7,317 dispatch",
+ "ic_cevrim": {
+  "uzunluk": 21,
+  "tur_sayisi": 12,
+  "sablon": [
+   "0x1077bdab",
+   "0x10758a52",
+   "0x10519296",
+   "0x105c7477",
+   "0x10566b43",
+   "0x1063fc4a",
+   "0x10595ea3",
+   "0x10acfa45",
+   "0x105c8b2a",
+   "0x10b93c5c",
+   "0x105e3520",
+   "0x10ad7031",
+   "0x107683d0",
+   "0x10541862",
+   "0x10bbd685",
+   "0x10addd05",
+   "0x10b6bfff",
+   "0x105ae9d3",
+   "0x107071c6",
+   "0x10acfa45",
+   "0x10603d65"
+  ],
+  "pozisyon_istikrari": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   1.0,
+   1.0,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "sablona_tam_uyan": 6,
+  "harita": [
+   {
+    "sira": 0,
+    "hedef": "0x1077bdab",
+    "bolum": ".UzA2",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "istikrar": 1.0
+   },
+   {
+    "sira": 1,
+    "hedef": "0x10758a52",
+    "bolum": ".UzA2",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "istikrar": 1.0
+   },
+   {
+    "sira": 2,
+    "hedef": "0x10519296",
+    "bolum": ".UzA2",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "istikrar": 1.0
+   },
+   {
+    "sira": 3,
+    "hedef": "0x105c7477",
+    "bolum": ".UzA2",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "istikrar": 1.0
+   },
+   {
+    "sira": 4,
+    "hedef": "0x10566b43",
+    "bolum": ".UzA2",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "istikrar": 1.0
+   },
+   {
+    "sira": 5,
+    "hedef": "0x1063fc4a",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov eax, dword ptr [esi]",
+    "istikrar": 1.0
+   },
+   {
+    "sira": 6,
+    "hedef": "0x10595ea3",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov ecx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 7,
+    "hedef": "0x10acfa45",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov ecx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 8,
+    "hedef": "0x105c8b2a",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov ecx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 9,
+    "hedef": "0x10b93c5c",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov ecx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 10,
+    "hedef": "0x105e3520",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov ecx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 11,
+    "hedef": "0x10ad7031",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov ecx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 12,
+    "hedef": "0x107683d0",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov ecx, dword ptr [ebp]",
+    "istikrar": 1.0
+   },
+   {
+    "sira": 13,
+    "hedef": "0x10541862",
+    "bolum": ".UzA2",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "istikrar": 1.0
+   },
+   {
+    "sira": 14,
+    "hedef": "0x10bbd685",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov edx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 15,
+    "hedef": "0x10addd05",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov ecx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 16,
+    "hedef": "0x10b6bfff",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov edx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 17,
+    "hedef": "0x105ae9d3",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov edx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 18,
+    "hedef": "0x107071c6",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov ecx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 19,
+    "hedef": "0x10acfa45",
+    "bolum": ".UzA2",
+    "ilk_talimat": "mov ecx, dword ptr [esi]",
+    "istikrar": 0.5
+   },
+   {
+    "sira": 20,
+    "hedef": "0x10603d65",
+    "bolum": ".UzA2",
+    "ilk_talimat": "movzx edx, byte ptr [ebp]",
+    "istikrar": 0.5
+   }
+  ]
+ },
+ "dis_cevrim": {
+  "segment": 12,
+  "uzunluklar": [
+   576,
+   525,
+   400,
+   525,
+   400,
+   490,
+   400,
+   490,
+   400,
+   490,
+   400,
+   490
+  ],
+  "birebir_ayni": 5,
+  "menu": [
+   [
+    "0x1055f930",
+    54
+   ],
+   [
+    "0x10b486e8",
+    54
+   ],
+   [
+    "0x10b93c5c",
+    49
+   ],
+   [
+    "0x10ab1bcb",
+    45
+   ],
+   [
+    "0x105c0c0b",
+    44
+   ],
+   [
+    "0x105ffcf4",
+    44
+   ],
+   [
+    "0x10abd23f",
+    43
+   ],
+   [
+    "0x10603d65",
+    43
+   ],
+   [
+    "0x10595ea3",
+    43
+   ],
+   [
+    "0x10aa4852",
+    41
+   ],
+   [
+    "0x105e3520",
+    38
+   ],
+   [
+    "0x10ad7031",
+    38
+   ],
+   [
+    "0x10aecb0b",
+    38
+   ],
+   [
+    "0x10596f71",
+    38
+   ],
+   [
+    "0x105304b8",
+    38
+   ]
+  ],
+  "en_cok_2gram": [
+   [
+    [
+     "0x10ad7031",
+     "0x10536807"
+    ],
+    30
+   ],
+   [
+    [
+     "0x1055f930",
+     "0x10596f71"
+    ],
+    28
+   ],
+   [
+    [
+     "0x105c0c0b",
+     "0x10aecb0b"
+    ],
+    27
+   ],
+   [
+    [
+     "0x105e5b9c",
+     "0x105ca07b"
+    ],
+    25
+   ],
+   [
+    [
+     "0x105ca07b",
+     "0x10527c62"
+    ],
+    25
+   ],
+   [
+    [
+     "0x10527c62",
+     "0x10541862"
+    ],
+    25
+   ],
+   [
+    [
+     "0x10541862",
+     "0x10abd23f"
+    ],
+    25
+   ],
+   [
+    [
+     "0x10abd23f",
+     "0x10603d65"
+    ],
+    25
+   ]
+  ]
+ },
+ "diger_aileler": {
+  "aile_ad7031": {
+   "tekrar": 30,
+   "ilk_konum": 1855,
+   "ic_cevrimde_orani": 0.0
+  },
+  "aile_58af2a": {
+   "tekrar": 22,
+   "ilk_konum": 134,
+   "ic_cevrimde_orani": 0.0
+  },
+  "aile_603d65": {
+   "tekrar": 31,
+   "ilk_konum": 1385,
+   "ic_cevrimde_orani": 0.19
+  }
+ },
+ "yorum": {
+  "ic_cevrim_uzunlugu": 21,
+  "tur_sayisi": 12,
+  "sabit_pozisyon": 8,
+  "degisken_pozisyonlar": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "dis_yapi": "i\u00e7 \u00e7evrim \u00d7~12 tur \u2192 ~400-525 olayl\u0131k d\u0131\u015f g\u00f6vde \u2192 tekrar",
+  "fetch_talimati": "movzx edx, byte ptr [ebp] \u2014 t\u00fcm .UzA2 giri\u015fleri bytecode fetch ile ba\u015fl\u0131yor (VM talimat \u00e7ekme)"
+ }
+}

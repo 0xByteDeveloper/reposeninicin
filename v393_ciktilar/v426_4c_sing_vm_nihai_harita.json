@@ -1,0 +1,491 @@
+{
+ "tur_sayisi": 12,
+ "kalip_sayisi": 2,
+ "donusum": {
+  "sira": [
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1,
+   0,
+   1
+  ],
+  "siki_AB": true
+ },
+ "yapi": {
+  "omurga_pozisyonlari": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   12,
+   13
+  ],
+  "faz_pozisyonlari": [
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "alt_blok_A": [
+   "0x10595ea3",
+   "0x10acfa45",
+   "0x105c8b2a",
+   "0x10b93c5c",
+   "0x105e3520",
+   "0x10ad7031"
+  ],
+  "alt_blok_B": [
+   "0x105e3520",
+   "0x10ad7031",
+   "0x10595ea3",
+   "0x10acfa45",
+   "0x105c8b2a",
+   "0x10b93c5c"
+  ],
+  "donme_2poz_kanit": true,
+  "kuyruk_A": [
+   "0x10595ea3",
+   "0x10acfa45",
+   "0x105c8b2a",
+   "0x10b93c5c",
+   "0x105e3520",
+   "0x10ad7031"
+  ],
+  "kuyruk_donusu": "A: [a,b,c,d,e,f] \u2192 B: [e,f,a,b,c,d] (dairesel kayd\u0131rma -2)"
+ },
+ "harita": [
+  {
+   "poz": 0,
+   "A": "0x1077bdab",
+   "B": "0x1077bdab",
+   "sabit": true,
+   "A_talimatlar": [
+    "movzx edx, byte ptr [ebp]",
+    "movzx ecx, sp",
+    "sub cx, ax",
+    "lea ebp, [ebp + 1]"
+   ],
+   "B_talimatlar": null
+  },
+  {
+   "poz": 1,
+   "A": "0x10758a52",
+   "B": "0x10758a52",
+   "sabit": true,
+   "A_talimatlar": [
+    "movzx edx, byte ptr [ebp]",
+    "add ax, 0x357",
+    "rcr ax, 0x22",
+    "ror al, cl"
+   ],
+   "B_talimatlar": null
+  },
+  {
+   "poz": 2,
+   "A": "0x10519296",
+   "B": "0x10519296",
+   "sabit": true,
+   "A_talimatlar": [
+    "movzx edx, byte ptr [ebp]",
+    "sar ecx, 0xd9",
+    "cbw",
+    "sal eax, 0x96"
+   ],
+   "B_talimatlar": null
+  },
+  {
+   "poz": 3,
+   "A": "0x105c7477",
+   "B": "0x105c7477",
+   "sabit": true,
+   "A_talimatlar": [
+    "movzx edx, byte ptr [ebp]",
+    "add ebp, 1",
+    "cmc",
+    "xor dl, bl"
+   ],
+   "B_talimatlar": null
+  },
+  {
+   "poz": 4,
+   "A": "0x10566b43",
+   "B": "0x10566b43",
+   "sabit": true,
+   "A_talimatlar": [
+    "movzx edx, byte ptr [ebp]",
+    "add ebp, 1",
+    "setge cl",
+    "cmp bx, sp"
+   ],
+   "B_talimatlar": null
+  },
+  {
+   "poz": 5,
+   "A": "0x1063fc4a",
+   "B": "0x1063fc4a",
+   "sabit": true,
+   "A_talimatlar": [
+    "mov eax, dword ptr [esi]",
+    "adc bp, si",
+    "sar ebp, 0x2b",
+    "add esi, 4"
+   ],
+   "B_talimatlar": null
+  },
+  {
+   "poz": 6,
+   "A": "0x10595ea3",
+   "B": "0x105e3520",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "cmp eax, edi",
+    "add esi, 4",
+    "movzx eax, sp"
+   ],
+   "B_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "sal ax, cl",
+    "btc ax, 0x2a",
+    "bsr ax, di"
+   ]
+  },
+  {
+   "poz": 7,
+   "A": "0x10acfa45",
+   "B": "0x10ad7031",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "and al, 0xf0",
+    "add esi, 4",
+    "ror ah, 0xc4"
+   ],
+   "B_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "lea esi, [esi + 4]",
+    "bts ax, ax",
+    "movzx eax, byte ptr [ebp]"
+   ]
+  },
+  {
+   "poz": 8,
+   "A": "0x105c8b2a",
+   "B": "0x10595ea3",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "sar ah, 3",
+    "xor al, 0x80",
+    "rol ah, 0x20"
+   ],
+   "B_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "cmp eax, edi",
+    "add esi, 4",
+    "movzx eax, sp"
+   ]
+  },
+  {
+   "poz": 9,
+   "A": "0x10b93c5c",
+   "B": "0x10acfa45",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "add esi, 4",
+    "xor al, 0x3c",
+    "movzx eax, byte ptr [ebp]"
+   ],
+   "B_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "and al, 0xf0",
+    "add esi, 4",
+    "ror ah, 0xc4"
+   ]
+  },
+  {
+   "poz": 10,
+   "A": "0x105e3520",
+   "B": "0x105c8b2a",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "sal ax, cl",
+    "btc ax, 0x2a",
+    "bsr ax, di"
+   ],
+   "B_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "sar ah, 3",
+    "xor al, 0x80",
+    "rol ah, 0x20"
+   ]
+  },
+  {
+   "poz": 11,
+   "A": "0x10ad7031",
+   "B": "0x10b93c5c",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "lea esi, [esi + 4]",
+    "bts ax, ax",
+    "movzx eax, byte ptr [ebp]"
+   ],
+   "B_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "add esi, 4",
+    "xor al, 0x3c",
+    "movzx eax, byte ptr [ebp]"
+   ]
+  },
+  {
+   "poz": 12,
+   "A": "0x107683d0",
+   "B": "0x107683d0",
+   "sabit": true,
+   "A_talimatlar": [
+    "mov ecx, dword ptr [ebp]",
+    "cmp dl, dh",
+    "stc",
+    "add ebp, 4"
+   ],
+   "B_talimatlar": null
+  },
+  {
+   "poz": 13,
+   "A": "0x10541862",
+   "B": "0x10541862",
+   "sabit": true,
+   "A_talimatlar": [
+    "movzx edx, byte ptr [ebp]",
+    "btr eax, 0x5c",
+    "sbb eax, 0xa57039b",
+    "and al, ch"
+   ],
+   "B_talimatlar": null
+  },
+  {
+   "poz": 14,
+   "A": "0x10bbd685",
+   "B": "0x105ae9d3",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov edx, dword ptr [esi]",
+    "btc ecx, 0x91",
+    "mov ecx, dword ptr [esi + 4]",
+    "clc"
+   ],
+   "B_talimatlar": [
+    "mov edx, dword ptr [esi]",
+    "shrd ecx, edi, 0xea",
+    "btc cx, 0x9c",
+    "mov ecx, dword ptr [esi + 4]"
+   ]
+  },
+  {
+   "poz": 15,
+   "A": "0x10addd05",
+   "B": "0x10526456",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "add ax, bx",
+    "lea esi, [esi + 4]",
+    "adc eax, 0x5e782fda"
+   ],
+   "B_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "bt eax, edx",
+    "lea esi, [esi + 4]",
+    "movzx eax, byte ptr [ebp]"
+   ]
+  },
+  {
+   "poz": 16,
+   "A": "0x10b6bfff",
+   "B": "0x1062c689",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov edx, dword ptr [esi]",
+    "movzx ecx, di",
+    "mov ecx, dword ptr [edx]",
+    "shl dx, cl"
+   ],
+   "B_talimatlar": [
+    "mov edx, dword ptr [esi]",
+    "mov ecx, dword ptr [esi + 4]",
+    "jmp 0x1071d375",
+    "neg eax"
+   ]
+  },
+  {
+   "poz": 17,
+   "A": "0x105ae9d3",
+   "B": "0x10b8ac72",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov edx, dword ptr [esi]",
+    "shrd ecx, edi, 0xea",
+    "btc cx, 0x9c",
+    "mov ecx, dword ptr [esi + 4]"
+   ],
+   "B_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "btc ax, sp",
+    "lea esi, [esi + 4]",
+    "movzx eax, byte ptr [ebp]"
+   ]
+  },
+  {
+   "poz": 18,
+   "A": "0x107071c6",
+   "B": "0x10abd23f",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "lea esi, [esi + 4]",
+    "adc ax, 0x5ff3",
+    "or ax, 0x50bf"
+   ],
+   "B_talimatlar": [
+    "movzx edx, byte ptr [ebp]",
+    "add eax, ebp",
+    "add ebp, 1",
+    "btc ax, 0xe6"
+   ]
+  },
+  {
+   "poz": 19,
+   "A": "0x10acfa45",
+   "B": "0x1063a03d",
+   "sabit": false,
+   "A_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "and al, 0xf0",
+    "add esi, 4",
+    "ror ah, 0xc4"
+   ],
+   "B_talimatlar": [
+    "mov edx, dword ptr [esi]",
+    "shr cl, cl",
+    "and cx, bx",
+    "mov ecx, dword ptr [esi + 4]"
+   ]
+  },
+  {
+   "poz": 20,
+   "A": "0x10603d65",
+   "B": "0x10ad7031",
+   "sabit": false,
+   "A_talimatlar": [
+    "movzx edx, byte ptr [ebp]",
+    "rcr ah, 0xd1",
+    "and ax, 0x5be",
+    "rcl eax, cl"
+   ],
+   "B_talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "lea esi, [esi + 4]",
+    "bts ax, ax",
+    "movzx eax, byte ptr [ebp]"
+   ]
+  }
+ ],
+ "dis_govde": [
+  {
+   "uzunluk": 400,
+   "segment": 5,
+   "benzersiz_kalip": 1,
+   "en_cok_tekrar": 5,
+   "ilk8": [
+    "0x105e5b9c",
+    "0x105ca07b",
+    "0x10527c62",
+    "0x10541862",
+    "0x10abd23f",
+    "0x10603d65",
+    "0x105af7e2",
+    "0x10aa4852"
+   ]
+  },
+  {
+   "uzunluk": 490,
+   "segment": 4,
+   "benzersiz_kalip": 1,
+   "en_cok_tekrar": 4,
+   "ilk8": [
+    "0x105e5b9c",
+    "0x105ca07b",
+    "0x10527c62",
+    "0x10541862",
+    "0x10abd23f",
+    "0x10603d65",
+    "0x10ab5aed",
+    "0x10768b9c"
+   ]
+  },
+  {
+   "uzunluk": 525,
+   "segment": 2,
+   "benzersiz_kalip": 1,
+   "en_cok_tekrar": 2,
+   "ilk8": [
+    "0x105e5b9c",
+    "0x105ca07b",
+    "0x10527c62",
+    "0x10541862",
+    "0x10abd23f",
+    "0x10603d65",
+    "0x10ab5aed",
+    "0x10768b9c"
+   ]
+  },
+  {
+   "uzunluk": 576,
+   "segment": 1,
+   "benzersiz_kalip": 1,
+   "en_cok_tekrar": 1,
+   "ilk8": [
+    "0x105e5b9c",
+    "0x105ca07b",
+    "0x10527c62",
+    "0x10541862",
+    "0x10abd23f",
+    "0x10603d65",
+    "0x1063fc4a",
+    "0x105e3520"
+   ]
+  }
+ ],
+ "dis_icermesi": {
+  "ic_cevrim_iceren_segment": 0,
+  "toplam_segment": 12
+ },
+ "sentez": {
+  "vm_talimat_cekme": "movzx edx, byte ptr [ebp] \u2014 .UzA2 giri\u015flerinin fetch ba\u015flang\u0131c\u0131",
+  "ic_cevrim": "21 handler \u00b7 2 faz (A/B s\u0131k\u0131 d\u00f6n\u00fc\u015f\u00fcml\u00fc) \u00b7 omurga 7 sabit",
+  "faz_mekanizmas\u0131": "6-handler dairesel kuyruk 2-pozisyon kaymas\u0131 \u2014 3 turda tam tur atan kuyruk (ama 2 faz g\u00f6r\u00fcn\u00fcr: 3. faz Aya d\u00f6n\u00fcyor)",
+  "dis_cevrim": "~400-525 olay \u00b7 i\u00e7 \u00e7evrim \u00d7~12 tur sonras\u0131 \u00b7 d\u0131\u015f g\u00f6vde kal\u0131plar\u0131 uzunluk-s\u0131n\u0131f\u0131 i\u00e7inde \u00f6zde\u015f (400: en \u00e7ok tekrar)",
+  "program_yorumu": "VM program\u0131 = i\u00e7 \u00e7evrim (veri i\u015fleme) + d\u0131\u015f g\u00f6vde (yeni veri blo\u011fu haz\u0131rlama / kontrol) katmanl\u0131 d\u00f6ng\u00fcs\u00fc"
+ }
+}

@@ -1,0 +1,8 @@
+KOŞU: v414s3 — SING kapı-öncesi iz 13:15:38
+bitti (0) 13:28:21
+[V373] *** OLAY: NtRaiseHardError(0x50000018) @insn#141,307,785 metin="File corrupted! This program has been manipulated and maybe\nit's infected by a V" — yığın+ring+yazma döküldü (EIP=0x77c166b2 ESP=0x002f6d7c) ***
+[V372i] TAM İZ AÇIK @insn#141,309,294 (dispatch sonrası)
+[K] Bitti: 142,988,310 talimat, 759.0s, crash=FETCH-UNMAPPED 0x00003000 (EIP 0x00002f4a) — kontrol kaybı
+[V373] OLAY ÖZETİ: tipi='NtRaiseHardError(0x50000018)' insn=141307785 metin="File corrupted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. Thi"
+[V375] KEYLOG: 7653 EBX değişimi → v414s3_keylog.json
+[V396] OLAY-BUF: 2 UNICODE_STRING → v414s3_olay_buf.json

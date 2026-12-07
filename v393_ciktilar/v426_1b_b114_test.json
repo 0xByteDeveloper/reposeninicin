@@ -1,0 +1,122 @@
+{
+ "capalar": {
+  "yazma": {
+   "yeni": 218711,
+   "onceki": 215239,
+   "birebir": true
+  },
+  "okuma": {
+   "yeni": 210132,
+   "onceki": 206788,
+   "birebir": true
+  },
+  "rdtsc": {
+   "yeni": 30,
+   "onceki": 30,
+   "birebir": true
+  },
+  "keylog": {
+   "yeni": 176255,
+   "onceki": 173459,
+   "birebir": true
+  }
+ },
+ "iz": {
+  "satir": 1100000,
+  "delta_ne1": 0,
+  "commit": 3,
+  "ffbc": 3,
+  "yuruyus_basi": 4,
+  "commit_listesi": [
+   [
+    97414260,
+    1840303874
+   ],
+   [
+    98133263,
+    424965785
+   ],
+   [
+    98177210,
+    259851485
+   ]
+  ],
+  "ffbc_listesi": [
+   97414371,
+   98133374,
+   98177321
+  ],
+  "yuruyus_listesi": [
+   [
+    97413807,
+    268435456,
+    28
+   ],
+   [
+    97453754,
+    275549299,
+    42469
+   ],
+   [
+    98172757,
+    275769626,
+    278
+   ],
+   [
+    98216704,
+    280569391,
+    80268
+   ]
+  ]
+ },
+ "b113_dogrulama": {
+  "beklenen": [
+   97414260,
+   1840303874
+  ],
+  "izde": true
+ },
+ "b114_testi": {
+  "ongoru": {
+   "yuruyus_basi": 97453754,
+   "taban": "0x106c8c73",
+   "boyut": 42469,
+   "crc": "0x19547699",
+   "bant": [
+    98133258,
+    98151094
+   ]
+  },
+  "gercek": {
+   "yuruyus_basi_iz": 97453754,
+   "commit_insn": 98133263,
+   "commit_crc": "0x19547699",
+   "yuruyus_orani": 16.0001
+  },
+  "crc_fark": 0,
+  "crc_tam_isabet": true,
+  "konum_bantta": true,
+  "konum_bant_farki": 5,
+  "h\u00fck\u00fcm": "CRC TAM \u0130SABET \u2014 yasa 114/114"
+ },
+ "b115_kesfi": {
+  "yuruyus_basi_insn": 98172757,
+  "taban": "0x106fe91a",
+  "boyut": 278,
+  "statik_crc": "0xf7d04dd",
+  "commit_bant": [
+   98177205,
+   98177210
+  ],
+  "hiz_orani_bandi": [
+   16.0,
+   16.018
+  ],
+  "not": "V427 testi \u2014 crc kesin (yasa), konum bantl\u0131 (Y359)"
+ },
+ "oz_checksum_yasasi": {
+  "b1_b113": "113/113 (V425, Y354+Y359)",
+  "b114": true,
+  "b115_ongorusu": "0xf7d04dd"
+ }
+}

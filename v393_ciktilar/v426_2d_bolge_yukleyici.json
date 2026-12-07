@@ -1,0 +1,180 @@
+{
+ "segment": 39494,
+ "EAX_degisim": [
+  {
+   "insn": 97453718,
+   "eip": "0x10553fe0",
+   "kod": "cmc",
+   "eski": "0x55c29a23",
+   "yeni": "0xaa3d65dd"
+  },
+  {
+   "insn": 97453721,
+   "eip": "0x10553fe5",
+   "kod": "xor eax, 0x11e86f63",
+   "eski": "0xaa3d65dd",
+   "yeni": "0x51eb2eed"
+  },
+  {
+   "insn": 97453722,
+   "eip": "0x10553fea",
+   "kod": "cmc",
+   "eski": "0x51eb2eed",
+   "yeni": "0x4003418e"
+  },
+  {
+   "insn": 97453725,
+   "eip": "0x10553fef",
+   "kod": "xor ebx, eax",
+   "eski": "0x4003418e",
+   "yeni": "0x1a0c72"
+  },
+  {
+   "insn": 97453738,
+   "eip": "0x10700093",
+   "kod": "bts edx, esp",
+   "eski": "0x1a0c72",
+   "yeni": "0x106c8c73"
+  }
+ ],
+ "EDX_degisim": [
+  {
+   "insn": 97453703,
+   "eip": "0x1055f44d",
+   "kod": "mov edx, dword ptr [esp + eax]",
+   "eski": "0x6acef30",
+   "yeni": "0x0"
+  },
+  {
+   "insn": 97453704,
+   "eip": "0x1055f450",
+   "kod": "sub ebp, 4",
+   "eski": "0x0",
+   "yeni": "0x106c8c73"
+  },
+  {
+   "insn": 97453732,
+   "eip": "0x105d393e",
+   "kod": "jmp 0x1076d2d4",
+   "eski": "0x106c8c73",
+   "yeni": "0x2f7ac4"
+  },
+  {
+   "insn": 97453739,
+   "eip": "0x10700096",
+   "kod": "mov edx, dword ptr [ebp + 4]",
+   "eski": "0x2f7ac4",
+   "yeni": "0x2f7ad4"
+  },
+  {
+   "insn": 97453740,
+   "eip": "0x10700099",
+   "kod": "cmp edi, 0x549222ab",
+   "eski": "0x2f7ad4",
+   "yeni": "0xa5e5"
+  }
+ ],
+ "gecis_yazma": {
+  "toplam": 1736,
+  "adresler": [
+   [
+    "0x2f7a60",
+    721
+   ],
+   [
+    "0x2f7b54",
+    169
+   ],
+   [
+    "0x2f7b50",
+    142
+   ],
+   [
+    "0x2f7b4c",
+    92
+   ],
+   [
+    "0x2f7b58",
+    82
+   ],
+   [
+    "0x2f7b48",
+    59
+   ],
+   [
+    "0x2f7b44",
+    41
+   ],
+   [
+    "0x2f7a8c",
+    33
+   ]
+  ]
+ },
+ "taban_yazma": [
+  {
+   "insn": 97453484,
+   "adres": "0x2f7b58",
+   "yazan": "0x105da89a"
+  },
+  {
+   "insn": 97453603,
+   "adres": "0x2f7aa0",
+   "yazan": "0x1074b1a1"
+  },
+  {
+   "insn": 97453709,
+   "adres": "0x2f7b54",
+   "yazan": "0x1055f45f"
+  }
+ ],
+ "boyut_yazma": [
+  {
+   "insn": 97448312,
+   "adres": "0x2f7b58",
+   "yazan": "0x1059f407"
+  },
+  {
+   "insn": 97448429,
+   "adres": "0x2f7a90",
+   "yazan": "0x10753c45"
+  },
+  {
+   "insn": 97448475,
+   "adres": "0x2f7b58",
+   "yazan": "0x106b6135"
+  },
+  {
+   "insn": 97448534,
+   "adres": "0x2f7b54",
+   "yazan": "0x10bf92be"
+  },
+  {
+   "insn": 97448983,
+   "adres": "0x2f7b54",
+   "yazan": "0x10bf939d"
+  },
+  {
+   "insn": 97453655,
+   "adres": "0x2f7b58",
+   "yazan": "0x105d6303"
+  }
+ ],
+ "taban_okuma": [
+  {
+   "insn": 97453573,
+   "adres": "0x2f7b58",
+   "okuyan": "0x1074b147"
+  },
+  {
+   "insn": 97453704,
+   "adres": "0x2f7aa0",
+   "okuyan": "0x1055f44d"
+  },
+  {
+   "insn": 97453738,
+   "adres": "0x2f7b54",
+   "okuyan": "0x1070008f"
+  }
+ ]
+}

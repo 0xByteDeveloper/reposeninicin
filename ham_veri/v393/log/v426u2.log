@@ -1,0 +1,113 @@
+[V372] DLL=metin2-mobware-v3.dll BUILD=7601 yeni-ntdll=True istisna=True bütçe=99,600,000
+[K] IAT dolduruldu: 27 slot
+    0x105cd000 d3d11.dll                      D3D11CreateDeviceAndSwapChain
+    0x105cd008 SHLWAPI.dll                    PathStripPathA
+    0x105cd010 KERNEL32.dll                   GlobalFree
+    0x105cd018 USER32.dll                     GetWindowLongA
+    0x105cd020 GDI32.dll                      GetDeviceCaps
+    0x105cd028 SHELL32.dll                    Shell_NotifyIconA
+    0x105cd030 d3dx11_43.dll                  D3DX11CreateShaderResourceViewFromFileA
+    0x105cd038 IMM32.dll                      ImmAssociateContextEx
+    0x105cd040 D3DCOMPILER_43.dll             D3DCompile
+    0x105cd048 dwmapi.dll                     DwmExtendFrameIntoClientArea
+    0x105cd050 WTSAPI32.dll                   WTSSendMessageW
+    0x105cd058 KERNEL32.dll                   VirtualQuery
+    0x105cd060 USER32.dll                     GetProcessWindowStation
+    0x105cd068 KERNEL32.dll                   LocalAlloc
+    0x105cd06c KERNEL32.dll                   LocalFree
+    0x105cd070 KERNEL32.dll                   GetModuleFileNameW
+    0x105cd074 KERNEL32.dll                   GetProcessAffinityMask
+    0x105cd078 KERNEL32.dll                   SetProcessAffinityMask
+    0x105cd07c KERNEL32.dll                   SetThreadAffinityMask
+    0x105cd080 KERNEL32.dll                   Sleep
+    0x105cd084 KERNEL32.dll                   ExitProcess
+    0x105cd088 KERNEL32.dll                   FreeLibrary
+    0x105cd08c KERNEL32.dll                   LoadLibraryA
+    0x105cd090 KERNEL32.dll                   GetModuleHandleA
+    0x105cd094 KERNEL32.dll                   GetProcAddress
+    0x105cd09c USER32.dll                     GetProcessWindowStation
+    0x105cd0a0 USER32.dll                     GetUserObjectInformationW
+[V372] LDR girdileri taşındı: 22 modül → 0x7ffe2000+
+[V372] ntdll değişti: 1149 isim / 1729 fonksiyon, KiFastSystemCall=0x77c166b0, syscall stub=644
+[V372h] enjeksiyon hatası: No module named 'pefile'
+[V373] motor=V373Motor TAG=v426u2 SNAP=118000000+250000
+[V372] syscall tablosu: 322 SSN, 28 impl
+[V375] KEYLOG: EBX zinciri [0,99,600,000] + rdtsc siteleri
+[V373] HardError olay kancası kuruldu (SSN=0xd8)
+[V379] MINIHOST: 0x042bb000+0x2000 eşlendi, ret (0xC3) dolduruldu — el-sıkışma 0x042bb869 artık yakalanabilir
+[K] EP: 0x1078777d, talimat bütçesi: 99,600,000
+[SEH] fs:[0] → 0x002f7fb4 @insn#17,284 (Next=0xffffffff, Handler=0x10172580)
+[V373] TAM İZ AÇIK @#98,200,000 → v426u2_tamiz.txt
+[K] Bitti: 99,600,000 talimat, 889.1s, crash=None
+[K] Son EIP: 0x10721d7f
+[K] Son 25 talimat:
+    0x105813cb [.UzA2] xor ecx, 0x23824eda
+    0x105813d1 [.UzA2] dec edx
+    0x105813d2 [.UzA2] jmp 0x106141d9
+    0x106141d9 [.UzA2] jne 0x10721d6d
+    0x10721d6d [.UzA2] movzx esi, byte ptr [eax]
+    0x10721d70 [.UzA2] xor esi, ecx
+    0x10721d72 [.UzA2] clc 
+    0x10721d73 [.UzA2] and esi, 0xff
+    0x10721d79 [.UzA2] test esi, 0x4ea65d16
+    0x10721d7f [.UzA2] mov esi, dword ptr [esi*4 + 0x1075d7e0]
+    0x10721d86 [.UzA2] jmp 0x105813c2
+    0x105813c2 [.UzA2] shr ecx, 8
+    0x105813c5 [.UzA2] xor ecx, esi
+    0x105813c7 [.UzA2] inc eax
+    0x105813c8 [.UzA2] stc 
+    0x105813c9 [.UzA2] test ebx, ebp
+    0x105813cb [.UzA2] xor ecx, 0x23824eda
+    0x105813d1 [.UzA2] dec edx
+    0x105813d2 [.UzA2] jmp 0x106141d9
+    0x106141d9 [.UzA2] jne 0x10721d6d
+    0x10721d6d [.UzA2] movzx esi, byte ptr [eax]
+    0x10721d70 [.UzA2] xor esi, ecx
+    0x10721d72 [.UzA2] clc 
+    0x10721d73 [.UzA2] and esi, 0xff
+    0x10721d79 [.UzA2] test esi, 0x4ea65d16
+[K] Geçmiş bölüm dağılımı: {'.UzA2': 25}
+
+[V372] bitti: insn=99,600,000 (889s) crash=None geçiş=0 atlanan-seg=0
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#99,600,000 metin='' — yığın+ring+yazma döküldü (EIP=0x10721d7f ESP=0x002f7a60) ***
+[V385] KOŞU-SONU yazma dökümü: 220,447 kayıt (son insn #99,540,489) → v426u2_son_yazma.json
+[V386] KOŞU-SONU okuma dökümü: 211,804 kayıt (son insn #99,540,477) → v426u2_son_okuma.json
+[V373] sayfa sayaçları: 1513 okunan / 0 yazılan sayfa → v426u2_sayfa_okuma.json
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=99600000 metin=''
+[V373] OEP AVI: olay sonrası .text'e giriş YOK (deşifre tetiklenmedi)
+[V375] KEYLOG: 177653 EBX değişimi → v426u2_keylog.json
+[V375] RDTSC: 30 okuma → v426u2_rdtsc.json
+[V375] API-INSN: 4 çağrı → v426u2_api_insn.json
+[V372] EAX (DllMain dönüş) = 0x1061b1a3
+[V372] İSTİSNA: dispatch=0 VEH=0 syscall=0
+[V372] BÖLÜM YAZMALARI (DEŞİFRE TESPİTİ): {}
+[V372] son API'ler: ['kernel32.dll!LocalAlloc', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!GetModuleHandleA', 'kernel32.dll!IsWow64Process']
+[V372f] IAT okuma/hijack olayları (3): [('#58,888', '0x105cd068'), ('#87,850', '0x105cd090'), ('#106,236', '0x105cd090')]
+[V372] otomatik-MAP olayları (139M+): 0 — []
+[V372] KSD okumaları: 0
+[V372] SEH/null-TEB yazmaları: 1 — ilk 15: [('#17,284', '0x0', '0x2f7fb4')]
+[V372] SON 20 talimat:
+    #99,599,980 10721d70: xor esi, ecx
+    #99,599,981 10721d72: clc 
+    #99,599,982 10721d73: and esi, 0xff
+    #99,599,983 10721d79: test esi, 0x4ea65d16
+    #99,599,984 10721d7f: mov esi, dword ptr [esi*4 + 0x1075d7e0]
+    #99,599,985 10721d86: jmp 0x105813c2
+    #99,599,986 105813c2: shr ecx, 8
+    #99,599,987 105813c5: xor ecx, esi
+    #99,599,988 105813c7: inc eax
+    #99,599,989 105813c8: stc 
+    #99,599,990 105813c9: test ebx, ebp
+    #99,599,991 105813cb: xor ecx, 0x23824eda
+    #99,599,992 105813d1: dec edx
+    #99,599,993 105813d2: jmp 0x106141d9
+    #99,599,994 106141d9: jne 0x10721d6d
+    #99,599,995 10721d6d: movzx esi, byte ptr [eax]
+    #99,599,996 10721d70: xor esi, ecx
+    #99,599,997 10721d72: clc 
+    #99,599,998 10721d73: and esi, 0xff
+    #99,599,999 10721d79: test esi, 0x4ea65d16
+[V372] DllMain dönüşü (MAGIC_RET): HAYIR
+[V372] imaj durumu (RSZ=0 bölümleri için sıfırdan-farklı bayt): {'.text': 0, '.rdata': 0, '.data': 0, '.retard0': 0, '.retard1': 107, '.reloc': 0, '.rsrc': 0}
+[V372] sonuç: /home/z/my-project/work/v393/v372a_sonuc.json

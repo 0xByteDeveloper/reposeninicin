@@ -1,0 +1,27 @@
+{
+ "yazma": {
+  "yeni": 34695,
+  "beklenen": 34695,
+  "birebir": true,
+  "ilk_fark": null
+ },
+ "okuma": {
+  "yeni": 32900,
+  "beklenen": 32900,
+  "birebir": true,
+  "ilk_fark": null
+ },
+ "rdtsc": {
+  "yeni": 30,
+  "beklenen": 30,
+  "birebir": true,
+  "ilk_fark": null
+ },
+ "keylog": {
+  "yeni": 28067,
+  "beklenen": 28067,
+  "birebir": true,
+  "ilk_fark": null
+ },
+ "h\u00fck\u00fcm": "MOTOR SOYU DO\u011eRULANDI \u2014 v426u1 b\u00fcy\u00fck ko\u015fusu g\u00fcvenli"
+}

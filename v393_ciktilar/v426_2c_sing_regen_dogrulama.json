@@ -1,0 +1,45 @@
+{
+ "v414s3_son_yazma.json": {
+  "yeni": 400000,
+  "arsiv": 400000,
+  "birebir": true
+ },
+ "v414s3_son_okuma.json": {
+  "yeni": 200000,
+  "arsiv": 200000,
+  "birebir": true
+ },
+ "v414s3_keylog.json": {
+  "yeni": 7653,
+  "arsiv": 7653,
+  "birebir": true
+ },
+ "v414s3_olay_okuma.json": {
+  "yeni": 200000,
+  "arsiv": 200000,
+  "birebir": true
+ },
+ "v414s3_olay_yazma.json": {
+  "yeni": 400000,
+  "arsiv": 60000,
+  "birebir": false
+ },
+ "v414s3_api_insn.json": {
+  "yeni": 7,
+  "arsiv": 7,
+  "birebir": true
+ },
+ "v414s3_blob_sira.json": {
+  "yeni": 28,
+  "arsiv": 28,
+  "birebir": true
+ },
+ "v414s3_rdtsc.json": "arsiv YOK \u00b7 yeni 36",
+ "iz_pencere": {
+  "satir": 109495,
+  "ilk": 141198200,
+  "son": 141307694,
+  "beklenen": 109495
+ },
+ "iz_tam_kapsam": true
+}

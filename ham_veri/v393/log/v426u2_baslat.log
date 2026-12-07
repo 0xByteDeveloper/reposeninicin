@@ -1,0 +1,7 @@
+KOSU: v426u2 — b116 sinama (+5 yasa örnek-dışı) 13:38:57
+bitti (0) 13:53:52
+[V373] TAM İZ AÇIK @#98,200,000 → v426u2_tamiz.txt
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#99,600,000 metin='' — yığın+ring+yazma döküldü (EIP=0x10721d7f ESP=0x002f7a60) ***
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=99600000 metin=''
+[V375] KEYLOG: 177653 EBX değişimi → v426u2_keylog.json

@@ -1,0 +1,541 @@
+{
+ "T_tablo": "256/256",
+ "dongu_kod": [
+  [
+   "0x10721d6d",
+   "movzx esi, byte ptr [eax]"
+  ],
+  [
+   "0x10721d70",
+   "xor esi, ecx"
+  ],
+  [
+   "0x10721d72",
+   "clc"
+  ],
+  [
+   "0x10721d73",
+   "and esi, 0xff"
+  ],
+  [
+   "0x10721d79",
+   "test esi, 0x4ea65d16"
+  ],
+  [
+   "0x10721d7f",
+   "mov esi, dword ptr [esi*4 + 0x1075d7e0]"
+  ],
+  [
+   "0x10721d86",
+   "jmp 0x105813c2"
+  ],
+  [
+   "0x10721d8b",
+   "inc ecx"
+  ],
+  [
+   "0x10721d8c",
+   "test ch, 0xa9"
+  ],
+  [
+   "0x10721d8f",
+   "dec eax"
+  ],
+  [
+   "0x10721d90",
+   "arpl dx, dx"
+  ],
+  [
+   "0x10721d92",
+   "test ax, 0x3551"
+  ],
+  [
+   "0x10721d96",
+   "dec eax"
+  ],
+  [
+   "0x10721d97",
+   "add esi, edx"
+  ],
+  [
+   "0x10721d99",
+   "jmp 0x1073c678"
+  ],
+  [
+   "0x10721d9e",
+   "dec eax"
+  ],
+  [
+   "0x10721d9f",
+   "jmp 0x10bb38c1"
+  ],
+  [
+   "0x10721da4",
+   "jmp 0x10bd1ba7"
+  ],
+  [
+   "0x10721da9",
+   "dec cl"
+  ],
+  [
+   "0x10721dab",
+   "cmc"
+  ],
+  [
+   "0x10721dac",
+   "clc"
+  ],
+  [
+   "0x10721dad",
+   "rol cl, 1"
+  ],
+  [
+   "0x10721daf",
+   "test dx, sp"
+  ],
+  [
+   "0x10721db2",
+   "add cl, 1"
+  ],
+  [
+   "0x10721db5",
+   "cmc"
+  ],
+  [
+   "0x10721db6",
+   "jmp 0x105d3141"
+  ],
+  [
+   "0x10721dbb",
+   "mov edx, dword ptr [ebp]"
+  ],
+  [
+   "0x10721dbf",
+   "stc"
+  ],
+  [
+   "0x10721dc0",
+   "shld ax, dx, 0x85"
+  ],
+  [
+   "0x10721dc5",
+   "mov ax, word ptr [ebp + 4]"
+  ],
+  [
+   "0x10721dc9",
+   "movzx ecx, bp"
+  ],
+  [
+   "0x10721dcc",
+   "btc ecx, esp"
+  ],
+  [
+   "0x10721dcf",
+   "sal ecx, 0x4e"
+  ],
+  [
+   "0x10721dd2",
+   "lea ebp, [ebp + 6]"
+  ],
+  [
+   "0x10721dd8",
+   "bts ecx, eax"
+  ],
+  [
+   "0x10721ddb",
+   "or ecx, edx"
+  ],
+  [
+   "0x10721ddd",
+   "shld cx, dx, 0xb6"
+  ],
+  [
+   "0x10721de2",
+   "mov word ptr [edx], ax"
+  ],
+  [
+   "0x10721de5",
+   "rcl ch, 0x96"
+  ],
+  [
+   "0x10721de8",
+   "movzx ecx, si"
+  ]
+ ],
+ "y361_zincir": {
+  "eslesme": 3494659,
+  "uyusmazlik": 0,
+  "ilk_uyusmazlik": null,
+  "iz_satir": 57100000
+ },
+ "dongu_16_eip": {
+  "pencere_satir": 160000,
+  "benzersiz": 16,
+  "en_cok": [
+   [
+    "0x10721d6d",
+    10000
+   ],
+   [
+    "0x10721d70",
+    10000
+   ],
+   [
+    "0x10721d72",
+    10000
+   ],
+   [
+    "0x10721d73",
+    10000
+   ],
+   [
+    "0x10721d79",
+    10000
+   ],
+   [
+    "0x10721d7f",
+    10000
+   ],
+   [
+    "0x10721d86",
+    10000
+   ],
+   [
+    "0x105813c2",
+    10000
+   ],
+   [
+    "0x105813c5",
+    10000
+   ],
+   [
+    "0x105813c7",
+    10000
+   ],
+   [
+    "0x105813c8",
+    10000
+   ],
+   [
+    "0x105813c9",
+    10000
+   ],
+   [
+    "0x105813cb",
+    10000
+   ],
+   [
+    "0x105813d1",
+    10000
+   ],
+   [
+    "0x105813d2",
+    10000
+   ],
+   [
+    "0x106141d9",
+    10000
+   ]
+  ]
+ },
+ "bolge_basi": {
+  "sayi": 31,
+  "ecx_init_dagilimi": {
+   "0x0": 30,
+   "0x3c496918": 1
+  },
+  "liste": [
+   {
+    "insn": 40500000,
+    "taban": "0x10834287",
+    "ecx_init": "0x3c496918",
+    "boyut": 3214743
+   },
+   {
+    "insn": 91975387,
+    "taban": "0x10624fff",
+    "ecx_init": "0x0",
+    "boyut": 1
+   },
+   {
+    "insn": 92014902,
+    "taban": "0x1071c6e0",
+    "ecx_init": "0x0",
+    "boyut": 22178
+   },
+   {
+    "insn": 92409249,
+    "taban": "0x10721d86",
+    "ecx_init": "0x0",
+    "boyut": 10460
+   },
+   {
+    "insn": 92616108,
+    "taban": "0x106a8c42",
+    "ecx_init": "0x0",
+    "boyut": 3586
+   },
+   {
+    "insn": 92712983,
+    "taban": "0x106da9cf",
+    "ecx_init": "0x0",
+    "boyut": 297
+   },
+   {
+    "insn": 92757234,
+    "taban": "0x106daafc",
+    "ecx_init": "0x0",
+    "boyut": 28250
+   },
+   {
+    "insn": 93248733,
+    "taban": "0x10c00304",
+    "ecx_init": "0x0",
+    "boyut": 20
+   },
+   {
+    "insn": 93288552,
+    "taban": "0x105a78e8",
+    "ecx_init": "0x0",
+    "boyut": 3233
+   },
+   {
+    "insn": 93379779,
+    "taban": "0x105818d5",
+    "ecx_init": "0x0",
+    "boyut": 3100
+   },
+   {
+    "insn": 93468878,
+    "taban": "0x105b628c",
+    "ecx_init": "0x0",
+    "boyut": 30972
+   },
+   {
+    "insn": 94003929,
+    "taban": "0x10bba154",
+    "ecx_init": "0x0",
+    "boyut": 12
+   },
+   {
+    "insn": 94043620,
+    "taban": "0x105bdb8c",
+    "ecx_init": "0x0",
+    "boyut": 5356
+   },
+   {
+    "insn": 94168815,
+    "taban": "0x1056eda9",
+    "ecx_init": "0x0",
+    "boyut": 1672
+   },
+   {
+    "insn": 94235066,
+    "taban": "0x10727724",
+    "ecx_init": "0x0",
+    "boyut": 19818
+   },
+   {
+    "insn": 94591653,
+    "taban": "0x105bf07c",
+    "ecx_init": "0x0",
+    "boyut": 1
+   },
+   {
+    "insn": 94631168,
+    "taban": "0x106e195a",
+    "ecx_init": "0x0",
+    "boyut": 11232
+   },
+   {
+    "insn": 94850379,
+    "taban": "0x106b3d53",
+    "ecx_init": "0x0",
+    "boyut": 13225
+   },
+   {
+    "insn": 95101478,
+    "taban": "0x106d4de8",
+    "ecx_init": "0x0",
+    "boyut": 6641
+   },
+   {
+    "insn": 95247233,
+    "taban": "0x10b77b3a",
+    "ecx_init": "0x0",
+    "boyut": 9737
+   },
+   {
+    "insn": 95442524,
+    "taban": "0x105b4150",
+    "ecx_init": "0x0",
+    "boyut": 1
+   },
+   {
+    "insn": 95482039,
+    "taban": "0x1057bb15",
+    "ecx_init": "0x0",
+    "boyut": 7027
+   },
+   {
+    "insn": 95633970,
+    "taban": "0x10bb0de8",
+    "ecx_init": "0x0",
+    "boyut": 4
+   },
+   {
+    "insn": 95673533,
+    "taban": "0x10550000",
+    "ecx_init": "0x0",
+    "boyut": 28548
+   },
+   {
+    "insn": 96169800,
+    "taban": "0x10757fba",
+    "ecx_init": "0x0",
+    "boyut": 19195
+   },
+   {
+    "insn": 96516419,
+    "taban": "0x10bb78fe",
+    "ecx_init": "0x0",
+    "boyut": 1634
+   },
+   {
+    "insn": 96582062,
+    "taban": "0x10bd0c69",
+    "ecx_init": "0x0",
+    "boyut": 13
+   },
+   {
+    "insn": 96621769,
+    "taban": "0x10ba5fbf",
+    "ecx_init": "0x0",
+    "boyut": 44553
+   },
+   {
+    "insn": 97374116,
+    "taban": "0x10bba1a4",
+    "ecx_init": "0x0",
+    "boyut": 12
+   },
+   {
+    "insn": 97413807,
+    "taban": "0x10000000",
+    "ecx_init": "0x0",
+    "boyut": 28
+   },
+   {
+    "insn": 97453754,
+    "taban": "0x106c8c73",
+    "ecx_init": "0x0",
+    "boyut": 42469
+   }
+  ]
+ },
+ "gecis": {
+  "satir": 39494,
+  "benzersiz_eip": 9376,
+  "en_cok_eip": [
+   [
+    "0x105d393a",
+    200
+   ],
+   [
+    "0x105d393e",
+    200
+   ],
+   [
+    "0x1076d2d4",
+    200
+   ],
+   [
+    "0x1076d2d6",
+    200
+   ],
+   [
+    "0x106d677f",
+    200
+   ],
+   [
+    "0x106d6780",
+    200
+   ],
+   [
+    "0x10bc73e7",
+    78
+   ],
+   [
+    "0x10bc73eb",
+    78
+   ],
+   [
+    "0x10bc73ed",
+    78
+   ],
+   [
+    "0x106db84c",
+    78
+   ],
+   [
+    "0x106db84d",
+    78
+   ],
+   [
+    "0x106cc43d",
+    24
+   ]
+  ],
+  "ffbc_icinde": true,
+  "ecx_giris": "0x389ecd08",
+  "ecx_cikis": "0x0",
+  "kod": [
+   [
+    "0x105d393a",
+    "lea edx, [esp + 0x60]"
+   ],
+   [
+    "0x105d393e",
+    "jmp 0x1076d2d4"
+   ],
+   [
+    "0x1076d2d4",
+    "cmp ebp, edx"
+   ],
+   [
+    "0x1076d2d6",
+    "ja 0x106d677f"
+   ],
+   [
+    "0x106d677f",
+    "push esi"
+   ],
+   [
+    "0x106d6780",
+    "ret"
+   ],
+   [
+    "0x10bc73e7",
+    "lea eax, [esp + 0x60]"
+   ],
+   [
+    "0x10bc73eb",
+    "cmp esi, eax"
+   ]
+  ]
+ },
+ "commit_yazisi": [
+  {
+   "insn": 91935894,
+   "adres": "0x2f7b58",
+   "deger": "0x389ecd08",
+   "yazan": "0x106141e9"
+  },
+  {
+   "insn": 91935947,
+   "adres": "0x2f7a74",
+   "deger": "0x389ecd08",
+   "yazan": "0x105f1b75"
+  }
+ ]
+}
