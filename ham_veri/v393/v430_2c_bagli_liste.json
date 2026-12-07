@@ -1,0 +1,170 @@
+{
+ "b117": {
+  "b\u00f6lge": "0x1061a31c",
+  "boyut": 44255,
+  "crc": "0xc47251fc",
+  "taban_np1": "0x107763e3",
+  "adaylar": {
+   "direkt": {
+    "deger": "0x107763e3",
+    "konum": -1
+   },
+   "xor_crc": {
+    "deger": "0xd405321f",
+    "konum": -1
+   },
+   "xor_crc_not": {
+    "deger": "0x2bfacde0",
+    "konum": -1
+   },
+   "add_crc": {
+    "deger": "0xd4e9b5df",
+    "konum": -1
+   },
+   "sub_crc": {
+    "deger": "0x4c0511e7",
+    "konum": -1
+   },
+   "crc_sub": {
+    "deger": "0xb3faee19",
+    "konum": -1
+   },
+   "bswap": {
+    "deger": "0xe3637710",
+    "konum": -1
+   },
+   "rol8": {
+    "deger": "0x7763e310",
+    "konum": -1
+   },
+   "ror8": {
+    "deger": "0xe3107763",
+    "konum": -1
+   },
+   "rol16": {
+    "deger": "0x63e31077",
+    "konum": -1
+   },
+   "rva_direkt": {
+    "deger": "0x7763e3",
+    "konum": -1
+   },
+   "rva_xor_crc": {
+    "deger": "0xc405321f",
+    "konum": -1
+   }
+  }
+ },
+ "b118": {
+  "b\u00f6lge": "0x107763e3",
+  "boyut": 13626,
+  "crc": "0x66daaff7",
+  "taban_np1": "0x105bf081",
+  "adaylar": {
+   "direkt": {
+    "deger": "0x105bf081",
+    "konum": -1
+   },
+   "xor_crc": {
+    "deger": "0x76815f76",
+    "konum": -1
+   },
+   "xor_crc_not": {
+    "deger": "0x897ea089",
+    "konum": -1
+   },
+   "add_crc": {
+    "deger": "0x7736a078",
+    "konum": -1
+   },
+   "sub_crc": {
+    "deger": "0xa981408a",
+    "konum": -1
+   },
+   "crc_sub": {
+    "deger": "0x567ebf76",
+    "konum": -1
+   },
+   "bswap": {
+    "deger": "0x81f05b10",
+    "konum": -1
+   },
+   "rol8": {
+    "deger": "0x5bf08110",
+    "konum": -1
+   },
+   "ror8": {
+    "deger": "0x81105bf0",
+    "konum": -1
+   },
+   "rol16": {
+    "deger": "0xf081105b",
+    "konum": -1
+   },
+   "rva_direkt": {
+    "deger": "0x5bf081",
+    "konum": -1
+   },
+   "rva_xor_crc": {
+    "deger": "0x66815f76",
+    "konum": -1
+   }
+  }
+ },
+ "b119": {
+  "b\u00f6lge": "0x105bf081",
+  "boyut": 31040,
+  "crc": "0x1de9e7e4",
+  "taban_np1": "0x10595fb2",
+  "adaylar": {
+   "direkt": {
+    "deger": "0x10595fb2",
+    "konum": -1
+   },
+   "xor_crc": {
+    "deger": "0xdb0b856",
+    "konum": -1
+   },
+   "xor_crc_not": {
+    "deger": "0xf24f47a9",
+    "konum": -1
+   },
+   "add_crc": {
+    "deger": "0x2e434796",
+    "konum": -1
+   },
+   "sub_crc": {
+    "deger": "0xf26f77ce",
+    "konum": -1
+   },
+   "crc_sub": {
+    "deger": "0xd908832",
+    "konum": -1
+   },
+   "bswap": {
+    "deger": "0xb25f5910",
+    "konum": -1
+   },
+   "rol8": {
+    "deger": "0x595fb210",
+    "konum": -1
+   },
+   "ror8": {
+    "deger": "0xb210595f",
+    "konum": -1
+   },
+   "rol16": {
+    "deger": "0x5fb21059",
+    "konum": -1
+   },
+   "rva_direkt": {
+    "deger": "0x595fb2",
+    "konum": -1
+   },
+   "rva_xor_crc": {
+    "deger": "0x1db0b856",
+    "konum": -1
+   }
+  }
+ }
+}

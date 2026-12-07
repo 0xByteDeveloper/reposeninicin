@@ -1823,3 +1823,25 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
   SING kampanyası 206→211+/1303, hit 0.
 - Tamamlanma: MOB 93,0→94,0 · SING 80,5→82,0 · GENEL 88,0→%89,2 ·
   çatlak yok.
+
+## V430 (2026-12-08) — b120 ÜÇ EKSEN #4, ÜRETİCİ SEÇİCİ+KELLEBEK, İÇ-ÇEVRİM TAM SEMANTİK
+- Koşu v430u1 (bütçe 101,85M, iz #101,0M'den 850.000 satır Δ≠1=0).
+- b120 ÜÇ EKSEN KESİN (Y381): denklem +0 · crc sıfır fark · zincir +0
+  → YASA 120/120 · DENKLEM 40/40 · ZİNCİR 5/5. Dördüncü ikili-katman
+  çapa: 150.000/150.000 ham-iz satırı birebir.
+- b121 KEŞFİ: @#101.805.015 · 0x105c69c5 · 24.359 bayt · crc
+  0x7e61bb61 · commit @#102.194.764 — zincir 6. boşluk +0 (V431 testi).
+- ÜRETİCİ YAPISAL AYRIŞIM (Y382): geçerlilik SEÇİCİSİ (0x106f141c sabit
+  konum; crc eşleştirir, yanlışta 0x106f1367 decoy'a sapar — anti-
+  tamper) · bağlı-liste RED (36 arama negatif) · RVA KELLEBEĞİ 4/4
+  (RVA = ECX_pre ^ EAX_final; tohum 0xfffaec0a · indeks 0x34 · ofset
+  30.558) · EAX ölü girdi (yazma dizisi TAM özdeş).
+- SING İÇ-ÇEVRİM TAM SEMANTİK (Y383): 132 imzalı envanter · 41-talimat
+  basit gövde tam çözüm (baharat ((x−1)^0x48)−1 · A1 = 0x4fea55aa−f
+  talimat-kanıtlı · EBX-rulo · [ESP+AL] malzemeleştirici · push-ret
+  dispatch) · model v2 5/5 öz-doğrulama.
+- Y384 DÜZELTME DİSİPLİNİ: V429-3a çapraz-değişmez totolojiymiş
+  (yanlış sütun) — gerçek kanıtla 680/680 yeniden kuruldu; iddia doğru,
+  kanıt hatalıydı; sütun-eşleme + totoloji-test dersi kataloğa sabit.
+- Tamamlanma: MOB 94,0→95,0 · SING 82,0→83,5 · GENEL 89,2→%90,4 ·
+  çatlak yok.

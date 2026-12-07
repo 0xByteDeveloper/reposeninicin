@@ -1,0 +1,29 @@
+{
+ "tur": "V430 tamamlanma analizi (Katman 2 — TAM-RE ağırlıklı, Y375 etiketi)",
+ "katman_1_not": "koruma/loader akış anlaşılırlığı: MOB ~%99,999+ · SING ~%99,3+ (değişmedi)",
+ "katman_2": {
+  "MOB": {
+   "V429": 94.0,
+   "V430": 95.0,
+   "kazanim": "b120 üç-eksen + b121 keşfi (zincir 6 boşluk) · üretici yapısal ayrışım: geçerlilik seçicisi (anti-tamper decoy mekanizması) + RVA kelebeği 4/4 + bağlı-liste red + EAX ölü-girdi kesin kanıtı"
+  },
+  "SING": {
+   "V429": 82.0,
+   "V430": 83.5,
+   "kazanim": "iç-çevrim TAM semantik (132 imza envanteri + 41-gövde talimat-seviyesi çözüm + model v2 5/5) · Y384 dürüst düzeltme (totoloji teşhisi)"
+  },
+  "GENEL": {
+   "V429": 89.2,
+   "V430": 90.4,
+   "formul": "MOB×0.6 + SING×0.4"
+  }
+ },
+ "kalan_basliklar": [
+  "payload (post-OEP) — ağırlık ~%20 (MOB) · ~%23 (SING)",
+  "üretici 0x106f141c baytkod izleme (ECX_pre/EAX_mid üretim zinciri)",
+  "işçi gövdelerin tam çözümü (132 imzadan ~120 si)",
+  "kampanya SING shard-0 kalan ~1090 birim (beklenti ~3 hit)",
+  "orijinal dosya indirme (16. tur, 429 sürüyor)"
+ ],
+ "crack": "YOK"
+}

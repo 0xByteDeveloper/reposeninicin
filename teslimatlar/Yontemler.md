@@ -5034,3 +5034,80 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   sıfır davranış değişikliği (prob 4/4 ile doğrulandı). Deney
   kanalları motor çekirdeğini değiştirmeden eklenir (Y368 deseninin
   sürümü).
+
+## YÖNTEM Y381 — b120 ÜÇ EKSEN KESİN #4 + b121 KEŞFİ + DÖRDÜNCÜ ÇAPA (V430-1)
+- b120: denklem +0 (commit @#101.765.521 = 101.081.724 + 16×42.737 + 5) ·
+  crc 0x13668c46 sıfır fark · ZİNCİR +0 (101.042.230 + 39.494 =
+  101.081.724) → YASA 120/120 · DENKLEM 40/40 · ZİNCİR 5/5 boşluk.
+- b121 KEŞFİ: yürüyüş-başı @#101.805.015 · taban 0x105c69c5 · 24.359
+  bayt · statik crc 0x7e61bb61 · commit @#102.194.764 — zincir
+  öngörüsü 101.765.521 + 39.494 = 101.805.015 → fark +0 (ALTI boşluk
+  artık zincirde: b116→…→b121 hepsi +39.494).
+- DÖRDÜNCÜ ikili-katman çapa: 4 olay çapası önek birebir + ham-iz
+  [101.0M,101.15M] 150.000/150.000 satır (v429u1 ∩ v430u1) — dört
+  ardışık koşu iki katmanda satır-satır özdeş.
+- İz: 850.000 satır Δ≠1=0 · gövde 683.792/42.737 = 16.0000 talimat/bayt.
+
+## YÖNTEM Y382 — G(crc)→taban YAPISAL AYRIŞIMI: SEÇİCİ + KELLEBEK (V430-2)
+- GEÇERLİLİK SEÇİCİSİ ÇÖZÜLDÜ: baytkod konumu 0x106f141c DÖRT doğal
+  GAP'te SABİT (4 farklı crc → aynı konum!) — crc konum ÜRETMEZ, SEÇER.
+  Yanlış crc'de (f2/f3/f5/f6: 0/bit0/bit30/keyfî) ilk konum yazması 0
+  olur → 0x106f1367 (decoy baytkodu) akışa girer → yazma-dizisi dizin
+  288'de ayrışır → taban HİÇ malzumeleşmez. Yapı: üretici, slot'taki
+  commit crc'sini bölgenin yeniden-hesaplanan crc'siyle eşleştirir;
+  eşleşme → gerçek üretici baytkodu, aksi halde decoy (anti-tamper).
+- BAĞLI-LİSTE HİPOTEZİ RED: taban[n+1], bölge[n] baytlarında yok —
+  12 dönüşüm adayı (direkt/xor-crc/not-crc/add/sub/bswap/rol8/ror8/
+  rol16/rva-xor) × 3 bölge = 36 arama NEGATİF; RVA 3-bayt kısmi de 0.
+- RVA KELLEBEĞİ (4/4 kanıt): RVA[n+1] = ECX_pre ^ EAX_final; ara
+  adımlar ECX_mid=NOT(ECX_pre) @0x106a0e6c · EAX_final=NOT(EAX_mid)
+  @0x106db7cc · son XOR @0x105c5972. Sabitler: tohum ECX_0=0xfffaec0a
+  (@0x1055c364/66) · VM-indeks EAX=0x34 (@0x106a0e69) · ofset 30.558
+  (4 GAP izomorfik). Örnekler: 0x78040082^0x7865a39e=0x61a31c ·
+  0xbe081c04^0xbe7f7fe7=0x7763e3 · 0x66a4076c^0x66fff7ed=0x5bf081 ·
+  0x0c008004^0x0c59dfb6=0x595fb2.
+- EAX ÖLÜ GİRDİ (güçlendirilmiş): f1↔f4 yazma dizisi 1735/1735
+  insn+adres+değer TAM özdeş.
+- KAYNAK TARAMALARI NEGATİF: ECX_pre/EAX_mid crc-önek durumları
+  (init 0/0xffffffff) · ters-bölge crc · bölge-içi gömülü 4-bayt —
+  hepsi hayır → VM baytkodunun çok-adımlı hesabı (0x106f141c izleme =
+  V431 malzemesi).
+
+## YÖNTEM Y383 — SING İÇ-ÇEVRİM TAM SEMANTİK + MODEL v2 (V430-3)
+- İÇ-ÇEVRİM ENVANTERİ: 679 dispatch-arası gövde · 132 özgün imza ·
+  iki sınıf: basit (uzunluk 41-59 · EBP+5 · 2 BL-roll · imleç sabit)
+  ve işçi (uzunluk 80-638 · EBP +9..+50 · 3-18 BL-roll · baytkod
+  imleci büyük sıçramalar).
+- BASİT GÖVDE TAM ÇÖZÜM (41-talimat imzası, talimat-seviyesi):
+  (1) işaretçi dword [ESI]+4 · (2) bayt fetch [EBP]+1 → raw ·
+  (3) xor al,bl → x · (4) baharat dec→xor 0x48→neg→not ⟹
+  AL = ((x−1)^0x48)−1 · (5) BL ^= AL · (6) malzemeleştirici
+  [ESP+AL]=işaretçi dword · (7) dword fetch [EBP]+4 → f ·
+  (8) dword borusu not→+0x4fea55aa→neg→dec→neg ⟹ ECX_final =
+  0x4fea55aa − f (A1 kapalı formu TALİMAT KANITLI — statik dizi ile
+  özdeşleştirildi) · (9) EBX ^= ECX_final (add'den önce) ·
+  (10) add edi,ecx → push edi → ret (EDI yeni handler).
+- MODEL v2 (v430_3d_iccevrim_model.py): SingIcCevrimHandler sınıfı —
+  öz-doğrulama 5/5 ✓ (41-gövde örnek değerleriyle) + X2 pencere değeri ✓.
+- DISPATCH GRAFİ: gövde imzaları giriş(push-sitesi)→çıkış(add-sitesi)
+  eşlemesiyle sınıflandı; hesaplanmış atlamaların program grafiği
+  132 düğümlü izomorf haritaya indirgendi.
+
+## YÖNTEM Y384 — SÜTUN ETİKET DİSİPLİNİ (Y378 DÜZELTMESİ — katalog dersi)
+- HATA: V429-3a'nın 'çapraz değişmezi' (EBX_yeni = EBX_eski ^ ΔEDI
+  680/680) YANLIŞ SÜTUNLA hesaplanmıştı: r[6]=ESP kullanıldı (doğrusu
+  r[5]=EDI). Add anında ESP değişmez VE EBX de değişmez ⟹
+  EBX^0==EBX totoloji — '680/680' anlamsız bir özdeşlikti.
+- GERÇEK KANIT (V430-3c): her ateşlemede EBX@add ^ ECX_final =
+  gövde-içi rulo-öncesi EBX — 680/680 %100. İddia DOĞRUYDU, kanıt
+  yanlıştı; doğru kanıtla yeniden kuruldu.
+- İKİNCİL ETİKET HATASI: V429-3a 'ESI delta' dağılımları aslında
+  EDI (r[5]) idi. Doğru dağılımlar: ESI (r[4]) %96,8 sabit/+4 3.781 ·
+  EDI (r[5]) dispatch imleci. Y374'ün model metni doğruydu (ESI=
+  işaretçi-akışı, EDI=dispatch) — yalnız V429-3a analiz betiği
+  karıştırmıştı.
+- DERS: (1) her analiz betiğinde sütun eşlemesi engine kaynağından
+  doğrulanmalı (r4=ESI r5=EDI r6=ESP r7=EBP); (2) '%100 uyum' bulunan
+  her değişmez için DEĞİŞMEZLİK-KONTROLÜ totoloji testi yapılmalı
+  (değişmeyen iki nicelik üzerinden kurulan bağıntı şüphelidir);
+  (3) düzeltmeler kataloğa AYRI numarayla işlenir, eski giriş silinmez.

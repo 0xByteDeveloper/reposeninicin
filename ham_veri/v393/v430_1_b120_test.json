@@ -1,0 +1,101 @@
+{
+ "capalar": {
+  "yazma": {
+   "yeni": 227391,
+   "onceki": 225655,
+   "birebir": true
+  },
+  "okuma": {
+   "yeni": 218492,
+   "onceki": 216820,
+   "birebir": true
+  },
+  "rdtsc": {
+   "yeni": 30,
+   "onceki": 30,
+   "birebir": true
+  },
+  "keylog": {
+   "yeni": 183245,
+   "onceki": 181847,
+   "birebir": true
+  },
+  "ham_iz_ortusme": {
+   "uyum": 150000,
+   "toplam": 150000,
+   "birebir": true
+  }
+ },
+ "iz": {
+  "satir": 850000,
+  "delta_ne1": 0,
+  "commitler": [
+   [
+    101042230,
+    501868516
+   ],
+   [
+    101765521,
+    325487686
+   ]
+  ],
+  "yuruyusler": [
+   [
+    101000001,
+    274489202,
+    2639
+   ],
+   [
+    101081724,
+    274292658,
+    42737
+   ],
+   [
+    101805015,
+    274491845,
+    24359
+   ]
+  ]
+ },
+ "b120_testi": {
+  "ongoru": {
+   "yuruyus_basi": 101081724,
+   "taban": "0x10595fb2",
+   "boyut": 42737,
+   "commit_denklem": 101765521,
+   "crc": "0x13668c46"
+  },
+  "gercek": {
+   "yuruyus_basi_iz": 101081724,
+   "commit_insn": 101765521,
+   "commit_crc": "0x13668c46"
+  },
+  "denklem_konum_farki": 0,
+  "crc_fark": 0,
+  "zincir_fark": 0,
+  "yasa_120_120": true,
+  "denklem_tam": true,
+  "zincir_tam": true
+ },
+ "b121_kesfi": {
+  "yuruyus_basi_insn": 101805015,
+  "taban": "0x105c69c5",
+  "boyut": 24359,
+  "statik_crc": "0x7e61bb61",
+  "commit_denklem": 102194764,
+  "zincir_ongoru_bas": 101805015,
+  "zincir_fark": 0,
+  "not": "V431 testi \u2014 \u00fc\u00e7l\u00fc \u00f6ng\u00f6r\u00fc (yasa + denklem + zincir 6. bo\u015fluk)"
+ },
+ "b120_yuruyus_govdesi": {
+  "govde_talimat": 683792,
+  "bayt": 42737,
+  "talimat_bayt": 16.0,
+  "16_yakin": true
+ },
+ "ozet": {
+  "yasa": "b1-b119: 119/119 (V429) \u00b7 b120: True",
+  "denklem": "b84-b119: 39/39 (V429) \u00b7 b120: True",
+  "zincir": "b116\u2192b120: 4/4 (V429) \u00b7 b120\u2192b121: True"
+ }
+}

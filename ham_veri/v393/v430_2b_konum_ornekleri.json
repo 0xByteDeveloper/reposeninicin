@@ -1,0 +1,74 @@
+{
+ "bant": [
+  "0x106f0b88",
+  "0x106f14ce"
+ ],
+ "ornekler": [
+  {
+   "gap": "GAP0",
+   "crc": "0x2b4aa0bb",
+   "taban": "0x1061a31c",
+   "konumlar": {
+    "0x106f141c": 6,
+    "0x106f1367": 1
+   },
+   "ana_konum": "0x106f141c"
+  },
+  {
+   "gap": "GAP1",
+   "crc": "0xc47251fc",
+   "taban": "0x107763e3",
+   "konumlar": {
+    "0x106f141c": 6,
+    "0x106f1367": 1
+   },
+   "ana_konum": "0x106f141c"
+  },
+  {
+   "gap": "GAP2",
+   "crc": "0x66daaff7",
+   "taban": "0x105bf081",
+   "konumlar": {
+    "0x106f141c": 6,
+    "0x106f1367": 1
+   },
+   "ana_konum": "0x106f141c"
+  },
+  {
+   "gap": "GAP3",
+   "crc": "0x1de9e7e4",
+   "taban": "0x10595fb2",
+   "konumlar": {
+    "0x106f141c": 6,
+    "0x106f1367": 1
+   },
+   "ana_konum": "0x106f141c"
+  }
+ ],
+ "ciftler": [
+  {
+   "gap": "GAP0",
+   "crc": "0x2b4aa0bb",
+   "konum": "0x106f141c",
+   "taban": "0x1061a31c"
+  },
+  {
+   "gap": "GAP1",
+   "crc": "0xc47251fc",
+   "konum": "0x106f141c",
+   "taban": "0x107763e3"
+  },
+  {
+   "gap": "GAP2",
+   "crc": "0x66daaff7",
+   "konum": "0x106f141c",
+   "taban": "0x105bf081"
+  },
+  {
+   "gap": "GAP3",
+   "crc": "0x1de9e7e4",
+   "konum": "0x106f141c",
+   "taban": "0x10595fb2"
+  }
+ ]
+}
