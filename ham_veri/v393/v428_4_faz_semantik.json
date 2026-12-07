@@ -1,0 +1,485 @@
+{
+ "statik": {
+  "0x10595ea3": {
+   "blok_uzunluk": 14,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "cmp eax, edi",
+    "add esi, 4",
+    "movzx eax, sp",
+    "bts eax, esp",
+    "movzx eax, byte ptr [ebp]",
+    "test esp, 0x15be6dcf",
+    "cmp esi, esp",
+    "lea ebp, [ebp + 1]",
+    "cmp bh, al",
+    "clc ",
+    "cmc ",
+    "xor al, bl",
+    "jmp 0x10ad8028"
+   ]
+  },
+  "0x10acfa45": {
+   "blok_uzunluk": 9,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "and al, 0xf0",
+    "add esi, 4",
+    "ror ah, 0xc4",
+    "shr eax, cl",
+    "and eax, esp",
+    "movzx eax, byte ptr [ebp]",
+    "add ebp, 1",
+    "jmp 0x10b7874e"
+   ]
+  },
+  "0x105c8b2a": {
+   "blok_uzunluk": 10,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "sar ah, 3",
+    "xor al, 0x80",
+    "rol ah, 0x20",
+    "add esi, 4",
+    "sar ax, 0x7f",
+    "movzx eax, byte ptr [ebp]",
+    "add ebp, 1",
+    "xor al, bl",
+    "jmp 0x10aa087a"
+   ]
+  },
+  "0x10b93c5c": {
+   "blok_uzunluk": 11,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "add esi, 4",
+    "xor al, 0x3c",
+    "movzx eax, byte ptr [ebp]",
+    "cmp cl, 0x94",
+    "test ebp, ebp",
+    "stc ",
+    "lea ebp, [ebp + 1]",
+    "test eax, 0x2a9045fe",
+    "xor al, bl",
+    "jmp 0x1071d3e3"
+   ]
+  },
+  "0x105e3520": {
+   "blok_uzunluk": 37,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "sal ax, cl",
+    "btc ax, 0x2a",
+    "bsr ax, di",
+    "add esi, 4",
+    "shld eax, edi, 0x29",
+    "neg ax",
+    "movzx eax, byte ptr [ebp]",
+    "add ebp, 1",
+    "cmp ax, 0xe17",
+    "test ebp, eax",
+    "cmc ",
+    "xor al, bl",
+    "dec al",
+    "stc ",
+    "xor al, 0x48",
+    "neg al",
+    "cmp bl, 0xbf",
+    "clc ",
+    "not al",
+    "test bp, 0x4b0a",
+    "cmc ",
+    "stc ",
+    "xor bl, al",
+    "mov dword ptr [esp + eax], ecx",
+    "add ch, ah",
+    "mov ecx, dword ptr [ebp]",
+    "cmp eax, 0x52466558",
+    "test edi, esi",
+    "add ebp, 4",
+    "test ch, 0x21",
+    "test edx, ebx",
+    "xor ecx, ebx",
+    "clc ",
+    "cmp ebp, 0x7878595c",
+    "not ecx",
+    "jmp 0x1053bd44"
+   ]
+  },
+  "0x10ad7031": {
+   "blok_uzunluk": 12,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "lea esi, [esi + 4]",
+    "bts ax, ax",
+    "movzx eax, byte ptr [ebp]",
+    "cmp sp, cx",
+    "cmc ",
+    "lea ebp, [ebp + 1]",
+    "xor al, bl",
+    "dec al",
+    "cmp dl, 0x6f",
+    "clc ",
+    "jmp 0x1051696f"
+   ]
+  }
+ },
+ "ampirik": {
+  "toplam_gecis": 40,
+  "delta_ozeti": {
+   "0x105c8b2a": {
+    "gecis": 7,
+    "deltalar": {
+     "EAX": {
+      "347172": 6,
+      "25828": 1
+     },
+     "EBX": {
+      "542696889": 6,
+      "4843536": 1
+     },
+     "ECX": {
+      "4013265259": 6,
+      "2855278": 1
+     },
+     "ESI": {
+      "2": 7
+     },
+     "EDI": {
+      "4294380417": 6,
+      "6074674": 1
+     },
+     "ESP": {
+      "4": 7
+     },
+     "EBP": {
+      "10": 6,
+      "9": 1
+     }
+    },
+    "esi_okunan_ornek": [
+     "0x00000082",
+     "0x00000007",
+     "0x00000007",
+     "0x00000007",
+     "0x00000007",
+     "0x00000007",
+     "0x00000007"
+    ],
+    "esi_okunan_adet": 7
+   },
+   "0x10b93c5c": {
+    "gecis": 7,
+    "deltalar": {
+     "EAX": {
+      "4294876043": 1,
+      "4287807285": 1,
+      "4287807327": 1,
+      "4287807328": 1
+     },
+     "EBX": {
+      "3750833300": 6,
+      "500675": 1
+     },
+     "ECX": {
+      "4294914642": 6,
+      "4288272692": 1
+     },
+     "ESI": {
+      "2": 6,
+      "0": 1
+     },
+     "EDI": {
+      "4288227322": 6,
+      "4294008463": 1
+     },
+     "ESP": {
+      "4": 7
+     },
+     "EBP": {
+      "9": 7
+     }
+    },
+    "esi_okunan_ornek": [
+     "0x00000082",
+     "0x00000082",
+     "0x00000082",
+     "0x00000082",
+     "0x00000086",
+     "0x00000086",
+     "0x00000086"
+    ],
+    "esi_okunan_adet": 7
+   },
+   "0x10595ea3": {
+    "gecis": 13,
+    "deltalar": {
+     "EAX": {
+      "23": 6,
+      "6403745": 6,
+      "40": 1
+     },
+     "EBX": {
+      "1219449369": 6,
+      "4271574618": 6,
+      "2681063503": 1
+     },
+     "ECX": {
+      "4292271376": 6,
+      "4585143": 6,
+      "4293742096": 1
+     },
+     "EDI": {
+      "177797": 7,
+      "702456": 6
+     },
+     "ESP": {
+      "4": 13
+     },
+     "EBP": {
+      "13": 7,
+      "9": 6
+     }
+    },
+    "esi_okunan_ornek": [
+     "0x00000046",
+     "0x00000002",
+     "0x00000092",
+     "0x00000002",
+     "0x00000013",
+     "0x00000002",
+     "0x00000082",
+     "0x00000002"
+    ],
+    "esi_okunan_adet": 13
+   },
+   "0x105e3520": {
+    "gecis": 7,
+    "deltalar": {
+     "EAX": {
+      "4294658703": 2,
+      "4294658848": 1,
+      "4294658715": 1,
+      "4294658719": 1
+     },
+     "EBX": {
+      "832468970": 6,
+      "4267419573": 1
+     },
+     "ECX": {
+      "4020702156": 6,
+      "5820644": 1
+     },
+     "EDI": {
+      "1593008": 6,
+      "310349": 1
+     },
+     "ESP": {
+      "4": 7
+     },
+     "EBP": {
+      "10": 6,
+      "9": 1
+     }
+    },
+    "esi_okunan_ornek": [
+     "0x00000017",
+     "0x00000017",
+     "0x00000017",
+     "0x00000017",
+     "0x00000017",
+     "0x00000017",
+     "0x00000046"
+    ],
+    "esi_okunan_adet": 7
+   },
+   "0x10acfa45": {
+    "gecis": 6,
+    "deltalar": {
+     "EAX": {
+      "910744": 2,
+      "910764": 2,
+      "910760": 1,
+      "910889": 1
+     },
+     "EBX": {
+      "2192688365": 6
+     },
+     "ECX": {
+      "4020732109": 6
+     },
+     "EDI": {
+      "4291398027": 6
+     },
+     "ESP": {
+      "4": 6
+     },
+     "EBP": {
+      "10": 6
+     }
+    },
+    "esi_okunan_ornek": [
+     "0x00000017",
+     "0x00000017",
+     "0x00000017",
+     "0x00000017",
+     "0x00000017",
+     "0x00000017"
+    ],
+    "esi_okunan_adet": 6
+   }
+  },
+  "ebp_delta": {
+   "0x105c8b2a": {
+    "10": 6,
+    "9": 1
+   },
+   "0x10b93c5c": {
+    "9": 7
+   },
+   "0x10595ea3": {
+    "13": 7,
+    "9": 6
+   },
+   "0x105e3520": {
+    "10": 6,
+    "9": 1
+   },
+   "0x10acfa45": {
+    "10": 6
+   }
+  },
+  "ornek_giris_cikis": {
+   "0x105c8b2a": {
+    "giris": {
+     "EAX": "0xfffab3fc",
+     "EBX": "0xefd8064a",
+     "ECX": "0x10725f72",
+     "EDX": "0x002f6e4c",
+     "ESI": "0x002f6e94",
+     "EDI": "0x105c8b2a",
+     "ESP": "0x002f6de8",
+     "EBP": "0x105d73ee"
+    },
+    "cikis": {
+     "EAX": "0x00000020",
+     "EBX": "0x1030ec03",
+     "ECX": "0xffa7f0dd",
+     "EDX": "0x002f6e4c",
+     "ESI": "0x002f6e96",
+     "EDI": "0x105396ab",
+     "ESP": "0x002f6dec",
+     "EBP": "0x105d73f8"
+    },
+    "insn_aralik": [
+     140262023,
+     140262120
+    ]
+   },
+   "0x10b93c5c": {
+    "giris": {
+     "EAX": "0x0000ffd1",
+     "EBX": "0x106af5be",
+     "ECX": "0x0005ce0a",
+     "EDX": "0x002f6e4c",
+     "ESI": "0x002f6e92",
+     "EDI": "0x10b93c5c",
+     "ESP": "0x002f6de8",
+     "EBP": "0x105d7401"
+    },
+    "cikis": {
+     "EAX": "0xff93bef1",
+     "EBX": "0xeffc2252",
+     "ECX": "0x0005005c",
+     "EDX": "0x002f6e4c",
+     "ESI": "0x002f6e94",
+     "EDI": "0x10526456",
+     "ESP": "0x002f6dec",
+     "EBP": "0x105d740a"
+    },
+    "insn_aralik": [
+     140262221,
+     140262301
+    ]
+   },
+   "0x10595ea3": {
+    "giris": {
+     "EAX": "0xff9e496f",
+     "EBX": "0x00bd9ccf",
+     "ECX": "0x000d005c",
+     "EDX": "0x002f6e4c",
+     "ESI": "0x002f6e9a",
+     "EDI": "0x10595ea3",
+     "ESP": "0x002f6de8",
+     "EBP": "0x10ac1f72"
+    },
+    "cikis": {
+     "EAX": "0x00000010",
+     "EBX": "0xff58ab29",
+     "ECX": "0x0052f713",
+     "EDX": "0x002f6e4c",
+     "ESI": "0x002f6e9a",
+     "EDI": "0x1064169b",
+     "ESP": "0x002f6dec",
+     "EBP": "0x10ac1f7b"
+    },
+    "insn_aralik": [
+     140310423,
+     140310504
+    ]
+   },
+   "0x105e3520": {
+    "giris": {
+     "EAX": "0x00000000",
+     "EBX": "0x80ccca4c",
+     "ECX": "0xfff7d11f",
+     "EDX": "0x002f6e08",
+     "ESI": "0x002f6e92",
+     "EDI": "0x105e3520",
+     "ESP": "0x002f6da4",
+     "EBP": "0x10638eb0"
+    },
+    "cikis": {
+     "EAX": "0x00000004",
+     "EBX": "0x7f287201",
+     "ECX": "0x0050a203",
+     "EDX": "0x002f6e08",
+     "ESI": "0x002f6e92",
+     "EDI": "0x1062f16d",
+     "ESP": "0x002f6da8",
+     "EBP": "0x10638eb9"
+    },
+    "insn_aralik": [
+     141194486,
+     141194577
+    ]
+   },
+   "0x10acfa45": {
+    "giris": {
+     "EAX": "0xfff21a6a",
+     "EBX": "0xbe8a70c7",
+     "ECX": "0x10726288",
+     "EDX": "0x002f6e4c",
+     "ESI": "0x002f6e9a",
+     "EDI": "0x10acfa45",
+     "ESP": "0x002f6de8",
+     "EBP": "0x10ac204d"
+    },
+    "cikis": {
+     "EAX": "0x00000002",
+     "EBX": "0x413c35b4",
+     "ECX": "0x0019e355",
+     "EDX": "0x002f6e4c",
+     "ESI": "0x002f6e9a",
+     "EDI": "0x107683d0",
+     "ESP": "0x002f6dec",
+     "EBP": "0x10ac2057"
+    },
+    "insn_aralik": [
+     140312437,
+     140312547
+    ]
+   }
+  }
+ }
+}

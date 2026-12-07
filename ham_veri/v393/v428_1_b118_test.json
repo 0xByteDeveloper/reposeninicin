@@ -1,0 +1,96 @@
+{
+ "capalar": {
+  "yazma": {
+   "yeni": 223919,
+   "onceki": 222183,
+   "birebir": true
+  },
+  "okuma": {
+   "yeni": 215148,
+   "onceki": 213476,
+   "birebir": true
+  },
+  "rdtsc": {
+   "yeni": 30,
+   "onceki": 30,
+   "birebir": true
+  },
+  "keylog": {
+   "yeni": 180449,
+   "onceki": 179051,
+   "birebir": true
+  },
+  "ham_iz_ortusme": {
+   "uyum": 200000,
+   "toplam": 200000,
+   "birebir": true
+  }
+ },
+ "iz": {
+  "satir": 400000,
+  "delta_ne1": 0,
+  "commitler": [
+   [
+    100248576,
+    3295826428
+   ],
+   [
+    100506091,
+    1725607927
+   ]
+  ],
+  "yuruyusler": [
+   [
+    100200011,
+    274875424,
+    3035
+   ],
+   [
+    100288070,
+    276259811,
+    13626
+   ],
+   [
+    100545585,
+    274460801,
+    31040
+   ]
+  ]
+ },
+ "b118_testi": {
+  "ongoru": {
+   "yuruyus_basi": 100288070,
+   "taban": "0x107763e3",
+   "boyut": 13626,
+   "commit_denklem": 100506091,
+   "crc": "0x66daaff7"
+  },
+  "gercek": {
+   "yuruyus_basi_iz": 100288070,
+   "commit_insn": 100506091,
+   "commit_crc": "0x66daaff7"
+  },
+  "denklem_konum_farki": 0,
+  "crc_fark": 0,
+  "yasa_118_118": true,
+  "denklem_tam": true
+ },
+ "b119_kesfi": {
+  "yuruyus_basi_insn": 100545585,
+  "taban": "0x105bf081",
+  "boyut": 31040,
+  "statik_crc": "0x1de9e7e4",
+  "commit_denklem": 101042230,
+  "not": "V429 testi \u2014 crc kesin (yasa) + konum KES\u0130N (denklem Y362)"
+ },
+ "b118_yuruyus_govdesi": {
+  "govde_talimat": 218016,
+  "bayt": 13626,
+  "talimat_bayt": 16.0,
+  "16_yakin": true
+ },
+ "ozet": {
+  "yasa": "b1-b117: 117/117 (V427) \u00b7 b118: True",
+  "denklem": "b84-b117: 37/37 (V427) \u00b7 b118: True"
+ }
+}

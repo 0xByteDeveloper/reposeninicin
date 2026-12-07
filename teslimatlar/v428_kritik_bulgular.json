@@ -1,0 +1,62 @@
+{
+ "tur": "V428",
+ "b118_cift_eksen": {
+  "denklem_konum_farki": 0,
+  "crc_fark": 0,
+  "yasa": "118/118",
+  "denklem": "38/38",
+  "commit": 100506091,
+  "capalar": {
+   "yazma": true,
+   "okuma": true,
+   "rdtsc": true,
+   "keylog": true,
+   "ham_iz_ortusme": {
+    "uyum": 200000,
+    "toplam": 200000,
+    "birebir": true
+   }
+  },
+  "iz": "400.000 satır Δ≠1=0",
+  "govde_hizi": "16.0000 talimat/bayt (218.016/13.626)"
+ },
+ "zincir_denklemi": {
+  "formul": "yürüyüş-başı[n+1] = yürüyüş-başı[n] + 16×boyut[n] + 5 + 39.494",
+  "kanit": "üç ardışık boşluk tam: b116→b117 (+39.494) · b117→b118 (+39.494) · b118→b119 (+39.494)",
+  "b118_b119_tam": "100.288.070 + 218.016 + 5 + 39.494 = 100.545.585 ✓"
+ },
+ "b119_kesfi": {
+  "yuruyus_basi_insn": 100545585,
+  "taban": "0x105bf081",
+  "boyut": 31040,
+  "statik_crc": "0x1de9e7e4",
+  "commit_denklem": 101042230,
+  "not": "V429 testi — iki eksen kesin (yasa + denklem + zincir denklemi üçlü örtüşme)"
+ },
+ "uretici_tam_turetimi": {
+  "talimat_sayisi_ozdes": "39,494 = 39,494",
+  "EIP_dizisi": "%100.0",
+  "EDI_dizisi": "%100.0",
+  "EBX_zinciri": "%100.0",
+  "tek_dinamik_girdi": "adım 0 ECX = önceki commit crc (b117 0xc47251fc ↔ b118 0x66daaff7)",
+  "veri_yolu": "EAX %6,2 · ECX %7,1 · EDX %16,2 — 126 hesap penceresi",
+  "vm_yigini_makinesi": {
+   "yazma": "[EBP]=EDX @0x1055f45f/0x105d6303 · [EBP+4]=ECX @0x105da89a",
+   "okuma": "EDX=[ESP+EAX] @0x1055f44d (slot EAX-indeksli)",
+   "akis": "EAX=[EDI]+EDI+=4 — 1.418 sabit konum (0x105d13ad-0x10bcffff)"
+  },
+  "son_materializasyon": "7 olay: crc → [ESP+0x1c] okuma → crc → taban[EBP+4] → boyut → [ESP+0x3c] yükleyici → taban",
+  "zincirleme": "b118 crc (0x66daaff7) + boyut (0x353a) GAP-2 aritmetiğinde görünür",
+  "sonuc": "tanımlayıcı[n+1] = F(tanımlayıcı[n], sabit program) — bölge programı zincirleme üretilir"
+ },
+ "sing_dispatch": {
+  "mekanizma": "add edi,ecx → push edi; ret (0x1053b70b/c)",
+  "talimat_seviyesi_kanit": "%100 — 0x106fb6d6: 82/82 · 0x1060afea: 83/83 · 0x1054763d: 77/77 · 0x10543449: 76/76 · 0x105ebafc: 76/76 (+4 site daha)",
+  "kuyruk_semantigi": "fetch→xor al,bl→baharatlama(dec?^0x48 neg not)→BL^=AL→[ESP+AL]=ECX(malzemeleştirici)→dword fetch→^EBX→not→+0x4fea55aa→neg→EBX^=ECX→add edi,ecx→push edi;ret",
+  "cift_anahtar": "BL (bayt, her fetch) + EBX (dword, her dispatch)",
+  "edi_ikili_rol": "dış-gövde imleç (add edi,1/4 · 581/578) ↔ kuyruk dispatch hedefi",
+  "ebp_mod": "+5/dispatch (468/991)",
+  "y366_duzeltme": "kuyruk -2 kaydırması emergent — hesaplanmış atlamaların yapısal sonucu"
+ },
+ "crack": "YOK"
+}

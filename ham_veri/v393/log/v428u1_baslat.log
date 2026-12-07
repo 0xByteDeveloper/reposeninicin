@@ -1,0 +1,8 @@
+KOSU: v428u1 — b118 testi (bütçe 100,6M, iz #100,2M'den) 17:57:59
+bitti (0) 18:12:45
+[V373] TAM İZ AÇIK @#100,200,000 → v428u1_tamiz.txt
+[V372] bitti: insn=100,600,000 (879s) crash=None geçiş=0 atlanan-seg=0
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#100,600,000 metin='' — yığın+ring+yazma döküldü (EIP=0x106141d9 ESP=0x002f7a60) ***
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=100600000 metin=''
+[V375] KEYLOG: 180449 EBX değişimi → v428u1_keylog.json

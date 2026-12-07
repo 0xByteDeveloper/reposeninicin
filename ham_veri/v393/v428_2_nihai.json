@@ -1,0 +1,44 @@
+{
+ "tur": "V428-2 tanımlayıcı ÜRETİCİ tam türetimi (Y369 derinleştirme)",
+ "kaynak_iz": "v428u1 #100,2M-100,6M — iki tam üretici boşluğu",
+ "bosluklar": {
+  "GAP1": "b117 commit #100.248.576 → b118 yürüyüş-başı #100.288.070 = 39.494 talimat",
+  "GAP2": "b118 commit #100.506.091 → b119 yürüyüş-başı #100.545.585 = 39.494 talimat",
+  "talimat_sayisi_ozdes": true
+ },
+ "uretici_mekanizmasi": {
+  "girdi": "adım 0 ECX = önceki bölgenin commit edilmiş crc'si (GAP-1: 0xc47251fc=b117 · GAP-2: 0x66daaff7=b118) — ÜREİTİCİNİN TEK DOĞRUDAN DİNAMİK GİRDİSİ",
+  "program": "EIP dizisi 39.494/39.494 özdeş (%100 kontrol akışı kararlılığı)",
+  "akis": "EDI dizisi 39.494/39.494 özdeş — 1.418 sabit imaj konumu (bant 0x105d13ad-0x10bcffff; alt bant 0x106f0b88-0x106f14cd = V412 hazırlık bayt-kodu + 0x107411xx ikinci bant)",
+  "anahtar": "EBX zinciri 39.494/39.494 özdeş — yuvarlanan anahtar crc'den BAĞIMSIZ (sabit program ürünü)",
+  "veri_yolu": "yalnız EAX (%6,2) · ECX (%7,1) · EDX (%16,2) fark — 126 kısa hesap penceresi; EBX/ESI/EDI/ESP/EBP %0,00 (tam sabit iskelet)",
+  "vm_yigini_makinesi": {
+   "yazma_taban": "0x1055f45f: mov [ebp],edx (+ mov eax,[edi] akış okuma)",
+   "yazma_boyut": "0x105d6303: mov [ebp],edx (+ add edi,4 akış ilerleme)",
+   "koken": "0x105da89a: mov [ebp+4],ecx (+ pushfd/pop [ebp] bayrak hilesi)",
+   "okuma": "0x1055f44d: mov edx,[esp+eax] — slot EAX-indeksli + sub ebp,4 geri yürüme"
+  },
+  "zincirleme_turetim": "b118 crc'si (0x66daaff7) ve boyutu (0x353a) GAP-2 aritmetiğinden akar → tanımlayıcı[n+1] = F(tanımlayıcı[n] bileşenleri + sabit program); b118→b119 iki kez doğrulandı",
+  "son_materializasyon_7olay": [
+   "1) boyut_yazici [EBP]=crc[n+1] (gömülü beklenen-crc)",
+   "2) okuyucu [ESP+0x1c] okuma (crc geri okuma)",
+   "3) taban_yazici [EBP]=crc (yeniden yazma — örtme dansı)",
+   "4) taban_kokeni [EBP+4]=taban[n+1]",
+   "5) boyut_yazici [EBP]=boyut[n+1]",
+   "6) okuyucu [ESP+0x3c] okuma — YÜKLEYİCİ slotu",
+   "7) taban_yazici [EBP]=taban (nihai)"
+  ],
+  "cikti_dogrulama": {
+   "GAP1_cikti": "b118: taban 0x107763e3 · boyut 13.626 (0x353a) · crc 0x66daaff7 — v428u1 yürüyüşüyle çift-eksen TAM",
+   "GAP2_cikti": "b119: taban 0x105bf081 · boyut 31.040 (0x7940) · crc 0x1de9e7e4 — V429 öngörüsü"
+  }
+ },
+ "kanit_ozeti": [
+  "talimat-sayısı-özdeşlik: 39.494 = 39.494 (iki bağımsız üretim)",
+  "EIP/EDI/EBX/ESI/ESP/EBP %100 özdeş — program tamamen kararlı",
+  "tek dinamik girdi: commit crc (adım 0 ECX)",
+  "EDX üzerinde bölge crc/boyut değerlerinin görünür akışı (0x66daaff7, 0x353a, 0x1de9e7e4, 0x7940)",
+  "Y369 statik-arama-sıfır bulgusuyla tutarlı: tanımlayıcı tablosu imajda YOK — çalışma-zamanında hesaplanıyor"
+ ],
+ "y369_guncelleme": "tanımlayıcı üretimi SING VM dispatch'inden BAĞIMSIZ (GAP içinde dispatch 0 · SING kuyruk 0) — düz-çizgi örtülü aritmetik; V428-4 kuyruk semantiği SING tarafı, GAP üreticisi MOB tarafı"
+}

@@ -1,0 +1,156 @@
+{
+ "tur": "V428-4 SING iç-çevrim faz handler semantiği",
+ "kuyruk_handlerlari": [
+  "0x10595ea3",
+  "0x10acfa45",
+  "0x105c8b2a",
+  "0x10b93c5c",
+  "0x105e3520",
+  "0x10ad7031"
+ ],
+ "semantik_model": {
+  "ortak_cekirdek": "her handler: mov ecx,[esi]+ESI+=4 (işaretçi-akışı dword) → movzx eax,[ebp]+EBP+=1 (bayt fetch) → xor al,bl (deşifre)",
+  "baharatlama_boru_hatti": "AL: dec? → ^0x48 → neg → not (handler-spesifik önek varyantları)",
+  "anahtar_guncelleme_1": "xor bl, al — BAYT anahtar yuvarlanır (her fetch)",
+  "malzemelestirici": "mov [esp+eax], ecx — işaretçi-akışı dword'u, deşifre+beharatlanmış baytın indekslediği VM-yığını slotuna yazılır (TANIMLAYICI ÜRETİMİ — Y369 mekanizması)",
+  "dword_fetch": "mov ecx,[ebp]+EBP+=4 — 4 bytecode baytı",
+  "dword_boru_hatti": "xor ecx,ebx → not → add ecx,0x4fea55aa → neg → dec? (varyantlar)",
+  "anahtar_guncelleme_2": "xor ebx, ecx — DWORD anahtar yuvarlanır (her dispatch)",
+  "dispatch": "add edi, ecx → push edi; ret (0x1053b70b) — HESAPLANMIŞ GÖRELİ ATLAMA"
+ },
+ "ozel_handler_0x105e3520": "37 talimat — ek olarak: xor bl,al anahtar geri-beslemesi + [esp+eax]=ecx VM-yığını yazma + dword fetch ^ebx + not — tanımlayıcı yapıcı",
+ "kanitlar": {
+  "statik": "6 handler tam blok + 3 kademe kuyruk çözümleme (capstone, UNPACKED imaj)",
+  "ampirik_dispatch": "add edi,ecx siteleri: ΔEDI==ECX %100 (0x106fb6d6: 82/82 · 0x1060afea: 83/83 · 0x105d44ad: 82/82 · 0x1054763d: 77/77 · 0x10543449: 76/76 · 0x1077542c: 76/76 · 0x105ebafc: 76/76 · 0x10b79f82: 67/67 · 0x10b6283d: 61/61)",
+  "dispatch_stub": "push edi; ret — dolaylı atlama (0x1053b70b/c)",
+  "edi_ikili_rol": "dış-gövde: imleç (add edi,1/4 — 581/578 kez) · kuyruk fazı: dispatch hedefi (add edi,ecx)",
+  "ebp_tuketim": "dispatch başına mod +5 (468/991) = 1 bayt fetch + 1 dword fetch",
+  "hedef_band": "991/991 dispatch hedefi imaj bandında (0x10000000-0x11000000)"
+ },
+ "y366_yorum_duzeltmesi": "A/B faz kuyruğu kaydırması statik tablo değil — bytecode dword akışından HESAPLANAN göreli atlamaların emergent yapısı; \"6-handler dairesel kuyruk\" = üretici birimin 6 adımı",
+ "statik_bloklar": {
+  "0x10595ea3": {
+   "blok_uzunluk": 14,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "cmp eax, edi",
+    "add esi, 4",
+    "movzx eax, sp",
+    "bts eax, esp",
+    "movzx eax, byte ptr [ebp]",
+    "test esp, 0x15be6dcf",
+    "cmp esi, esp",
+    "lea ebp, [ebp + 1]",
+    "cmp bh, al",
+    "clc ",
+    "cmc ",
+    "xor al, bl",
+    "jmp 0x10ad8028"
+   ]
+  },
+  "0x10acfa45": {
+   "blok_uzunluk": 9,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "and al, 0xf0",
+    "add esi, 4",
+    "ror ah, 0xc4",
+    "shr eax, cl",
+    "and eax, esp",
+    "movzx eax, byte ptr [ebp]",
+    "add ebp, 1",
+    "jmp 0x10b7874e"
+   ]
+  },
+  "0x105c8b2a": {
+   "blok_uzunluk": 10,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "sar ah, 3",
+    "xor al, 0x80",
+    "rol ah, 0x20",
+    "add esi, 4",
+    "sar ax, 0x7f",
+    "movzx eax, byte ptr [ebp]",
+    "add ebp, 1",
+    "xor al, bl",
+    "jmp 0x10aa087a"
+   ]
+  },
+  "0x10b93c5c": {
+   "blok_uzunluk": 11,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "add esi, 4",
+    "xor al, 0x3c",
+    "movzx eax, byte ptr [ebp]",
+    "cmp cl, 0x94",
+    "test ebp, ebp",
+    "stc ",
+    "lea ebp, [ebp + 1]",
+    "test eax, 0x2a9045fe",
+    "xor al, bl",
+    "jmp 0x1071d3e3"
+   ]
+  },
+  "0x105e3520": {
+   "blok_uzunluk": 37,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "sal ax, cl",
+    "btc ax, 0x2a",
+    "bsr ax, di",
+    "add esi, 4",
+    "shld eax, edi, 0x29",
+    "neg ax",
+    "movzx eax, byte ptr [ebp]",
+    "add ebp, 1",
+    "cmp ax, 0xe17",
+    "test ebp, eax",
+    "cmc ",
+    "xor al, bl",
+    "dec al",
+    "stc ",
+    "xor al, 0x48",
+    "neg al",
+    "cmp bl, 0xbf",
+    "clc ",
+    "not al",
+    "test bp, 0x4b0a",
+    "cmc ",
+    "stc ",
+    "xor bl, al",
+    "mov dword ptr [esp + eax], ecx",
+    "add ch, ah",
+    "mov ecx, dword ptr [ebp]",
+    "cmp eax, 0x52466558",
+    "test edi, esi",
+    "add ebp, 4",
+    "test ch, 0x21",
+    "test edx, ebx",
+    "xor ecx, ebx",
+    "clc ",
+    "cmp ebp, 0x7878595c",
+    "not ecx",
+    "jmp 0x1053bd44"
+   ]
+  },
+  "0x10ad7031": {
+   "blok_uzunluk": 12,
+   "talimatlar": [
+    "mov ecx, dword ptr [esi]",
+    "lea esi, [esi + 4]",
+    "bts ax, ax",
+    "movzx eax, byte ptr [ebp]",
+    "cmp sp, cx",
+    "cmc ",
+    "lea ebp, [ebp + 1]",
+    "xor al, bl",
+    "dec al",
+    "cmp dl, 0x6f",
+    "clc ",
+    "jmp 0x1051696f"
+   ]
+  }
+ }
+}

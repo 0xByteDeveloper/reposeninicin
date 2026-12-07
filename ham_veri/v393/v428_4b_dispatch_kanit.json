@@ -1,0 +1,110 @@
+{
+ "toplam_gecis": 991,
+ "T1_goreli_offset": {
+  "uyum": 626,
+  "oransal": 63.17,
+  "istisnalar": [
+   {
+    "insn": 139765986,
+    "ecx": "0x0010d41e",
+    "edi_fark": "0x001aee85",
+    "edi_onceki": "0x105622fe",
+    "edi_simdi": "0x10711183"
+   },
+   {
+    "insn": 139766125,
+    "ecx": "0xfffdcca7",
+    "edi_fark": "0x000478cf",
+    "edi_onceki": "0x10711183",
+    "edi_simdi": "0x10758a52"
+   },
+   {
+    "insn": 139766621,
+    "ecx": "0xffa8c898",
+    "edi_fark": "0xffc0adba",
+    "edi_onceki": "0x10b53cc7",
+    "edi_simdi": "0x1075ea81"
+   },
+   {
+    "insn": 139766823,
+    "ecx": "0x0006200f",
+    "edi_fark": "0xfffad771",
+    "edi_onceki": "0x1062c689",
+    "edi_simdi": "0x105d9dfa"
+   },
+   {
+    "insn": 139767047,
+    "ecx": "0x00178018",
+    "edi_fark": "0x0020cbd7",
+    "edi_onceki": "0x10550fdd",
+    "edi_simdi": "0x1075dbb4"
+   },
+   {
+    "insn": 139767565,
+    "ecx": "0x002f6eac",
+    "edi_fark": "0x004a590a",
+    "edi_onceki": "0x1063a03d",
+    "edi_simdi": "0x10adf947"
+   },
+   {
+    "insn": 139767643,
+    "ecx": "0x002f6e92",
+    "edi_fark": "0xffae91e3",
+    "edi_onceki": "0x10adf947",
+    "edi_simdi": "0x105c8b2a"
+   },
+   {
+    "insn": 139767721,
+    "ecx": "0x005b0000",
+    "edi_fark": "0x005cb132",
+    "edi_onceki": "0x105c8b2a",
+    "edi_simdi": "0x10b93c5c"
+   },
+   {
+    "insn": 139767797,
+    "ecx": "0xfff4d934",
+    "edi_fark": "0xfff15e8f",
+    "edi_onceki": "0x10b93c5c",
+    "edi_simdi": "0x10aa9aeb"
+   },
+   {
+    "insn": 139767894,
+    "ecx": "0xffef1885",
+    "edi_fark": "0xffa7c96b",
+    "edi_onceki": "0x10aa9aeb",
+    "edi_simdi": "0x10526456"
+   },
+   {
+    "insn": 139768066,
+    "ecx": "0xfffea7fd",
+    "edi_fark": "0xfffec009",
+    "edi_onceki": "0x10526456",
+    "edi_simdi": "0x1051245f"
+   },
+   {
+    "insn": 139768547,
+    "ecx": "0xfffcb7f5",
+    "edi_fark": "0x001155b4",
+    "edi_onceki": "0x10aba9db",
+    "edi_simdi": "0x10bcff8f"
+   }
+  ]
+ },
+ "T2_ebx_yuvarlanma": {
+  "uyum": 45,
+  "oransal": 4.54
+ },
+ "T3_ebp_delta_dagilim": {
+  "5": 468,
+  "8": 160,
+  "27": 55,
+  "17": 44,
+  "9": 29,
+  "19": 29,
+  "10": 26,
+  "13": 26
+ },
+ "T4_hedef_band": {
+  "imaj": 991
+ }
+}

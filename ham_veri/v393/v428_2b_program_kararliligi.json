@@ -1,0 +1,41 @@
+{
+ "test": "üretici program kararlılığı (GAP-1 b118 üretimi ↔ GAP-2 b119 üretimi)",
+ "talimat_sayisi": {
+  "gap1": 39494,
+  "gap2": 39494,
+  "ozdes": true
+ },
+ "T1_edi_dizisi": {
+  "ayni": 39494,
+  "toplam": 39494,
+  "oransal": 100.0
+ },
+ "T2_eip_dizisi": {
+  "ayni": 39494,
+  "toplam": 39494,
+  "oransal": 100.0
+ },
+ "T4_ebx_zinciri": {
+  "ayni": 39494,
+  "toplam": 39494,
+  "oransal": 100.0
+ },
+ "ilk_ayrisma": {
+  "edi": null,
+  "ebx": null,
+  "ecx": 0
+ },
+ "T3_edi_konumlari": {
+  "gap1": 1418,
+  "gap2": 1418,
+  "ortak": 1418,
+  "bant1": [
+   "0x105d13ad",
+   "0x10bcffff"
+  ],
+  "bant2": [
+   "0x105d13ad",
+   "0x10bcffff"
+  ]
+ }
+}

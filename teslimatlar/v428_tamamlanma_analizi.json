@@ -1,0 +1,41 @@
+{
+ "tur": "V428 tamamlanma analizi",
+ "mob": {
+  "onceki": 92.0,
+  "yeni": 93.0,
+  "artis": 1.0,
+  "gerekce": [
+   "b118 ÇİFT EKSEN KESİN (V428-1): denklem +0 · crc sıfır — YASA 118/118 · DENKLEM 38/38 · gövde 16.0000",
+   "ZİNCİR DENKLEMİ: yürüyüş[n+1] = yürüyüş[n]+16×boyut[n]+5+39.494 — üç boşluk tam, konumlar kapalı zincir",
+   "ÜRETİCİ TAM TÜRETİMİ (Y373): sabit program (EIP/EDI/EBX %100) · tek girdi commit crc · VM-yığını makinesi · 7-olay materializasyon · zincirleme kanıt",
+   "ikili-katman determinizm çapası: 4 olay çapası + ham-iz 200.000/200.000 satır",
+   "b119 keşfi üçlü örtüşme (yasa+denklem+zincir)"
+  ]
+ },
+ "sing": {
+  "onceki": 79.0,
+  "yeni": 80.5,
+  "artis": 1.5,
+  "gerekce": [
+   "hesaplanmış dispatch ÇÖZÜLDÜ (Y374): add edi,ecx; push edi; ret — talimat-seviyesi %100 kanıt",
+   "kuyruk handler semantiği TAM: çift yuvarlanan anahtar (BL/EBX) + [ESP+AL] malzemeleştirici + 0x4fea55aa dword boru hattı",
+   "EDI ikili rol çözüldü (imleç ↔ dispatch) · EBP +5/dispatch modu",
+   "Y366 kuyruk-yorumu düzeltildi (emergent desen)"
+  ]
+ },
+ "genel": {
+  "onceki": 86.8,
+  "yeni": 88.0,
+  "formul": "MOB %60 + SING %40",
+  "hesap": "93.0 × 0,6 + 80.5 × 0,4 = 88.00"
+ },
+ "crack": "YOK — çatlak bulunmadı; kanıt disiplini sürüyor",
+ "katman_etiketi": "Katman 2 (TAM-RE) ölçümüdür; Katman 1 (akış anlaşılırlığı) tavan ~%99,9 (Y375)",
+ "v429_onerileri": [
+  "b119 testi — bütçe ≥101,1M; commit @#101.042.230 (denklem KESİN) · crc 0x1de9e7e4 (yasa KESİN) · zincir denklemi üçlü örtüşme",
+  "üretici F fonksiyonunun 126 penceresinin satır-içi çözümü — crc→(taban,boyut) eşlemesinin kapalı formu (Y373 derinleştirme)",
+  "SING dış-gövde handler semantiği (prolog sonrası uzunluk-sınıfı gövdeleri) — Y374 modelinin dış gövdeye uygulanması",
+  "kampanya sürdürme — shard-0 (165/1303 kontrol-noktası, hit 0, beklenti ~3)",
+  "orijinal dosya 15. tur (429 sürerse)"
+ ]
+}
