@@ -137,7 +137,7 @@ kontrol('b111 öngörü: @#97.338.939 crc 0x87dc6c02',
 b2 = json.load(open(f'{R}/v393_ciktilar/v424_2b_mob_16m32m.json'))
 top2 = sum(b2['toplam'].values())
 kontrol('2b: 15.999.999 birebir + faz1 eş 32M izi',
-        top2 == 15_999_999 and b2['faz1_son']['insn'] == 31_999_99 and
+        top2 == 15_999_999 and b2['faz1_son']['insn'] == 31_999_999 and
         b2['sapma_sayi'] == 0, f'{top2:,}')
 a4 = json.load(open(f'{R}/v393_ciktilar/v424_4a_sing_rdtsc_analiz.json'))
 kontrol('4a: 4 blok sınıflandı', len(a4['sonuc']) == 4)
@@ -150,7 +150,7 @@ kontrol('Yontemler: Y352-Y356 mevcut',
         all(f'YÖNTEM Y{i}' in y for i in range(352, 357)))
 rp = open(f'{R}/DURUM_RAPORU_V424.md', encoding='utf-8').read()
 for ifade in ('72/72', '35.552.153', '97.338.939', '0x87dc6c02',
-              '16.000.000/16.000.000', '210.031', '110/110'):
+              '15.999.999/15.999.999', '210.031', '110/110'):
     kontrol(f'rapor içerir: {ifade}', ifade in rp)
 
 print(f"\nDOĞRULAMA: {len(OK)} OK · {len(HATA)} HATA")
