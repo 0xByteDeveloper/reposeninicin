@@ -1,0 +1,51 @@
+  iz tarama 4,000,000 · commit 16
+  iz tarama 8,000,000 · commit 28
+  iz tarama 12,000,000 · commit 45
+  iz tarama 16,000,000 · commit 65
+  iz tarama 20,000,000 · commit 71
+  iz tarama 24,000,000 · commit 71
+  iz tarama 28,000,000 · commit 77
+TOPLAM commit (32M izi): 83
+bölge-65 sonrası (bölge 66+): 18 commit
+  döngü-A tarama 16,000,000 · pencere 0
+  döngü-A tarama 20,000,000 · pencere 6
+  döngü-A tarama 24,000,000 · pencere 6
+  döngü-A tarama 28,000,000 · pencere 12
+
+=== BÖLGE 66+ TABLOSU (18) ===
+  b 66 @16,073,007 crc 0x9d6e2a6d taban 0x105e644b boyut   30610 ✓
+  b 67 @16,212,490 crc 0x57352099 taban 0x10bba208 boyut    6249 ✓
+  b 68 @16,281,061 crc 0x63c19f5c taban 0x105b5b6f boyut    1817 ✓
+  b 69 @16,321,584 crc 0xd270f023 taban 0x106c4302 boyut      64 ✓
+  b 70 @16,576,795 crc 0xa63d9150 taban 0x105721b2 boyut   13482 ✓
+  b 71 @18,157,718 crc 0xb7dadd28 taban 0x10b4d4eb boyut   96339 ✓
+  b 72 @26,062,097 crc 0xabbe8e5b taban 0x10625004 boyut  491555 ✓
+  b 73 @26,607,532 crc 0xfab399c1 taban 0x10b6ffb1 boyut   31621 ✓
+  b 74 @26,996,007 crc 0x210e76f6 taban 0x10609df0 boyut   21811 ✓
+  b 75 @27,260,066 crc 0x29096bd5 taban 0x106b7105 boyut   14035 ✓
+  b 76 @27,728,301 crc 0xc12aa2c3 taban 0x10b46c3b boyut   26796 ✓
+  b 77 @27,769,320 crc 0xa8d0523c taban 0x10605dbd boyut      95 ✓
+  b 78 @28,156,131 crc 0xe1a3de56 taban 0x10730729 boyut   21707 ✓
+  b 79 @28,195,758 crc 0xcdf1a760 taban 0x10bb61f8 boyut       8 ✓
+  b 80 @28,481,801 crc 0x7e58b9e0 taban 0x107442ca boyut   15409 ✓
+  b 81 @28,526,580 crc 0xbfd88638 taban 0x10b924dc boyut     330 ✓
+  b 82 @28,566,271 crc 0x6216cc2b taban 0x10bba104 boyut      12 ✓
+  b 83 @29,322,266 crc 0x8c001017 taban 0x105590e6 boyut   44781 ✓
+değer-kanıtı: 18/18
+BEKLEYEN BÖLGE 84: taban 0x1078a33b boyut 3910883 · 164889/3910883 bayt işlendi · commit ~#91,935,893
+
+BÖLGE-66 ÜÇLÜ TEST: {
+ "ongoru_crc": "0x9d6e2a6d",
+ "ongoru_insn": 16073007,
+ "zemin_crc": "0x9d6e2a6d",
+ "zemin_insn": 16073007,
+ "zemin_ongoru_eslesti": true,
+ "emulasyon_crc": "0x9d6e2a6d",
+ "emulasyon_insn": 16073007,
+ "emulasyon_ongoru_eslesti": true,
+ "emulasyon_zemin_eslesti": true
+}
+zamanlama yasası (b66+): 18 komşu-çift · fark dağılımı [0]
+sonlanma: {'4M': 16, '8M': 28, '16M': 65, '32M': 83}
+NOT: bölge hızı YAVAŞLIYOR — 12/4M (4-8M) · 37/8M (8-16M) · 18/16M (16-32M); b84 = 3,9 MB DEV yürüyüş (sonlanma yaklaşıyor mu? — .retard0 tüm-yükü doğrulama adayı)
+→ v423_3a_bolge_cikarim.json

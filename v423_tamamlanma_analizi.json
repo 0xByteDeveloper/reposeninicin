@@ -1,0 +1,39 @@
+{
+ "mod": "V423 tamamlanma analizi (V422 modeli güncellemesi)",
+ "genel": {
+  "v422": 80.8,
+  "v423": 82.0,
+  "agirlik": "MOB %60 + SING %40"
+ },
+ "mob": {
+  "v422": 84.5,
+  "v423": 86.0,
+  "bilesen_degisim": {
+   "vm_emulasyon": "99→100 (0-16M UÇTAN UCA + serbest-koşu 16M-32M eşdeğerlik 18/18 + bölge-66 üçlü tam isabet + b66-70 statik 5/5 — iz-ufku ötesi kestirim kanıtlı)",
+   "atif": "99→99 (bölge tablosu 65→83 değer-kanıtlı; zamanlama yasası 18/18 fark-0; sonlanma eğrisi 4 nokta)",
+   "statik_uretim": "90→93 (payload geri-çıkarım kanalı: izden 164.889 runtime bayt; tablo MASTER^K kanıtı; dev bölge = açılmış yük doğraması sınıflandırması)"
+  }
+ },
+ "sing": {
+  "v422": 75.2,
+  "v423": 76.0,
+  "bilesen_degisim": {
+   "atif": "98→99 (683-liste semantiği KAPALI: VM dispatch blok-işaretçileri, statik tablo çürütüldü, 662/662 disasm-kanıtlı)",
+   "capraz_emulasyon": "87→88 (üretim penceresi yazma-konak envanteri: tümü .UzA2)",
+   "svm": "98→98"
+  }
+ },
+ "kampanya": {
+  "birim_tamam": 98,
+  "toplam_uzay": 2606,
+  "hit": 0,
+  "beklenti": "~3"
+ },
+ "bolge_envanteri": {
+  "iz_kanitli": 83,
+  "serbest_kosu_statik_kanitli": "b84-b100 (17 bölge daha — 1d + 1e)",
+  "toplam_kanitli": 100,
+  "bekleyen": "b101: yürüyüş-başı 0x106b3d53 · 13.225 bayt (commit ~#95.0M — V424 iz testi)",
+  "toplam_kanitli_bayt": 5646479
+ }
+}

@@ -1,0 +1,648 @@
+{
+ "taban": "0x1078a33b",
+ "boyut": 3910883,
+ "yuruyus_basi": 29361760,
+ "ilk_sapma": null,
+ "ornekler": [
+  {
+   "insn": 29361760,
+   "eax": "0x1078a33b",
+   "bayt": 0,
+   "ecx": "0x0",
+   "statik": "0x0",
+   "eslesti": true
+  },
+  {
+   "insn": 29361776,
+   "eax": "0x1078a33c",
+   "bayt": 1,
+   "ecx": "0xbfd06116",
+   "statik": "0xbfd06116",
+   "eslesti": true
+  },
+  {
+   "insn": 29361792,
+   "eax": "0x1078a33d",
+   "bayt": 2,
+   "ecx": "0xf46b6530",
+   "statik": "0xf46b6530",
+   "eslesti": true
+  },
+  {
+   "insn": 29361808,
+   "eax": "0x1078a33e",
+   "bayt": 3,
+   "ecx": "0x27f62acf",
+   "statik": "0x27f62acf",
+   "eslesti": true
+  },
+  {
+   "insn": 29361824,
+   "eax": "0x1078a33f",
+   "bayt": 4,
+   "ecx": "0x10fd8c70",
+   "statik": "0x10fd8c70",
+   "eslesti": true
+  },
+  {
+   "insn": 29361840,
+   "eax": "0x1078a340",
+   "bayt": 5,
+   "ecx": "0x51cefdb6",
+   "statik": "0x51cefdb6",
+   "eslesti": true
+  },
+  {
+   "insn": 29361856,
+   "eax": "0x1078a341",
+   "bayt": 6,
+   "ecx": "0xcfeb5b64",
+   "statik": "0xcfeb5b64",
+   "eslesti": true
+  },
+  {
+   "insn": 29361872,
+   "eax": "0x1078a342",
+   "bayt": 7,
+   "ecx": "0xafc5f017",
+   "statik": "0xafc5f017",
+   "eslesti": true
+  },
+  {
+   "insn": 29361888,
+   "eax": "0x1078a343",
+   "bayt": 8,
+   "ecx": "0x20c04043",
+   "statik": "0x20c04043",
+   "eslesti": true
+  },
+  {
+   "insn": 29361904,
+   "eax": "0x1078a344",
+   "bayt": 9,
+   "ecx": "0xe9436575",
+   "statik": "0xe9436575",
+   "eslesti": true
+  },
+  {
+   "insn": 29361920,
+   "eax": "0x1078a345",
+   "bayt": 10,
+   "ecx": "0x535ad055",
+   "statik": "0x535ad055",
+   "eslesti": true
+  },
+  {
+   "insn": 29361936,
+   "eax": "0x1078a346",
+   "bayt": 11,
+   "ecx": "0xc5e9616e",
+   "statik": "0xc5e9616e",
+   "eslesti": true
+  },
+  {
+   "insn": 29361952,
+   "eax": "0x1078a347",
+   "bayt": 12,
+   "ecx": "0xdb7e20b7",
+   "statik": "0xdb7e20b7",
+   "eslesti": true
+  },
+  {
+   "insn": 29361968,
+   "eax": "0x1078a348",
+   "bayt": 13,
+   "ecx": "0x4005835",
+   "statik": "0x4005835",
+   "eslesti": true
+  },
+  {
+   "insn": 29361984,
+   "eax": "0x1078a349",
+   "bayt": 14,
+   "ecx": "0x770330ce",
+   "statik": "0x770330ce",
+   "eslesti": true
+  },
+  {
+   "insn": 29362000,
+   "eax": "0x1078a34a",
+   "bayt": 15,
+   "ecx": "0x40a80856",
+   "statik": "0x40a80856",
+   "eslesti": true
+  },
+  {
+   "insn": 29362016,
+   "eax": "0x1078a34b",
+   "bayt": 16,
+   "ecx": "0x8d48a5fd",
+   "statik": "0x8d48a5fd",
+   "eslesti": true
+  },
+  {
+   "insn": 29362032,
+   "eax": "0x1078a34c",
+   "bayt": 17,
+   "ecx": "0x593e75b2",
+   "statik": "0x593e75b2",
+   "eslesti": true
+  },
+  {
+   "insn": 29362048,
+   "eax": "0x1078a34d",
+   "bayt": 18,
+   "ecx": "0xc0e352d8",
+   "statik": "0xc0e352d8",
+   "eslesti": true
+  },
+  {
+   "insn": 29362064,
+   "eax": "0x1078a34e",
+   "bayt": 19,
+   "ecx": "0xe2789946",
+   "statik": "0xe2789946",
+   "eslesti": true
+  },
+  {
+   "insn": 29362080,
+   "eax": "0x1078a34f",
+   "bayt": 20,
+   "ecx": "0xe75a559e",
+   "statik": "0xe75a559e",
+   "eslesti": true
+  },
+  {
+   "insn": 29362096,
+   "eax": "0x1078a350",
+   "bayt": 21,
+   "ecx": "0x1be6ff2e",
+   "statik": "0x1be6ff2e",
+   "eslesti": true
+  },
+  {
+   "insn": 29362112,
+   "eax": "0x1078a351",
+   "bayt": 22,
+   "ecx": "0xaca71fbf",
+   "statik": "0xaca71fbf",
+   "eslesti": true
+  },
+  {
+   "insn": 29362128,
+   "eax": "0x1078a352",
+   "bayt": 23,
+   "ecx": "0xffa3cd6f",
+   "statik": "0xffa3cd6f",
+   "eslesti": true
+  },
+  {
+   "insn": 29362144,
+   "eax": "0x1078a353",
+   "bayt": 24,
+   "ecx": "0xdc29ae02",
+   "statik": "0xdc29ae02",
+   "eslesti": true
+  },
+  {
+   "insn": 29362160,
+   "eax": "0x1078a354",
+   "bayt": 25,
+   "ecx": "0x2b1baa4",
+   "statik": "0x2b1baa4",
+   "eslesti": true
+  },
+  {
+   "insn": 29362176,
+   "eax": "0x1078a355",
+   "bayt": 26,
+   "ecx": "0x1c6ed0d8",
+   "statik": "0x1c6ed0d8",
+   "eslesti": true
+  },
+  {
+   "insn": 29362192,
+   "eax": "0x1078a356",
+   "bayt": 27,
+   "ecx": "0xf77e398d",
+   "statik": "0xf77e398d",
+   "eslesti": true
+  },
+  {
+   "insn": 29362208,
+   "eax": "0x1078a357",
+   "bayt": 28,
+   "ecx": "0x9225f0a2",
+   "statik": "0x9225f0a2",
+   "eslesti": true
+  },
+  {
+   "insn": 29362224,
+   "eax": "0x1078a358",
+   "bayt": 29,
+   "ecx": "0xd5f26414",
+   "statik": "0xd5f26414",
+   "eslesti": true
+  },
+  {
+   "insn": 29362240,
+   "eax": "0x1078a359",
+   "bayt": 30,
+   "ecx": "0xd7d8208a",
+   "statik": "0xd7d8208a",
+   "eslesti": true
+  },
+  {
+   "insn": 29362256,
+   "eax": "0x1078a35a",
+   "bayt": 31,
+   "ecx": "0x9d05af8f",
+   "statik": "0x9d05af8f",
+   "eslesti": true
+  },
+  {
+   "insn": 29362272,
+   "eax": "0x1078a35b",
+   "bayt": 32,
+   "ecx": "0x7c41ea18",
+   "statik": "0x7c41ea18",
+   "eslesti": true
+  },
+  {
+   "insn": 29362288,
+   "eax": "0x1078a35c",
+   "bayt": 33,
+   "ecx": "0x6caf4f5",
+   "statik": "0x6caf4f5",
+   "eslesti": true
+  },
+  {
+   "insn": 29362304,
+   "eax": "0x1078a35d",
+   "bayt": 34,
+   "ecx": "0xc5bcf14a",
+   "statik": "0xc5bcf14a",
+   "eslesti": true
+  },
+  {
+   "insn": 29362320,
+   "eax": "0x1078a35e",
+   "bayt": 35,
+   "ecx": "0x4277249d",
+   "statik": "0x4277249d",
+   "eslesti": true
+  },
+  {
+   "insn": 29362336,
+   "eax": "0x1078a35f",
+   "bayt": 36,
+   "ecx": "0xda22cff4",
+   "statik": "0xda22cff4",
+   "eslesti": true
+  },
+  {
+   "insn": 29362352,
+   "eax": "0x1078a360",
+   "bayt": 37,
+   "ecx": "0xccd6555a",
+   "statik": "0xccd6555a",
+   "eslesti": true
+  },
+  {
+   "insn": 29362368,
+   "eax": "0x1078a361",
+   "bayt": 38,
+   "ecx": "0x4d7eb70d",
+   "statik": "0x4d7eb70d",
+   "eslesti": true
+  },
+  {
+   "insn": 29362384,
+   "eax": "0x1078a362",
+   "bayt": 39,
+   "ecx": "0xb32b0499",
+   "statik": "0xb32b0499",
+   "eslesti": true
+  },
+  {
+   "insn": 29681760,
+   "eax": "0x1078f15b",
+   "bayt": 20000,
+   "ecx": "0x5db17599",
+   "statik": "0x5db17599",
+   "eslesti": true
+  },
+  {
+   "insn": 29681776,
+   "eax": "0x1078f15c",
+   "bayt": 20001,
+   "ecx": "0xc95191f3",
+   "statik": "0xc95191f3",
+   "eslesti": true
+  },
+  {
+   "insn": 29681792,
+   "eax": "0x1078f15d",
+   "bayt": 20002,
+   "ecx": "0x87c1f243",
+   "statik": "0x87c1f243",
+   "eslesti": true
+  },
+  {
+   "insn": 29681808,
+   "eax": "0x1078f15e",
+   "bayt": 20003,
+   "ecx": "0xb9e115fb",
+   "statik": "0xb9e115fb",
+   "eslesti": true
+  },
+  {
+   "insn": 29681824,
+   "eax": "0x1078f15f",
+   "bayt": 20004,
+   "ecx": "0xfe6dfa63",
+   "statik": "0xfe6dfa63",
+   "eslesti": true
+  },
+  {
+   "insn": 29681840,
+   "eax": "0x1078f160",
+   "bayt": 20005,
+   "ecx": "0xe4f0a2f1",
+   "statik": "0xe4f0a2f1",
+   "eslesti": true
+  },
+  {
+   "insn": 29681856,
+   "eax": "0x1078f161",
+   "bayt": 20006,
+   "ecx": "0x403bfbc4",
+   "statik": "0x403bfbc4",
+   "eslesti": true
+  },
+  {
+   "insn": 29681872,
+   "eax": "0x1078f162",
+   "bayt": 20007,
+   "ecx": "0xeb4e0dc4",
+   "statik": "0xeb4e0dc4",
+   "eslesti": true
+  },
+  {
+   "insn": 29681888,
+   "eax": "0x1078f163",
+   "bayt": 20008,
+   "ecx": "0x95d0226",
+   "statik": "0x95d0226",
+   "eslesti": true
+  },
+  {
+   "insn": 29681904,
+   "eax": "0x1078f164",
+   "bayt": 20009,
+   "ecx": "0x2066d8b1",
+   "statik": "0x2066d8b1",
+   "eslesti": true
+  },
+  {
+   "insn": 29681920,
+   "eax": "0x1078f165",
+   "bayt": 20010,
+   "ecx": "0x4d920780",
+   "statik": "0x4d920780",
+   "eslesti": true
+  },
+  {
+   "insn": 29681936,
+   "eax": "0x1078f166",
+   "bayt": 20011,
+   "ecx": "0x689021ff",
+   "statik": "0x689021ff",
+   "eslesti": true
+  },
+  {
+   "insn": 29681952,
+   "eax": "0x1078f167",
+   "bayt": 20012,
+   "ecx": "0x12df7971",
+   "statik": "0x12df7971",
+   "eslesti": true
+  },
+  {
+   "insn": 29681968,
+   "eax": "0x1078f168",
+   "bayt": 20013,
+   "ecx": "0x3a43d75",
+   "statik": "0x3a43d75",
+   "eslesti": true
+  },
+  {
+   "insn": 29681984,
+   "eax": "0x1078f169",
+   "bayt": 20014,
+   "ecx": "0xb7bef806",
+   "statik": "0xb7bef806",
+   "eslesti": true
+  },
+  {
+   "insn": 29682000,
+   "eax": "0x1078f16a",
+   "bayt": 20015,
+   "ecx": "0x3015cf4",
+   "statik": "0x3015cf4",
+   "eslesti": true
+  },
+  {
+   "insn": 30001760,
+   "eax": "0x10793f7b",
+   "bayt": 40000,
+   "ecx": "0x1ee328c7",
+   "statik": "0x1ee328c7",
+   "eslesti": true
+  },
+  {
+   "insn": 30001776,
+   "eax": "0x10793f7c",
+   "bayt": 40001,
+   "ecx": "0xeda66008",
+   "statik": "0xeda66008",
+   "eslesti": true
+  },
+  {
+   "insn": 30001792,
+   "eax": "0x10793f7d",
+   "bayt": 40002,
+   "ecx": "0x15378b29",
+   "statik": "0x15378b29",
+   "eslesti": true
+  },
+  {
+   "insn": 30001808,
+   "eax": "0x10793f7e",
+   "bayt": 40003,
+   "ecx": "0x4da756d3",
+   "statik": "0x4da756d3",
+   "eslesti": true
+  },
+  {
+   "insn": 30001824,
+   "eax": "0x10793f7f",
+   "bayt": 40004,
+   "ecx": "0x3ff8a18b",
+   "statik": "0x3ff8a18b",
+   "eslesti": true
+  },
+  {
+   "insn": 30001840,
+   "eax": "0x10793f80",
+   "bayt": 40005,
+   "ecx": "0xb359828f",
+   "statik": "0xb359828f",
+   "eslesti": true
+  },
+  {
+   "insn": 30001856,
+   "eax": "0x10793f81",
+   "bayt": 40006,
+   "ecx": "0xe6d00583",
+   "statik": "0xe6d00583",
+   "eslesti": true
+  },
+  {
+   "insn": 30001872,
+   "eax": "0x10793f82",
+   "bayt": 40007,
+   "ecx": "0xebe8e63a",
+   "statik": "0xebe8e63a",
+   "eslesti": true
+  },
+  {
+   "insn": 30001888,
+   "eax": "0x10793f83",
+   "bayt": 40008,
+   "ecx": "0xf13f0aa4",
+   "statik": "0xf13f0aa4",
+   "eslesti": true
+  },
+  {
+   "insn": 30001904,
+   "eax": "0x10793f84",
+   "bayt": 40009,
+   "ecx": "0xc54b04b4",
+   "statik": "0xc54b04b4",
+   "eslesti": true
+  },
+  {
+   "insn": 30001920,
+   "eax": "0x10793f85",
+   "bayt": 40010,
+   "ecx": "0x11e3a02",
+   "statik": "0x11e3a02",
+   "eslesti": true
+  },
+  {
+   "insn": 30001936,
+   "eax": "0x10793f86",
+   "bayt": 40011,
+   "ecx": "0xcabbdcb0",
+   "statik": "0xcabbdcb0",
+   "eslesti": true
+  },
+  {
+   "insn": 30001952,
+   "eax": "0x10793f87",
+   "bayt": 40012,
+   "ecx": "0xf5c57f8b",
+   "statik": "0xf5c57f8b",
+   "eslesti": true
+  },
+  {
+   "insn": 30001968,
+   "eax": "0x10793f88",
+   "bayt": 40013,
+   "ecx": "0x4847f334",
+   "statik": "0x4847f334",
+   "eslesti": true
+  },
+  {
+   "insn": 30001984,
+   "eax": "0x10793f89",
+   "bayt": 40014,
+   "ecx": "0x4321ae99",
+   "statik": "0x4321ae99",
+   "eslesti": true
+  },
+  {
+   "insn": 30002000,
+   "eax": "0x10793f8a",
+   "bayt": 40015,
+   "ecx": "0xff4c4bde",
+   "statik": "0xff4c4bde",
+   "eslesti": true
+  },
+  {
+   "insn": 30321760,
+   "eax": "0x10798d9b",
+   "bayt": 60000,
+   "ecx": "0x7030fb00",
+   "statik": "0x7030fb00",
+   "eslesti": true
+  },
+  {
+   "insn": 30321776,
+   "eax": "0x10798d9c",
+   "bayt": 60001,
+   "ecx": "0x9acf834d",
+   "statik": "0x9acf834d",
+   "eslesti": true
+  },
+  {
+   "insn": 30321792,
+   "eax": "0x10798d9d",
+   "bayt": 60002,
+   "ecx": "0x4cf3dfdd",
+   "statik": "0x4cf3dfdd",
+   "eslesti": true
+  },
+  {
+   "insn": 30321808,
+   "eax": "0x10798d9e",
+   "bayt": 60003,
+   "ecx": "0x19782d9",
+   "statik": "0x19782d9",
+   "eslesti": true
+  },
+  {
+   "insn": 30321824,
+   "eax": "0x10798d9f",
+   "bayt": 60004,
+   "ecx": "0xe40f5889",
+   "statik": "0xe40f5889",
+   "eslesti": true
+  },
+  {
+   "insn": 30321840,
+   "eax": "0x10798da0",
+   "bayt": 60005,
+   "ecx": "0xeeea6e74",
+   "statik": "0xeeea6e74",
+   "eslesti": true
+  },
+  {
+   "insn": 30321856,
+   "eax": "0x10798da1",
+   "bayt": 60006,
+   "ecx": "0x3580862",
+   "statik": "0x3580862",
+   "eslesti": true
+  },
+  {
+   "insn": 30321872,
+   "eax": "0x10798da2",
+   "bayt": 60007,
+   "ecx": "0x84bd19d6",
+   "statik": "0x84bd19d6",
+   "eslesti": true
+  }
+ ]
+}

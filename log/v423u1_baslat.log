@@ -1,0 +1,10 @@
+KOSU: v423u1 — 32M iz-ufku (bölge-66 zemin + 67+ keşfi) 01:09:13
+bitti (0) 01:31:44
+[V375] KEYLOG: EBX zinciri [0,32,000,000] + rdtsc siteleri
+[V373] TAM İZ AÇIK @#1 → v423u1_tamiz.txt
+[K] Bitti: 32,000,000 talimat, 1344.7s, crash=None
+[V372] bitti: insn=32,000,000 (1345s) crash=None geçiş=0 atlanan-seg=0
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#32,000,000 metin='' — yığın+ring+yazma döküldü (EIP=0x10721d6d ESP=0x002f7a60) ***
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=32000000 metin=''
+[V375] KEYLOG: 131519 EBX değişimi → v423u1_keylog.json

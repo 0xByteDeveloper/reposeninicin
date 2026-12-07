@@ -1,0 +1,77 @@
+{
+ "disasm_talimat_dagilim": {
+  "6": 662
+ },
+ "tamamen_gecerli": 662,
+ "hedef_sayisi": 662,
+ "ilk_talimat_dagilim": {
+  "mov": 526,
+  "movzx": 93,
+  "lea": 27,
+  "sub": 13,
+  "rdtsc": 2,
+  "xor": 1
+ },
+ "ornekler": [
+  [
+   "0x10506131",
+   [
+    "sub ebp, 1",
+    "movzx ecx, byte ptr [ebp]",
+    "btc edx, edx",
+    "xor cl, bl"
+   ]
+  ],
+  [
+   "0x105065c0",
+   [
+    "mov eax, dword ptr [ebp]",
+    "test ebp, ecx",
+    "movzx ecx, bx",
+    "xor dx, cx"
+   ]
+  ],
+  [
+   "0x105074a9",
+   [
+    "mov ecx, dword ptr [esi]",
+    "or ah, 0x19",
+    "mov ah, bh",
+    "sbb ax, cx"
+   ]
+  ],
+  [
+   "0x105095df",
+   [
+    "mov edx, edi",
+    "and ah, 0x87",
+    "rol al, 0x46",
+    "sub al, dl"
+   ]
+  ],
+  [
+   "0x1050abcd",
+   [
+    "mov edx, ebp",
+    "test di, 0x2a0b",
+    "not al",
+    "sub ebp, 4"
+   ]
+  ],
+  [
+   "0x1050b4b3",
+   [
+    "mov edx, dword ptr [ebp]",
+    "and ax, cx",
+    "bt eax, ebp",
+    "xor ah, 0x6d"
+   ]
+  ]
+ ],
+ "delta_medyan": 3026,
+ "hiza16": 41,
+ "hiza4": 163,
+ "eip_bolum": {
+  ".UzA2": 10135
+ }
+}

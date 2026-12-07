@@ -1,0 +1,52 @@
+[
+ {
+  "bolge": 66,
+  "commit_insn": 16073007,
+  "crc": "0x9d6e2a6d",
+  "taban": "0x105e644b",
+  "boyut": 30610,
+  "yuruyus_basi": 15583242,
+  "statik_crc": "0x9d6e2a6d",
+  "eslesti": true
+ },
+ {
+  "bolge": 67,
+  "commit_insn": 16212490,
+  "crc": "0x57352099",
+  "taban": "0x10bba208",
+  "boyut": 6249,
+  "yuruyus_basi": 16112501,
+  "statik_crc": "0x57352099",
+  "eslesti": true
+ },
+ {
+  "bolge": 68,
+  "commit_insn": 16281061,
+  "crc": "0x63c19f5c",
+  "taban": "0x105b5b6f",
+  "boyut": 1817,
+  "yuruyus_basi": 16251984,
+  "statik_crc": "0x63c19f5c",
+  "eslesti": true
+ },
+ {
+  "bolge": 69,
+  "commit_insn": 16321584,
+  "crc": "0xd270f023",
+  "taban": "0x106c4302",
+  "boyut": 64,
+  "yuruyus_basi": 16320555,
+  "statik_crc": "0xd270f023",
+  "eslesti": true
+ },
+ {
+  "bolge": 70,
+  "commit_insn": 16576795,
+  "crc": "0xa63d9150",
+  "taban": "0x105721b2",
+  "boyut": 13482,
+  "yuruyus_basi": 16361078,
+  "statik_crc": "0xa63d9150",
+  "eslesti": true
+ }
+]

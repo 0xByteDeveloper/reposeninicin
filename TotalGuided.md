@@ -1626,3 +1626,27 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
 - Kalan: kampanya (ilk hit) · MOB 8M-16M emülasyonu (bölge-66 testi) ·
   iz-ufku 32M (bölge sonlanma: 4M→16 · 8M→28 · 16M→65) · SING 683-liste
   semantiği · orijinal dosya (ağ).
+
+## V423 (2026-12-07)
+- MOB 0-16M EMÜLASYONU UÇTAN UCA: 8M-16M 7.999.999/7.999.999 birebir
+  (sapma 0) — dört parça zinciri tamamlandı (0-1M/1M-4M/4M-8M/8M-16M).
+- BÖLGE-66 ÜÇLÜ TAM İSABET: öngörü = serbest-koşu = zemin (crc
+  0x9d6e2a6d @#16.073.007, insn farkı 0).
+- SERBEST-KOŞU EŞDEĞERLİĞİ: 16M→32M izsiz — b66-83 commit'leri izle
+  insn+crc birebir (18/18); @#31.999.984 yazmaç anlık görüntüsü tam.
+- 32M İZ-UFKU: determinizm bayt-bayt (1,43 GB cmp) · b66-83 18/18
+  kanıtlı · zamanlama 18/18 fark-0 · sonlanma 16/28/65/83 (yavaşlıyor).
+- DEV BÖLGE-84 (3,9 MB) + İZ-ÖTESİ b85-100: serbest-koşu 16M→95M —
+  35/35 statik kanıt; bölge envanteri 65→100 (b87 = yürüyüş döngüsünün
+  kendi kodu — öz-checksum). ECX-inversion aracı: izden 164.889 bayt, 0
+  fark.
+- SING 683-LİSTE = VM DISPATCH: 662/662 .UzA2 kod-girişi (disasm), statik
+  tablo yok, monotone 0.487 — fonksiyon tablosu hipotezi çürütüldü.
+- DERSLER: Y343-Y351 (Y340 teşhis düzeltmesi: dump-cap [-60000:] — halka
+  değil döküm kısılıyormuş, v373 yamalandı; oku() kopyala-yapıştır hatası
+  — kanıt-çelişkisi yakaladı, 'runtime değişikliği' bulgusu geri
+  çekildi).
+- MOB %84,5 → **%86,0** · SING %75,2 → **%76,0** · GENEL %80,8 → **%82,0**
+- Kalan: 96M iz-ufku (b84-100 zemin testi + dump-cap yaması doğrulaması)
+  · MOB 16M-32M emülasyonu · kampanya (ilk hit) · SING rdtsc'li 2 blok ·
+  orijinal dosya (ağ 429).

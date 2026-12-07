@@ -1,0 +1,323 @@
+{
+ "bolge66_uclu_test": {
+  "ongoru_crc": "0x9d6e2a6d",
+  "ongoru_insn": 16073007,
+  "zemin_crc": "0x9d6e2a6d",
+  "zemin_insn": 16073007,
+  "zemin_ongoru_eslesti": true,
+  "emulasyon_crc": "0x9d6e2a6d",
+  "emulasyon_insn": 16073007,
+  "emulasyon_ongoru_eslesti": true,
+  "emulasyon_zemin_eslesti": true
+ },
+ "bolgeler": [
+  {
+   "bolge": 66,
+   "commit_insn": 16073007,
+   "crc": "0x9d6e2a6d",
+   "yuruyus_basi": 15583242,
+   "taban": "0x105e644b",
+   "boyut": 30610,
+   "statik_crc": "0x9d6e2a6d",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 67,
+   "commit_insn": 16212490,
+   "crc": "0x57352099",
+   "yuruyus_basi": 16112501,
+   "taban": "0x10bba208",
+   "boyut": 6249,
+   "statik_crc": "0x57352099",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 68,
+   "commit_insn": 16281061,
+   "crc": "0x63c19f5c",
+   "yuruyus_basi": 16251984,
+   "taban": "0x105b5b6f",
+   "boyut": 1817,
+   "statik_crc": "0x63c19f5c",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 69,
+   "commit_insn": 16321584,
+   "crc": "0xd270f023",
+   "yuruyus_basi": 16320555,
+   "taban": "0x106c4302",
+   "boyut": 64,
+   "statik_crc": "0xd270f023",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 70,
+   "commit_insn": 16576795,
+   "crc": "0xa63d9150",
+   "yuruyus_basi": 16361078,
+   "taban": "0x105721b2",
+   "boyut": 13482,
+   "statik_crc": "0xa63d9150",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 71,
+   "commit_insn": 18157718,
+   "crc": "0xb7dadd28",
+   "yuruyus_basi": 16616289,
+   "taban": "0x10b4d4eb",
+   "boyut": 96339,
+   "statik_crc": "0xb7dadd28",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 72,
+   "commit_insn": 26062097,
+   "crc": "0xabbe8e5b",
+   "yuruyus_basi": 18197212,
+   "taban": "0x10625004",
+   "boyut": 491555,
+   "statik_crc": "0xabbe8e5b",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 73,
+   "commit_insn": 26607532,
+   "crc": "0xfab399c1",
+   "yuruyus_basi": 26101591,
+   "taban": "0x10b6ffb1",
+   "boyut": 31621,
+   "statik_crc": "0xfab399c1",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 74,
+   "commit_insn": 26996007,
+   "crc": "0x210e76f6",
+   "yuruyus_basi": 26647026,
+   "taban": "0x10609df0",
+   "boyut": 21811,
+   "statik_crc": "0x210e76f6",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 75,
+   "commit_insn": 27260066,
+   "crc": "0x29096bd5",
+   "yuruyus_basi": 27035501,
+   "taban": "0x106b7105",
+   "boyut": 14035,
+   "statik_crc": "0x29096bd5",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 76,
+   "commit_insn": 27728301,
+   "crc": "0xc12aa2c3",
+   "yuruyus_basi": 27299560,
+   "taban": "0x10b46c3b",
+   "boyut": 26796,
+   "statik_crc": "0xc12aa2c3",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 77,
+   "commit_insn": 27769320,
+   "crc": "0xa8d0523c",
+   "yuruyus_basi": 27767795,
+   "taban": "0x10605dbd",
+   "boyut": 95,
+   "statik_crc": "0xa8d0523c",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 78,
+   "commit_insn": 28156131,
+   "crc": "0xe1a3de56",
+   "yuruyus_basi": 27808814,
+   "taban": "0x10730729",
+   "boyut": 21707,
+   "statik_crc": "0xe1a3de56",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 79,
+   "commit_insn": 28195758,
+   "crc": "0xcdf1a760",
+   "yuruyus_basi": 28195625,
+   "taban": "0x10bb61f8",
+   "boyut": 8,
+   "statik_crc": "0xcdf1a760",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 80,
+   "commit_insn": 28481801,
+   "crc": "0x7e58b9e0",
+   "yuruyus_basi": 28235252,
+   "taban": "0x107442ca",
+   "boyut": 15409,
+   "statik_crc": "0x7e58b9e0",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 81,
+   "commit_insn": 28526580,
+   "crc": "0xbfd88638",
+   "yuruyus_basi": 28521295,
+   "taban": "0x10b924dc",
+   "boyut": 330,
+   "statik_crc": "0xbfd88638",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 82,
+   "commit_insn": 28566271,
+   "crc": "0x6216cc2b",
+   "yuruyus_basi": 28566074,
+   "taban": "0x10bba104",
+   "boyut": 12,
+   "statik_crc": "0x6216cc2b",
+   "deger_kaniti": true
+  },
+  {
+   "bolge": 83,
+   "commit_insn": 29322266,
+   "crc": "0x8c001017",
+   "yuruyus_basi": 28605765,
+   "taban": "0x105590e6",
+   "boyut": 44781,
+   "statik_crc": "0x8c001017",
+   "deger_kaniti": true
+  }
+ ],
+ "deger_kanitli": 18,
+ "bekleyen_bolge": {
+  "bolge": 84,
+  "yuruyus_basi": 29361760,
+  "taban": "0x1078a33b",
+  "boyut": 3910883,
+  "islenen_bayt": 164889,
+  "kalan_bayt": 3745994,
+  "son_insn": 31999984,
+  "commit_ongoru_insn": 91935893,
+  "not": "y\u00fcr\u00fcy\u00fc\u015f 32M sonunda s\u00fcr\u00fcyor \u2014 V424 \u00f6ng\u00f6r\u00fcs\u00fc"
+ },
+ "zamanlama": [
+  {
+   "bolge": 66,
+   "aralik": 529259,
+   "beklenen": 529259,
+   "fark": 0
+  },
+  {
+   "bolge": 67,
+   "aralik": 139483,
+   "beklenen": 139483,
+   "fark": 0
+  },
+  {
+   "bolge": 68,
+   "aralik": 68571,
+   "beklenen": 68571,
+   "fark": 0
+  },
+  {
+   "bolge": 69,
+   "aralik": 40523,
+   "beklenen": 40523,
+   "fark": 0
+  },
+  {
+   "bolge": 70,
+   "aralik": 255211,
+   "beklenen": 255211,
+   "fark": 0
+  },
+  {
+   "bolge": 71,
+   "aralik": 1580923,
+   "beklenen": 1580923,
+   "fark": 0
+  },
+  {
+   "bolge": 72,
+   "aralik": 7904379,
+   "beklenen": 7904379,
+   "fark": 0
+  },
+  {
+   "bolge": 73,
+   "aralik": 545435,
+   "beklenen": 545435,
+   "fark": 0
+  },
+  {
+   "bolge": 74,
+   "aralik": 388475,
+   "beklenen": 388475,
+   "fark": 0
+  },
+  {
+   "bolge": 75,
+   "aralik": 264059,
+   "beklenen": 264059,
+   "fark": 0
+  },
+  {
+   "bolge": 76,
+   "aralik": 468235,
+   "beklenen": 468235,
+   "fark": 0
+  },
+  {
+   "bolge": 77,
+   "aralik": 41019,
+   "beklenen": 41019,
+   "fark": 0
+  },
+  {
+   "bolge": 78,
+   "aralik": 386811,
+   "beklenen": 386811,
+   "fark": 0
+  },
+  {
+   "bolge": 79,
+   "aralik": 39627,
+   "beklenen": 39627,
+   "fark": 0
+  },
+  {
+   "bolge": 80,
+   "aralik": 286043,
+   "beklenen": 286043,
+   "fark": 0
+  },
+  {
+   "bolge": 81,
+   "aralik": 44779,
+   "beklenen": 44779,
+   "fark": 0
+  },
+  {
+   "bolge": 82,
+   "aralik": 39691,
+   "beklenen": 39691,
+   "fark": 0
+  },
+  {
+   "bolge": 83,
+   "aralik": 755995,
+   "beklenen": 755995,
+   "fark": 0
+  }
+ ],
+ "sonlanma": {
+  "4M": 16,
+  "8M": 28,
+  "16M": 65,
+  "32M": 83
+ }
+}

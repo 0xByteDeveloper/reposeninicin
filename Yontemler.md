@@ -4475,3 +4475,79 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   yeniden başlatma pozitif-kontrolüyle kayıpsız devam.
 - Ders: arşivdeki her artefakt 'geri gelebilir' olarak tasarlanır;
   silinme anında hangi kanıttan döneceği önceden bellidir.
+
+## YÖNTEM Y343 — ÇOK-PARÇALI TOHUM + DETERMİNİZM KÖPRÜSÜ (V423)
+- 8M-16M emülasyon tohumu: yazma-tekrarı (v421t7 8M koşusunun TAM
+  günlüğü — tamamı ≤#7.99M) + okuma-ilk (v422t9 16M koşusunun TAM okuma
+  günlüğü). İki FARKLI koşunun günlükleri determinizm kanıtıyla
+  (ilk 8M satır birebir) tek tohuma birleştirilir.
+- PE-başlık sınıfı (VA<0x1000) baytlarında motor img_read 0 döndürür —
+  iz-sürülü fazda tohum-boşluğu oracle'ı iyileştirir (7 bayt); izsiz
+  fazda PE-başlık bölgesi gezilirse dikkat.
+- Kanıt: 7.999.999/7.999.999 birebir, sapma 0 — MOB 0-16M uçtan uca.
+
+## YÖNTEM Y344 — ÜÇLÜ ÖNGÖRÜ TESTİ (V423)
+- Bir öngörü üç bağımsız kaynakla kapatılır: (1) öngörü (izden önek
+  uzantısı), (2) serbest-koşu (izsiz emülasyon), (3) zemin (uzatılmış
+  iz). Bölge-66: crc VE insn sıfır farkla üçlü eşleşti.
+- Serbest-koşu fazı: iz tükendiğinde emülatör Oracle'sız devam eder;
+  commit yazmaları (adres+EIP filtreli) kayda geçer — kestirim üretir,
+  zemin izi gelince test edilir.
+
+## YÖNTEM Y345 — İZSİZ EŞDEĞERLİK TESTİ (V423)
+- 16M talimat izsiz serbest-koşunun gerçek yürütmeyle eşdeğerliği
+  commit-düzeyinde test edilir: (insn, crc) çiftleri + ffbc dizisi +
+  imleç aritmetiği + kritik noktada tam yazmaç anlık görüntüsü
+  (@#31.999.984 dördü de eşleşti).
+- Talimat-sayısı eşleşmesi kontrol akışının, CRC eşleşmesi veri akışının
+  özdeşliğini kanıtlar — 16M talimat boyunca ikisi de tuttu.
+
+## YÖNTEM Y346 — ECX-ZİNCİR İNVERSİYONU (V423)
+- M1 yürüyüşünün ECX zinciri ters çevrilebilir: index = ecx_n ^
+  (ecx_{n-1}>>8); bayt = MASTER_TERS[index] ^ (ecx_{n-1}&0xff).
+  İzden yürüyülen baytlar GERİ ÇIKARILIR (164.889 bayt, statikle 0 fark).
+- Kullanım: runtime-veri gezilen bölge bulunursa açılmış yük izsiz
+  çıkarılabilir; tablo kanıtı (0x1075d7e0 = MASTER^0x23824eda, 256/256)
+  önkoşuldur.
+
+## YÖNTEM Y347 — SONLANMA EĞRİSİ İZLEME (V423)
+- Bölge sayısı iz-ufkuyla: 4M→16 · 8M→28 · 16M→65 · 32M→83. Hız
+  yavaşlıyor (12/4M → 37/8M → 18/16M) — akış dev yürüyüşlere yakınsıyor
+  (b84 = 3,9 MB). Sonlanma davranışı 'bölge sonsuza dek sürer mi'
+  sorusunun ölçüm eksenidir.
+- Zamanlama yasası her yeni bölgede yeniden doğrulanır (b66-83: 18/18
+  fark 0) — yasa bozulması faz değişimin dedektörüdür.
+
+## YÖNTEM Y348 — SEMANTİK ÇÜRÜTME TESTİ (V423)
+- Bir hipotez ('korunan fonksiyon tablosu') üç statik testle çürütülür:
+  (1) hedef içerik disasm (662/662 kod-girişi), (2) tablonun kendisi
+  statik aranır (0 adet — statik değil), (3) gezinme düzeni (monotone
+  0.487 — ardışık değil). Negatif sonuç + alternatif model (VM dispatch)
+  ile kapatılır.
+- rdtsc içeren 2 blok = anti-debug ailesi işareti — işlevsel analiz
+  önceliği bu bloklara verilir.
+
+## YÖNTEM Y349 — TEŞHİS DOĞRULAMA: ENV DEĞİL DÖKÜM (V423)
+- Y340 'halka kapasitesi' teşhisi yanlıştı: deque 800K'ydı, DÖKÜM
+  [-60000:] dilimleyicisi kısılıyordu (v373_diff.py:1105). Ders: bir
+  sınır gözlemi env-değişkenine değil KODA izlenebilir; düzeltmeden
+  önce davranış yeniden ölçülür (32M koşusu yine 60.000 — teşhis
+  çürüdü, kod incelendi, kök bulundu).
+- Yamadan sonra davranış testi V424 koşusunda yapılacak (tam döküm
+  beklenir).
+
+## YÖNTEM Y350 — KANIT-ÇELİŞKİSİ HATA DEDEKTÖRÜ (V423)
+- İki bağımsız kanıt çelişirse (farklı baytlar + aynı CRC) VERİ değil
+  ANALİZ hatalıdır. Zincir: çelişki → güvenilmez işaretle → üç bağımsız
+  mini-test (tek bayt / önek / tam CRC) → hata bul (oku() kopyala-
+  yapıştır: döngü değişkeni sva iken img - va; + indeks kayması) →
+  düzelt → hepsi eşleşti → bulgu GERİ ÇEKİLİR.
+- Bölüm-eşlemeli oku() TEK test-edilmiş yardımcı olmalı; kopyala-yapıştır
+  yasak. Geri çekme kataloğa işlenir — sessiz düzeltme yok.
+
+## YÖNTEM Y351 — UZUN-KOŞU CANLI YÖNETİMİ (V423)
+- 2 çekirdek + kampanya (1,2 çekirdek) bütçesinde: uzun iz koşusu ilk
+  başlatılır (kritik yol), kısa emülasyon paralel; RAM eşiği izlenir.
+- Disk %98 doluyken: arşivlenmiş artefaktlar (GitHub'da SHA-doğrulamalı)
+  silinir, çalışan koşunun izi korunur; koşu sonrası split+gzip+push
+  döngüsü yer açar.

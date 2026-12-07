@@ -1,0 +1,57 @@
+{
+ "Y343_MOB_0_16M_UCTAN_UCA": {
+  "faz1_8m_16m": "7,999,999/7,999,999 birebir (sapma 0 · API 0 · rdtsc 0 · kod-fark 0 · tohum-boşluğu 7 — PE-başlık b63 baytları, oracle iyileştirmesi)",
+  "tohum": "yazma-tekrarı 193 bayt (v421t7 TAM günlük — 60.000 olay hepsi ≤#7.991.281; determinizm: 16M izinin ilk 8M satırı 8M iziyle birebir) + okuma-ilk 283 bayt (v422t9 TAM okuma günlüğü 126.532 olay)",
+  "bölge_29_65": "37/37 crc değer-düzeyi + ffbc dizisi True + v422_3b çapraz True",
+  "zincir": "MOB 0-1M (V420-4a) + 1M-4M (V421-3a) + 4M-8M (V422-1b) + 8M-16M (V423-1a) — bilinen izin TAMAMI emüle-kanıtlı"
+ },
+ "Y344_BÖLGE_66_ÜÇLÜ_TEST": {
+  "öngörü": "crc 0x9d6e2a6d @16,073,007 (V422, izden önek-CRC uzantısı)",
+  "serbest_koşu": "crc 0x9d6e2a6d @16,073,007 — izsiz emülasyon (insn_farki 0)",
+  "zemin_32m": "crc 0x9d6e2a6d @16,073,007 (32M izi)",
+  "sonuç": "ÜÇLÜ TAM İSABET — öngörü=serbest-koşu=zemin, crc VE talimat numarası sıfır farkla",
+  "bölge_67_70_statik": "5/5 serbest-koşu commit ham-imaj CRC ile eşleşti (iz-ufku ÖTESİNDE motor-semantik kanıtı)"
+ },
+ "Y345_SERBEST_KOŞU_EŞDEĞERLİĞİ_16M_32M": {
+  "deney": "v423_1c: faz-1 (iz-sürülü 8M-16M, birebir) + faz-2 serbest-koşu 16M→32M (İZSİZ, 16.000.001 talimat)",
+  "sonuç": "18 commit (bölge 66-83) — 32M izinin zemin gerçekliğiyle insn VE crc birebir (ffbc 18/18); imleç aritmetiği (işlenen 164.889 bayt) izle aynı",
+  "anlam": "motor 16M talimat izsiz koşuda talimat-sayısı-düzeyi doğru — iz-ufku ötesi kestirim güvenilir",
+  "ara_ecx_kanıtı": "bölge-84 ara-ECX (0x86faf975 @164.889 bayt) = statik önek-CRC birebir — tablo 0x1075d7e0 = MASTER^0x23824eda (256/256) · adım-xor iptali · yürüyüş HAM imaj baytları okur (b1-83 ile tutarlı; ilk analiz oku() hatasıyla sapma sanmıştı — Y350)"
+ },
+ "Y346_DEV_BÖLGE_84_VE_İZ_ÖTESİ_85_100": {
+  "b84": "taban 0x1078a33b · boyut 3.910.883 (önceki rekorun 8 katı) · commit #91.935.893 · crc 0x389ecd08 — ÜÇLÜ kanıt: statik crc_aile = serbest-koşu commit = iz önek-CRC (164.889 bayt birebir)",
+  "iz_otesi_85_100": "serbest-koşu (izsiz, 16M→95M) 16 bölge commit’i daha üretti (#91.97M-#94.81M — 32M izinin 60M+ talimat ötesi) · 16/16 statik crc_aile kanıtı → TOPLAM 35/35 (b66-b100)",
+  "b87_oz_checksum": "b87 tabanı 0x10721d86 = yürüyüş döngüsünün KENDİ kod adresi (10.460 bayt) — motor kendi kodunu da CRC’liyor (öz-bütünlük)",
+  "ecz_zincir_inversion": "ECX zinciri ters çevrilebilir (MASTER bijeksiyon) — izden 164.889 yürüyüş baytı geri çıkarıldı, statikle 0 FARK (mekanizma kanıtlı; runtime veri gezilirse hazır araç)",
+  "dikkat": "İLK ANALİZ \"runtime değişikliği\" bulmuştu — oku() kopyala-yapıştır hatasının artefaktıydı (bkz. Y350); kanıt-çelişkisi (farklı baytlar + aynı CRC) hatayı yakaladı"
+ },
+ "Y347_32M_İZ_UFKU_BÖLGE_66_83": {
+  "determinizm": "32M izinin ilk 15.999.999 satırı 16M iziyle BAYT-BAYT birebir (cmp 1.428.888.807 bayt)",
+  "bölge_66_83": "18/18 değer-kanıtlı (statik crc_aile = runtime commit)",
+  "zamanlama_yasası": "18 komşu-çift · fark dağılımı [0] (39.499+16×boyut TAM)",
+  "sonlanma": "4M→16 · 8M→28 · 16M→65 · 32M→83 bölge — hız YAVAŞLIYOR (12/4M → 37/8M → 18/16M); b84 = 3,9 MB DEV yürüyüş (sonlanma-yakınsama adayı: tüm-açılmış-yük doğrulaması)",
+  "yazring": "YAZRING/OKRING 800.000 konfigüre edildi ANCAK yazma dökümü YİNE 60.000 olayla sınırlı (ilk #12.787.196) — kök neden Y349: dump-cap, halka değil"
+ },
+ "Y348_SING_683_LİSTE_VM_DISPATCH": {
+  "kanıt": "662/662 işaretçi geçerli x86 kod-girişi (ilk 6 talimat disasm; mov 526 · movzx 93 · lea 27 · 2 tanesinde rdtsc = anti-debug)",
+  "bölüm": "662/662 → .UzA2 (paketicinin 7,2 MB mutasyon bölümü); TÜM 10.135 yazma-konak EIP de .UzA2 içinde",
+  "statik_tablo": "YOK (imajda ≥8 ardışık üye bloğu 0 adet) — liste statik-değil, dispatch-sıralı (monotone 0.487)",
+  "sonuç": "'korunan fonksiyon tablosu' hipotezi ÇÜRÜTÜLDÜ — 0x2f6de8 = VM dispatch yuvası (geçerli sanal blok işaretçisi); 662 işaretçi = mutasyona-uğramış kod blokları"
+ },
+ "Y349_Y340_TEŞHİS_DÜZELTMESİ_DUMP_CAP": {
+  "olay": "32M koşusu YAZRING=800.000 ile yapıldı ama v423u1_olay_yazma YİNE tam 60.000 olay (ilk insn #12.787.196) — Y340 çözümü (YAZRING bütçesini artır) etkisizdi",
+  "kök_neden": "v373_diff.py:1105 — döküm kodu list(stack_wr)[-60000:] dilimliyordu; deque 800K dolabiliyordu ama döküm 60K kısıyordu. Y340ın halka 60.000 kapasiteli teşhisi YANLIŞTI (okuma dökümü zaten tamdı: 156.628 olay)",
+  "düzeltme": "v373_diff.py yamalandı ([-60000:] → tam deque dökümü) — V424+ koşularında yazma günlüğü TAM olacak",
+  "etki": "bu koşuda telafi: v421t7 (≤8M) + v422t9 (#8.36M-16M) + v423u1 (#12.79M-29.36M) günlük birleşimi + determinizm + izden commit çıkarımı — hiçbir analiz etkilenmedi"
+ },
+ "Y350_KANIT_ÇELİŞKİSİ_HATA_DEDEKTÖRÜ": {
+  "olay": "3 analiz (sapma taraması · payload karşılaştırma · önek testi) \"runtime bayt değişikliği\" buldu; ANCAK serbest-koşu commit 0x389ecd08 = statik crc_aile — ÇELİŞKİ",
+  "kök": "oku() kopyala-yapıştır hatası: döngü değişkeni sva iken d = img - va (bölüm kurulum döngüsünden sızan eski va = SON bölüm VA’sı) → yanlış ofset → yanlış baytlar; + bir indeks kayması (statik_ham[k] → [k-1])",
+  "çözüm": "çelişki çözülene dek güvenilmez işaretlendi → üç bağımsız test (ilk bayt 0x33 · önek 0x86faf975 · tam CRC 0x389ecd08) hepsi düzeltmeden sonra EŞLEŞTİ — \"runtime değişikliği\" bulgusu GERİ ÇEKİLDİ",
+  "ders": "iki bağımsız kanıt çelişirse analiz hatalıdır (veri değil); bölüm-eşlemeli oku() TEK test-edilmiş yardımcı olmalı (kopyala-yapıştır yasak); geri çekme de kataloğa işlenir"
+ },
+ "Y351_KAMPANYA_VE_AĞ": {
+  "kampanya": "98/2606 birim tamam · hit 0 (beklenti ~3) · kontrol-noktası disiplini kayıpsız",
+  "ağ": "429 sürüyor — 8. tur 9 deneme (V422) + 9. tur zincirli (V423-5a)"
+ }
+}
