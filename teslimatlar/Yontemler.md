@@ -5432,3 +5432,21 @@ bunun için TÜMLEYEN karşılaştırması içermelidir: cozum ∈ {w_iz, ~w_iz}
 - DERS: rotasyon-farkı denklemlerinde çözüm-kök sayısı yörünge yapısından
   gelir (2^yörünge); iz-karşılaştırması tüm kök kümesiyle yapılır — tek
   köke eşitlik aramak yanlış negatif üretir.
+
+## YÖNTEM Y414 — KISIT-BASELİ KÖKEN SINIFLANDIRMASI (V440-2)
+Q değerleri hiçbir basit hipotezle eşleşmedi (işaretçi bayt, geçiş
+sayımı, çizelge alanları) ama Q ≤ gövde KISITI 17/17 tuttu — rastlantı
+olasılığı ~10⁻⁴¹. Kısıt tek başına köken sınıfını daraltır: Q gövde-içi
+bir SayaÇ (boyut-türetilmiş). Hipotez çürütmeleri negatif sonuç olarak
+kayarak kalan uzayı daraltır.
+- DERS: eşleşme bulunamadığında EŞİTSİZLİK kısıtlarını topla — 'Q ne
+  değil' listesi 'Q ne' listesini daraltar; kısıt sayısı yeterince
+  artınca köken sınıfı istatistiksel olarak zorlanur.
+
+## YÖNTEM Y415 — DİZGE BİÇİM TUZAĞI: DEĞER KARŞILAŞTIRMASI DİZEYLE DEĞİL (V440-8c)
+'0x06b4bc93' == '0x6b4bc93' dize karşılaştırmasında YANLIŞ, değer
+karşılaştırmasında DOĞRU. PRE dosyaları 8-hane sabit biçim, iz
+çözümlemeleri ise kısaltılmış hex üretir — crc/yasa kontrolleri her
+zaman int(x, 16) ile yapılır.
+- DERS: hex dize karşılaştırmaları asla == ile yazılmaz; öncül
+  doğrulamaları değer düzeyinde olmalı (V439-8c onarımının dersi).
