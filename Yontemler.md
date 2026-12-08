@@ -5263,3 +5263,36 @@ TAM İMZA.
   asla kesinleşmez; yanlış-eşleşme tabanı hesaplanmadan korelasyon
   iddiası yazılmaz; sınıflandırma granülaritesi yapay yarılmalar
   üretiyorsa anahtarı derinleştir.
+
+## YÖNTEM Y398 — ÖNCÜL ÖNGÖRÜ DISIPLİNİ (V434-2c/1)
+A-çizelgesi keşfedildiğinde (statik imge, 12 baytlık girdiler) b137+
+A-değerleri iz ANALİZİNDEN ÖNCE yazıldı (v434_2c_tablo_cizelge.json —
+zaman damgalı); ardından v434u1 izi b137-b141'in A'larını birebir
+doğruladı. Geri-dönüşüm teyidi ile öncül öngörü ayrı yazılır: yalnız
+öncül olan 'kehanet' sayılır; ikisi birlikte 'yasa' adayına dönüşür.
+- DERS: statik yapıdan türetilen öngörüler, iz verisinden ÖNCE kalıcı
+  dosyaya yazılır (zaman damgası); doğrulama sonrası ikisi ayrı
+  etiketlenir. Bu, uydurma-yasaları ayırt eden tek kesin yöntemdir.
+
+## YÖNTEM Y399 — YASANIN ALAN SINIRI: KÖK VE STATİK DÜZEY (V434-1)
+b138'de statik crc yasası ilk kez tutmadı — 141 blokluk kusursuz seri
+sonra. Çözüm: üreticinin kendi CRC imzası komitle EŞLEŞTİ (öz-checksum
+çalışma-zamanı belleğinde TAM); gövde PE başlığında (yükleyici-yamalı).
+Yasa iki düzeyde formüle edildi: KÖK (evrensel: komit == üretici ==
+crc(runtime)) ve STATİK ALAN (yalnız değişmemiş bölgelerde). 'Çatlak'
+etiketi, kök düzey doğrulanmadan yazılmaz.
+- DERS: (Y392'nin sürdürümü) yasa çatladığında önce KÖK düzey test
+  edilir; alan sınırı ile ihlal ayrı kategorilerdir — istisna kaydı
+  'alan sınırı' etiketiyle yaşar, yasa serisi kök düzeyde sürer.
+
+## YÖNTEM Y400 — SABİT ARarken GRANÜLARİTE VE KAYNAK SINIFI (V434-2a/2b)
+İşçi sabitlerinin kökeni üç aşamada çürütüldü/doğrulandı: (1) kod-imm?
+HAYIR (4/95); (2) BL-türevi? HAYIR (gürültü tabanı altı); (3) bellek?
+EVET — lodsb [ESI] ile yığın çizik bölgesi 0x2f6e8a-98, imza-başına
+%100 kararlı. Sınıflandırma zinciri: komut çözümle → operand sınıfı →
+kaynak adres sınıfı → kararlılık ölçümü. Junk-çözümme (ljmp/cmc/lahf
+AL değiştiremez) yalnız DAĞILIM olarak kullanılır, tekil kanıt olarak
+değil (V431-2d dersi).
+- DERS: 'sabit nereden geliyor' sorusu sıralı çürütme listesiyle
+  yanıtlanır: kod-imm → yazmaç-türevi → bellek-tablo → veri-akışı;
+  her adım kendi yanlış-eşleşme tabanıyla raporlanır.
