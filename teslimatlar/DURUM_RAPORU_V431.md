@@ -22,7 +22,7 @@ GAP-4 bandı (39.495 satır) + capstone çözümleme:
 - **KELEBEK 5/5**: ECX_pre=0xf9ff69d5 · EAX_final=0xf9a30010 →
   RVA=0x5c69c5 = b121 tabanı ✓ (üst-bayt çifti 0xf9/0xf9 · M üst-baytı
   0x06 == EAX_mid üst-baytı).
-- **17 adımlık gerçek komut zinciri**: `f=[EDI]` (baytkod imleci
+- **16 adımlık gerçek komut zinciri**: `f=[EDI]` (baytkod imleci
   0x106f0d55) → `xor ecx,ebx` (ROLLING KEY) → `add 0x43cb2bf6` (anlık)
   → `rol1 → inc → not → ror1` → **EBX-rulo + ESI imleç ilerlemesi**
   (0x105d63b7) → çok-adımlı fetch zinciri → `[EBP]=0x0600962a`

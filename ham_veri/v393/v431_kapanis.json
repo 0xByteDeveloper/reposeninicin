@@ -1,0 +1,14 @@
+{
+ "tur": "V431",
+ "ham_commit": "0d5c16113de17e5b81726ee187322d14dc1ef6f7",
+ "bagimsiz_dogrulama": "41/41 · 0 hata (temiz klon — iz sha 1,26M satır + b121 üç-eksen + b122 bonus üç-eksen (statik crc yeniden-hesap) + kelebek 5/5 + tohum zinciri aritmetiği yeniden-hesap + işçi gövde formül denetimleri + Y385-Y389)",
+ "basliklar": [
+  "b121 ÜÇ EKSEN KESİN — yasa 121/121 · denklem 41/41 · zincir 6/6 · gövde 16.0000 · beşinci çapa 850.000/850.000 tam-band",
+  "b122 ÜÇ EKSEN BONUS (bir tur erken) — yasa 122/122 · denklem 42/42 · zincir 7/7 · b123 öngörüsü @#102.274.829",
+  "ÜRETİCİ ÜRETİM ZİNCİRİ KOMUT-SEVİYESİNDE — kelebek 5/5 · 16 adımlı gerçek komut zinciri · tohum düzeltmesi (HESAPLANIYOR) · rolling-key birleşimi (MOB üreticisi = SING iç-çevrim VM ailesi)",
+  "SING İŞÇİ GÖVDELER EVRENSEL YAPI — EBX rolling-key + A1/X2 kapalı form 1228/1228 · bayt borusu 746/746 · terminal dispatch 634/634 · EBX kapanışı 634/634 · 120 kanuni aile",
+  "Y385-Y389 katalog dersleri — bütçe-payı öngörüsü · imza-temelli tespit · aile-sabiti yanılsaması · tohum komut-doğrulaması · satır-kayması disiplini"
+ ],
+ "tamamlanma": "MOB 96,0 · SING 85,0 · GENEL %91,6 · çatlak YOK",
+ "canli": "kampanya SING shard-0 211/1303 (hit 0, beklenti ~3) · indirme 17. tur arka planda (429 sürüyor)"
+}

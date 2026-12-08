@@ -5,7 +5,7 @@
   "MOB": {
    "V430": 95.0,
    "V431": 96.0,
-   "kazanim": "b121 üç-eksen (yasa 121/121 · denklem 41/41 · zincir 6/6) + b122 üç-eksen BONUS (122/122 · 42/42 · 7/7 — bir tur erken) + beşinci çapa 850.000/850.000 tam-band · üretici üretim zinciri KOMUT-SEVİYESİNDE çözüldü (17 adım · kelebek 5/5 · tohum düzeltmesi · rolling-key birleşimi)"
+   "kazanim": "b121 üç-eksen (yasa 121/121 · denklem 41/41 · zincir 6/6) + b122 üç-eksen BONUS (122/122 · 42/42 · 7/7 — bir tur erken) + beşinci çapa 850.000/850.000 tam-band · üretici üretim zinciri KOMUT-SEVİYESİNDE çözüldü (16 adım · kelebek 5/5 · tohum düzeltmesi · rolling-key birleşimi)"
   },
   "SING": {
    "V430": 83.5,

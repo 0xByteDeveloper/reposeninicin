@@ -1862,7 +1862,7 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
   ([101,0M,101,85M]) + 4 olay çapası — şimdiye kadarki en geniş
   determinizm kanıtı.
 - ÜRETİCİ ÜRETİM ZİNCİRİ (Y386-Y388): GAP-4 bandında kelebek 5/5
-  (RVA=0x5c69c5 ✓ b121) + 17 adımlık GERÇEK komut zinciri (f=[EDI]
+  (RVA=0x5c69c5 ✓ b121) + 16 adımlık GERÇEK komut zinciri (f=[EDI]
   baytkod → xor EBX ROLLING KEY → add anlık → rol1/inc/not/ror1 →
   EBX-rulo + ESI ilerleme → fetch zinciri → [EBP] yazması → NOT/NOT/XOR
   → RVA) — yazma dökümü @#101.795.986 ile birebir. TOHUM DÜZELTMESİ:
