@@ -1,0 +1,200 @@
+{
+ "zaman": "2026-12-08 20:56:12",
+ "yasalar": {
+  "demorgan": "w = ~(P|Q)",
+  "ayriklik": "P \u22a5 Q",
+  "aritmetik": "~w = P + Q",
+  "seri_dogrulama": "8/8"
+ },
+ "yeni_bantlar": [
+  {
+   "blok": 159,
+   "P": "0x8f881112",
+   "Q": "0x840",
+   "w": "0x7077e6ad",
+   "demorgan": true,
+   "ayrik": true,
+   "aritmetik": true,
+   "staging_ofset": 4590,
+   "govde_k": 75852
+  },
+  {
+   "blok": 160,
+   "P": "0x30f1cc00",
+   "Q": "0x10c1",
+   "w": "0xcf0e233e",
+   "demorgan": true,
+   "ayrik": true,
+   "aritmetik": true,
+   "staging_ofset": 4590,
+   "govde_k": 13039
+  },
+  {
+   "blok": 161,
+   "P": "0x1ab60922",
+   "Q": "0x6209",
+   "w": "0xe54994d4",
+   "demorgan": true,
+   "ayrik": true,
+   "aritmetik": true,
+   "staging_ofset": 4590,
+   "govde_k": 29385
+  }
+ ],
+ "birlesik_seri": [
+  {
+   "blok": 155,
+   "P": "0xbfb70006",
+   "Q": "0xb09",
+   "w": "0x4048f4f0"
+  },
+  {
+   "blok": 156,
+   "P": "0x5b47e801",
+   "Q": "0x38",
+   "w": "0xa4b817c6"
+  },
+  {
+   "blok": 157,
+   "P": "0xa1a56012",
+   "Q": "0x9fe9",
+   "w": "0x5e5a0004"
+  },
+  {
+   "blok": 158,
+   "P": "0xa28f0a3a",
+   "Q": "0x0",
+   "w": "0x5d70f5c5"
+  },
+  {
+   "blok": 159,
+   "P": "0x8f881112",
+   "Q": "0x840",
+   "w": "0x7077e6ad"
+  },
+  {
+   "blok": 159,
+   "P": "0x8f881112",
+   "Q": "0x840",
+   "w": "0x7077e6ad"
+  },
+  {
+   "blok": 160,
+   "P": "0x30f1cc00",
+   "Q": "0x10c1",
+   "w": "0xcf0e233e"
+  },
+  {
+   "blok": 161,
+   "P": "0x1ab60922",
+   "Q": "0x6209",
+   "w": "0xe54994d4"
+  }
+ ],
+ "siniflandirma": {
+  "q_govde": [
+   {
+    "blok": 155,
+    "Q": 2825,
+    "g\u00f6vde_kendi": 20249,
+    "eslesen": null
+   },
+   {
+    "blok": 156,
+    "Q": 56,
+    "g\u00f6vde_kendi": 126,
+    "eslesen": null
+   },
+   {
+    "blok": 157,
+    "Q": 40937,
+    "g\u00f6vde_kendi": 40937,
+    "eslesen": [
+     "g\u00f6vde_kendi"
+    ]
+   },
+   {
+    "blok": 158,
+    "Q": 0,
+    "g\u00f6vde_kendi": 4,
+    "eslesen": null
+   },
+   {
+    "blok": 159,
+    "Q": 2112,
+    "g\u00f6vde_kendi": 75852,
+    "eslesen": null
+   },
+   {
+    "blok": 159,
+    "Q": 2112,
+    "g\u00f6vde_kendi": 75852,
+    "eslesen": null
+   },
+   {
+    "blok": 160,
+    "Q": 4289,
+    "g\u00f6vde_kendi": 13039,
+    "eslesen": null
+   },
+   {
+    "blok": 161,
+    "Q": 25097,
+    "g\u00f6vde_kendi": 29385,
+    "eslesen": null
+   }
+  ],
+  "p_y": [],
+  "q0_kosul": [
+   {
+    "blok": 158,
+    "govde_kendi": 4
+   }
+  ],
+  "p_koken": [
+   {
+    "blok": 155,
+    "P": "0xbfb70006",
+    "eslesen": null
+   },
+   {
+    "blok": 156,
+    "P": "0x5b47e801",
+    "eslesen": null
+   },
+   {
+    "blok": 157,
+    "P": "0xa1a56012",
+    "eslesen": null
+   },
+   {
+    "blok": 158,
+    "P": "0xa28f0a3a",
+    "eslesen": [
+     "Y_b158"
+    ]
+   },
+   {
+    "blok": 159,
+    "P": "0x8f881112",
+    "eslesen": null
+   },
+   {
+    "blok": 159,
+    "P": "0x8f881112",
+    "eslesen": null
+   },
+   {
+    "blok": 160,
+    "P": "0x30f1cc00",
+    "eslesen": null
+   },
+   {
+    "blok": 161,
+    "P": "0x1ab60922",
+    "eslesen": null
+   }
+  ],
+  "q_koken": []
+ }
+}
