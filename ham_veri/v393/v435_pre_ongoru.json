@@ -1,0 +1,62 @@
+{
+ "yazim_zamani": "2026-12-08 17:52:28",
+ "epok": 1796752348.153147,
+ "disiplin": "Y398 \u2014 v435u1 izi OKUNMADAN yaz\u0131ld\u0131 (zaman damgas\u0131 kan\u0131t)",
+ "ongoruler": {
+  "b141_komit_insn": 106154648,
+  "b141_komit_denklem": "y\u00fcr\u00fcy\u00fc\u015f 105.648.659 + 16\u00d731.624 + 5",
+  "b141_yasa_crc": "0xd222926e",
+  "b141_yasa_not": "komit crc == bu de\u011fer (statik imge; b138-alan s\u0131n\u0131r\u0131 d\u0131\u015f\u0131)",
+  "b142_yuruyus_basi": 106194142,
+  "b142_A": "0x691453f8",
+  "b142_A_girdi": "0x10748597",
+  "cizelge_ileri_b142_b148": {
+   "142": {
+    "adres": "0x10748597",
+    "A": "0x691453f8",
+    "X": "0xb267e00f",
+    "Y": "0x2c7a731c"
+   },
+   "143": {
+    "adres": "0x107485a3",
+    "A": "0xed97ccd1",
+    "X": "0xf18cc270",
+    "Y": "0x3f9bbb0b"
+   },
+   "144": {
+    "adres": "0x107485af",
+    "A": "0xc87ab239",
+    "X": "0x0769de80",
+    "Y": "0xad128f3f"
+   },
+   "145": {
+    "adres": "0x107485bb",
+    "A": "0x6d3d0c7d",
+    "X": "0xc3bbc8d0",
+    "Y": "0x61b1648b"
+   },
+   "146": {
+    "adres": "0x107485c7",
+    "A": "0x4ebedf92",
+    "X": "0x0265bfd5",
+    "Y": "0x5d990669"
+   },
+   "147": {
+    "adres": "0x107485d3",
+    "A": "0x057e9cb8",
+    "X": "0x876d0cb8",
+    "Y": "0xa632607d"
+   },
+   "148": {
+    "adres": "0x107485df",
+    "A": "0x69b686bc",
+    "X": "0xedb759e0",
+    "Y": "0x8976f252"
+   }
+  },
+  "b_kapali_form": "B = ~(P & Q) \u00b7 P=[EBP] Q=[EBP+4] @0x1055ec77-91",
+  "b_kapali_kok": "\u00f6zyinelemeli OR-birle\u015ftirme a\u011fac\u0131 \u2014 Q = ~(u&v) @0x1073ed7c-83; yapraklar: boru \u00e7\u0131kt\u0131lar\u0131 (VM-veri 0x106f10xx fetch) + \u00e7izelge X/Y (t\u00fcketim s\u0131ras\u0131 Y(+8)\u2192X(+4)\u2192A(+0))",
+  "dokuzuncu_capa": "v435u1 [101.0M,106.12M) \u2287 v434u1 tamam\u0131 \u2014 5.120.000 sat\u0131r birebir"
+ },
+ "kaynak_sha_dll": "4bbc8e5c0eaf4d2fb1698525b9cae19e2fe01c4c80ccf0a6b63cb05d2169e7b8"
+}

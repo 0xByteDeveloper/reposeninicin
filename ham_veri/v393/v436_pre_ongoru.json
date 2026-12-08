@@ -1,0 +1,71 @@
+{
+ "yazim_zamani": "2026-12-08 18:20:58",
+ "epok": 1796754058.9665623,
+ "disiplin": "Y398 \u2014 v436u1 izi OKUNMADAN yaz\u0131ld\u0131 (zaman damgas\u0131 kan\u0131t)",
+ "ongoruler": {
+  "b147_komit_insn": 107703498,
+  "b147_yasa_crc": "0x10c057bb",
+  "b147_taban": "0x1070a63f",
+  "b147_boyut": 59653,
+  "b148_yuruyus_basi": 107742992,
+  "b148_taban_ongoru": "0x106d325c",
+  "b148_taban_hesap": "A(\u00e7izelge)=0x69b686bc \u2295 B(izden-\u00fcretildi)=0x69dbb4e0",
+  "b148_A": "0x69b686bc",
+  "b148_B_kaynak": "v435u1 @106,747,937 (b147 y\u00fcr\u00fcy\u00fc\u015f\u00fc \u2212 1.108)",
+  "cizelge_ileri_b148_b155": {
+   "148": {
+    "adres": "0x107485df",
+    "A": "0x69b686bc",
+    "X": "0xedb759e0",
+    "Y": "0x8976f252"
+   },
+   "149": {
+    "adres": "0x107485eb",
+    "A": "0x82154d49",
+    "X": "0x20442e13",
+    "Y": "0x60caf9f0"
+   },
+   "150": {
+    "adres": "0x107485f7",
+    "A": "0x415247ca",
+    "X": "0x8791ce27",
+    "Y": "0x6826d592"
+   },
+   "151": {
+    "adres": "0x10748603",
+    "A": "0xf260ad9b",
+    "X": "0x08e0c374",
+    "Y": "0x6b073efc"
+   },
+   "152": {
+    "adres": "0x1074860f",
+    "A": "0x2271c188",
+    "X": "0x65ca9f07",
+    "Y": "0x019f3ed7"
+   },
+   "153": {
+    "adres": "0x1074861b",
+    "A": "0x4c81c280",
+    "X": "0x6b9bb103",
+    "Y": "0x7ab2970b"
+   },
+   "154": {
+    "adres": "0x10748627",
+    "A": "0x403bed7b",
+    "X": "0x40ca6581",
+    "Y": "0x2d5da97a"
+   },
+   "155": {
+    "adres": "0x10748633",
+    "A": "0xd5d0dbde",
+    "X": "0xd280de6e",
+    "Y": "0xf6d0aac0"
+   }
+  },
+  "b_formul": "B = ~(P&Q) = XNOR(u,v) \u2014 V435-2a; \u00fcst birle\u015ftirme %100",
+  "onuncu_capa": "v436u1 [101.0M,106.93M) \u2287 v435u1 tamam\u0131 \u2014 5.930.000 sat\u0131r",
+  "butce_v436": 108750000,
+  "butce_gerekce": "Y385/Y395: b147 komiti 107.703.498 + zincir 39.494 + b148 komiti en k\u00f6t\u00fc (rekor 59.653): 108.697.445 + pay"
+ },
+ "kaynak_sha_dll": "4bbc8e5c0eaf4d2fb1698525b9cae19e2fe01c4c80ccf0a6b63cb05d2169e7b8"
+}

@@ -5296,3 +5296,53 @@ değil (V431-2d dersi).
 - DERS: 'sabit nereden geliyor' sorusu sıralı çürütme listesiyle
   yanıtlanır: kod-imm → yazmaç-türevi → bellek-tablo → veri-akışı;
   her adım kendi yanlış-eşleşme tabanıyla raporlanır.
+
+## YÖNTEM Y401 — ÇOK SEVİYELİ BİRLEŞTİRME AĞACINI CEBİRSEL ÇÖKTÜR (V435-2a)
+B-payı üç seviyeli OR-birleştirme ağacıyla üretiliyordu: üst B = ~(P&Q);
+P ve Q ayrı sitelerde yine ~(x&y) birleşimleri. Sayısal olarak P-sitesi
+girdileri Q-sitesi girdilerinin TAM NOT'u çıktı (complement-röle) →
+P = u|v, Q = ~u|~v → P|Q = 0xFFFFFFFF → B = ~(P&Q) = P⊕Q = XNOR(u,v).
+Üç seviye TEK işlemde kapandı; kalan tek bilinmezen u,v çifti oldu.
+- DERS: iç içe aynı-formül birleştirmelerde girdi değerleri arasındaki
+  cebirsel bağıntıyı (burada complement) sayısal doğrula; bağıntı varsa
+  ağaç kalem-kâğıtla çöker — iz taraması yalnız KÖK değerler için kalır.
+
+## YÖNTEM Y402 — İZ SÜTUN KİMLİĞİ DOĞRULANMADAN YAPISAL ÇIKARIM YAZILMAZ (V435-2a)
+ESI sütunu EBP sanıldı → 'u/v imge okuması' yanlış hipotezi kuruldu;
+gerçekte u/v YIĞIN değerleriydi (EBP ayrı sütunda). Aynı hatanın tersi
+V433-2'de yaşanmıştı (PRE-state). İkisi birlikte: izin 10 sütunu
+(insn eip eax ebx ecx edx esi edi esp ebp) her analiz betiğinde AD ADIM
+doğrulanır; ilk satır çözümlemesi yorumdan önce gelir.
+- DERS: sütun-kimliği hatası yapısal yanlış hipotez üretir ve iz
+  taramasıyla SADECE değer-düzeyinde çürütülür — çıkarımı yazmadan önce
+  sütunları yazdır.
+
+## YÖNTEM Y403 — SINIR İDDİASI: ANALİZ-ARTIĞI MI YAPISAL MI? (V435-2b)
+'b23'e dek 97 girdi · b419'dan öteye 300+' ifadeleri tarama DERİNLİĞİ
+artığıydı: 12-bayt yapı geriye b1'e ve ötesine kesintisiz sürüyordu.
+Ayrım testi: sınır ötesindeki ilk 'geçersiz' kayıtların İÇERİĞİNE bak —
+geçerlilik ölçütü (yüksek-bayt ≠ 0) doğal 1/256 olayıyla düşüyorsa
+sınır ilanı erken demektir; ayrıca veri bölgesinin bütünsel hacmini
+(.retard1 6,7 MB) hesapla.
+- DERS: 'X'e dek N girdi' cümlesi her zaman 'tarama oraya kadar baktı'
+  anlamına gelebilir; yapısal sınır ancak içerik kanıtıyla (sıfır
+  blokları, desen kırılması) ilan edilir.
+
+## YÖNTEM Y404 — İZ-BAŞI YAPAY OLAYI BANT NUMARALANDIRMASINI BOZAR (V435-1)
+TAM İZ #101,0M'de açılınca ilk satır DONGU_A heuristiğinde 'yürüyüş'
+sanılan yapay bir olay üretti; blok formülü (120 + len − kalan) 23 kayma
+yaptı — A-çıkarımı doğru, ETİKETLER yanlış çıktı. Kurtarıcı: çıkarılan
+değerlerin İLKİNİ çizelgenin b120 girdisiyle çapraz doğrulamak — kayma
+tek düzeltmeyle kapanır.
+- DERS: bant numaralandırması formülle değil ÇAPRAŞ DOĞRULAMAYLA sabitlenir;
+  iz-başı yapay olayları (trace-open satırı) her tarama listesinden ayıklanır.
+
+## YÖNTEM Y405 — ÜRETİM-ÖNCESİ ÖNGÖRÜ UFUKLARI (V435-1/E → V436)
+B_{k+1} değeri yürüyüş_k − 1.108'de ÜRETİLİP yığında bekletiliyor: bir
+iz b147'nin yürüyüşünü gördüyse b148'in B'si zaten O İZDEDİR. A_b148
+çizelgeden statik okunur → TABAN_b148 = 0x10000000|(A⊕B) koşu-öncesi
+hesaplanabilir. Öngörü ufku mekanizmaya göredir: her üretim-zamanı
+backlog'u bir tur ileriye bakış sağlar.
+- DERS: 'değer ne zaman üretilir' sorusu 'değer ne zaman kullanılır'
+  sorusundan bağımsız cevaplanır; üretim-tarihli backlog öngörü kanıtına
+  (Y398) yeni bir ufuk ekler.

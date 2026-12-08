@@ -1,0 +1,178 @@
+{
+ "0x1055ec98": {
+  "ileri_12": [
+   "mov dword ptr [ebp + 4], eax",
+   "movsx ecx, cx",
+   "not ecx",
+   "pushfd ",
+   "pop dword ptr [ebp]",
+   "mov ecx, dword ptr [edi]",
+   "test edx, ebx",
+   "jmp 0x10727892",
+   "jmp ebp",
+   "mov ecx, dword ptr [ebp]",
+   "test dx, 0x1418",
+   "sal ax, 0x7b"
+  ]
+ },
+ "0x10b7442b": {
+  "ileri_12": [
+   "mov dword ptr [ebp], edx",
+   "mov eax, dword ptr [edi]",
+   "clc ",
+   "cmp ebx, 0x2aab5a1d",
+   "lea edi, [edi + 4]",
+   "test dh, 0x37",
+   "xor eax, ebx",
+   "neg eax",
+   "rol eax, 3",
+   "test cl, dh",
+   "stc ",
+   "test cl, 0x88"
+  ]
+ },
+ "0x1059f9b7": {
+  "ileri_12": [
+   "mov dword ptr [esp + eax], edx",
+   "bsf cx, si",
+   "mov ecx, dword ptr [edi]",
+   "test ah, 0x34",
+   "test ax, si",
+   "cmp edi, edi",
+   "lea edi, [edi + 4]",
+   "test si, 0x229d",
+   "clc ",
+   "test edx, esi",
+   "xor ecx, ebx",
+   "jmp 0x10585083"
+  ]
+ },
+ "0x1059f944": {
+  "ileri_12": [
+   "mov edx, dword ptr [ebp]",
+   "nop ",
+   "xor ch, bh",
+   "sub ecx, 0x44002e98",
+   "lea ebp, [ebp + 4]",
+   "sar ax, 0x48",
+   "movzx eax, byte ptr [edi]",
+   "adc ecx, ecx",
+   "sbb ch, 0x57",
+   "and ecx, 0x17b461f6",
+   "lea edi, [edi + 1]",
+   "bsr ecx, eax"
+  ]
+ },
+ "0x10bd39ea": {
+  "ileri_12": [
+   "mov dword ptr ss:[edx], ecx",
+   "mov al, 0x49",
+   "mov eax, dword ptr [edi]",
+   "add edi, 4",
+   "test si, bx",
+   "cmc ",
+   "xor eax, ebx",
+   "cmc ",
+   "ror eax, 1",
+   "neg eax",
+   "jmp 0x106e8295",
+   "bswap eax"
+  ]
+ },
+ "0x10b66be2": {
+  "ileri_12": [
+   "mov dword ptr [ebp], edx",
+   "rcr dl, cl",
+   "jmp 0x10beb26b",
+   "xor ecx, ebx",
+   "jmp 0x10b42bd1",
+   "dec ecx",
+   "not ecx",
+   "cmp esp, 0x40c7710f",
+   "clc ",
+   "xor ebx, ecx",
+   "cmp ebx, eax",
+   "test esp, ebx"
+  ]
+ },
+ "0x10b66bdd": {
+  "ileri_12": [
+   "mov edx, dword ptr ss:[eax]",
+   "test esi, eax",
+   "mov dword ptr [ebp], edx",
+   "rcr dl, cl",
+   "jmp 0x10beb26b",
+   "xor ecx, ebx",
+   "jmp 0x10b42bd1",
+   "dec ecx",
+   "not ecx",
+   "cmp esp, 0x40c7710f",
+   "clc ",
+   "xor ebx, ecx"
+  ]
+ },
+ "0x10561fd2": {
+  "ileri_12": [
+   "mov dword ptr [ebp], ecx",
+   "mov edx, dword ptr [edi]",
+   "cmp edx, edx",
+   "test esi, ebp",
+   "test di, 0x5f52",
+   "lea edi, [edi + 4]",
+   "xor edx, ebx",
+   "test sp, 0x5d38",
+   "xor edx, 0x66dc725f",
+   "test bp, cx",
+   "cmp edi, 0x638d3b55",
+   "sub edx, 0x50e2399c"
+  ]
+ },
+ "0x10561fc9": {
+  "ileri_12": [
+   "mov ecx, dword ptr [edx]",
+   "rcr edx, 0x87",
+   "rcl dx, 0xac",
+   "mov dword ptr [ebp], ecx",
+   "mov edx, dword ptr [edi]",
+   "cmp edx, edx",
+   "test esi, ebp",
+   "test di, 0x5f52",
+   "lea edi, [edi + 4]",
+   "xor edx, ebx",
+   "test sp, 0x5d38",
+   "xor edx, 0x66dc725f"
+  ]
+ },
+ "0x10b86f44": {
+  "ileri_12": [
+   "mov dword ptr [esp + eax], edx",
+   "mov ecx, dword ptr [edi]",
+   "jmp 0x105f2bc2",
+   "push 0xfa96eaaa",
+   "call 0x10735bd9",
+   "cmp eax, 0x9752f95",
+   "xor ecx, ebx",
+   "bswap ecx",
+   "ror ecx, 1",
+   "test cx, 0x393a",
+   "neg ecx",
+   "cmp ebp, 0x3f07559"
+  ]
+ },
+ "0x1074b1a1": {
+  "ileri_12": [
+   "mov dword ptr [esp + eax], edx",
+   "shld ecx, esi, 0x53",
+   "adc cx, di",
+   "dec cx",
+   "mov ecx, dword ptr [edi]",
+   "cmc ",
+   "test di, sp",
+   "add edi, 4",
+   "cmp edi, eax",
+   "stc ",
+   "clc ",
+   "xor ecx, ebx"
+  ]
+ }
+}

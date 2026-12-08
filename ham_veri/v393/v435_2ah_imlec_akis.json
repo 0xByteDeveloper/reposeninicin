@@ -1,0 +1,2767 @@
+[
+ {
+  "insn": 101069814,
+  "eip": "0x1078a25b",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "add ecx, edx"
+ },
+ {
+  "insn": 101069815,
+  "eip": "0x1078a25d",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "cwd "
+ },
+ {
+  "insn": 101069815,
+  "eip": "0x1078a25d",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cwd "
+ },
+ {
+  "insn": 101069816,
+  "eip": "0x1078a25f",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "mov dword ptr [ebp + 4], ecx"
+ },
+ {
+  "insn": 101069817,
+  "eip": "0x1078a262",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "mov dh, 0xe3"
+ },
+ {
+  "insn": 101069818,
+  "eip": "0x1078a265",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "pushfd "
+ },
+ {
+  "insn": 101069819,
+  "eip": "0x1078a266",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "adc dx, 0x1ab6"
+ },
+ {
+  "insn": 101069820,
+  "eip": "0x1078a26b",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "xadd dl, dh"
+ },
+ {
+  "insn": 101069821,
+  "eip": "0x1078a26e",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "pop dword ptr [ebp]"
+ },
+ {
+  "insn": 101069822,
+  "eip": "0x1078a272",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "mov edx, dword ptr [edi]"
+ },
+ {
+  "insn": 101069823,
+  "eip": "0x1078a274",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "lea edi, [edi + 4]"
+ },
+ {
+  "insn": 101069824,
+  "eip": "0x1078a27a",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "xor edx, ebx"
+ },
+ {
+  "insn": 101069825,
+  "eip": "0x1078a27c",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "jmp 0x10b7cdb5"
+ },
+ {
+  "insn": 101069826,
+  "eip": "0x10b7cdb5",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "lea edx, [edx + 0x74ac1b90]"
+ },
+ {
+  "insn": 101069827,
+  "eip": "0x10b7cdbb",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "cmp edx, ebp"
+ },
+ {
+  "insn": 101069828,
+  "eip": "0x10b7cdbd",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "xor edx, 0x1ae60cb6"
+ },
+ {
+  "insn": 101069829,
+  "eip": "0x10b7cdc3",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "jmp 0x106e76ff"
+ },
+ {
+  "insn": 101069830,
+  "eip": "0x106e76ff",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "inc edx"
+ },
+ {
+  "insn": 101069831,
+  "eip": "0x106e7700",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101069832,
+  "eip": "0x106e7701",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101069833,
+  "eip": "0x106e7702",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "not edx"
+ },
+ {
+  "insn": 101069834,
+  "eip": "0x106e7704",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "ror edx, 1"
+ },
+ {
+  "insn": 101069835,
+  "eip": "0x106e7706",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "xor ebx, edx"
+ },
+ {
+  "insn": 101069836,
+  "eip": "0x106e7708",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "cmp ax, 0x46e6"
+ },
+ {
+  "insn": 101069837,
+  "eip": "0x106e770c",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "add esi, edx"
+ },
+ {
+  "insn": 101069838,
+  "eip": "0x106e770e",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "jmp 0x10609ee9"
+ },
+ {
+  "insn": 101069839,
+  "eip": "0x10609ee9",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "jmp esi"
+ },
+ {
+  "insn": 101069840,
+  "eip": "0x1059f944",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "mov edx, dword ptr [ebp]"
+ },
+ {
+  "insn": 101069841,
+  "eip": "0x1059f948",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "nop "
+ },
+ {
+  "insn": 101069842,
+  "eip": "0x1059f949",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "xor ch, bh"
+ },
+ {
+  "insn": 101069906,
+  "eip": "0x1057d926",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "ror cx, 0x18"
+ },
+ {
+  "insn": 101069907,
+  "eip": "0x1057d92a",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "mov ecx, dword ptr [edx]"
+ },
+ {
+  "insn": 101069908,
+  "eip": "0x1057d92c",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "mov dword ptr [ebp], ecx"
+ },
+ {
+  "insn": 101069908,
+  "eip": "0x1057d92c",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "mov dword ptr [ebp], ecx"
+ },
+ {
+  "insn": 101069909,
+  "eip": "0x1057d930",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "mov edx, dword ptr [edi]"
+ },
+ {
+  "insn": 101069909,
+  "eip": "0x1057d930",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "mov edx, dword ptr [edi]"
+ },
+ {
+  "insn": 101069910,
+  "eip": "0x1057d932",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "cmp bp, 0x76d1"
+ },
+ {
+  "insn": 101069911,
+  "eip": "0x1057d937",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "test bp, ax"
+ },
+ {
+  "insn": 101069912,
+  "eip": "0x1057d93a",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "lea edi, [edi + 4]"
+ },
+ {
+  "insn": 101069913,
+  "eip": "0x1057d940",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "cmp edx, 0x2276374f"
+ },
+ {
+  "insn": 101069914,
+  "eip": "0x1057d946",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "jmp 0x10bf9473"
+ },
+ {
+  "insn": 101069915,
+  "eip": "0x10bf9473",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "xor edx, ebx"
+ },
+ {
+  "insn": 101069916,
+  "eip": "0x10bf9475",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "cmp si, cx"
+ },
+ {
+  "insn": 101069917,
+  "eip": "0x10bf9478",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "xor edx, 0x66dc725f"
+ },
+ {
+  "insn": 101069918,
+  "eip": "0x10bf947e",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101069919,
+  "eip": "0x10bf947f",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "lea edx, [edx - 0x50e2399c]"
+ },
+ {
+  "insn": 101069920,
+  "eip": "0x10bf9485",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101069921,
+  "eip": "0x10bf9486",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "xor edx, 0x1e007e0b"
+ },
+ {
+  "insn": 101069922,
+  "eip": "0x10bf948c",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "jmp 0x105e8aec"
+ },
+ {
+  "insn": 101069923,
+  "eip": "0x105e8aec",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "dec edx"
+ },
+ {
+  "insn": 101069924,
+  "eip": "0x105e8aed",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "xor ebx, edx"
+ },
+ {
+  "insn": 101069925,
+  "eip": "0x105e8aef",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "add esi, edx"
+ },
+ {
+  "insn": 101069926,
+  "eip": "0x105e8af1",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "jmp 0x106b60cd"
+ },
+ {
+  "insn": 101069927,
+  "eip": "0x106b60cd",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "push esi"
+ },
+ {
+  "insn": 101069928,
+  "eip": "0x106b60ce",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "ret "
+ },
+ {
+  "insn": 101069929,
+  "eip": "0x1075038f",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "mov edx, dword ptr [ebp]"
+ },
+ {
+  "insn": 101069930,
+  "eip": "0x10750393",
+  "reg": "ECX",
+  "etiket": "Y_b120",
+  "komut": "sal cl, cl"
+ },
+ {
+  "insn": 101069930,
+  "eip": "0x10750393",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "sal cl, cl"
+ },
+ {
+  "insn": 101069931,
+  "eip": "0x10750395",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "jmp 0x10725e68"
+ },
+ {
+  "insn": 101069932,
+  "eip": "0x10725e68",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "add ebp, 4"
+ },
+ {
+  "insn": 101069933,
+  "eip": "0x10725e6e",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "jmp 0x107044f6"
+ },
+ {
+  "insn": 101069934,
+  "eip": "0x107044f6",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "movzx eax, byte ptr [edi]"
+ },
+ {
+  "insn": 101069935,
+  "eip": "0x107044f9",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "add edi, 1"
+ },
+ {
+  "insn": 101069936,
+  "eip": "0x107044ff",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "movsx ecx, ax"
+ },
+ {
+  "insn": 101069937,
+  "eip": "0x10704502",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "xor al, bl"
+ },
+ {
+  "insn": 101069938,
+  "eip": "0x10704504",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "bt ecx, 0x6d"
+ },
+ {
+  "insn": 101069939,
+  "eip": "0x10704508",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "mov ch, ch"
+ },
+ {
+  "insn": 101069940,
+  "eip": "0x1070450a",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "ror al, 1"
+ },
+ {
+  "insn": 101069941,
+  "eip": "0x1070450c",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "inc al"
+ },
+ {
+  "insn": 101069942,
+  "eip": "0x1070450e",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "add cx, sp"
+ },
+ {
+  "insn": 101069943,
+  "eip": "0x10704511",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "ror cx, 0x8a"
+ },
+ {
+  "insn": 101069944,
+  "eip": "0x10704515",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "xor al, 0x8b"
+ },
+ {
+  "insn": 101069945,
+  "eip": "0x10704517",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "sub al, 0x68"
+ },
+ {
+  "insn": 101069946,
+  "eip": "0x10704519",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "xor al, 0xb"
+ },
+ {
+  "insn": 101069947,
+  "eip": "0x1070451b",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "rol ch, cl"
+ },
+ {
+  "insn": 101069948,
+  "eip": "0x1070451d",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "neg al"
+ },
+ {
+  "insn": 101069949,
+  "eip": "0x1070451f",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "add al, 0x91"
+ },
+ {
+  "insn": 101069950,
+  "eip": "0x10704521",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "movzx ecx, ax"
+ },
+ {
+  "insn": 101069951,
+  "eip": "0x10704524",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "ror al, 1"
+ },
+ {
+  "insn": 101069952,
+  "eip": "0x10704526",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "sub cl, 0xdb"
+ },
+ {
+  "insn": 101069953,
+  "eip": "0x10704529",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "xor bl, al"
+ },
+ {
+  "insn": 101069954,
+  "eip": "0x1070452b",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "bt ecx, 0xf9"
+ },
+ {
+  "insn": 101069955,
+  "eip": "0x1070452f",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "mov dword ptr [esp + eax], edx"
+ },
+ {
+  "insn": 101069956,
+  "eip": "0x10704532",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "mov ecx, dword ptr [edi]"
+ },
+ {
+  "insn": 101069957,
+  "eip": "0x10704534",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "lea edi, [edi + 4]"
+ },
+ {
+  "insn": 101069958,
+  "eip": "0x1070453a",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101069959,
+  "eip": "0x1070453b",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "test ch, 0xe7"
+ },
+ {
+  "insn": 101069960,
+  "eip": "0x1070453e",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "xor ecx, ebx"
+ },
+ {
+  "insn": 101069961,
+  "eip": "0x10704540",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "test bh, 0xf7"
+ },
+ {
+  "insn": 101069962,
+  "eip": "0x10704543",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "add ecx, 0x43cb2bf6"
+ },
+ {
+  "insn": 101069963,
+  "eip": "0x10704549",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "rol ecx, 1"
+ },
+ {
+  "insn": 101069964,
+  "eip": "0x1070454b",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "jmp 0x105569b1"
+ },
+ {
+  "insn": 101069965,
+  "eip": "0x105569b1",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "inc ecx"
+ },
+ {
+  "insn": 101069966,
+  "eip": "0x105569b2",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101069967,
+  "eip": "0x105569b3",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "not ecx"
+ },
+ {
+  "insn": 101069968,
+  "eip": "0x105569b5",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101069969,
+  "eip": "0x105569b6",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "ror ecx, 1"
+ },
+ {
+  "insn": 101069970,
+  "eip": "0x105569b8",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "xor ebx, ecx"
+ },
+ {
+  "insn": 101069971,
+  "eip": "0x105569ba",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "cmp dl, al"
+ },
+ {
+  "insn": 101069972,
+  "eip": "0x105569bc",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "add esi, ecx"
+ },
+ {
+  "insn": 101069973,
+  "eip": "0x105569be",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "push esi"
+ },
+ {
+  "insn": 101069974,
+  "eip": "0x105569bf",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "ret "
+ },
+ {
+  "insn": 101069975,
+  "eip": "0x106ec339",
+  "reg": "EDX",
+  "etiket": "Y_b120",
+  "komut": "mov edx, dword ptr [ebp]"
+ },
+ {
+  "insn": 101070027,
+  "eip": "0x10b49858",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "add ecx, edx"
+ },
+ {
+  "insn": 101070028,
+  "eip": "0x10b4985a",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "setns dl"
+ },
+ {
+  "insn": 101070028,
+  "eip": "0x10b4985a",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "setns dl"
+ },
+ {
+  "insn": 101070029,
+  "eip": "0x10b4985d",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "mov dx, 0x1cfe"
+ },
+ {
+  "insn": 101070030,
+  "eip": "0x10b49861",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "movsx dx, dl"
+ },
+ {
+  "insn": 101070031,
+  "eip": "0x10b49865",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "mov dword ptr [ebp + 4], ecx"
+ },
+ {
+  "insn": 101070032,
+  "eip": "0x10b49868",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "pushfd "
+ },
+ {
+  "insn": 101070033,
+  "eip": "0x10b49869",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "sal dh, cl"
+ },
+ {
+  "insn": 101070034,
+  "eip": "0x10b4986b",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "sbb dh, 0xfa"
+ },
+ {
+  "insn": 101070035,
+  "eip": "0x10b4986e",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "shr dx, cl"
+ },
+ {
+  "insn": 101070036,
+  "eip": "0x10b49871",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "pop dword ptr [ebp]"
+ },
+ {
+  "insn": 101070037,
+  "eip": "0x10b49875",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "mov edx, dword ptr [edi]"
+ },
+ {
+  "insn": 101070038,
+  "eip": "0x10b49877",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101070039,
+  "eip": "0x10b49878",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "cmp bp, 0x60f0"
+ },
+ {
+  "insn": 101070040,
+  "eip": "0x10b4987d",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "add edi, 4"
+ },
+ {
+  "insn": 101070041,
+  "eip": "0x10b49883",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "xor edx, ebx"
+ },
+ {
+  "insn": 101070042,
+  "eip": "0x10b49885",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "lea edx, [edx + 0x74ac1b90]"
+ },
+ {
+  "insn": 101070043,
+  "eip": "0x10b4988b",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "test dx, cx"
+ },
+ {
+  "insn": 101070044,
+  "eip": "0x10b4988e",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "xor edx, 0x1ae60cb6"
+ },
+ {
+  "insn": 101070045,
+  "eip": "0x10b49894",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "jmp 0x10745b31"
+ },
+ {
+  "insn": 101070046,
+  "eip": "0x10745b31",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "inc edx"
+ },
+ {
+  "insn": 101070047,
+  "eip": "0x10745b32",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "not edx"
+ },
+ {
+  "insn": 101070048,
+  "eip": "0x10745b34",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "ror edx, 1"
+ },
+ {
+  "insn": 101070049,
+  "eip": "0x10745b36",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "jmp 0x10583b77"
+ },
+ {
+  "insn": 101070050,
+  "eip": "0x10583b77",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "xor ebx, edx"
+ },
+ {
+  "insn": 101070051,
+  "eip": "0x10583b79",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "test ebp, 0x4374095f"
+ },
+ {
+  "insn": 101070052,
+  "eip": "0x10583b7f",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070053,
+  "eip": "0x10583b80",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "cmp ch, al"
+ },
+ {
+  "insn": 101070054,
+  "eip": "0x10583b82",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "add esi, edx"
+ },
+ {
+  "insn": 101070055,
+  "eip": "0x10583b84",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "jmp 0x1061f742"
+ },
+ {
+  "insn": 101070056,
+  "eip": "0x1061f742",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "jmp esi"
+ },
+ {
+  "insn": 101070057,
+  "eip": "0x10b69a8a",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "mov edx, dword ptr [ebp]"
+ },
+ {
+  "insn": 101070058,
+  "eip": "0x10b69a8e",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101070059,
+  "eip": "0x10b69a8f",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "add ebp, 4"
+ },
+ {
+  "insn": 101070060,
+  "eip": "0x10b69a95",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "rol cl, cl"
+ },
+ {
+  "insn": 101070109,
+  "eip": "0x105a0365",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "sub cx, di"
+ },
+ {
+  "insn": 101070110,
+  "eip": "0x105a0368",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "bsr ecx, ebx"
+ },
+ {
+  "insn": 101070111,
+  "eip": "0x105a036b",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "jmp 0x106e1af9"
+ },
+ {
+  "insn": 101070112,
+  "eip": "0x106e1af9",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "mov ecx, dword ptr [edx]"
+ },
+ {
+  "insn": 101070113,
+  "eip": "0x106e1afb",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "movzx edx, bx"
+ },
+ {
+  "insn": 101070113,
+  "eip": "0x106e1afb",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "movzx edx, bx"
+ },
+ {
+  "insn": 101070114,
+  "eip": "0x106e1afe",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "neg dl"
+ },
+ {
+  "insn": 101070115,
+  "eip": "0x106e1b00",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "mov dword ptr [ebp], ecx"
+ },
+ {
+  "insn": 101070116,
+  "eip": "0x106e1b04",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "rol dx, cl"
+ },
+ {
+  "insn": 101070117,
+  "eip": "0x106e1b07",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "rcr dl, 0xa3"
+ },
+ {
+  "insn": 101070118,
+  "eip": "0x106e1b0a",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "sbb dh, cl"
+ },
+ {
+  "insn": 101070119,
+  "eip": "0x106e1b0c",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "mov edx, dword ptr [edi]"
+ },
+ {
+  "insn": 101070120,
+  "eip": "0x106e1b0e",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "test sp, 0x60ce"
+ },
+ {
+  "insn": 101070121,
+  "eip": "0x106e1b13",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "add edi, 4"
+ },
+ {
+  "insn": 101070122,
+  "eip": "0x106e1b19",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "xor edx, ebx"
+ },
+ {
+  "insn": 101070123,
+  "eip": "0x106e1b1b",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070124,
+  "eip": "0x106e1b1c",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "xor edx, 0x66dc725f"
+ },
+ {
+  "insn": 101070125,
+  "eip": "0x106e1b22",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "lea edx, [edx - 0x50e2399c]"
+ },
+ {
+  "insn": 101070126,
+  "eip": "0x106e1b28",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "xor edx, 0x1e007e0b"
+ },
+ {
+  "insn": 101070127,
+  "eip": "0x106e1b2e",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "jmp 0x1077a701"
+ },
+ {
+  "insn": 101070128,
+  "eip": "0x1077a701",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "dec edx"
+ },
+ {
+  "insn": 101070129,
+  "eip": "0x1077a702",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070130,
+  "eip": "0x1077a703",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "test ebx, 0x65075e3b"
+ },
+ {
+  "insn": 101070131,
+  "eip": "0x1077a709",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "test al, al"
+ },
+ {
+  "insn": 101070132,
+  "eip": "0x1077a70b",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "xor ebx, edx"
+ },
+ {
+  "insn": 101070133,
+  "eip": "0x1077a70d",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "cmp bp, sp"
+ },
+ {
+  "insn": 101070134,
+  "eip": "0x1077a710",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070135,
+  "eip": "0x1077a711",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "add esi, edx"
+ },
+ {
+  "insn": 101070136,
+  "eip": "0x1077a713",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "jmp 0x1057bae2"
+ },
+ {
+  "insn": 101070137,
+  "eip": "0x1057bae2",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "jmp esi"
+ },
+ {
+  "insn": 101070138,
+  "eip": "0x10bc3e87",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "mov edx, dword ptr [ebp]"
+ },
+ {
+  "insn": 101070139,
+  "eip": "0x10bc3e8b",
+  "reg": "ECX",
+  "etiket": "X_b120",
+  "komut": "sal ch, cl"
+ },
+ {
+  "insn": 101070139,
+  "eip": "0x10bc3e8b",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "sal ch, cl"
+ },
+ {
+  "insn": 101070140,
+  "eip": "0x10bc3e8d",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "xchg ecx, ecx"
+ },
+ {
+  "insn": 101070141,
+  "eip": "0x10bc3e8f",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "shl ax, cl"
+ },
+ {
+  "insn": 101070142,
+  "eip": "0x10bc3e92",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "add ebp, 4"
+ },
+ {
+  "insn": 101070143,
+  "eip": "0x10bc3e98",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "or ax, 0x6200"
+ },
+ {
+  "insn": 101070144,
+  "eip": "0x10bc3e9c",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "bsf ecx, ecx"
+ },
+ {
+  "insn": 101070145,
+  "eip": "0x10bc3e9f",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "btc eax, 0x64"
+ },
+ {
+  "insn": 101070146,
+  "eip": "0x10bc3ea3",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "movzx eax, byte ptr [edi]"
+ },
+ {
+  "insn": 101070147,
+  "eip": "0x10bc3ea6",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "shld cx, cx, 0xe0"
+ },
+ {
+  "insn": 101070148,
+  "eip": "0x10bc3eab",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "xor ecx, eax"
+ },
+ {
+  "insn": 101070149,
+  "eip": "0x10bc3ead",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "bt cx, 0xe2"
+ },
+ {
+  "insn": 101070150,
+  "eip": "0x10bc3eb2",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "lea edi, [edi + 1]"
+ },
+ {
+  "insn": 101070151,
+  "eip": "0x10bc3eb8",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "test si, 0x21d8"
+ },
+ {
+  "insn": 101070152,
+  "eip": "0x10bc3ebd",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "neg ch"
+ },
+ {
+  "insn": 101070153,
+  "eip": "0x10bc3ebf",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "xor al, bl"
+ },
+ {
+  "insn": 101070154,
+  "eip": "0x10bc3ec1",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "ror al, 1"
+ },
+ {
+  "insn": 101070155,
+  "eip": "0x10bc3ec3",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "jmp 0x106de2ea"
+ },
+ {
+  "insn": 101070156,
+  "eip": "0x106de2ea",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "inc al"
+ },
+ {
+  "insn": 101070157,
+  "eip": "0x106de2ec",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "xor al, 0x8b"
+ },
+ {
+  "insn": 101070158,
+  "eip": "0x106de2ee",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "btr cx, bp"
+ },
+ {
+  "insn": 101070159,
+  "eip": "0x106de2f2",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "sub al, 0x68"
+ },
+ {
+  "insn": 101070160,
+  "eip": "0x106de2f4",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "bsf cx, ax"
+ },
+ {
+  "insn": 101070161,
+  "eip": "0x106de2f8",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "rcl cl, cl"
+ },
+ {
+  "insn": 101070162,
+  "eip": "0x106de2fa",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "btr ecx, 0x64"
+ },
+ {
+  "insn": 101070163,
+  "eip": "0x106de2fe",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "xor al, 0xb"
+ },
+ {
+  "insn": 101070164,
+  "eip": "0x106de300",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "sar ecx, 0x7f"
+ },
+ {
+  "insn": 101070165,
+  "eip": "0x106de303",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "rcr ecx, cl"
+ },
+ {
+  "insn": 101070166,
+  "eip": "0x106de305",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "btc cx, 0xda"
+ },
+ {
+  "insn": 101070167,
+  "eip": "0x106de30a",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "neg al"
+ },
+ {
+  "insn": 101070168,
+  "eip": "0x106de30c",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "or ch, 0xc6"
+ },
+ {
+  "insn": 101070169,
+  "eip": "0x106de30f",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "bt cx, bp"
+ },
+ {
+  "insn": 101070170,
+  "eip": "0x106de313",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "add al, 0x91"
+ },
+ {
+  "insn": 101070171,
+  "eip": "0x106de315",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "ror al, 1"
+ },
+ {
+  "insn": 101070172,
+  "eip": "0x106de317",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "shl ecx, 6"
+ },
+ {
+  "insn": 101070173,
+  "eip": "0x106de31a",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "xadd cx, cx"
+ },
+ {
+  "insn": 101070174,
+  "eip": "0x106de31e",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "xor bl, al"
+ },
+ {
+  "insn": 101070175,
+  "eip": "0x106de320",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "mov dword ptr [esp + eax], edx"
+ },
+ {
+  "insn": 101070176,
+  "eip": "0x106de323",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "bsr cx, di"
+ },
+ {
+  "insn": 101070177,
+  "eip": "0x106de327",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "mov ecx, dword ptr [edi]"
+ },
+ {
+  "insn": 101070178,
+  "eip": "0x106de329",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "test ecx, esi"
+ },
+ {
+  "insn": 101070179,
+  "eip": "0x106de32b",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "jmp 0x105e2e07"
+ },
+ {
+  "insn": 101070180,
+  "eip": "0x105e2e07",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "add edi, 4"
+ },
+ {
+  "insn": 101070181,
+  "eip": "0x105e2e0d",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070182,
+  "eip": "0x105e2e0e",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "xor ecx, ebx"
+ },
+ {
+  "insn": 101070183,
+  "eip": "0x105e2e10",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "test cx, sp"
+ },
+ {
+  "insn": 101070184,
+  "eip": "0x105e2e13",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "add ecx, 0x43cb2bf6"
+ },
+ {
+  "insn": 101070185,
+  "eip": "0x105e2e19",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070186,
+  "eip": "0x105e2e1a",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070187,
+  "eip": "0x105e2e1b",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "rol ecx, 1"
+ },
+ {
+  "insn": 101070188,
+  "eip": "0x105e2e1d",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "jmp 0x1058850f"
+ },
+ {
+  "insn": 101070189,
+  "eip": "0x1058850f",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "inc ecx"
+ },
+ {
+  "insn": 101070190,
+  "eip": "0x10588510",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "not ecx"
+ },
+ {
+  "insn": 101070191,
+  "eip": "0x10588512",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070192,
+  "eip": "0x10588513",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "ror ecx, 1"
+ },
+ {
+  "insn": 101070193,
+  "eip": "0x10588515",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "xor ebx, ecx"
+ },
+ {
+  "insn": 101070194,
+  "eip": "0x10588517",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "add esi, ecx"
+ },
+ {
+  "insn": 101070195,
+  "eip": "0x10588519",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "jmp esi"
+ },
+ {
+  "insn": 101070196,
+  "eip": "0x10561fbc",
+  "reg": "EDX",
+  "etiket": "X_b120",
+  "komut": "mov edx, dword ptr [ebp]"
+ },
+ {
+  "insn": 101070197,
+  "eip": "0x10561fc0",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "shld ecx, ebp, 0xe1"
+ },
+ {
+  "insn": 101070198,
+  "eip": "0x10561fc4",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101070199,
+  "eip": "0x10561fc5",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "rcl cx, 0xd5"
+ },
+ {
+  "insn": 101070200,
+  "eip": "0x10561fc9",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "mov ecx, dword ptr [edx]"
+ },
+ {
+  "insn": 101070201,
+  "eip": "0x10561fcb",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "rcr edx, 0x87"
+ },
+ {
+  "insn": 101070201,
+  "eip": "0x10561fcb",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "rcr edx, 0x87"
+ },
+ {
+  "insn": 101070202,
+  "eip": "0x10561fce",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "rcl dx, 0xac"
+ },
+ {
+  "insn": 101070203,
+  "eip": "0x10561fd2",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "mov dword ptr [ebp], ecx"
+ },
+ {
+  "insn": 101070204,
+  "eip": "0x10561fd6",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "mov edx, dword ptr [edi]"
+ },
+ {
+  "insn": 101070205,
+  "eip": "0x10561fd8",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "cmp edx, edx"
+ },
+ {
+  "insn": 101070206,
+  "eip": "0x10561fda",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "test esi, ebp"
+ },
+ {
+  "insn": 101070207,
+  "eip": "0x10561fdc",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "test di, 0x5f52"
+ },
+ {
+  "insn": 101070208,
+  "eip": "0x10561fe1",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "lea edi, [edi + 4]"
+ },
+ {
+  "insn": 101070209,
+  "eip": "0x10561fe7",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "xor edx, ebx"
+ },
+ {
+  "insn": 101070210,
+  "eip": "0x10561fe9",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "test sp, 0x5d38"
+ },
+ {
+  "insn": 101070211,
+  "eip": "0x10561fee",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "xor edx, 0x66dc725f"
+ },
+ {
+  "insn": 101070212,
+  "eip": "0x10561ff4",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "test bp, cx"
+ },
+ {
+  "insn": 101070213,
+  "eip": "0x10561ff7",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "cmp edi, 0x638d3b55"
+ },
+ {
+  "insn": 101070214,
+  "eip": "0x10561ffd",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "sub edx, 0x50e2399c"
+ },
+ {
+  "insn": 101070215,
+  "eip": "0x10562003",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101070216,
+  "eip": "0x10562004",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "cmp bp, 0x2c70"
+ },
+ {
+  "insn": 101070217,
+  "eip": "0x10562009",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "test bp, 0x1a65"
+ },
+ {
+  "insn": 101070218,
+  "eip": "0x1056200e",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "xor edx, 0x1e007e0b"
+ },
+ {
+  "insn": 101070219,
+  "eip": "0x10562014",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "jmp 0x1070727f"
+ },
+ {
+  "insn": 101070220,
+  "eip": "0x1070727f",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "dec edx"
+ },
+ {
+  "insn": 101070221,
+  "eip": "0x10707280",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "cmp esi, 0x26432e8a"
+ },
+ {
+  "insn": 101070222,
+  "eip": "0x10707286",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101070223,
+  "eip": "0x10707287",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "xor ebx, edx"
+ },
+ {
+  "insn": 101070224,
+  "eip": "0x10707289",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101070225,
+  "eip": "0x1070728a",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070226,
+  "eip": "0x1070728b",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "add esi, edx"
+ },
+ {
+  "insn": 101070227,
+  "eip": "0x1070728d",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "jmp 0x105ef8ff"
+ },
+ {
+  "insn": 101070228,
+  "eip": "0x105ef8ff",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "push esi"
+ },
+ {
+  "insn": 101070229,
+  "eip": "0x105ef900",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "ret "
+ },
+ {
+  "insn": 101070230,
+  "eip": "0x1074b147",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "mov edx, dword ptr [ebp]"
+ },
+ {
+  "insn": 101070231,
+  "eip": "0x1074b14b",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "rcr cl, cl"
+ },
+ {
+  "insn": 101070231,
+  "eip": "0x1074b14b",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "rcr cl, cl"
+ },
+ {
+  "insn": 101070232,
+  "eip": "0x1074b14d",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "add ebp, 4"
+ },
+ {
+  "insn": 101070233,
+  "eip": "0x1074b153",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101070234,
+  "eip": "0x1074b154",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "shr eax, 0x74"
+ },
+ {
+  "insn": 101070235,
+  "eip": "0x1074b157",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "not ch"
+ },
+ {
+  "insn": 101070236,
+  "eip": "0x1074b159",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "movzx eax, byte ptr [edi]"
+ },
+ {
+  "insn": 101070237,
+  "eip": "0x1074b15c",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "add edi, 1"
+ },
+ {
+  "insn": 101070238,
+  "eip": "0x1074b162",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "bts ecx, ecx"
+ },
+ {
+  "insn": 101070239,
+  "eip": "0x1074b165",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor al, bl"
+ },
+ {
+  "insn": 101070240,
+  "eip": "0x1074b167",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "not cx"
+ },
+ {
+  "insn": 101070241,
+  "eip": "0x1074b16a",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "btc cx, 6"
+ },
+ {
+  "insn": 101070242,
+  "eip": "0x1074b16f",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "ror al, 1"
+ },
+ {
+  "insn": 101070243,
+  "eip": "0x1074b171",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "inc al"
+ },
+ {
+  "insn": 101070244,
+  "eip": "0x1074b173",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "sub cx, 0x3e99"
+ },
+ {
+  "insn": 101070245,
+  "eip": "0x1074b178",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "shr cx, cl"
+ },
+ {
+  "insn": 101070246,
+  "eip": "0x1074b17b",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor al, 0x8b"
+ },
+ {
+  "insn": 101070247,
+  "eip": "0x1074b17d",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "sub al, 0x68"
+ },
+ {
+  "insn": 101070248,
+  "eip": "0x1074b17f",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor al, 0xb"
+ },
+ {
+  "insn": 101070249,
+  "eip": "0x1074b181",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "not cl"
+ },
+ {
+  "insn": 101070250,
+  "eip": "0x1074b183",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "neg al"
+ },
+ {
+  "insn": 101070251,
+  "eip": "0x1074b185",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "or ecx, 0x9de44e6"
+ },
+ {
+  "insn": 101070252,
+  "eip": "0x1074b18b",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "sets cl"
+ },
+ {
+  "insn": 101070253,
+  "eip": "0x1074b18e",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "add al, 0x91"
+ },
+ {
+  "insn": 101070254,
+  "eip": "0x1074b190",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070255,
+  "eip": "0x1074b191",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "ror al, 1"
+ },
+ {
+  "insn": 101070256,
+  "eip": "0x1074b193",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "sub cx, di"
+ },
+ {
+  "insn": 101070257,
+  "eip": "0x1074b196",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "movzx ecx, bx"
+ },
+ {
+  "insn": 101070258,
+  "eip": "0x1074b199",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmp esp, 0x66eb021b"
+ },
+ {
+  "insn": 101070259,
+  "eip": "0x1074b19f",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor bl, al"
+ },
+ {
+  "insn": 101070260,
+  "eip": "0x1074b1a1",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "mov dword ptr [esp + eax], edx"
+ },
+ {
+  "insn": 101070261,
+  "eip": "0x1074b1a4",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "shld ecx, esi, 0x53"
+ },
+ {
+  "insn": 101070262,
+  "eip": "0x1074b1a8",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "adc cx, di"
+ },
+ {
+  "insn": 101070263,
+  "eip": "0x1074b1ab",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "dec cx"
+ },
+ {
+  "insn": 101070264,
+  "eip": "0x1074b1ae",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "mov ecx, dword ptr [edi]"
+ },
+ {
+  "insn": 101070265,
+  "eip": "0x1074b1b0",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070266,
+  "eip": "0x1074b1b1",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "test di, sp"
+ },
+ {
+  "insn": 101070267,
+  "eip": "0x1074b1b4",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "add edi, 4"
+ },
+ {
+  "insn": 101070268,
+  "eip": "0x1074b1ba",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmp edi, eax"
+ },
+ {
+  "insn": 101070269,
+  "eip": "0x1074b1bc",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101070270,
+  "eip": "0x1074b1bd",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070271,
+  "eip": "0x1074b1be",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor ecx, ebx"
+ },
+ {
+  "insn": 101070272,
+  "eip": "0x1074b1c0",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "add ecx, 0x43cb2bf6"
+ },
+ {
+  "insn": 101070273,
+  "eip": "0x1074b1c6",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070274,
+  "eip": "0x1074b1c7",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "jmp 0x106a84a0"
+ },
+ {
+  "insn": 101070275,
+  "eip": "0x106a84a0",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "rol ecx, 1"
+ },
+ {
+  "insn": 101070276,
+  "eip": "0x106a84a2",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "jmp 0x105e9712"
+ },
+ {
+  "insn": 101070277,
+  "eip": "0x105e9712",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "inc ecx"
+ },
+ {
+  "insn": 101070278,
+  "eip": "0x105e9713",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070279,
+  "eip": "0x105e9714",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101070280,
+  "eip": "0x105e9715",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "not ecx"
+ },
+ {
+  "insn": 101070281,
+  "eip": "0x105e9717",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101070282,
+  "eip": "0x105e9718",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "ror ecx, 1"
+ },
+ {
+  "insn": 101070283,
+  "eip": "0x105e971a",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070284,
+  "eip": "0x105e971b",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor ebx, ecx"
+ },
+ {
+  "insn": 101070285,
+  "eip": "0x105e971d",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmp ah, 0xdc"
+ },
+ {
+  "insn": 101070286,
+  "eip": "0x105e9720",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "add esi, ecx"
+ },
+ {
+  "insn": 101070287,
+  "eip": "0x105e9722",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "jmp 0x10786c3b"
+ },
+ {
+  "insn": 101070288,
+  "eip": "0x10786c3b",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "jmp esi"
+ },
+ {
+  "insn": 101070289,
+  "eip": "0x10be0bba",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "movzx eax, byte ptr [edi]"
+ },
+ {
+  "insn": 101070290,
+  "eip": "0x10be0bbd",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "test ebp, edx"
+ },
+ {
+  "insn": 101070291,
+  "eip": "0x10be0bbf",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070292,
+  "eip": "0x10be0bc0",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070293,
+  "eip": "0x10be0bc1",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "lea edi, [edi + 1]"
+ },
+ {
+  "insn": 101070294,
+  "eip": "0x10be0bc7",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "sar dh, 0x52"
+ },
+ {
+  "insn": 101070515,
+  "eip": "0x1074f277",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmp ebx, 0x49fa48eb"
+ },
+ {
+  "insn": 101070516,
+  "eip": "0x1074f27d",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "movsx eax, bp"
+ },
+ {
+  "insn": 101070517,
+  "eip": "0x1074f280",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "lea ebp, [ebp - 4]"
+ },
+ {
+  "insn": 101070518,
+  "eip": "0x1074f286",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "or eax, edi"
+ },
+ {
+  "insn": 101070519,
+  "eip": "0x1074f288",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xadd al, al"
+ },
+ {
+  "insn": 101070520,
+  "eip": "0x1074f28b",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "sal al, cl"
+ },
+ {
+  "insn": 101070521,
+  "eip": "0x1074f28d",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "mov dword ptr [ebp], edx"
+ },
+ {
+  "insn": 101070522,
+  "eip": "0x1074f291",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "mov eax, dword ptr [edi]"
+ },
+ {
+  "insn": 101070523,
+  "eip": "0x1074f293",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "lea edi, [edi + 4]"
+ },
+ {
+  "insn": 101070524,
+  "eip": "0x1074f299",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor eax, ebx"
+ },
+ {
+  "insn": 101070525,
+  "eip": "0x1074f29b",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "neg eax"
+ },
+ {
+  "insn": 101070526,
+  "eip": "0x1074f29d",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "rol eax, 3"
+ },
+ {
+  "insn": 101070527,
+  "eip": "0x1074f2a0",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmp di, bx"
+ },
+ {
+  "insn": 101070528,
+  "eip": "0x1074f2a3",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor eax, 0x11e86f63"
+ },
+ {
+  "insn": 101070529,
+  "eip": "0x1074f2a8",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070530,
+  "eip": "0x1074f2a9",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "rol eax, 3"
+ },
+ {
+  "insn": 101070531,
+  "eip": "0x1074f2ac",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "test sp, di"
+ },
+ {
+  "insn": 101070532,
+  "eip": "0x1074f2af",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "test dh, 0x64"
+ },
+ {
+  "insn": 101070533,
+  "eip": "0x1074f2b2",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmp cx, 0xe33"
+ },
+ {
+  "insn": 101070534,
+  "eip": "0x1074f2b7",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor ebx, eax"
+ },
+ {
+  "insn": 101070535,
+  "eip": "0x1074f2b9",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "add esi, eax"
+ },
+ {
+  "insn": 101070536,
+  "eip": "0x1074f2bb",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "jmp 0x105d393a"
+ },
+ {
+  "insn": 101070537,
+  "eip": "0x105d393a",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "lea edx, [esp + 0x60]"
+ },
+ {
+  "insn": 101070563,
+  "eip": "0x1071c445",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "btc ax, 0xdf"
+ },
+ {
+  "insn": 101070564,
+  "eip": "0x1071c44a",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "nop "
+ },
+ {
+  "insn": 101070565,
+  "eip": "0x1071c44b",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "bsf ax, ax"
+ },
+ {
+  "insn": 101070566,
+  "eip": "0x1071c44f",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "sub ebp, 4"
+ },
+ {
+  "insn": 101070567,
+  "eip": "0x1071c455",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070568,
+  "eip": "0x1071c456",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "mov dword ptr [ebp], edx"
+ },
+ {
+  "insn": 101070569,
+  "eip": "0x1071c45a",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "mov eax, dword ptr [edi]"
+ },
+ {
+  "insn": 101070570,
+  "eip": "0x1071c45c",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmp di, si"
+ },
+ {
+  "insn": 101070571,
+  "eip": "0x1071c45f",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "test ecx, 0x25030d28"
+ },
+ {
+  "insn": 101070572,
+  "eip": "0x1071c465",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "add edi, 4"
+ },
+ {
+  "insn": 101070573,
+  "eip": "0x1071c46b",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor eax, ebx"
+ },
+ {
+  "insn": 101070574,
+  "eip": "0x1071c46d",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "stc "
+ },
+ {
+  "insn": 101070575,
+  "eip": "0x1071c46e",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070576,
+  "eip": "0x1071c46f",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "neg eax"
+ },
+ {
+  "insn": 101070577,
+  "eip": "0x1071c471",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "jmp 0x1071fb01"
+ },
+ {
+  "insn": 101070578,
+  "eip": "0x1071fb01",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "rol eax, 3"
+ },
+ {
+  "insn": 101070579,
+  "eip": "0x1071fb04",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070580,
+  "eip": "0x1071fb05",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "test ecx, eax"
+ },
+ {
+  "insn": 101070581,
+  "eip": "0x1071fb07",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor eax, 0x11e86f63"
+ },
+ {
+  "insn": 101070582,
+  "eip": "0x1071fb0c",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "jmp 0x10bb87e8"
+ },
+ {
+  "insn": 101070583,
+  "eip": "0x10bb87e8",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "rol eax, 3"
+ },
+ {
+  "insn": 101070584,
+  "eip": "0x10bb87eb",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070585,
+  "eip": "0x10bb87ec",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070586,
+  "eip": "0x10bb87ed",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "xor ebx, eax"
+ },
+ {
+  "insn": 101070587,
+  "eip": "0x10bb87ef",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070588,
+  "eip": "0x10bb87f0",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "cmc "
+ },
+ {
+  "insn": 101070589,
+  "eip": "0x10bb87f1",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "add esi, eax"
+ },
+ {
+  "insn": 101070590,
+  "eip": "0x10bb87f3",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "jmp 0x10bd8035"
+ },
+ {
+  "insn": 101070591,
+  "eip": "0x10bd8035",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "jmp 0x105d393a"
+ },
+ {
+  "insn": 101070592,
+  "eip": "0x105d393a",
+  "reg": "EDX",
+  "etiket": "A_b120",
+  "komut": "lea edx, [esp + 0x60]"
+ },
+ {
+  "insn": 101070599,
+  "eip": "0x10bf940c",
+  "reg": "EAX",
+  "etiket": "A_b120",
+  "komut": "sbb cx, bp"
+ },
+ {
+  "insn": 101070600,
+  "eip": "0x10bf940f",
+  "reg": "EAX",
+  "etiket": "A_b120",
+  "komut": "bts cx, bp"
+ },
+ {
+  "insn": 101070601,
+  "eip": "0x10bf9413",
+  "reg": "EAX",
+  "etiket": "A_b120",
+  "komut": "mov ecx, dword ptr [ebp + 4]"
+ },
+ {
+  "insn": 101070602,
+  "eip": "0x10bf9416",
+  "reg": "EAX",
+  "etiket": "A_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070602,
+  "eip": "0x10bf9416",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070603,
+  "eip": "0x10bf9417",
+  "reg": "EAX",
+  "etiket": "A_b120",
+  "komut": "not eax"
+ },
+ {
+  "insn": 101070603,
+  "eip": "0x10bf9417",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "not eax"
+ },
+ {
+  "insn": 101070604,
+  "eip": "0x10bf9419",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "not ecx"
+ },
+ {
+  "insn": 101070696,
+  "eip": "0x10bb1701",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "test bx, 0x7979"
+ },
+ {
+  "insn": 101070697,
+  "eip": "0x10bb1706",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "clc "
+ },
+ {
+  "insn": 101070698,
+  "eip": "0x10bb1707",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "cmp esi, 0x49c16312"
+ },
+ {
+  "insn": 101070699,
+  "eip": "0x10bb170d",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "not eax"
+ },
+ {
+  "insn": 101070700,
+  "eip": "0x10bb170f",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "cmp ebp, esp"
+ },
+ {
+  "insn": 101070701,
+  "eip": "0x10bb1711",
+  "reg": "ECX",
+  "etiket": "A_b120",
+  "komut": "and ecx, eax"
+ }
+]
