@@ -1,0 +1,130 @@
+[
+ {
+  "insn": 101796069,
+  "eip": "0x106a0e62",
+  "toplayici": "0x605aa20",
+  "yazmac_kaynak": [],
+  "tanik_yazmaclar": {
+   "EAX": "0x34",
+   "EBX": "0x8f5a6ae5",
+   "ECX": "0x600962a",
+   "EDX": "0x2",
+   "ESI": "0x106a0e5e",
+   "EDI": "0x106f0d59",
+   "ESP": "0x2f7a64",
+   "EBP": "0x2f7b54"
+  },
+  "baytkod_bolgesi_ofset": [],
+  "isleyici_kodunda": []
+ },
+ {
+  "insn": 101796062,
+  "eip": "0x1055c366",
+  "toplayici": "0x513f5",
+  "yazmac_kaynak": [],
+  "tanik_yazmaclar": {
+   "EAX": "0x34",
+   "EBX": "0x70a086ef",
+   "ECX": "0xfffaec0a",
+   "EDX": "0x2",
+   "ESI": "0x106f2254",
+   "EDI": "0x106f0d59",
+   "ESP": "0x2f7a64",
+   "EBP": "0x2f7b54"
+  },
+  "baytkod_bolgesi_ofset": [],
+  "isleyici_kodunda": []
+ },
+ {
+  "insn": 101796058,
+  "eip": "0x1073c2e4",
+  "toplayici": "0x800513f5",
+  "yazmac_kaynak": [],
+  "tanik_yazmaclar": {
+   "EAX": "0x34",
+   "EBX": "0x70a086ef",
+   "ECX": "0xa27e9",
+   "EDX": "0x2",
+   "ESI": "0x106f2254",
+   "EDI": "0x106f0d59",
+   "ESP": "0x2f7a64",
+   "EBP": "0x2f7b54"
+  },
+  "baytkod_bolgesi_ofset": [],
+  "isleyici_kodunda": []
+ },
+ {
+  "insn": 101796055,
+  "eip": "0x1073c2e0",
+  "toplayici": "0x43cb2bf6",
+  "yazmac_kaynak": [],
+  "tanik_yazmaclar": {
+   "EAX": "0x34",
+   "EBX": "0x70a086ef",
+   "ECX": "0x800513f4",
+   "EDX": "0x2",
+   "ESI": "0x106f2254",
+   "EDI": "0x106f0d59",
+   "ESP": "0x2f7a64",
+   "EBP": "0x2f7b54"
+  },
+  "baytkod_bolgesi_ofset": [],
+  "isleyici_kodunda": [
+   "0x1073c2dc"
+  ]
+ },
+ {
+  "insn": 101796053,
+  "eip": "0x105ed51a",
+  "toplayici": "0xefa086ed",
+  "yazmac_kaynak": [],
+  "tanik_yazmaclar": {
+   "EAX": "0x34",
+   "EBX": "0x70a086ef",
+   "ECX": "0x3c39e7fe",
+   "EDX": "0x2",
+   "ESI": "0x106f2254",
+   "EDI": "0x106f0d59",
+   "ESP": "0x2f7a64",
+   "EBP": "0x2f7b54"
+  },
+  "baytkod_bolgesi_ofset": [],
+  "isleyici_kodunda": []
+ },
+ {
+  "insn": 101796051,
+  "eip": "0x105ed512",
+  "toplayici": "0x4ca8e712",
+  "yazmac_kaynak": [],
+  "tanik_yazmaclar": {
+   "EAX": "0x34",
+   "EBX": "0x70a086ef",
+   "ECX": "0x4c996111",
+   "EDX": "0x2",
+   "ESI": "0x106f2254",
+   "EDI": "0x106f0d55",
+   "ESP": "0x2f7a64",
+   "EBP": "0x2f7b54"
+  },
+  "baytkod_bolgesi_ofset": [],
+  "isleyici_kodunda": []
+ },
+ {
+  "insn": 101796047,
+  "eip": "0x105ed509",
+  "toplayici": "0x15",
+  "yazmac_kaynak": [],
+  "tanik_yazmaclar": {
+   "EAX": "0x34",
+   "EBX": "0x70a086db",
+   "ECX": "0xfff079ff",
+   "EDX": "0x2",
+   "ESI": "0x106f2254",
+   "EDI": "0x106f0d55",
+   "ESP": "0x2f7a64",
+   "EBP": "0x2f7b54"
+  },
+  "baytkod_bolgesi_ofset": [],
+  "isleyici_kodunda": []
+ }
+]

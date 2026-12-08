@@ -1,0 +1,1127 @@
+{
+ "tur": "V431-3 i\u015f\u00e7i g\u00f6vde EVRENSEL yap\u0131s\u0131 (imza-temelli tespit)",
+ "evrensel_yapi": {
+  "dword_borusu": "ECX = 0x4fea55aa \u2212 (f ^ EBX) \u2014 fetch f, tam-EBX rolling-key xor, A1 \u00e7ekirde\u011fi (add K\u2192neg\u2192dec\u2192neg)",
+  "bayt_borusu": "AL = ((raw^BL \u22121)^0x48)\u22121 \u00b7 BL-rulo: BL ^= AL",
+  "malzemelestirici": "bayt ba\u015f\u0131na bir i\u015faret\u00e7i dword (ESI+4) \u2192 [ESP+AL]",
+  "dispatch": "EDI += ECX (imge-aral\u0131\u011f\u0131) \u2014 zincirlenmi\u015f alt-dispatch",
+  "ebx_kapanis": "EBX ^= ECX_final (add \u00f6ncesi)",
+  "v1_v2_yanilsama_dersi": "'aile sabiti C' = o andaki EBX de\u011feri (rolling key) \u2014 sabit de\u011fil, durum!"
+ },
+ "govde_toplam": 679,
+ "kanuni_govde": 634,
+ "aile_toplam": 120,
+ "aile_tam_cozum": 74,
+ "govde_tam_cozum": 437,
+ "dogrulama": {
+  "dword_girdi_aday": 1877,
+  "dword_boru_tam": 1228,
+  "dword_kapali_form": 1228,
+  "dword_boru_a1": 756,
+  "dword_boru_x2": 472,
+  "bayt_girdi_aday": 966,
+  "bayt_boru_tam": 746,
+  "al_formul": 746,
+  "bl_rulo_uyum": 720,
+  "bl_rulo_toplam": 721,
+  "dispatch_ara": 1467,
+  "dispatch_uyum": 1070,
+  "esi_tuketim_govde": 634,
+  "esi_tuketim_uyum": 464,
+  "esi_art4_toplam": 757,
+  "ebx_kapanis": 634,
+  "ebx_kapanis_toplam": 634,
+  "terminal_dispatch": 634,
+  "terminal_dispatch_toplam": 634,
+  "govde_kapsam_tam": 190,
+  "govde_kapsam_toplam": 634
+ },
+ "xor_ebx_sonrasi_gramer": {
+  "A1/5": 756,
+  "X2/4": 128,
+  "X2/5": 344,
+  "VARYANT/5": 649
+ },
+ "aileler": [
+  {
+   "uzunluk": 41,
+   "govde": 35,
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "dword_boru": 35,
+   "bayt_boru": 35,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 47,
+   "govde": 34,
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "dword_boru": 34,
+   "bayt_boru": 34,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 43,
+   "govde": 27,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 27,
+   "bayt_boru": 27,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 56,
+   "govde": 27,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 27,
+   "bayt_boru": 27,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 44,
+   "govde": 27,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 27,
+   "bayt_boru": 27,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 59,
+   "govde": 27,
+   "giris": "0x10b6283f",
+   "cikis": "0x10b79f82",
+   "dword_boru": 27,
+   "bayt_boru": 0,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 168,
+   "govde": 21,
+   "giris": "0x105d44af",
+   "cikis": "0x1077542c",
+   "dword_boru": 84,
+   "bayt_boru": 84,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 100,
+   "govde": 20,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 40,
+   "bayt_boru": 41,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 638,
+   "govde": 13,
+   "giris": "0x10b79f84",
+   "cikis": "0x10b6283d",
+   "dword_boru": 130,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 80,
+   "govde": 7,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 7,
+   "bayt_boru": 7,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 347,
+   "govde": 6,
+   "giris": "0x105d44af",
+   "cikis": "0x10b79f82",
+   "dword_boru": 18,
+   "bayt_boru": 12,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 188,
+   "govde": 6,
+   "giris": "0x10b79f84",
+   "cikis": "0x1077542c",
+   "dword_boru": 12,
+   "bayt_boru": 12,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 201,
+   "govde": 6,
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 87,
+   "govde": 6,
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 174,
+   "govde": 6,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 377,
+   "govde": 6,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 18,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 119,
+   "govde": 6,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 244,
+   "govde": 6,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 12,
+   "bayt_boru": 12,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 73,
+   "govde": 6,
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 148,
+   "govde": 6,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 12,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 121,
+   "govde": 6,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 301,
+   "govde": 6,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 18,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 207,
+   "govde": 6,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 12,
+   "bayt_boru": 12,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 152,
+   "govde": 6,
+   "giris": "0x105ebafe",
+   "cikis": "0x10b6283d",
+   "dword_boru": 6,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 89,
+   "govde": 6,
+   "giris": "0x10b6283f",
+   "cikis": "0x1060afea",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 120,
+   "govde": 6,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 54,
+   "govde": 6,
+   "giris": "0x1054763f",
+   "cikis": "0x10b79f82",
+   "dword_boru": 6,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 158,
+   "govde": 6,
+   "giris": "0x10b79f84",
+   "cikis": "0x10543449",
+   "dword_boru": 12,
+   "bayt_boru": 6,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 403,
+   "govde": 6,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 18,
+   "bayt_boru": 12,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 496,
+   "govde": 6,
+   "giris": "0x105d44af",
+   "cikis": "0x1077542c",
+   "dword_boru": 30,
+   "bayt_boru": 24,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 133,
+   "govde": 6,
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "dword_boru": 12,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 379,
+   "govde": 6,
+   "giris": "0x1060afec",
+   "cikis": "0x10b6283d",
+   "dword_boru": 36,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 287,
+   "govde": 6,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 18,
+   "bayt_boru": 12,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 174,
+   "govde": 6,
+   "giris": "0x105d44af",
+   "cikis": "0x10b6283d",
+   "dword_boru": 12,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 179,
+   "govde": 6,
+   "giris": "0x10b6283f",
+   "cikis": "0x10b79f82",
+   "dword_boru": 18,
+   "bayt_boru": 12,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 167,
+   "govde": 6,
+   "giris": "0x1054344b",
+   "cikis": "0x10b6283d",
+   "dword_boru": 6,
+   "bayt_boru": 0,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 87,
+   "govde": 6,
+   "giris": "0x10b6283f",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 338,
+   "govde": 6,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 12,
+   "bayt_boru": 12,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 372,
+   "govde": 6,
+   "giris": "0x105d44af",
+   "cikis": "0x10b79f82",
+   "dword_boru": 18,
+   "bayt_boru": 12,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 380,
+   "govde": 6,
+   "giris": "0x10b79f84",
+   "cikis": "0x1077542c",
+   "dword_boru": 24,
+   "bayt_boru": 12,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 116,
+   "govde": 6,
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 92,
+   "govde": 6,
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 196,
+   "govde": 6,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 18,
+   "bayt_boru": 6,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 242,
+   "govde": 6,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 12,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 123,
+   "govde": 6,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 169,
+   "govde": 6,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 12,
+   "bayt_boru": 12,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 112,
+   "govde": 6,
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "dword_boru": 6,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 91,
+   "govde": 6,
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 90,
+   "govde": 6,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 253,
+   "govde": 6,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 12,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 116,
+   "govde": 6,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 138,
+   "govde": 6,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 12,
+   "bayt_boru": 12,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 152,
+   "govde": 6,
+   "giris": "0x105d44af",
+   "cikis": "0x10b6283d",
+   "dword_boru": 6,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 260,
+   "govde": 6,
+   "giris": "0x10b6283f",
+   "cikis": "0x10b79f82",
+   "dword_boru": 18,
+   "bayt_boru": 12,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 226,
+   "govde": 6,
+   "giris": "0x10b79f84",
+   "cikis": "0x1077542c",
+   "dword_boru": 18,
+   "bayt_boru": 12,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 140,
+   "govde": 6,
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 237,
+   "govde": 6,
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "dword_boru": 12,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 118,
+   "govde": 6,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 160,
+   "govde": 6,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 12,
+   "bayt_boru": 6,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 146,
+   "govde": 6,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 222,
+   "govde": 6,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 18,
+   "bayt_boru": 12,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 425,
+   "govde": 6,
+   "giris": "0x105d44af",
+   "cikis": "0x10b6283d",
+   "dword_boru": 42,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 236,
+   "govde": 6,
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "dword_boru": 12,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 116,
+   "govde": 6,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 6,
+   "bayt_boru": 6,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 58,
+   "govde": 6,
+   "giris": "0x1054763f",
+   "cikis": "0x10b6283d",
+   "dword_boru": 6,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 90,
+   "govde": 6,
+   "giris": "0x10b6283f",
+   "cikis": "0x10543449",
+   "dword_boru": 6,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 52,
+   "govde": 6,
+   "giris": "0x106fb6d8",
+   "cikis": "0x10b79f82",
+   "dword_boru": 6,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 53,
+   "govde": 2,
+   "giris": "0x1060afec",
+   "cikis": "0x10b79f82",
+   "dword_boru": 2,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 119,
+   "govde": 1,
+   "giris": "0x105ebafe",
+   "cikis": "0x10b6283d",
+   "dword_boru": 2,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 90,
+   "govde": 1,
+   "giris": "0x10b6283f",
+   "cikis": "0x1060afea",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 79,
+   "govde": 1,
+   "giris": "0x10b79f84",
+   "cikis": "0x1054763d",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 293,
+   "govde": 1,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 4,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 82,
+   "govde": 1,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 132,
+   "govde": 1,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 2,
+   "bayt_boru": 2,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 81,
+   "govde": 1,
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 179,
+   "govde": 1,
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 364,
+   "govde": 1,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 3,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 127,
+   "govde": 1,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 217,
+   "govde": 1,
+   "giris": "0x106fb6d8",
+   "cikis": "0x10b6283d",
+   "dword_boru": 2,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 152,
+   "govde": 1,
+   "giris": "0x10b6283f",
+   "cikis": "0x10b79f82",
+   "dword_boru": 1,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 90,
+   "govde": 1,
+   "giris": "0x10b79f84",
+   "cikis": "0x105d44ad",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 406,
+   "govde": 1,
+   "giris": "0x105d44af",
+   "cikis": "0x1077542c",
+   "dword_boru": 4,
+   "bayt_boru": 4,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 108,
+   "govde": 1,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 217,
+   "govde": 1,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 3,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 237,
+   "govde": 1,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 2,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 224,
+   "govde": 1,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 2,
+   "bayt_boru": 2,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 235,
+   "govde": 1,
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "dword_boru": 2,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 119,
+   "govde": 1,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 231,
+   "govde": 1,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 3,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 78,
+   "govde": 1,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 399,
+   "govde": 1,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 3,
+   "bayt_boru": 2,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 456,
+   "govde": 1,
+   "giris": "0x105d44af",
+   "cikis": "0x1077542c",
+   "dword_boru": 5,
+   "bayt_boru": 4,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 57,
+   "govde": 1,
+   "giris": "0x1077542e",
+   "cikis": "0x10b6283d",
+   "dword_boru": 1,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 81,
+   "govde": 1,
+   "giris": "0x10b6283f",
+   "cikis": "0x105ebafc",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 85,
+   "govde": 1,
+   "giris": "0x10b79f84",
+   "cikis": "0x1054763d",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 244,
+   "govde": 1,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 2,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 131,
+   "govde": 1,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 147,
+   "govde": 1,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 2,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 551,
+   "govde": 1,
+   "giris": "0x106fb6d8",
+   "cikis": "0x10b6283d",
+   "dword_boru": 9,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 355,
+   "govde": 1,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 3,
+   "bayt_boru": 3,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 535,
+   "govde": 1,
+   "giris": "0x105d44af",
+   "cikis": "0x1077542c",
+   "dword_boru": 7,
+   "bayt_boru": 4,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 117,
+   "govde": 1,
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 240,
+   "govde": 1,
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "dword_boru": 2,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 108,
+   "govde": 1,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 169,
+   "govde": 1,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 2,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 152,
+   "govde": 1,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 255,
+   "govde": 1,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 3,
+   "bayt_boru": 2,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 479,
+   "govde": 1,
+   "giris": "0x105d44af",
+   "cikis": "0x10b6283d",
+   "dword_boru": 6,
+   "bayt_boru": 3,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 170,
+   "govde": 1,
+   "giris": "0x10b6283f",
+   "cikis": "0x10b79f82",
+   "dword_boru": 1,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 239,
+   "govde": 1,
+   "giris": "0x10b79f84",
+   "cikis": "0x1077542c",
+   "dword_boru": 2,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 114,
+   "govde": 1,
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 80,
+   "govde": 1,
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 217,
+   "govde": 1,
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "dword_boru": 2,
+   "bayt_boru": 1,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 125,
+   "govde": 1,
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 77,
+   "govde": 1,
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 286,
+   "govde": 1,
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "dword_boru": 3,
+   "bayt_boru": 2,
+   "tam_cozum": false
+  },
+  {
+   "uzunluk": 429,
+   "govde": 1,
+   "giris": "0x105d44af",
+   "cikis": "0x1077542c",
+   "dword_boru": 6,
+   "bayt_boru": 4,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 111,
+   "govde": 1,
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "dword_boru": 1,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 152,
+   "govde": 1,
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "dword_boru": 2,
+   "bayt_boru": 1,
+   "tam_cozum": true
+  },
+  {
+   "uzunluk": 251,
+   "govde": 1,
+   "giris": "0x1054763f",
+   "cikis": "0x10b6283d",
+   "dword_boru": 4,
+   "bayt_boru": 0,
+   "tam_cozum": true
+  }
+ ]
+}

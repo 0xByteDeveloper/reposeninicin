@@ -5111,3 +5111,57 @@ SONUÇ: metin2-mobware-v3.dll kopyası derleme-sonrası değiştirilmiş (crack)
   her değişmez için DEĞİŞMEZLİK-KONTROLÜ totoloji testi yapılmalı
   (değişmeyen iki nicelik üzerinden kurulan bağıntı şüphelidir);
   (3) düzeltmeler kataloğa AYRI numarayla işlenir, eski giriş silinmez.
+
+## YÖNTEM Y385 — BÜTÇE-PAYI ÖNGÖRÜSÜ: BİR SONRAKİ TURUN TESTİNİ AYNI KOŞUDA YAKALA (V431-1)
+b121 testi için bütçe 102,26M seçildi (commit 102.194.764 + 65K pay) —
+bu pay b122 yürüyüş-başını (102.234.258) VE commitini (102.235.335)
+aynı izde yakaladı: b122 üç-ekseni bir tur erken doğrulandı (yasa
+122/122 · denklem 42/42 · zincir 7/7).
+- DERS: bütçe yalnızca hedef commiti değil, ZİNCİR ÖNGÖRÜSÜNÜ (commit
+  + 39.494) ve onun gövdesini (16×boyut) da kapsayacak payla
+  planlanmalı — bir tur önceki keşif, bir sonraki turun malzemesini
+  bedavaya getirir.
+- İKİNCİL: çapa bandı [101,0M,101,85M] tam-band seçildi (850K satır) —
+  önceki turların 150K bandı yerine önceki izin TAMAMI ile çakışmak
+  determinizm kanıtını güçlendirir (beşinci çapa, en geniş).
+
+## YÖNTEM Y386 — İMZA-TEMELLİ TESPİ: KONUM DEĞİL İŞLEM TANIR (V431-3)
+İşçi gövde boruları EBP-olay hizalamasıyla çıkarılamadı (v1/v2: 0-30%
+uyum) — EBP+1/+4 olayları fetch olmayabilir, boru segment sınırları
+bulanık. ÇÖZÜM: boruyu KONUMDAN DEĞİL İŞLEM İMZASINDAN tanı:
+- dword girdisi: ECX[j+1] == ECX[j] ^ EBX (tam-yazmaç xor'u — 2^-32
+  tesadüf olasılığı, pratikte sıfır yanlış-pozitif)
+- bayt girdisi: AL[j+1] == AL[j] ^ BL
+Sonuç: kapalı form 1228/1228 (önceki denemeler 0).
+- DERS: iz analüzünde olay-sınırları belirsizse, ARANAN İŞLEMİN
+  cebirsel izini doğrudan ara (a→b dönüşüm sınıfı), pencere hizalama
+  tahminlerine güvenme.
+
+## YÖNTEM Y387 — "AİLE SABİTİ" YANILSAMASI: SABİT DİYE OKUNAN DURUM (V431-3)
+v1 gramer taraması her ailede farklı öncül sabit gösterdi (add+0x90831528
+vb.) — bunlar "işleyici sabiti" sanıldı. GERÇEK: sabit = o andaki EBX
+değeri (rolling key) — aile içinde deterministik olduğundan sabit
+göründü. Kapalı form C'ye değil DURUMA bağlandı:
+ECX = 0x4fea55aa − (f ^ EBX).
+- DERS: aile-içi değişmeyen değer önce (1) yazmaç-durumu mu, (2) bellek
+  verisi mi, (3) koda gömülü anlık mı diye AYIRT EDİLMELİ. Kaynak
+  testi yapmadan "sabit" damgası basılmaz.
+
+## YÖNTEM Y388 — TOHUM DÜZELTMESİ: SABİT-GÖRÜNÜMLÜ DEĞER KOMUTLA DOĞRULANIR (V431-2)
+V430-2 "tohum ECX_0 = 0xfffaec0a sabiti" iddiası YANLIŞTI — capstone
+çözümlemesi 0x1055c364'ün `ror ecx,1` olduğunu gösterdi: tohum =
+ror1(not(inc(rol1(g+C)))) — HESAPLANIYOR. Zincirin tamamı 17 gerçek
+komutla çözüldü (mov/xor/add/rol/inc/not/ror dizisi).
+- DERS: "sabit" iddiası taşıyıcı komut çözümlemesiyle doğrulanmadan
+  katalogda KANIT statüsü alamaz. (V430-2 girişi düzeltme notuyla
+  işlendi — eski giriş silinmez, Y384 disiplini.)
+
+## YÖNTEM Y389 — SATIR-KAYMASI DİSİPLİNİ: İZ SATIRI KOMUT-ÖNCESİ DURUM GÖSTERİR (V431-3)
+Terminal dispatch denetimi 0/634 çıktı — neden: iz satırı (EIP, ÖNCE-durum)
+çiftidir; add edi,ecx'in etkisi BİR SONRAKİ satırda görünür. Denetim
+satır[i_add+1].EDI == satır[i_add].EDI + ECX ile kurulunca 634/634.
+Aynı kayma üretici zincirinde EIP atıflarını bir-komut kaydırdı
+(0x106a0e6c değil 0x106a0e6a 'not ecx').
+- DERS: iz-formatının semantiği (ön-durum/son-durum) her yeni analizin
+  BAŞINDA tek satırla doğrulanmalı; atıflı EIP'ler kayma-düzeltilmiş
+  verilmeli.

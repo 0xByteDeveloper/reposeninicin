@@ -1845,3 +1845,35 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
   kanıt hatalıydı; sütun-eşleme + totoloji-test dersi kataloğa sabit.
 - Tamamlanma: MOB 94,0→95,0 · SING 82,0→83,5 · GENEL 89,2→%90,4 ·
   çatlak yok.
+
+## V431 (2026-12-08) — b121+b122 ÇİFT ÜÇ-EKSEN, ÜRETİCİ ZİNCİRİ KOMUT-SEVİYESİ, İŞÇİ GÖVDE EVRENSEL YAPI
+- Koşu v431u1 (bütçe 102,26M, iz #101,0M'den 1.260.000 satır Δ≠1=0) —
+  sandbox geri-dönüşümünde kaybolan venv paketleri (unicorn/capstone)
+  ve emulator modülleri (v367_kzincir, v367b_fake_modules — GitHub
+  arşivinden) geri kuruldu.
+- b121 ÜÇ EKSEN KESİN #5 (Y385): denklem +0 (41/41) · crc 0x7e61bb61
+  sıfır fark → YASA 121/121 · zincir +0 → 6/6 · gövde 16.0000
+  (389.744/24.359).
+- b122 ÜÇ EKSEN BONUS — bir tur erken: bütçe payı b122 yürüyüş-başı
+  (@#102.234.258 · 0x106b3d0c · 67 bayt) + commitini (@#102.235.335)
+  yakaladı: denklem +0 (42/42) · crc 0xf75a5a4e == statik → YASA
+  122/122 · zincir +0 → 7/7. b123 öngörüsü: @#102.274.829.
+- BEŞİNCİ ikili-katman çapa: 850.000/850.000 TAM-BAND birebir
+  ([101,0M,101,85M]) + 4 olay çapası — şimdiye kadarki en geniş
+  determinizm kanıtı.
+- ÜRETİCİ ÜRETİM ZİNCİRİ (Y386-Y388): GAP-4 bandında kelebek 5/5
+  (RVA=0x5c69c5 ✓ b121) + 17 adımlık GERÇEK komut zinciri (f=[EDI]
+  baytkod → xor EBX ROLLING KEY → add anlık → rol1/inc/not/ror1 →
+  EBX-rulo + ESI ilerleme → fetch zinciri → [EBP] yazması → NOT/NOT/XOR
+  → RVA) — yazma dökümü @#101.795.986 ile birebir. TOHUM DÜZELTMESİ:
+  0xfffaec0a sabit değil, HESAPLANIYOR (ror1(not(inc(rol1(g+C))))).
+  ROLLING-KEY BİRLEŞİMİ: üretici = SING iç-çevrimi VM ailesi.
+- SING İŞÇİ GÖVDELER EVRENSEL YAPI (Y386-Y387): EBX rolling-key
+  keşfi — dword borusu ECX = 0x4fea55aa − (f ^ EBX) [A1] / ror(−(f ^
+  EBX),17)−1 ^ 0x271E77E2 [X2] — kapalı form 1228/1228 (imza-temelli
+  tespitle) · bayt borusu 746/746 · BL-rulo 720/721 · terminal
+  dispatch 634/634 (satır-kayması düzeltmesi Y389) · EBX kapanışı
+  634/634 · ESI+4 ≈ bayt borusu (757/746) · 120 kanuni aile · 74 aile
+  uçtan-uca %100.
+- Tamamlanma: MOB 95,0→96,0 · SING 83,5→85,0 · GENEL 90,4→%91,6 ·
+  çatlak yok.

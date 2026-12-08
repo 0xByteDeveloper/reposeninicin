@@ -1,0 +1,282 @@
+{
+ "tur": "V431-2 \u00fcretici GAP-4 analizi",
+ "bant": [
+  101765521,
+  101805015
+ ],
+ "bant_envanter": {
+  "satir": 39495,
+  "ozgun_eip": 9377,
+  "en_sik_20_eip": [
+   [
+    "0x105d393a",
+    200
+   ],
+   [
+    "0x105d393e",
+    200
+   ],
+   [
+    "0x1076d2d4",
+    200
+   ],
+   [
+    "0x1076d2d6",
+    200
+   ],
+   [
+    "0x106d677f",
+    200
+   ],
+   [
+    "0x106d6780",
+    200
+   ],
+   [
+    "0x10bc73e7",
+    78
+   ],
+   [
+    "0x10bc73eb",
+    78
+   ],
+   [
+    "0x10bc73ed",
+    78
+   ],
+   [
+    "0x106db84c",
+    78
+   ],
+   [
+    "0x106db84d",
+    78
+   ],
+   [
+    "0x106cc43d",
+    24
+   ],
+   [
+    "0x106cc441",
+    24
+   ],
+   [
+    "0x106cc447",
+    24
+   ],
+   [
+    "0x106cc449",
+    24
+   ],
+   [
+    "0x105a0377",
+    24
+   ],
+   [
+    "0x1074c9a0",
+    24
+   ],
+   [
+    "0x1074c9a1",
+    24
+   ],
+   [
+    "0x106f2254",
+    18
+   ],
+   [
+    "0x106f2258",
+    18
+   ]
+  ]
+ },
+ "kelebek": {
+  "101770703": {
+   "ECX_pre": "0x0",
+   "ECX_mid": "0xffffffff",
+   "EAX_mid": "0x0",
+   "EAX_final": "0xffffffff",
+   "RVA": "0xffffffff",
+   "RVA_beklenen": "0x5c69c5",
+   "uyum": false,
+   "M_ustbayt": "0xff",
+   "EAX_mid_ustbayt": "0x0",
+   "not1_insn": 101770698,
+   "not2_insn": 101770701
+  },
+  "101796079": {
+   "ECX_pre": "0xf9ff69d5",
+   "ECX_mid": "0x600962a",
+   "EAX_mid": "0x65cffef",
+   "EAX_final": "0xf9a30010",
+   "RVA": "0x5c69c5",
+   "RVA_beklenen": "0x5c69c5",
+   "uyum": true,
+   "M_ustbayt": "0x6",
+   "EAX_mid_ustbayt": "0x6",
+   "not1_insn": 101796074,
+   "not2_insn": 101796077
+  },
+  "101801007": {
+   "ECX_pre": "0x905078af",
+   "ECX_mid": "0x6faf8750",
+   "EAX_mid": "0xee31c3ce",
+   "EAX_final": "0x11ce3c31",
+   "RVA": "0x819e449e",
+   "RVA_beklenen": "0x5c69c5",
+   "uyum": false,
+   "M_ustbayt": "0x6f",
+   "EAX_mid_ustbayt": "0xee",
+   "not1_insn": 101801002,
+   "not2_insn": 101801005
+  }
+ },
+ "ecx_pre_uretim_zinciri": [
+  {
+   "insn": 101796074,
+   "eip": "0x106a0e6c",
+   "girdi": "0x600962a",
+   "cikti": "0xf9ff69d5",
+   "islem": "not"
+  },
+  {
+   "insn": 101796069,
+   "eip": "0x106a0e62",
+   "girdi": "0xfffaec0a",
+   "cikti": "0x600962a",
+   "islem": "add0x605aa20"
+  },
+  {
+   "insn": 101796062,
+   "eip": "0x1055c366",
+   "girdi": "0xfff5d815",
+   "cikti": "0xfffaec0a",
+   "islem": "add0x513f5"
+  },
+  {
+   "insn": 101796061,
+   "eip": "0x1055c364",
+   "girdi": "0xa27ea",
+   "cikti": "0xfff5d815",
+   "islem": "not"
+  },
+  {
+   "insn": 101796060,
+   "eip": "0x1055c362",
+   "girdi": "0xa27e9",
+   "cikti": "0xa27ea",
+   "islem": "inc"
+  },
+  {
+   "insn": 101796058,
+   "eip": "0x1073c2e4",
+   "girdi": "0x800513f4",
+   "cikti": "0xa27e9",
+   "islem": "add0x800513f5"
+  },
+  {
+   "insn": 101796055,
+   "eip": "0x1073c2e0",
+   "girdi": "0x3c39e7fe",
+   "cikti": "0x800513f4",
+   "islem": "add0x43cb2bf6"
+  },
+  {
+   "insn": 101796053,
+   "eip": "0x105ed51a",
+   "girdi": "0x4c996111",
+   "cikti": "0x3c39e7fe",
+   "islem": "add0xefa086ed"
+  },
+  {
+   "insn": 101796051,
+   "eip": "0x105ed512",
+   "girdi": "0xfff079ff",
+   "cikti": "0x4c996111",
+   "islem": "add0x4ca8e712"
+  },
+  {
+   "insn": 101796047,
+   "eip": "0x105ed509",
+   "girdi": "0xfff079ea",
+   "cikti": "0xfff079ff",
+   "islem": "add0x15"
+  }
+ ],
+ "tohum_ve_indeks": {
+  "tohum_ecx_0": {
+   "deger": "0xfffaec0a",
+   "gorundugu_insn": [
+    101796062,
+    101796063,
+    101796064,
+    101796065,
+    101796066,
+    101796067,
+    101796068
+   ],
+   "say": 7
+  },
+  "vm_indeks_eax": {
+   "deger": "0x34",
+   "gorundugu_insn": [
+    101766424,
+    101766425,
+    101766426,
+    101766427,
+    101766428,
+    101766429,
+    101766430,
+    101766431
+   ],
+   "say": 798
+  }
+ },
+ "baytkod_106f141c": {
+  "ilk_64": "daee15550d9878542cb03601dad3f265115c2c1048829e2b79167dae2cb00e31b8d39bff07c1d33785e57b2c300a32422cfe72656cd42bd915e8d3f290f2847c",
+  "ilk_64_decoy": "a2259dd04a601292d355cfc5abd3aba392852b0a6289012c93ef7b572cd75502d9d38112125f2c1723819d2ba2517ead2cc76532bbd3a013e7a5d3d77130cce1",
+  "fark_512": 502,
+  "uzunluk_ayni_bolge": 181,
+  "not": "ger\u00e7ek \u00fcretici baytkodu 0x106f141c \u00b7 decoy 0x106f1367 (V430-2 ge\u00e7erlilik se\u00e7icisi)"
+ },
+ "bant_yazma": {
+  "ornek_format": [
+   [
+    101765522,
+    "0x2f7b58",
+    4,
+    "0x13668c46",
+    "0x106141e9"
+   ],
+   [
+    101765544,
+    "0x2f7a60",
+    4,
+    "0x105f1b25",
+    "0x1073cfd9"
+   ],
+   [
+    101765575,
+    "0x2f7a74",
+    4,
+    "0x13668c46",
+    "0x105f1b75"
+   ],
+   [
+    101765598,
+    "0x2f7a60",
+    4,
+    "0x105df720",
+    "0x1055eac5"
+   ],
+   [
+    101765633,
+    "0x2f7b5a",
+    2,
+    "0xffbc",
+    "0x105df782"
+   ]
+  ],
+  "konum_106f141c_yazmalari": 0
+ }
+}
