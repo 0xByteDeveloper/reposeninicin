@@ -1,0 +1,23 @@
+{
+ "tur": "V438-8c bağımsız doğrulama",
+ "tam": 15,
+ "hata": 0,
+ "kontroller": [
+  "b155 komit denklem",
+  "b155 yasa",
+  "b155 crc ÖNCÜL",
+  "b156 TABAN ÖNCÜL birebir",
+  "b155-b158 dört üç-eksen",
+  "b159 rekor gövde + zincir",
+  "on ikinci çapa 8.860.000 tam-band",
+  "Δ≠1 = 0",
+  "A-çizelge 27/27",
+  "B-formül 8/8",
+  "RVA çevrim 4/4",
+  "p/q De Morgan 4/4 (v438u1 bantları)",
+  "P⊥Q + ~w=P+Q yasası kayıtlı",
+  "b160 TABAN öngörüsü kayıtlı (0x106b09bd)",
+  "V439 malzemesi: b159 denklem + b160 TABAN + B kaynağı"
+ ],
+ "hatalar": []
+}
