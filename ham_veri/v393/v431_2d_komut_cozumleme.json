@@ -1,0 +1,996 @@
+[
+ {
+  "eip": "0x106a0e6c",
+  "not": "NOT1 \u2014 ECX_mid=NOT(ECX_pre) (kelebek)",
+  "komutlar": [
+   {
+    "adres": "0x106a0e54",
+    "komut": "inc",
+    "operand": "esp",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e55",
+    "komut": "and",
+    "operand": "eax, 0xe9db85fc",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e5a",
+    "komut": "inc",
+    "operand": "edi",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e5b",
+    "komut": "leave",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e5c",
+    "komut": "add",
+    "operand": "dword ptr [eax], eax",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e5e",
+    "komut": "mov",
+    "operand": "ecx, dword ptr [ebp]",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e62",
+    "komut": "test",
+    "operand": "bh, 0xfa",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e65",
+    "komut": "cmc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e66",
+    "komut": "mov",
+    "operand": "eax, dword ptr [ebp + 4]",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e69",
+    "komut": "clc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e6a",
+    "komut": "not",
+    "operand": "ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e6c",
+    "komut": "cmp",
+    "operand": "bx, di",
+    "hedef": true
+   },
+   {
+    "adres": "0x106a0e6f",
+    "komut": "jmp",
+    "operand": "0x106db7ca",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e74",
+    "komut": "lea",
+    "operand": "eax, [eax + edx]",
+    "hedef": false
+   },
+   {
+    "adres": "0x106a0e77",
+    "komut": "mov",
+    "operand": "dword ptr [ebp - 4], eax",
+    "hedef": false
+   }
+  ]
+ },
+ {
+  "eip": "0x106a0e62",
+  "not": "tohum+0x605aa20 ad\u0131m\u0131",
+  "komutlar": []
+ },
+ {
+  "eip": "0x1055c366",
+  "not": "tohum olu\u015fumu +0x513f5",
+  "komutlar": [
+   {
+    "adres": "0x1055c34e",
+    "komut": "arpl",
+    "operand": "dx, dx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c350",
+    "komut": "stc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c351",
+    "komut": "inc",
+    "operand": "bp",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c353",
+    "komut": "test",
+    "operand": "esi, ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c355",
+    "komut": "inc",
+    "operand": "ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c356",
+    "komut": "test",
+    "operand": "al, 0x5f",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c359",
+    "komut": "dec",
+    "operand": "eax",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c35a",
+    "komut": "add",
+    "operand": "esi, edx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c35c",
+    "komut": "jmp",
+    "operand": "0x10593f54",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c361",
+    "komut": "inc",
+    "operand": "ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c362",
+    "komut": "not",
+    "operand": "ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c364",
+    "komut": "ror",
+    "operand": "ecx, 1",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c366",
+    "komut": "jmp",
+    "operand": "0x105d63b7",
+    "hedef": true
+   },
+   {
+    "adres": "0x1055c36b",
+    "komut": "fldenv",
+    "operand": "[edx + 0x3a]",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c36e",
+    "komut": "adc",
+    "operand": "al, 0xa3",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c370",
+    "komut": "dec",
+    "operand": "esp",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c371",
+    "komut": "into",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c372",
+    "komut": "jecxz",
+    "operand": "0x1055c317",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c374",
+    "komut": "out",
+    "operand": "dx, eax",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c375",
+    "komut": "lahf",
+    "operand": "",
+    "hedef": false
+   }
+  ]
+ },
+ {
+  "eip": "0x1055c364",
+  "not": "not ad\u0131m\u0131",
+  "komutlar": [
+   {
+    "adres": "0x1055c34c",
+    "komut": "inc",
+    "operand": "ebp",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c34d",
+    "komut": "dec",
+    "operand": "eax",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c34e",
+    "komut": "arpl",
+    "operand": "dx, dx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c350",
+    "komut": "stc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c351",
+    "komut": "inc",
+    "operand": "bp",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c353",
+    "komut": "test",
+    "operand": "esi, ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c355",
+    "komut": "inc",
+    "operand": "ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c356",
+    "komut": "test",
+    "operand": "al, 0x5f",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c359",
+    "komut": "dec",
+    "operand": "eax",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c35a",
+    "komut": "add",
+    "operand": "esi, edx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c35c",
+    "komut": "jmp",
+    "operand": "0x10593f54",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c361",
+    "komut": "inc",
+    "operand": "ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c362",
+    "komut": "not",
+    "operand": "ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c364",
+    "komut": "ror",
+    "operand": "ecx, 1",
+    "hedef": true
+   },
+   {
+    "adres": "0x1055c366",
+    "komut": "jmp",
+    "operand": "0x105d63b7",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c36b",
+    "komut": "fldenv",
+    "operand": "[edx + 0x3a]",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c36e",
+    "komut": "adc",
+    "operand": "al, 0xa3",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c370",
+    "komut": "dec",
+    "operand": "esp",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c371",
+    "komut": "into",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c372",
+    "komut": "jecxz",
+    "operand": "0x1055c317",
+    "hedef": false
+   }
+  ]
+ },
+ {
+  "eip": "0x1055c362",
+  "not": "inc ad\u0131m\u0131",
+  "komutlar": [
+   {
+    "adres": "0x1055c34a",
+    "komut": "dec",
+    "operand": "dword ptr [ebx - 0x2d9cb7bb]",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c350",
+    "komut": "stc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c351",
+    "komut": "inc",
+    "operand": "bp",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c353",
+    "komut": "test",
+    "operand": "esi, ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c355",
+    "komut": "inc",
+    "operand": "ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c356",
+    "komut": "test",
+    "operand": "al, 0x5f",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c359",
+    "komut": "dec",
+    "operand": "eax",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c35a",
+    "komut": "add",
+    "operand": "esi, edx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c35c",
+    "komut": "jmp",
+    "operand": "0x10593f54",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c361",
+    "komut": "inc",
+    "operand": "ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c362",
+    "komut": "not",
+    "operand": "ecx",
+    "hedef": true
+   },
+   {
+    "adres": "0x1055c364",
+    "komut": "ror",
+    "operand": "ecx, 1",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c366",
+    "komut": "jmp",
+    "operand": "0x105d63b7",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c36b",
+    "komut": "fldenv",
+    "operand": "[edx + 0x3a]",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c36e",
+    "komut": "adc",
+    "operand": "al, 0xa3",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c370",
+    "komut": "dec",
+    "operand": "esp",
+    "hedef": false
+   },
+   {
+    "adres": "0x1055c371",
+    "komut": "into",
+    "operand": "",
+    "hedef": false
+   }
+  ]
+ },
+ {
+  "eip": "0x1073c2e4",
+  "not": "2x+1 ad\u0131m\u0131 (LFSR-tarz\u0131)",
+  "komutlar": [
+   {
+    "adres": "0x1073c2cc",
+    "komut": "not",
+    "operand": "eax",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2ce",
+    "komut": "cmc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2cf",
+    "komut": "rol",
+    "operand": "eax, 2",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2d2",
+    "komut": "jmp",
+    "operand": "0x10bc778a",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2d7",
+    "komut": "cmp",
+    "operand": "dx, bp",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2da",
+    "komut": "add",
+    "operand": "ecx, 0x43cb2bf6",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2e0",
+    "komut": "stc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2e1",
+    "komut": "cmc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2e2",
+    "komut": "rol",
+    "operand": "ecx, 1",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2e4",
+    "komut": "jmp",
+    "operand": "0x1055c361",
+    "hedef": true
+   },
+   {
+    "adres": "0x1073c2e9",
+    "komut": "movzx",
+    "operand": "ax, byte ptr [ebp]",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2ef",
+    "komut": "cmc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2f0",
+    "komut": "sal",
+    "operand": "ecx, 0x3e",
+    "hedef": false
+   }
+  ]
+ },
+ {
+  "eip": "0x1073c2e0",
+  "not": "+0x43cb2bf6 ad\u0131m\u0131",
+  "komutlar": [
+   {
+    "adres": "0x1073c2c8",
+    "komut": "push",
+    "operand": "-8",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2ca",
+    "komut": "stc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2cb",
+    "komut": "cmc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2cc",
+    "komut": "not",
+    "operand": "eax",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2ce",
+    "komut": "cmc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2cf",
+    "komut": "rol",
+    "operand": "eax, 2",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2d2",
+    "komut": "jmp",
+    "operand": "0x10bc778a",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2d7",
+    "komut": "cmp",
+    "operand": "dx, bp",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2da",
+    "komut": "add",
+    "operand": "ecx, 0x43cb2bf6",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2e0",
+    "komut": "stc",
+    "operand": "",
+    "hedef": true
+   },
+   {
+    "adres": "0x1073c2e1",
+    "komut": "cmc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2e2",
+    "komut": "rol",
+    "operand": "ecx, 1",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2e4",
+    "komut": "jmp",
+    "operand": "0x1055c361",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2e9",
+    "komut": "movzx",
+    "operand": "ax, byte ptr [ebp]",
+    "hedef": false
+   },
+   {
+    "adres": "0x1073c2ef",
+    "komut": "cmc",
+    "operand": "",
+    "hedef": false
+   }
+  ]
+ },
+ {
+  "eip": "0x105ed51a",
+  "not": "+0xefa086ed ad\u0131m\u0131",
+  "komutlar": [
+   {
+    "adres": "0x105ed502",
+    "komut": "enter",
+    "operand": "0x366, -0x34",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed506",
+    "komut": "or",
+    "operand": "cl, 0xd7",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed509",
+    "komut": "xor",
+    "operand": "bl, al",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed50b",
+    "komut": "sub",
+    "operand": "ch, dh",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed50d",
+    "komut": "mov",
+    "operand": "dword ptr [esp + eax], edx",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed510",
+    "komut": "mov",
+    "operand": "ecx, dword ptr [edi]",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed512",
+    "komut": "lea",
+    "operand": "edi, [edi + 4]",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed518",
+    "komut": "xor",
+    "operand": "ecx, ebx",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed51a",
+    "komut": "jmp",
+    "operand": "0x1073c2da",
+    "hedef": true
+   },
+   {
+    "adres": "0x105ed51f",
+    "komut": "div",
+    "operand": "ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed521",
+    "komut": "mov",
+    "operand": "dword ptr [edi + 4], edx",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed524",
+    "komut": "mov",
+    "operand": "dword ptr [edi + 8], eax",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed527",
+    "komut": "not",
+    "operand": "ecx",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed529",
+    "komut": "pushfd",
+    "operand": "",
+    "hedef": false
+   }
+  ]
+ },
+ {
+  "eip": "0x105ed512",
+  "not": "+0x4ca8e712 ad\u0131m\u0131",
+  "komutlar": [
+   {
+    "adres": "0x105ed4fa",
+    "komut": "xor",
+    "operand": "dword ptr [ecx + edx*4], eax",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed4fd",
+    "komut": "movsx",
+    "operand": "cx, bh",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed501",
+    "komut": "ror",
+    "operand": "al, 1",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed503",
+    "komut": "add",
+    "operand": "cx, sp",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed506",
+    "komut": "or",
+    "operand": "cl, 0xd7",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed509",
+    "komut": "xor",
+    "operand": "bl, al",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed50b",
+    "komut": "sub",
+    "operand": "ch, dh",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed50d",
+    "komut": "mov",
+    "operand": "dword ptr [esp + eax], edx",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed510",
+    "komut": "mov",
+    "operand": "ecx, dword ptr [edi]",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed512",
+    "komut": "lea",
+    "operand": "edi, [edi + 4]",
+    "hedef": true
+   },
+   {
+    "adres": "0x105ed518",
+    "komut": "xor",
+    "operand": "ecx, ebx",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed51a",
+    "komut": "jmp",
+    "operand": "0x1073c2da",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed51f",
+    "komut": "div",
+    "operand": "ecx",
+    "hedef": false
+   }
+  ]
+ },
+ {
+  "eip": "0x105ed509",
+  "not": "+0x15 ad\u0131m\u0131",
+  "komutlar": [
+   {
+    "adres": "0x105ed4f1",
+    "komut": "neg",
+    "operand": "cl",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed4f3",
+    "komut": "neg",
+    "operand": "al",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed4f5",
+    "komut": "shr",
+    "operand": "ecx, 0x65",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed4f8",
+    "komut": "shl",
+    "operand": "ecx, 0x31",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed4fb",
+    "komut": "add",
+    "operand": "al, 0x91",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed4fd",
+    "komut": "movsx",
+    "operand": "cx, bh",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed501",
+    "komut": "ror",
+    "operand": "al, 1",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed503",
+    "komut": "add",
+    "operand": "cx, sp",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed506",
+    "komut": "or",
+    "operand": "cl, 0xd7",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed509",
+    "komut": "xor",
+    "operand": "bl, al",
+    "hedef": true
+   },
+   {
+    "adres": "0x105ed50b",
+    "komut": "sub",
+    "operand": "ch, dh",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed50d",
+    "komut": "mov",
+    "operand": "dword ptr [esp + eax], edx",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed510",
+    "komut": "mov",
+    "operand": "ecx, dword ptr [edi]",
+    "hedef": false
+   },
+   {
+    "adres": "0x105ed512",
+    "komut": "lea",
+    "operand": "edi, [edi + 4]",
+    "hedef": false
+   }
+  ]
+ },
+ {
+  "eip": "0x106db7cc",
+  "not": "NOT2 \u2014 EAX_final=NOT(EAX_mid) (kelebek)",
+  "komutlar": [
+   {
+    "adres": "0x106db7b4",
+    "komut": "jle",
+    "operand": "0x106db7c5",
+    "hedef": false
+   },
+   {
+    "adres": "0x106db7b6",
+    "komut": "leave",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x106db7b7",
+    "komut": "test",
+    "operand": "edi, 0x78937794",
+    "hedef": false
+   },
+   {
+    "adres": "0x106db7bd",
+    "komut": "jmp",
+    "operand": "0x10705b2c",
+    "hedef": false
+   },
+   {
+    "adres": "0x106db7c2",
+    "komut": "cmp",
+    "operand": "cl, 0x19",
+    "hedef": false
+   },
+   {
+    "adres": "0x106db7c5",
+    "komut": "jmp",
+    "operand": "0x106c6d10",
+    "hedef": false
+   },
+   {
+    "adres": "0x106db7ca",
+    "komut": "not",
+    "operand": "eax",
+    "hedef": false
+   },
+   {
+    "adres": "0x106db7cc",
+    "komut": "jmp",
+    "operand": "0x105c5970",
+    "hedef": true
+   },
+   {
+    "adres": "0x106db7d1",
+    "komut": "test",
+    "operand": "ah, 0x24",
+    "hedef": false
+   },
+   {
+    "adres": "0x106db7d4",
+    "komut": "clc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x106db7d5",
+    "komut": "xor",
+    "operand": "ebx, edx",
+    "hedef": false
+   },
+   {
+    "adres": "0x106db7d7",
+    "komut": "clc",
+    "operand": "",
+    "hedef": false
+   },
+   {
+    "adres": "0x106db7d8",
+    "komut": "add",
+    "operand": "ebp, edx",
+    "hedef": false
+   }
+  ]
+ },
+ {
+  "eip": "0x105c5972",
+  "not": "XOR \u2014 RVA (kelebek)",
+  "komutlar": []
+ }
+]
