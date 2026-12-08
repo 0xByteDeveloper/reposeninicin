@@ -1,0 +1,24 @@
+{
+ "tur": "V439-8c bağımsız doğrulama (onarılmış)",
+ "tam": 15,
+ "hata": 0,
+ "kontroller": [
+  "b159 komit denklem",
+  "b159 yasa",
+  "b159 crc ÖNCÜL (int)",
+  "b160 TABAN ÖNCÜL birebir",
+  "b159-b161 üç üç-eksen",
+  "b162 rekor gövde + zincir",
+  "on üçüncü çapa 10.130.000 tam-band",
+  "Δ≠1 = 0",
+  "A-çizelge 30/30",
+  "B-formül 8/8",
+  "RVA çevrim 3/3",
+  "p/q yasaları 8/8 seri",
+  "p/q seri + Q köken kayıtlı",
+  "b163 TABAN öngörüsü kayıtlı",
+  "V440 malzemesi"
+ ],
+ "hatalar": [],
+ "not": "crc ÖNCÜL kontrolü int karşılaştırmayla düzeltildi — 0x06b4bc93 == 0x6b4bc93 (dize biçim farkı); orijinal 8b/8d disk doluluğu nedeniyle atlanmıştı — bu onarım push ile tamamlandı"
+}
