@@ -1771,3 +1771,109 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
   tam türetimi (0x105da89a zincirinin bytecode karşılığı) · kampanya
   (shard-0 ~%14, hit 0, beklenti ~3) · SING iç-çevrim faz handler
   semantiği · orijinal dosya (13. tur sürüyor).
+
+## V428 (2026-12-07) — b118 ÇİFT EKSEN #2, ÜRETİCİ TAM TÜRETİM, SING HESAPLANMIŞ DISPATCH
+- Koşu: v428u1 (bütçe 100,6M, iz #100,2M'den 400.000 satır Δ≠1=0) —
+  b117 commit sonu + ÜRETİCİ GAP-1 + b118 yürüyüşü + commit + GAP-2 +
+  b119 yürüyüş-başı tek pencerede.
+- b118 ÇİFT EKSEN KESİN (V428-1): commit @#100.506.091 denklem farkı
+  +0 · crc 0x66daaff7 sıfır fark → YASA 118/118 · DENKLEM 38/38 ·
+  gövde 16.0000 talimat/bayt (218.016/13.626).
+- ZİNCİR DENKLEMİ (Y372): yürüyüş[n+1] = yürüyüş[n] + 16×boyut[n] + 5
+  + 39.494 — üç ardışık boşluk tam (+39.494 × 3); bölge konumları
+  kapalı zincir.
+- İKİLİ-KATMAN ÇAPA: 4 olay-günlüğü çapası + ham-iz örtüşmesi
+  200.000/200.000 satır birebir (v427u1.gz öneki ⊂ v428u1).
+- ÜRETİCİ TAM TÜRETİMİ (V428-2 / Y373): iki boşluk satır-satır —
+  EIP/EDI/EBX/ESI/ESP/EBP %100 özdeş, tek girdi commit crc (adım 0
+  ECX), veri yolu EAX/ECX/EDX 126 pencere, VM-yığını makinesi
+  ([EBP]=EDX · [EBP+4]=ECX · EDX=[ESP+EAX] · EAX=[EDI]), 1.418 sabit
+  akış konumu, 7-olay materializasyon + [ESP+0x3c] yükleyici, b118
+  bileşenleri GAP-2'de görünür (zincirleme kanıt).
+- SING HESAPLANMIŞ DISPATCH (V428-4 / Y374): add edi,ecx; push edi;
+  ret — %100 talimat-seviyesi kanıt; kuyruk semantiği tam (çift
+  yuvarlanan anahtar BL/EBX + [ESP+AL] malzemeleştirici + 0x4fea55aa
+  sabitli dword boru hattı); Y366 kuyruk-yorumu düzeltildi (emergent).
+- b119 keşfi: @#100.545.585 · 0x105bf081 · 31.040 · crc 0x1de9e7e4 ·
+  commit @#101.042.230 (V429 iki-eksen-kesin).
+- Tamamlanma: MOB 92,0→93,0 · SING 79,0→80,5 · GENEL 86,8→%88,0 ·
+  çatlak yok.
+
+## V429 (2026-12-07/08) — b119 ÜÇ EKSEN KESİN, ÜRETİCİ F GİRDİ KANALI, SING DIŞ-GÖVDE KAPALI FORM
+- Kurtarma #3 (Y380): pip modülleri + paketli DLL + izler silindi →
+  modül zinciri + blob indirme + v414k1 deterministik yeniden üretim
+  (MessageBoxW @#128.141.565 birebir) · motor probu 4/4.
+- Koşu v429u1 (bütçe 101,15M, iz #100,5M'den 650.000 satır Δ≠1=0).
+- b119 ÜÇ EKSEN KESİN (Y376): denklem +0 · crc sıfır fark · zincir +0
+  → YASA 119/119 · DENKLEM 39/39 · ZİNCİR 4/4. Üçüncü ikili-katman
+  çapa: 100.000/100.000 ham-iz satırı birebir.
+- b120 KEŞFİ: @#101.081.724 · 0x10595fb2 · 42.737 bayt · crc
+  0x13668c46 · commit @#101.765.521 — denklem + zincir + yasa üçlüsü
+  (V430 testi).
+- ÜRETİCİ F (Y377): girdi kanalı (ECX=crc[n], EAX=taban[n]+boyut[n]
+  4/4) · REGPIN ampirik kanalı (kontrol koşusu b118'i birebir üretti)
+  · statik/dinamik ayrışım (boyut+crc girdi-bağımsız, TABAN dinamik
+  çekirdek; yanlış crc → taban malzemeleşmiyor, 38 yazmalık erken
+  sapma) · bellek izomorfizmi 1.736/1.736.
+- SING DIŞ-GÖVDE (Y378): çapraz değişmez 680/680 (EBX^ΔEDI) · A1
+  varyantı 0x4fea55aa−fetched (7 site/552) · X2 varyantı
+  (ror17(−f)−1)^0x271E77E2 (2 site/128) · bayt borusu
+  ((raw^BL)^0x48)−1 · dışsallaştırılmış model modülü 4/4 öz-doğrulama.
+- MOB 3-bayt kampanyası KAPANDI: 2×165 birim, hit 0 (negatif sonuç).
+  SING kampanyası 206→211+/1303, hit 0.
+- Tamamlanma: MOB 93,0→94,0 · SING 80,5→82,0 · GENEL 88,0→%89,2 ·
+  çatlak yok.
+
+## V430 (2026-12-08) — b120 ÜÇ EKSEN #4, ÜRETİCİ SEÇİCİ+KELLEBEK, İÇ-ÇEVRİM TAM SEMANTİK
+- Koşu v430u1 (bütçe 101,85M, iz #101,0M'den 850.000 satır Δ≠1=0).
+- b120 ÜÇ EKSEN KESİN (Y381): denklem +0 · crc sıfır fark · zincir +0
+  → YASA 120/120 · DENKLEM 40/40 · ZİNCİR 5/5. Dördüncü ikili-katman
+  çapa: 150.000/150.000 ham-iz satırı birebir.
+- b121 KEŞFİ: @#101.805.015 · 0x105c69c5 · 24.359 bayt · crc
+  0x7e61bb61 · commit @#102.194.764 — zincir 6. boşluk +0 (V431 testi).
+- ÜRETİCİ YAPISAL AYRIŞIM (Y382): geçerlilik SEÇİCİSİ (0x106f141c sabit
+  konum; crc eşleştirir, yanlışta 0x106f1367 decoy'a sapar — anti-
+  tamper) · bağlı-liste RED (36 arama negatif) · RVA KELLEBEĞİ 4/4
+  (RVA = ECX_pre ^ EAX_final; tohum 0xfffaec0a · indeks 0x34 · ofset
+  30.558) · EAX ölü girdi (yazma dizisi TAM özdeş).
+- SING İÇ-ÇEVRİM TAM SEMANTİK (Y383): 132 imzalı envanter · 41-talimat
+  basit gövde tam çözüm (baharat ((x−1)^0x48)−1 · A1 = 0x4fea55aa−f
+  talimat-kanıtlı · EBX-rulo · [ESP+AL] malzemeleştirici · push-ret
+  dispatch) · model v2 5/5 öz-doğrulama.
+- Y384 DÜZELTME DİSİPLİNİ: V429-3a çapraz-değişmez totolojiymiş
+  (yanlış sütun) — gerçek kanıtla 680/680 yeniden kuruldu; iddia doğru,
+  kanıt hatalıydı; sütun-eşleme + totoloji-test dersi kataloğa sabit.
+- Tamamlanma: MOB 94,0→95,0 · SING 82,0→83,5 · GENEL 89,2→%90,4 ·
+  çatlak yok.
+
+## V431 (2026-12-08) — b121+b122 ÇİFT ÜÇ-EKSEN, ÜRETİCİ ZİNCİRİ KOMUT-SEVİYESİ, İŞÇİ GÖVDE EVRENSEL YAPI
+- Koşu v431u1 (bütçe 102,26M, iz #101,0M'den 1.260.000 satır Δ≠1=0) —
+  sandbox geri-dönüşümünde kaybolan venv paketleri (unicorn/capstone)
+  ve emulator modülleri (v367_kzincir, v367b_fake_modules — GitHub
+  arşivinden) geri kuruldu.
+- b121 ÜÇ EKSEN KESİN #5 (Y385): denklem +0 (41/41) · crc 0x7e61bb61
+  sıfır fark → YASA 121/121 · zincir +0 → 6/6 · gövde 16.0000
+  (389.744/24.359).
+- b122 ÜÇ EKSEN BONUS — bir tur erken: bütçe payı b122 yürüyüş-başı
+  (@#102.234.258 · 0x106b3d0c · 67 bayt) + commitini (@#102.235.335)
+  yakaladı: denklem +0 (42/42) · crc 0xf75a5a4e == statik → YASA
+  122/122 · zincir +0 → 7/7. b123 öngörüsü: @#102.274.829.
+- BEŞİNCİ ikili-katman çapa: 850.000/850.000 TAM-BAND birebir
+  ([101,0M,101,85M]) + 4 olay çapası — şimdiye kadarki en geniş
+  determinizm kanıtı.
+- ÜRETİCİ ÜRETİM ZİNCİRİ (Y386-Y388): GAP-4 bandında kelebek 5/5
+  (RVA=0x5c69c5 ✓ b121) + 17 adımlık GERÇEK komut zinciri (f=[EDI]
+  baytkod → xor EBX ROLLING KEY → add anlık → rol1/inc/not/ror1 →
+  EBX-rulo + ESI ilerleme → fetch zinciri → [EBP] yazması → NOT/NOT/XOR
+  → RVA) — yazma dökümü @#101.795.986 ile birebir. TOHUM DÜZELTMESİ:
+  0xfffaec0a sabit değil, HESAPLANIYOR (ror1(not(inc(rol1(g+C))))).
+  ROLLING-KEY BİRLEŞİMİ: üretici = SING iç-çevrimi VM ailesi.
+- SING İŞÇİ GÖVDELER EVRENSEL YAPI (Y386-Y387): EBX rolling-key
+  keşfi — dword borusu ECX = 0x4fea55aa − (f ^ EBX) [A1] / ror(−(f ^
+  EBX),17)−1 ^ 0x271E77E2 [X2] — kapalı form 1228/1228 (imza-temelli
+  tespitle) · bayt borusu 746/746 · BL-rulo 720/721 · terminal
+  dispatch 634/634 (satır-kayması düzeltmesi Y389) · EBX kapanışı
+  634/634 · ESI+4 ≈ bayt borusu (757/746) · 120 kanuni aile · 74 aile
+  uçtan-uca %100.
+- Tamamlanma: MOB 95,0→96,0 · SING 83,5→85,0 · GENEL 90,4→%91,6 ·
+  çatlak yok.
