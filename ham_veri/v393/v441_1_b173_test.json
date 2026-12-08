@@ -1,0 +1,1728 @@
+{
+ "capalar": {
+  "ham_iz_tamband": {
+   "uyum": 14766026,
+   "toplam": 14766026,
+   "birebir": true
+  },
+  "yazma": {
+   "yeni": 293359,
+   "onceki": 286415,
+   "birebir": true
+  },
+  "okuma": {
+   "yeni": 282028,
+   "onceki": 275340,
+   "birebir": true
+  },
+  "rdtsc": {
+   "yeni": 30,
+   "onceki": 30,
+   "birebir": true
+  },
+  "keylog": {
+   "yeni": 236369,
+   "onceki": 230777,
+   "birebir": true
+  }
+ },
+ "iz": {
+  "satir": 16219784,
+  "delta_ne1": 0,
+  "commitler": [
+   [
+    101042230,
+    501868516
+   ],
+   [
+    101765521,
+    325487686
+   ],
+   [
+    102194764,
+    2120334177
+   ],
+   [
+    102235335,
+    4149893710
+   ],
+   [
+    102353298,
+    3642341019
+   ],
+   [
+    102900189,
+    57096560
+   ],
+   [
+    102939704,
+    3206608025
+   ],
+   [
+    103019347,
+    2904467674
+   ],
+   [
+    103059966,
+    1617382912
+   ],
+   [
+    103099657,
+    1144560611
+   ],
+   [
+    103292436,
+    714496882
+   ],
+   [
+    103592847,
+    2055246660
+   ],
+   [
+    103633306,
+    4109026101
+   ],
+   [
+    103672997,
+    3719029290
+   ],
+   [
+    104011824,
+    1016053573
+   ],
+   [
+    104526795,
+    229095469
+   ],
+   [
+    104579782,
+    618401859
+   ],
+   [
+    105339665,
+    1480982375
+   ],
+   [
+    105379356,
+    3538816965
+   ],
+   [
+    105424743,
+    2677062769
+   ],
+   [
+    105569474,
+    2547948650
+   ],
+   [
+    105609165,
+    4036342804
+   ],
+   [
+    106154648,
+    3525481070
+   ],
+   [
+    106364787,
+    530483692
+   ],
+   [
+    106427358,
+    4193802193
+   ],
+   [
+    106530073,
+    435845075
+   ],
+   [
+    106576004,
+    3159737464
+   ],
+   [
+    106709551,
+    1867350302
+   ],
+   [
+    107703498,
+    281040827
+   ],
+   [
+    107855765,
+    1389878700
+   ],
+   [
+    108031872,
+    1120762938
+   ],
+   [
+    108617771,
+    2693001271
+   ],
+   [
+    108811974,
+    460604349
+   ],
+   [
+    109109953,
+    3838775294
+   ],
+   [
+    109602716,
+    3076336791
+   ],
+   [
+    109718679,
+    1214656241
+   ],
+   [
+    110082162,
+    3063438896
+   ],
+   [
+    110123677,
+    1941840793
+   ],
+   [
+    110818168,
+    3255105514
+   ],
+   [
+    110857731,
+    4294967295
+   ],
+   [
+    112110862,
+    112508051
+   ],
+   [
+    112358985,
+    3949424728
+   ],
+   [
+    112868644,
+    2260674965
+   ],
+   [
+    114292335,
+    2214429310
+   ],
+   [
+    114794266,
+    991620824
+   ],
+   [
+    114833829,
+    558161692
+   ],
+   [
+    115116224,
+    1282070730
+   ],
+   [
+    115291387,
+    2743342080
+   ],
+   [
+    115332214,
+    1327484581
+   ],
+   [
+    115397009,
+    2192158681
+   ],
+   [
+    115614284,
+    1708374785
+   ],
+   [
+    115653975,
+    2530685502
+   ],
+   [
+    115704946,
+    2925902764
+   ],
+   [
+    115746093,
+    3946095790
+   ],
+   [
+    115827048,
+    3734258218
+   ],
+   [
+    115866755,
+    1660768131
+   ],
+   [
+    116200558,
+    2973536248
+   ],
+   [
+    116406601,
+    3827841033
+   ],
+   [
+    116483508,
+    359178220
+   ],
+   [
+    117132623,
+    2032503866
+   ]
+  ],
+  "yuruyusler": [
+   [
+    101081724,
+    274292658,
+    42737
+   ],
+   [
+    101805015,
+    274491845,
+    24359
+   ],
+   [
+    102234258,
+    275463436,
+    67
+   ],
+   [
+    102274829,
+    276273441,
+    4904
+   ],
+   [
+    102392792,
+    280469831,
+    31712
+   ],
+   [
+    102939683,
+    280723300,
+    1
+   ],
+   [
+    102979198,
+    275971416,
+    2509
+   ],
+   [
+    103058841,
+    280699449,
+    70
+   ],
+   [
+    103099460,
+    280732108,
+    12
+   ],
+   [
+    103139151,
+    274122809,
+    9580
+   ],
+   [
+    103331930,
+    275791067,
+    16307
+   ],
+   [
+    103632341,
+    268435676,
+    60
+   ],
+   [
+    103672800,
+    280731968,
+    12
+   ],
+   [
+    103712491,
+    275530587,
+    18708
+   ],
+   [
+    104051318,
+    280989319,
+    29717
+   ],
+   [
+    104566289,
+    276076542,
+    843
+   ],
+   [
+    104619276,
+    274789159,
+    45024
+   ],
+   [
+    105379159,
+    280731868,
+    12
+   ],
+   [
+    105418850,
+    268435744,
+    368
+   ],
+   [
+    105464237,
+    274087895,
+    6577
+   ],
+   [
+    105608968,
+    280732028,
+    12
+   ],
+   [
+    105648659,
+    275737998,
+    31624
+   ],
+   [
+    106194142,
+    275807378,
+    10665
+   ],
+   [
+    106404281,
+    276053284,
+    1442
+   ],
+   [
+    106466852,
+    276072587,
+    3951
+   ],
+   [
+    106569567,
+    280694260,
+    402
+   ],
+   [
+    106615498,
+    280715780,
+    5878
+   ],
+   [
+    106749045,
+    275818047,
+    59653
+   ],
+   [
+    107742992,
+    275591772,
+    7048
+   ],
+   [
+    107895259,
+    274034568,
+    8538
+   ],
+   [
+    108071366,
+    274587361,
+    34150
+   ],
+   [
+    108657265,
+    275877704,
+    9669
+   ],
+   [
+    108851468,
+    280699533,
+    16155
+   ],
+   [
+    109149447,
+    274094476,
+    28329
+   ],
+   [
+    109642210,
+    280694666,
+    4779
+   ],
+   [
+    109758173,
+    276115613,
+    20249
+   ],
+   [
+    110121656,
+    274364518,
+    126
+   ],
+   [
+    110163171,
+    274518184,
+    40937
+   ],
+   [
+    110857662,
+    281019164,
+    4
+   ],
+   [
+    110897225,
+    275662142,
+    75852
+   ],
+   [
+    112150356,
+    275450301,
+    13039
+   ],
+   [
+    112398479,
+    280824954,
+    29385
+   ],
+   [
+    112908138,
+    280738421,
+    86512
+   ],
+   [
+    114331829,
+    280884128,
+    28902
+   ],
+   [
+    114833760,
+    280694236,
+    4
+   ],
+   [
+    114873323,
+    280382786,
+    15181
+   ],
+   [
+    115155718,
+    280875645,
+    8479
+   ],
+   [
+    115330881,
+    275790957,
+    83
+   ],
+   [
+    115371708,
+    274516208,
+    1581
+   ],
+   [
+    115436503,
+    280978204,
+    11111
+   ],
+   [
+    115653778,
+    280732088,
+    12
+   ],
+   [
+    115693469,
+    280872558,
+    717
+   ],
+   [
+    115744440,
+    280854343,
+    103
+   ],
+   [
+    115785587,
+    275490780,
+    2591
+   ],
+   [
+    115866542,
+    275463419,
+    13
+   ],
+   [
+    115906249,
+    274218821,
+    18394
+   ],
+   [
+    116240052,
+    274282245,
+    10409
+   ],
+   [
+    116446095,
+    280873303,
+    2338
+   ],
+   [
+    116523002,
+    276077389,
+    38101
+   ],
+   [
+    117172117,
+    275421768,
+    28529
+   ]
+  ],
+  "shld_olaylar": [
+   {
+    "insn": 101078192,
+    "w": "0xa7d58318",
+    "r": 7
+   },
+   {
+    "insn": 101801483,
+    "w": "0xee31c3ce",
+    "r": 7
+   },
+   {
+    "insn": 102230726,
+    "w": "0x229b1fe3",
+    "r": 7
+   },
+   {
+    "insn": 102271297,
+    "w": "0x513b6d1d",
+    "r": 7
+   },
+   {
+    "insn": 102389260,
+    "w": "0x95dc094b",
+    "r": 7
+   },
+   {
+    "insn": 102936151,
+    "w": "0xba910959",
+    "r": 7
+   },
+   {
+    "insn": 102975666,
+    "w": "0x2f6f9824",
+    "r": 7
+   },
+   {
+    "insn": 103055309,
+    "w": "0xf3225a72",
+    "r": 7
+   },
+   {
+    "insn": 103095928,
+    "w": "0xc00e9a5e",
+    "r": 7
+   },
+   {
+    "insn": 103135619,
+    "w": "0x4644e931",
+    "r": 7
+   },
+   {
+    "insn": 103328398,
+    "w": "0x88ea100b",
+    "r": 7
+   },
+   {
+    "insn": 103628809,
+    "w": "0x25a06dde",
+    "r": 7
+   },
+   {
+    "insn": 103669268,
+    "w": "0x56d9693b",
+    "r": 7
+   },
+   {
+    "insn": 103708959,
+    "w": "0xe9c188d3",
+    "r": 7
+   },
+   {
+    "insn": 104047786,
+    "w": "0xaa6b4087",
+    "r": 7
+   },
+   {
+    "insn": 104562757,
+    "w": "0xc4b5f24a",
+    "r": 7
+   },
+   {
+    "insn": 104615744,
+    "w": "0x7d3163e9",
+    "r": 7
+   },
+   {
+    "insn": 105375627,
+    "w": "0x5f261e31",
+    "r": 7
+   },
+   {
+    "insn": 105415318,
+    "w": "0x45da0108",
+    "r": 7
+   },
+   {
+    "insn": 105460705,
+    "w": "0x250b2e95",
+    "r": 7
+   },
+   {
+    "insn": 105605436,
+    "w": "0x286eba9e",
+    "r": 7
+   },
+   {
+    "insn": 105645127,
+    "w": "0x9768d7a",
+    "r": 7
+   },
+   {
+    "insn": 106190610,
+    "w": "0x33e4faf0",
+    "r": 7
+   },
+   {
+    "insn": 106400749,
+    "w": "0xc663ecda",
+    "r": 7
+   },
+   {
+    "insn": 106463320,
+    "w": "0xb4e8f8ec",
+    "r": 7
+   },
+   {
+    "insn": 106566035,
+    "w": "0xdde4a0f3",
+    "r": 7
+   },
+   {
+    "insn": 106611966,
+    "w": "0x32d48777",
+    "r": 7
+   },
+   {
+    "insn": 106745513,
+    "w": "0xb6f237c6",
+    "r": 7
+   },
+   {
+    "insn": 107739460,
+    "w": "0xdba12ffe",
+    "r": 7
+   },
+   {
+    "insn": 107891727,
+    "w": "0x220785ca",
+    "r": 7
+   },
+   {
+    "insn": 108067834,
+    "w": "0xc8a525a5",
+    "r": 7
+   },
+   {
+    "insn": 108653733,
+    "w": "0x70737d41",
+    "r": 7
+   },
+   {
+    "insn": 108847936,
+    "w": "0xe5503129",
+    "r": 7
+   },
+   {
+    "insn": 109145915,
+    "w": "0xcdefbb9c",
+    "r": 7
+   },
+   {
+    "insn": 109638678,
+    "w": "0x653b878b",
+    "r": 7
+   },
+   {
+    "insn": 109754641,
+    "w": "0x4048f4f0",
+    "r": 7
+   },
+   {
+    "insn": 110118124,
+    "w": "0xa4b817c6",
+    "r": 7
+   },
+   {
+    "insn": 110159639,
+    "w": "0x5e5a0004",
+    "r": 7
+   },
+   {
+    "insn": 110854130,
+    "w": "0x5d70f5c5",
+    "r": 7
+   },
+   {
+    "insn": 110893693,
+    "w": "0x7077e6ad",
+    "r": 7
+   },
+   {
+    "insn": 112146824,
+    "w": "0xcf0e233e",
+    "r": 7
+   },
+   {
+    "insn": 112394947,
+    "w": "0xe54994d4",
+    "r": 7
+   },
+   {
+    "insn": 112904606,
+    "w": "0xd25a3ed",
+    "r": 7
+   },
+   {
+    "insn": 114328297,
+    "w": "0x43c7a4ad",
+    "r": 7
+   },
+   {
+    "insn": 114830228,
+    "w": "0x73989836",
+    "r": 7
+   },
+   {
+    "insn": 114869791,
+    "w": "0x6a2fe10f",
+    "r": 7
+   },
+   {
+    "insn": 115152186,
+    "w": "0xc936c979",
+    "r": 7
+   },
+   {
+    "insn": 115327349,
+    "w": "0x122738eb",
+    "r": 7
+   },
+   {
+    "insn": 115368176,
+    "w": "0xc0af690d",
+    "r": 7
+   },
+   {
+    "insn": 115432971,
+    "w": "0x15ffd020",
+    "r": 7
+   },
+   {
+    "insn": 115650246,
+    "w": "0xb7123a82",
+    "r": 7
+   },
+   {
+    "insn": 115689937,
+    "w": "0xc23a723f",
+    "r": 7
+   },
+   {
+    "insn": 115740908,
+    "w": "0x77accf30",
+    "r": 7
+   },
+   {
+    "insn": 115782055,
+    "w": "0xfaf6ab4b",
+    "r": 7
+   },
+   {
+    "insn": 115863010,
+    "w": "0x4c6b94fd",
+    "r": 7
+   },
+   {
+    "insn": 115902717,
+    "w": "0xe056b097",
+    "r": 7
+   },
+   {
+    "insn": 116236520,
+    "w": "0x1d998cb0",
+    "r": 7
+   },
+   {
+    "insn": 116442563,
+    "w": "0xc6e56899",
+    "r": 7
+   },
+   {
+    "insn": 116519470,
+    "w": "0xe8eeba2",
+    "r": 7
+   },
+   {
+    "insn": 117168585,
+    "w": "0x220204e5",
+    "r": 7
+   }
+  ]
+ },
+ "donguler": [
+  {
+   "yuruyus_basi": 115785587,
+   "taban": "0x106ba7dc",
+   "boyut": 2591,
+   "statik_crc": "0xde94422a",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit_insn": 115827048,
+   "commit_crc": "0xde94422a",
+   "denklem_fark": 0,
+   "denklem_tam": true,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "govde_talimat": 41456,
+   "talimat_bayt": 16.0
+  },
+  {
+   "yuruyus_basi": 115866542,
+   "taban": "0x106b3cfb",
+   "boyut": 13,
+   "statik_crc": "0x62fd4f83",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit_insn": 115866755,
+   "commit_crc": "0x62fd4f83",
+   "denklem_fark": 0,
+   "denklem_tam": true,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "govde_talimat": 208,
+   "talimat_bayt": 16.0
+  },
+  {
+   "yuruyus_basi": 115906249,
+   "taban": "0x10583f45",
+   "boyut": 18394,
+   "statik_crc": "0xb13c8ff8",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit_insn": 116200558,
+   "commit_crc": "0xb13c8ff8",
+   "denklem_fark": 0,
+   "denklem_tam": true,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "govde_talimat": 294304,
+   "talimat_bayt": 16.0
+  },
+  {
+   "yuruyus_basi": 116240052,
+   "taban": "0x10593705",
+   "boyut": 10409,
+   "statik_crc": "0xe4283809",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit_insn": 116406601,
+   "commit_crc": "0xe4283809",
+   "denklem_fark": 0,
+   "denklem_tam": true,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "govde_talimat": 166544,
+   "talimat_bayt": 16.0
+  },
+  {
+   "yuruyus_basi": 116446095,
+   "taban": "0x10bdc957",
+   "boyut": 2338,
+   "statik_crc": "0x15689fec",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit_insn": 116483508,
+   "commit_crc": "0x15689fec",
+   "denklem_fark": 0,
+   "denklem_tam": true,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "govde_talimat": 37408,
+   "talimat_bayt": 16.0
+  },
+  {
+   "yuruyus_basi": 116523002,
+   "taban": "0x10749b4d",
+   "boyut": 38101,
+   "statik_crc": "0x79258c3a",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit_insn": 117132623,
+   "commit_crc": "0x79258c3a",
+   "denklem_fark": 0,
+   "denklem_tam": true,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "govde_talimat": 609616,
+   "talimat_bayt": 16.0
+  },
+  {
+   "yuruyus_basi": 117172117,
+   "taban": "0x106a9a48",
+   "boyut": 28529,
+   "statik_crc": "0x9279017b",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit": "b\u00fct\u00e7e d\u0131\u015f\u0131"
+  }
+ ],
+ "tablo_ekseni": {
+  "tam": 47,
+  "toplam": 47,
+  "bantlar": [
+   {
+    "blok": 133,
+    "yuruyus": 103712491,
+    "A": "0xb1733cda",
+    "tablo_A": "0xb1733cda",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x106c435b",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 134,
+    "yuruyus": 104051318,
+    "A": "0xdcf45836",
+    "tablo_A": "0xdcf45836",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bf8e87",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 135,
+    "yuruyus": 104566289,
+    "A": "0x38736c06",
+    "tablo_A": "0x38736c06",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x107497fe",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 136,
+    "yuruyus": 104619276,
+    "A": "0x7e45c606",
+    "tablo_A": "0x7e45c606",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x1060f327",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 137,
+    "yuruyus": 105379159,
+    "A": "0xc04fab05",
+    "tablo_A": "0xc04fab05",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bba0dc",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 138,
+    "yuruyus": 105418850,
+    "A": "0x41e1164a",
+    "tablo_A": "0x41e1164a",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10000120",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 139,
+    "yuruyus": 105464237,
+    "A": "0x72c60784",
+    "tablo_A": "0x72c60784",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10563fd7",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 140,
+    "yuruyus": 105608968,
+    "A": "0x12f27784",
+    "tablo_A": "0x12f27784",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bba17c",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 141,
+    "yuruyus": 105648659,
+    "A": "0xc7a7968e",
+    "tablo_A": "0xc7a7968e",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x106f6d8e",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 142,
+    "yuruyus": 106194142,
+    "A": "0x691453f8",
+    "tablo_A": "0x691453f8",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10707c92",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 143,
+    "yuruyus": 106404281,
+    "A": "0xed97ccd1",
+    "tablo_A": "0xed97ccd1",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10743d24",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 144,
+    "yuruyus": 106466852,
+    "A": "0xc87ab239",
+    "tablo_A": "0xc87ab239",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x1074888b",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 145,
+    "yuruyus": 106569567,
+    "A": "0x6d3d0c7d",
+    "tablo_A": "0x6d3d0c7d",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bb0df4",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 146,
+    "yuruyus": 106615498,
+    "A": "0x4ebedf92",
+    "tablo_A": "0x4ebedf92",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bb6204",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 147,
+    "yuruyus": 106749045,
+    "A": "0x57e9cb8",
+    "tablo_A": "0x57e9cb8",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x1070a63f",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 148,
+    "yuruyus": 107742992,
+    "A": "0x69b686bc",
+    "tablo_A": "0x69b686bc",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x106d325c",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 149,
+    "yuruyus": 107895259,
+    "A": "0x82154d49",
+    "tablo_A": "0x82154d49",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10556f88",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 150,
+    "yuruyus": 108071366,
+    "A": "0x415247ca",
+    "tablo_A": "0x415247ca",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x105ddee1",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 151,
+    "yuruyus": 108657265,
+    "A": "0xf260ad9b",
+    "tablo_A": "0xf260ad9b",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10718f48",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 152,
+    "yuruyus": 108851468,
+    "A": "0x2271c188",
+    "tablo_A": "0x2271c188",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bb228d",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 153,
+    "yuruyus": 109149447,
+    "A": "0x4c81c280",
+    "tablo_A": "0x4c81c280",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x1056598c",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 154,
+    "yuruyus": 109642210,
+    "A": "0x403bed7b",
+    "tablo_A": "0x403bed7b",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bb0f8a",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 155,
+    "yuruyus": 109758173,
+    "A": "0xd5d0dbde",
+    "tablo_A": "0xd5d0dbde",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x1075309d",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 156,
+    "yuruyus": 110121656,
+    "A": "0x92b85e76",
+    "tablo_A": "0x92b85e76",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x105a7866",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 157,
+    "yuruyus": 110163171,
+    "A": "0x2fe91063",
+    "tablo_A": "0x2fe91063",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x105cd0a8",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 158,
+    "yuruyus": 110857662,
+    "A": "0xefc4f6d9",
+    "tablo_A": "0xefc4f6d9",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10c0031c",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 159,
+    "yuruyus": 110897225,
+    "A": "0x47eb586f",
+    "tablo_A": "0x47eb586f",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x106e453e",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 160,
+    "yuruyus": 112150356,
+    "A": "0x3d2ce396",
+    "tablo_A": "0x3d2ce396",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x106b09bd",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 161,
+    "yuruyus": 112398479,
+    "A": "0x6ccbe345",
+    "tablo_A": "0x6ccbe345",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bd0c7a",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 162,
+    "yuruyus": 112908138,
+    "A": "0x22cef992",
+    "tablo_A": "0x22cef992",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bbba75",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 163,
+    "yuruyus": 114331829,
+    "A": "0x11918758",
+    "tablo_A": "0x11918758",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bdf3a0",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 164,
+    "yuruyus": 114833760,
+    "A": "0xd873b5a5",
+    "tablo_A": "0xd873b5a5",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bb0ddc",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 165,
+    "yuruyus": 114873323,
+    "A": "0xedbe8967",
+    "tablo_A": "0xedbe8967",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10b64d42",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 166,
+    "yuruyus": 115155718,
+    "A": "0x5b278d02",
+    "tablo_A": "0x5b278d02",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bdd27d",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 167,
+    "yuruyus": 115330881,
+    "A": "0x38909489",
+    "tablo_A": "0x38909489",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10703c6d",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 168,
+    "yuruyus": 115371708,
+    "A": "0x5cdf73dc",
+    "tablo_A": "0x5cdf73dc",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x105cc8f0",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 169,
+    "yuruyus": 115436503,
+    "A": "0xd5a24a25",
+    "tablo_A": "0xd5a24a25",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bf631c",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 170,
+    "yuruyus": 115653778,
+    "A": "0x9a800ab3",
+    "tablo_A": "0x9a800ab3",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bba1b8",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 171,
+    "yuruyus": 115693469,
+    "A": "0x1f77b50b",
+    "tablo_A": "0x1f77b50b",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bdc66e",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 172,
+    "yuruyus": 115744440,
+    "A": "0xb3e1db0a",
+    "tablo_A": "0xb3e1db0a",
+    "tablo_uyum": true,
+    "oncul_uyum": null,
+    "taban": "0x10bd7f47",
+    "taban_ongoru": null,
+    "not": "geri-d\u00f6n\u00fc\u015f\u00fcm"
+   },
+   {
+    "blok": 173,
+    "yuruyus": 115785587,
+    "A": "0x3d389b49",
+    "tablo_A": "0x3d389b49",
+    "tablo_uyum": true,
+    "oncul_uyum": true,
+    "taban": "0x106ba7dc",
+    "taban_ongoru": {
+     "ongoru": "0x106ba7dc",
+     "gercek": "0x106ba7dc",
+     "uyum": true
+    },
+    "not": "\u00d6NC\u00dcL"
+   },
+   {
+    "blok": 174,
+    "yuruyus": 115866542,
+    "A": "0xa5aadb2c",
+    "tablo_A": "0xa5aadb2c",
+    "tablo_uyum": true,
+    "oncul_uyum": true,
+    "taban": "0x106b3cfb",
+    "taban_ongoru": null,
+    "not": "\u00d6NC\u00dcL"
+   },
+   {
+    "blok": 175,
+    "yuruyus": 115906249,
+    "A": "0x576f0e60",
+    "tablo_A": "0x576f0e60",
+    "tablo_uyum": true,
+    "oncul_uyum": true,
+    "taban": "0x10583f45",
+    "taban_ongoru": null,
+    "not": "\u00d6NC\u00dcL"
+   },
+   {
+    "blok": 176,
+    "yuruyus": 116240052,
+    "A": "0x9a3df30d",
+    "tablo_A": "0x9a3df30d",
+    "tablo_uyum": true,
+    "oncul_uyum": true,
+    "taban": "0x10593705",
+    "taban_ongoru": null,
+    "not": "\u00d6NC\u00dcL"
+   },
+   {
+    "blok": 177,
+    "yuruyus": 116446095,
+    "A": "0x2853a950",
+    "tablo_A": "0x2853a950",
+    "tablo_uyum": true,
+    "oncul_uyum": true,
+    "taban": "0x10bdc957",
+    "taban_ongoru": null,
+    "not": "\u00d6NC\u00dcL"
+   },
+   {
+    "blok": 178,
+    "yuruyus": 116523002,
+    "A": "0x67a84842",
+    "tablo_A": "0x67a84842",
+    "tablo_uyum": true,
+    "oncul_uyum": true,
+    "taban": "0x10749b4d",
+    "taban_ongoru": null,
+    "not": "\u00d6NC\u00dcL"
+   },
+   {
+    "blok": 179,
+    "yuruyus": 117172117,
+    "A": "0x3e3ac775",
+    "tablo_A": "0x3e3ac775",
+    "tablo_uyum": true,
+    "oncul_uyum": true,
+    "taban": "0x106a9a48",
+    "taban_ongoru": null,
+    "not": "\u00d6NC\u00dcL"
+   }
+  ]
+ },
+ "b_formul_ekseni": {
+  "olay": [
+   {
+    "insn": 115738600,
+    "P": "0xffffff2b",
+    "Q": "0x803",
+    "B": "0xfffff7fc",
+    "formul_uyum": true
+   },
+   {
+    "insn": 115743333,
+    "P": "0xd6efdb7b",
+    "Q": "0xebbce7ee",
+    "B": "0x3d533c95",
+    "formul_uyum": true
+   },
+   {
+    "insn": 115779747,
+    "P": "0xffffff2b",
+    "Q": "0x882",
+    "B": "0xfffff7fd",
+    "formul_uyum": true
+   },
+   {
+    "insn": 115784480,
+    "P": "0x7b7fbdfd",
+    "Q": "0xdebe5a2a",
+    "B": "0xa5c1e7d7",
+    "formul_uyum": true
+   },
+   {
+    "insn": 115860702,
+    "P": "0xffffff2b",
+    "Q": "0x6",
+    "B": "0xfffffffd",
+    "formul_uyum": true
+   },
+   {
+    "insn": 115865435,
+    "P": "0xbdcafefe",
+    "Q": "0xeafdcfdb",
+    "B": "0x57373125",
+    "formul_uyum": true
+   },
+   {
+    "insn": 115900409,
+    "P": "0xffffff2b",
+    "Q": "0x87",
+    "B": "0xfffffffc",
+    "formul_uyum": true
+   },
+   {
+    "insn": 115905142,
+    "P": "0x6fdb7bf7",
+    "Q": "0xf5bfbfff",
+    "B": "0x9a64c408",
+    "formul_uyum": true
+   },
+   {
+    "insn": 116234212,
+    "P": "0xffffff2b",
+    "Q": "0x803",
+    "B": "0xfffff7fc",
+    "formul_uyum": true
+   },
+   {
+    "insn": 116238945,
+    "P": "0xdfd7dffe",
+    "Q": "0xf739bff9",
+    "B": "0x28ee6007",
+    "formul_uyum": true
+   },
+   {
+    "insn": 116440255,
+    "P": "0xffffff2b",
+    "Q": "0x87",
+    "B": "0xfffffffc",
+    "formul_uyum": true
+   },
+   {
+    "insn": 116444988,
+    "P": "0xfab76cf3",
+    "Q": "0x9d6bbffc",
+    "B": "0x67dcd30f",
+    "formul_uyum": true
+   },
+   {
+    "insn": 116517162,
+    "P": "0xffffff2b",
+    "Q": "0x807",
+    "B": "0xfffff7fc",
+    "formul_uyum": true
+   },
+   {
+    "insn": 116521895,
+    "P": "0xc7fff3c7",
+    "Q": "0xf9afaefa",
+    "B": "0x3e505d3d",
+    "formul_uyum": true
+   },
+   {
+    "insn": 117166277,
+    "P": "0xffffff2b",
+    "Q": "0x2",
+    "B": "0xfffffffd",
+    "formul_uyum": true
+   },
+   {
+    "insn": 117171010,
+    "P": "0x6d86fe95",
+    "Q": "0xfefd8d7f",
+    "B": "0x937b73ea",
+    "formul_uyum": true
+   }
+  ],
+  "tam": 16,
+  "toplam": 16
+ },
+ "rva_cevrim": [
+  {
+   "blok": 173,
+   "A": "0x3d389b49",
+   "B": "0x3d533c95",
+   "rva_hesap": "0x6ba7dc",
+   "taban_gercek": "0x106ba7dc",
+   "uyum": true
+  },
+  {
+   "blok": 174,
+   "A": "0xa5aadb2c",
+   "B": "0xa5c1e7d7",
+   "rva_hesap": "0x6b3cfb",
+   "taban_gercek": "0x106b3cfb",
+   "uyum": true
+  },
+  {
+   "blok": 175,
+   "A": "0x576f0e60",
+   "B": "0x57373125",
+   "rva_hesap": "0x583f45",
+   "taban_gercek": "0x10583f45",
+   "uyum": true
+  },
+  {
+   "blok": 176,
+   "A": "0x9a3df30d",
+   "B": "0x9a64c408",
+   "rva_hesap": "0x593705",
+   "taban_gercek": "0x10593705",
+   "uyum": true
+  },
+  {
+   "blok": 177,
+   "A": "0x2853a950",
+   "B": "0x28ee6007",
+   "rva_hesap": "0xbdc957",
+   "taban_gercek": "0x10bdc957",
+   "uyum": true
+  },
+  {
+   "blok": 178,
+   "A": "0x67a84842",
+   "B": "0x67dcd30f",
+   "rva_hesap": "0x749b4d",
+   "taban_gercek": "0x10749b4d",
+   "uyum": true
+  },
+  {
+   "blok": 179,
+   "A": "0x3e3ac775",
+   "B": "0x3e505d3d",
+   "rva_hesap": "0x6a9a48",
+   "taban_gercek": "0x106a9a48",
+   "uyum": true
+  }
+ ],
+ "v442_ongoru": {
+  "b_komit_denklem": {
+   "blok": 179,
+   "komit_insn": 117628586,
+   "govde": 28529,
+   "not": "b\u00fct\u00e7e d\u0131\u015f\u0131 \u2014 V439 hedefi"
+  },
+  "sonraki_yuruyus_basi": 117668080,
+  "sonraki_blok": 180,
+  "tablo_A_ongorusu": "0x93c255c0",
+  "tablo_Y_son_blok": "0x3f494546",
+  "B_sonraki_blok": "0x937b73ea",
+  "B_sonraki_kaynak": "v438u1 izinden @117,171,010",
+  "TABAN_sonraki_ongoru": "0x10b9262a",
+  "w_son_blok": {
+   "insn": 117168585,
+   "w": "0x220204e5",
+   "r": 7,
+   "blok_k": 179
+  },
+  "rekor_govde": 59653,
+  "v442_butce": 118672533
+ },
+ "b173_yuruyus_oncul_karsilama": {
+  "yuruyus_ongoru": 115785587,
+  "yuruyus_gercek": 115785587,
+  "yuruyus_uyum": true,
+  "komit_not": "g\u00f6vde v441u1 izinde okunacak \u2014 Y405 yeni ufuk tipi",
+  "govde_gercek": 2591
+ },
+ "ozet": {
+  "capalar": "hepsi birebir: True",
+  "yasa": "b1-b172: 172/172 (V440) \u00b7 bu ko\u015fu: 6/7",
+  "denklem": "b84-b172: 92/92 (V440) \u00b7 bu ko\u015fu: 6/7",
+  "zincir": "b116\u2192b172: 63/63 (V440) \u00b7 bu ko\u015fu: 7/7",
+  "tablo": "A-\u00e7izelge: 47/47",
+  "b_formul": "\u00fcst birle\u015ftirme: 16/16",
+  "rva_cevrim": "7/7"
+ }
+}

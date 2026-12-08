@@ -1,0 +1,9 @@
+{
+ "tur": "V441",
+ "iz": "v441u1_tamiz.txt",
+ "sha256_txt": "aac8c18c7098a0a503d8e58508934783d8ecbabe61aa79ff8cfb7d9eb387b498",
+ "sha256_gz_acilim": "aac8c18c7098a0a503d8e58508934783d8ecbabe61aa79ff8cfb7d9eb387b498",
+ "ozdes": true,
+ "satir": 16219784,
+ "not": "gz 107,7MB > GitHub 100MB s\u0131n\u0131r\u0131 \u2014 split ar\u015fiv: .aa (95MB) + .ab (12,7MB); cat .aa .ab > .gz birebir geri birle\u015ftirir"
+}

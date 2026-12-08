@@ -1,0 +1,90 @@
+{
+ "zaman": "2026-12-08 22:15:02",
+ "sablon_analizi": "y\u00fcr\u00fcy\u00fc\u015f 16-komut \u015fablonu EIP-d\u00fczeyinde TEKD\u00dcZE \u2014 yaln\u0131z son bayt komit yoluna sapar (0x10721d6d \u2192 0x106141df); Q bayt-mikroyolu sayac\u0131 DE\u011e\u0130L",
+ "yeni_bantlar": [
+  {
+   "blok": 173,
+   "P": "0x50954a0",
+   "Q": 20,
+   "w": "0xfaf6ab4b",
+   "govde": 2591,
+   "demorgan": true,
+   "ayrik": true
+  },
+  {
+   "blok": 174,
+   "P": "0xb3946b02",
+   "Q": 0,
+   "w": "0x4c6b94fd",
+   "govde": 13,
+   "demorgan": true,
+   "ayrik": true
+  },
+  {
+   "blok": 175,
+   "P": "0x1fa90820",
+   "Q": 18248,
+   "w": "0xe056b097",
+   "govde": 18394,
+   "demorgan": true,
+   "ayrik": true
+  },
+  {
+   "blok": 176,
+   "P": "0xe2665346",
+   "Q": 8201,
+   "w": "0x1d998cb0",
+   "govde": 10409,
+   "demorgan": true,
+   "ayrik": true
+  },
+  {
+   "blok": 177,
+   "P": "0x391a9644",
+   "Q": 290,
+   "w": "0xc6e56899",
+   "govde": 2338,
+   "demorgan": true,
+   "ayrik": true
+  },
+  {
+   "blok": 179,
+   "P": "0xddfd900a",
+   "Q": 27408,
+   "w": "0x220204e5",
+   "govde": 28529,
+   "demorgan": true,
+   "ayrik": true
+  }
+ ],
+ "q_koken_zinciri": [
+  {
+   "blok": 173,
+   "Q": 20,
+   "q_relay": 115780711,
+   "ilk_Q_eax": null,
+   "ilk_notQ_eax": null
+  },
+  {
+   "blok": 174,
+   "Q": 0,
+   "q_relay": 115861666,
+   "ilk_Q_eax": 115861658,
+   "ilk_notQ_eax": null
+  },
+  {
+   "blok": 175,
+   "Q": 18248,
+   "q_relay": 115901373,
+   "ilk_Q_eax": null,
+   "ilk_notQ_eax": null
+  },
+  {
+   "blok": 176,
+   "Q": 8201,
+   "q_relay": 116235176,
+   "ilk_Q_eax": null,
+   "ilk_notQ_eax": null
+  }
+ ]
+}
