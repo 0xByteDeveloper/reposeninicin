@@ -1,0 +1,178 @@
+{
+ "kol_and": [
+  {
+   "mov_satiri": 101072683,
+   "kol_yazma": 101072695,
+   "ebp_eski": "0xf3ff7259",
+   "ebp4_eski": "0xf3a62deb",
+   "and_sonuc": "0xc008004",
+   "beklenen_kol": "0xc008004",
+   "uyum": true,
+   "not": "@101,081,724: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 101081724,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 101795974,
+   "kol_yazma": 101795986,
+   "ebp_eski": "0xf9fb69d0",
+   "ebp4_eski": "0xf9a70015",
+   "and_sonuc": "0x600962a",
+   "beklenen_kol": "0x600962a",
+   "uyum": true,
+   "not": "@101,805,015: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 101805015,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 102225217,
+   "kol_yazma": 102225229,
+   "ebp_eski": "0x66eb611a",
+   "ebp4_eski": "0x66805c16",
+   "and_sonuc": "0x991482e1",
+   "beklenen_kol": "0x991482e1",
+   "uyum": true,
+   "not": "@102,234,258: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 102234258,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 102265788,
+   "kol_yazma": 102265800,
+   "ebp_eski": "0xbaa232fe",
+   "ebp4_eski": "0xbad5abdf",
+   "and_sonuc": "0x45084400",
+   "beklenen_kol": "0x45084400",
+   "uyum": true,
+   "not": "@102,274,829: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 102274829,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 102383751,
+   "kol_yazma": 102383763,
+   "ebp_eski": "0x44189974",
+   "ebp4_eski": "0x44af3833",
+   "and_sonuc": "0xbb404688",
+   "beklenen_kol": "0xbb404688",
+   "uyum": true,
+   "not": "@102,392,792: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 102392792,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 102930642,
+   "kol_yazma": 102930654,
+   "ebp_eski": "0xedd8e3de",
+   "ebp4_eski": "0xed639cba",
+   "and_sonuc": "0x12040001",
+   "beklenen_kol": "0x12040001",
+   "uyum": true,
+   "not": "@102,939,683: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 102939683,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 102970157,
+   "kol_yazma": 102970169,
+   "ebp_eski": "0xf7d6a51c",
+   "ebp4_eski": "0xf7a45844",
+   "and_sonuc": "0x80902a3",
+   "beklenen_kol": "0x80902a3",
+   "uyum": true,
+   "not": "@102,979,198: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 102979198,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 103049800,
+   "kol_yazma": 103049812,
+   "ebp_eski": "0x1a6998f4",
+   "ebp4_eski": "0x1ad2bacd",
+   "and_sonuc": "0xe5044502",
+   "beklenen_kol": "0xe5044502",
+   "uyum": true,
+   "not": "@103,058,841: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 103058841,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 103090419,
+   "kol_yazma": 103090431,
+   "ebp_eski": "0xf1f1d6b5",
+   "ebp4_eski": "0xf14a7779",
+   "and_sonuc": "0xe040802",
+   "beklenen_kol": "0xe040802",
+   "uyum": true,
+   "not": "@103,099,460: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 103099460,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 103130110,
+   "kol_yazma": 103130122,
+   "ebp_eski": "0x43237cba",
+   "ebp4_eski": "0x4375b483",
+   "and_sonuc": "0xbc880344",
+   "beklenen_kol": "0xbc880344",
+   "uyum": true,
+   "not": "@103,139,151: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 103139151,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 103322889,
+   "kol_yazma": 103322901,
+   "ebp_eski": "0x892ff0a",
+   "ebp4_eski": "0x8e2c3d1",
+   "and_sonuc": "0xf70d0024",
+   "beklenen_kol": "0xf70d0024",
+   "uyum": true,
+   "not": "@103,331,930: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 103331930,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 103623300,
+   "kol_yazma": 103623312,
+   "ebp_eski": "0xf88965c",
+   "ebp4_eski": "0xf889680",
+   "and_sonuc": "0xf0776923",
+   "beklenen_kol": "0xf0776923",
+   "uyum": true,
+   "not": "@103,632,341: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 103632341,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 103663759,
+   "kol_yazma": 103663771,
+   "ebp_eski": "0x24678d67",
+   "ebp4_eski": "0x24dc2c27",
+   "and_sonuc": "0xdb005298",
+   "beklenen_kol": "0xdb005298",
+   "uyum": true,
+   "not": "@103,672,800: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 103672800,
+   "etiket": "v432u1"
+  },
+  {
+   "mov_satiri": 101795974,
+   "kol_yazma": 101795986,
+   "ebp_eski": "0xf9fb69d0",
+   "ebp4_eski": "0xf9a70015",
+   "and_sonuc": "0x600962a",
+   "beklenen_kol": "0x600962a",
+   "uyum": true,
+   "not": "@101,805,015: NOT([EBP])&NOT([EBP+4]) = kol",
+   "yuruyus": 101805015,
+   "etiket": "v431u1"
+  }
+ ],
+ "ozet": {
+  "toplam": 14,
+  "uyum": 14,
+  "yasa": "ECX_kolu_{k+1} = NOT([EBP]_eski) & NOT([EBP+4]_eski) \u2014 \u00fcretici \u00e7ift-slot \u00f6zyinelemesi (0x1059459c\u21920x10b6bd91 zinciri)",
+  "kalan_v433": "EAX_kolu \u00fcretim zinciri (0x10bbb5fa yazmas\u0131n\u0131n kayna\u011f\u0131) + kol de\u011ferlerinin fetch ak\u0131\u015f\u0131ndan kapal\u0131 formu"
+ }
+}

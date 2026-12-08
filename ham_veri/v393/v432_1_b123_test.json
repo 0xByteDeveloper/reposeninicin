@@ -1,0 +1,345 @@
+{
+ "capalar": {
+  "yazma": {
+   "yeni": 247651,
+   "onceki": 230197,
+   "birebir": true
+  },
+  "okuma": {
+   "yeni": 237998,
+   "onceki": 221192,
+   "birebir": true
+  },
+  "rdtsc": {
+   "yeni": 30,
+   "onceki": 30,
+   "birebir": true
+  },
+  "keylog": {
+   "yeni": 199591,
+   "onceki": 185529,
+   "birebir": true
+  },
+  "ham_iz_tamband": {
+   "uyum": 1260000,
+   "toplam": 1260000,
+   "birebir": true
+  }
+ },
+ "iz": {
+  "satir": 2700000,
+  "delta_ne1": 0,
+  "commitler": [
+   [
+    101042230,
+    501868516
+   ],
+   [
+    101765521,
+    325487686
+   ],
+   [
+    102194764,
+    2120334177
+   ],
+   [
+    102235335,
+    4149893710
+   ],
+   [
+    102353298,
+    3642341019
+   ],
+   [
+    102900189,
+    57096560
+   ],
+   [
+    102939704,
+    3206608025
+   ],
+   [
+    103019347,
+    2904467674
+   ],
+   [
+    103059966,
+    1617382912
+   ],
+   [
+    103099657,
+    1144560611
+   ],
+   [
+    103292436,
+    714496882
+   ],
+   [
+    103592847,
+    2055246660
+   ],
+   [
+    103633306,
+    4109026101
+   ],
+   [
+    103672997,
+    3719029290
+   ]
+  ],
+  "yuruyusler": [
+   [
+    101000001,
+    274489202,
+    2639
+   ],
+   [
+    101081724,
+    274292658,
+    42737
+   ],
+   [
+    101805015,
+    274491845,
+    24359
+   ],
+   [
+    102234258,
+    275463436,
+    67
+   ],
+   [
+    102274829,
+    276273441,
+    4904
+   ],
+   [
+    102392792,
+    280469831,
+    31712
+   ],
+   [
+    102939683,
+    280723300,
+    1
+   ],
+   [
+    102979198,
+    275971416,
+    2509
+   ],
+   [
+    103058841,
+    280699449,
+    70
+   ],
+   [
+    103099460,
+    280732108,
+    12
+   ],
+   [
+    103139151,
+    274122809,
+    9580
+   ],
+   [
+    103331930,
+    275791067,
+    16307
+   ],
+   [
+    103632341,
+    268435676,
+    60
+   ],
+   [
+    103672800,
+    280731968,
+    12
+   ]
+  ]
+ },
+ "donguler": [
+  {
+   "yuruyus_basi": 102274829,
+   "taban": "0x10779921",
+   "boyut": 4904,
+   "statik_crc": "0xd919b69b",
+   "commit_insn": 102353298,
+   "commit_crc": "0xd919b69b",
+   "zincir_fark": 0,
+   "denklem_fark": 0,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "denklem_tam": true,
+   "zincir_tam": true,
+   "govde_talimat": 78464,
+   "talimat_bayt": 16.0,
+   "16_yakin": true
+  },
+  {
+   "yuruyus_basi": 102392792,
+   "taban": "0x10b7a147",
+   "boyut": 31712,
+   "statik_crc": "0x3673970",
+   "commit_insn": 102900189,
+   "commit_crc": "0x3673970",
+   "zincir_fark": 0,
+   "denklem_fark": 0,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "denklem_tam": true,
+   "zincir_tam": true,
+   "govde_talimat": 507392,
+   "talimat_bayt": 16.0,
+   "16_yakin": true
+  },
+  {
+   "yuruyus_basi": 102939683,
+   "taban": "0x10bb7f64",
+   "boyut": 1,
+   "statik_crc": "0xbf20f499",
+   "commit_insn": 102939704,
+   "commit_crc": "0xbf20f499",
+   "zincir_fark": 0,
+   "denklem_fark": 0,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "denklem_tam": true,
+   "zincir_tam": true,
+   "govde_talimat": 16,
+   "talimat_bayt": 16.0,
+   "16_yakin": true
+  },
+  {
+   "yuruyus_basi": 102979198,
+   "taban": "0x1072fd58",
+   "boyut": 2509,
+   "statik_crc": "0xad1ea8da",
+   "commit_insn": 103019347,
+   "commit_crc": "0xad1ea8da",
+   "zincir_fark": 0,
+   "denklem_fark": 0,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "denklem_tam": true,
+   "zincir_tam": true,
+   "govde_talimat": 40144,
+   "talimat_bayt": 16.0,
+   "16_yakin": true
+  },
+  {
+   "yuruyus_basi": 103058841,
+   "taban": "0x10bb2239",
+   "boyut": 70,
+   "statik_crc": "0x60674e00",
+   "commit_insn": 103059966,
+   "commit_crc": "0x60674e00",
+   "zincir_fark": 0,
+   "denklem_fark": 0,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "denklem_tam": true,
+   "zincir_tam": true,
+   "govde_talimat": 1120,
+   "talimat_bayt": 16.0,
+   "16_yakin": true
+  },
+  {
+   "yuruyus_basi": 103099460,
+   "taban": "0x10bba1cc",
+   "boyut": 12,
+   "statik_crc": "0x44389be3",
+   "commit_insn": 103099657,
+   "commit_crc": "0x44389be3",
+   "zincir_fark": 0,
+   "denklem_fark": 0,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "denklem_tam": true,
+   "zincir_tam": true,
+   "govde_talimat": 192,
+   "talimat_bayt": 16.0,
+   "16_yakin": true
+  },
+  {
+   "yuruyus_basi": 103139151,
+   "taban": "0x1056c839",
+   "boyut": 9580,
+   "statik_crc": "0x2a965b72",
+   "commit_insn": 103292436,
+   "commit_crc": "0x2a965b72",
+   "zincir_fark": 0,
+   "denklem_fark": 0,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "denklem_tam": true,
+   "zincir_tam": true,
+   "govde_talimat": 153280,
+   "talimat_bayt": 16.0,
+   "16_yakin": true
+  },
+  {
+   "yuruyus_basi": 103331930,
+   "taban": "0x10703cdb",
+   "boyut": 16307,
+   "statik_crc": "0x7a809344",
+   "commit_insn": 103592847,
+   "commit_crc": "0x7a809344",
+   "zincir_fark": 0,
+   "denklem_fark": 0,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "denklem_tam": true,
+   "zincir_tam": true,
+   "govde_talimat": 260912,
+   "talimat_bayt": 16.0,
+   "16_yakin": true
+  },
+  {
+   "yuruyus_basi": 103632341,
+   "taban": "0x100000dc",
+   "boyut": 60,
+   "statik_crc": "0xf4eac335",
+   "commit_insn": 103633306,
+   "commit_crc": "0xf4eac335",
+   "zincir_fark": 0,
+   "denklem_fark": 0,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "denklem_tam": true,
+   "zincir_tam": true,
+   "govde_talimat": 960,
+   "talimat_bayt": 16.0,
+   "16_yakin": true
+  },
+  {
+   "yuruyus_basi": 103672800,
+   "taban": "0x10bba140",
+   "boyut": 12,
+   "statik_crc": "0xddabe22a",
+   "commit_insn": 103672997,
+   "commit_crc": "0xddabe22a",
+   "zincir_fark": 0,
+   "denklem_fark": 0,
+   "crc_fark": 0,
+   "yasa_tam": true,
+   "denklem_tam": true,
+   "zincir_tam": true,
+   "govde_talimat": 192,
+   "talimat_bayt": 16.0,
+   "16_yakin": true
+  }
+ ],
+ "v433_ongoru": {
+  "sonraki_yuruyus_basi": 103712491,
+  "not": "V433 testi \u2014 zincir \u00f6ng\u00f6r\u00fcs\u00fc (son commit + 39.494)"
+ },
+ "ozet": {
+  "capalar": "hepsi birebir: True",
+  "yasa": "b1-b122: 122/122 (V431) \u00b7 bu ko\u015fu: 10/10",
+  "denklem": "b84-b122: 42/42 (V431) \u00b7 bu ko\u015fu: 10/10",
+  "zincir": "b116\u2192b122: 7/7 (V431) \u00b7 bu ko\u015fu: 10/10"
+ }
+}
