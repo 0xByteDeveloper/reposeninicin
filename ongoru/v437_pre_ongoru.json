@@ -1,0 +1,71 @@
+{
+ "yazim_zamani": "2026-12-08 19:00:33",
+ "epok": 1796756433.945055,
+ "disiplin": "Y398 \u2014 v437u1 izi OKUNMADAN yaz\u0131ld\u0131",
+ "ongoruler": {
+  "b151_komit_insn": 108811974,
+  "b151_yasa_crc": "0x1b7443bd",
+  "b151_taban": "0x10718f48",
+  "b151_boyut": 9669,
+  "b152_yuruyus_basi": 108851468,
+  "b152_taban_ongoru": "0x10bb228d",
+  "b152_taban_hesap": "A(\u00e7izelge)=0x2271c188 \u2295 B(izden)=0x22cae305",
+  "b152_A": "0x2271c188",
+  "b152_B_kaynak": "v436u1 @108.656.157 (b151 y\u00fcr\u00fcy\u00fc\u015f\u00fc \u2212 1.108)",
+  "cizelge_ileri_b152_b159": {
+   "152": {
+    "adres": "0x1074860f",
+    "A": "0x2271c188",
+    "X": "0x65ca9f07",
+    "Y": "0x019f3ed7"
+   },
+   "153": {
+    "adres": "0x1074861b",
+    "A": "0x4c81c280",
+    "X": "0x6b9bb103",
+    "Y": "0x7ab2970b"
+   },
+   "154": {
+    "adres": "0x10748627",
+    "A": "0x403bed7b",
+    "X": "0x40ca6581",
+    "Y": "0x2d5da97a"
+   },
+   "155": {
+    "adres": "0x10748633",
+    "A": "0xd5d0dbde",
+    "X": "0xd280de6e",
+    "Y": "0xf6d0aac0"
+   },
+   "156": {
+    "adres": "0x1074863f",
+    "A": "0x92b85e76",
+    "X": "0x71497051",
+    "Y": "0xd706345f"
+   },
+   "157": {
+    "adres": "0x1074864b",
+    "A": "0x2fe91063",
+    "X": "0xdabc2ad6",
+    "Y": "0x9c5ef7ee"
+   },
+   "158": {
+    "adres": "0x10748657",
+    "A": "0xefc4f6d9",
+    "X": "0x82bae1ef",
+    "Y": "0xa28f0a3a"
+   },
+   "159": {
+    "adres": "0x10748663",
+    "A": "0x47eb586f",
+    "X": "0xc2e1c5d1",
+    "Y": "0x76c35a3e"
+   }
+  },
+  "y_kopru": "B_{k+1} = Y_k \u2295 (w_k \u2295 ROL(w_k,7)) \u2014 V436-2c/d kan\u0131t\u0131",
+  "on_birinci_capa": "v437u1 [101.0M,108.75M) \u2287 v436u1 tamam\u0131 \u2014 7.750.000 sat\u0131r",
+  "butce_v437": 109860000,
+  "butce_gerekce": "Y385/Y395: b151 komiti 108.811.944 + zincir 39.494 + b152 komiti en k\u00f6t\u00fc (rekor 59.653): 109.805.891 + pay"
+ },
+ "kaynak_sha_dll": "4bbc8e5c0eaf4d2fb1698525b9cae19e2fe01c4c80ccf0a6b63cb05d2169e7b8"
+}

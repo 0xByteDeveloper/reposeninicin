@@ -5368,3 +5368,14 @@ kaynaktan değil; yön hatası çözümü bozar).
 - DERS: lineer GF(2) yapılar (rotasyon-xor aileleri) tam matris
   eliminasyonu gerektirmez — yörünge yapısı koşulu ve çözümü doğrudan
   verir; tek-yörüngeli r'lerde koşul popcount(D) çift'e iner.
+
+## YÖNTEM Y408 — ÜRETİCİ-İŞÇİ BİRLİKTELİĞİ: AYNI İŞLEYİCİ, AYNI CEBİR (V437-2)
+w kökü (B-üretiminin son halkası) ECX_kolu işleyici sitesinde (0x10b6bd91)
+w = ~(p|q) olarak üretiliyor — işçi-kol değeri ECX_kolu = ~A&~B ile AYNI
+komut ailesi, AYNI sahneleme sitesi. MOB üretici zinciri (A⊕B taban
+üretimi) ve SING işçi grameri tek De Morgan/rotasyon cebirinin iki
+kullanımı. Analitik sonuç: iki kampanyanın modelleri birleştirilebilir —
+işçi-boru simülasyonu üretici w/p/q köklerini de üretebilir.
+- DERS: 'farklı' görünen iki üretim hattı aynı VM işleyicisini paylaşıyorsa
+  formül aileleri ortaktır; işleyici sitesi kimliği (eip) aile bağının
+  kanıtıdır.

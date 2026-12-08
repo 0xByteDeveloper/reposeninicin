@@ -1,0 +1,32 @@
+{
+ "tur": "V437 tamamlanma analizi (Katman 2 — Y375 etiketi)",
+ "katman_2": {
+  "MOB": {
+   "V436": 100.0,
+   "V437": 100.0,
+   "kazanim": "b151-b154 dört üç-eksen (yasa 154/154 · denklem 74/74 · zincir 42/42) + b155 zinciri · ON BİRİNCİ tam-band çapa 7.750.000/7.750.000 (altıncı kez önceki izin tamamı) · b151 komit ÖNCÜL birebir (konum 108.811.974 + crc 0x1b7443bd — ÜST ÜSTE ÜÇÜNCÜ tur) · b152 TABAN ÖNCÜL BİREBİR (0x10bb228d — ikinci koşu-öncesi taban) · A-çizelge 23/23 + ÖNCÜL 4/4 · RVA çevrimi 3/3 (seri 14/14) · w kökünün üretimi çözüldü: w = ~(p|q) — De Morgan birleşimi (ECX_kolu işleyici sitesi 0x10b6bd91)"
+  },
+  "SING": {
+   "V436": 90.0,
+   "V437": 90.5,
+   "kazanim": "w-üretimi ~(p|q): işçi-kol ailesiyle (ECX_kolu = ~A&~B) TAM özdeş yapı — üretici ve işçi aynı De Morgan cebirini paylaşıyor; kampanya sürüyor"
+  },
+  "GENEL": {
+   "V436": 96.0,
+   "V437": 96.2,
+   "formul": "MOB×0.6 + SING×0.4"
+  }
+ },
+ "kalan_basliklar": [
+  "payload (post-OEP, host EXE) — indirme 21. tur başlatıldı (429 beklentisi)",
+  "p/q kökleri (w-üretim girdileri) — derin VM durumu; boru simülasyonu",
+  "kampanya SING shard-0: 213/1303 · hit 0"
+ ],
+ "v438_onerisi": [
+  "b155 komit testi (denklem 110.082.122)",
+  "b156 TABAN ÖNCÜL testi (A_b156=0x92b85e76 ⊕ B_b156=0x92e22610 — v437u1 izinden üretildi → 0x105a7866)",
+  "p/q köklerinin soy ağacı (w-üretim girdileri)",
+  "ON İKİNCİ tam-band çapası (v438u1 ⊇ v437u1 tamamı — 8.860.000 satır)",
+  "kampanya sürdürme · indirme 22. tur"
+ ]
+}
