@@ -1,0 +1,633 @@
+{
+ "zaman": "2026-12-08 21:37:53",
+ "seri_dogrulama": "17/17",
+ "yeni_bantlar": [
+  {
+   "blok": 163,
+   "P": "0xbc380b10",
+   "Q": 20546,
+   "w": "0x43c7a4ad",
+   "yasalar": true
+  },
+  {
+   "blok": 164,
+   "P": "0x8c6767c9",
+   "Q": 0,
+   "w": "0x73989836",
+   "yasalar": true
+  },
+  {
+   "blok": 165,
+   "P": "0x95d004b0",
+   "Q": 6720,
+   "w": "0x6a2fe10f",
+   "yasalar": true
+  },
+  {
+   "blok": 166,
+   "P": "0x36c91680",
+   "Q": 8198,
+   "w": "0xc936c979",
+   "yasalar": true
+  },
+  {
+   "blok": 167,
+   "P": "0xedd8c704",
+   "Q": 16,
+   "w": "0x122738eb",
+   "yasalar": true
+  },
+  {
+   "blok": 168,
+   "P": "0x3f5090d2",
+   "Q": 1568,
+   "w": "0xc0af690d",
+   "yasalar": true
+  },
+  {
+   "blok": 169,
+   "P": "0xea000498",
+   "Q": 11079,
+   "w": "0x15ffd020",
+   "yasalar": true
+  },
+  {
+   "blok": 170,
+   "P": "0x48edc571",
+   "Q": 12,
+   "w": "0xb7123a82",
+   "yasalar": true
+  },
+  {
+   "blok": 171,
+   "P": "0x3dc58d00",
+   "Q": 192,
+   "w": "0xc23a723f",
+   "yasalar": true
+  },
+  {
+   "blok": 172,
+   "P": "0x88533088",
+   "Q": 71,
+   "w": "0x77accf30",
+   "yasalar": true
+  }
+ ],
+ "h1_aritmetik": [
+  {
+   "blok": 155,
+   "Q": 2825,
+   "g\u00f6vde": 20249,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde mod 2904",
+    "g\u00f6vde\u2212Q=17424"
+   ]
+  },
+  {
+   "blok": 156,
+   "Q": 56,
+   "g\u00f6vde": 126,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde mod 70",
+    "g\u00f6vde\u2212Q=70"
+   ]
+  },
+  {
+   "blok": 157,
+   "Q": 40937,
+   "g\u00f6vde": 40937,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde mod 40938",
+    "g\u00f6vde & 0xffff"
+   ]
+  },
+  {
+   "blok": 158,
+   "Q": 0,
+   "g\u00f6vde": 4,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde mod 2",
+    "g\u00f6vde >> 3",
+    "g\u00f6vde >> 4",
+    "g\u00f6vde >> 5",
+    "g\u00f6vde >> 6",
+    "g\u00f6vde >> 7",
+    "g\u00f6vde >> 8",
+    "g\u00f6vde >> 9",
+    "g\u00f6vde >> 10",
+    "g\u00f6vde >> 11",
+    "g\u00f6vde >> 12",
+    "g\u00f6vde >> 13",
+    "g\u00f6vde >> 14",
+    "g\u00f6vde >> 15",
+    "g\u00f6vde >> 16",
+    "g\u00f6vde & 0x1",
+    "g\u00f6vde & 0x3",
+    "g\u00f6vde\u2212Q=4"
+   ]
+  },
+  {
+   "blok": 159,
+   "Q": 2112,
+   "g\u00f6vde": 75852,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde mod 2458",
+    "g\u00f6vde\u2212Q=73740"
+   ]
+  },
+  {
+   "blok": 160,
+   "Q": 4289,
+   "g\u00f6vde": 13039,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde mod 4375",
+    "g\u00f6vde\u2212Q=8750"
+   ]
+  },
+  {
+   "blok": 161,
+   "Q": 25097,
+   "g\u00f6vde": 29385,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde\u2212Q=4288"
+   ]
+  },
+  {
+   "blok": 163,
+   "Q": 20546,
+   "g\u00f6vde": 28902,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde\u2212Q=8356"
+   ]
+  },
+  {
+   "blok": 164,
+   "Q": 0,
+   "g\u00f6vde": 4,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde mod 2",
+    "g\u00f6vde >> 3",
+    "g\u00f6vde >> 4",
+    "g\u00f6vde >> 5",
+    "g\u00f6vde >> 6",
+    "g\u00f6vde >> 7",
+    "g\u00f6vde >> 8",
+    "g\u00f6vde >> 9",
+    "g\u00f6vde >> 10",
+    "g\u00f6vde >> 11",
+    "g\u00f6vde >> 12",
+    "g\u00f6vde >> 13",
+    "g\u00f6vde >> 14",
+    "g\u00f6vde >> 15",
+    "g\u00f6vde >> 16",
+    "g\u00f6vde & 0x1",
+    "g\u00f6vde & 0x3",
+    "g\u00f6vde\u2212Q=4"
+   ]
+  },
+  {
+   "blok": 165,
+   "Q": 6720,
+   "g\u00f6vde": 15181,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde mod 8461",
+    "g\u00f6vde\u2212Q=8461"
+   ]
+  },
+  {
+   "blok": 166,
+   "Q": 8198,
+   "g\u00f6vde": 8479,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde\u2212Q=281"
+   ]
+  },
+  {
+   "blok": 167,
+   "Q": 16,
+   "g\u00f6vde": 83,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde mod 67",
+    "g\u00f6vde\u2212Q=67"
+   ]
+  },
+  {
+   "blok": 168,
+   "Q": 1568,
+   "g\u00f6vde": 1581,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde\u2212Q=13"
+   ]
+  },
+  {
+   "blok": 169,
+   "Q": 11079,
+   "g\u00f6vde": 11111,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde\u2212Q=32"
+   ]
+  },
+  {
+   "blok": 170,
+   "Q": 12,
+   "g\u00f6vde": 12,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde mod 13",
+    "g\u00f6vde & 0xf",
+    "g\u00f6vde & 0x1f",
+    "g\u00f6vde & 0x3f",
+    "g\u00f6vde & 0x7f",
+    "g\u00f6vde & 0xff",
+    "g\u00f6vde & 0x1ff",
+    "g\u00f6vde & 0x3ff",
+    "g\u00f6vde & 0x7ff",
+    "g\u00f6vde & 0xfff",
+    "g\u00f6vde & 0x1fff",
+    "g\u00f6vde & 0x3fff",
+    "g\u00f6vde & 0x7fff",
+    "g\u00f6vde & 0xffff"
+   ]
+  },
+  {
+   "blok": 171,
+   "Q": 192,
+   "g\u00f6vde": 717,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde mod 525",
+    "g\u00f6vde\u2212Q=525"
+   ]
+  },
+  {
+   "blok": 172,
+   "Q": 71,
+   "g\u00f6vde": 103,
+   "ba\u011flant\u0131lar": [
+    "g\u00f6vde\u2212Q=32"
+   ]
+  }
+ ],
+ "h2_bayt_sayimi": [
+  {
+   "blok": 155,
+   "Q": 2825,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 256,
+   "toplam16": 10272
+  },
+  {
+   "blok": 156,
+   "Q": 56,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 72,
+   "toplam16": 16638
+  },
+  {
+   "blok": 157,
+   "Q": 40937,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 256,
+   "toplam16": 48312
+  },
+  {
+   "blok": 158,
+   "Q": 0,
+   "eslesen_bayt_degerleri": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "tekil_bayt": 1,
+   "toplam16": 0
+  },
+  {
+   "blok": 159,
+   "Q": 2112,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 256,
+   "toplam16": 21756
+  },
+  {
+   "blok": 160,
+   "Q": 4289,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 256,
+   "toplam16": 47568
+  },
+  {
+   "blok": 161,
+   "Q": 25097,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 256,
+   "toplam16": 64574
+  },
+  {
+   "blok": 163,
+   "Q": 20546,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 256,
+   "toplam16": 57470
+  },
+  {
+   "blok": 164,
+   "Q": 0,
+   "eslesen_bayt_degerleri": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "tekil_bayt": 1,
+   "toplam16": 1020
+  },
+  {
+   "blok": 165,
+   "Q": 6720,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 256,
+   "toplam16": 18657
+  },
+  {
+   "blok": 166,
+   "Q": 8198,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 256,
+   "toplam16": 8919
+  },
+  {
+   "blok": 167,
+   "Q": 16,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 59,
+   "toplam16": 12134
+  },
+  {
+   "blok": 168,
+   "Q": 1568,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 246,
+   "toplam16": 9999
+  },
+  {
+   "blok": 169,
+   "Q": 11079,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 256,
+   "toplam16": 15214
+  },
+  {
+   "blok": 170,
+   "Q": 12,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 10,
+   "toplam16": 1199
+  },
+  {
+   "blok": 171,
+   "Q": 192,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 174,
+   "toplam16": 32166
+  },
+  {
+   "blok": 172,
+   "Q": 71,
+   "eslesen_bayt_degerleri": [],
+   "tekil_bayt": 64,
+   "toplam16": 14383
+  }
+ ],
+ "h4_p_kokeni": [
+  {
+   "blok": 155,
+   "P": "0xbfb70006",
+   "P^Y": "0x4967aac6",
+   "Q": 2825,
+   "iliskiler": null
+  },
+  {
+   "blok": 156,
+   "P": "0x5b47e801",
+   "P^Y": "0x8c41dc5e",
+   "Q": 56,
+   "iliskiler": null
+  },
+  {
+   "blok": 157,
+   "P": "0xa1a56012",
+   "P^Y": "0x3dfb97fc",
+   "Q": 40937,
+   "iliskiler": null
+  },
+  {
+   "blok": 158,
+   "P": "0xa28f0a3a",
+   "P^Y": "0x0",
+   "Q": 0,
+   "iliskiler": null
+  },
+  {
+   "blok": 159,
+   "P": "0x8f881112",
+   "P^Y": "0xf94b4b2c",
+   "Q": 2112,
+   "iliskiler": null
+  },
+  {
+   "blok": 160,
+   "P": "0x30f1cc00",
+   "P^Y": "0x14989f66",
+   "Q": 4289,
+   "iliskiler": null
+  },
+  {
+   "blok": 161,
+   "P": "0x1ab60922",
+   "P^Y": "0x7940b463",
+   "Q": 25097,
+   "iliskiler": null
+  },
+  {
+   "blok": 163,
+   "P": "0xbc380b10",
+   "P^Y": "0xc4e54165",
+   "Q": 20546,
+   "iliskiler": null
+  },
+  {
+   "blok": 164,
+   "P": "0x8c6767c9",
+   "P^Y": "0xdebb20e3",
+   "Q": 0,
+   "iliskiler": null
+  },
+  {
+   "blok": 165,
+   "P": "0x95d004b0",
+   "P^Y": "0xb3953d75",
+   "Q": 6720,
+   "iliskiler": null
+  },
+  {
+   "blok": 166,
+   "P": "0x36c91680",
+   "P^Y": "0x5c7bcbf9",
+   "Q": 8198,
+   "iliskiler": null
+  },
+  {
+   "blok": 167,
+   "P": "0xedd8c704",
+   "P^Y": "0xb0e0314a",
+   "Q": 16,
+   "iliskiler": null
+  },
+  {
+   "blok": 168,
+   "P": "0x3f5090d2",
+   "P^Y": "0x7d565606",
+   "Q": 1568,
+   "iliskiler": null
+  },
+  {
+   "blok": 169,
+   "P": "0xea000498",
+   "P^Y": "0x9a2c6fb9",
+   "Q": 11079,
+   "iliskiler": null
+  },
+  {
+   "blok": 170,
+   "P": "0x48edc571",
+   "P^Y": "0x6928cdcd",
+   "Q": 12,
+   "iliskiler": null
+  },
+  {
+   "blok": 171,
+   "P": "0x3dc58d00",
+   "P^Y": "0x519a4493",
+   "Q": 192,
+   "iliskiler": null
+  },
+  {
+   "blok": 172,
+   "P": "0x88533088",
+   "P^Y": "0x14cb5b16",
+   "Q": 71,
+   "iliskiler": null
+  }
+ ],
+ "birlesik_seri": [
+  {
+   "blok": 155,
+   "P": "0xbfb70006",
+   "Q": 2825,
+   "w": "0x4048f4f0"
+  },
+  {
+   "blok": 156,
+   "P": "0x5b47e801",
+   "Q": 56,
+   "w": "0xa4b817c6"
+  },
+  {
+   "blok": 157,
+   "P": "0xa1a56012",
+   "Q": 40937,
+   "w": "0x5e5a0004"
+  },
+  {
+   "blok": 158,
+   "P": "0xa28f0a3a",
+   "Q": 0,
+   "w": "0x5d70f5c5"
+  },
+  {
+   "blok": 159,
+   "P": "0x8f881112",
+   "Q": 2112,
+   "w": "0x7077e6ad"
+  },
+  {
+   "blok": 160,
+   "P": "0x30f1cc00",
+   "Q": 4289,
+   "w": "0xcf0e233e"
+  },
+  {
+   "blok": 161,
+   "P": "0x1ab60922",
+   "Q": 25097,
+   "w": "0xe54994d4"
+  },
+  {
+   "blok": 163,
+   "P": "0xbc380b10",
+   "Q": 20546,
+   "w": "0x43c7a4ad"
+  },
+  {
+   "blok": 164,
+   "P": "0x8c6767c9",
+   "Q": 0,
+   "w": "0x73989836"
+  },
+  {
+   "blok": 165,
+   "P": "0x95d004b0",
+   "Q": 6720,
+   "w": "0x6a2fe10f"
+  },
+  {
+   "blok": 166,
+   "P": "0x36c91680",
+   "Q": 8198,
+   "w": "0xc936c979"
+  },
+  {
+   "blok": 167,
+   "P": "0xedd8c704",
+   "Q": 16,
+   "w": "0x122738eb"
+  },
+  {
+   "blok": 168,
+   "P": "0x3f5090d2",
+   "Q": 1568,
+   "w": "0xc0af690d"
+  },
+  {
+   "blok": 169,
+   "P": "0xea000498",
+   "Q": 11079,
+   "w": "0x15ffd020"
+  },
+  {
+   "blok": 170,
+   "P": "0x48edc571",
+   "Q": 12,
+   "w": "0xb7123a82"
+  },
+  {
+   "blok": 171,
+   "P": "0x3dc58d00",
+   "Q": 192,
+   "w": "0xc23a723f"
+  },
+  {
+   "blok": 172,
+   "P": "0x88533088",
+   "Q": 71,
+   "w": "0x77accf30"
+  }
+ ]
+}
