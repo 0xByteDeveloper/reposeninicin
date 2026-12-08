@@ -5379,3 +5379,36 @@ işçi-boru simülasyonu üretici w/p/q köklerini de üretebilir.
 - DERS: 'farklı' görünen iki üretim hattı aynı VM işleyicisini paylaşıyorsa
   formül aileleri ortaktır; işleyici sitesi kimliği (eip) aile bağının
   kanıtıdır.
+
+## YÖNTEM Y409 — ÜÇ KAYNAKLI ÜÇGENLEME: İZ + YAZMA GÜNLÜĞÜ + STATİK ÇÖZÜMLEME (V438-2)
+w üretim penceresi ilk okumada YANLIŞ çözümlendi (PRE-state zinciri
+karıştırıldı: 'mov ecx,[ebp]' sonucu ancak SONRAKİ satırda görünür).
+Kurtarıcı protokol: (1) statik çözümleme (capstone) komutları ve operand
+ofsetlerini KESİN verir; (2) yazma günlüğü yuva değerlerini bağımsız
+verir; (3) iz PRE-state satırları yükleme-sonrası değerleri verir. Üçü
+çakışmadan yapısal iddia yazılır — tek kaynakla yazılan formül (V437-2'nin
+p/q okuması da) ancak üçgenlemeyle güvenli olur.
+- DERS: yazmaç kökeni sorusunda iz tek başına yetmez — komutun ne olduğunu
+  statikten, bellekteki değeri günlükten, geçişi izden oku; üçü aynı
+  değere işaret etmedikçe iddia yazma.
+
+## YÖNTEM Y410 — DE MORGAN ÜRETİMİNİN ARİTMETİK KİMLİĞİ: P⊥Q BÖLÜŞÜMÜ (V438-2)
+w = ~(P|Q) üretim girdilerinde P⊥Q (bit-ayrık) saptandı (5/5) — bu,
+formülü ~w = P + Q ARİTMETİK TOPLAMINA dönüştürür. Ayrıklık testi tek
+AND işlemidir; sayısal olarak her olayda doğrulanır. Bölüşüm yapısı:
+P tam-32-bit 'payload', Q küçük tamsayı (0-40937) — Q örneklerinde gövde
+boyutu birebir çıktı (b157), P örneklerinde çizelge Y (b158, Q=0'da).
+- DERS: Boole formülü görünen üretimlerde girdi AYRIKLIĞINI test et —
+  ayrıksa üretim aritmetik bölüşümdür ve girdi sınıfları (payload/meta)
+  köken ipucu verir; boolean⇄aritmetik çifte kimlik kapıdır.
+
+## YÖNTEM Y411 — DEDICATED RÖLE VE SABİT ÜRETİM-ZAMANI OFSETLERİ (V438-2)
+P ve Q yuvalarına YALNIZCA tek tek röle siteleri yazıyor (P←0x1057cd42,
+Q←0x10b44d93 — 4/4); w sahnelenmesi yürüyüş−4.590'da SABİT (4/4). B'nin
+üretimi yürüyüş−1.108'de (Y405). VM'in zaman-kampusu sabit ofsetli
+üretim hattına sahip: her değerin NE ZAMAN ve HANGİ SİTEDEN üretildiği
+tekil.
+- DERS: 'hangi site yazar' sorusu yazma günlüğünde eip gruplamasıyla tek
+  geçişte cevaplanır; site tekliği (dedicated relay) köken sınıflandır-
+  masının en ucuz kanıtıdır. Sabit ofsetler öngörü ufuklarını (Y405)
+  mekanik olarak genişletir.

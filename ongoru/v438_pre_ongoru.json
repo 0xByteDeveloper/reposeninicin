@@ -1,0 +1,103 @@
+{
+ "yazim_zamani": "2026-12-08 19:49:18",
+ "epok": 1796759358.472426,
+ "disiplin": "Y398 \u2014 v438u1 izi OKUNMADAN yaz\u0131ld\u0131 (v437u1 izi okundu)",
+ "temel_kayitlar": {
+  "b155_yuruyus": 109758173,
+  "b155_taban": "0x1075309d",
+  "b155_govde": 20249,
+  "b155_cizelge": {
+   "A": "0xd5d0dbde",
+   "X": "0xd280de6e",
+   "Y": "0xf6d0aac0"
+  },
+  "b156_B_uretim": {
+   "insn": 109757066,
+   "B": "0x92e22610",
+   "P": "0x6d7ff9ef",
+   "Q": "0xff9ddfff"
+  },
+  "w_b155_uretim": {
+   "kaynak": "shld @0x1061be48 (V436-2d)",
+   "w": "0x4048f4f0",
+   "r": 7,
+   "insn": 109754641,
+   "y407_cozum": {
+    "w": "0x4048f4f0",
+    "r": 7,
+    "aday_ile_uyum": true
+   }
+  },
+  "y_kopru_dogrulama": {
+   "beklenen": "0x92e22610",
+   "gercek_B_b156": "0x92e22610",
+   "uyum": true
+  }
+ },
+ "ongoruler": {
+  "b155_komit_insn": 110082162,
+  "b155_yasa_crc": "0xb6985e30",
+  "b155_taban": "0x1075309d",
+  "b155_boyut": 20249,
+  "b156_yuruyus_basi": 110121656,
+  "b156_taban_ongoru": "0x105a7866",
+  "b156_taban_hesap": "A(\u00e7izelge)=0x92b85e76 \u2295 B(v437u1 izinden)=0x92e22610",
+  "b157_not": "ko\u015fu-\u00f6ncesi bilinemez \u2014 B_b157 v438u1 izinde \u00fcretilir (Y405 ufuk s\u0131n\u0131r\u0131); ko\u015fu-i\u00e7i \u00f6ng\u00f6r\u00fc olarak test edilir",
+  "cizelge_ileri_b156_b163": {
+   "156": {
+    "adres": "0x1074863f",
+    "A": "0x92b85e76",
+    "X": "0x71497051",
+    "Y": "0xd706345f"
+   },
+   "157": {
+    "adres": "0x1074864b",
+    "A": "0x2fe91063",
+    "X": "0xdabc2ad6",
+    "Y": "0x9c5ef7ee"
+   },
+   "158": {
+    "adres": "0x10748657",
+    "A": "0xefc4f6d9",
+    "X": "0x82bae1ef",
+    "Y": "0xa28f0a3a"
+   },
+   "159": {
+    "adres": "0x10748663",
+    "A": "0x47eb586f",
+    "X": "0xc2e1c5d1",
+    "Y": "0x76c35a3e"
+   },
+   "160": {
+    "adres": "0x1074866f",
+    "A": "0x3d2ce396",
+    "X": "0xa39e2ecc",
+    "Y": "0x24695366"
+   },
+   "161": {
+    "adres": "0x1074867b",
+    "A": "0x6ccbe345",
+    "X": "0x3bcae105",
+    "Y": "0x63f6bd41"
+   },
+   "162": {
+    "adres": "0x10748687",
+    "A": "0x22cef992",
+    "X": "0x3a1b1814",
+    "Y": "0x8ed82193"
+   },
+   "163": {
+    "adres": "0x10748693",
+    "A": "0x11918758",
+    "X": "0x9687ff4e",
+    "Y": "0x78dd4a75"
+   }
+  },
+  "y_kopru": "B_{k+1} = Y_k \u2295 (w_k \u2295 ROL(w_k,7)) \u2014 V436-2c/d + bu dosya",
+  "w_koku": "w = ~(p|q) \u2014 V437-2 + bu dosyada yeniden do\u011fruland\u0131",
+  "on_ikinci_capa": "v438u1 [101.0M,109.86M) \u2287 v437u1 tamam\u0131 \u2014 8.860.000 sat\u0131r",
+  "butce_v438": 111130000,
+  "butce_gerekce": "Y385/Y395: b155 komiti 110.082.162 + zincir 39.494 + b156 komiti en k\u00f6t\u00fc (rekor g\u00f6vde 59.653): 111.076.109 + pay 53.891"
+ },
+ "kaynak_sha_dll": "4bbc8e5c0eaf4d2fb1698525b9cae19e2fe01c4c80ccf0a6b63cb05d2169e7b8"
+}
