@@ -10,7 +10,7 @@
   "SING": {
    "V432": 86.5,
    "V433": 88.0,
-   "kazanim": "işçi MİNİMAL GRAMER: 46/46 kaçak imza ≤3 sabitle kapandı (veri-bağımlı sınıf BOŞ) · sabit sözlüğü 16 değer · BL-hipotezi yanlış-eşleşme tabanıyla reddedildi · V432 kalıntısı \"~73 veri-bağımlı aday\" çözüldü (çok-sabitli ailelermiş) — bayt grameri aile-düzeyinde TAM"
+   "kazanim": "işçi MİNİMAL GRAMER: 46/46 kaçak imza ≤3 sabitle kapandı (veri-bağımlı sınıf BOŞ) · sabit sözlüğü 25 değer · BL-hipotezi yanlış-eşleşme tabanıyla reddedildi · V432 kalıntısı \"~73 veri-bağımlı aday\" çözüldü (çok-sabitli ailelermiş) — bayt grameri aile-düzeyinde TAM"
   },
   "GENEL": {
    "V432": 92.8,
@@ -20,7 +20,7 @@
  },
  "kalan_basliklar": [
   "payload (post-OEP, host EXE) — ağırlık ~%20 (MOB) · ~%23 (SING); indirme 19. tur da 429 (üç şema)",
-  "işçi sabitlerinin fetch-kökeni: dword akışından sabit üretimin kapalı formu (16-sabit sözlüğünün türetimi)",
+  "işçi sabitlerinin fetch-kökeni: dword akışından sabit üretimin kapalı formu (25-sabit sözlüğünün türetimi)",
   "üretici A/B novelty kökü: boru girdisi [EDI] kaynağı + OR-pay bileşenlerinin izi (0x1055ec91 girdileri)",
   "kampanya SING shard-0: 212/1303 (ağır birim — CPU paylaşımı), hit 0"
  ],
@@ -30,7 +30,7 @@
  },
  "v434_onerisi": [
   "b136 komit testi — bütçe 106,12M (Y385 üst-seviye, yeni rekor gövde 45.024: b136 komiti ≤105.339.665 + zincir 39.494 + b137 komiti en kötü 720.389) — tek koşuda 3-6 döngü",
-  "işçi: 16-sabit sözlüğünün dword-akış türetimi (sabitlerin fetch kökeni)",
+  "işçi: 25-sabit sözlüğünün dword-akış türetimi (sabitlerin fetch kökeni)",
   "üretici: [EDI] boru girdisi + OR-pay kaynaklarının kök izi",
   "kampanya sürdürme · indirme 20. tur"
  ]

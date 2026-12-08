@@ -17,26 +17,30 @@
  "b134_b136_bonus": {
   "dongu_sayisi": 3,
   "b134": {
-   "yuruyus": 104051318, "taban": "0x10bf8e87", "boyut": 29717,
-   "commit": 104526795, "uc_eksen": "TAM (yasa 134/134 · denklem 54/54 · zincir 19/19)"
+   "yuruyus": 104051318,
+   "taban": "0x10bf8e87",
+   "boyut": 29717,
+   "commit": 104526795,
+   "uc_eksen": "TAM (yasa 134/134 · denklem 54/54 · zincir 19/19)"
   },
   "b135": {
-   "yuruyus": 104566289, "taban": "0x107497fe", "boyut": 843,
-   "commit": 104579782, "uc_eksen": "TAM (yasa 135/135 · denklem 55/55 · zincir 20/20)"
+   "yuruyus": 104566289,
+   "taban": "0x107497fe",
+   "boyut": 843,
+   "commit": 104579782,
+   "uc_eksen": "TAM (yasa 135/135 · denklem 55/55 · zincir 20/20)"
   },
   "b136": {
-   "yuruyus": 104619276, "taban": "0x1060f327", "boyut": 45024,
-   "zincir": "21/21 (+0) — yürüyüş GÖRÜLDÜ; komit bütçe dışı "
-             "(104.619.276 + 16×45.024 + 5 = 105.339.665 > 105.150.000)",
-   "not": "YENİ REKOR gövde 45.024 bayt (b120'nin 42.737'sini geçti) — "
-          "Y385 üst-seviye bütçe formülünün girdisi güncellendi"
+   "yuruyus": 104619276,
+   "taban": "0x1060f327",
+   "boyut": 45024,
+   "zincir": "21/21 (+0) — yürüyüş GÖRÜLDÜ; komit bütçe dışı (104.619.276 + 16×45.024 + 5 = 105.339.665 > 105.150.000)",
+   "not": "YENİ REKOR gövde 45.024 bayt (b120'nin 42.737'sini geçti) — Y385 üst-seviye bütçe formülünün girdisi güncellendi"
   },
-  "ders": "Y385 üst-seviye: bütçe 105,15M → 1 koşu = 3 tam üç-eksen + 1 zincir "
-          "(b136) — toplamda b133-b136 arası 4 zincir boşluğu"
+  "ders": "Y385 üst-seviye: bütçe 105,15M → 1 koşu = 3 tam üç-eksen + 1 zincir (b136) — toplamda b133-b136 arası 4 zincir boşluğu"
  },
  "yedinci_capa": {
-  "ham_iz_tamband": "2.700.000/2.700.000 satır birebir [101.0M, 103.7M) — "
-                    "önceki izin (v432u1) TAMAMI",
+  "ham_iz_tamband": "2.700.000/2.700.000 satır birebir [101.0M, 103.7M) — önceki izin (v432u1) TAMAMI",
   "ozel": "üst üste İKİNCİ kez 'önceki izin tamamı' tam-band çapası — tarihte ilk",
   "olay_capalari": "yazma/okuma/rdtsc/keylog önek birebir (4/4)",
   "iz": "4.150.000 satır · Δ≠1 = 0"
@@ -50,49 +54,27 @@
   ],
   "A_tanimi": "[EBP]_eski (KOL-AND okumasındaki değer)",
   "B_tanimi": "[EBP+4]_eski",
-  "komut_zinciri_eax_kolu": "not ecx (0x10bb16ff) → [junk ×3] → not eax "
-                            "(0x10bb170d) → and ecx,eax (0x10bb1711) → jmp "
-                            "(0x10bb1713) → mov [ebp+4],ecx (0x10bbb5fa) — "
-                            "KOL-AND zincirinin NOT'suz ikizi",
-  "dogrulama": "14/14 eski bant (V432-2c) + 17/17 yeni koşu bandı (v433u1: "
-               "b119-b136) — kümulatif 18 benzersiz bant TAM",
+  "komut_zinciri_eax_kolu": "not ecx (0x10bb16ff) → [junk ×3] → not eax (0x10bb170d) → and ecx,eax (0x10bb1711) → jmp (0x10bb1713) → mov [ebp+4],ecx (0x10bbb5fa) — KOL-AND zincirinin NOT'suz ikizi",
+  "dogrulama": "14/14 eski bant (V432-2c) + 17/17 yeni koşu bandı (v433u1: b119-b136) — kümulatif 18 benzersiz bant TAM",
   "imza_sira": "EAX < ECX < RVA < CRC < TABAN — 17/17 yeni bantta da TAM"
  },
  "ab_kaynak_zinciri": {
-  "A": "V431 dword borusunun çıktısı (parmak izi 10/10: fetch [EDI] → f^EBX → "
-       "+imm → rol1/inc/not/ror1 → EBX^=tohum) → mov ecx,[edx] @0x10561fc9 → "
-       "mov [ebp],ecx @0x10561fd2 → fetch 0x2f7a90 → mov [ebp],edx "
-       "@0x1074f28d — her döngüde TAZE",
-  "B": "OR-pay bileşimi (or eax,ecx @0x1055ec91 → mov [ebp+4],eax "
-       "@0x1055ec98) — ÖNCEKİ döngünün GAP'ında üretilir (yürüyüş−1.104), "
-       "8 komutluk yığın rölesiyle (0x1059f944→0x10b66be2) 0x2f7a68'e "
-       "taşınır → fetch → mov [ebp],edx @0x105d6303",
-  "anlam": "RVA = A⊕B: her döngünün tabanı, taze boru çıktısı ile önceki "
-           "döngüden taşınan payın XOR'u — ZİNCİRLİ-İKİLİ-PAY (chained "
-           "two-share) yapısı",
-  "fetch_kopru": "28/28 slot değeri daha önce okunan (fetch) değer — "
-                 "üretici durum makinesi tamamen fetch akışından besleniyor"
+  "A": "V431 dword borusunun çıktısı (parmak izi 10/10: fetch [EDI] → f^EBX → +imm → rol1/inc/not/ror1 → EBX^=tohum) → mov ecx,[edx] @0x10561fc9 → mov [ebp],ecx @0x10561fd2 → fetch 0x2f7a90 → mov [ebp],edx @0x1074f28d — her döngüde TAZE",
+  "B": "OR-pay bileşimi (or eax,ecx @0x1055ec91 → mov [ebp+4],eax @0x1055ec98) — ÖNCEKİ döngünün GAP'ında üretilir (yürüyüş−1.104), 8 komutluk yığın rölesiyle (0x1059f944→0x10b66be2) 0x2f7a68'e taşınır → fetch → mov [ebp],edx @0x105d6303",
+  "anlam": "RVA = A⊕B: her döngünün tabanı, taze boru çıktısı ile önceki döngüden taşınan payın XOR'u — ZİNCİRLİ-İKİLİ-PAY (chained two-share) yapısı",
+  "fetch_kopru": "28/28 slot değeri daha önce okunan (fetch) değer — üretici durum makinesi tamamen fetch akışından besleniyor"
  },
  "isci_minimal_gramer": {
-  "yontem": "aday başına geçerli-C kümesi (boru üç-adım: x → x−1 → (x−1)^C → "
-            "((x−1)^C)−1) + imza-düzeyi aç-gözlü küme-örtüsü",
-  "sonuc": "46/46 kaçak imza ≤3 sabitle KAPANIYOR (|G|=1: 6 · |G|=2: 31 · "
-           "|G|=3: 9) — ≥7 sabit gerektiren (veri-bağımlı) imza YOK",
-  "sabit_sozlugu": "16 değer; ilk dördü (0x48/0x03/0x01/0x00) 95 dilimin "
-                   "67'sini kapsıyor",
-  "kod_kokeni": "sabitler gövde kod-anlık-değeri DEĞİL (4/95) → fetch edilen "
-                "dword akışından (aile-kararlı veri) — V431 rolling-key "
-                "birleşimiyle tutarlı",
-  "bl_hipotezi": "REDDEDİLDİ — BL-türev korelasyonu 94/504 < %31 yanlış-"
-                 "eşleşme tabanı (gürültü)",
-  "v432_kalinti_cozumu": "'~73 veri-bağımlı aday' → çok-sabitli ailelermiş; "
-                         "veri-bağımlılık YOK",
-  "isci_modeli_v4": "120 aile = 59 TAM + 46 kaçak (hepsi ≤3 sabitle kapalı) "
-                    "+ 15 yapısal — bayt grameri AİLE-DÜZEYİNDE TAM"
+  "yontem": "aday başına geçerli-C kümesi (boru üç-adım: x → x−1 → (x−1)^C → ((x−1)^C)−1) + imza-düzeyi aç-gözlü küme-örtüsü",
+  "sonuc": "46/46 kaçak imza ≤3 sabitle KAPANIYOR (|G|=1: 6 · |G|=2: 31 · |G|=3: 9) — ≥7 sabit gerektiren (veri-bağımlı) imza YOK",
+  "sabit_sozlugu": "25 değer; ilk dördü (0x48/0x03/0x01/0x00) 95 dilimin 67'sini kapsıyor; kuyruk 21 tekil sabit (her biri 1-3 imzada)",
+  "kod_kokeni": "sabitler gövde kod-anlık-değeri DEĞİL (4/95) → fetch edilen dword akışından (aile-kararlı veri) — V431 rolling-key birleşimiyle tutarlı",
+  "bl_hipotezi": "REDDEDİLDİ — BL-türev korelasyonu 94/504 < %31 yanlış-eşleşme tabanı (gürültü)",
+  "v432_kalinti_cozumu": "'~73 veri-bağımlı aday' → çok-sabitli ailelermiş; veri-bağımlılık YOK",
+  "isci_modeli_v4": "120 aile = 59 TAM + 46 kaçak (hepsi ≤3 sabitle kapalı) + 15 yapısal — bayt grameri AİLE-DÜZEYİNDE TAM"
  },
  "v433_ongorusu_v434": {
-  "b136_komit": "≤ 104.619.276 + 16×45.024 + 5 = 105.339.665 (yeni rekor "
-                "gövde ile üst-seviye)",
+  "b136_komit": "≤ 104.619.276 + 16×45.024 + 5 = 105.339.665 (yeni rekor gövde ile üst-seviye)",
   "b137_yuruyus": "b136 komiti + 39.494",
   "b137_komit": "≤ b137 yürüyüş + 720.389 → Y385 üst-seviye bütçe 106.12M",
   "test": "v434u1 — b136 komit keşfi + b137+ zincirleri (tek koşuda 3-6 döngü)"

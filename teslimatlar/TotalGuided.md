@@ -1951,7 +1951,7 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
 
 ### V433-3 — İŞÇİ MİNİMAL GRAMER: AİLE-DÜZEYİNDE KAPANIŞ (Y397)
 - 46/46 kaçak imza ≤3 sabitle KAPALI (|G|=1:6 · 2:31 · 3:9) — veri-
-  bağımlı imza YOK; sabit sözlüğü 16 değer (0x48/0x03/0x01/0x00 → 67/95).
+  bağımlı imza YOK; sabit sözlüğü 25 değer (0x48/0x03/0x01/0x00 → 67/95; kuyruk 21 tekil).
 - Sabitler kod-anlık-değeri değil (4/95) → fetch dword akışından.
 - BL-hipotezi reddedildi (94/504 < %31 taban). '~73 veri-bağımlı aday'
   → çok-sabitli ailelermiş. İşçi v4: 59+46(100%)+15.

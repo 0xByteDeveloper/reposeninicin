@@ -47,8 +47,8 @@ koşu bandı = 18 benzersiz bant TAM** (b133-b136 taze doğrulama).
 ### İŞÇİ MİNİMAL GRAMER — BAYT BORUSU AİLE-DÜZEYİNDE KAPANDI (V433-3 / Y397)
 - **46/46 kaçak imza ≤3 sabitle kapanıyor** (|G|=1: 6 · |G|=2: 31 ·
   |G|=3: 9 — aç-gözlü küme-örtüsü); **veri-bağımlı (≥7 sabit) imza YOK**.
-- Sabit sözlüğü 16 değer; 0x48/0x03/0x01/0x00 ilk dördü 95 dilimin
-  67'sini kapsıyor. Sabitler gövde kod-anlık-değeri değil (4/95) →
+- Sabit sözlüğü 25 değer; ilk dördü (0x48/0x03/0x01/0x00) 95 dilimin
+  67'sini kapsıyor; kuyruk 21 tekil sabit (1-3 imzada). Sabitler gövde kod-anlık-değeri değil (4/95) →
   **fetch edilen dword akışından** (aile-kararlı — V431 rolling-key
   birleşimiyle tutarlı).
 - BL-türev hipotezi **reddedildi** (94/504 < %31 yanlış-eşleşme tabanı).
