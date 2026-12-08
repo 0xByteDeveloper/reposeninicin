@@ -1,0 +1,96 @@
+{
+ "yazim_zamani": "2026-12-08 20:26:55",
+ "epok": 1796761615.6286702,
+ "disiplin": "Y398 \u2014 v439u1 izi OKUNMADAN yaz\u0131ld\u0131 (v438u1 izi okundu)",
+ "temel_kayitlar": {
+  "b159_yuruyus": 110897225,
+  "b159_taban": "0x106e453e",
+  "b159_govde": 75852,
+  "b159_cizelge": {
+   "A": "0x47eb586f",
+   "X": "0xc2e1c5d1",
+   "Y": "0x76c35a3e"
+  },
+  "b160_B_uretim": {
+   "insn": 110896118,
+   "B": "0x3d47ea2b"
+  },
+  "w_b159_uretim": {
+   "kaynak": "shld @0x1061be48",
+   "w": "0x7077e6ad",
+   "r": 7,
+   "insn": 110893693
+  },
+  "y407_cozum": {
+   "w": "0x8f881952",
+   "r": 7,
+   "aday_ile_uyum": true
+  }
+ },
+ "ongoruler": {
+  "b159_komit_insn": 112110862,
+  "b159_yasa_crc": "0x06b4bc93",
+  "b159_taban": "0x106e453e",
+  "b159_boyut": 75852,
+  "b160_yuruyus_basi": 112150356,
+  "b160_taban_ongoru": "0x106b09bd",
+  "b160_taban_hesap": "A(\u00e7izelge)=0x3d2ce396 \u2295 B(v438u1 izinden)=0x3d47ea2b",
+  "b161_not": "ko\u015fu-\u00f6ncesi bilinemez \u2014 B_b161 v439u1 izinde \u00fcretilir (Y405 ufuk s\u0131n\u0131r\u0131); ko\u015fu-i\u00e7i \u00f6ng\u00f6r\u00fc olarak test edilir",
+  "cizelge_ileri_b160_b167": {
+   "160": {
+    "adres": "0x1074866f",
+    "A": "0x3d2ce396",
+    "X": "0xa39e2ecc",
+    "Y": "0x24695366"
+   },
+   "161": {
+    "adres": "0x1074867b",
+    "A": "0x6ccbe345",
+    "X": "0x3bcae105",
+    "Y": "0x63f6bd41"
+   },
+   "162": {
+    "adres": "0x10748687",
+    "A": "0x22cef992",
+    "X": "0x3a1b1814",
+    "Y": "0x8ed82193"
+   },
+   "163": {
+    "adres": "0x10748693",
+    "A": "0x11918758",
+    "X": "0x9687ff4e",
+    "Y": "0x78dd4a75"
+   },
+   "164": {
+    "adres": "0x1074869f",
+    "A": "0xd873b5a5",
+    "X": "0x64e73134",
+    "Y": "0x52dc472a"
+   },
+   "165": {
+    "adres": "0x107486ab",
+    "A": "0xedbe8967",
+    "X": "0x84d464f9",
+    "Y": "0x264539c5"
+   },
+   "166": {
+    "adres": "0x107486b7",
+    "A": "0x5b278d02",
+    "X": "0xcd924ccf",
+    "Y": "0x6ab2dd79"
+   },
+   "167": {
+    "adres": "0x107486c3",
+    "A": "0x38909489",
+    "X": "0x70244e22",
+    "Y": "0x5d38f64e"
+   }
+  },
+  "y_kopru": "B_{k+1} = Y_k \u2295 (w_k \u2295 ROL(w_k,7)) \u2014 V436-2c/d + V438 PRE",
+  "pq_yasalari": "w = ~(P|Q) \u00b7 P\u22a5Q \u00b7 ~w = P+Q \u00b7 sahneleme=y\u00fcr\u00fcy\u00fc\u015f\u22124590 (V438-2)",
+  "on_ucuncu_capa": "v439u1 [101.0M,111.13M) \u2287 v438u1 tamam\u0131 \u2014 10.130.000 sat\u0131r",
+  "butce_v439": 113420000,
+  "butce_gerekce": "Y385/Y395: b159 komiti 112.110.862 + zincir 39.494 + b160 komiti en k\u00f6t\u00fc (rekor g\u00f6vde 75.852): 113.363.993 + pay 56.007"
+ },
+ "kaynak_sha_dll": "4bbc8e5c0eaf4d2fb1698525b9cae19e2fe01c4c80ccf0a6b63cb05d2169e7b8"
+}

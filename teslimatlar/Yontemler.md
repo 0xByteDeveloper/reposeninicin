@@ -5412,3 +5412,23 @@ tekil.
   geçişte cevaplanır; site tekliği (dedicated relay) köken sınıflandır-
   masının en ucuz kanıtıdır. Sabit ofsetler öngörü ufuklarını (Y405)
   mekanik olarak genişletir.
+
+## YÖNTEM Y412 — YASA SERİLEŞTİRME: İKİ İZ ARASI KESİNTİSİZLİK (V439-2)
+P⊥Q ve ~w=P+Q yasaları önce 5/5 (tek iz) idi; yeni izle 8/8 oldu. Yasa
+iddiaları tek-iz örneklemiyle ilan edilir ama KANIT serisi ikinci izle
+kesintisiz uzadığında tamamlınır — aynı VM deterministik olduğundan iki
+iz aslında aynı yürüyüşün örtüşen penceresidir: seri uzatma, determinizm
+çapasının (tam-band) yan ürünüdür ve bedava kanıt gücü sağlar.
+- DERS: yeni koşu planlanırken mevcut yasa doğrulamalarını otomatik
+  genişlet — pencere örtüşmesi sayesinde kanıt serisi koşu başına büyür;
+  ayrı analiz yazmaya gerek yok, mevcut betiğin seri listesine yeni
+  örnekleri eklemek yeter.
+
+## YÖNTEM Y413 — TEK-YÖRÜNGE DENKLEMİNİN İKİ KÖKÜ: TÜMLEYEN ÇİFTİ (V439-PRE)
+w ⊕ ROL(w,7) = D tek yörüngeli (r=7, gcd=1) olduğundan tam olarak iki
+kökü vardır: w ve ~w. Y407 kurucu çözümü ilkini (serbest bit=0) verir;
+izden (shld) görülen değer ikincisi olabilir. 'Çifte-yol doğrulaması'
+bunun için TÜMLEYEN karşılaştırması içermelidir: cozum ∈ {w_iz, ~w_iz}.
+- DERS: rotasyon-farkı denklemlerinde çözüm-kök sayısı yörünge yapısından
+  gelir (2^yörünge); iz-karşılaştırması tüm kök kümesiyle yapılır — tek
+  köke eşitlik aramak yanlış negatif üretir.

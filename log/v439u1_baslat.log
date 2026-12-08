@@ -1,0 +1,8 @@
+KOSU: v439u1 — b159 komit + b160 taban öncülü (bütçe 113,42M, iz #101,0M'den, UZA0=0) 20:27:21
+bitti (0) 20:49:08
+[V373] TAM İZ AÇIK @#101,000,000 → v439u1_tamiz.txt
+[V372] bitti: insn=113,420,000 (1299s) crash=None geçiş=0 atlanan-seg=0
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#113,420,000 metin='' — yığın+ring+yazma döküldü (EIP=0x10721d86 ESP=0x002f7a60) ***
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=113420000 metin=''
+[V375] KEYLOG: 240563 EBX değişimi → v439u1_keylog.json
