@@ -1,0 +1,649 @@
+{
+ "geri_son_gecerli": {
+  "blok": 66,
+  "adres": "0x10748207"
+ },
+ "ileri_son_gecerli": {
+  "blok": 193,
+  "adres": "0x107487fb"
+ },
+ "geri_kayitlar": [
+  {
+   "blok": 119,
+   "adres": "0x10748483",
+   "gecerli": true
+  },
+  {
+   "blok": 118,
+   "adres": "0x10748477",
+   "gecerli": true
+  },
+  {
+   "blok": 117,
+   "adres": "0x1074846b",
+   "gecerli": true
+  },
+  {
+   "blok": 116,
+   "adres": "0x1074845f",
+   "gecerli": true
+  },
+  {
+   "blok": 115,
+   "adres": "0x10748453",
+   "gecerli": true
+  },
+  {
+   "blok": 114,
+   "adres": "0x10748447",
+   "gecerli": true
+  },
+  {
+   "blok": 113,
+   "adres": "0x1074843b",
+   "gecerli": true
+  },
+  {
+   "blok": 112,
+   "adres": "0x1074842f",
+   "gecerli": true
+  },
+  {
+   "blok": 111,
+   "adres": "0x10748423",
+   "gecerli": true
+  },
+  {
+   "blok": 110,
+   "adres": "0x10748417",
+   "gecerli": true
+  },
+  {
+   "blok": 109,
+   "adres": "0x1074840b",
+   "gecerli": true
+  },
+  {
+   "blok": 108,
+   "adres": "0x107483ff",
+   "gecerli": true
+  },
+  {
+   "blok": 107,
+   "adres": "0x107483f3",
+   "gecerli": true
+  },
+  {
+   "blok": 106,
+   "adres": "0x107483e7",
+   "gecerli": true
+  },
+  {
+   "blok": 105,
+   "adres": "0x107483db",
+   "gecerli": true
+  },
+  {
+   "blok": 104,
+   "adres": "0x107483cf",
+   "gecerli": true
+  },
+  {
+   "blok": 103,
+   "adres": "0x107483c3",
+   "gecerli": true
+  },
+  {
+   "blok": 102,
+   "adres": "0x107483b7",
+   "gecerli": true
+  },
+  {
+   "blok": 101,
+   "adres": "0x107483ab",
+   "gecerli": true
+  },
+  {
+   "blok": 100,
+   "adres": "0x1074839f",
+   "gecerli": true
+  },
+  {
+   "blok": 99,
+   "adres": "0x10748393",
+   "gecerli": true
+  },
+  {
+   "blok": 98,
+   "adres": "0x10748387",
+   "gecerli": true
+  },
+  {
+   "blok": 97,
+   "adres": "0x1074837b",
+   "gecerli": true
+  },
+  {
+   "blok": 96,
+   "adres": "0x1074836f",
+   "gecerli": true
+  },
+  {
+   "blok": 95,
+   "adres": "0x10748363",
+   "gecerli": true
+  },
+  {
+   "blok": 94,
+   "adres": "0x10748357",
+   "gecerli": true
+  },
+  {
+   "blok": 93,
+   "adres": "0x1074834b",
+   "gecerli": true
+  },
+  {
+   "blok": 92,
+   "adres": "0x1074833f",
+   "gecerli": true
+  },
+  {
+   "blok": 91,
+   "adres": "0x10748333",
+   "gecerli": true
+  },
+  {
+   "blok": 90,
+   "adres": "0x10748327",
+   "gecerli": true
+  },
+  {
+   "blok": 89,
+   "adres": "0x1074831b",
+   "gecerli": true
+  },
+  {
+   "blok": 88,
+   "adres": "0x1074830f",
+   "gecerli": true
+  },
+  {
+   "blok": 87,
+   "adres": "0x10748303",
+   "gecerli": true
+  },
+  {
+   "blok": 86,
+   "adres": "0x107482f7",
+   "gecerli": true
+  },
+  {
+   "blok": 85,
+   "adres": "0x107482eb",
+   "gecerli": true
+  },
+  {
+   "blok": 84,
+   "adres": "0x107482df",
+   "gecerli": true
+  },
+  {
+   "blok": 83,
+   "adres": "0x107482d3",
+   "gecerli": true
+  },
+  {
+   "blok": 82,
+   "adres": "0x107482c7",
+   "gecerli": true
+  },
+  {
+   "blok": 81,
+   "adres": "0x107482bb",
+   "gecerli": true
+  },
+  {
+   "blok": 80,
+   "adres": "0x107482af",
+   "gecerli": true
+  },
+  {
+   "blok": 79,
+   "adres": "0x107482a3",
+   "gecerli": true
+  },
+  {
+   "blok": 78,
+   "adres": "0x10748297",
+   "gecerli": true
+  },
+  {
+   "blok": 77,
+   "adres": "0x1074828b",
+   "gecerli": true
+  },
+  {
+   "blok": 76,
+   "adres": "0x1074827f",
+   "gecerli": true
+  },
+  {
+   "blok": 75,
+   "adres": "0x10748273",
+   "gecerli": true
+  },
+  {
+   "blok": 74,
+   "adres": "0x10748267",
+   "gecerli": true
+  },
+  {
+   "blok": 73,
+   "adres": "0x1074825b",
+   "gecerli": true
+  },
+  {
+   "blok": 72,
+   "adres": "0x1074824f",
+   "gecerli": true
+  },
+  {
+   "blok": 71,
+   "adres": "0x10748243",
+   "gecerli": true
+  },
+  {
+   "blok": 70,
+   "adres": "0x10748237",
+   "gecerli": true
+  },
+  {
+   "blok": 69,
+   "adres": "0x1074822b",
+   "gecerli": true
+  },
+  {
+   "blok": 68,
+   "adres": "0x1074821f",
+   "gecerli": true
+  },
+  {
+   "blok": 67,
+   "adres": "0x10748213",
+   "gecerli": true
+  },
+  {
+   "blok": 66,
+   "adres": "0x10748207",
+   "gecerli": false
+  }
+ ],
+ "ileri_kayitlar": [
+  {
+   "blok": 121,
+   "adres": "0x1074849b",
+   "gecerli": true
+  },
+  {
+   "blok": 122,
+   "adres": "0x107484a7",
+   "gecerli": true
+  },
+  {
+   "blok": 123,
+   "adres": "0x107484b3",
+   "gecerli": true
+  },
+  {
+   "blok": 124,
+   "adres": "0x107484bf",
+   "gecerli": true
+  },
+  {
+   "blok": 125,
+   "adres": "0x107484cb",
+   "gecerli": true
+  },
+  {
+   "blok": 126,
+   "adres": "0x107484d7",
+   "gecerli": true
+  },
+  {
+   "blok": 127,
+   "adres": "0x107484e3",
+   "gecerli": true
+  },
+  {
+   "blok": 128,
+   "adres": "0x107484ef",
+   "gecerli": true
+  },
+  {
+   "blok": 129,
+   "adres": "0x107484fb",
+   "gecerli": true
+  },
+  {
+   "blok": 130,
+   "adres": "0x10748507",
+   "gecerli": true
+  },
+  {
+   "blok": 131,
+   "adres": "0x10748513",
+   "gecerli": true
+  },
+  {
+   "blok": 132,
+   "adres": "0x1074851f",
+   "gecerli": true
+  },
+  {
+   "blok": 133,
+   "adres": "0x1074852b",
+   "gecerli": true
+  },
+  {
+   "blok": 134,
+   "adres": "0x10748537",
+   "gecerli": true
+  },
+  {
+   "blok": 135,
+   "adres": "0x10748543",
+   "gecerli": true
+  },
+  {
+   "blok": 136,
+   "adres": "0x1074854f",
+   "gecerli": true
+  },
+  {
+   "blok": 137,
+   "adres": "0x1074855b",
+   "gecerli": true
+  },
+  {
+   "blok": 138,
+   "adres": "0x10748567",
+   "gecerli": true
+  },
+  {
+   "blok": 139,
+   "adres": "0x10748573",
+   "gecerli": true
+  },
+  {
+   "blok": 140,
+   "adres": "0x1074857f",
+   "gecerli": true
+  },
+  {
+   "blok": 141,
+   "adres": "0x1074858b",
+   "gecerli": true
+  },
+  {
+   "blok": 142,
+   "adres": "0x10748597",
+   "gecerli": true
+  },
+  {
+   "blok": 143,
+   "adres": "0x107485a3",
+   "gecerli": true
+  },
+  {
+   "blok": 144,
+   "adres": "0x107485af",
+   "gecerli": true
+  },
+  {
+   "blok": 145,
+   "adres": "0x107485bb",
+   "gecerli": true
+  },
+  {
+   "blok": 146,
+   "adres": "0x107485c7",
+   "gecerli": true
+  },
+  {
+   "blok": 147,
+   "adres": "0x107485d3",
+   "gecerli": true
+  },
+  {
+   "blok": 148,
+   "adres": "0x107485df",
+   "gecerli": true
+  },
+  {
+   "blok": 149,
+   "adres": "0x107485eb",
+   "gecerli": true
+  },
+  {
+   "blok": 150,
+   "adres": "0x107485f7",
+   "gecerli": true
+  },
+  {
+   "blok": 151,
+   "adres": "0x10748603",
+   "gecerli": true
+  },
+  {
+   "blok": 152,
+   "adres": "0x1074860f",
+   "gecerli": true
+  },
+  {
+   "blok": 153,
+   "adres": "0x1074861b",
+   "gecerli": true
+  },
+  {
+   "blok": 154,
+   "adres": "0x10748627",
+   "gecerli": true
+  },
+  {
+   "blok": 155,
+   "adres": "0x10748633",
+   "gecerli": true
+  },
+  {
+   "blok": 156,
+   "adres": "0x1074863f",
+   "gecerli": true
+  },
+  {
+   "blok": 157,
+   "adres": "0x1074864b",
+   "gecerli": true
+  },
+  {
+   "blok": 158,
+   "adres": "0x10748657",
+   "gecerli": true
+  },
+  {
+   "blok": 159,
+   "adres": "0x10748663",
+   "gecerli": true
+  },
+  {
+   "blok": 160,
+   "adres": "0x1074866f",
+   "gecerli": true
+  },
+  {
+   "blok": 161,
+   "adres": "0x1074867b",
+   "gecerli": true
+  },
+  {
+   "blok": 162,
+   "adres": "0x10748687",
+   "gecerli": true
+  },
+  {
+   "blok": 163,
+   "adres": "0x10748693",
+   "gecerli": true
+  },
+  {
+   "blok": 164,
+   "adres": "0x1074869f",
+   "gecerli": true
+  },
+  {
+   "blok": 165,
+   "adres": "0x107486ab",
+   "gecerli": true
+  },
+  {
+   "blok": 166,
+   "adres": "0x107486b7",
+   "gecerli": true
+  },
+  {
+   "blok": 167,
+   "adres": "0x107486c3",
+   "gecerli": true
+  },
+  {
+   "blok": 168,
+   "adres": "0x107486cf",
+   "gecerli": true
+  },
+  {
+   "blok": 169,
+   "adres": "0x107486db",
+   "gecerli": true
+  },
+  {
+   "blok": 170,
+   "adres": "0x107486e7",
+   "gecerli": true
+  },
+  {
+   "blok": 171,
+   "adres": "0x107486f3",
+   "gecerli": true
+  },
+  {
+   "blok": 172,
+   "adres": "0x107486ff",
+   "gecerli": true
+  },
+  {
+   "blok": 173,
+   "adres": "0x1074870b",
+   "gecerli": true
+  },
+  {
+   "blok": 174,
+   "adres": "0x10748717",
+   "gecerli": true
+  },
+  {
+   "blok": 175,
+   "adres": "0x10748723",
+   "gecerli": true
+  },
+  {
+   "blok": 176,
+   "adres": "0x1074872f",
+   "gecerli": true
+  },
+  {
+   "blok": 177,
+   "adres": "0x1074873b",
+   "gecerli": true
+  },
+  {
+   "blok": 178,
+   "adres": "0x10748747",
+   "gecerli": true
+  },
+  {
+   "blok": 179,
+   "adres": "0x10748753",
+   "gecerli": true
+  },
+  {
+   "blok": 180,
+   "adres": "0x1074875f",
+   "gecerli": true
+  },
+  {
+   "blok": 181,
+   "adres": "0x1074876b",
+   "gecerli": true
+  },
+  {
+   "blok": 182,
+   "adres": "0x10748777",
+   "gecerli": true
+  },
+  {
+   "blok": 183,
+   "adres": "0x10748783",
+   "gecerli": true
+  },
+  {
+   "blok": 184,
+   "adres": "0x1074878f",
+   "gecerli": true
+  },
+  {
+   "blok": 185,
+   "adres": "0x1074879b",
+   "gecerli": true
+  },
+  {
+   "blok": 186,
+   "adres": "0x107487a7",
+   "gecerli": true
+  },
+  {
+   "blok": 187,
+   "adres": "0x107487b3",
+   "gecerli": true
+  },
+  {
+   "blok": 188,
+   "adres": "0x107487bf",
+   "gecerli": true
+  },
+  {
+   "blok": 189,
+   "adres": "0x107487cb",
+   "gecerli": true
+  },
+  {
+   "blok": 190,
+   "adres": "0x107487d7",
+   "gecerli": true
+  },
+  {
+   "blok": 191,
+   "adres": "0x107487e3",
+   "gecerli": true
+  },
+  {
+   "blok": 192,
+   "adres": "0x107487ef",
+   "gecerli": true
+  },
+  {
+   "blok": 193,
+   "adres": "0x107487fb",
+   "gecerli": false
+  }
+ ]
+}

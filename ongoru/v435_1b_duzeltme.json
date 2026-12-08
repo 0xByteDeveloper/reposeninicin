@@ -1,0 +1,223 @@
+{
+ "a_cizelge_dogru": {
+  "tam": 28,
+  "toplam": 28,
+  "bantlar": [
+   {
+    "blok": 120,
+    "A": "0xf3ff7259",
+    "tablo_A": "0xf3ff7259",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 121,
+    "A": "0xf9fb69d0",
+    "tablo_A": "0xf9fb69d0",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 122,
+    "A": "0x66eb611a",
+    "tablo_A": "0x66eb611a",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 123,
+    "A": "0xbaa232fe",
+    "tablo_A": "0xbaa232fe",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 124,
+    "A": "0x44189974",
+    "tablo_A": "0x44189974",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 125,
+    "A": "0xedd8e3de",
+    "tablo_A": "0xedd8e3de",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 126,
+    "A": "0xf7d6a51c",
+    "tablo_A": "0xf7d6a51c",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 127,
+    "A": "0x1a6998f4",
+    "tablo_A": "0x1a6998f4",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 128,
+    "A": "0xf1f1d6b5",
+    "tablo_A": "0xf1f1d6b5",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 129,
+    "A": "0x43237cba",
+    "tablo_A": "0x43237cba",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 130,
+    "A": "0x892ff0a",
+    "tablo_A": "0x892ff0a",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 131,
+    "A": "0xf88965c",
+    "tablo_A": "0xf88965c",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 132,
+    "A": "0x24678d67",
+    "tablo_A": "0x24678d67",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 133,
+    "A": "0xb1733cda",
+    "tablo_A": "0xb1733cda",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 134,
+    "A": "0xdcf45836",
+    "tablo_A": "0xdcf45836",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 135,
+    "A": "0x38736c06",
+    "tablo_A": "0x38736c06",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 136,
+    "A": "0x7e45c606",
+    "tablo_A": "0x7e45c606",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 137,
+    "A": "0xc04fab05",
+    "tablo_A": "0xc04fab05",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 138,
+    "A": "0x41e1164a",
+    "tablo_A": "0x41e1164a",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 139,
+    "A": "0x72c60784",
+    "tablo_A": "0x72c60784",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 140,
+    "A": "0x12f27784",
+    "tablo_A": "0x12f27784",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 141,
+    "A": "0xc7a7968e",
+    "tablo_A": "0xc7a7968e",
+    "uyum": true,
+    "oncul_uyum": null
+   },
+   {
+    "blok": 142,
+    "A": "0x691453f8",
+    "tablo_A": "0x691453f8",
+    "uyum": true,
+    "oncul_uyum": true
+   },
+   {
+    "blok": 143,
+    "A": "0xed97ccd1",
+    "tablo_A": "0xed97ccd1",
+    "uyum": true,
+    "oncul_uyum": true
+   },
+   {
+    "blok": 144,
+    "A": "0xc87ab239",
+    "tablo_A": "0xc87ab239",
+    "uyum": true,
+    "oncul_uyum": true
+   },
+   {
+    "blok": 145,
+    "A": "0x6d3d0c7d",
+    "tablo_A": "0x6d3d0c7d",
+    "uyum": true,
+    "oncul_uyum": true
+   },
+   {
+    "blok": 146,
+    "A": "0x4ebedf92",
+    "tablo_A": "0x4ebedf92",
+    "uyum": true,
+    "oncul_uyum": true
+   },
+   {
+    "blok": 147,
+    "A": "0x57e9cb8",
+    "tablo_A": "0x57e9cb8",
+    "uyum": true,
+    "oncul_uyum": true
+   }
+  ]
+ },
+ "oncul_b142_arti": {
+  "tam": 6,
+  "toplam": 6
+ },
+ "b141_oncul": {
+  "komit_ongoru": 106154648,
+  "komit_gercek": 106154648,
+  "komit_uyum": true,
+  "crc_ongoru": "0xd222926e",
+  "crc_gercek": "0xd222926e",
+  "crc_uyum": true
+ },
+ "y395_kalibrasyon": {
+  "yeni_rekor_govde": 59653,
+  "b147_komit_denklem": 107703498,
+  "b148_yuruyus": 107742992,
+  "b148_komit_enkoti": 108697445,
+  "v436_butce": 108747445
+ }
+}
