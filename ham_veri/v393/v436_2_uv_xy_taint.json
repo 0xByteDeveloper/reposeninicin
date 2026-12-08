@@ -1,0 +1,12 @@
+{
+ "zaman": "2026-12-08 18:49:20",
+ "hedefler": {
+  "w": "0xa7d58318 (u=ROL(w,22))",
+  "~v": "0x13668c46"
+ },
+ "kaynak_araligi": "b116-b124 A/X/Y dwordları",
+ "donusum_ailesi": "id/not/inc/dec/rol1-31/ror1-31/çapraz xor-and-or-add-sub",
+ "sonuc": "eşleşme YOK",
+ "yorum": "u/v kökleri tek-adımlı çizelge dönüşümü değil — çok-adımlı boru (fetch→xor EBX→+imm→rol/inc/not/ror) ürünü; kapalı-form üretimi boru programı simülasyonu gerektirir (V437 önerisi)",
+ "kanitlanan": "B = XNOR(u,v) (100/100) · u = ROL(w,22) · v = ~sahnelenen · RVA = A⊕B kapalı çevrim 9/9 (b142-b151) — b148 TABAN öncülü birebir"
+}

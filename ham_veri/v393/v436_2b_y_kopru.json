@@ -1,0 +1,114 @@
+{
+ "zaman": "2026-12-08 18:51:10",
+ "kesif": "Y_k = w_k ⊕ s_k (b121: w⊕~v == Y_b120) — çizelge Y hanesi B-köklerine bağlı",
+ "formuller": [
+  "Y_k = w_k ⊕ s_k",
+  "u_k = ROL(w_k, 22)",
+  "B_{k+1} = u_k ⊕ s_k = Y_k ⊕ D_k",
+  "D_k = w_k ⊕ ROL(w_k, 22)  (rotasyon-farkı alt uzayı)",
+  "RVA_{k+1} = A_{k+1} ⊕ B_{k+1} = (A_{k+1} ⊕ Y_k) ⊕ D_k"
+ ],
+ "dogrulama": [
+  {
+   "k": 120,
+   "B_k+1": "0xf9a70015",
+   "Y_k": "0xb4b30f5e",
+   "D_k": "0x4d140f4b",
+   "rol22_cozulebilir": false,
+   "w": null,
+   "rva_cevrim_uyum": true
+  },
+  {
+   "k": 141,
+   "B_k+1": "0x69642f6a",
+   "Y_k": "0xdb541f14",
+   "D_k": "0xb230307e",
+   "rol22_cozulebilir": false,
+   "w": null,
+   "rva_cevrim_uyum": true
+  },
+  {
+   "k": 142,
+   "B_k+1": "0xede3f1f5",
+   "Y_k": "0x2c7a731c",
+   "D_k": "0xc19982e9",
+   "rol22_cozulebilir": false,
+   "w": null,
+   "rva_cevrim_uyum": true
+  },
+  {
+   "k": 143,
+   "B_k+1": "0xc80e3ab2",
+   "Y_k": "0x3f9bbb0b",
+   "D_k": "0xf79581b9",
+   "rol22_cozulebilir": false,
+   "w": null,
+   "rva_cevrim_uyum": true
+  },
+  {
+   "k": 144,
+   "B_k+1": "0x6d860189",
+   "Y_k": "0xad128f3f",
+   "D_k": "0xc0948eb6",
+   "rol22_cozulebilir": false,
+   "w": null,
+   "rva_cevrim_uyum": true
+  },
+  {
+   "k": 145,
+   "B_k+1": "0x4e05bd96",
+   "Y_k": "0x61b1648b",
+   "D_k": "0x2fb4d91d",
+   "rol22_cozulebilir": false,
+   "w": null,
+   "rva_cevrim_uyum": true
+  },
+  {
+   "k": 146,
+   "B_k+1": "0x50e3a87",
+   "Y_k": "0x5d990669",
+   "D_k": "0x58973cee",
+   "rol22_cozulebilir": false,
+   "w": null,
+   "rva_cevrim_uyum": true
+  },
+  {
+   "k": 147,
+   "B_k+1": "0x69dbb4e0",
+   "Y_k": "0xa632607d",
+   "D_k": "0xcfe9d49d",
+   "rol22_cozulebilir": false,
+   "w": null,
+   "rva_cevrim_uyum": true
+  },
+  {
+   "k": 148,
+   "B_k+1": "0x824022c1",
+   "Y_k": "0x8976f252",
+   "D_k": "0xb36d093",
+   "rol22_cozulebilir": false,
+   "w": null,
+   "rva_cevrim_uyum": true
+  },
+  {
+   "k": 149,
+   "B_k+1": "0x410f992b",
+   "Y_k": "0x60caf9f0",
+   "D_k": "0x21c560db",
+   "rol22_cozulebilir": false,
+   "w": null,
+   "rva_cevrim_uyum": true
+  },
+  {
+   "k": 150,
+   "B_k+1": "0xf21122d3",
+   "Y_k": "0x6826d592",
+   "D_k": "0x9a37f741",
+   "rol22_cozulebilir": false,
+   "w": null,
+   "rva_cevrim_uyum": true
+  }
+ ],
+ "ozet": "D_k geçerli rotasyon-farkı: 0/11 · RVA çevrim: 11/11",
+ "anlam": "B'nin 32-bit entropisi rotasyon-farkı alt uzayına daraldı; çizelge A⊕Y birleşimi + tek bilinmeyen D_k ile tüm zincir tabanları türetilebilir — D_k üretimi (w kökü) boru simülasyonuyla V437 hedefi"
+}

@@ -1,0 +1,19 @@
+{
+ "zaman": "2026-12-08 18:55:05",
+ "w_haritasi": {
+  "120": "0xa7d58318",
+  "121": "0xee31c3ce",
+  "141": "0x9768d7a",
+  "142": "0x33e4faf0",
+  "143": "0xc663ecda",
+  "144": "0xb4e8f8ec",
+  "145": "0xdde4a0f3",
+  "146": "0x32d48777",
+  "147": "0xb6f237c6",
+  "148": "0xdba12ffe",
+  "149": "0x220785ca",
+  "150": "0xc8a525a5"
+ },
+ "tek_donustum_eslesmesi": "YOK",
+ "sonuc": "w kökü tek-adımlı çizelge dönüşümü değil — VM veri akışı (boru) ürünü; üretici zinciri artık: B_{k+1} = Y_k(çizelge-statik) ⊕ (w_k ⊕ ROL(w_k,7))"
+}
