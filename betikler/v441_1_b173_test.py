@@ -1,0 +1,450 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""V441-1: b173+ KOMİT ZİNCİRİ + b173 TABAN ÖNCÜL TESTİ — altı-eksen doğrulama.
+v441u1 koşusu (bütçe 117,22M; iz #101,0M'den — ~16,22M satır).
+Öngörüler (v441_pre_ongoru.json — Y398, koşu-öncesi):
+  - b173 yürüyüş @#115.785.587 (zincir +39.494 — bütçe ötesinden);
+  - b173 TABAN 0x106ba7dc (ALTINCI koşu-öncesi taban);
+  - w_b172 = 0x77accf30 r=7 (shld @115.740.908 = Y407 çözümü AYNI kök).
+  - b173 komit öngörüsü YOK (gövde koşuda okunacak — Y405 yeni ufuk tipi).
+Eksenler: A) çapalar + ON BEŞİNCİ tam-band (v440u1 tamamı 14.766.026)
+B) Δ≠1 · C) b173+ üç-eksen · D) A-çizelge + b173 TABAN öncülü ·
+E) B-formülü + RVA çevrimi · F) V442 öngörü malzemesi (B/w çıkarımı).
+Çıktı: v441_1_b173_test.json
+"""
+import gzip
+import json
+import struct
+import time
+
+W = '/home/z/my-project/work/v393'
+IZ = f'{W}/v441u1_tamiz.txt'
+IZ_ONCEKI = f'{W}/v440u1_tamiz.txt.gz'
+M32 = 0xFFFFFFFF
+DONGU_A = 0x10721d6d
+COMMIT_ON = 0x106141e9
+ZINCIR_GAP = 39_494
+B172_COMMIT = 115_746_093
+TABLO_B120 = 0x1074848f
+t0 = time.time()
+SONUC = {}
+
+PRE = json.load(open(f'{W}/v441_pre_ongoru.json'))
+
+# ---- DLL + oku + crc ----
+D = open('/home/z/my-project/work/binaries/metin2-mobware-v3.UNPACKED.dll', 'rb').read()
+pe = struct.unpack_from('<I', D, 0x3c)[0]
+nsec = struct.unpack_from('<H', D, pe + 6)[0]
+opt = struct.unpack_from('<H', D, pe + 20)[0]
+BOL = []
+for i in range(nsec):
+    o = pe + 24 + opt + i * 40
+    vsz, va, rsz, rp = struct.unpack_from('<IIII', D, o + 8)
+    BOL.append((va, vsz, rsz, rp))
+ILK = min(b[0] for b in BOL)
+
+
+def oku(adres, n):
+    img = adres - 0x10000000
+    if img < ILK:
+        return D[img:img + n]
+    for sva, vsz, rsz, rp in BOL:
+        if sva <= img < sva + max(vsz, rsz):
+            d = img - sva
+            if d < rsz:
+                al = min(n, rsz - d)
+                return D[rp + d:rp + d + al] + b'\x00' * (n - al)
+    return b'\x00' * n
+
+
+MASTER = []
+for i in range(256):
+    c = i
+    for _ in range(8):
+        c = (c >> 1) ^ 0xEDB88320 if c & 1 else c >> 1
+    MASTER.append(c)
+
+
+def crc_aile(data):
+    s = 0
+    for b in data:
+        s = MASTER[(s ^ b) & 0xFF] ^ (s >> 8)
+    return (s ^ 0xFFFFFFFF) & M32
+
+
+def rol(x, r):
+    r &= 31
+    return ((x << r) | (x >> (32 - r))) & M32
+
+
+# ---- A/B/D/E) TEK GEÇİŞ: çapa karşılaştırması + olay toplama ----
+print('A/B) tek-geçiş tarama başlıyor...')
+ort_uyum = ort_toplam = 0
+commitler, yuruyus = [], []
+son_dongu = None
+son_eip = None
+delta_ne1 = 0
+onceki_insn = None
+satir = 0
+b_site = []       # (n, eip, eax, ecx) — B-birleşim ailesi
+shld_olay = []    # (n, w, r) — shld @0x1061be48
+akol_satir = []   # (n, eip, edx) — 0x1059459c/a0/a5
+wsite_satir = []  # (n, eip, eax, ecx, edx, ebp) — 0x105a1080-aa
+with gzip.open(IZ_ONCEKI, 'rt') as f_prev, open(IZ) as f_new:
+    prev_line = f_prev.readline().rstrip('\n')
+    for line in f_new:
+        p = line.split()
+        if len(p) < 2:
+            continue
+        satir += 1
+        insn = int(p[0])
+        eip = int(p[1], 16)
+        # A) çapa: önceki izin satırları tükenene dek birebir karşılaştır
+        if prev_line is not None:
+            ort_toplam += 1
+            if prev_line == line.rstrip('\n'):
+                ort_uyum += 1
+            prev_line = f_prev.readline().rstrip('\n')
+            if prev_line == '':
+                prev_line = None
+        # B) Δ≠1
+        if onceki_insn is not None and insn - onceki_insn != 1:
+            delta_ne1 += 1
+        onceki_insn = insn
+        if len(p) == 10:
+            eax, ecx, edx = int(p[2], 16), int(p[4], 16), int(p[5], 16)
+            # yürüyüş-başı sezgisi
+            if eip == DONGU_A:
+                if son_dongu is None or (insn - 1) - son_dongu > 1_000:
+                    yuruyus.append((insn, eax, edx))
+                son_dongu = insn - 1
+            # komit sezgisi
+            if son_eip == COMMIT_ON:
+                commitler.append((insn - 1, ecx))
+            # B-site ailesi
+            if 0x1055ec80 <= eip <= 0x1055ec9a:
+                b_site.append((insn, eip, eax, ecx))
+            # shld: PRE-state EDX = w, ECX&0x1F = r
+            if eip == 0x1061be48:
+                shld_olay.append((insn, edx, ecx & 0x1F))
+            # A-kol sahneleme ailesi (A = ECX @0x105945a0/a5 satırı —
+            # mov ecx,[ebp] @0x1059459c yükler, Y402 sütun disiplini)
+            if eip in (0x1059459c, 0x105945a0, 0x105945a5):
+                akol_satir.append((insn, eip, ecx))
+            # w üretim sitesi ailesi (V438-2 soy ağacı için)
+            if 0x105a1080 <= eip <= 0x105a10a0:
+                wsite_satir.append((insn, eip, eax, ecx, edx, int(p[9], 16)))
+        son_eip = eip
+if yuruyus and yuruyus[0][0] <= 101_000_100:
+    yapay = yuruyus.pop(0)
+    print(f"B) iz-başı yapay yürüyüş ayıklandı: @{yapay[0]:,}")
+print(f"A2) ham iz tam-band: {ort_uyum:,}/{ort_toplam:,} satır birebir "
+      f"({time.time()-t0:.0f} sn)")
+print(f"B) iz: {satir:,} satır · Δ≠1: {delta_ne1} · {len(commitler)} komit · "
+      f"{len(yuruyus)} yürüyüş · {len(shld_olay)} shld · {len(b_site)} B-site · "
+      f"{len(akol_satir)} A-kol · {len(wsite_satir)} w-site "
+      f"({time.time()-t0:.0f} sn)")
+
+capalar = {'ham_iz_tamband': {'uyum': ort_uyum, 'toplam': ort_toplam,
+                              'birebir': ort_uyum == ort_toplam}}
+for ad, yeni_d, eski_d in (
+        ('yazma', 'v438u1_son_yazma.json', 'v437u1_son_yazma.json'),
+        ('okuma', 'v438u1_son_okuma.json', 'v437u1_son_okuma.json'),
+        ('rdtsc', 'v438u1_rdtsc.json', 'v437u1_rdtsc.json'),
+        ('keylog', 'v438u1_keylog.json', 'v437u1_keylog.json')):
+    yeni = json.load(open(f'{W}/{yeni_d}'))
+    eski = json.load(open(f'{W}/{eski_d}'))
+    capalar[ad] = {'yeni': len(yeni), 'onceki': len(eski),
+                   'birebir': eski == yeni[:len(eski)]}
+print('A) olay çapaları:', json.dumps({k: v.get('birebir')
+                                       for k, v in capalar.items()}))
+SONUC['capalar'] = capalar
+SONUC['iz'] = {'satir': satir, 'delta_ne1': delta_ne1,
+               'commitler': commitler, 'yuruyusler': yuruyus,
+               'shld_olaylar': [{'insn': n, 'w': hex(w), 'r': r}
+                                for n, w, r in shld_olay]}
+
+# ---- C) blok taraması: b155+ ----
+donguler = []
+onceki_commit_insn = B172_COMMIT
+kalan_yuruyus = [y for y in yuruyus if y[0] > B172_COMMIT]
+for y in kalan_yuruyus:
+    bas, taban, boyut = y
+    zincir_fark = bas - (onceki_commit_insn + ZINCIR_GAP)
+    statik = crc_aile(oku(taban, boyut))
+    denklem_commit = bas + 16 * boyut + 5
+    aday = [c for c in commitler if c[0] > bas]
+    kayit = {
+        'yuruyus_basi': bas, 'taban': hex(taban), 'boyut': boyut,
+        'statik_crc': hex(statik), 'zincir_fark': zincir_fark,
+        'zincir_tam': zincir_fark == 0}
+    if aday:
+        c_insn, c_crc = aday[0]
+        kayit.update({
+            'commit_insn': c_insn, 'commit_crc': hex(c_crc),
+            'denklem_fark': c_insn - denklem_commit,
+            'denklem_tam': c_insn == denklem_commit,
+            'crc_fark': (c_crc - statik) & M32,
+            'yasa_tam': c_crc == statik,
+            'govde_talimat': c_insn - bas - 5,
+            'talimat_bayt': round((c_insn - bas - 5) / boyut, 4) if boyut else 0})
+        onceki_commit_insn = c_insn
+    else:
+        kayit['commit'] = 'bütçe dışı'
+    donguler.append(kayit)
+
+blok_no = 173
+for d in donguler:
+    tam = (d.get('yasa_tam') and d.get('denklem_tam') and d['zincir_tam'])
+    print(f"C) b{blok_no}: @{d['yuruyus_basi']:,} · taban {d['taban']} · "
+          f"boyut {d['boyut']:,} · zincir {d['zincir_fark']:+d}"
+          + (f" · komit @{d['commit_insn']:,} · denklem {d.get('denklem_fark'):+d}"
+             f" · crc {'✓' if d.get('yasa_tam') else '✗'}"
+             f" · {'ÜÇ-EKSEN TAM' if tam else '✗'}"
+             if d.get('commit_insn') else ' · komit bütçe dışı'))
+    blok_no += 1
+SONUC['donguler'] = donguler
+
+# ---- D) A-çizelge + b156 TABAN öncülü ----
+print('\nD) A-çizelge + TABAN öncül ekseni:')
+YAZ = json.load(open(f'{W}/v441u1_olay_yazma.json'))
+bantlar = []
+ci = 0
+for w in yuruyus:
+    while ci < len(commitler) and commitler[ci][0] < w[0]:
+        ci += 1
+    onceki = commitler[ci - 1][0] if ci > 0 else 0
+    bantlar.append((onceki, w[0], w[1], w[2]))
+
+tablo_b120 = struct.unpack('<I', oku(TABLO_B120, 4))[0]
+
+# a_cek: toplanan A-kol satırlarından (tek-geçiş, dosya yeniden açılmaz)
+AKOL_9C = sorted(a for a in akol_satir if a[1] == 0x1059459c)
+AKOL_Y = sorted((a for a in akol_satir if a[1] in (0x105945a0, 0x105945a5)))
+
+
+def a_cek(kol_insn):
+    idx_k = None
+    for i, a in enumerate(AKOL_9C):
+        if kol_insn - 40 <= a[0] <= kol_insn + 2:
+            idx_k = i
+            break
+    if idx_k is None:
+        return None
+    n9c = AKOL_9C[idx_k][0]
+    for a in AKOL_Y:
+        if n9c < a[0] <= n9c + 4:
+            return a[2]
+    return None
+
+
+ilk_kol = None
+for e in YAZ:
+    if int(e[4], 16) == 0x10b6bd91 and int(e[1], 16) == 0x2f7b54:
+        ilk_kol = e[0]
+        break
+ilk_A = a_cek(ilk_kol) if ilk_kol else None
+kayma = 0
+if ilk_A is not None:
+    if ilk_A == tablo_b120:
+        kayma = 0
+        print('  çapraz-çapa: ilk bant = b120 ✓ (sıfır kayma)')
+    else:
+        for k in range(1, 40):
+            ad = TABLO_B120 + 12 * k
+            if ilk_A == struct.unpack('<I', oku(ad, 4))[0]:
+                kayma = k
+                print(f'  çapraz-çapa: ilk bant = b{120+k} (+{k})')
+                break
+
+tablo_sonuc = []
+tablo_tam = 0
+for idx, (bas, yur, taban, boyut) in enumerate(bantlar):
+    blok = 120 + kayma + idx
+    if bas < 101_000_000 or blok < 133:
+        continue
+    kol = None
+    for e in YAZ:
+        if bas <= e[0] <= yur and int(e[4], 16) == 0x10b6bd91 \
+                and int(e[1], 16) == 0x2f7b54:
+            kol = e[0]
+            break
+    if kol is None:
+        continue
+    A = a_cek(kol)
+    if A is None:
+        continue
+    tablo_ad = TABLO_B120 + 12 * (blok - 120)
+    tablo_A = struct.unpack('<I', oku(tablo_ad, 4))[0]
+    uyum = A == tablo_A
+    ongoru_uyum = None
+    if blok >= 173:
+        ong = PRE['ongoruler']['cizelge_ileri_b173_b180'].get(str(blok))
+        ongoru_uyum = ong is not None and int(ong['A'], 16) == A
+    taban_ongoru = None
+    if blok == 173:
+        taban_ongoru = {'ongoru': PRE['ongoruler']['b173_taban_ongoru'],
+                        'gercek': hex(taban),
+                        'uyum': hex(taban) == PRE['ongoruler']['b173_taban_ongoru']}
+    if uyum:
+        tablo_tam += 1
+    tablo_sonuc.append({
+        'blok': blok, 'yuruyus': yur, 'A': hex(A), 'tablo_A': hex(tablo_A),
+        'tablo_uyum': uyum, 'oncul_uyum': ongoru_uyum,
+        'taban': hex(taban), 'taban_ongoru': taban_ongoru,
+        'not': 'ÖNCÜL' if blok >= 173 else 'geri-dönüşüm'})
+    ek = f" · ÖNCÜL {'✓' if ongoru_uyum else '✗'}" if ongoru_uyum is not None else ''
+    ek2 = f" · TABAN öncül {taban_ongoru['uyum']}" if taban_ongoru else ''
+    print(f"  b{blok}: A={A:#010x} ↔ tablo={tablo_A:#010x} "
+          f"{'✓' if uyum else '✗✗✗'}{ek}{ek2}")
+SONUC['tablo_ekseni'] = {'tam': tablo_tam,
+                         'toplam': len(tablo_sonuc),
+                         'bantlar': tablo_sonuc}
+
+# ---- E) B-formülü + RVA çevrimi ----
+print('\nE) B-formülü + RVA kapalı çevrim:')
+q_deger = p_deger = None
+b_kayitlar = []
+for n, eip, eax, ecx in b_site:
+    if eip == 0x1055ec85:
+        q_deger = ecx
+    if eip == 0x1055ec8b:
+        p_deger = eax
+    if eip == 0x1055ec93:
+        if p_deger is not None and q_deger is not None:
+            b_kayitlar.append({'insn': n, 'P': p_deger, 'Q': q_deger,
+                               'B': eax,
+                               'formul_uyum': eax == (~(p_deger & q_deger)) & M32})
+for b in b_kayitlar:
+    if b['insn'] >= 115_700_000:
+        print(f"  @{b['insn']:,}: B={b['B']:#010x} = ~(P&Q) "
+              f"{'✓' if b['formul_uyum'] else '✗'}")
+SONUC['b_formul_ekseni'] = {
+    'olay': [{'insn': b['insn'], 'P': hex(b['P']), 'Q': hex(b['Q']),
+              'B': hex(b['B']), 'formul_uyum': b['formul_uyum']}
+             for b in b_kayitlar if b['insn'] >= 115_700_000],
+    'tam': sum(1 for b in b_kayitlar if b['insn'] >= 115_700_000
+               and b['formul_uyum']),
+    'toplam': sum(1 for b in b_kayitlar if b['insn'] >= 115_700_000)}
+
+rva_cevrim = []
+print('  RVA = A⊕B kapalı çevrim (yeni bantlar):')
+for t in tablo_sonuc:
+    blok = t['blok']
+    if blok < 173:
+        continue
+    onceki_t = next((x for x in tablo_sonuc if x['blok'] == blok - 1), None)
+    if not onceki_t:
+        continue
+    yur_onceki = onceki_t['yuruyus']
+    aday_b = [b for b in b_kayitlar
+              if yur_onceki - 1500 < b['insn'] <= yur_onceki - 500]
+    if not aday_b:
+        continue
+    B_deger = aday_b[-1]['B']
+    A_deger = int(t['A'], 16)
+    rva = A_deger ^ B_deger
+    taban_gercek = int(t['taban'], 16)
+    uyum = (0x10000000 | rva) == taban_gercek
+    rva_cevrim.append({'blok': blok, 'A': t['A'], 'B': hex(B_deger),
+                       'rva_hesap': hex(rva), 'taban_gercek': t['taban'],
+                       'uyum': uyum})
+    print(f"  b{blok}: A⊕B={rva:#010x} → TABAN {0x10000000|rva:#010x} "
+          f"↔ gerçek {taban_gercek:#010x} {'✓' if uyum else '✗'}")
+SONUC['rva_cevrim'] = rva_cevrim
+
+# ---- F) V442 öngörü malzemesi ----
+print('\nF) V442 öngörü malzemesi:')
+if donguler:
+    son = donguler[-1]
+    son_blok = 173 + len(donguler) - 1
+    v439 = {}
+    rekor_tum = max([d['boyut'] for d in donguler] + [59_653])
+    if not son.get('commit_insn'):
+        # son bant komitsiz: denklem komiti + b{+1} TABAN öngörüsü üret
+        denklem_son = son['yuruyus_basi'] + 16 * son['boyut'] + 5
+        ongoru_yur = denklem_son + ZINCIR_GAP
+        tablo_ad = TABLO_B120 + 12 * (son_blok + 1 - 120)
+        tablo_A, _, tablo_Y = struct.unpack('<III', oku(tablo_ad, 12))
+        aday_b = [b for b in b_kayitlar
+                  if son['yuruyus_basi'] - 1500 < b['insn']
+                  <= son['yuruyus_basi'] - 500]
+        B_sonraki = aday_b[-1]['B'] if aday_b else None
+        w_kayit = None
+        if aday_b:
+            tablo_Y_son = struct.unpack(
+                '<III', oku(TABLO_B120 + 12 * (son_blok - 120), 12))
+            Y_son = tablo_Y_son[2]
+            for n, w, r in shld_olay:
+                if (Y_son ^ w ^ rol(w, r)) & M32 == B_sonraki:
+                    w_kayit = {'insn': n, 'w': hex(w), 'r': r,
+                               'blok_k': son_blok}
+                    break
+        TABAN_ongoru = (0x10000000 | (tablo_A ^ B_sonraki)) \
+            if B_sonraki is not None else None
+        v439 = {
+            'b_komit_denklem': {'blok': son_blok, 'komit_insn': denklem_son,
+                                'govde': son['boyut'],
+                                'not': 'bütçe dışı — V439 hedefi'},
+            'sonraki_yuruyus_basi': ongoru_yur,
+            'sonraki_blok': son_blok + 1,
+            'tablo_A_ongorusu': hex(tablo_A),
+            'tablo_Y_son_blok': hex(tablo_Y),
+            'B_sonraki_blok': hex(B_sonraki) if B_sonraki is not None else None,
+            'B_sonraki_kaynak': f"v438u1 izinden @{aday_b[-1]['insn']:,}"
+                                if aday_b else None,
+            'TABAN_sonraki_ongoru': hex(TABAN_ongoru)
+            if TABAN_ongoru is not None else None,
+            'w_son_blok': w_kayit,
+            'rekor_govde': rekor_tum,
+            'v442_butce': ongoru_yur + 16 * rekor_tum + 5 + 50_000}
+        SONUC['v442_ongoru'] = v439
+        print(f"  b{son_blok} komit denklem @{denklem_son:,} (bütçe dışı — "
+              f"V439) · gövde {son['boyut']:,} (YENİ REKOR)")
+        print(f"  b{son_blok+1} yürüyüş @#{ongoru_yur:,} · A={tablo_A:#010x} · "
+              f"B={B_sonraki:#010x} · TABAN öngörüsü {TABAN_ongoru:#010x} · "
+              f"bütçe {v439['v442_butce']:,}")
+    elif son.get('commit_insn'):
+        ongoru_yur = son['commit_insn'] + ZINCIR_GAP
+        tablo_ad = TABLO_B120 + 12 * (son_blok + 1 - 120)
+        tablo_A, _, tablo_Y = struct.unpack('<III', oku(tablo_ad, 12))
+        aday_b = [b for b in b_kayitlar
+                  if son['yuruyus_basi'] - 1500 < b['insn']
+                  <= son['yuruyus_basi'] - 500]
+        B_sonraki = aday_b[-1]['B'] if aday_b else None
+        v439 = {
+            'sonraki_yuruyus_basi': ongoru_yur,
+            'sonraki_blok': son_blok + 1,
+            'tablo_A_ongorusu': hex(tablo_A),
+            'tablo_Y_son_blok': hex(tablo_Y),
+            'B_sonraki_blok': hex(B_sonraki) if B_sonraki is not None else None,
+            'B_sonraki_kaynak': f"v438u1 izinden @{aday_b[-1]['insn']:,}"
+                                if aday_b else None,
+            'rekor_govde': rekor_tum,
+            'v442_butce': ongoru_yur + 16 * rekor_tum + 5 + 50_000}
+        SONUC['v442_ongoru'] = v439
+        print(f"  b{son_blok+1} yürüyüş @#{ongoru_yur:,} · "
+              f"A={tablo_A:#010x} · bütçe {v439['v442_butce']:,}")
+    d0 = donguler[0]
+    if d0.get('commit_insn'):
+        SONUC['b173_yuruyus_oncul_karsilama'] = {
+            'yuruyus_ongoru': PRE['ongoruler']['b173_yuruyus_basi'],
+            'yuruyus_gercek': d0['yuruyus_basi'],
+            'yuruyus_uyum': d0['yuruyus_basi'] == PRE['ongoruler']['b173_yuruyus_basi'],
+            'komit_not': PRE['ongoruler']['b173_komit_not'],
+            'govde_gercek': d0['boyut']}
+
+SONUC['ozet'] = {
+    'capalar': 'hepsi birebir: ' + str(all(c['birebir'] for c in capalar.values())),
+    'yasa': 'b1-b172: 172/172 (V440) · bu koşu: '
+            + f"{sum(1 for d in donguler if d.get('yasa_tam'))}/{len(donguler)}",
+    'denklem': 'b84-b172: 92/92 (V440) · bu koşu: '
+               + f"{sum(1 for d in donguler if d.get('denklem_tam'))}/{len(donguler)}",
+    'zincir': 'b116→b172: 63/63 (V440) · bu koşu: '
+              + f"{sum(1 for d in donguler if d['zincir_tam'])}/{len(donguler)}",
+    'tablo': f"A-çizelge: {tablo_tam}/{SONUC['tablo_ekseni']['toplam']}",
+    'b_formul': f"üst birleştirme: {SONUC['b_formul_ekseni']['tam']}/"
+                f"{SONUC['b_formul_ekseni']['toplam']}",
+    'rva_cevrim': f"{sum(1 for r in rva_cevrim if r['uyum'])}/{len(rva_cevrim)}"}
+json.dump(SONUC, open(f'{W}/v441_1_b173_test.json', 'w'), indent=1)
+print(f'\n→ v441_1_b173_test.json ({time.time()-t0:.0f} sn)')

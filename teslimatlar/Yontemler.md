@@ -5450,3 +5450,24 @@ karşılaştırmasında DOĞRU. PRE dosyaları 8-hane sabit biçim, iz
 zaman int(x, 16) ile yapılır.
 - DERS: hex dize karşılaştırmaları asla == ile yazılmaz; öncül
   doğrulamaları değer düzeyinde olmalı (V439-8c onarımının dersi).
+
+## YÖNTEM Y416 — UFUK-TİPİ ÇEŞİTLİLİĞİ: YÜRÜYÜŞ ÖNCÜLÜ (V441-PRE/1)
+b173'ün yürüyüşü önceki bütçenin 19.561 komut ötesindeydi — gövdesi
+bilinmeden komit denklemi kurulamazdı; ama zincir (+39.494) + B-üretim
+backlog'u (Y405) ile HEM yürüyüş konumu HEM TABAN koşu-öncesi
+öngörülebildi. Öngörü ufukları tiplere ayrılır: (a) komit öncülü (gövde
+biliniyor), (b) TABAN öncülü (B backlog'da), (c) yürüyüş öncülü (yalnız
+zincir denklemi). Her tipin kanıt gücü farklıdır — raporda tip etiketiyle
+yazılır.
+- DERS: 'öngörü' tek kategori değildir; öncül dosyasında hangi tipin neyi
+  kapsadığı açıkça etiketlenir, doğrulama aynı etiketle karşılanır.
+
+## YÖNTEM Y417 — MİKROYOL HİPOTEZİNİN EIP-DÜZEYİNDE YALANLANMASI (V441-2)
+'Q, 16-komut şablonunun bayt-değerine göre değişen varyantlarını sayar'
+hipotezi, üç küçük bloğun (12/83/103 B) yürüyüş pencerelerinin EIP
+dizileriyle tek geçişte yalanlandı: şablon TEKDÜZE (yalnız son bayt komit
+çıkışına sapar). Negatif sonuç kesin: Q'nun kaynağı komut-yolu değil,
+veri-yolu (0x10be9651-69 girdileri).
+- DERS: 'sayım hipotezleri' komut-dizisi eşitliğiyle O(log) eforla
+  yalanlanır; EIP dizilerini gruplamak (Counter) şablon çokluğunu tek
+  bakışta verir — hipotez uzayını ucuz daraltma aracıdır.
