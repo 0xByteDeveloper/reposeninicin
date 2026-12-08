@@ -1,0 +1,22 @@
+{
+ "tur": "V440-8c bağımsız doğrulama",
+ "tam": 14,
+ "hata": 0,
+ "kontroller": [
+  "b162 komit denklem",
+  "b162 yasa",
+  "b162 crc ÖNCÜL (int)",
+  "b163 TABAN ÖNCÜL birebir",
+  "b162-b172 ON BİR üç-eksen",
+  "on dördüncü çapa 12.420.000 tam-band",
+  "Δ≠1 = 0",
+  "A-çizelge 40/40",
+  "B-formül 22/22",
+  "RVA çevrim 10/10",
+  "p/q yasaları 17/17",
+  "yeni bantların yasa uyumu 10/10",
+  "Q≤gövde kısıtı kayıtlı",
+  "b173 TABAN öngörüsü kayıtlı (0x106ba7dc)"
+ ],
+ "hatalar": []
+}
