@@ -1,0 +1,34 @@
+{
+ "tur": "V436-8c bağımsız doğrulama",
+ "tam": 12,
+ "hata": 0,
+ "kontroller": [
+  "tur",
+  "b147_komit_denklem",
+  "b147_yasa",
+  "b147_crc_oncul",
+  "b148_taban_oncul",
+  "b148_taban_degeri",
+  "uc_eksen_sayisi",
+  "onuncu_capa",
+  "delta_ne1",
+  "a_cizelge: A-çizelge: 19/19",
+  "b_formul: üst birleştirme: 8/8",
+  "rva_cevrim: 3/3"
+ ],
+ "hatalar": [],
+ "detay": {
+  "tur": "V436-8c bağımsız doğrulama (işlem-içi klon)",
+  "b147_komit_denklem": true,
+  "b147_yasa": true,
+  "b147_crc_oncul": true,
+  "b148_taban_oncul": true,
+  "b148_taban_degeri": "0x106d325c",
+  "uc_eksen_sayisi": 4,
+  "onuncu_capa": true,
+  "delta_ne1": true,
+  "a_cizelge": "A-çizelge: 19/19",
+  "b_formul": "üst birleştirme: 8/8",
+  "rva_cevrim": "3/3"
+ }
+}
