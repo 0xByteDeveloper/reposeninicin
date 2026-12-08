@@ -5346,3 +5346,25 @@ backlog'u bir tur ileriye bakış sağlar.
 - DERS: 'değer ne zaman üretilir' sorusu 'değer ne zaman kullanılır'
   sorusundan bağımsız cevaplanır; üretim-tarihli backlog öngörü kanıtına
   (Y398) yeni bir ufuk ekler.
+
+## YÖNTEM Y406 — SHLD SAYISI PRE-STATE TUZAĞI: POST-AÇIKLAMAYLA DOĞRULA (V436-2)
+shld edx,eax,cl sayısını ECX sütunundan okurken PRE-state değeri (0x76 —
+eski CL) doğru sanıldı; gerçek sayı bir SONRAKİ satırda göründü (0x07).
+Sonuç: 'u = ROL(w,22)' yanlış, 'u = ROL(w,7)' doğru. Kurtarıcı test:
+kanıtlı kök değerle (w=0xa7d58318 → u=0xeac18c53) TÜM r değerlerini
+tarayıp gerçek dönüşümü bulmak — iz okuması yerine sayısal doğrulama.
+- DERS: (Y396/Y402'nin sürdürümü) komut operandını izden okurken
+  kullanılan yazmacın DEĞERİ komut satırındaki PRE-state'tir ama operand
+  YÜKLENEN değerse (mov cl,[ebp+8] gibi) gerçek değer ancak SONRAKİ
+  satırda görünür — her operand okuması sayısal kapanışla çapraz
+  doğrulanır.
+
+## YÖNTEM Y407 — YÖRÜNGE-PARİTE İLE ROTASYON-FARKI SİNAMA (V436-2c)
+D = w ⊕ ROL(w,r) biçimindeki hedefler için çözülebilirlik testi: rot-r
+bit-yörüngelerinde (gcd(r,32) yörünge sayısı) her yörüngede D'nin
+paritesi 0 olmalı — her w-biti çift kez katkı verir. Kurucu çözüm:
+yörüngeyi dolaş, w_{b+r} = w_b ⊕ D_{b+r} (D-biti HEDEF konumdan okunur —
+kaynaktan değil; yön hatası çözümü bozar).
+- DERS: lineer GF(2) yapılar (rotasyon-xor aileleri) tam matris
+  eliminasyonu gerektirmez — yörünge yapısı koşulu ve çözümü doğrudan
+  verir; tek-yörüngeli r'lerde koşul popcount(D) çift'e iner.

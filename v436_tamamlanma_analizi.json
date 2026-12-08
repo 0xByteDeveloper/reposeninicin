@@ -1,0 +1,37 @@
+{
+ "tur": "V436 tamamlanma analizi (Katman 2 — Y375 etiketi)",
+ "katman_1_not": "koruma/loader akış anlaşışırlığı değişmedi",
+ "katman_2": {
+  "MOB": {
+   "V435": 99.5,
+   "V436": 100.0,
+   "kazanim": "b147-b150 dört üç-eksen (yasa 150/150 · denklem 70/70 · zincir 38/38) + b151 zinciri · ONUNCU tam-band çapa 5.930.000/5.930.000 (beşinci kez önceki izin tamamı) · b148 TABAN ÖNCÜL BİREBİR (0x106d325c — ilk koşu-öncesi taban öngörüsü) · b147 ÖNCÜL birebir (konum 107.703.498 + crc 0x10c057bb) · A-çizelge 19/19 + ÖNCÜL 4/4 · Y-KÖPRÜSÜ: B_{k+1} = Y_k ⊕ (w_k ⊕ ROL(w_k,7)) — r=7 sabit, 12/12 kapanış, shld 77/77"
+  },
+  "SING": {
+   "V435": 89.5,
+   "V436": 90.0,
+   "kazanim": "B-üretim mekanizması tamamen yapılandırıldı: üç-seviye birleştirme → XNOR → ROL(w,7) shld kökü + çizelge Y bağı — üretici-anlayışı SING işçi-boru modeline tam köprü; kampanya sürüyor"
+  },
+  "GENEL": {
+   "V435": 95.5,
+   "V436": 96.0,
+   "formul": "MOB×0.6 + SING×0.4"
+  }
+ },
+ "kalan_basliklar": [
+  "payload (post-OEP, host EXE) — indirme 21. tur; 429 deseni sürüyor",
+  "w_k kökünün üretimi — boru programı simülasyonu (tek kalan 32-bit bilinmeyen)",
+  "kampanya SING shard-0: 213/1303 · hit 0"
+ ],
+ "canli": {
+  "kampanya": "v418_2c tara 0 sürüyor",
+  "indirme": "21. tur V437 kapanışında başlatılacak"
+ },
+ "v437_onerisi": [
+  "b151 komit testi (denklem 108.811.944)",
+  "b152 TABAN ÖNCÜL testi (A⊕B — B v436u1 izinden biliniyor)",
+  "w_k kökü üretimi — boru programı çözümlemesi (fetch→xor EBX→+imm zinciri)",
+  "ON BİRİNCİ tam-band çapası",
+  "kampanya sürdürme · indirme 21. tur"
+ ]
+}
