@@ -1877,3 +1877,54 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
   uçtan-uca %100.
 - Tamamlanma: MOB 95,0→96,0 · SING 83,5→85,0 · GENEL 90,4→%91,6 ·
   çatlak yok.
+
+---
+
+# V432 — ON DÖNGÜ TEK KOŞUDA + ÜRETİCİ YAŞAMDÖNGÜSÜ + MODEL v3
+
+## V432-1 — b123 ÜÇ EKSEN #6 + b124-b132 BONUS (Y390)
+- Koşu v432u1 (bütçe 103,70M — Y385 üst-seviyesi: hedef + en kötü durum
+  gövdesi + sonraki zincir + onun gövdesi; iz #101,0M'den 2.700.000
+  satır Δ≠1=0; ortam v431u1 ile hizalı: V372_UZA0=0; pefile yeniden
+  kuruldu).
+- b123: yürüyüş @#102.274.829 (zincir +0 → 8/8) · taban 0x10779921 ·
+  4.904 bayt · commit @#102.353.298 — denklem +0 (43/43) · crc
+  0xd919b69b == statik → YASA 123/123 · gövde 16.0 talimat/bayt.
+- BONUS: aynı iz b124-b132 — hepsi ÜÇ-EKSEN TAM (yasa 132/132 · denklem
+  52/52 · zincir 17/17). Boyutlar 1 bayt (b125) → 31.712 (b124); b131
+  tabanı PE başlığında (0x100000dc) — yasa bölge seçmiyor.
+- ALTINCI çapa: 1.260.000/1.260.000 tam-band birebir [101,0M-102,26M) +
+  4 olay çapası önek birebir — tarihin en genişi (önceki izin TAMAMI).
+- b133 öngörüsü: @#103.712.491 (V433).
+
+## V432-2 — ÜRETİCİ YAŞAMDÖNGÜSÜ YASASI (Y391-Y392)
+- 5-İMZA (14/14): [EBP+4] akümülatörüne her döngüde: EAX_kolu
+  (@0x10bbb5fa) → ECX_kolu (@0x10b6bd91) → RVA=NOT(ECX)^EAX
+  (@0x10556666) → CRC (@0x106db47f) → TABAN=0x10000000|RVA
+  (@0x105da89a) → yürüyüş bu tabanla başlar. GAP-4 [EBP]-bölgesi 251
+  yazma çözüldü; crc yürüyüşten ÖNCE yazılıyor (öz-checksum yasasının
+  KÖKÜ — 132/132'nin açıklaması).
+- KOL-AND (14/14): ECX_kolu = NOT([EBP]_eski) & NOT([EBP+4]_eski) —
+  gerçek komut zinciri 0x1059459c→0x10b6bd91 (mov/mov/not/not/and/mov).
+- M=0x0605aa20 ÇÖZÜLDÜ (Y392): sabit değil — M_k = ECX_kolu_k −
+  tohum_k; 0x0605aa20 yalnız GAP-4 aritmetiğiydi (0x0600962a −
+  0xfffaec0a); izde hiçbir yazmaçta görünmedi (39.495 satır tam-band);
+  V431-2d 0x106a0e62 etiketi junk-okumaydı (test bh,0xfa).
+- KALAN (V433): EAX_kolu üretim zinciri (0x10bbb5fa kaynağı) +
+  kol-değerlerin fetch akışından kapalı formu.
+
+## V432-3 — İŞÇİ MODEL v3 (Y393-Y394)
+- 120 aile: 59 TAM + 46 İMZA-KAÇAĞI + 15 YAPISAL-BAYTSIZ.
+- Varyant avı (467 aday): 263 std 0x48 + 87 dec + 28 dec2 + 16 not →
+  %84 dört dönüşüm sınıfıyla; kalan ~73 aday veri-bağımlı (V433).
+- BL-rulo tek istisna: @#141.193.016 — BL 0xc0→0xc1 (+1, XOR değil).
+- Betik disiplini (Y393): j+=1 eksikliği → aşama-zamanlama + iz pickle
+  önbelleği (60 sn → 5 sn).
+
+## Canlı + Arşiv
+- Kampanya SING shard-0: 211/1303 · hit 0 (ağır birim + CPU paylaşımı).
+- İndirme 18. tur: üç şema da 429; GitHub token'lı derin tarama (kod+
+  repo+release) ayna YOK; GF CDN askıda; archive.org ana/web.archive.org
+  000 (politika); download.gameforge.com 2023 desenleri 404.
+- Tamamlanma: MOB 96,0→97,0 · SING 85,0→86,5 · GENEL 91,6→%92,8 ·
+  çatlak yok.

@@ -5165,3 +5165,60 @@ Aynı kayma üretici zincirinde EIP atıflarını bir-komut kaydırdı
 - DERS: iz-formatının semantiği (ön-durum/son-durum) her yeni analizin
   BAŞINDA tek satırla doğrulanmalı; atıflı EIP'ler kayma-düzeltilmiş
   verilmeli.
+
+## YÖNTEM Y390 — BÜTÇE ÜST-SEVİYESİ: ÖNGÖRÜ GÜCÜ KOŞU GETİRİSİNİ ÖLÇEKLER (V432-1)
+Y385 (bütçe-payı) genelleştirildi: bütçe = hedef yürüyüş + en kötü durum
+gövdesi (görülen maksimum 42.737 bayt) + SONRAKİ zincir boşluğu + onun
+gövdesi. b123 koşusuna 103,70M seçildi → tek iz b123..b132'yi (10 döngü)
+yakaladı: yasa 132/132 · denklem 52/52 · zincir 17/17 — önceki turların
+tur-başına 1 döngüsüne karşılık 10 döngü. Gövde boyutları 1 bayttan
+(b125) 31.712 bayta; b131'in tabanı PE başlık bölgesinde (0x100000dc) —
+yasa bölge seçmiyor.
+- DERS: öngörü yasaları pekiştikçe bütçe planı onların GÜCÜYLE
+  ölçeklenir; sabit tur-disiplini değil, yasaların kapsadığı ufuk
+  belirler. Koşu başına getiri üstel artar.
+
+## YÖNTEM Y391 — GÜRÜLTÜLÜ SLOT YAZMALARINI EIP İMZASIYLA AYIR (V432-2)
+[EBP]-bölgesi (0x2f7b54/0x2f7b58) GAP-4'te 251 kez yazılıyor — çoğu
+gürültü. ANLAMLI olanlar YAZMA KOMUTUNUN ADRESİYLE (EIP) imzalandı:
+@0x10bbb5fa (EAX_kolu) · @0x10b6bd91 (ECX_kolu) · @0x10556666 (RVA) ·
+@0x106db47f (CRC) · @0x105da89a (TABAN). Beş imza her döngüde aynı
+sırada, değerleri zincirbağı: RVA = NOT(ECX_kolu)^EAX_kolu; CRC =
+commit crc (yürüyüşten ÖNCE!); TABAN = 0x10000000|RVA = yürüyüş EAX'si.
+14/14 bant. Öz-checksum yasasının (132/132) kökü burada: üretici crc'yi
+önceden hesaplar.
+- DERS: hedef slot'a gelen yüzlerce yazmadan yasayı taşıyanlar komut
+  adresiyle seçilir; zaman sırası + değer bağıntısı birlikte
+  doğrulanınca 'yaşamdöngüsü' kendiliğinden ortaya çıkar.
+
+## YÖNTEM Y392 — GÖRÜNMEYEN DEĞER: İDİA İZ-TARAMAYLA ÇÖKERTİLİR (V432-2)
+V431'in kalan bilinmeyeni 0x0605aa20 ("üretim zincirinden hesaplanıyor")
+ÇÖKTÜ: değer GAP-4 izinde 39.495 satırın hiçbirinde hiçbir yazmaçta
+görünmedi; yazma/okuma olaylarında da yok. Gerçek: M_k = ECX_kolu_k −
+tohum_k — bant-bant değişir; 0x0605aa20 yalnız GAP-4'ün aritmetiğiydi
+(0x0600962a − 0xfffaec0a). V431-2d'nin 'tohum+0x0605aa20 adımı' (0x106a0e62)
+junk-okumaydı — komut test bh,0xfa.
+- DERS: (Y388'in sürdürümü) değer izde YOKSA 'gizli üretilecek değer'
+  tezi kurulamaz; kalan-bilinmeyen listesi her turda iz-taramayla
+  yeniden savunulur. Etiketler komut çözümlemesiyle taşınır.
+
+## YÖNTEM Y393 — TARAMA BETİĞİ DİSİPLİNİ: İLERLETME + ÖNBELLEK (V432-3)
+46-aile sınıflandırması ilk koşuda 10+ dakika kilitlendi: bayt
+döngüsünün dibinde j+=1 eksikti — aday olmayan satırda sonsuz döngü.
+Belirti: ilk aşama çıktısı gelmez; süreç-aşama zamanlaması eklendi,
+per-aile print ile hangi ailde kilitlendiği görüldü. 1,65M satırlık
+iz tekrar-yüklemesi (60 sn) pickle önbelleğiyle 5 sn'e indi.
+- DERS: (1) her while yolu ilerletmeyi garantiler (aday/non-aday);
+  (2) sessiz kilitlenme aşama-zamanlamasıyla yakalanır; (3) paylaşılan
+  iz, çözümlenmiş-önbellekle bir kez parse edilir.
+
+## YÖNTEM Y394 — KAPALI FORM TUTMUYORSA GRAMER AİLESİ GENİŞLETİLİR (V432-3)
+Bayt borusu 'tek formül' (AL = ((x−1)^0x48)−1) sanılıyordu; 46 kaçak
+ailenin 467 adayında geniş pencereyle tarama: 263 standart 0x48 + 87
+dec (C=0x01) + 28 dec2 (C=0x00) + 16 not (C=0xff) — %84 dört sınıfla
+kapandı; kalan ~73 aday veri-bağımlı. BL-rulonun tek istisnası
+(720/721) karakterize: @#141.193.016 BL 0xc0→0xc1 — +1 artış, XOR
+(0xe7) değil.
+- DERS: %100 tutmayan kapalı formül tek biçime ZORLANMAZ — formül
+  ailesi (varyant sabitler) taranır; kaçak örnekler sınıflarına
+  dağılır. Tek istisna bile ayrı kayda geçer (kural değil örnek).
