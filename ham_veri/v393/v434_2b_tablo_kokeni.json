@@ -1,0 +1,175 @@
+{
+ "bulgu": "kaçak ailelerin İLK AL-değişimi bellek-yüklemeler (lodsb [ESI] ağırlıklı) — C sabitleri tablo baytları",
+ "sinif_dagilimi": {
+  "DİĞER:ror": 56,
+  "DİĞER:ljmp": 56,
+  "DİĞER:pop": 54,
+  "DİĞER:xor": 31,
+  "DİĞER:or": 30,
+  "BELLEK-YÜKLEME": 29,
+  "DİĞER:cmc": 27,
+  "DİĞER:jo": 21,
+  "DİĞER:add": 20,
+  "DİĞER:lahf": 17,
+  "DİĞER:cmp": 15,
+  "DİĞER:into": 13,
+  "DİĞER:outsb": 13,
+  "DİĞER:mov": 13,
+  "TEK-OPERAND": 13,
+  "DİĞER:sbb": 8,
+  "DİĞER:nop": 8,
+  "DİĞER:jl": 7,
+  "DİĞER:iretd": 7,
+  "DİĞER:in": 7,
+  "ARİTMETİK-IMM": 7,
+  "DİĞER:xchg": 7,
+  "DİĞER:?": 7,
+  "DİĞER:daa": 6,
+  "DİĞER:adc": 6,
+  "DİĞER:push": 6,
+  "DİĞER:fstp": 6,
+  "DİĞER:and": 2,
+  "DİĞER:sub": 1,
+  "DİĞER:insb": 1,
+  "DİĞER:scasd": 1,
+  "DİĞER:cvttps2pi": 1,
+  "DİĞER:loope": 1,
+  "DİĞER:movsx": 1
+ },
+ "ornekler": [
+  {
+   "imza": "0x1054344b",
+   "insn": "lodsb al, byte ptr [esi]",
+   "esi": "0x2f6e94",
+   "yeni_al": "0xf4",
+   "img_bayt": "0x0",
+   "uyum": false
+  },
+  {
+   "imza": "0x105ebafe",
+   "insn": "lodsd eax, dword ptr [esi]",
+   "esi": "0x2f6e94",
+   "yeni_al": "0x46",
+   "img_bayt": "0x0",
+   "uyum": false
+  },
+  {
+   "imza": "0x106fb6d8",
+   "insn": "mov byte ptr [0x2c4e02b9], al",
+   "esi": "0x2f6e8e",
+   "yeni_al": "0xea",
+   "img_bayt": "0x0",
+   "uyum": false
+  },
+  {
+   "imza": "0x105d44af",
+   "insn": "mov al, byte ptr [edi + 0x28]",
+   "esi": "0x2f6e8a",
+   "yeni_al": "0xcc",
+   "img_bayt": "0x0",
+   "uyum": false
+  },
+  {
+   "imza": "0x106fb6d8",
+   "insn": "lodsb al, byte ptr [esi]",
+   "esi": "0x2f6e92",
+   "yeni_al": "0xf4",
+   "img_bayt": "0x0",
+   "uyum": false
+  },
+  {
+   "imza": "0x106fb6d8",
+   "insn": "lodsb al, byte ptr [esi]",
+   "esi": "0x2f6e92",
+   "yeni_al": "0xf4",
+   "img_bayt": "0x0",
+   "uyum": false
+  },
+  {
+   "imza": "0x106fb6d8",
+   "insn": "lodsb al, byte ptr [esi]",
+   "esi": "0x2f6e92",
+   "yeni_al": "0xf4",
+   "img_bayt": "0x0",
+   "uyum": false
+  },
+  {
+   "imza": "0x106fb6d8",
+   "insn": "lodsb al, byte ptr [esi]",
+   "esi": "0x2f6e92",
+   "yeni_al": "0xf4",
+   "img_bayt": "0x0",
+   "uyum": false
+  },
+  {
+   "imza": "0x106fb6d8",
+   "insn": "lodsb al, byte ptr [esi]",
+   "esi": "0x2f6e92",
+   "yeni_al": "0xf4",
+   "img_bayt": "0x0",
+   "uyum": false
+  },
+  {
+   "imza": "0x106fb6d8",
+   "insn": "lodsb al, byte ptr [esi]",
+   "esi": "0x2f6e92",
+   "yeni_al": "0xf4",
+   "img_bayt": "0x0",
+   "uyum": false
+  },
+  {
+   "imza": "0x105d44af",
+   "insn": "mov byte ptr [0x2c4e02b9], al",
+   "esi": "0x2f6e94",
+   "yeni_al": "0x22",
+   "img_bayt": "0x0",
+   "uyum": false
+  },
+  {
+   "imza": "0x105d44af",
+   "insn": "mov byte ptr [0x2c4e02b9], al",
+   "esi": "0x2f6e94",
+   "yeni_al": "0x22",
+   "img_bayt": "0x0",
+   "uyum": false
+  }
+ ],
+ "imza_tablo_ozeti": [
+  {
+   "imza_giris": "0x106fb6d8",
+   "ornek": 6,
+   "adres_baskin": "0x2f6e92",
+   "adres_pay": 1.0,
+   "bayt_baskin": "0xf4",
+   "bayt_pay": 1.0,
+   "img_uyum": "0/6"
+  },
+  {
+   "imza_giris": "0x105d44af",
+   "ornek": 6,
+   "adres_baskin": "0x2f6e94",
+   "adres_pay": 1.0,
+   "bayt_baskin": "0x22",
+   "bayt_pay": 1.0,
+   "img_uyum": "0/6"
+  },
+  {
+   "imza_giris": "0x10b79f84",
+   "ornek": 6,
+   "adres_baskin": "0x2f6e98",
+   "adres_pay": 1.0,
+   "bayt_baskin": "0x52",
+   "bayt_pay": 1.0,
+   "img_uyum": "0/6"
+  },
+  {
+   "imza_giris": "0x1054344b",
+   "ornek": 6,
+   "adres_baskin": "0x2f6e94",
+   "adres_pay": 1.0,
+   "bayt_baskin": "0x9c",
+   "bayt_pay": 1.0,
+   "img_uyum": "0/6"
+  }
+ ]
+}

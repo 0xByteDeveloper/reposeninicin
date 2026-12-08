@@ -1,0 +1,87 @@
+{
+ "tur": "V434",
+ "b136_uc_eksen": {
+  "yuruyus_basi": 104619276,
+  "ongoru": "V433-1D zincir 21/21 + taban 0x1060f327 + rekor gövde 45.024 (komit keşfi)",
+  "zincir": "22/22 (+0)",
+  "taban": "0x1060f327",
+  "boyut": 45024,
+  "commit": 105339665,
+  "denklem_konum_farki": 0,
+  "denklem": "56/56",
+  "commit_crc": "0x5845ff67",
+  "yasa": "136/136",
+  "govde_hizi": "16.0 talimat/bayt"
+ },
+ "b137_b141_bonus": {
+  "dongu_sayisi": 5,
+  "b137": {
+   "yuruyus": 105379159,
+   "taban": "0x10bba0dc",
+   "boyut": 12,
+   "commit": 105379356,
+   "uc_eksen": "TAM (yasa 137/137 · denklem 57/57 · zincir 23/23)"
+  },
+  "b138": {
+   "yuruyus": 105418850,
+   "taban": "0x10000120 (PE başlığı!)",
+   "boyut": 368,
+   "commit": 105424743,
+   "denklem": "+0 (58/58)",
+   "zincir": "24/24",
+   "statik_crc": "0xb61ec8e1 ✗",
+   "cozum": "ALAN SINIRI — üretici CRC imzası 0x9f90bc71 == komit crc (öz-checksum çalışma-zamanı düzeyinde TAM); gövde bölgesi yükleyici-yamalı PE başlığı → statik crc yasası yalnız değişmemiş bölgelerde geçerli"
+  },
+  "b139": {
+   "yuruyus": 105464237,
+   "taban": "0x10563fd7",
+   "boyut": 6577,
+   "commit": 105569474,
+   "uc_eksen": "TAM (yasa 139/139 · denklem 59/59 · zincir 25/25)"
+  },
+  "b140": {
+   "yuruyus": 105608968,
+   "taban": "0x10bba17c",
+   "boyut": 12,
+   "commit": 105609165,
+   "uc_eksen": "TAM (yasa 140/140 · denklem 60/60 · zincir 26/26)"
+  },
+  "b141": {
+   "yuruyus": 105648659,
+   "taban": "0x106f6d8e",
+   "boyut": 31624,
+   "zincir": "27/27 (+0) — komit bütçe dışı (105.648.659+505.989=106.154.648 > 106.120.000; 34.648 kısa)"
+  },
+  "ozet": "tek koşuda 5 tam üç-eksen (b136-b140) + b141 zinciri — yasa 140/140 (statik alan; b138 çalışma-zamanı alanında 140/140) · denklem 60/60 · zincir 27/27"
+ },
+ "sekizinci_capa": {
+  "ham_iz_tamband": "4.150.000/4.150.000 satır birebir [101.0M, 105.15M) — önceki izin (v433u1) TAMAMI",
+  "ozel": "üçüncü kez 'önceki izin tamamı' tam-band çapası — yeni rekor genişlik",
+  "olay_capalari": "yazma/okuma/rdtsc/keylog önek birebir (4/4)",
+  "iz": "5.120.000 satır · Δ≠1 = 0"
+ },
+ "a_tablosu_ekseni": {
+  "kesif": "üretici A-payı STATİK İMGE ÇİZELGESİ — .retard1 bölümünde 12 baytlık girdiler (A·X·Y); blok sırası ikili dosyaya gömülü",
+  "formul": "A_k = img32[0x1074848f + 12×(k−120)] (b120 = ilk girdi; mov ecx,[edx] @0x10561fc9 okuması, boru imleci EDX'i üretir)",
+  "dogrulama": "b120-b136: 17/17 (V433 izlerinden) + b133-b141: 9/9 (v434u1; b137-b141 ÖNCÜL öngörü — çizelge iz analizinden ÖNCE okundu)",
+  "ileri_uzanim": "çizelge 300+ girdi (b419'dan öteye) · geriye 97 girdi (b23'e dek) — b1-b22 başka mekanizma",
+  "anlam": "MOB yürüyüş zincirinin tamamı önceden hesaplanmış: zincir öngörüsü (39.494) çizelge tüketimine bağlı sürece deterministik; b142+ A-değerleri şimdiden biliniyor (b142: 0x691453f8)"
+ },
+ "isci_sabit_kokeni_v434": {
+  "bulgu_1": "kaçak ailelerin İLK AL-değişimi bellek-yüklemeleri (lodsb [ESI] ağırlıklı ×29; diğerleri junk çözümleme) — 'C sabitleri' tablo baytları",
+  "bulgu_2": "tablo YIĞIN çizik bölgesi 0x2f6e8a-0x2f6e98 (VM yığın slotları; 96 bin yazma/koşu — okuma anlarında deterministik değerler)",
+  "bulgu_3": "imza-başına okunan bayt %100 kararlı (6/6 her imzada) → küme-örtüsü küçük G'lerinin kökeni: VM yığın verisinin determinizmi",
+  "revizyon": "V433-3'ün 'sözlük 25 sabit' ifadesi doğru ama kökeni kod-imm değil — VM veri akışı; std aileler (0x48) kod-imm, kaçak aileler yığın-verisi"
+ },
+ "yasa_alan_siniri_b138": {
+  "bulgu": "öz-checksum yasasının iki düzeyi: (1) KÖK — komit crc == üretici CRC imzası == crc(çalışma-zamanı belleği) — EVRENSEL; (2) statik alan — crc(statik imge) — yalnız çalışma-zamanında değişmemiş bölgelerde",
+  "kanıt": "b138: statik 0xb61ec8e1 ≠ komit 0x9f90bc71 == üretici imzası 0x9f90bc71; gövde [0x10000120, 0x10000298) yükleyici-yamalı PE başlığı",
+  "istisna_sayisi": "141 blokta 1 (b138) — alan sınırı olarak karakterize, çatlak değil"
+ },
+ "v434_ongorusu_v435": {
+  "b141_komit": "≤ 105.648.659 + 16×31.624 + 5 = 106.154.648 (denklem; gövde 31.624 biliniyor)",
+  "b142_yuruyus": "b141 komiti + 39.494",
+  "a_tablosu": "b142 A = 0x691453f8 (girdi 0x10748597) — ÖNCÜL test",
+  "butce": "Y385 üst-seviye: b141 komiti + zincir + b142 komiti en kötü (45.024 rekoru) → 106.93M"
+ }
+}

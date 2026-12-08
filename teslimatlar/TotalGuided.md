@@ -1962,3 +1962,25 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
   kayıtlı; kampanya iç assert'leri doğruladı — 819/819).
 - Tamamlanma: MOB 97,0→98,0 · SING 86,5→88,0 · GENEL 92,8→%94,0 ·
   çatlak yok.
+
+## V434 — TUR ÖZETİ
+### V434-1 — b136 komit + b137-b141: tek koşuda 5 üç-eksen (Y398-Y399)
+- b136: @#104.619.276 (zincir 22/22) · 45.024 B (rekor) · commit
+  @#105.339.665 (denklem +0 56/56 · YASA 136/136 · crc 0x5845ff67).
+- b137/b139/b140 üç-eksen TAM · b138 denklem+zincir TAM, crc alan sınırı
+  (PE başlığı; üretici imzası 0x9f90bc71 == komit — öz-checksum runtime
+  düzeyde TAM) · b141 zincir 27/27 (komit bütçe dışı, 34.648 kısa).
+- Yasa 140/140 (kök düzey; statik alan 139/141 + b138 sınır) · denklem
+  60/60 · zincir 27/27. SEKİZİNCİ çapa: 4.150.000/4.150.000 tam-band.
+
+### V434-2 — A-ÇİZELGESİ + işçi sabit kökeni (Y400)
+- A_k = img32[0x1074848f + 12×(k−120)] — .retard1 bölümü; b120-b141
+  22/22 (b137-b141 ÖNCÜL). Çizelge: geri 97 girdi (b23'e dek), ileri
+  300+ (b419+). B-payı X/Y dword'larından (kesin formül V435).
+- İşçi sabitleri: bellek-yüklemeleri (lodsb [ESI]) — yığın çizik bölgesi
+  0x2f6e8a-98, imza-başına %100 kararlı; kod-imm ve BL-türevi çürütüldü.
+
+## Canlı + Arşiv (V434)
+- Kampanya: 213/1303 · hit 0. İndirme 19. tur: 429 (6 deneme).
+- Arşiv: a418100 → 8a/8b/8c/8d (v434u1 iz sha kanıtlı 5,12M satır).
+- Tamamlanma: MOB 98,0→98,5 · SING 88,0→88,5 · GENEL 94,0→%94,5.

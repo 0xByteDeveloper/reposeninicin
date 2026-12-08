@@ -1,0 +1,23 @@
+{
+ "kesif": "ÜRETİCİ A-PAYI STATİK İMGE TABLOSU — .retard1 bölümünde 12 baytlık girdiler (A · X · Y); blok çizelgesi ikili dosyaya gömülü",
+ "tablo": {
+  "b120_girdisi": "0x1074848f",
+  "adim": 12,
+  "bolum": ".retard1 (çalışma-zamanında 107 bayt değişen SMC bölümü — A dword'ları statik kaldı)",
+  "geri_uzanim": "97 biçimli girdi (b23'e dek) — b1-b22 başka mekanizma",
+  "ileri_uzanim": "300+ girdi (b419'dan öte — tarama sınırı, tablo devam ediyor olabilir)"
+ },
+ "dogrulama": {
+  "b120_b132": "13/13 — img[0x1074848f + 12k] == A_k (mov ecx,[edx] @0x10561fc9 okuması, EDX = tablo adresi)",
+  "b133_b136": "4/4 — v433_2f A değerleri tablonun sonraki girdileriyle birebir (0x1074852b/37/43/4f)",
+  "boru_rolu": "V431 dword borusu (fetch→xor EBX→+imm→rol1/inc/not/ror1) TABLO İMLECİNİ (EDX) üretir; A değeri doğrudan tablodan okunur"
+ },
+ "ongoru_v434": {
+  "b137_A": "0xc04fab05 (girdi 0x1074855b) — v434u1 izinde ÖNCÜL test",
+  "b138_A": "0x41e1164a (0x10748567)",
+  "b139_A": "0x72c60784 (0x10748573)",
+  "b140_A": "0x12f27784 (0x1074857f)"
+ },
+ "kalan": "B-payı (OR-bileşimi) tablonun X/Y dword'larından boru dönüşümleriyle üretiliyor — kesin formül (V435); B ≠ X|Y basit formülü çürütüldü (13/0)",
+ "anlam": "MOB yürüyüş zincirinin \"gezintisi\" önceden hesaplanmış: blok sırası, adresleri ve payları ikili dosyada gömülü çizelgeden okunuyor — zincir öngörüsü (39.494 boşluk) tablo tüketime bağlı olduğu sürece deterministik"
+}

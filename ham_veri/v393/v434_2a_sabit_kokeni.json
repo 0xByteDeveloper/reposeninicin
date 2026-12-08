@@ -1,0 +1,49 @@
+{
+ "sorulan_soru": "XOR-adım komutunun kaynak operandı: imm mi yazmaç mı bellek mi",
+ "xor_adim_dagilimi": [
+  {
+   "eip": "0x10aeca16",
+   "komut": "lodsb al, byte ptr [esi]",
+   "adet": 22
+  },
+  {
+   "eip": "0x105eb388",
+   "komut": "cmpsb byte ptr [esi], byte ptr es:[edi]",
+   "adet": 21
+  },
+  {
+   "eip": "0x10aecc8a",
+   "komut": "wait ",
+   "adet": 17
+  },
+  {
+   "eip": "0x1051696f",
+   "komut": "sbb eax, dword ptr [ecx - 0x28]",
+   "adet": 15
+  },
+  {
+   "eip": "0x105e3552",
+   "komut": "pushfd ",
+   "adet": 14
+  },
+  {
+   "eip": "0x10bb47fd",
+   "komut": "xor eax, 0x64521b4",
+   "adet": 8
+  },
+  {
+   "eip": "0x10bb8014",
+   "komut": "dec dword ptr [ebx - 0xa6799f2]",
+   "adet": 6
+  },
+  {
+   "eip": "0x1071d3e5",
+   "komut": "pop ebp",
+   "adet": 1
+  }
+ ],
+ "kaynak_dagilimi": {
+  "imm:0x64521b4": 8
+ },
+ "yazmac_eslesme_ornekleri": []
+}
