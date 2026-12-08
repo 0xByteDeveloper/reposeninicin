@@ -5222,3 +5222,44 @@ kapandı; kalan ~73 aday veri-bağımlı. BL-rulonun tek istisnası
 - DERS: %100 tutmayan kapalı formül tek biçime ZORLANMAZ — formül
   ailesi (varyant sabitler) taranır; kaçak örnekler sınıflarına
   dağılır. Tek istisna bile ayrı kayda geçer (kural değil örnek).
+
+## YÖNTEM Y395 — BÜTÇE-PAYI ÜST-SEVİYE KALİBRE: REKOR GÖVDE GÜNCELLER (V433-1)
+Y385 üst-seviye bütçe formülünün girdisi 'görülen en büyük gövde'; b136
+bu rekoru 42.737'den 45.024'e taşıdı — ve komiti 189.665 insn ile
+kaçtı. Formülün dersleri: (1) üst-seviye bütçe ASLA son görülen rekorla
+donmaz — her koşuda rekor güncellenir ve SONRAKİ bütçe ona göre
+hesaplanır; (2) kaçan komitin yürüyüşü + zinciri yine de ÜÇ-eksenin 2
+ekseniyle doğrulanır (yasa hariç) — kısmi kapsama israf değildir.
+- DERS: bütçe = hedef komit + SONRAKİ zincir + onun en kötü komiti;
+  rekor gövde canlı bir kalibrasyon parametresidir.
+
+## YÖNTEM Y396 — PARALEL KOL ARAYIŞI: AYNI SLOT, AYNI KOMUT-AİLESİ (V433-2)
+EAX_kolu'nun kaynağı bulunurken iz PRE-state semantics kullanıldı:
+satırdaki yazmaçlar komut ÖNCESİ değerlerdir — geçiş satırı (yeni değerin
+ilk GÖRÜNDÜĞÜ satır) üreteni bir önceki eip'de taşır. Bu okumayla
+'jmp ECX değiştiremez' çelişkisi çözüldü: üreten komut and ecx,eax
+(0x10bb1711). KOL-AND zincirinin NOT'suz ikizi (A&B) aynı pencerede
+çalışıyordu — iki imza TEK De-Morgan ailesinin üyeleri: EAX_kolu=A&B,
+ECX_kolu=~A&~B, RVA=A^B. Soyacı (value genealogy: yazma→okuma→yazma
+geri-izleme) A'nın V431 borusundan (taze), B'nin önceki döngüden
+(yürüyüş−1.104, 8 komutluk yığın rölesi) geldiğini gösterdi: zincirli-
+ikili-pay.
+- DERS: (1) iz yazmaç-semantiği (pre/post) doğrulanmadan zincir
+  okunmaz; (2) iki 'farklı' yasa aynı slot-lar üzerinde çalışıyorsa
+  De-Morgan/kakışım ailesi aranır; (3) değerin yazma-okuma olay
+  grafiyle geri-izlenmesi üretici-tüketici zincirini kanıtlar.
+
+## YÖNTEM Y397 — KÜME-ÖRTÜSÜYLE GRAMER KAPANIŞI VE SIFIR-HİPOTEZ (V433-3)
+'Veri-bağımlı ~73 aday' kalıntısı: her adayda geçerli-C KÜMESİ (8 gidi
+değerinin her biri bir C üretir) çıkarıldı; imza-düzeyinde aç-gözlü
+küme-örtüsüyle minimal sabit kümesi G bulundu: 46/46 imza |G|≤3 —
+veri-bağımlılık YOK. Boş-model dersleri: (1) 8'C kümesi başına %31
+yanlış-eşleşme tabanı var — BL-korelasyonu (94/504) bu tabanın ALTINDA
+kaldı → hipotez gürültüydü, kayda REDDİLDİ geçildi; (2) granülarite
+hatası: (giriş,çıkış,uzunluk) anahtarı aynı giriş-çıkışlı FARKLI
+imzaları birleştirdi — %50 yarılmalar yapay çıktı; doğru granülarite
+TAM İMZA.
+- DERS: 'veri-bağımlı' etiketi, küme-örtüsü minimal-G hesaplanmadan
+  asla kesinleşmez; yanlış-eşleşme tabanı hesaplanmadan korelasyon
+  iddiası yazılmaz; sınıflandırma granülaritesi yapay yarılmalar
+  üretiyorsa anahtarı derinleştir.
