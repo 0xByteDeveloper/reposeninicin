@@ -1,0 +1,1185 @@
+{
+ "hipotez": "C aile-düzeyinde sabit (ilk-gidi önceliğiyle)",
+ "bl_hipotez_reddi": "V433-3a: 94/504 eşleşme < %31 spurious taban → gürültü",
+ "aile_kapanis": {
+  "AİLE-SABİTİ": 5,
+  "VERİ-BAĞIMLI": 41,
+  "ADAYSIZ": 0
+ },
+ "yeni_sabit_dagilimi": {
+  "0x7e": 2,
+  "0x3": 18,
+  "0x57": 2,
+  "0xe6": 1,
+  "0xfe": 1,
+  "0xb2": 1,
+  "0xbb": 1,
+  "0x24": 1,
+  "0x81": 1,
+  "0xd2": 1
+ },
+ "aileler": [
+  {
+   "giris": "0x10b6283f",
+   "cikis": "0x10b79f82",
+   "durum": "AİLE-SABİTİ",
+   "aday": 6,
+   "baskin_C": "0x7e",
+   "baskin_pay": 1.0,
+   "C_dagilimi": {
+    "0x7e": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x80",
+     "ilk_g": "0x0",
+     "C": "0x7e"
+    },
+    {
+     "x": "0x80",
+     "ilk_g": "0x0",
+     "C": "0x7e"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "durum": "AİLE-SABİTİ(≥%80)",
+   "aday": 48,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.833,
+   "C_dagilimi": {
+    "0x3": 40,
+    "0x3c": 6,
+    "0x24": 1,
+    "0x2c": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x5e",
+     "ilk_g": "0x5d",
+     "C": "0x3"
+    },
+    {
+     "x": "0xf5",
+     "ilk_g": "0xcf",
+     "C": "0x24"
+    }
+   ]
+  },
+  {
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 14,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 7,
+    "0x3": 7
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0xa1",
+     "ilk_g": "0xa0",
+     "C": "0x1"
+    },
+    {
+     "x": "0x7a",
+     "ilk_g": "0x79",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x105d44af",
+   "cikis": "0x10b79f82",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 24,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x3": 12,
+    "0x1": 6,
+    "0x73": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x46",
+     "ilk_g": "0x45",
+     "C": "0x3"
+    },
+    {
+     "x": "0x46",
+     "ilk_g": "0x45",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x10b79f84",
+   "cikis": "0x1077542c",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 30,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.4,
+   "C_dagilimi": {
+    "0x3": 12,
+    "0xff": 6,
+    "0x59": 6,
+    "0x0": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x52",
+     "ilk_g": "0x51",
+     "C": "0x3"
+    },
+    {
+     "x": "0x4c",
+     "ilk_g": "0xb3",
+     "C": "0xff"
+    }
+   ]
+  },
+  {
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 12,
+   "baskin_C": "0x0",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x0": 6,
+    "0x3": 6
+   },
+   "sinif": "dec2",
+   "ornekler": [
+    {
+     "x": "0x1",
+     "ilk_g": "0xff",
+     "C": "0x0"
+    },
+    {
+     "x": "0x66",
+     "ilk_g": "0x65",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 12,
+   "baskin_C": "0x7e",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x7e": 6,
+    "0x3": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x68",
+     "ilk_g": "0x18",
+     "C": "0x7e"
+    },
+    {
+     "x": "0x5e",
+     "ilk_g": "0x5d",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 24,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 12,
+    "0x3": 12
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0x3f",
+     "ilk_g": "0x3e",
+     "C": "0x1"
+    },
+    {
+     "x": "0x42",
+     "ilk_g": "0x41",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 18,
+   "baskin_C": "0xff",
+   "baskin_pay": 0.333,
+   "C_dagilimi": {
+    "0xff": 6,
+    "0xfe": 6,
+    "0x3": 6
+   },
+   "sinif": "not",
+   "ornekler": [
+    {
+     "x": "0x77",
+     "ilk_g": "0x88",
+     "C": "0xff"
+    },
+    {
+     "x": "0x2",
+     "ilk_g": "0xfe",
+     "C": "0xfe"
+    }
+   ]
+  },
+  {
+   "giris": "0x10b79f84",
+   "cikis": "0x10543449",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 12,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 6,
+    "0x3": 6
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0xdf",
+     "ilk_g": "0xde",
+     "C": "0x1"
+    },
+    {
+     "x": "0x42",
+     "ilk_g": "0x41",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 18,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.667,
+   "C_dagilimi": {
+    "0x3": 12,
+    "0x7c": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x42",
+     "ilk_g": "0x41",
+     "C": "0x3"
+    },
+    {
+     "x": "0x52",
+     "ilk_g": "0x2c",
+     "C": "0x7c"
+    }
+   ]
+  },
+  {
+   "giris": "0x105d44af",
+   "cikis": "0x1077542c",
+   "durum": "AİLE-SABİTİ(≥%80)",
+   "aday": 30,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.8,
+   "C_dagilimi": {
+    "0x3": 24,
+    "0x1": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x66",
+     "ilk_g": "0x65",
+     "C": "0x3"
+    },
+    {
+     "x": "0x23",
+     "ilk_g": "0x22",
+     "C": "0x1"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 18,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.667,
+   "C_dagilimi": {
+    "0x3": 12,
+    "0xdc": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x42",
+     "ilk_g": "0x41",
+     "C": "0x3"
+    },
+    {
+     "x": "0x83",
+     "ilk_g": "0x5d",
+     "C": "0xdc"
+    }
+   ]
+  },
+  {
+   "giris": "0x1054344b",
+   "cikis": "0x10b6283d",
+   "durum": "AİLE-SABİTİ",
+   "aday": 6,
+   "baskin_C": "0x57",
+   "baskin_pay": 1.0,
+   "C_dagilimi": {
+    "0x57": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0xf",
+     "ilk_g": "0x58",
+     "C": "0x57"
+    },
+    {
+     "x": "0xf",
+     "ilk_g": "0x58",
+     "C": "0x57"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 24,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x3": 12,
+    "0xff": 6,
+    "0x0": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x83",
+     "ilk_g": "0x7c",
+     "C": "0xff"
+    },
+    {
+     "x": "0x1",
+     "ilk_g": "0xff",
+     "C": "0x0"
+    }
+   ]
+  },
+  {
+   "giris": "0x105d44af",
+   "cikis": "0x10b79f82",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 24,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x3": 12,
+    "0x0": 6,
+    "0xd6": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x1",
+     "ilk_g": "0xff",
+     "C": "0x0"
+    },
+    {
+     "x": "0x5a",
+     "ilk_g": "0x59",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x10b79f84",
+   "cikis": "0x1077542c",
+   "durum": "AİLE-SABİTİ(≥%80)",
+   "aday": 13,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.923,
+   "C_dagilimi": {
+    "0x3": 12,
+    "0x45": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x45",
+     "ilk_g": "0x0",
+     "C": "0x45"
+    },
+    {
+     "x": "0x56",
+     "ilk_g": "0x55",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 12,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 6,
+    "0x3": 6
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0x8f",
+     "ilk_g": "0x8e",
+     "C": "0x1"
+    },
+    {
+     "x": "0x4a",
+     "ilk_g": "0x49",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x10b79f84",
+   "cikis": "0x1077542c",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 24,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 12,
+    "0x3": 12
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0xf1",
+     "ilk_g": "0xf0",
+     "C": "0x1"
+    },
+    {
+     "x": "0x7a",
+     "ilk_g": "0x79",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 12,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 6,
+    "0x3": 6
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0x93",
+     "ilk_g": "0x92",
+     "C": "0x1"
+    },
+    {
+     "x": "0x7a",
+     "ilk_g": "0x79",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 12,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 6,
+    "0x3": 6
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0x3",
+     "ilk_g": "0x2",
+     "C": "0x1"
+    },
+    {
+     "x": "0x52",
+     "ilk_g": "0x51",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 18,
+   "baskin_C": "0xe6",
+   "baskin_pay": 0.333,
+   "C_dagilimi": {
+    "0xe6": 6,
+    "0x1": 6,
+    "0x3": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x28",
+     "ilk_g": "0xc0",
+     "C": "0xe6"
+    },
+    {
+     "x": "0x9d",
+     "ilk_g": "0x9c",
+     "C": "0x1"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 18,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.667,
+   "C_dagilimi": {
+    "0x3": 12,
+    "0xe4": 6
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x52",
+     "ilk_g": "0x51",
+     "C": "0x3"
+    },
+    {
+     "x": "0x1d",
+     "ilk_g": "0xf7",
+     "C": "0xe4"
+    }
+   ]
+  },
+  {
+   "giris": "0x10b6283f",
+   "cikis": "0x1060afea",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 2,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 1,
+    "0x3": 1
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0xfb",
+     "ilk_g": "0xfa",
+     "C": "0x1"
+    },
+    {
+     "x": "0x62",
+     "ilk_g": "0x61",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x10b79f84",
+   "cikis": "0x1054763d",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 2,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 1,
+    "0x3": 1
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0x8f",
+     "ilk_g": "0x8e",
+     "C": "0x1"
+    },
+    {
+     "x": "0x62",
+     "ilk_g": "0x61",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 2,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 1,
+    "0x3": 1
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0x53",
+     "ilk_g": "0x52",
+     "C": "0x1"
+    },
+    {
+     "x": "0x4a",
+     "ilk_g": "0x49",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 2,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 1,
+    "0x3": 1
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0xf5",
+     "ilk_g": "0xf4",
+     "C": "0x1"
+    },
+    {
+     "x": "0x56",
+     "ilk_g": "0x55",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 3,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.667,
+   "C_dagilimi": {
+    "0x3": 2,
+    "0x1": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0xc9",
+     "ilk_g": "0xc8",
+     "C": "0x1"
+    },
+    {
+     "x": "0x72",
+     "ilk_g": "0x71",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x1077542e",
+   "cikis": "0x105ebafc",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 2,
+   "baskin_C": "0xfe",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0xfe": 1,
+    "0x3": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x2",
+     "ilk_g": "0xfe",
+     "C": "0xfe"
+    },
+    {
+     "x": "0x62",
+     "ilk_g": "0x61",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 3,
+   "baskin_C": "0xb2",
+   "baskin_pay": 0.333,
+   "C_dagilimi": {
+    "0xb2": 1,
+    "0xc8": 1,
+    "0x3": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x1",
+     "ilk_g": "0xb1",
+     "C": "0xb2"
+    },
+    {
+     "x": "0x90",
+     "ilk_g": "0x46",
+     "C": "0xc8"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x10b6283d",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 3,
+   "baskin_C": "0xbb",
+   "baskin_pay": 0.333,
+   "C_dagilimi": {
+    "0xbb": 1,
+    "0x1": 1,
+    "0x3": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0xfc",
+     "ilk_g": "0x3f",
+     "C": "0xbb"
+    },
+    {
+     "x": "0xeb",
+     "ilk_g": "0xea",
+     "C": "0x1"
+    }
+   ]
+  },
+  {
+   "giris": "0x10b79f84",
+   "cikis": "0x105d44ad",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 2,
+   "baskin_C": "0x24",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x24": 1,
+    "0x3": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x37",
+     "ilk_g": "0x11",
+     "C": "0x24"
+    },
+    {
+     "x": "0x52",
+     "ilk_g": "0x51",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x105d44af",
+   "cikis": "0x1077542c",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 7,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.571,
+   "C_dagilimi": {
+    "0x3": 4,
+    "0x1": 2,
+    "0x6e": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x5a",
+     "ilk_g": "0x59",
+     "C": "0x3"
+    },
+    {
+     "x": "0xf5",
+     "ilk_g": "0xf4",
+     "C": "0x1"
+    }
+   ]
+  },
+  {
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 6,
+   "baskin_C": "0xff",
+   "baskin_pay": 0.333,
+   "C_dagilimi": {
+    "0xff": 2,
+    "0x0": 2,
+    "0x3": 2
+   },
+   "sinif": "not",
+   "ornekler": [
+    {
+     "x": "0xcd",
+     "ilk_g": "0x32",
+     "C": "0xff"
+    },
+    {
+     "x": "0x1",
+     "ilk_g": "0xff",
+     "C": "0x0"
+    }
+   ]
+  },
+  {
+   "giris": "0x1054763f",
+   "cikis": "0x10543449",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 2,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 1,
+    "0x3": 1
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0x11",
+     "ilk_g": "0x10",
+     "C": "0x1"
+    },
+    {
+     "x": "0x46",
+     "ilk_g": "0x45",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x1054344b",
+   "cikis": "0x106fb6d6",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 2,
+   "baskin_C": "0x1",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x1": 1,
+    "0x3": 1
+   },
+   "sinif": "dec",
+   "ornekler": [
+    {
+     "x": "0x9b",
+     "ilk_g": "0x9a",
+     "C": "0x1"
+    },
+    {
+     "x": "0x56",
+     "ilk_g": "0x55",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 3,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.667,
+   "C_dagilimi": {
+    "0x3": 2,
+    "0x24": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x46",
+     "ilk_g": "0x45",
+     "C": "0x3"
+    },
+    {
+     "x": "0x35",
+     "ilk_g": "0xf",
+     "C": "0x24"
+    }
+   ]
+  },
+  {
+   "giris": "0x105d44af",
+   "cikis": "0x1077542c",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 6,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.667,
+   "C_dagilimi": {
+    "0x3": 4,
+    "0x1": 2
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x56",
+     "ilk_g": "0x55",
+     "C": "0x3"
+    },
+    {
+     "x": "0x35",
+     "ilk_g": "0x34",
+     "C": "0x1"
+    }
+   ]
+  },
+  {
+   "giris": "0x10b79f84",
+   "cikis": "0x1054763d",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 2,
+   "baskin_C": "0x81",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x81": 1,
+    "0x3": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x0",
+     "ilk_g": "0x7d",
+     "C": "0x81"
+    },
+    {
+     "x": "0x6e",
+     "ilk_g": "0x6d",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 4,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.75,
+   "C_dagilimi": {
+    "0x3": 3,
+    "0x24": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x4e",
+     "ilk_g": "0x4d",
+     "C": "0x3"
+    },
+    {
+     "x": "0x61",
+     "ilk_g": "0x62",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x105d44af",
+   "cikis": "0x1077542c",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 6,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.667,
+   "C_dagilimi": {
+    "0x3": 4,
+    "0x1": 2
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0xf7",
+     "ilk_g": "0xf6",
+     "C": "0x1"
+    },
+    {
+     "x": "0x62",
+     "ilk_g": "0x61",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x105ebafe",
+   "cikis": "0x1060afea",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 2,
+   "baskin_C": "0xd2",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0xd2": 1,
+    "0x3": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x7f",
+     "ilk_g": "0xab",
+     "C": "0xd2"
+    },
+    {
+     "x": "0x66",
+     "ilk_g": "0x65",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 6,
+   "baskin_C": "0xff",
+   "baskin_pay": 0.333,
+   "C_dagilimi": {
+    "0xff": 2,
+    "0x0": 2,
+    "0x3": 2
+   },
+   "sinif": "not",
+   "ornekler": [
+    {
+     "x": "0xcd",
+     "ilk_g": "0x32",
+     "C": "0xff"
+    },
+    {
+     "x": "0x1",
+     "ilk_g": "0xff",
+     "C": "0x0"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 3,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.667,
+   "C_dagilimi": {
+    "0x3": 2,
+    "0xfc": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x66",
+     "ilk_g": "0x65",
+     "C": "0x3"
+    },
+    {
+     "x": "0x91",
+     "ilk_g": "0x6b",
+     "C": "0xfc"
+    }
+   ]
+  },
+  {
+   "giris": "0x1060afec",
+   "cikis": "0x1054763d",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 2,
+   "baskin_C": "0x57",
+   "baskin_pay": 0.5,
+   "C_dagilimi": {
+    "0x57": 1,
+    "0x3": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0xe8",
+     "ilk_g": "0xaf",
+     "C": "0x57"
+    },
+    {
+     "x": "0x62",
+     "ilk_g": "0x61",
+     "C": "0x3"
+    }
+   ]
+  },
+  {
+   "giris": "0x106fb6d8",
+   "cikis": "0x105d44ad",
+   "durum": "VERİ-BAĞIMLI",
+   "aday": 3,
+   "baskin_C": "0x3",
+   "baskin_pay": 0.667,
+   "C_dagilimi": {
+    "0x3": 2,
+    "0x24": 1
+   },
+   "sinif": "yeni-sabit",
+   "ornekler": [
+    {
+     "x": "0x5e",
+     "ilk_g": "0x5d",
+     "C": "0x3"
+    },
+    {
+     "x": "0x68",
+     "ilk_g": "0x42",
+     "C": "0x24"
+    }
+   ]
+  }
+ ]
+}

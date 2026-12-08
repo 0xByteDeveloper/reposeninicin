@@ -1,0 +1,731 @@
+{
+ "hipotez": "gramer sabitleri = gövde kodundaki imm8 değerleri (kod-sitesi karakteri)",
+ "G_kodda": "4/95",
+ "imza_tam": "0/46",
+ "kodda_olmayan_sabitler": {
+  "0x48": 22,
+  "0x24": 3,
+  "0x1": 17,
+  "0x3": 20,
+  "0x90": 2,
+  "0xe3": 1,
+  "0x64": 3,
+  "0xa1": 1,
+  "0x75": 2,
+  "0x0": 5,
+  "0x7e": 1,
+  "0x82": 1,
+  "0x4b": 2,
+  "0x67": 1,
+  "0x8": 1,
+  "0xd0": 1,
+  "0x20": 1,
+  "0x4e": 1,
+  "0xc4": 2,
+  "0x61": 1,
+  "0x25": 1,
+  "0x60": 1,
+  "0xec": 1
+ },
+ "imza_detay": [
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 100,
+   "G": [
+    "0x48",
+    "0x24"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x48",
+    "0x24"
+   ],
+   "govde_imm_sayisi": 5,
+   "tam": false
+  },
+  {
+   "giris": "0x10b6283f",
+   "uzunluk": 90,
+   "G": [
+    "0x1",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x1",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 3,
+   "tam": false
+  },
+  {
+   "giris": "0x10b79f84",
+   "uzunluk": 79,
+   "G": [
+    "0x1",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x1",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 0,
+   "tam": false
+  },
+  {
+   "giris": "0x1054763f",
+   "uzunluk": 293,
+   "G": [
+    "0x1",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x1",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 27,
+   "tam": false
+  },
+  {
+   "giris": "0x1054344b",
+   "uzunluk": 82,
+   "G": [
+    "0x1",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x1",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 9,
+   "tam": false
+  },
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 132,
+   "G": [
+    "0x3",
+    "0x1"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x1"
+   ],
+   "govde_imm_sayisi": 7,
+   "tam": false
+  },
+  {
+   "giris": "0x1077542e",
+   "uzunluk": 81,
+   "G": [
+    "0x90",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x90",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 2,
+   "tam": false
+  },
+  {
+   "giris": "0x105ebafe",
+   "uzunluk": 179,
+   "G": [
+    "0x0",
+    "0x81",
+    "0x48"
+   ],
+   "kodda_olan": [
+    "0x0",
+    "0x81"
+   ],
+   "kodda_olmayan": [
+    "0x48"
+   ],
+   "govde_imm_sayisi": 9,
+   "tam": false
+  },
+  {
+   "giris": "0x1054344b",
+   "uzunluk": 80,
+   "G": [
+    "0x1",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x1",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 7,
+   "tam": false
+  },
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 217,
+   "G": [
+    "0xe3",
+    "0x1",
+    "0x3"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0xe3",
+    "0x1",
+    "0x3"
+   ],
+   "govde_imm_sayisi": 14,
+   "tam": false
+  },
+  {
+   "giris": "0x10b79f84",
+   "uzunluk": 90,
+   "G": [
+    "0x64",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x64",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 3,
+   "tam": false
+  },
+  {
+   "giris": "0x105d44af",
+   "uzunluk": 406,
+   "G": [
+    "0x3",
+    "0x1",
+    "0xa1"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x1",
+    "0xa1"
+   ],
+   "govde_imm_sayisi": 30,
+   "tam": false
+  },
+  {
+   "giris": "0x1060afec",
+   "uzunluk": 108,
+   "G": [
+    "0x75",
+    "0x0",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x75",
+    "0x0",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 3,
+   "tam": false
+  },
+  {
+   "giris": "0x1054763f",
+   "uzunluk": 231,
+   "G": [
+    "0x1",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x1",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 16,
+   "tam": false
+  },
+  {
+   "giris": "0x1054344b",
+   "uzunluk": 78,
+   "G": [
+    "0x1",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x1",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 6,
+   "tam": false
+  },
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 399,
+   "G": [
+    "0x3",
+    "0x64"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x64"
+   ],
+   "govde_imm_sayisi": 32,
+   "tam": false
+  },
+  {
+   "giris": "0x105d44af",
+   "uzunluk": 456,
+   "G": [
+    "0x3",
+    "0x1"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x1"
+   ],
+   "govde_imm_sayisi": 24,
+   "tam": false
+  },
+  {
+   "giris": "0x10b6283f",
+   "uzunluk": 59,
+   "G": [
+    "0x7e"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x7e"
+   ],
+   "govde_imm_sayisi": 4,
+   "tam": false
+  },
+  {
+   "giris": "0x10b79f84",
+   "uzunluk": 85,
+   "G": [
+    "0x90",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x90",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 4,
+   "tam": false
+  },
+  {
+   "giris": "0x105d44af",
+   "uzunluk": 347,
+   "G": [
+    "0x3",
+    "0x1",
+    "0x82"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x1",
+    "0x82"
+   ],
+   "govde_imm_sayisi": 11,
+   "tam": false
+  },
+  {
+   "giris": "0x10b79f84",
+   "uzunluk": 188,
+   "G": [
+    "0x4b",
+    "0x0"
+   ],
+   "kodda_olan": [
+    "0x0"
+   ],
+   "kodda_olmayan": [
+    "0x4b"
+   ],
+   "govde_imm_sayisi": 11,
+   "tam": false
+  },
+  {
+   "giris": "0x105ebafe",
+   "uzunluk": 87,
+   "G": [
+    "0x0",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x0",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 4,
+   "tam": false
+  },
+  {
+   "giris": "0x1060afec",
+   "uzunluk": 174,
+   "G": [
+    "0x67",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x67",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 4,
+   "tam": false
+  },
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 244,
+   "G": [
+    "0x1",
+    "0x3"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x1",
+    "0x3"
+   ],
+   "govde_imm_sayisi": 19,
+   "tam": false
+  },
+  {
+   "giris": "0x1054763f",
+   "uzunluk": 121,
+   "G": [
+    "0x8",
+    "0x0",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x8",
+    "0x0",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 9,
+   "tam": false
+  },
+  {
+   "giris": "0x10b79f84",
+   "uzunluk": 158,
+   "G": [
+    "0xd0",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0xd0",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 16,
+   "tam": false
+  },
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 403,
+   "G": [
+    "0x3",
+    "0x64"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x64"
+   ],
+   "govde_imm_sayisi": 32,
+   "tam": false
+  },
+  {
+   "giris": "0x105d44af",
+   "uzunluk": 496,
+   "G": [
+    "0x3",
+    "0x20"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x20"
+   ],
+   "govde_imm_sayisi": 33,
+   "tam": false
+  },
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 287,
+   "G": [
+    "0x3",
+    "0x4e"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x4e"
+   ],
+   "govde_imm_sayisi": 15,
+   "tam": false
+  },
+  {
+   "giris": "0x1054344b",
+   "uzunluk": 167,
+   "G": [
+    "0x24"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x24"
+   ],
+   "govde_imm_sayisi": 7,
+   "tam": false
+  },
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 338,
+   "G": [
+    "0x4b",
+    "0x0"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x4b",
+    "0x0"
+   ],
+   "govde_imm_sayisi": 14,
+   "tam": false
+  },
+  {
+   "giris": "0x105d44af",
+   "uzunluk": 372,
+   "G": [
+    "0x3",
+    "0x0",
+    "0xc4"
+   ],
+   "kodda_olan": [
+    "0x0"
+   ],
+   "kodda_olmayan": [
+    "0x3",
+    "0xc4"
+   ],
+   "govde_imm_sayisi": 24,
+   "tam": false
+  },
+  {
+   "giris": "0x10b79f84",
+   "uzunluk": 380,
+   "G": [
+    "0x3",
+    "0x61"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x61"
+   ],
+   "govde_imm_sayisi": 28,
+   "tam": false
+  },
+  {
+   "giris": "0x1060afec",
+   "uzunluk": 196,
+   "G": [
+    "0x1",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x1",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 6,
+   "tam": false
+  },
+  {
+   "giris": "0x10b79f84",
+   "uzunluk": 226,
+   "G": [
+    "0x1",
+    "0x3"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x1",
+    "0x3"
+   ],
+   "govde_imm_sayisi": 25,
+   "tam": false
+  },
+  {
+   "giris": "0x1077542e",
+   "uzunluk": 140,
+   "G": [
+    "0x3"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3"
+   ],
+   "govde_imm_sayisi": 11,
+   "tam": false
+  },
+  {
+   "giris": "0x1054763f",
+   "uzunluk": 160,
+   "G": [
+    "0x3"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3"
+   ],
+   "govde_imm_sayisi": 13,
+   "tam": false
+  },
+  {
+   "giris": "0x1054344b",
+   "uzunluk": 146,
+   "G": [
+    "0x25",
+    "0x1",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x25",
+    "0x1",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 8,
+   "tam": false
+  },
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 222,
+   "G": [
+    "0x3",
+    "0xc4"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0xc4"
+   ],
+   "govde_imm_sayisi": 12,
+   "tam": false
+  },
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 355,
+   "G": [
+    "0x3",
+    "0x60"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x60"
+   ],
+   "govde_imm_sayisi": 20,
+   "tam": false
+  },
+  {
+   "giris": "0x105d44af",
+   "uzunluk": 535,
+   "G": [
+    "0x3",
+    "0x1"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x1"
+   ],
+   "govde_imm_sayisi": 31,
+   "tam": false
+  },
+  {
+   "giris": "0x105ebafe",
+   "uzunluk": 240,
+   "G": [
+    "0x3"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3"
+   ],
+   "govde_imm_sayisi": 22,
+   "tam": false
+  },
+  {
+   "giris": "0x1060afec",
+   "uzunluk": 108,
+   "G": [
+    "0x75",
+    "0x0",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x75",
+    "0x0",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 4,
+   "tam": false
+  },
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 255,
+   "G": [
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x48"
+   ],
+   "govde_imm_sayisi": 14,
+   "tam": false
+  },
+  {
+   "giris": "0x1060afec",
+   "uzunluk": 217,
+   "G": [
+    "0xec",
+    "0x48"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0xec",
+    "0x48"
+   ],
+   "govde_imm_sayisi": 13,
+   "tam": false
+  },
+  {
+   "giris": "0x106fb6d8",
+   "uzunluk": 286,
+   "G": [
+    "0x3",
+    "0x24"
+   ],
+   "kodda_olan": [],
+   "kodda_olmayan": [
+    "0x3",
+    "0x24"
+   ],
+   "govde_imm_sayisi": 19,
+   "tam": false
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "A_uretim": [
+  {
+   "yuruyus": 101081724,
+   "deger": "0xf3ff7259",
+   "prod_insn": 101070204,
+   "gecis": [
+    {
+     "insn": 101070201,
+     "eip": "0x10561fc9",
+     "komut": "mov ecx, dword ptr [edx]",
+     "onceki": "0xff3326ae"
+    }
+   ],
+   "v431_boru_izleri": [
+    [
+     "0x105ed510",
+     "fetch mov ecx,[edi]"
+    ],
+    [
+     "0x105ed518",
+     "xor ecx,ebx (ROLLING KEY)"
+    ],
+    [
+     "0x1073c2da",
+     "add ecx,imm"
+    ],
+    [
+     "0x1073c2e2",
+     "rol 1"
+    ],
+    [
+     "0x1055c361",
+     "inc"
+    ],
+    [
+     "0x1055c362",
+     "not"
+    ],
+    [
+     "0x1055c364",
+     "ror 1"
+    ],
+    [
+     "0x105d63b7",
+     "xor ebx,ecx (EBX^=tohum)"
+    ],
+    [
+     "0x105d63bc",
+     "add esi,ecx (ESI+=tohum)"
+    ],
+    [
+     "0x10b42f37",
+     "jmp esi"
+    ]
+   ]
+  },
+  {
+   "yuruyus": 101805015,
+   "deger": "0xf9fb69d0",
+   "prod_insn": 101793495,
+   "gecis": [
+    {
+     "insn": 101793492,
+     "eip": "0x10561fc9",
+     "komut": "mov ecx, dword ptr [edx]",
+     "onceki": "0xff3326ae"
+    }
+   ],
+   "v431_boru_izleri": [
+    [
+     "0x105ed510",
+     "fetch mov ecx,[edi]"
+    ],
+    [
+     "0x105ed518",
+     "xor ecx,ebx (ROLLING KEY)"
+    ],
+    [
+     "0x1073c2da",
+     "add ecx,imm"
+    ],
+    [
+     "0x1073c2e2",
+     "rol 1"
+    ],
+    [
+     "0x1055c361",
+     "inc"
+    ],
+    [
+     "0x1055c362",
+     "not"
+    ],
+    [
+     "0x1055c364",
+     "ror 1"
+    ],
+    [
+     "0x105d63b7",
+     "xor ebx,ecx (EBX^=tohum)"
+    ],
+    [
+     "0x105d63bc",
+     "add esi,ecx (ESI+=tohum)"
+    ],
+    [
+     "0x10b42f37",
+     "jmp esi"
+    ]
+   ]
+  },
+  {
+   "yuruyus": 102234258,
+   "deger": "0x66eb611a",
+   "prod_insn": 102222738,
+   "gecis": [
+    {
+     "insn": 102222735,
+     "eip": "0x10561fc9",
+     "komut": "mov ecx, dword ptr [edx]",
+     "onceki": "0xff3326ae"
+    }
+   ],
+   "v431_boru_izleri": [
+    [
+     "0x105ed510",
+     "fetch mov ecx,[edi]"
+    ],
+    [
+     "0x105ed518",
+     "xor ecx,ebx (ROLLING KEY)"
+    ],
+    [
+     "0x1073c2da",
+     "add ecx,imm"
+    ],
+    [
+     "0x1073c2e2",
+     "rol 1"
+    ],
+    [
+     "0x1055c361",
+     "inc"
+    ],
+    [
+     "0x1055c362",
+     "not"
+    ],
+    [
+     "0x1055c364",
+     "ror 1"
+    ],
+    [
+     "0x105d63b7",
+     "xor ebx,ecx (EBX^=tohum)"
+    ],
+    [
+     "0x105d63bc",
+     "add esi,ecx (ESI+=tohum)"
+    ],
+    [
+     "0x10b42f37",
+     "jmp esi"
+    ]
+   ]
+  }
+ ],
+ "B_uretim": [
+  {
+   "yuruyus": 101081724,
+   "deger": "0xf3a62deb",
+   "prod_insn": 100544481,
+   "gecis": [],
+   "v431_boru_izleri": []
+  },
+  {
+   "yuruyus": 101805015,
+   "deger": "0xf9a70015",
+   "prod_insn": 101080620,
+   "gecis": [
+    {
+     "insn": 101080617,
+     "eip": "0x1055ec91",
+     "komut": "or eax, ecx",
+     "onceki": "0x11260004"
+    }
+   ],
+   "v431_boru_izleri": []
+  },
+  {
+   "yuruyus": 102234258,
+   "deger": "0x66805c16",
+   "prod_insn": 101803911,
+   "gecis": [
+    {
+     "insn": 101803908,
+     "eip": "0x1055ec91",
+     "komut": "or eax, ecx",
+     "onceki": "0x66001800"
+    }
+   ],
+   "v431_boru_izleri": []
+  }
+ ]
+}

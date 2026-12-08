@@ -1,0 +1,518 @@
+[
+ {
+  "yuruyus": 101081724,
+  "slot": "[EBP]_eski",
+  "deger": "0xf3ff7259",
+  "soy": [
+   {
+    "insn": 101070204,
+    "tip": "YAZMA",
+    "detay": "0x10561fd2",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 101070204,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0xf3ff7259 okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x10561fd2"
+   }
+  ]
+ },
+ {
+  "yuruyus": 101081724,
+  "slot": "[EBP+4]_eski",
+  "deger": "0xf3a62deb",
+  "soy": [
+   {
+    "insn": 101069461,
+    "tip": "YAZMA",
+    "detay": "0x10b66be2",
+    "hedef": "0x2f7b3c"
+   },
+   {
+    "insn": 101069459,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b66bdd",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 100545173,
+    "tip": "YAZMA",
+    "detay": "0x10bd39ea",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 100545167,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10bd39d5",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 100544649,
+    "tip": "YAZMA",
+    "detay": "0x10b7442b",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 100544646,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b7441f",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 100544605,
+    "tip": "YAZMA",
+    "detay": "0x1059f9b7",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 100544565,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x1059f944",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 100544481,
+    "tip": "YAZMA",
+    "detay": "0x1055ec98",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 100544481,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0xf3a62deb okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x1055ec98"
+   }
+  ]
+ },
+ {
+  "yuruyus": 101805015,
+  "slot": "[EBP]_eski",
+  "deger": "0xf9fb69d0",
+  "soy": [
+   {
+    "insn": 101793495,
+    "tip": "YAZMA",
+    "detay": "0x10561fd2",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 101793495,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0xf9fb69d0 okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x10561fd2"
+   }
+  ]
+ },
+ {
+  "yuruyus": 101805015,
+  "slot": "[EBP+4]_eski",
+  "deger": "0xf9a70015",
+  "soy": [
+   {
+    "insn": 101792752,
+    "tip": "YAZMA",
+    "detay": "0x10b66be2",
+    "hedef": "0x2f7b3c"
+   },
+   {
+    "insn": 101792750,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b66bdd",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 101081312,
+    "tip": "YAZMA",
+    "detay": "0x10bd39ea",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 101081306,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10bd39d5",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 101080788,
+    "tip": "YAZMA",
+    "detay": "0x10b7442b",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 101080785,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b7441f",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 101080744,
+    "tip": "YAZMA",
+    "detay": "0x1059f9b7",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 101080704,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x1059f944",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 101080620,
+    "tip": "YAZMA",
+    "detay": "0x1055ec98",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 101080620,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0xf9a70015 okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x1055ec98"
+   }
+  ]
+ },
+ {
+  "yuruyus": 102234258,
+  "slot": "[EBP]_eski",
+  "deger": "0x66eb611a",
+  "soy": [
+   {
+    "insn": 102222738,
+    "tip": "YAZMA",
+    "detay": "0x10561fd2",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102222738,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0x66eb611a okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x10561fd2"
+   }
+  ]
+ },
+ {
+  "yuruyus": 102234258,
+  "slot": "[EBP+4]_eski",
+  "deger": "0x66805c16",
+  "soy": [
+   {
+    "insn": 102221995,
+    "tip": "YAZMA",
+    "detay": "0x10b66be2",
+    "hedef": "0x2f7b3c"
+   },
+   {
+    "insn": 102221993,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b66bdd",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 101804603,
+    "tip": "YAZMA",
+    "detay": "0x10bd39ea",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 101804597,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10bd39d5",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 101804079,
+    "tip": "YAZMA",
+    "detay": "0x10b7442b",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 101804076,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b7441f",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 101804035,
+    "tip": "YAZMA",
+    "detay": "0x1059f9b7",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 101803995,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x1059f944",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 101803911,
+    "tip": "YAZMA",
+    "detay": "0x1055ec98",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 101803911,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0x66805c16 okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x1055ec98"
+   }
+  ]
+ },
+ {
+  "yuruyus": 102274829,
+  "slot": "[EBP]_eski",
+  "deger": "0xbaa232fe",
+  "soy": [
+   {
+    "insn": 102263309,
+    "tip": "YAZMA",
+    "detay": "0x10561fd2",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102263309,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0xbaa232fe okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x10561fd2"
+   }
+  ]
+ },
+ {
+  "yuruyus": 102274829,
+  "slot": "[EBP+4]_eski",
+  "deger": "0xbad5abdf",
+  "soy": [
+   {
+    "insn": 102262566,
+    "tip": "YAZMA",
+    "detay": "0x10b66be2",
+    "hedef": "0x2f7b3c"
+   },
+   {
+    "insn": 102262564,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b66bdd",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 102233846,
+    "tip": "YAZMA",
+    "detay": "0x10bd39ea",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 102233840,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10bd39d5",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102233322,
+    "tip": "YAZMA",
+    "detay": "0x10b7442b",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102233319,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b7441f",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 102233278,
+    "tip": "YAZMA",
+    "detay": "0x1059f9b7",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 102233238,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x1059f944",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102233154,
+    "tip": "YAZMA",
+    "detay": "0x1055ec98",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102233154,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0xbad5abdf okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x1055ec98"
+   }
+  ]
+ },
+ {
+  "yuruyus": 102392792,
+  "slot": "[EBP]_eski",
+  "deger": "0x44189974",
+  "soy": [
+   {
+    "insn": 102381272,
+    "tip": "YAZMA",
+    "detay": "0x10561fd2",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102381272,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0x44189974 okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x10561fd2"
+   }
+  ]
+ },
+ {
+  "yuruyus": 102392792,
+  "slot": "[EBP+4]_eski",
+  "deger": "0x44af3833",
+  "soy": [
+   {
+    "insn": 102380529,
+    "tip": "YAZMA",
+    "detay": "0x10b66be2",
+    "hedef": "0x2f7b3c"
+   },
+   {
+    "insn": 102380527,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b66bdd",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 102274417,
+    "tip": "YAZMA",
+    "detay": "0x10bd39ea",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 102274411,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10bd39d5",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102273893,
+    "tip": "YAZMA",
+    "detay": "0x10b7442b",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102273890,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b7441f",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 102273849,
+    "tip": "YAZMA",
+    "detay": "0x1059f9b7",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 102273809,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x1059f944",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102273725,
+    "tip": "YAZMA",
+    "detay": "0x1055ec98",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102273725,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0x44af3833 okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x1055ec98"
+   }
+  ]
+ },
+ {
+  "yuruyus": 102939683,
+  "slot": "[EBP]_eski",
+  "deger": "0xedd8e3de",
+  "soy": [
+   {
+    "insn": 102928163,
+    "tip": "YAZMA",
+    "detay": "0x10561fd2",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102928163,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0xedd8e3de okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x10561fd2"
+   }
+  ]
+ },
+ {
+  "yuruyus": 102939683,
+  "slot": "[EBP+4]_eski",
+  "deger": "0xed639cba",
+  "soy": [
+   {
+    "insn": 102927420,
+    "tip": "YAZMA",
+    "detay": "0x10b66be2",
+    "hedef": "0x2f7b3c"
+   },
+   {
+    "insn": 102927418,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b66bdd",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 102392380,
+    "tip": "YAZMA",
+    "detay": "0x10bd39ea",
+    "hedef": "0x2f7f04"
+   },
+   {
+    "insn": 102392374,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10bd39d5",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102391856,
+    "tip": "YAZMA",
+    "detay": "0x10b7442b",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102391853,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x10b7441f",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 102391812,
+    "tip": "YAZMA",
+    "detay": "0x1059f9b7",
+    "hedef": "0x2f7a88"
+   },
+   {
+    "insn": 102391772,
+    "tip": "YI\u011eIN-OKUMA",
+    "detay": "0x1059f944",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102391688,
+    "tip": "YAZMA",
+    "detay": "0x1055ec98",
+    "hedef": "0x2f7b58"
+   },
+   {
+    "insn": 102391688,
+    "tip": "\u00dcRET\u0130M",
+    "detay": "0xed639cba okunmad\u0131 \u2192 yaz\u0131c\u0131da hesapland\u0131",
+    "hedef": "0x1055ec98"
+   }
+  ]
+ }
+]

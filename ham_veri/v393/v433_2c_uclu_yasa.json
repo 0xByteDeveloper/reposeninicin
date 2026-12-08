@@ -1,0 +1,811 @@
+{
+ "uclu_yasa": {
+  "formuller": [
+   "EAX_kolu = A & B",
+   "ECX_kolu = ~A & ~B",
+   "RVA = A ^ B",
+   "TABAN = 0x10000000 | RVA"
+  ],
+  "A_kaynak": "0x2f7a90 fetch \u2192 0x1074f28d mov [ebp],edx",
+  "B_kaynak": "0x2f7a68 fetch \u2192 0x105d6303 mov [ebp],edx",
+  "komut_zinciri": "not ecx (0x10bb16ff) / not eax (0x10bb170d) / and ecx,eax (0x10bb1711) / jmp (0x10bb1713) / mov [ebp+4],ecx (0x10bbb5fa)",
+  "dogrulama": {
+   "AND": "14/14",
+   "NAND-AND": "14/14",
+   "XOR": "14/14",
+   "TABAN": "14/14"
+  },
+  "bantlar": [
+   {
+    "yuruyus": 101081724,
+    "A": "0xf3ff7259",
+    "B": "0xf3a62deb",
+    "eax_kolu_ongoru": "0xf3a62049",
+    "eax_kolu_gercek": "0xf3a62049",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0xc008004",
+    "ecx_kolu_gercek": "0xc008004",
+    "ecx_uyum": true,
+    "rva_ongoru": "0x595fb2",
+    "rva_gercek": "0x595fb2",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 101805015,
+    "A": "0xf9fb69d0",
+    "B": "0xf9a70015",
+    "eax_kolu_ongoru": "0xf9a30010",
+    "eax_kolu_gercek": "0xf9a30010",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0x600962a",
+    "ecx_kolu_gercek": "0x600962a",
+    "ecx_uyum": true,
+    "rva_ongoru": "0x5c69c5",
+    "rva_gercek": "0x5c69c5",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 102234258,
+    "A": "0x66eb611a",
+    "B": "0x66805c16",
+    "eax_kolu_ongoru": "0x66804012",
+    "eax_kolu_gercek": "0x66804012",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0x991482e1",
+    "ecx_kolu_gercek": "0x991482e1",
+    "ecx_uyum": true,
+    "rva_ongoru": "0x6b3d0c",
+    "rva_gercek": "0x6b3d0c",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 102274829,
+    "A": "0xbaa232fe",
+    "B": "0xbad5abdf",
+    "eax_kolu_ongoru": "0xba8022de",
+    "eax_kolu_gercek": "0xba8022de",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0x45084400",
+    "ecx_kolu_gercek": "0x45084400",
+    "ecx_uyum": true,
+    "rva_ongoru": "0x779921",
+    "rva_gercek": "0x779921",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 102392792,
+    "A": "0x44189974",
+    "B": "0x44af3833",
+    "eax_kolu_ongoru": "0x44081830",
+    "eax_kolu_gercek": "0x44081830",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0xbb404688",
+    "ecx_kolu_gercek": "0xbb404688",
+    "ecx_uyum": true,
+    "rva_ongoru": "0xb7a147",
+    "rva_gercek": "0xb7a147",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 102939683,
+    "A": "0xedd8e3de",
+    "B": "0xed639cba",
+    "eax_kolu_ongoru": "0xed40809a",
+    "eax_kolu_gercek": "0xed40809a",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0x12040001",
+    "ecx_kolu_gercek": "0x12040001",
+    "ecx_uyum": true,
+    "rva_ongoru": "0xbb7f64",
+    "rva_gercek": "0xbb7f64",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 102979198,
+    "A": "0xf7d6a51c",
+    "B": "0xf7a45844",
+    "eax_kolu_ongoru": "0xf7840004",
+    "eax_kolu_gercek": "0xf7840004",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0x80902a3",
+    "ecx_kolu_gercek": "0x80902a3",
+    "ecx_uyum": true,
+    "rva_ongoru": "0x72fd58",
+    "rva_gercek": "0x72fd58",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 103058841,
+    "A": "0x1a6998f4",
+    "B": "0x1ad2bacd",
+    "eax_kolu_ongoru": "0x1a4098c4",
+    "eax_kolu_gercek": "0x1a4098c4",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0xe5044502",
+    "ecx_kolu_gercek": "0xe5044502",
+    "ecx_uyum": true,
+    "rva_ongoru": "0xbb2239",
+    "rva_gercek": "0xbb2239",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 103099460,
+    "A": "0xf1f1d6b5",
+    "B": "0xf14a7779",
+    "eax_kolu_ongoru": "0xf1405631",
+    "eax_kolu_gercek": "0xf1405631",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0xe040802",
+    "ecx_kolu_gercek": "0xe040802",
+    "ecx_uyum": true,
+    "rva_ongoru": "0xbba1cc",
+    "rva_gercek": "0xbba1cc",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 103139151,
+    "A": "0x43237cba",
+    "B": "0x4375b483",
+    "eax_kolu_ongoru": "0x43213482",
+    "eax_kolu_gercek": "0x43213482",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0xbc880344",
+    "ecx_kolu_gercek": "0xbc880344",
+    "ecx_uyum": true,
+    "rva_ongoru": "0x56c839",
+    "rva_gercek": "0x56c839",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 103331930,
+    "A": "0x892ff0a",
+    "B": "0x8e2c3d1",
+    "eax_kolu_ongoru": "0x882c300",
+    "eax_kolu_gercek": "0x882c300",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0xf70d0024",
+    "ecx_kolu_gercek": "0xf70d0024",
+    "ecx_uyum": true,
+    "rva_ongoru": "0x703cdb",
+    "rva_gercek": "0x703cdb",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 103632341,
+    "A": "0xf88965c",
+    "B": "0xf889680",
+    "eax_kolu_ongoru": "0xf889600",
+    "eax_kolu_gercek": "0xf889600",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0xf0776923",
+    "ecx_kolu_gercek": "0xf0776923",
+    "ecx_uyum": true,
+    "rva_ongoru": "0xdc",
+    "rva_gercek": "0xdc",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 103672800,
+    "A": "0x24678d67",
+    "B": "0x24dc2c27",
+    "eax_kolu_ongoru": "0x24440c27",
+    "eax_kolu_gercek": "0x24440c27",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0xdb005298",
+    "ecx_kolu_gercek": "0xdb005298",
+    "ecx_uyum": true,
+    "rva_ongoru": "0xbba140",
+    "rva_gercek": "0xbba140",
+    "rva_uyum": true,
+    "taban_uyum": true
+   },
+   {
+    "yuruyus": 101805015,
+    "A": "0xf9fb69d0",
+    "B": "0xf9a70015",
+    "eax_kolu_ongoru": "0xf9a30010",
+    "eax_kolu_gercek": "0xf9a30010",
+    "eax_uyum": true,
+    "ecx_kolu_ongoru": "0x600962a",
+    "ecx_kolu_gercek": "0x600962a",
+    "ecx_uyum": true,
+    "rva_ongoru": "0x5c69c5",
+    "rva_gercek": "0x5c69c5",
+    "rva_uyum": true,
+    "taban_uyum": true
+   }
+  ]
+ },
+ "edx_kaynaklari": [
+  {
+   "yuruyus": 101081724,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0xf3ff7259",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 101070261,
+     "pickup": {
+      "gosteren_satir": 101070231,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 101070230,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0xf3a62deb",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 101069515,
+     "pickup": {
+      "gosteren_satir": 101069477,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 101069476,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 101805015,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0xf9fb69d0",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 101793552,
+     "pickup": {
+      "gosteren_satir": 101793522,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 101793521,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0xf9a70015",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 101792806,
+     "pickup": {
+      "gosteren_satir": 101792768,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 101792767,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 102234258,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0x66eb611a",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 102222795,
+     "pickup": {
+      "gosteren_satir": 102222765,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 102222764,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0x66805c16",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 102222049,
+     "pickup": {
+      "gosteren_satir": 102222011,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 102222010,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 102274829,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0xbaa232fe",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 102263366,
+     "pickup": {
+      "gosteren_satir": 102263336,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 102263335,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0xbad5abdf",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 102262620,
+     "pickup": {
+      "gosteren_satir": 102262582,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 102262581,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 102392792,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0x44189974",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 102381329,
+     "pickup": {
+      "gosteren_satir": 102381299,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 102381298,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0x44af3833",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 102380583,
+     "pickup": {
+      "gosteren_satir": 102380545,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 102380544,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 102939683,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0xedd8e3de",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 102928220,
+     "pickup": {
+      "gosteren_satir": 102928190,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 102928189,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0xed639cba",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 102927474,
+     "pickup": {
+      "gosteren_satir": 102927436,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 102927435,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 102979198,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0xf7d6a51c",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 102967735,
+     "pickup": {
+      "gosteren_satir": 102967705,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 102967704,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0xf7a45844",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 102966989,
+     "pickup": {
+      "gosteren_satir": 102966951,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 102966950,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 103058841,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0x1a6998f4",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103047378,
+     "pickup": {
+      "gosteren_satir": 103047348,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103047347,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0x1ad2bacd",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103046632,
+     "pickup": {
+      "gosteren_satir": 103046594,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103046593,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 103099460,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0xf1f1d6b5",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103087997,
+     "pickup": {
+      "gosteren_satir": 103087967,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103087966,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0xf14a7779",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103087251,
+     "pickup": {
+      "gosteren_satir": 103087213,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103087212,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 103139151,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0x43237cba",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103127688,
+     "pickup": {
+      "gosteren_satir": 103127658,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103127657,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0x4375b483",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103126942,
+     "pickup": {
+      "gosteren_satir": 103126904,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103126903,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 103331930,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0x892ff0a",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103320467,
+     "pickup": {
+      "gosteren_satir": 103320437,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103320436,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0x8e2c3d1",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103319721,
+     "pickup": {
+      "gosteren_satir": 103319683,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103319682,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 103632341,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0xf88965c",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103620878,
+     "pickup": {
+      "gosteren_satir": 103620848,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103620847,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0xf889680",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103620132,
+     "pickup": {
+      "gosteren_satir": 103620094,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103620093,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 103672800,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0x24678d67",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103661337,
+     "pickup": {
+      "gosteren_satir": 103661307,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103661306,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0x24dc2c27",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 103660591,
+     "pickup": {
+      "gosteren_satir": 103660553,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 103660552,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  },
+  {
+   "yuruyus": 101805015,
+   "kollar": [
+    {
+     "slot": "[EBP]_eski",
+     "adres": "0x2f7a90",
+     "deger": "0xf9fb69d0",
+     "yazici_eip": "0x1074b1a1",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 101793552,
+     "pickup": {
+      "gosteren_satir": 101793522,
+      "gosteren_eip": "0x1074b14b",
+      "gosteren_komut": "rcr cl, cl",
+      "uren_komut_eip": "0x1074b147",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 101793521,
+      "onceki_edx": "0x1e918b",
+      "uretim_penceresi": 31
+     }
+    },
+    {
+     "slot": "[EBP+4]_eski",
+     "adres": "0x2f7a68",
+     "deger": "0xf9a70015",
+     "yazici_eip": "0x10b86f44",
+     "yazici_komut": "mov dword ptr [esp + eax], edx",
+     "yaz_insn": 101792806,
+     "pickup": {
+      "gosteren_satir": 101792768,
+      "gosteren_eip": "0x10b86ed0",
+      "gosteren_komut": "xor cl, dl",
+      "uren_komut_eip": "0x10b86ecc",
+      "uren_komut": "mov edx, dword ptr [ebp]",
+      "uren_insn": 101792767,
+      "onceki_edx": "0x202f8",
+      "uretim_penceresi": 39
+     }
+    }
+   ]
+  }
+ ],
+ "edx_uretici_dagilimi": {
+  "0x1074b147": 14,
+  "0x10b86ecc": 14
+ }
+}

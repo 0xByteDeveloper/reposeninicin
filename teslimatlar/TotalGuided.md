@@ -1928,3 +1928,37 @@ sigorta kanıtı); kampanya ckpt'den kayıpsız.
   000 (politika); download.gameforge.com 2023 desenleri 404.
 - Tamamlanma: MOB 96,0→97,0 · SING 85,0→86,5 · GENEL 91,6→%92,8 ·
   çatlak yok.
+
+## V433 — TUR ÖZETİ
+### V433-1 — b133 ÜÇ EKSEN KESİN #7 + bonus (Y395)
+- b133: @#103.712.491 (zincir 18/18 +0) · taban 0x106c435b · 18.708 B ·
+  commit @#104.011.824 (denklem +0 53/53 · YASA 133/133 · crc 0x3c8fbf45
+  == statik) · gövde 16.0 t/b.
+- b134 (@104.051.318 · 29.717 B) + b135 (@104.566.289 · 843 B) üç-eksen
+  TAM; b136 yürüyüş+zincir 21/21 (YENİ REKOR gövde 45.024 B — komit
+  bütçe dışı, 189.665 insn fark).
+- YEDİNCİ çapa: 2.700.000/2.700.000 tam-band (önceki izin TAMAMI —
+  üst üste ikinci kez) + 4 olay çapası + Δ≠1=0 (4,15M satır).
+
+### V433-2 — ÜRETİCİ ÜÇLÜ KOL YASASI: KAPALI FORM (Y396)
+- EAX_kolu zinciri: not ecx/not eax/and ecx,eax (0x10bb16ff→0x10bbb5fa)
+  — KOL-AND'in NOT'suz ikizi.
+- ÜÇLÜ YASA: EAX_kolu=A&B · ECX_kolu=~A&~B · RVA=A⊕B ·
+  TABAN=0x10000000|(A⊕B) — 18 benzersiz bant TAM (14 eski + 17/17 yeni).
+- A = V431 dword borusu çıktısı (parmak izi 10/10, taze); B = OR-pay
+  (önceki döngüden, yürüyüş−1.104, 8 komutluk röle) → zincirli-ikili-pay.
+- Fetch köprüsü 28/28 — üretici durum makinesi fetch akışından beslenir.
+
+### V433-3 — İŞÇİ MİNİMAL GRAMER: AİLE-DÜZEYİNDE KAPANIŞ (Y397)
+- 46/46 kaçak imza ≤3 sabitle KAPALI (|G|=1:6 · 2:31 · 3:9) — veri-
+  bağımlı imza YOK; sabit sözlüğü 16 değer (0x48/0x03/0x01/0x00 → 67/95).
+- Sabitler kod-anlık-değeri değil (4/95) → fetch dword akışından.
+- BL-hipotezi reddedildi (94/504 < %31 taban). '~73 veri-bağımlı aday'
+  → çok-sabitli ailelermiş. İşçi v4: 59+46(100%)+15.
+
+## Canlı + Arşiv (V433)
+- Kampanya SING shard-0: 212/1303 · hit 0. İndirme 19. tur: 429 (devam).
+- v414s3 bağımlılıkları v427u2'den deterministik geri-kuruldu (sha
+  kayıtlı; kampanya iç assert'leri doğruladı — 819/819).
+- Tamamlanma: MOB 97,0→98,0 · SING 86,5→88,0 · GENEL 92,8→%94,0 ·
+  çatlak yok.

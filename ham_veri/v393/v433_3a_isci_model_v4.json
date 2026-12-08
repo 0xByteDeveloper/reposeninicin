@@ -1,0 +1,210 @@
+{
+ "model": "v4 — V432 dört-sabit grameri + BL-türevli sabit sınıfı",
+ "aday": 504,
+ "bl_turev_eslesme": {
+  "~BL^0x48@sonraki": 28,
+  "~BL": 20,
+  "BL+1": 19,
+  "BL−1": 15,
+  "~BL^0x48": 13,
+  "BL^0x48": 8,
+  "BL−1@sonraki": 8,
+  "~BL@sonraki": 5,
+  "BL^0x48@sonraki": 2,
+  "BL+1@sonraki": 2,
+  "BL@sonraki": 2,
+  "BL": 1
+ },
+ "bl_ile_kapanan": 94,
+ "aile_kapanis": {
+  "TAM": 32,
+  "KISMİ": 13,
+  "AÇIK": 1,
+  "adayli_aile": 46
+ },
+ "sinif_dagilimi": {
+  "sabit-geç": 296,
+  "sabit": 137,
+  "BL:~BL": 12,
+  "BL:~BL^0x48": 6,
+  "BL:BL": 1,
+  "BL:BL−1": 2
+ },
+ "ornek_kapananlar": [
+  {
+   "aile_giris": "0x10b6283f",
+   "x": "0x80",
+   "BL": "0x80",
+   "gidi": [
+    "0x80",
+    "0x0",
+    "0xae"
+   ],
+   "kapanis": null
+  },
+  {
+   "aile_giris": "0x10b6283f",
+   "x": "0x80",
+   "BL": "0x80",
+   "gidi": [
+    "0x80",
+    "0x0",
+    "0xb8"
+   ],
+   "kapanis": null
+  },
+  {
+   "aile_giris": "0x10b6283f",
+   "x": "0x80",
+   "BL": "0x80",
+   "gidi": [
+    "0x80",
+    "0x0",
+    "0xc2"
+   ],
+   "kapanis": null
+  },
+  {
+   "aile_giris": "0x10b6283f",
+   "x": "0x80",
+   "BL": "0x80",
+   "gidi": [
+    "0x80",
+    "0x0",
+    "0xcc"
+   ],
+   "kapanis": null
+  },
+  {
+   "aile_giris": "0x10b6283f",
+   "x": "0x80",
+   "BL": "0x80",
+   "gidi": [
+    "0x80",
+    "0x0",
+    "0xd6"
+   ],
+   "kapanis": null
+  },
+  {
+   "aile_giris": "0x10b6283f",
+   "x": "0x80",
+   "BL": "0x80",
+   "gidi": [
+    "0x80",
+    "0x0",
+    "0xe0"
+   ],
+   "kapanis": null
+  },
+  {
+   "aile_giris": "0x106fb6d8",
+   "x": "0x5e",
+   "BL": "0xb",
+   "gidi": [
+    "0x5e",
+    "0x5d",
+    "0x15",
+    "0xeb",
+    "0x14",
+    "0xf5",
+    "0xcf",
+    "0xd7",
+    "0x97"
+   ],
+   "kapanis": [
+    "sabit-geç",
+    72
+   ]
+  },
+  {
+   "aile_giris": "0x106fb6d8",
+   "x": "0xf5",
+   "BL": "0xe1",
+   "gidi": [
+    "0xf5",
+    "0xcf",
+    "0xd7",
+    "0x97",
+    "0x76",
+    "0x75",
+    "0x3d",
+    "0xc3",
+    "0x3c"
+   ],
+   "kapanis": null
+  },
+  {
+   "aile_giris": "0x106fb6d8",
+   "x": "0x76",
+   "BL": "0xe1",
+   "gidi": [
+    "0x76",
+    "0x75",
+    "0x3d",
+    "0xc3",
+    "0x3c"
+   ],
+   "kapanis": [
+    "sabit-geç",
+    72
+   ]
+  },
+  {
+   "aile_giris": "0x106fb6d8",
+   "x": "0x56",
+   "BL": "0x42",
+   "gidi": [
+    "0x56",
+    "0x55",
+    "0x1d",
+    "0xe3",
+    "0x1c",
+    "0xbc",
+    "0x96",
+    "0x97",
+    "0xf2"
+   ],
+   "kapanis": [
+    "sabit-geç",
+    72
+   ]
+  },
+  {
+   "aile_giris": "0x106fb6d8",
+   "x": "0xbc",
+   "BL": "0xa0",
+   "gidi": [
+    "0xbc",
+    "0x96",
+    "0x97",
+    "0xf2",
+    "0x52",
+    "0x51",
+    "0x19",
+    "0xe7",
+    "0x18"
+   ],
+   "kapanis": [
+    "sabit-geç",
+    72
+   ]
+  },
+  {
+   "aile_giris": "0x106fb6d8",
+   "x": "0x52",
+   "BL": "0xa0",
+   "gidi": [
+    "0x52",
+    "0x51",
+    "0x19",
+    "0xe7",
+    "0x18"
+   ],
+   "kapanis": [
+    "sabit-geç",
+    72
+   ]
+  }
+ ]
+}

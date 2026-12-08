@@ -1,0 +1,31 @@
+{
+ "kaynak": "v427u2 (deterministik iz)",
+ "bant": [
+  141190000,
+  141307700
+ ],
+ "tamiz_satir": 117700,
+ "keylog": {
+  "kayit": 7657,
+  "walk_kl": 820,
+  "walk_ilk": [
+   141198249,
+   280674006,
+   275833343,
+   275833343,
+   274960438
+  ],
+  "walk_son": [
+   141307683,
+   280629834,
+   2166931964,
+   275835961,
+   273820089
+  ],
+  "son_ebx": "0x8128c1fc"
+ },
+ "olay_okuma_bant": 1378,
+ "sha256_v414s3_tamiz.txt": "c7b759c8d0649239e629d891db09becc138ac8e088187a8743ebf756c3835676",
+ "sha256_v414s3_keylog.json": "c218600b9b713d9f035e5e66a7b67d9f3b060924f8009a831e17e6b2c54c57b2",
+ "sha256_v414s3_olay_okuma.json": "9685884483eaf116c38e4814dff888491f8abd4a6c1fbbced76e0c0803232721"
+}
