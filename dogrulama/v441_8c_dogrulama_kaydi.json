@@ -1,0 +1,24 @@
+{
+ "tur": "V441-8c bağımsız doğrulama",
+ "tam": 16,
+ "hata": 0,
+ "kontroller": [
+  "b173 yürüyüş ÖNCÜL (yeni ufuk tipi)",
+  "b173 TABAN ÖNCÜL birebir",
+  "b173 TABAN öncül kaydı (D-ekseni)",
+  "b173-b178 altı üç-eksen",
+  "b179 zincir + gövde",
+  "on beşinci çapa 14.766.026 tam-band",
+  "Δ≠1 = 0",
+  "A-çizelge 47/47",
+  "B-formül 16/16",
+  "RVA çevrim 7/7",
+  "p/q yeni bant yasaları",
+  "Q≤gövde yeni 6/6",
+  "p/q 23/23 kayıtlı",
+  "şablon tek-düzlük kanıtı kayıtlı",
+  "b180 TABAN öngörüsü kayıtlı (0x10b9262a)",
+  "V442 malzemesi"
+ ],
+ "hatalar": []
+}
