@@ -1,0 +1,20 @@
+{
+ "tur": "V437-8c bağımsız doğrulama",
+ "tam": 12,
+ "hata": 0,
+ "kontroller": [
+  "b151 komit denklem",
+  "b151 yasa",
+  "b151 crc ÖNCÜL",
+  "b152 TABAN ÖNCÜL birebir",
+  "b151-b154 dört üç-eksen",
+  "on birinci çapa 7.750.000 tam-band",
+  "Δ≠1 = 0",
+  "A-çizelge 23/23",
+  "B-formül 8/8",
+  "RVA çevrim 3/3",
+  "w-kökü De Morgan kaydı",
+  "b156 TABAN öngörüsü kayıtlı (0x105a7866)"
+ ],
+ "hatalar": []
+}
