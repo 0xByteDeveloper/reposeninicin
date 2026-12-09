@@ -1,0 +1,23 @@
+{
+ "tur": "V442-8c bağımsız doğrulama",
+ "tam": 13,
+ "hata": 1,
+ "kontroller": [
+  "b179 komit ÖNCÜL (konum)",
+  "b179 komit ÖNCÜL (crc)",
+  "b179 yasa + denklem + zincir (üç-eksen)",
+  "b180 TABAN ÖNCÜL birebir",
+  "b179-b180+ üç-eksen sayısı ≥ 2",
+  "ON ALTINCI çapa tam-band",
+  "olay çapaları DÜZELTİLMİŞ çift (v442↔v441)",
+  "Δ≠1 = 0",
+  "A-çizelge tam",
+  "B-formül yeni bantlar",
+  "RVA çevrim yeni bantlar",
+  "Q-girdi De Morgan serisi",
+  "V443 malzemesi kayıtlı"
+ ],
+ "hatalar": [
+  "kritik bulgular dosyası dolu"
+ ]
+}
