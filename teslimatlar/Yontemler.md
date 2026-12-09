@@ -5725,3 +5725,37 @@ değil ROLÜNE göre sınıflandır.
 - DERS: 'hangi kısım değişiyor' değil 'hangi ROL değişiyor' — sabit indeks
   + değişken tablo = tam tersi tasarım da mümkündü; rol tayini mekanizmayı
   tek adımda netleştirir.
+
+## YÖNTEM Y442 — OLAY-İZ SAYAÇ HİZALAMASI (V452-1)
+İki günlük (olay + iz) birleştirilirken sayaç alanları (insn) DOĞRUDAN
+eşlenmez: erişim olayları talimat işlendikten SONRA bir sonraki sayaçla
+kaydedilir (olay insn = iz insn + 1 — üç bağımsız noktadan çaprazlandı).
+Kimlik alanı EIP'dir: pencere satırı insn eşitliğiyle değil, EIP aramasıyla
+bulunur. V452: +1 kayması bilinmeden pencere son satırı 'cmp esi,ebp'ye
+kayar ve okuma satırı sessizce kaçırılır.
+- DERS: iki kaynağı birleştiren her betik önce KİMLİK alanını (EIP/adres),
+  sonra sayaç farkını (±1) açıkça beyan etsin; sayaç eşitliği sessiz hata
+  üretir.
+
+## YÖNTEM Y443 — KENDİNİ-DOĞRULAYAN ADAY TARAMASI (V452-4)
+Girdisinin üretim noktası bilinmeyen/gezen bir hesabın girdisini çıkarmak
+için: pencerede ZORUNLU koşulu sağlayan TÜM satırlar aday sayılır, BİLİNEN
+kapalı fonksiyon her adayla çalıştırılır, gözlenen çıktıyı veren aday
+seçilir (fonksiyon bijeksiyon ise aday tektir). V452: EAX'in değiştiği her
+satır aday; ALU(aday, bl@aday) == iz-EAX(12) koşulu movzx ürününü (img=0x99)
+tek aday olarak seçti — plateau-imzası yaklaşımıysa yanlış plato (0x0c)
+bulmuştu.
+- DERS: 'girdiyi tanımla' sorusu 'çıktıyı yeniden üret' koşuluna dönüştürülünce
+  kendini-düzeltir; imza-arayan betik imza benzeri sahte eşleşmelere açık.
+
+## YÖNTEM Y444 — SABİT-İNDEKS TEOREMİ / İNDEKS TİYATROSU TESPİTİ (V452-4)
+Veri-bağımlı GÖRÜNEN bir hesap zincirinin gerçekten kanal taşıyıp
+taşımadığı, GİRDİ DAĞILIMLARIyla sınanır: bir girdi bile çoklu değer alıyorsa
+kanal oradan akıyor; TÜM girdiler tekil değer alıyorsa zincir sabit
+hesaplayıcıdır (tiyatro) ve bilgi BAŞKA bir düzlemden akar. V452: img/bl/EDI
+dağılımları 126 turda tekil (0x99/0xc0/0x10607b5f) → 27 talimatlık ALU zinciri
+sabit-12 hesaplayıcı; tüm t-bilgisi tablo içeriğinden (veri düzlemi rölesi)
+akıyor.
+- DERS: 'bu zincir neyi hesaplıyor' değil 'bu zincirin GİRDİLERİ değişiyor
+  mu' — dağılım tekilse zincir bir sabitin pahalı kılık değiştirmesidir;
+  dikkat, kılık değiştirmenin TA KENDİSİ tasarım kanıtıdır (gizleme hedefi).
