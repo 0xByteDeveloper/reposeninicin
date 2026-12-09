@@ -1,0 +1,33 @@
+{
+ "tur": "V447",
+ "katman1_durum": "MOB 100,0 · SING 95,5 · GENEL %98,2 (V446)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu)",
+  "SING": "95,5 → 96,0 (+0,5 — VM program çözümü: tam-periyot tur yapısı + sabit sözlüğü + decoy eleme + dispatch-makinesi birliği)",
+  "GENEL": "98,2 → %98,4"
+ },
+ "seriler": {
+  "yasa": "197/197",
+  "denklem": "117/117",
+  "zincir": "90/90",
+  "a_cizelge": "65/65",
+  "vm_program": "126 tur × 238 handler (168 L1 + 70 L2) · süre 32.730 sabit · 116 tekil handler/tur",
+  "sabit_sozluk": "1.029 sabit · 32.419 geçiş · %39 L1∩L2"
+ },
+ "canli": {
+  "sing_shard0": "371+/1303 birim · hit 0 · 1,1e9 şerit/sn (sürüyor)",
+  "indirme": "27. tur sürüyor (9 deneme × 3 uçnokta; 429 deseni)"
+ },
+ "kalan_basliklar": [
+  "SING hedef k isabeti — kampanya ~%28,5 tamam",
+  "orijinal dosya (crack lokalizasyonu) — indirme sürüyor",
+  "tur içi 238 handlerın veri-akış çözümü (hangi handler hangi girdi/çıktı hücresine dokunuyor — tam veri-akış grafiği)",
+  "yürüyüş-fazı dispatchlerinin programı (1.872 L2 + L1ler — yürüyüş de VM programı mı?)"
+ ],
+ "v448_onerisi": [
+  "TUR VERİ-AKIŞI: 238 handlerlık turda her handlerın FETCH/STORE hücre adresleri (imleç değerleriyle) → turun girdi→çıktı haritası; 126 turun imleç profili (tur sabit Δ=0 — imleç de sabit mi?)",
+  "YÜRÜYÜŞ-FAZI DİSPATCH PROGRAMI: 3.575 bölge-dışı dispatchin hedef dizisi — yürüyüş programı da periyodik mi? Blok sınırıyla ilişkisi (b133-b197 65 blok ↔ dispatch dönemleri?)",
+  "126 sayısının kökeni: tur sayısı ↔ işlenen veri hacmi (imleç toplam ilerlemesi) — 32.730 sabitken veri bağımlılığı nerede?",
+  "0x10702ec6 tur veri tabanının içerik çözümlemesi (imajda ne var?)"
+ ]
+}

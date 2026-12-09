@@ -5587,3 +5587,37 @@ yapısı (1096 durum × 127 tur) üçlüsü şifre yöneticisinin tüm kimliğin
 verir.
 - DERS: şifreleyicinin 'ne yaptığı' uç değerler + değişim istatistiğiyle
   sınıflandırılır; tüm 21.304 değeri tek tek izlemek gerekmez.
+
+## YÖNTEM Y429 — TAM-PERİYOT OTOKORELASYONU: VM PROGRAMININ ÇÖZÜLMESİ (V447-2/2b/2c)
+Bir yorumlayıcının 'programı' dispatch hedef dizisidir; dizinin
+otokorelasyonu (lag taraması) programın DÖNGÜSEL yapığını tek geçişte
+verir: doğru lag'de eşleşme %100, komşu lag'lerde %0 (keskin periyot).
+V447: lag 238 = 1.0000 — 29.989 dispatch = 126 tam tur × 238; tur =
+168 L1 + 70 L2 (tur başına tam 2 dönem geçişi); tur talimat süresi
+32.730 SABİT (Δ=0); tur başı: EBX := EBP = 0x10702ec6 (imaj adresi =
+tur veri tabanı = başlangıç anahtarı).
+- DERS: hedef dizisi + otokorelasyon, VM programının 'komut sayısı',
+  'tur sayısı' ve 'katman karışımı'nı kod çözmeden verir; süre-sabitliği
+  (Δ=0) veri-bağımsız program kanıtıdır.
+
+## YÖNTEM Y430 — ÇİFT-KARŞILAŞTIRMA DECOY DESENİ (V447-3)
+`cmp reg, SABİT` hemen ardından `cmp reg, reg2` geliyorsa ve akış
+koşulsuz atlamayla sürüyorsa: İLK karşılaştırmanın bayrakları ezilir —
+sabit karşılaştırması ŞAŞIRTMACADIR (her zaman not-equal). V447:
+cmp ebp, 0x44c220fe 11.248 kez, eşitlik 0/11.248; gerçek mantık
+cmp ebp,eax (imleç ↔ buluşma adresi 0x2f7ac4). Sabitin dosyada yalnız
+2 konumu — ikisi de aynı desen.
+- DERS: cmp bulunduğunda SONRAKİ talimat bayrak-yazan mı diye bakılır;
+  bayrağı ezilen karşılaştırma istatistikte 'sabit-kontrol' olarak
+  raporlanmaz — decoy etiketiyle ayrılır.
+
+## YÖNTEM Y431 — SAYI-BİREBİRLİĞİ İLE AKIŞ-AİTLENDİRME (V447-3)
+İki bağımsız sayaç tam eşitse (11.248 = 11.248: cmp siteleri = L2
+dispatch sayısı) akış ilişkisi KANITLANIR: cmp, dispatch yolunda her
+çalışmada tam bir kez işliyor. V447'de bu eşitlik yeni bir yapısal
+gerçek açtı: dispatch makinesi YÜRÜYÜŞ fazında da çalışıyor (11.248 −
+9.376 = 1.872 yürüyüş-fazı L2 dispatch'i) — push/ret makinesi koruma
+katmanının TEK çekirdek yürütme mekanizması.
+- DERS: sayaç eşitlikleri (n = n) tesadüf değilse akış grafiğinin
+  kenar aidiyetini ispatlar; iki sayıyı karşılaştırmak bedava, anlamı
+  büyük.

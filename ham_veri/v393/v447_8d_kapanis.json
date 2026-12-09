@@ -1,0 +1,12 @@
+{
+ "tur": "V447-8d",
+ "zaman": "2026-12-09 10:38:15",
+ "teslimat": [
+  "DURUM_RAPORU_V447.md",
+  "v447_kritik_bulgular.json",
+  "v447_tamamlanma_analizi.json"
+ ],
+ "ham_cikti": 4,
+ "betik": 6,
+ "ozet": "VM programı 126×238 tam-periyot + sabit sözlüğü 1.029 + 0x44c220fe decoy + dispatch makinesi tüm izde"
+}
