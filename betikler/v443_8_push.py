@@ -120,7 +120,7 @@ print(f'iz sha: {sha_t[:16]} · özdeş: {sha_t == hh} · satır: {wc:,} · gz: 
 kopyala(f'{W}/v443_iz_sha.json', 'ham_veri/v393/v443_iz_sha.json')
 for f in glob.glob(f'{W}/v443u1_*.json'):
     kopyala(f, f'ham_veri/v393/{os.path.basename(f)}')
-for f in ('v443_1_b179_test.json', 'v443_2_q_girdi.json'):
+for f in ('v443_1_b193_test.json', 'v443_2_delta_kokeni.json'):
     kopyala(f'{W}/{f}', f'ham_veri/v393/{f}')
 kopyala(f'{W}/log/v443u1.log', 'ham_veri/v393/log/v443u1.log')
 git('add', '-A')
@@ -135,7 +135,7 @@ head_b = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=f'{WORK}/repo',
 print('8b HEAD:', head_b[:7])
 
 # ---- 8c (işlem-içi bağımsız doğrulama) ----
-t1 = json.load(open(f'{W}/v443_1_b179_test.json'))
+t1 = json.load(open(f'{W}/v443_1_b193_test.json'))
 # qg yerine dk/yf
 OK, HATA = [], []
 
