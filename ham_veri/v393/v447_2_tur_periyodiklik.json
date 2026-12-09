@@ -1,0 +1,162 @@
+{
+ "zaman": "2026-12-09 10:24:03",
+ "dispatch_toplam": 33564,
+ "dongu_bolgesi": [
+  123230564,
+  127450058
+ ],
+ "bolge_dispatch": 29989,
+ "tur_basi_sayisi": 1,
+ "tur_uzunlugu_dispatch": null,
+ "tur_hedef_birebir": null,
+ "tur_katman_birebir": null,
+ "donem_gecisi": 257,
+ "donem_gecis_bolge_ici": 251,
+ "gecis_ornekleri": [
+  {
+   "insn": 120508535,
+   "yeni": "L1",
+   "esi": "0x2f7b58",
+   "edi": "0x10bba2ca",
+   "ebp": "0x106dd381",
+   "ebx": "0xeffdcad1"
+  },
+  {
+   "insn": 120521277,
+   "yeni": "L2",
+   "esi": "0x10bf2f28",
+   "edi": "0x106c01fe",
+   "ebp": "0x2f7b58",
+   "ebx": "0xe6d592bd"
+  },
+  {
+   "insn": 122659443,
+   "yeni": "L1",
+   "esi": "0x2f7a60",
+   "edi": "0x106f96c4",
+   "ebp": "0x10b852eb",
+   "ebx": "0xc25ac0d4"
+  },
+  {
+   "insn": 122670818,
+   "yeni": "L2",
+   "esi": "0x1074e87f",
+   "edi": "0x10603983",
+   "ebp": "0x2f7b58",
+   "ebx": "0xffcba927"
+  },
+  {
+   "insn": 123227323,
+   "yeni": "L1",
+   "esi": "0x2f7118",
+   "edi": "0x105b9fef",
+   "ebp": "0x10702d8f",
+   "ebx": "0xefa2df5c"
+  },
+  {
+   "insn": 123255637,
+   "yeni": "L2",
+   "esi": "0x106d331e",
+   "edi": "0x10b86239",
+   "ebp": "0x2f7100",
+   "ebx": "0xf403d9dc"
+  },
+  {
+   "insn": 123264804,
+   "yeni": "L1",
+   "esi": "0x2f710c",
+   "edi": "0x1078aff4",
+   "ebp": "0x10702f06",
+   "ebx": "0xefab28b4"
+  },
+  {
+   "insn": 123289125,
+   "yeni": "L2",
+   "esi": "0x106d331e",
+   "edi": "0x10b86239",
+   "ebp": "0x2f7100",
+   "ebx": "0xf403d9dc"
+  },
+  {
+   "insn": 123298292,
+   "yeni": "L1",
+   "esi": "0x2f710c",
+   "edi": "0x1078aff4",
+   "ebp": "0x10702f06",
+   "ebx": "0xefab28b4"
+  },
+  {
+   "insn": 123322613,
+   "yeni": "L2",
+   "esi": "0x106d331e",
+   "edi": "0x10b86239",
+   "ebp": "0x2f7100",
+   "ebx": "0xf403d9dc"
+  },
+  {
+   "insn": 123331780,
+   "yeni": "L1",
+   "esi": "0x2f710c",
+   "edi": "0x1078aff4",
+   "ebp": "0x10702f06",
+   "ebx": "0xefab28b4"
+  },
+  {
+   "insn": 123356101,
+   "yeni": "L2",
+   "esi": "0x106d331e",
+   "edi": "0x10b86239",
+   "ebp": "0x2f7100",
+   "ebx": "0xf403d9dc"
+  },
+  {
+   "insn": 127374661,
+   "yeni": "L2",
+   "esi": "0x106d331e",
+   "edi": "0x10b86239",
+   "ebp": "0x2f7100",
+   "ebx": "0xf403d9dc"
+  },
+  {
+   "insn": 127383828,
+   "yeni": "L1",
+   "esi": "0x2f710c",
+   "edi": "0x1078aff4",
+   "ebp": "0x10702f06",
+   "ebx": "0xefab28b4"
+  },
+  {
+   "insn": 127408149,
+   "yeni": "L2",
+   "esi": "0x106d331e",
+   "edi": "0x10b86239",
+   "ebp": "0x2f7100",
+   "ebx": "0xf403d9dc"
+  },
+  {
+   "insn": 127417316,
+   "yeni": "L1",
+   "esi": "0x2f710c",
+   "edi": "0x1078aff4",
+   "ebp": "0x10702f06",
+   "ebx": "0xefab28b4"
+  },
+  {
+   "insn": 127441637,
+   "yeni": "L2",
+   "esi": "0x106d331e",
+   "edi": "0x10b86239",
+   "ebp": "0x2f7100",
+   "ebx": "0xf403d9dc"
+  },
+  {
+   "insn": 127450804,
+   "yeni": "L1",
+   "esi": "0x2f710c",
+   "edi": "0x1078aff4",
+   "ebp": "0x10702f06",
+   "ebx": "0xefab28b4"
+  }
+ ],
+ "ebp_esi_yakin_gecis": 0
+}
