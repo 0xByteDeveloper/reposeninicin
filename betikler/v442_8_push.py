@@ -68,8 +68,21 @@ head_a = subprocess.run(['git', 'rev-parse', 'HEAD'], cwd=f'{WORK}/repo',
 print('8a HEAD:', head_a[:7])
 
 # ---- 8b ----
-sha_t = hashlib.sha256(open(f'{W}/v442u1_tamiz.txt', 'rb').read()).hexdigest()
-hh = hashlib.sha256(gzip.open(f'{W}/v442u1_tamiz.txt.gz', 'rb').read()).hexdigest()
+def sha256_dosya(yol, acici=None):
+    h = hashlib.sha256()
+    if acici:
+        with acici(yol, 'rb') as f:
+            for parca in iter(lambda: f.read(8 << 20), b''):
+                h.update(parca)
+    else:
+        with open(yol, 'rb') as f:
+            for parca in iter(lambda: f.read(8 << 20), b''):
+                h.update(parca)
+    return h.hexdigest()
+
+
+sha_t = sha256_dosya(f'{W}/v442u1_tamiz.txt')
+hh = sha256_dosya(f'{W}/v442u1_tamiz.txt.gz', gzip.open)
 wc = sum(1 for _ in open(f'{W}/v442u1_tamiz.txt'))
 GZ = os.path.getsize(f'{W}/v442u1_tamiz.txt.gz')
 notlar = []
