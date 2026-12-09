@@ -1,0 +1,38 @@
+{
+ "tur": "V459",
+ "katman1_durum": "MOB 100,0 · SING 100,0 · GENEL %99,3 (V458)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu — oturum: mesaj makinesi hücre-yollarıyla uçtan-uca)",
+  "SING": "100,0 → 100,0 (korundu — kampanya 2 shard paralel akıyor)",
+  "GENEL": "99,3 → %99,3 (korundu)"
+ },
+ "seriler": {
+  "yasa": "197/197",
+  "denklem": "117/117",
+  "zincir": "90/90",
+  "a_cizelge": "65/65",
+  "oracle": "5.901/5.901",
+  "bagimsiz_uretim": "126/126",
+  "dfg_l1": "75/75",
+  "dfg_l2": "40/41",
+  "karakter_kanali": "126/126",
+  "cikti_izgarasi": "126/126",
+  "determinizm": "7 kanıt"
+ },
+ "canli": {
+  "sing_shard0": "426/1303 birim · ağır birimde (100+ dk) · hit 0",
+  "sing_shard1": "6/1303 birim · hit 0",
+  "tam_uzay_eta": "~3-4 gün (verimlilik düzeltmeli)",
+  "indirme": "29. tur · 429 deseni · watcher açık"
+ },
+ "kalan_basliklar": [
+  "KAMPANYA: s0+s1 — tam uzay; λ=3,0 sınaması bitişte",
+  "ORİJİNAL DOSYA: 429 (sandbox egress) + insan-oturumu (Görev 4)",
+  "UZATMA: açık kanallar (#1, #11) + L2 sözlük tam döküm"
+ ],
+ "v460_onerisi": [
+  "izleme-4 (temiz hız + s0 ağır-birim dökümü);",
+  "açık kanal kimlikleri;",
+  "hit gelirse anında λ analizi."
+ ]
+}

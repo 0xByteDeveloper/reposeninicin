@@ -1,0 +1,37 @@
+{
+ "zaman": "2026-12-09 17:19:24",
+ "sabitleme": "taskset 0/1 (V458-3) — anlık ölçüm bu turda",
+ "anlik_cpu": {
+  "0": 0.728,
+  "1": 0.762
+ },
+ "shardlar": {
+  "s0": {
+   "birim": 426,
+   "kalan": 877,
+   "hit": 0,
+   "son_birim": "0x1070e556",
+   "son_kumulatif_sn": 7660.0
+  },
+  "s1": {
+   "birim": 6,
+   "kalan": 1297,
+   "hit": 0,
+   "son_birim": "0x1070e20a",
+   "son_kumulatif_sn": 3117.0
+  }
+ },
+ "kapsam": {
+  "birim": 432,
+  "yuzde": 16.58
+ },
+ "poisson": {
+  "lambda_simdi": 0.497,
+  "p0": 0.608
+ },
+ "agir_birim_notu": {
+  "s0": "restart-sonrası ilk birim 100+ dk — V455 profili üst ucu (maks 91 dk) aşıldı: yeni rekor adayı; süreç canlı (anlık CPU ölçümü ile doğrulandı)",
+  "s1": "6. birim 35+ dk sürüyor — ağır bölge (erken-j1 listesi)"
+ },
+ "sure_sn": 24.1
+}
