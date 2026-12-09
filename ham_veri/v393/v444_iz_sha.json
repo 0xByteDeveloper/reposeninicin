@@ -1,0 +1,10 @@
+{
+ "tur": "V444",
+ "iz": "v444u1_tamiz.txt",
+ "sha256_txt": "9db0edf9716186a92f679d2d6c1f46010dad1966c3f425ceb51b52b06bb83f4f",
+ "sha256_gz_acilim": "9db0edf9716186a92f679d2d6c1f46010dad1966c3f425ceb51b52b06bb83f4f",
+ "ozdes": true,
+ "satir": 25026050,
+ "gz_boyut": 182525832,
+ "not": "split: .aa 95MB (sha a313c1defc5b3b60\u2026) + .ab 87,525,832B"
+}
