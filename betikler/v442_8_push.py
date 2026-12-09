@@ -167,7 +167,7 @@ kontrol('Q-girdi De Morgan serisi', '/' in qg['demorgan_seri']
 kontrol('V443 malzemesi kayıtlı', t1.get('v443_ongoru') is not None)
 kb = json.load(open(f'{D}/v442_kritik_bulgular.json'))
 kontrol('kritik bulgular dosyası dolu',
-        len(kb.get('b179_oncul', {})) >= 3)
+        len(kb.get('b179_komit_oncul', {})) >= 3)
 kayit = {'tur': 'V442-8c bağımsız doğrulama', 'tam': len(OK),
          'hata': len(HATA), 'kontroller': OK, 'hatalar': HATA}
 json.dump(kayit, open(f'{W}/v442_8c_dogrulama_kaydi.json', 'w'),

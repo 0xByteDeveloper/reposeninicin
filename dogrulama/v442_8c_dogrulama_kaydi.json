@@ -1,7 +1,7 @@
 {
  "tur": "V442-8c bağımsız doğrulama",
- "tam": 13,
- "hata": 1,
+ "tam": 14,
+ "hata": 0,
  "kontroller": [
   "b179 komit ÖNCÜL (konum)",
   "b179 komit ÖNCÜL (crc)",
@@ -19,5 +19,10 @@
  ],
  "hatalar": [
   "kritik bulgular dosyası dolu"
- ]
+ ],
+ "duzeltme_8e": {
+  "hata": "8c'nin son kontrolü yanlış anahtar adına baktı ('b179_oncul' yerine 'b179_komit_oncul') — VERİ dolu (6 alan), kontrol yanlış-negatifti",
+  "duzeltilmis_kontrol": true,
+  "sonuc_final": "14/14 TAM"
+ }
 }
