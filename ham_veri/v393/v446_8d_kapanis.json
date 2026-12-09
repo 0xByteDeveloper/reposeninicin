@@ -1,0 +1,12 @@
+{
+ "tur": "V446-8d",
+ "zaman": "2026-12-09 10:22:07",
+ "teslimat": [
+  "DURUM_RAPORU_V446.md",
+  "v446_kritik_bulgular.json",
+  "v446_tamamlanma_analizi.json"
+ ],
+ "ham_cikti": 8,
+ "betik": 12,
+ "ozet": "hesaplanmış dispatch (0 mutlak) + 88/218 dallanan handler + verdikt formülü + 1096×127 döngü + ikinci bölge YOK"
+}

@@ -1,0 +1,26 @@
+{
+ "v442u1": {
+  "acilim_sha256": "63406cfc7c5ce96f21fa27980c4b12190f87d77ec1c5677ec7b2c595c81f0a47",
+  "beklenen": "63406cfc7c5ce96f21fa27980c4b12190f87d77ec1c5677ec7b2c595c81f0a47",
+  "dogru": true,
+  "satir": 18780000
+ },
+ "v443u1": {
+  "acilim_sha256": "6e0ed5c591e05117ece9a041e6a4b33d93be2a211722aab87e8b1bc7d208f272",
+  "beklenen": "6e0ed5c591e05117ece9a041e6a4b33d93be2a211722aab87e8b1bc7d208f272",
+  "dogru": true,
+  "satir": 21700000
+ },
+ "v444u1": {
+  "acilim_sha256": "9db0edf9716186a92f679d2d6c1f46010dad1966c3f425ceb51b52b06bb83f4f",
+  "beklenen": "9db0edf9716186a92f679d2d6c1f46010dad1966c3f425ceb51b52b06bb83f4f",
+  "dogru": true,
+  "satir": 25026050
+ },
+ "v445u1": {
+  "acilim_sha256": "9db0edf9716186a92f679d2d6c1f46010dad1966c3f425ceb51b52b06bb83f4f",
+  "beklenen": "9db0edf9716186a92f679d2d6c1f46010dad1966c3f425ceb51b52b06bb83f4f",
+  "dogru": true,
+  "satir": 25026050
+ }
+}

@@ -5532,25 +5532,6 @@ doğrudan imzası.
 - DERS: tek imleç 'döngü', iki dönüşümlü imleç 'mimari'dir — dönem
   dönüşüm sayısı ortak çalışmanın kanıtıdır.
 
-## YÖNTEM Y422 — DETERMİNİZM-ÖNGÖRÜSÜ TİPİ (V444-PRE/1)
-Blok-zinciri öngörü makinesi durduğunda (bölge sonu) öngörü disiplini
-kaybolmaz — TİP DEĞİŞTİRİR: koşu-öncesi dosyaya bilinen TÜM dönüm
-noktaları (geçiş konumları, sentinel değerler, blok üç-eksenleri, döngü
-profilleri) yazılır ve yeni koşu bunları AYNI talimat numaralarıyla
-yeniden üretmekle yükümlüdür. V444'te 6 geçiş + sentinel + 5 blok + 21,7M
-satır — hepsi TAM.
-- DERS: 'öngörülebilirlik' yalnız ileriye dönük değer üretmek değildir;
-  deterministik yeniden-üretim taahhüdü de aynı kanıt gücündedir.
-
-## YÖNTEM Y423 — İKİ-İMLEÇ AYRIŞTIRMASI (V444-2)
-Yeni bir VM fazında İKİ paralel yürüyen imleç (esi/ebp) bulunursa: her
-ikisinin iterasyon sayısı, adım dağılımı, dispatch hedef sayısı VE DÖNEM
-DÖNÜŞÜMLERİ ayrı ayrı ölçülür. V444: L1 22.316/105 handler, L2 9.376/113
-handler, 257 dönüşüm — dönüşümlü çalışma = üretici/işçi ilişkisinin
-doğrudan imzası.
-- DERS: tek imleç 'döngü', iki dönüşümlü imleç 'mimari'dir — dönem
-  dönüşüm sayısı ortak çalışmanın kanıtıdır.
-
 ## YÖNTEM Y424 — OLAY-TEKRARI KANITI: İKİ KOŞUDA AYNI TALİMAN (V445-1)
 Bir kez yakalanan olay (verdict MessageBoxW) tek koşuda 'gözlem', iki
 bağımsız koşuda AYNI talimat numarasıyla tekrarlanırsa 'KANIT'tır. V445:
@@ -5560,3 +5541,49 @@ iki koşu olayı 128.141.565'te birebir üretti; doğal bitiş de aynıydı
 kadar uzatıldı — determinizm iddiasının en güçlü hali.
 - DERS: kritik olaylar tek koşuda raporlanmaz; farklı bütçeli tekrar
   koşusu + tam-band çapasıyla olay anına kadar örtüşme kanıtlanır.
+
+## YÖNTEM Y425 — GÖVDE-İZOLASYONU: HANDLER TAM ANALİZİ (V446-1)
+Yığın-VM gibi dispatch-tabanlı mimarilerde 'handler' analizi İLK KOMUTLA
+bırakılmaz: dispatch olayları (push reg/ret) izden segment SINIRI olarak
+kullanılır; her segment = bir handler çalışmasının TAM EIP dizisi. Aynı
+giriş adresinin TÜM çalışmalarının EIP dizileri karşılaştırılır: (a) tek
+yol = saf talimat gövdesi, (b) çok yol = VERİYE BAĞLI DALLANMA (handler
+koşullu — yorumlayıcı değil, veri-duyarlı makine). V446: 218 handler'ın
+88'i çok-yollu — 'deterministik yorumlayıcı' varsayımı tek bakışta düzeltildi.
+- DERS: dispatch sınırlarıyla segmentasyon + yol-çoğulluğu sayımı, VM
+  gövdelerinin dallanma serbestliğini ölçen en ucuz testtir; statik tek
+  gövde disasm'i bu bilgiyi asla veremez.
+
+## YÖNTEM Y426 — HESAPLANMIŞ DİSPATCH KANITI: GÖRELİ-ATLAMA ORANI (V446-1b)
+'Handler zinciri veriden hesaplanıyor' hipotezi, ardışık dispatch
+hedeflerinin FARK dağılımıyla sınanır: tüm farklar işaret-genişletilmiş
+küçük ofsetlerse (mutlak adres yoksa) zincir GÖRELİDİR — bir sonraki
+opcode adresi = mevcut + çözülmüş delta; şifreli akış kendi kendini
+çözer. V446: L1 22.316/22.316 ve L2 11.248/11.248 görece (0 mutlak) +
+iz örneğinde esi+=ecx → sonraki hedef birebir.
+- DERS: 'mutlak atlama oranı = 0' tek sayı, hesaplanmış-dispatch iddiasını
+  kapatmaya yeter; örnek eşleşmesi (değer+delta=hedef) mekanizmayı gösterir.
+
+## YÖNTEM Y427 — DEĞER-İZLEME KÜME TESTİ: TABLO TÜKETİM KANITI (V446-3b)
+Bir veri tablosunun koşuda 'tüketilip tüketilmediği' doğrudan bellek-
+okuma günlüğü olmadan da kanıtlanır: tablonun TÜM değerleri kümeye
+alınır, izdeki YAZMAÇ değerleri kümeyle karşılaştırılır. KONTROL
+GRUBU şart: bilinen-tüketilen bölge (b133-b197) izde GÖRÜNMELİ
+(V446: 65/65 blok × 3 hane — yalnız yürüyüş penceresinde), bilinen-
+tüketilmeyen bölge (b198-b520) şans-düzeyinde kalmalı (gözlenen ~21
+isabet < rastgele beklenen ~43). Sonuç: ikinci bölge koşulu YOK.
+- DERS: 'tablo okundu mu?' sorusu 'değer göründü mü?' sorusuna çevrilir;
+  kontrol grubu + şans-beklentisi hesabı olmadan pozitif/negatif sonuç
+  yazılmaz.
+
+## YÖNTEM Y428 — ŞİFRE-YÖNETİCİSİ FORMÜLÜNÜN UC-DEĞERDEN ÇÖZÜLMESİ (V446-2)
+Uzun anahtar-evrimi zincirlerinin KAPALI FORMÜLÜ uç değerlerden kurulur:
+(a) son değer (0xbe46cd03) ve onu üreten talimat çiftleri (xor bl,al),
+(b) geri-sayım taban değeri (4 = MessageBoxW argüman sayısı), (c) döngü
+talimatı (sub ebx,1). V446: özet=0xbe46cd07 → ⊕4 → 0xbe46cd03 →
+argüman sayacı 4→0 → çağrı → pop ebx (özet geri). Anahtar-soyu XOR
+zinciri + Hamming dağılımı (h1-h3 baskın = artımlı evrim) + dönem
+yapısı (1096 durum × 127 tur) üçlüsü şifre yöneticisinin tüm kimliğini
+verir.
+- DERS: şifreleyicinin 'ne yaptığı' uç değerler + değişim istatistiğiyle
+  sınıflandırılır; tüm 21.304 değeri tek tek izlemek gerekmez.

@@ -1,0 +1,142 @@
+{
+ "zaman": "2026-12-09 10:16:40",
+ "tekil_deger": 1200,
+ "ozet": {
+  "kontrol_yuruyus_b133_b197": {
+   "hane_sayisi": {
+    "Y": 65,
+    "X": 65,
+    "A": 65
+   },
+   "blok_sayisi": 65,
+   "bloklar": [
+    "b133..b197"
+   ]
+  },
+  "yeni_faz_b133_b197": {
+   "hane_sayisi": {},
+   "blok_sayisi": 0,
+   "bloklar": []
+  },
+  "yeni_faz_b198_b299": {
+   "hane_sayisi": {
+    "Y": 2,
+    "A": 2,
+    "X": 1
+   },
+   "blok_sayisi": 5,
+   "bloklar": [
+    206,
+    207,
+    210,
+    214,
+    289
+   ]
+  },
+  "yeni_faz_b300_b419": {
+   "hane_sayisi": {
+    "Y": 2,
+    "X": 1,
+    "A": 2
+   },
+   "blok_sayisi": 5,
+   "bloklar": [
+    357,
+    359,
+    363,
+    374,
+    383
+   ]
+  },
+  "yeni_faz_b420_b520": {
+   "hane_sayisi": {
+    "X": 2
+   },
+   "blok_sayisi": 2,
+   "bloklar": [
+    495,
+    503
+   ]
+  },
+  "yuruyus_b198_b520": {
+   "hane_sayisi": {
+    "X": 4,
+    "Y": 5
+   },
+   "blok_sayisi": 9,
+   "bloklar": [
+    207,
+    252,
+    289,
+    290,
+    357,
+    374,
+    495,
+    503,
+    520
+   ]
+  },
+  "yeni_faz_b198_arti_en_sik": [
+   {
+    "blok": 503,
+    "hane": "X",
+    "gorunum": 369957
+   },
+   {
+    "blok": 374,
+    "hane": "Y",
+    "gorunum": 201583
+   },
+   {
+    "blok": 207,
+    "hane": "Y",
+    "gorunum": 201583
+   },
+   {
+    "blok": 357,
+    "hane": "Y",
+    "gorunum": 5057
+   },
+   {
+    "blok": 363,
+    "hane": "X",
+    "gorunum": 71
+   },
+   {
+    "blok": 383,
+    "hane": "A",
+    "gorunum": 65
+   },
+   {
+    "blok": 214,
+    "hane": "A",
+    "gorunum": 49
+   },
+   {
+    "blok": 359,
+    "hane": "A",
+    "gorunum": 33
+   },
+   {
+    "blok": 210,
+    "hane": "X",
+    "gorunum": 33
+   },
+   {
+    "blok": 495,
+    "hane": "X",
+    "gorunum": 18
+   },
+   {
+    "blok": 289,
+    "hane": "Y",
+    "gorunum": 18
+   },
+   {
+    "blok": 206,
+    "hane": "A",
+    "gorunum": 1
+   }
+  ]
+ }
+}
