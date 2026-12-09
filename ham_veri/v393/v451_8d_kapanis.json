@@ -1,0 +1,5 @@
+{
+ "tur": "V451-8d",
+ "zaman": "2026-12-09 13:52:10",
+ "ana_bulgu": "ikame mimarisi: char[t]=yigin-tablosu[esp+sabit-indeks] · t-kanali tablo iceriginden (0x2f7080/0x2f708c 126 tekil) · indeks=f(image bayti, EBX) sabit · uretim yollari 84/84 · hesaplanmis dispatch rolü netlesti"
+}

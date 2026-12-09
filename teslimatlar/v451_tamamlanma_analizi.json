@@ -1,0 +1,28 @@
+{
+ "tur": "V451",
+ "katman1_durum": "MOB 100,0 · SING 98,0 · GENEL %98,9 (V450)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu)",
+  "SING": "98,0 → 98,5 (+0,5 — ikili-faz ikame mimarisi: sabit indeks + tur-değişken tablo + hesaplanmış dispatch rolü)",
+  "GENEL": "98,9 → %99,0"
+ },
+ "seriler": {
+  "yasa": "197/197", "denklem": "117/117", "zincir": "90/90", "a_cizelge": "65/65",
+  "uretim_yollari": "tur-0: EAX yolu (mov eax,[esp+ecx]) · tur-1+: EDX yolu (mov edx,[esp+eax]) — 83/83 + 1/1",
+  "tablo_hücreleri": "0x2f7080 + 0x2f708c (126'şar tekil tur-sonu değer)"
+ },
+ "canli": {
+  "sing_shard0": "ckpt 387 (birim 388 sürüyor) · hit 0",
+  "indirme": "28. tur sürüyor"
+ },
+ "kalan_basliklar": [
+  "tablo-doldurma round'larının tam envanteri: hangi hücreye hangi round hangi değerleri yazıyor (tur-0..83 izinde)",
+  "indeks sabitliğinin kanıtı: indeks üreten ALU zincirinin tüm turlarda aynı sonucu verdiğinin iz-denetimi",
+  "sembolik yeniden-oynatma (V452 ana hedefi): tablo + indeks + sahneleme zincirinin bağımsız uygulaması"
+ ],
+ "v452_onerisi": [
+  "tablo-doldurma envanteri + indeks sabitlik denetimi;",
+  "sembolik yeniden-oynatma uygulaması (84 tur char üretimi, sapma 0);",
+  "SING shard-0 izleme; indirme turları;"
+ ]
+}

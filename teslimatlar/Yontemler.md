@@ -5714,3 +5714,14 @@ enjeksiyon noktası; sahne anında (mov [ebp],edx) yalnız EDX=char[t] —
 83/83 birebir. Zincir: giriş-noktası → sahne-noktası → aradaki program.
 - DERS: 'değişmeyen her şey' bağlam, 'değişen tek şey' kanaldır; ikisini
   birlikte okumak mekanizmayı iki uçtan kilitler.
+
+## YÖNTEM Y441 — İKİ-FAZ AYRIŞTIRMASI (kayıt/arama) (V451)
+Döngü-değişken çıktının kaynağı ikame tablosuysa: (1) ARAMA indeksini üreten
+talimat zincirini izle (girdiler: sabit anahtar materyali mi?), (2) TABLO
+hücrelerini izle (tur-değişken mi?). V451: indeks = f(image baytı, EBX)
+turlar arası sabit; tablo hücreleri (0x2f7080/0x2f708c) 126'şar tekil değer
+— t-kanalı içerikten akıyor, indekten değil. Değişkenliği YERİNE göre
+değil ROLÜNE göre sınıflandır.
+- DERS: 'hangi kısım değişiyor' değil 'hangi ROL değişiyor' — sabit indeks
+  + değişken tablo = tam tersi tasarım da mümkündü; rol tayini mekanizmayı
+  tek adımda netleştirir.
