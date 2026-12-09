@@ -1,0 +1,39 @@
+{
+ "tur": "V445 tamamlanma analizi (Katman 2 — Y375 etiketi) — verdikt determinizmi + DÖRT-TUR SEANS KAPANIŞI (V442-V445)",
+ "katman_2": {
+  "MOB": {
+   "V444": 100.0,
+   "V445": 100.0,
+   "kazanim": "VERDİKT DETERMİNİZMİ KANITLANDI: MessageBoxW @#128.141.565 İKİ koşuda (v444u1+v445u1) AYNI talimanda, aynı metinle · koşu doğal bitişi AYNI (128.178.817) · ON DOKUZUNCU tam-band çapa 25.026.050/25.026.050 (iz TAMAMI — verdikt yolu dahil; ondördüncü kez) · b193-b197 beş üç-eksen yeniden üretimi (5/5)"
+  },
+  "SING": {
+   "V444": 94.5,
+   "V445": 95.0,
+   "kazanim": "HANDLER CENAZUSU: L1 105 · L2 113 tekil handler — kümeler TAMAMEN AYRIK (0 ortak) = çift-işlemci tasarımı (üretici/işçi ayrı komut kümeleriyle) · ilk-komut aileleri: L1 104 veri+1 arit · L2 111 veri+1 kontrol+1 arit · ANAHTAR EVRİMİ: stack-VM fazında 182.867 EBX değişimi (23.899/M = yürüyüş fazının 4,3 katı) · 21.304 tekil değer · son yaklaşım 0xbe46cd03→4→3→2→1→0"
+  },
+  "GENEL": {
+   "V444": 97.8,
+   "V445": 98.0,
+   "formul": "MOB×0.6 + SING×0.4",
+   "dort_tur_seans_ozeti": {
+    "V442": "sandbox kurtarması (118 dosya) + b179/b180 öncülleri (7./7.) + b179-b192 14 üç-eksen + Q KAPALI FORMÜLÜ + 16. çapa 16,22M",
+    "V443": "b193/b194 öncülleri (8./8.) + b193-b197 beş üç-eksen + Q|δ=gövde bölüşümü 18/18 + δ enjeksiyonu + YÜRÜYÜŞ BÖLGESİ SONU b197 + 17. çapa 18,78M",
+    "V444": "VERDİKT YAKALANDI (MessageBoxW @128.141.565) + stack-VM iki imleç + 18. çapa 21,7M",
+    "V445": "VERDİKT DETERMİNİZMİ (iki koşu aynı taliman) + handler cenazusu (ayrık kümeler) + anahtar evrimi + 19. çapa 25,03M",
+    "seriler": "yasa 192→197 · denklem 112→117 · zincir 85→90 · A-çizelge 61→65 (b133-b197 bölge tamamı) · RVA 52→56 · B-formül 200→215 · GENEL 97,0→98,0"
+   }
+  }
+ },
+ "kalan_basliklar": [
+  "payload (post-OEP, host EXE) — indirme 429 deseni sürüyor",
+  "stack-VM handler GÖVDELERİNİN tam çözümü (ilk-komut aileleri çıkarıldı — gövde semantiği V446+)",
+  "verdikt anahtar zincirinin kapalı formülü (21.304 tekil değer — soy analizi)",
+  "kampanya SING shard-0 sürüyor (hit 0 — desen beklenen aralıkta)"
+ ],
+ "v446_onerisi": [
+  "stack-VM handler gövde semantiği (105+113 handler tam talimat dökümü)",
+  "verdikt anahtar soy analizi (EBX evrim ağacı — yürüyüş anahtar ile ilişki)",
+  "Y-tablosunun b197 sonrası durumu (çizelge b198-b419 girişleri tüketilmedi — ikinci bölge koşulu var mı?)",
+  "orijinal dosya (indirme turları) — crack lokalizasyonu için temiz kopya"
+ ]
+}

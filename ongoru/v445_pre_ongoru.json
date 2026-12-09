@@ -1,0 +1,42 @@
+{
+ "yazim_zamani": "2026-12-09 02:25:40",
+ "epok": 1796783140.7587073,
+ "disiplin": "Y422 \u2014 v445u1 izi OKUNMADAN yaz\u0131ld\u0131; verdikt determinizmi tekrar ko\u015fusu (b\u00fct\u00e7e 128,2M \u2014 program ~128,179Mde do\u011fal biter)",
+ "determinizm_ongoruleri": {
+  "on_dokuzuncu_capa": {
+   "beklenen": "v445u1 TAMAMI == v444u1 \u2014 25.026.050 sat\u0131r sat\u0131r-sat\u0131r birebir (iz olay an\u0131nda kapan\u0131r)",
+   "v444u1_sha256": "9db0edf9716186a92f679d2d6c1f46010dad1966c3f425ceb51b52b06bb83f4f",
+   "satir": 25026050
+  },
+  "verdikt_olayi": {
+   "beklenen_insn": 128141565,
+   "beklenen_tip": "MessageBoxW",
+   "beklenen_metin": "File corrupted! This program has been manipulated and maybe its infected by a Virus or cracked.",
+   "beklenen_kapanis": "iz son sat\u0131r\u0131 #128.141.564 (olay\u22121)"
+  },
+  "donum_noktalari": {
+   "gecis_ciftleri": [
+    120851633,
+    121402530,
+    121992086,
+    122706977,
+    122968926,
+    123085723
+   ],
+   "b0_sentinel": 123207352,
+   "b193_komit": 119807236,
+   "b197_komit": 120489888,
+   "stack_vm": "L1 22.316 \u00b7 L2 9.376 iterasyon \u00b7 257 d\u00f6nem"
+  },
+  "dogal_bitis": {
+   "beklenen_insn": "~128.178.817",
+   "son_ebx": 0
+  }
+ },
+ "butce": 128200000,
+ "analiz_hedefleri": [
+  "stack-VM handler cenazusu: L1 105 / L2 113 dispatch hedefinin s\u0131n\u0131fland\u0131r\u0131lmas\u0131 (yazma/okuma/ar\u0131tmetik/atom say\u0131m\u0131)",
+  "verdikt anahtar evrimi: keylog [120,5M, 128,1M] \u2014 EBX zincirinin stack-VM i\u00e7indeki evrimi",
+  "d\u00f6rt-tur seans kapan\u0131\u015f\u0131 (V442+V443+V444+V445)"
+ ]
+}

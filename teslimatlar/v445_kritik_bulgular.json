@@ -1,0 +1,31 @@
+{
+ "tur": "V445",
+ "verdikt_determinizmi": {
+  "olay": "MessageBoxW @#128.141.565",
+  "kanit": "İKİ bağımsız koşu (v444u1 bütçe 130M + v445u1 bütçe 128,2M) AYNI talimanda olay · aynı metin · koşu doğal bitişi 128.178.817 (ikisinde de) · iz kapanışı 128.141.564",
+  "onem": "bütünlük kapısının tam yolu (yürüyüş→stack-VM→verdikt) uçtan uca DETERMİNİSTİK — çapa zinciri verdikte birleşti"
+ },
+ "on_dokuzuncu_capa": {
+  "ham_iz_tamband": "25.026.050/25.026.050 satır birebir — v444u1in TAMAMI (verdikt yolunu da kapsayan ilk çapa); ondördüncü kez üst üste",
+  "olay_capalari": "4/4 (v445u1↔v444u1) · Δ≠1=12 (aynı 6 geçiş çifti)",
+  "blok_yeniden_uretimi": "b193-b197 5/5 üç-eksen (aynı konum+crc)"
+ },
+ "handler_cenazusu": {
+  "L1": "105 tekil handler · 22.316 dispatch · aileler: 104 veri + 1 arit",
+  "L2": "113 tekil handler · 9.376 dispatch · aileler: 111 veri + 1 kontrol + 1 arit",
+  "ortak": "0 — kümeler TAMAMEN AYRIK: çift-işlemci tasarımı (üretici/işçi ayrı komut kümeleri)"
+ },
+ "anahtar_evolimi": {
+  "stack_vm_fazi": "182.867 EBX değişimi · 23.899/M (yürüyüş fazının 4,3 katı) · 21.304 tekil değer",
+  "sik_degerler": "0x10702ec6 (imaj adresi!) · 0xef8dc6d3/0xef8dc6d7 (127şer tekrar — döngüsel)",
+  "son_yaklasim": "0xbe46cd03 → 0x4 → 0x3 → 0x2 → 0x1 → 0x0 (verdict geri-sayımı)"
+ },
+ "dort_tur_seansi": {
+  "turlar": "V442 (kurtarma+Q formülü) · V443 (bölüşüm+bölge sonu) · V444 (verdikt) · V445 (determinizm+kapanış)",
+  "yeni_seriler": "yasa 197/197 · denklem 117/117 · zincir 90/90 · A-çizelge 65/65 (bölge tamamı) · RVA 56/56 · B-formül 215/215",
+  "capalar": "16.-19. çapalar: 16,22M + 18,78M + 21,70M + 25,03M — hepsi TAM-BAND",
+  "onecul_zinciri": "komit ÖNCÜL 8 tur üst üste (b141→b193) · TABAN ÖNCÜL 8 kez (b148…b194) — bölge sonuna kadar kusursuz",
+  "yontemler": "Y418-Y424 (7 yeni: tümleyen-eşleştirme · şablon tazeliği · bölüşüm-avi · kanun-kırılımı=sınır · determinizm-öngörüsü · iki-imleç ayrıştırması · olay-tekrarı kanıtı)",
+  "altyapi": "sandbox kurtarması (V442-0: 118 dosya + sha kanıtlı v414s3 yeniden üretimi) · SING kampanyası ckpt 301den devam · indirme 26. tur (429)"
+ }
+}

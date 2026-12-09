@@ -5550,3 +5550,13 @@ handler, 257 dönüşüm — dönüşümlü çalışma = üretici/işçi ilişki
 doğrudan imzası.
 - DERS: tek imleç 'döngü', iki dönüşümlü imleç 'mimari'dir — dönem
   dönüşüm sayısı ortak çalışmanın kanıtıdır.
+
+## YÖNTEM Y424 — OLAY-TEKRARI KANITI: İKİ KOŞUDA AYNI TALİMAN (V445-1)
+Bir kez yakalanan olay (verdict MessageBoxW) tek koşuda 'gözlem', iki
+bağımsız koşuda AYNI talimat numarasıyla tekrarlanırsa 'KANIT'tır. V445:
+v444u1 (bütçe 130M) ve v445u1 (bütçe 128,2M) — farklı bütçelerle koşulan
+iki koşu olayı 128.141.565'te birebir üretti; doğal bitiş de aynıydı
+(128.178.817). Çapa zinciri (satır-satır iz örtüşmesi) olay NOKTASINA
+kadar uzatıldı — determinizm iddiasının en güçlü hali.
+- DERS: kritik olaylar tek koşuda raporlanmaz; farklı bütçeli tekrar
+  koşusu + tam-band çapasıyla olay anına kadar örtüşme kanıtlanır.
