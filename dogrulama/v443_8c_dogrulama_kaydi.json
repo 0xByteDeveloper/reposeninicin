@@ -1,0 +1,23 @@
+{
+ "tur": "V443-8c bağımsız doğrulama",
+ "tam": 15,
+ "hata": 0,
+ "kontroller": [
+  "b193 komit ÖNCÜL (konum)",
+  "b193 komit ÖNCÜL (crc)",
+  "b193 yasa + denklem + zincir (üç-eksen)",
+  "b194 TABAN ÖNCÜL birebir",
+  "b193-b197 beş üç-eksen",
+  "ON YEDİNCİ çapa tam-band",
+  "olay çapaları (v443↔v442 doğru çift)",
+  "Δ≠1 = 12 (bölge-sonu 6 geçiş çifti — çapa aralığında 0)",
+  "A-çizelge tam",
+  "B-formül yeni bantlar",
+  "RVA çevrim yeni bantlar",
+  "Q|δ bölüşüm yasası 18/18 (13/13 + 5/5)",
+  "bölge-sonu + yeni faz kayıtlı",
+  "δ enjeksiyon noktası kayıtlı",
+  "kritik bulgular dosyası dolu"
+ ],
+ "hatalar": []
+}
