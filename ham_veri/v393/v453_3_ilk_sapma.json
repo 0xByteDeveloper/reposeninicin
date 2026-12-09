@@ -1,0 +1,29 @@
+{
+ "zaman": "2026-12-09 14:46:49",
+ "pencere": [
+  0,
+  5901
+ ],
+ "ilk_eip_sapmasi": null,
+ "eip_sapmasi_yok": true,
+ "ilk_yazmac_sapmalari": {
+  "ecx": {
+   "offset": 222,
+   "tur": 1,
+   "ref": "106c0000",
+   "yeni": "106c0001"
+  },
+  "eax": {
+   "offset": 282,
+   "tur": 1,
+   "ref": "00007001",
+   "yeni": "0000e003"
+  },
+  "edx": {
+   "offset": 1184,
+   "tur": 1,
+   "ref": "37a93a62",
+   "yeni": "6f5274c4"
+  }
+ }
+}

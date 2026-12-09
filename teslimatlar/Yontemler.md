@@ -5759,3 +5759,27 @@ akıyor.
 - DERS: 'bu zincir neyi hesaplıyor' değil 'bu zincirin GİRDİLERİ değişiyor
   mu' — dağılım tekilse zincir bir sabitin pahalı kılık değiştirmesidir;
   dikkat, kılık değiştirmenin TA KENDİSİ tasarım kanıtıdır (gizleme hedefi).
+
+## YÖNTEM Y445 — PAY AYRIŞTIRMA ANALİZİ (NOT-NOT-OR) (V453-2)
+Birleşik bir çıktının (char) kaynağı birden çok hücreye dağıtılmışsa:
+her aday hücre çiftinin NOT/AND/OR/XOR birleşimleri çıktıyla 126 turda
+sınanır; TÜM turlarda birebir tutan birleşim = gerçek birleştirme
+cebiri. V453: (~A)|(~B) 126/126 + payların bitwise ayrıklığı (~A&~B=0)
+— bölünmüş-birleşme tasarımı (iki bağımsız üretim hattı, ayrı bit
+kümesi). Payların AYRIK olması tasarım kanıtıdır: tesadüfi iki hücrenin
+çıkışla tüm turlarda ayrık-örtüşen ilişki kurması pratikte imkânsız.
+- DERS: çıktı tekleşince 'nereden geliyor' sorusu 'hangi hücre
+  KOALİSYONU' sorusuna döner; cebir birleşimlerinin tam-matris
+  taraması koalisyonu tek geçişte bulur.
+
+## YÖNTEM Y446 — AKAN İLK-SAPMA TARAMASI (referans-kilitlemeli) (V453-3)
+Turlar arası değişmeyen bağlamı ve değişen TEK kanalı bulmak için:
+bir tur (tur-0) referans alınır, her tur-içi offset için YALNIZ referans
+satırı bellekte tutulur (O(offset) bellek), sonraki turların satırları
+akışta karşılaştırılır; ilk EIP sapması ve her yazmacın ilk sapması
+(offset, tur, değer üçlüsü) kaydedilir. V453: [0,+5901) bölgesinde EIP
+dizisi 126 tur özdeş, ebx/esi/edi/esp/ebp sıfır sapma, ilk sapma ecx@+222
+= t'nin kendisi — t-kanalının giriş noktası noktasal izole edildi.
+- DERS: 'ne değişiyor' sorusu tüm durumu saklamadan, referans-kilitli
+  akışla O(1) bellekle cevaplanır; ilk sapma offseti kanalın GİRİŞ
+  talimatıdır, sonrası o kanalın dalga izidir.

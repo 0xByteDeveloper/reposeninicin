@@ -1,0 +1,30 @@
+{
+ "tur": "V453",
+ "zaman": "2026-12-09 14:50:53",
+ "pay_mimarisi_char": {
+  "olay": "char[t] = (~A_t) | (~B_t) — iki AYRIK payın NOT-NOT-OR birleşimi, 126/126 tur birebir",
+  "kanit": "A = [0x2f7106] (u16) · B = [0x2f7108] (u16) · paylar bitwise ayrık (~A & ~B == 0) 126/126 · örnek tur-1: ~0xffd7=0x28, ~0xffbe=0x41 → 0x28|0x41=0x69='i' · birleşim talimatları: mov ax,[esi] @0x1074e82d → mov dx,[esi+2] @0x1074e834 → not ax → not dx → or ax,dx @0x1074e852 → mov [esi+4],ax @0x1074e857 (+5901 yazısı)",
+  "onem": "karakter değeri TEK kaynaktan değil İKİ PAYDAN birleşiyor — pay mimarisi, gövdenin karakter üretimindeki son birleşme biçimi; V449'un 'hesaplanıyor' tespitinin yapısı çözüldü"
+ },
+ "pay_yazicilari_sabit": {
+  "olay": "A ← 0x106a033d @+5789 (u16) · B ← 0x1070a4f1 @+4709 (u16) — 126/126 turda aynı offset/eip/boyut profili",
+  "kanit": "profil sayaçları (5789, 0x106a033d, 2B)=126 · (4709, 0x1070a4f1, 2B)=126 · yazılan değer == okunan değer: A 126/126 · B 126/126",
+  "onem": "pay üretimi de evrensel sabit konumlarda — tur farkı değerde, yapıda değil"
+ },
+ "t_sayaci_hucresi": {
+  "olay": "t-sayacı YIĞIN TABLOSUNUN TABANINDA: [0x2f705c] = t — movzx cx,byte [esp+eax] @ 0x105fed99 (+221) ile okunuyor",
+  "kanit": "CX@+222 düşük bayt == t: 126/126 · slot = ESP + EAX = 0x2f705c (EAX indeksi 0) — 126 turda tekil slot · tur-1: CX=0x0001 · tur-50: CX=0x0032",
+  "onem": "t-kanalının hesaplama düzlemine GİRİŞ NOKTASI tek ve noktasal: taban hücre. V449-2b'deki 0x2f705c'nin 17 yazım/tur çok-amaçlılığı bu bağlamda çözüldü"
+ },
+ "sabit_anahtar_malzemesi": {
+  "olay": "[0,+5901) bölgesinde TÜM anahtar girdileri tur-değişmez: EIP dizisi 126 tur özdeş · EBX=0xd262e396 (tekil) · image imleci EBP=0x10702f1f (tekil) · ebx/esi/edi/esp/ebp SIFIR sapma",
+  "kanit": "akan ilk-sapma taraması (tur-0 referans, 5.901 offset): tek sapmalar ecx@+222 (değer=t), eax@+282, edx@+1184 — hepsi t-okumasının ŞAŞIRTI; sapma öncesi satırda tüm yazmaçlar tekil",
+  "onem": "mesaj şifresi = SABİT anahtar malzemesi (image .retard1 bölgesi) + t-rotasyonu: t doğrudan rotasyon sayısı olarak kullanılıyor (rcl ax,cl @+281 · shl ah,cl @+285) — turdan tura değişen TEK şey rotasyon miktarı"
+ },
+ "t_rotasyon_sifresi": {
+  "olay": "t, CL üzerinden rotasyon sayısı: rcl ax,cl / shl ah,cl — sabit baytlar t kadar döndürülüp karışıyor",
+  "kanit": "+281 rcl ax,cl (tur-1'de 1 kez, tur-50'de 0x32 kere dönme) · +286 AX kontrol noktası 16 tekil değer/126 — rotasyon sınıflarının izi · ardışık sub/xor/not/bswap karışımı (+286..+304) ve dword image okumaları (mov ecx,[ebp] @+228, mov eax,[ebp] @+292)",
+  "onem": "şifre ailesi: rotasyon-tabanlı akış — 126 karakter tek sabit anahtardan t-rotasyonuyla türetiliyor; kapalı cebir form (f_A(t), f_B(t)) V456+ hedefi"
+ },
+ "yontem": "pay yazıcı envanteri (olay günlüğü) + hizalı pencere ilk-sapma analizi (akış, O(offset) bellek) + capstone çözümleme + 126-tur tekil-değer doğrulaması"
+}
