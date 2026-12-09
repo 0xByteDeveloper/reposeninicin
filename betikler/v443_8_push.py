@@ -81,9 +81,20 @@ def sha256_dosya(yol, acici=None):
     return h.hexdigest()
 
 
-sha_t = sha256_dosya(f'{W}/v443u1_tamiz.txt')
-hh = sha256_dosya(f'{W}/v443u1_tamiz.txt.gz', gzip.open)
-wc = sum(1 for _ in open(f'{W}/v443u1_tamiz.txt'))
+import os as _os
+if _os.path.exists(f'{W}/v443u1_tamiz.txt'):
+    sha_t = sha256_dosya(f'{W}/v443u1_tamiz.txt')
+    hh = sha256_dosya(f'{W}/v443u1_tamiz.txt.gz', gzip.open)
+    wc = sum(1 for _ in open(f'{W}/v443u1_tamiz.txt'))
+else:
+    # txt test-sonrası silindi — sha ve satır sayısı gz AÇILIM akışından
+    h2 = hashlib.sha256()
+    wc = 0
+    with gzip.open(f'{W}/v443u1_tamiz.txt.gz', 'rb') as f:
+        for parca in iter(lambda: f.read(8 << 20), b''):
+            h2.update(parca)
+            wc += parca.count(b'\n')
+    sha_t = hh = h2.hexdigest()
 GZ = os.path.getsize(f'{W}/v443u1_tamiz.txt.gz')
 notlar = []
 if GZ > 99_000_000:
