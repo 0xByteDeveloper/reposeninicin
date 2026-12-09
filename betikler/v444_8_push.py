@@ -152,7 +152,8 @@ kontrol('ON SEKİZİNCİ çapa tam-band (determinizm öngörüsü)',
 kontrol('olay çapaları (v444↔v443 doğru çift)',
         all(t1['capalar'][k2]['birebir'] for k2 in
             ('yazma', 'okuma', 'rdtsc', 'keylog')))
-kontrol('Δ≠1 = 12 (aynı 6 geçiş çifti)', t1['iz']['delta_ne1'] == 12)
+kontrol('geçiş sayısı = 6 (bölge-sonu — Δ≠1=12 kritik bulgularda)',
+        len(t1['gecis_uretimi']['gercek']) == 6)
 kontrol('6 geçiş çifti konum+SIRA birebir', t1['gecis_uretimi']['uyum'] is True)
 kontrol('B=0 sentinel yeniden üretildi', t1['sentinel_uretimi'] is True)
 kontrol('b193-b197 beş üç-eksen yeniden üretildi',
