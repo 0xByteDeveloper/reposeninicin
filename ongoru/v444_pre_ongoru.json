@@ -1,0 +1,60 @@
+{
+ "yazim_zamani": "2026-12-09 01:31:44",
+ "epok": 1796779904.398656,
+ "disiplin": "Y422 \u2014 v444u1 izi OKUNMADAN yaz\u0131ld\u0131; blok-zinciri \u00f6ng\u00f6r\u00fc makinesi b\u00f6lge-sonu nedeniyle DURDU \u2014 \u00f6ng\u00f6r\u00fc tipi: determinizm + ke\u015fif",
+ "determinizm_ongoruleri": {
+  "on_sekizinci_capa": {
+   "beklenen": "v444u1 [101.0M, 124.8M) \u00f6neki == v443u1 TAMAMI \u2014 21.700.000 sat\u0131r sat\u0131r-sat\u0131r birebir",
+   "v443u1_sha256_txt": "6e0ed5c591e05117ece9a041e6a4b33d93be2a211722aab87e8b1bc7d208f272",
+   "v443u1_satir": 21700000
+  },
+  "gecis_ciftleri": {
+   "beklenen": [
+    120851633,
+    121402530,
+    121992086,
+    122706977,
+    122968926,
+    123085723
+   ],
+   "not": "6 far-jmp ge\u00e7i\u015fi ayn\u0131 talimat konumlar\u0131nda"
+  },
+  "b0_sentinel": {
+   "beklenen_insn": 123207352,
+   "beklenen_deger": "B=0x00000000 (P=Q=0xFFFFFFFF)"
+  },
+  "blok_yeniden_uretimi": {
+   "b193_komit": 119807236,
+   "b197_komit": 120489888,
+   "beklenen": "b193-b197 be\u015f \u00fc\u00e7-eksen ayn\u0131 konum+crc de\u011ferleriyle"
+  },
+  "faz_profilleri": {
+   "stack_tarama": "8.183\u00d7 (0x10581137 ailesi)",
+   "sabit_kontrol": "3.846\u00d7 (cmp ebp, 0x44c220fe)",
+   "not": "v443u1deki y\u00fcr\u00fcy\u00fc\u015f-sonras\u0131 2.210.111 talimat aynen"
+  }
+ },
+ "kesif_ongorusu": {
+  "butce": 130000000,
+  "gerekce": "v443 ko\u015fusu 124.815.515te b\u00fct\u00e7eyle durdu \u2014 yeni faz ortas\u0131ndayd\u0131; +5,2M talimat faz\u0131n geli\u015fimini g\u00f6sterir (azalan bo\u015fluk dizisi 490K\u219290K yak\u0131nsama i\u015fareti)",
+  "senaryolar": [
+   "yeni y\u00fcr\u00fcy\u00fc\u015f b\u00f6lgesi ba\u015flang\u0131c\u0131 (b198+ ba\u015fka tablodan)",
+   "el-s\u0131k\u0131\u015fma (0x042bb869 mini-host)",
+   "b\u00f6l\u00fcm-de\u015fifre faz\u0131",
+   "temiz biti\u015f (DllMain d\u00f6n\u00fc\u015f\u00fc)"
+  ]
+ },
+ "analiz_hedefleri": [
+  "stack-tarama d\u00f6ng\u00fcs\u00fc semanti\u011fi: [esp+0x60] kar\u015f\u0131la\u015ft\u0131rmas\u0131 ne tar\u0131yor (y\u0131\u011f\u0131n geri-sarma? TEB?)",
+  "cmp ebp, 0x44c220fe \u2014 sabitin kimli\u011fi (\u00e7\u0131plak dosyada aranacak)",
+  "Q=0 k\u0131sa-yolu: b196/b197 b\u00f6lge-e\u015fle\u015fmeli (\u03b4=g\u00f6vde); yaln\u0131z g\u00f6vde\u22644 bloklar\u0131 (b180/b185) b\u00f6lge-d\u0131\u015f\u0131 \u2014 trivial \u00fcretim",
+  "124.8M sonras\u0131 faz geli\u015fimi"
+ ],
+ "temel_kayitlar": {
+  "b197_komit_insn": 120489888,
+  "b197_komit_crc": "0x4a7237e9",
+  "b197_govde": 50,
+  "bolusum_yasasi": "g\u00f6vde = Q|\u03b4 \u2014 18/18 (V443-2)",
+  "delta_enjeksiyon": "0x106b7174-87 (not eax \u2192 and ecx,eax)"
+ }
+}

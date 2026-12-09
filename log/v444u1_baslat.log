@@ -1,0 +1,8 @@
+KOSU: v444u1 — b179 komit + b180/b181 zinciri (bütçe 130,00M, iz #101,0M'den, UZA0=0) 01:31:44
+bitti (0) 02:00:58
+[V373] TAM İZ AÇIK @#101,000,000 → v444u1_tamiz.txt
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: MessageBoxW @insn#128,141,565 metin="File corrupted! This program has been manipulated and maybe\nit's infected by a V" — yığın+ring+yazma döküldü (EIP=0x77a02bc0 ESP=0x002f6ff8) ***
+[V372] bitti: insn=128,178,817 (1746s) crash=None geçiş=6 atlanan-seg=6
+[V373] OLAY ÖZETİ: tipi='MessageBoxW' insn=128141565 metin="File corrupted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. Thi"
+[V375] KEYLOG: 473583 EBX değişimi → v444u1_keylog.json

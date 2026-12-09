@@ -1,0 +1,34 @@
+{
+ "tur": "V444",
+ "verdikt_olayi": {
+  "tip": "MessageBoxW",
+  "insn": 128141565,
+  "metin": "File corrupted! This program has been manipulated and maybe its infected by a Virus or cracked.",
+  "geri_sayim": "EBX 4→3→2→1→0 @128.141.508-559 (V402 argüman-itme modeli teyit) · eax=0x77a02bc0 (MessageBoxW)",
+  "onem": "v435u1den beri 9 hizalı koşunun İLK mesaj olayı — bütünlük kapısının tam yolu artık kanıtlı"
+ },
+ "on_sekizinci_capa": {
+  "ham_iz_tamband": "21.700.000/21.700.000 satır birebir [101.0M, 124.8M) — v443u1in TAMAMI; on üçüncü kez üst üste",
+  "determinizm_ongoruleri": "6 geçiş çifti konum+SIRA birebir · B=0 sentinel birebir · b193-b197 beş üç-eksen yeniden üretildi (Y422 tipi ilk koşu — TAM)",
+  "olay_capalari": "4/4 · iz 25.026.050 satır · Δ≠1 = 12 (aynı 6 geçiş)"
+ },
+ "stack_vm_fazi": {
+  "iki_imlec": "L1 esi 22.316 iterasyon · L2 ebp 9.376 — ikisi de 0x2f7b58→0x2f70e0 aralığında çoğunlukla −4 adımlı",
+  "dispatch": "L1: 105 tekil handler (push edi/ret) · L2: 113 tekil (push esi/ret)",
+  "donemler": "257 dönüşüm (129 L1 / 128 L2) — dönüşümlü çalışma",
+  "sabit": "0x44c220fe dosyada 2 kez (0x17c843, 0x975c4e)",
+  "hipotez": "yığın-VM yorumlayıcı — üretici/işçi çiftinin yeni katmanı; verdict bu fazda hesaplanıyor"
+ },
+ "mesaj_uretimi": {
+  "imza": "4.125 u16 yazma [125.143.584, 128.136.725] — V396 T-çevrim üreticisi ailesi",
+  "hedefler": "yığın metin tamponu (0x2f7102-0x2f710e baskın)"
+ },
+ "blok_durumu": {
+  "yuruyus_bolgesi": "b197 sonrası yeni blok YOK (bölge-sonu teyit)",
+  "yeni_faz_uzunluk": "yeni faz [124,8M+]: 3.326.049 talimat · toplam faz 120,5M→128,18M ≈ 7,7M"
+ },
+ "v444_ongorusu_v445": {
+  "tekrar_kosu": "bütçe 128,2M — verdict determinizmi + ON DOKUZUNCU çapa (25.026.050 satır)",
+  "analizler": "stack-VM handler cenazusu · verdikt anahtar evrimi · seans kapanışı"
+ }
+}

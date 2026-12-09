@@ -5512,3 +5512,41 @@ değerler) ayrı bir analiz ünitesi olarak karakterize et. Δ≠1 boşlukların
 KONUMLARI geçişlerin haritasıdır (12 boşluk = 6 geçiş çifti).
 - DERS: uzun ömürlü kanunların kırılma anı, kanunun kendisinden daha
   değerli bir keşiftir — bölge sınırlarını işaretler.
+
+## YÖNTEM Y422 — DETERMİNİZM-ÖNGÖRÜSÜ TİPİ (V444-PRE/1)
+Blok-zinciri öngörü makinesi durduğunda (bölge sonu) öngörü disiplini
+kaybolmaz — TİP DEĞİŞTİRİR: koşu-öncesi dosyaya bilinen TÜM dönüm
+noktaları (geçiş konumları, sentinel değerler, blok üç-eksenleri, döngü
+profilleri) yazılır ve yeni koşu bunları AYNI talimat numaralarıyla
+yeniden üretmekle yükümlüdür. V444'te 6 geçiş + sentinel + 5 blok + 21,7M
+satır — hepsi TAM.
+- DERS: 'öngörülebilirlik' yalnız ileriye dönük değer üretmek değildir;
+  deterministik yeniden-üretim taahhüdü de aynı kanıt gücündedir.
+
+## YÖNTEM Y423 — İKİ-İMLEÇ AYRIŞTIRMASI (V444-2)
+Yeni bir VM fazında İKİ paralel yürüyen imleç (esi/ebp) bulunursa: her
+ikisinin iterasyon sayısı, adım dağılımı, dispatch hedef sayısı VE DÖNEM
+DÖNÜŞÜMLERİ ayrı ayrı ölçülür. V444: L1 22.316/105 handler, L2 9.376/113
+handler, 257 dönüşüm — dönüşümlü çalışma = üretici/işçi ilişkisinin
+doğrudan imzası.
+- DERS: tek imleç 'döngü', iki dönüşümlü imleç 'mimari'dir — dönem
+  dönüşüm sayısı ortak çalışmanın kanıtıdır.
+
+## YÖNTEM Y422 — DETERMİNİZM-ÖNGÖRÜSÜ TİPİ (V444-PRE/1)
+Blok-zinciri öngörü makinesi durduğunda (bölge sonu) öngörü disiplini
+kaybolmaz — TİP DEĞİŞTİRİR: koşu-öncesi dosyaya bilinen TÜM dönüm
+noktaları (geçiş konumları, sentinel değerler, blok üç-eksenleri, döngü
+profilleri) yazılır ve yeni koşu bunları AYNI talimat numaralarıyla
+yeniden üretmekle yükümlüdür. V444'te 6 geçiş + sentinel + 5 blok + 21,7M
+satır — hepsi TAM.
+- DERS: 'öngörülebilirlik' yalnız ileriye dönük değer üretmek değildir;
+  deterministik yeniden-üretim taahhüdü de aynı kanıt gücündedir.
+
+## YÖNTEM Y423 — İKİ-İMLEÇ AYRIŞTIRMASI (V444-2)
+Yeni bir VM fazında İKİ paralel yürüyen imleç (esi/ebp) bulunursa: her
+ikisinin iterasyon sayısı, adım dağılımı, dispatch hedef sayısı VE DÖNEM
+DÖNÜŞÜMLERİ ayrı ayrı ölçülür. V444: L1 22.316/105 handler, L2 9.376/113
+handler, 257 dönüşüm — dönüşümlü çalışma = üretici/işçi ilişkisinin
+doğrudan imzası.
+- DERS: tek imleç 'döngü', iki dönüşümlü imleç 'mimari'dir — dönem
+  dönüşüm sayısı ortak çalışmanın kanıtıdır.
