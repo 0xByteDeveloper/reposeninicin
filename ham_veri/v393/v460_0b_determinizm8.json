@@ -1,0 +1,19 @@
+{
+ "tur": "V460-0b determinizm kanıtı #8",
+ "beklenen_band_sha": "d11adc2d0fb56b41",
+ "walk_bandi": {
+  "orj_uzunluk": 820,
+  "regen_uzunluk": 820,
+  "orj_sha": "d11adc2d0fb56b41b3a753eb1e68671fdad0b4094e9e09616a81868cd761dc5a",
+  "regen_sha": "d11adc2d0fb56b41b3a753eb1e68671fdad0b4094e9e09616a81868cd761dc5a",
+  "birebir": true,
+  "v456_kaydi_ile": true
+ },
+ "olay_okuma_bandi": {
+  "orj_bant": 1378,
+  "regen_bant": 1378,
+  "birebir": true
+ },
+ "sonuc": true,
+ "sure_sn": 0.2
+}

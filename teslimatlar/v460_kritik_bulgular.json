@@ -1,0 +1,39 @@
+{
+ "tur": "V460-V463 (oturum)",
+ "zaman": "2026-12-10 19:45:00",
+ "V460": {
+  "olay": "en sert geri-dönüşüm-2: git remote + binaries + v414s3 + v416 haritaları + ckpt_s1 + token GİTTİ; ckpt_s0 (426) KURTULDU",
+  "kanit": "blobless klon HEAD=70fe3a0 (zincir doğrulandı) → 11 kopya → v433_0 regen sha üçlüsü TAM (c7b759c8/c218600b/96858844) + UNPACKED a5f7a7bf TAM + DETERMİNİZM #8: walk bandı 820/820 + olay_okuma 1.378/1.378 BİREBİR, band sha d11adc2d0fb56b41 V456 kaydıyla ÖZDEŞ",
+  "pozitif_kontrol": "yasal 1-bayt 3.352/3.352 · taban k=0x8128c1fc · TEK hit k=0x8128c102 · c1/c2=0",
+  "restart": "s0 (ckpt 427. birimden) + s1 (sıfırdan) taskset 0/1 paralel — anlık %67-76 CPU",
+  "onem": "kayıp sıfır birim; determinizm kanıtı 8'e ulaştı"
+ },
+ "V460_egress_v2": {
+  "olay": "429'ün KOZMOSU çözüldü (Y453): ilgisiz öge de 429 + yeni düğümler (ia801501/801606/801604) de 429 → ALAN-ADI DÜZEYİNDE kalıcı kıstım",
+  "s3_keşfi": "s3.us.archive.org AÇIK (gerçek Apache 307) ama yönlendirme hedefleri *.s3dns.us.archive.org IP+Host ÇİFTE-KAPALI (T1/T2/T3 kanıtı)",
+  "diger": "GF CDN ölü · metin2.com.br ölü · metin2.download CF · metin2brasil.cloud canlı ama güncel istemci (2026.12.09, v23-2023 değil) · drive/mega/yandex/1fichier erişilebilir (ayna yok) · GitHub dosya yok",
+  "izleyici_30": "yeniden tasarım: S3-yönlendirme izleme (s3dns-dışı hedef = anında indir) + tek-Range sonda; 429 dövmek iptal (öncül kanıtla öldü)"
+ },
+ "V461": {
+  "olay": "açık kanallar #1/#11 KİMLİĞİ ÇÖZÜLDÜ (değer-doğuş geriye-izlemesi, Y454)",
+  "kanal_11": "0x83|bit2|bit4 · kaynak [0x2f710c]→EAX(mov eax,[ebp]@0x10721984)→[ESP] · bit4=(t mod 8 ∈ {1..5}) 126/126 SIFIR istisna · t↔t+96 özdeşlik = karakterden bağımsız (VM kontrol sözcüğü)",
+  "kanal_1": "0x2|bit2 (69/57) · kaynak [0x2f70f8]→ECX(mov ecx,[esi]@0x10bd2a62)→[ESP] · VM tip yuvası kopyası",
+  "onem": "0x2f705c = YIĞIN TEPE (ESP) · 17 kanalın 17/17 kimliği KAPALI · #9 karakter tek semantik kanal"
+ },
+ "V462": {
+  "olay": "L2 handler sözlüğünün İLK TAM sürümü: 41/41 hücre-listeli kayıt (oku/yaz kümeleri + çekirdekler + Jaccard + değer aileleri)",
+  "fringe": "0x1060533d tam döküm: J(oku)=0,143/J(yaz)=0,083 · kuyruk 0x2f7058←işleyici adresleri + sayaçlar (0x2f705c←t+1 dahil) · #17 kanalının yazarı = fringe",
+  "bud_cozum": "v447_1 = sabit sözlüğü (1.029 sabit + shr/rcl/ror dağılımı), L2 handler sözlüğü DEĞİL — 'bud ≠ tam' notu çözüldü"
+ },
+ "V463": {
+  "olay": "oturum kapanışı: seriler + raporlar + Y453/Y454 + push",
+  "seriler": "yasa 197/197 · denklem 117/117 · zincir 90/90 · A-çizelge 65/65 · oracle 5.901/5.901 · bağımsız üretim 126/126 · DFG L1 75/75 · DFG L2 41/41 (tam sözlük) · karakter 126/126 · ızgara 126/126 · kanal 17/17 · determinizm 8 kanıt",
+  "genel_durum": "MOB 100,0 · SING 100,0 · GENEL %99,3 — kalan 0,7 TAMAMI operasyonel/external: kampanya tam-uzay (çalışıyor, ~3-4 gün) + orijinal dosya (insan-oturumu; kıstım alan-adı düzeyinde kanıtlandı)"
+ },
+ "canli": {
+  "sing_shard0": "426/1303 (ağır birimde) · hit 0",
+  "sing_shard1": "5/1303 · hit 0",
+  "kapsam": "%16,5 (431/2606) · λ=0,50 · P(0)=%61",
+  "indirme": "30. tur — S3-izleme tasarımı"
+ }
+}

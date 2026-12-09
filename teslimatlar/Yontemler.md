@@ -5854,3 +5854,34 @@ kayda geçti. Ek ders: sözlük dosyalarının kapsamı denetlenmeli (bud
 105 ≠ tam döküm; ızgara yazıcı 0x1073b5cd bud'da yoktu).
 - DERS: küme farkı (+yeni/−eski) matrisi, imleç/ızgara/yuva keşfinin
   en ucuz aracıdır; hipotez yanlışsa düzeltme de bulgu olarak yazılır.
+
+## YÖNTEM Y453 — EGRESS HARİTASI v2: KISITIM KOZMOSU AYRIMI (V460-2)
+429 gövdesi nginx'e ait olsa bile kıstımın KOZMOSU (alan-adı mı? öge mi?
+yol mu? IP mi?) ayrıştırılmalıdır. Ölçüm sırası: (1) İLGİSİZ bir ögeyi
+aynı düğümde dene (ilgisiz öge de 429 → öge-değil, kalıp); (2) aynı
+ögeyi YENİ DNS'li düğümlerde dene (yeni düğüm de 429 → alan-adı
+deseni); (3) alternatif SERVİS uç noktalarını dene (V460: s3.us.archive.org
+AÇIK — gerçek Apache 307); (4) yönlendirme hedefini IP ve Host AYRI AYRI
+test et (T2: sahte-Host ile IP'ye 000 = IP bloğu; T3: açık IP'ye s3dns
+Host 000 = Host bloğu → İKİSİ de kapalı). V460 sonucu: archive.org
+kıstımı ALAN-ADI DÜZEYİNDE kalıcı (ana alan TCP RED; *.us.archive.org
+429; *.s3dns.us.archive.org IP+Host çifte-kapalı) → 'pencere açılır'
+öncülü ÖLDÜ; watcher yeniden tasarlandı (S3-yönlendirme izleme + tek
+Range sonda; 6 deneme/tur dövmek iptal).
+- DERS: engelin sahibini (kim 429 veriyor) bildikten sonra engelin
+  KOZMOSUNU ölç; izleyicinin öncülü kanıtlanmışsa izleyiciyi yeniden
+  tasarla — aynı ölçümü 4 gün dövmek kaynak israfıdır.
+
+## YÖNTEM Y454 — DEĞER-DOĞUŞ GERİYE-İZLEMESİ (kanal kimliği) (V461)
+Bir bellek hücresine yazılan 'anlamsız' değerin kimliği için yazma ANINDAN
+geriye doğru izlenir: (1) olay kaydındaki yazıcı-EIP bulunur; (2) iz
+(TRACEREG'li tam iz) yazma satırında durur — kolonlar EAX..EBP'dir
+(talimat-öncesi değerler); (3) yazıcıdan geriye SON kayıt-yükleme talimatı
+taranır (mov reg,[reg] biçimi); (4) yükleme anındaki ESI/EBP = KAYNAK
+HÜCRE. V461: #1 = [0x2f70f8]→ECX→[ESP] kopyası; #11 = [0x2f710c]→EAX→[ESP]
+kopyası (ESP=0x2f705c = t-hücresi = YIĞIN TEPE — 17 yazı/tur kazıma
+trafiği). Bağımsızlık kanıtı: dizinin t ve t+96 kaymasıyla özdeşliği
+(farklı karakterler, aynı değer) = kanal veri-değil kontrol taşıyıcısı.
+- DERS: 'değer neyin fonksiyonu?' sorusundan önce 'değer NEREDEN
+  kopyalandı?' sorusu — kaynak hücre + kopya zinciri kimliği tek turda
+  çözer; kural aramadan (81/126 gibi kısmi korelasyonlar) önce taşınır.

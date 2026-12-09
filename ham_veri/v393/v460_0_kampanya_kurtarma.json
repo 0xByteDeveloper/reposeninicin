@@ -1,0 +1,55 @@
+{
+ "tur": "V460-0 kampanya kurtarma",
+ "kaynak_HEAD": "70fe3a0",
+ "kopyalar": {
+  "/home/z/my-project/work/v393/v427u2_tamiz.txt.gz": 13604821,
+  "/home/z/my-project/work/v393/v427u2_keylog.json": 437750,
+  "/home/z/my-project/work/v393/v427u2_olay_okuma.json": 29751717,
+  "/home/z/my-project/work/v393/v416_2a_sing_yuruyus.json": 166170,
+  "/home/z/my-project/work/v393/v416_2c_sing_etki_haritasi.json": 89402,
+  "/home/z/my-project/work/binaries/Singularity_final.UNPACKED.dll": 12531200,
+  "/home/z/my-project/work/binaries/metin2-mobware-v3.UNPACKED.dll": 12570112,
+  "/home/z/my-project/work/binaries/Singularity_final.dll": 7280640,
+  "/home/z/my-project/work/binaries/metin2-mobware-v3.dll": 7016448,
+  "/home/z/my-project/work/v393/v414s3_keylog.json.ORJ.gz": 65310,
+  "/home/z/my-project/work/v393/v414s3_olay_okuma.json.ORJ.gz": 1780743
+ },
+ "sha_kontrol": {
+  "Singularity_final.UNPACKED.dll": {
+   "sha": "a5f7a7bf8e3cfc74…",
+   "beklenen": "a5f7a7bf…",
+   "dogru": true
+  },
+  "v414s3_tamiz.txt": {
+   "sha": "c7b759c8d0649239e629d891db09becc138ac8e088187a8743ebf756c3835676",
+   "beklenen": "c7b759c8d0649239e629d891db09becc138ac8e088187a8743ebf756c3835676",
+   "dogru": true
+  },
+  "v414s3_keylog.json": {
+   "sha": "c218600b9b713d9f035e5e66a7b67d9f3b060924f8009a831e17e6b2c54c57b2",
+   "beklenen": "c218600b9b713d9f035e5e66a7b67d9f3b060924f8009a831e17e6b2c54c57b2",
+   "dogru": true
+  },
+  "v414s3_olay_okuma.json": {
+   "sha": "9685884483eaf116c38e4814dff888491f8abd4a6c1fbbced76e0c0803232721",
+   "beklenen": "9685884483eaf116c38e4814dff888491f8abd4a6c1fbbced76e0c0803232721",
+   "dogru": true
+  },
+  "v414s3_keylog.json_regen_vs_orj": {
+   "orj_gz_acilim": "e468450a864cb6acff3b3c201e94f8bb4c856986e7ac89f9eb1bbe7c3bd7a601",
+   "regen": "c218600b9b713d9f035e5e66a7b67d9f3b060924f8009a831e17e6b2c54c57b2",
+   "birebir": false
+  },
+  "v414s3_olay_okuma.json_regen_vs_orj": {
+   "orj_gz_acilim": "4183534edb9a8fce5626f4a5b43f83bd2561c15bc1d8b7a72804e565e4c8c6e1",
+   "regen": "9685884483eaf116c38e4814dff888491f8abd4a6c1fbbced76e0c0803232721",
+   "birebir": false
+  }
+ },
+ "hata": [],
+ "ckpt_s0_birim": 426,
+ "toplam_kopya": 11,
+ "eksik_sayi": 0,
+ "sure_sn": 13.8,
+ "not_adim8": "tam-dosya farkı BEKLENDİ (iz-pencere: orj 7.653 vs regen-kaynak 7.657 kayıt) — kanıt bant düzeyinde: v460_0b (820/820 + 1.378/1.378 BİREBİR, band sha d11adc2d… V456 kaydıyla ÖZDEŞ)"
+}
