@@ -1,0 +1,275 @@
+{
+ "capalar": {
+  "ham_iz_tamband": {
+   "uyum": 21700000,
+   "toplam": 21700000,
+   "birebir": true
+  },
+  "yazma": {
+   "yeni": 595957,
+   "onceki": 454338,
+   "birebir": true
+  },
+  "okuma": {
+   "yeni": 563399,
+   "onceki": 432834,
+   "birebir": true
+  },
+  "rdtsc": {
+   "yeni": 128,
+   "onceki": 34,
+   "birebir": true
+  },
+  "keylog": {
+   "yeni": 473583,
+   "onceki": 307707,
+   "birebir": true
+  }
+ },
+ "gecis_uretimi": {
+  "beklenen": [
+   120851633,
+   121402530,
+   121992086,
+   122706977,
+   122968926,
+   123085723
+  ],
+  "gercek": [
+   120851633,
+   121402530,
+   121992086,
+   122706977,
+   122968926,
+   123085723
+  ],
+  "uyum": true
+ },
+ "sentinel_uretimi": true,
+ "donguler": [
+  {
+   "yuruyus_basi": 119341471,
+   "taban": "0x105a06ac",
+   "boyut": 29110,
+   "statik_crc": "0x4478552e",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit_insn": 119807236,
+   "commit_crc": "0x4478552e",
+   "denklem_fark": 0,
+   "denklem_tam": true,
+   "yasa_tam": true
+  },
+  {
+   "yuruyus_basi": 119846730,
+   "taban": "0x10605e38",
+   "boyut": 16308,
+   "statik_crc": "0x8e26fe17",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit_insn": 120107663,
+   "commit_crc": "0x8e26fe17",
+   "denklem_fark": 0,
+   "denklem_tam": true,
+   "yasa_tam": true
+  },
+  {
+   "yuruyus_basi": 120147157,
+   "taban": "0x10bba118",
+   "boyut": 12,
+   "statik_crc": "0x652d6114",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit_insn": 120147354,
+   "commit_crc": "0x652d6114",
+   "denklem_fark": 0,
+   "denklem_tam": true,
+   "yasa_tam": true
+  },
+  {
+   "yuruyus_basi": 120186848,
+   "taban": "0x10601d94",
+   "boyut": 16421,
+   "statik_crc": "0x341b2028",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit_insn": 120449589,
+   "commit_crc": "0x341b2028",
+   "denklem_fark": 0,
+   "denklem_tam": true,
+   "yasa_tam": true
+  },
+  {
+   "yuruyus_basi": 120489083,
+   "taban": "0x106c42cc",
+   "boyut": 50,
+   "statik_crc": "0x4a7237e9",
+   "zincir_fark": 0,
+   "zincir_tam": true,
+   "commit_insn": 120489888,
+   "commit_crc": "0x4a7237e9",
+   "denklem_fark": 0,
+   "denklem_tam": true,
+   "yasa_tam": true
+  }
+ ],
+ "yeni_faz_profili": {
+  "talimat": 3326049,
+  "tekil_eip": 45919,
+  "histogram_ilk20": [
+   {
+    "eip": "0x10581137",
+    "adet": 14133
+   },
+   {
+    "eip": "0x1058113b",
+    "adet": 14133
+   },
+   {
+    "eip": "0x10bef3ba",
+    "adet": 14133
+   },
+   {
+    "eip": "0x10bef3bc",
+    "adet": 14133
+   },
+   {
+    "eip": "0x10be3dc9",
+    "adet": 14133
+   },
+   {
+    "eip": "0x1056e150",
+    "adet": 14133
+   },
+   {
+    "eip": "0x1056e151",
+    "adet": 14133
+   },
+   {
+    "eip": "0x106cc43d",
+    "adet": 5530
+   },
+   {
+    "eip": "0x106cc441",
+    "adet": 5530
+   },
+   {
+    "eip": "0x106cc447",
+    "adet": 5530
+   },
+   {
+    "eip": "0x106cc449",
+    "adet": 5530
+   },
+   {
+    "eip": "0x105a0377",
+    "adet": 5530
+   },
+   {
+    "eip": "0x1074c9a0",
+    "adet": 5530
+   },
+   {
+    "eip": "0x1074c9a1",
+    "adet": 5530
+   },
+   {
+    "eip": "0x10bad3f8",
+    "adet": 2098
+   },
+   {
+    "eip": "0x10bad3fc",
+    "adet": 2098
+   },
+   {
+    "eip": "0x10bad3fe",
+    "adet": 2098
+   },
+   {
+    "eip": "0x1077d1f3",
+    "adet": 2098
+   },
+   {
+    "eip": "0x1077d1f4",
+    "adet": 2098
+   },
+   {
+    "eip": "0x105824db",
+    "adet": 1653
+   }
+  ],
+  "yeni_gecisler_124M_sonrasi": [],
+  "son_insn": 128141564,
+  "yeni_yuruyusler": [],
+  "yeni_komitler": [],
+  "son_b_site": [
+   [
+    127966954,
+    274066562,
+    2069,
+    4288620790
+   ],
+   [
+    127966955,
+    274066565,
+    2069,
+    7
+   ],
+   [
+    127966956,
+    274066571,
+    2069,
+    7
+   ],
+   [
+    127966957,
+    274066573,
+    4294965226,
+    7
+   ],
+   [
+    127966958,
+    274066575,
+    4294965226,
+    4294967288
+   ],
+   [
+    127966959,
+    274066576,
+    4294965226,
+    4294967288
+   ],
+   [
+    127966960,
+    274066577,
+    4294965226,
+    4294967288
+   ],
+   [
+    127966961,
+    274066579,
+    4294967290,
+    4294967288
+   ],
+   [
+    127966962,
+    274066581,
+    4294967290,
+    4177526783
+   ],
+   [
+    127966963,
+    274066584,
+    4294967290,
+    19
+   ]
+  ]
+ },
+ "ozet": {
+  "capalar": "hepsi birebir: True",
+  "gecis_uretimi": true,
+  "sentinel": true,
+  "blok_yeniden_uretimi": "5/5",
+  "yeni_faz_talimat": 3326049
+ }
+}

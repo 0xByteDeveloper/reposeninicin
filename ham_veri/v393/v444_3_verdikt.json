@@ -1,0 +1,366 @@
+{
+ "zaman": "2026-12-09 02:06:38",
+ "olay": {
+  "tip": "MessageBoxW",
+  "insn": 128141565,
+  "metin": "File corrupted! This program has been manipulated and maybe it's infected by a Virus or cracked.",
+  "kopya_durumu": "FAIL \u2014 bilinen \u00e7atlak kopya (V376: imk\u00e2ns\u0131z-crack kan\u0131t\u0131)"
+ },
+ "karar_penceresi": {
+  "talimat": 41600,
+  "tekil_eip": 11165,
+  "histogram_ilk15": [
+   {
+    "eip": "0x10b77b24",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b27",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b2a",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b2c",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b32",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b33",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b3a",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b3b",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b41",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b44",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b49",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b4a",
+    "adet": 291
+   },
+   {
+    "eip": "0x10b77b4c",
+    "adet": 291
+   },
+   {
+    "eip": "0x10758678",
+    "adet": 291
+   },
+   {
+    "eip": "0x10758679",
+    "adet": 291
+   }
+  ]
+ },
+ "cagri_oncesi": [
+  {
+   "insn": 128141541,
+   "eip": "0x10b8af10",
+   "eax": "0x2f792c",
+   "ebx": "0x2",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141542,
+   "eip": "0x10562993",
+   "eax": "0x2f792c",
+   "ebx": "0x2",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141543,
+   "eip": "0x10562997",
+   "eax": "0x2f711c",
+   "ebx": "0x2",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141544,
+   "eip": "0x10562998",
+   "eax": "0x2f711c",
+   "ebx": "0x2",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141545,
+   "eip": "0x1056299a",
+   "eax": "0x2f711c",
+   "ebx": "0x2",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141546,
+   "eip": "0x105629a0",
+   "eax": "0x2f711c",
+   "ebx": "0x2",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141547,
+   "eip": "0x105629a1",
+   "eax": "0x2f711c",
+   "ebx": "0x2",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141548,
+   "eip": "0x105629a2",
+   "eax": "0x2f711c",
+   "ebx": "0x2",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141549,
+   "eip": "0x105629a4",
+   "eax": "0x2f711c",
+   "ebx": "0x2",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141550,
+   "eip": "0x105629aa",
+   "eax": "0x2f711c",
+   "ebx": "0x1",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141551,
+   "eip": "0x10b8af10",
+   "eax": "0x2f711c",
+   "ebx": "0x1",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141552,
+   "eip": "0x10562993",
+   "eax": "0x2f711c",
+   "ebx": "0x1",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141553,
+   "eip": "0x10562997",
+   "eax": "0x0",
+   "ebx": "0x1",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141554,
+   "eip": "0x10562998",
+   "eax": "0x0",
+   "ebx": "0x1",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141555,
+   "eip": "0x1056299a",
+   "eax": "0x0",
+   "ebx": "0x1",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141556,
+   "eip": "0x105629a0",
+   "eax": "0x0",
+   "ebx": "0x1",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141557,
+   "eip": "0x105629a1",
+   "eax": "0x0",
+   "ebx": "0x1",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141558,
+   "eip": "0x105629a2",
+   "eax": "0x0",
+   "ebx": "0x1",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141559,
+   "eip": "0x105629a4",
+   "eax": "0x0",
+   "ebx": "0x1",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141560,
+   "eip": "0x105629aa",
+   "eax": "0x0",
+   "ebx": "0x0",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141561,
+   "eip": "0x10b8af10",
+   "eax": "0x0",
+   "ebx": "0x0",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141562,
+   "eip": "0x10b8af16",
+   "eax": "0x0",
+   "ebx": "0x0",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141563,
+   "eip": "0x10b8af1a",
+   "eax": "0x77a02bc0",
+   "ebx": "0x0",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  },
+  {
+   "insn": 128141564,
+   "eip": "0x77a02bc0",
+   "eax": "0x77a02bc0",
+   "ebx": "0x0",
+   "ecx": "0x354cb",
+   "edx": "0x10"
+  }
+ ],
+ "keylog_son": [
+  {
+   "insn": 128178561,
+   "ebx": "0x425d3c4a"
+  },
+  {
+   "insn": 128178594,
+   "ebx": "0x425d3c76"
+  },
+  {
+   "insn": 128178618,
+   "ebx": "0x425de89f"
+  },
+  {
+   "insn": 128178647,
+   "ebx": "0x425de893"
+  },
+  {
+   "insn": 128178668,
+   "ebx": "0x425365bd"
+  },
+  {
+   "insn": 128178706,
+   "ebx": "0x4253658d"
+  },
+  {
+   "insn": 128178727,
+   "ebx": "0x425919c2"
+  },
+  {
+   "insn": 128178759,
+   "ebx": "0x425919ee"
+  },
+  {
+   "insn": 128178780,
+   "ebx": "0xbdb5fae8"
+  },
+  {
+   "insn": 128178799,
+   "ebx": "0x0"
+  }
+ ],
+ "mesaj_uretimi": {
+  "u16_yazma": 4125,
+  "aralik": [
+   125143584,
+   128136725
+  ],
+  "hedefler": [
+   {
+    "adres": "0x2f710e",
+    "adet": 678
+   },
+   {
+    "adres": "0x2f7102",
+    "adet": 608
+   },
+   {
+    "adres": "0x2f7108",
+    "adet": 575
+   },
+   {
+    "adres": "0x2f7104",
+    "adet": 570
+   },
+   {
+    "adres": "0x2f7106",
+    "adet": 501
+   },
+   {
+    "adres": "0x2f710c",
+    "adet": 473
+   },
+   {
+    "adres": "0x2f710a",
+    "adet": 226
+   },
+   {
+    "adres": "0x2f7100",
+    "adet": 148
+   },
+   {
+    "adres": "0x2f707c",
+    "adet": 76
+   },
+   {
+    "adres": "0x2f706c",
+    "adet": 70
+   }
+  ]
+ },
+ "kapanis": {
+  "son_insn": 128178816,
+  "mesaj_sonrasi_talimat": 37251,
+  "final_dizi": "pops + popfd + jmp \u2192 ret (VM \u00e7\u0131k\u0131\u015f\u0131)"
+ },
+ "onem": "B\u00dcT\u00dcNL\u00dcK KAPISININ TAM YOLU u\u00e7tan uca izlendi: y\u00fcr\u00fcy\u00fc\u015f (b133-b197, 65 blok) \u2192 b\u00f6lge-sonu 6 ge\u00e7i\u015fi \u2192 stack-VM faz\u0131 (7,6M talimat, iki imle\u00e7) \u2192 verdict MessageBoxW \u2014 v435u1den beri s\u00fcren hizal\u0131 ko\u015fular\u0131n \u0130LK mesaj olay\u0131"
+}
