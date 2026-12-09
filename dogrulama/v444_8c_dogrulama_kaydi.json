@@ -1,0 +1,20 @@
+{
+ "tur": "V444-8c bağımsız doğrulama",
+ "tam": 12,
+ "hata": 0,
+ "kontroller": [
+  "ON SEKİZİNCİ çapa tam-band (determinizm öngörüsü)",
+  "olay çapaları (v444↔v443 doğru çift)",
+  "geçiş sayısı = 6 (bölge-sonu — Δ≠1=12 kritik bulgularda)",
+  "6 geçiş çifti konum+SIRA birebir",
+  "B=0 sentinel yeniden üretildi",
+  "b193-b197 beş üç-eksen yeniden üretildi",
+  "verdikt: iz olay anında kapandı (son_insn = olay−1)",
+  "yeni faz 3,3M talimat kaydedildi",
+  "raporda Δ≠1=12 + olay-kapanışı belgeli",
+  "stack-VM iki imleç kayıtlı (22316/9376 iterasyon)",
+  "verdikt analizi: MessageBoxW + geri-sayım + u16 üretim",
+  "kritik bulgular dosyası dolu"
+ ],
+ "hatalar": []
+}
