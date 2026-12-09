@@ -1,0 +1,1185 @@
+{
+ "zaman": "2026-12-09 00:13:04",
+ "bolge_cozumlemesi": {
+  "0x10be9651": "mov ecx,[ebp]  \u2192 ECX=in1",
+  "0x10be9655": "xor al,dl      \u2192 (al hatt\u0131 \u2014 eax y\u00fcklenince \u00f6l\u00fc)",
+  "0x10be9657": "shr al,cl",
+  "0x10be9659": "sar ax,cl",
+  "0x10be965c": "mov eax,[ebp+4] \u2192 EAX=in2",
+  "0x10be965f": "not ecx        \u2192 ~in1",
+  "0x10be9661": "test esi,0x7019028b (bayrak)",
+  "0x10be9667": "not eax        \u2192 ~in2",
+  "0x10be9669": "and ecx,eax    \u2192 ~(in1|in2)  [De Morgan \u2014 w ailesi]",
+  "0x10be966b": "jmp 0x10b44d93 (Q-relay)"
+ },
+ "olay_sayisi": 296,
+ "demorgan_seri": "296/296",
+ "q_blok_serisi": [
+  {
+   "blok": 179,
+   "govde": 28529,
+   "staging": 117167527,
+   "P": "0xddfd900a",
+   "Q": "0x6b10",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 117167230,
+   "in1": "0xddfd946b",
+   "in2": "0xffff908e",
+   "uyum": true
+  },
+  {
+   "blok": 180,
+   "govde": 1,
+   "staging": 117663490,
+   "P": "0x7f964e20",
+   "Q": "0x0",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": null,
+   "in1": null,
+   "in2": null,
+   "uyum": false
+  },
+  {
+   "blok": 181,
+   "govde": 9539,
+   "staging": 117703005,
+   "P": "0xd2578880",
+   "Q": "0x542",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 117702708,
+   "in1": "0xd257a881",
+   "in2": "0xffffdabc",
+   "uyum": true
+  },
+  {
+   "blok": 182,
+   "govde": 1484,
+   "staging": 117895128,
+   "P": "0x51164823",
+   "Q": "0x440",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 117894831,
+   "in1": "0x511649af",
+   "in2": "0xfffffa33",
+   "uyum": true
+  },
+  {
+   "blok": 183,
+   "govde": 8555,
+   "staging": 117958371,
+   "P": "0x2a9b5a14",
+   "Q": "0x2021",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 117958074,
+   "in1": "0x2a9b5b5e",
+   "in2": "0xffffde94",
+   "uyum": true
+  },
+  {
+   "blok": 184,
+   "govde": 14530,
+   "staging": 118134750,
+   "P": "0xef7b4035",
+   "Q": "0x28c2",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 118134453,
+   "in1": "0xef7b5035",
+   "in2": "0xffffc73d",
+   "uyum": true
+  },
+  {
+   "blok": 185,
+   "govde": 4,
+   "staging": 118406729,
+   "P": "0xfd64208",
+   "Q": "0x0",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": null,
+   "in1": null,
+   "in2": null,
+   "uyum": false
+  },
+  {
+   "blok": 186,
+   "govde": 12485,
+   "staging": 118446292,
+   "P": "0x4133c818",
+   "Q": "0x1044",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 118445995,
+   "in1": "0x4133e899",
+   "in2": "0xffffcf3a",
+   "uyum": true
+  },
+  {
+   "blok": 187,
+   "govde": 817,
+   "staging": 118685551,
+   "P": "0x33d2d0cc",
+   "Q": "0x331",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 118685254,
+   "in1": "0x33d2d0cc",
+   "in2": "0xfffffcce",
+   "uyum": true
+  },
+  {
+   "blok": 188,
+   "govde": 6,
+   "staging": 118738122,
+   "P": "0xb361d4d1",
+   "Q": "0x6",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 118737825,
+   "in1": "0xb361d4d1",
+   "in2": "0xfffffff9",
+   "uyum": true
+  },
+  {
+   "blok": 189,
+   "govde": 12,
+   "staging": 118777717,
+   "P": "0x8806d842",
+   "Q": "0xc",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 118777420,
+   "in1": "0x8806d842",
+   "in2": "0xfffffff3",
+   "uyum": true
+  },
+  {
+   "blok": 190,
+   "govde": 233,
+   "staging": 118817408,
+   "P": "0x12cf212",
+   "Q": "0x1",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 118817111,
+   "in1": "0x12cf2fa",
+   "in2": "0xffffff16",
+   "uyum": true
+  },
+  {
+   "blok": 191,
+   "govde": 12,
+   "staging": 118860635,
+   "P": "0x6ee64410",
+   "Q": "0x8",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 118860338,
+   "in1": "0x6ee64414",
+   "in2": "0xfffffff3",
+   "uyum": true
+  },
+  {
+   "blok": 192,
+   "govde": 24816,
+   "staging": 118900326,
+   "P": "0x145c9306",
+   "Q": "0x50",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 118900029,
+   "in1": "0x145cf3a6",
+   "in2": "0xffff9f0f",
+   "uyum": true
+  },
+  {
+   "blok": 193,
+   "govde": 29110,
+   "staging": 119336881,
+   "P": "0xbb598009",
+   "Q": "0x2000",
+   "Q_kucuk_mu": true,
+   "bolge_calisma": 3,
+   "eslesen_insn": 119336584,
+   "in1": "0xbb59d1bf",
+   "in2": "0xffff8e49",
+   "uyum": true
+  }
+ ],
+ "kapali_yapi": {
+  "formul": "Q = g\u00f6vde & ~in1 \u00b7 in2 = ~g\u00f6vde \u00b7 in1 = P|\u03b4 \u00b7 \u03b4\u2286g\u00f6vde \u00b7 P\u2229g\u00f6vde=0",
+  "kanitlar": [
+   {
+    "blok": 179,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x461"
+   },
+   {
+    "blok": 180,
+    "eslesti": false
+   },
+   {
+    "blok": 181,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x2001"
+   },
+   {
+    "blok": 182,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x18c"
+   },
+   {
+    "blok": 183,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x14a"
+   },
+   {
+    "blok": 184,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x1000"
+   },
+   {
+    "blok": 185,
+    "eslesti": false
+   },
+   {
+    "blok": 186,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x2081"
+   },
+   {
+    "blok": 187,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x0"
+   },
+   {
+    "blok": 188,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x0"
+   },
+   {
+    "blok": 189,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x0"
+   },
+   {
+    "blok": 190,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0xe8"
+   },
+   {
+    "blok": 191,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x4"
+   },
+   {
+    "blok": 192,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x60a0"
+   },
+   {
+    "blok": 193,
+    "eslesti": true,
+    "in2_tumlugu_govde": true,
+    "P_in1_alt_kumesi": true,
+    "delta_govde_alt_kumesi": true,
+    "P_govde_kesisim_sifir": true,
+    "q_formul_kanit": true,
+    "delta": "0x51b6"
+   }
+  ],
+  "ozet": {
+   "in2_tumlugu_govde": "13/13",
+   "P_in1_alt_kumesi": "13/13",
+   "delta_govde_alt_kumesi": "13/13",
+   "P_govde_kesisim_sifir": "13/13",
+   "q_formul_kanit": "13/13"
+  },
+  "q_kucuk_govde_aciklamasi": "Q \u2264 g\u00f6vde yasas\u0131 (V440, ~10\u207b\u2074\u00b9) ARTIK TEOREM: Q = g\u00f6vde & ~in1 bit-VE oldu\u011fu i\u00e7in Q, g\u00f6vdenin alt-k\u00fcmesidir"
+ },
+ "girdi_yazarlari": [
+  {
+   "insn": 101045309,
+   "girdi1": "0xffffffbf",
+   "girdi2": "0xffffffb9",
+   "yazar_girdi1": [
+    {
+     "insn": 101044879,
+     "deger": "0x82",
+     "eip": "0x10bf9435",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101044974,
+     "deger": "0x87027de7",
+     "eip": "0x10bec424",
+     "komut": "mov dword ptr [ebp], eax"
+    },
+    {
+     "insn": 101045232,
+     "deger": "0xffffffbf",
+     "eip": "0x106ba3c1",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 101042620,
+     "deger": "0x17",
+     "eip": "0x10bd6ec3",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101044779,
+     "deger": "0x46",
+     "eip": "0x105d6303",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 101044872,
+     "deger": "0xffffffb9",
+     "eip": "0x10bf9421",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  },
+  {
+   "insn": 101065785,
+   "girdi1": "0xfffffffd",
+   "girdi2": "0xfffffffd",
+   "yazar_girdi1": [
+    {
+     "insn": 101065657,
+     "deger": "0x82",
+     "eip": "0x10630249",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101065727,
+     "deger": "0x2f7b50",
+     "eip": "0x1073c598",
+     "komut": "mov dword ptr [ebp], eax"
+    },
+    {
+     "insn": 101065763,
+     "deger": "0xfffffffd",
+     "eip": "0x10718327",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 101065139,
+     "deger": "0x46",
+     "eip": "0x105ea89f",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101065243,
+     "deger": "0x2",
+     "eip": "0x1075966c",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 101065654,
+     "deger": "0xfffffffd",
+     "eip": "0x10630242",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  },
+  {
+   "insn": 101071919,
+   "girdi1": "0x87",
+   "girdi2": "0x87",
+   "yazar_girdi1": [
+    {
+     "insn": 101071622,
+     "deger": "0x4c7",
+     "eip": "0x10749cdc",
+     "komut": "mov dword ptr [ebp], ecx"
+    },
+    {
+     "insn": 101071655,
+     "deger": "0x86",
+     "eip": "0x105ec43e",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101071893,
+     "deger": "0x87",
+     "eip": "0x10b7442b",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 101071650,
+     "deger": "0xffffff2b",
+     "eip": "0x105ec42d",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    },
+    {
+     "insn": 101071743,
+     "deger": "0x46",
+     "eip": "0x1075a0cb",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101071843,
+     "deger": "0x87",
+     "eip": "0x10bf92be",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ]
+  },
+  {
+   "insn": 101076837,
+   "girdi1": "0x582ada16",
+   "girdi2": "0xffff590e",
+   "yazar_girdi1": [
+    {
+     "insn": 101076556,
+     "deger": "0x82",
+     "eip": "0x10ba2219",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101076660,
+     "deger": "0xa7d525e9",
+     "eip": "0x10b7442b",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 101076756,
+     "deger": "0x582ada16",
+     "eip": "0x106b7187",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 101076282,
+     "deger": "0xa6f1",
+     "eip": "0x1059f407",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    },
+    {
+     "insn": 101076445,
+     "deger": "0xa6f1",
+     "eip": "0x106b6135",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 101076549,
+     "deger": "0xffff590e",
+     "eip": "0x105ced47",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  },
+  {
+   "insn": 101768600,
+   "girdi1": "0xffffffbf",
+   "girdi2": "0xffffffb9",
+   "yazar_girdi1": [
+    {
+     "insn": 101768170,
+     "deger": "0x82",
+     "eip": "0x10bf9435",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101768265,
+     "deger": "0x87027de7",
+     "eip": "0x10bec424",
+     "komut": "mov dword ptr [ebp], eax"
+    },
+    {
+     "insn": 101768523,
+     "deger": "0xffffffbf",
+     "eip": "0x106ba3c1",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 101765911,
+     "deger": "0x17",
+     "eip": "0x10bd6ec3",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101768070,
+     "deger": "0x46",
+     "eip": "0x105d6303",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 101768163,
+     "deger": "0xffffffb9",
+     "eip": "0x10bf9421",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  },
+  {
+   "insn": 101789076,
+   "girdi1": "0xfffffffd",
+   "girdi2": "0xfffffffd",
+   "yazar_girdi1": [
+    {
+     "insn": 101788948,
+     "deger": "0x82",
+     "eip": "0x10630249",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101789018,
+     "deger": "0x2f7b50",
+     "eip": "0x1073c598",
+     "komut": "mov dword ptr [ebp], eax"
+    },
+    {
+     "insn": 101789054,
+     "deger": "0xfffffffd",
+     "eip": "0x10718327",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 101788430,
+     "deger": "0x46",
+     "eip": "0x105ea89f",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101788534,
+     "deger": "0x2",
+     "eip": "0x1075966c",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 101788945,
+     "deger": "0xfffffffd",
+     "eip": "0x10630242",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  },
+  {
+   "insn": 101795210,
+   "girdi1": "0x886",
+   "girdi2": "0x886",
+   "yazar_girdi1": [
+    {
+     "insn": 101794913,
+     "deger": "0x4c7",
+     "eip": "0x10749cdc",
+     "komut": "mov dword ptr [ebp], ecx"
+    },
+    {
+     "insn": 101794946,
+     "deger": "0x86",
+     "eip": "0x105ec43e",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101795184,
+     "deger": "0x886",
+     "eip": "0x10b7442b",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 101794941,
+     "deger": "0xffffff2b",
+     "eip": "0x105ec42d",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    },
+    {
+     "insn": 101795034,
+     "deger": "0x46",
+     "eip": "0x1075a0cb",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101795134,
+     "deger": "0x886",
+     "eip": "0x10bf92be",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ]
+  },
+  {
+   "insn": 101800128,
+   "girdi1": "0x11ce6316",
+   "girdi2": "0xffffa0d8",
+   "yazar_girdi1": [
+    {
+     "insn": 101799847,
+     "deger": "0x86",
+     "eip": "0x10ba2219",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 101799951,
+     "deger": "0xee319ce9",
+     "eip": "0x10b7442b",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 101800047,
+     "deger": "0x11ce6316",
+     "eip": "0x106b7187",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 101799573,
+     "deger": "0x5f27",
+     "eip": "0x1059f407",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    },
+    {
+     "insn": 101799736,
+     "deger": "0x5f27",
+     "eip": "0x106b6135",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 101799840,
+     "deger": "0xffffa0d8",
+     "eip": "0x105ced47",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  },
+  {
+   "insn": 102197843,
+   "girdi1": "0xffffffbf",
+   "girdi2": "0xffffffb9",
+   "yazar_girdi1": [
+    {
+     "insn": 102197413,
+     "deger": "0x82",
+     "eip": "0x10bf9435",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102197508,
+     "deger": "0x87027de7",
+     "eip": "0x10bec424",
+     "komut": "mov dword ptr [ebp], eax"
+    },
+    {
+     "insn": 102197766,
+     "deger": "0xffffffbf",
+     "eip": "0x106ba3c1",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 102195154,
+     "deger": "0x17",
+     "eip": "0x10bd6ec3",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102197313,
+     "deger": "0x46",
+     "eip": "0x105d6303",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 102197406,
+     "deger": "0xffffffb9",
+     "eip": "0x10bf9421",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  },
+  {
+   "insn": 102218319,
+   "girdi1": "0xfffffffd",
+   "girdi2": "0xfffffffd",
+   "yazar_girdi1": [
+    {
+     "insn": 102218191,
+     "deger": "0x82",
+     "eip": "0x10630249",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102218261,
+     "deger": "0x2f7b50",
+     "eip": "0x1073c598",
+     "komut": "mov dword ptr [ebp], eax"
+    },
+    {
+     "insn": 102218297,
+     "deger": "0xfffffffd",
+     "eip": "0x10718327",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 102217673,
+     "deger": "0x46",
+     "eip": "0x105ea89f",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102217777,
+     "deger": "0x2",
+     "eip": "0x1075966c",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 102218188,
+     "deger": "0xfffffffd",
+     "eip": "0x10630242",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  },
+  {
+   "insn": 102224453,
+   "girdi1": "0x807",
+   "girdi2": "0x807",
+   "yazar_girdi1": [
+    {
+     "insn": 102224156,
+     "deger": "0x4c7",
+     "eip": "0x10749cdc",
+     "komut": "mov dword ptr [ebp], ecx"
+    },
+    {
+     "insn": 102224189,
+     "deger": "0x86",
+     "eip": "0x105ec43e",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102224427,
+     "deger": "0x807",
+     "eip": "0x10b7442b",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 102224184,
+     "deger": "0xffffff2b",
+     "eip": "0x105ec42d",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    },
+    {
+     "insn": 102224277,
+     "deger": "0x46",
+     "eip": "0x1075a0cb",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102224377,
+     "deger": "0x807",
+     "eip": "0x10bf92be",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ]
+  },
+  {
+   "insn": 102229371,
+   "girdi1": "0xdd64e05f",
+   "girdi2": "0xffffffbc",
+   "yazar_girdi1": [
+    {
+     "insn": 102229090,
+     "deger": "0x82",
+     "eip": "0x10ba2219",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102229194,
+     "deger": "0x229b1fa0",
+     "eip": "0x10b7442b",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 102229290,
+     "deger": "0xdd64e05f",
+     "eip": "0x106b7187",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 102228816,
+     "deger": "0x43",
+     "eip": "0x1059f407",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    },
+    {
+     "insn": 102228979,
+     "deger": "0x43",
+     "eip": "0x106b6135",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 102229083,
+     "deger": "0xffffffbc",
+     "eip": "0x105ced47",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  },
+  {
+   "insn": 102238414,
+   "girdi1": "0xffffffbf",
+   "girdi2": "0xffffffb9",
+   "yazar_girdi1": [
+    {
+     "insn": 102237984,
+     "deger": "0x82",
+     "eip": "0x10bf9435",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102238079,
+     "deger": "0x87027de7",
+     "eip": "0x10bec424",
+     "komut": "mov dword ptr [ebp], eax"
+    },
+    {
+     "insn": 102238337,
+     "deger": "0xffffffbf",
+     "eip": "0x106ba3c1",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 102235725,
+     "deger": "0x17",
+     "eip": "0x10bd6ec3",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102237884,
+     "deger": "0x46",
+     "eip": "0x105d6303",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 102237977,
+     "deger": "0xffffffb9",
+     "eip": "0x10bf9421",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  },
+  {
+   "insn": 102258890,
+   "girdi1": "0xfffffffd",
+   "girdi2": "0xfffffffd",
+   "yazar_girdi1": [
+    {
+     "insn": 102258762,
+     "deger": "0x82",
+     "eip": "0x10630249",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102258832,
+     "deger": "0x2f7b50",
+     "eip": "0x1073c598",
+     "komut": "mov dword ptr [ebp], eax"
+    },
+    {
+     "insn": 102258868,
+     "deger": "0xfffffffd",
+     "eip": "0x10718327",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 102258244,
+     "deger": "0x46",
+     "eip": "0x105ea89f",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102258348,
+     "deger": "0x2",
+     "eip": "0x1075966c",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 102258759,
+     "deger": "0xfffffffd",
+     "eip": "0x10630242",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  },
+  {
+   "insn": 102265024,
+   "girdi1": "0x807",
+   "girdi2": "0x807",
+   "yazar_girdi1": [
+    {
+     "insn": 102264727,
+     "deger": "0x4c7",
+     "eip": "0x10749cdc",
+     "komut": "mov dword ptr [ebp], ecx"
+    },
+    {
+     "insn": 102264760,
+     "deger": "0x86",
+     "eip": "0x105ec43e",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102264998,
+     "deger": "0x807",
+     "eip": "0x10b7442b",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 102264755,
+     "deger": "0xffffff2b",
+     "eip": "0x105ec42d",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    },
+    {
+     "insn": 102264848,
+     "deger": "0x46",
+     "eip": "0x1075a0cb",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102264948,
+     "deger": "0x807",
+     "eip": "0x10bf92be",
+     "komut": "mov dword ptr [ebp], edx"
+    }
+   ]
+  },
+  {
+   "insn": 102269942,
+   "girdi1": "0xaec481ca",
+   "girdi2": "0xffffecd7",
+   "yazar_girdi1": [
+    {
+     "insn": 102269661,
+     "deger": "0x86",
+     "eip": "0x10ba2219",
+     "komut": "pop dword ptr [ebp]"
+    },
+    {
+     "insn": 102269765,
+     "deger": "0x513b7e35",
+     "eip": "0x10b7442b",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 102269861,
+     "deger": "0xaec481ca",
+     "eip": "0x106b7187",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    }
+   ],
+   "yazar_girdi2": [
+    {
+     "insn": 102269387,
+     "deger": "0x1328",
+     "eip": "0x1059f407",
+     "komut": "mov dword ptr [ebp + 4], ecx"
+    },
+    {
+     "insn": 102269550,
+     "deger": "0x1328",
+     "eip": "0x106b6135",
+     "komut": "mov dword ptr [ebp], edx"
+    },
+    {
+     "insn": 102269654,
+     "deger": "0xffffecd7",
+     "eip": "0x105ced47",
+     "komut": "mov dword ptr [ebp + 4], eax"
+    }
+   ]
+  }
+ ],
+ "yazar_kaynaklari": [
+  {
+   "yazar_insn": 101045232,
+   "yazar_eip": "0x106ba3c1",
+   "komut": "mov dword ptr [ebp + 4], ecx",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101044872,
+   "yazar_eip": "0x10bf9421",
+   "komut": "mov dword ptr [ebp + 4], eax",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101065763,
+   "yazar_eip": "0x10718327",
+   "komut": "mov dword ptr [ebp], edx",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101065654,
+   "yazar_eip": "0x10630242",
+   "komut": "mov dword ptr [ebp + 4], eax",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101071893,
+   "yazar_eip": "0x10b7442b",
+   "komut": "mov dword ptr [ebp], edx",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101071843,
+   "yazar_eip": "0x10bf92be",
+   "komut": "mov dword ptr [ebp], edx",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101076756,
+   "yazar_eip": "0x106b7187",
+   "komut": "mov dword ptr [ebp + 4], ecx",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101076549,
+   "yazar_eip": "0x105ced47",
+   "komut": "mov dword ptr [ebp + 4], eax",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101768523,
+   "yazar_eip": "0x106ba3c1",
+   "komut": "mov dword ptr [ebp + 4], ecx",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101768163,
+   "yazar_eip": "0x10bf9421",
+   "komut": "mov dword ptr [ebp + 4], eax",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101789054,
+   "yazar_eip": "0x10718327",
+   "komut": "mov dword ptr [ebp], edx",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101788945,
+   "yazar_eip": "0x10630242",
+   "komut": "mov dword ptr [ebp + 4], eax",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101795184,
+   "yazar_eip": "0x10b7442b",
+   "komut": "mov dword ptr [ebp], edx",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101795134,
+   "yazar_eip": "0x10bf92be",
+   "komut": "mov dword ptr [ebp], edx",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101800047,
+   "yazar_eip": "0x106b7187",
+   "komut": "mov dword ptr [ebp + 4], ecx",
+   "okudugu": []
+  },
+  {
+   "yazar_insn": 101799840,
+   "yazar_eip": "0x105ced47",
+   "komut": "mov dword ptr [ebp + 4], eax",
+   "okudugu": []
+  }
+ ]
+}
