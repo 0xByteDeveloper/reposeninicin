@@ -1,0 +1,12 @@
+{
+ "tur": "V448-8d",
+ "zaman": "2026-12-09 11:10:51",
+ "teslimat": [
+  "DURUM_RAPORU_V448.md",
+  "v448_kritik_bulgular.json",
+  "v448_tamamlanma_analizi.json"
+ ],
+ "ham_cikti": 6,
+ "betik": 7,
+ "ozet": "iki-düzlemli tur (anahtar çizelgesi 1096-döngüsel) + DEREF yalanlaması + yürüyüş +18.496 dispatch hizası"
+}

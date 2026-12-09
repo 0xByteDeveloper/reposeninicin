@@ -1,0 +1,24 @@
+{
+ "tur": "V448",
+ "zaman": "2026-12-09 11:07:15",
+ "tur_iki_duzlemli_yapi": {
+  "olay": "tur = SABİT program + iki düzlem (anahtar/veri ayrımı)",
+  "kanit": "tur0↔tur1 satır diff: %83,6 özdeş · fark YALNIZ ECX(3.543)/EAX(2.016)/EDX(1.210) satırlarında — EBX/ESI/EDI/EBP yörüngeleri %100 sabit · EBX tur içinde 1.096 tekil durum → TOHUMA DÖNER (V446-2nin 1096sının kökeni: tur-döngüsel anahtar çizelgesi) · tur başı/başı yazmaçlar 126 turda Δ=0",
+  "onem": "anahtar düzlemi tur-bağımsız (çizelge), veri düzlemi sayaç-bağımlı — turun işlevi: sayaç beslemeli veri işleme, anahtar çizelgesi eşliğinde (V448-1/1b, Y432)"
+ },
+ "tur_sayaci_adres_degeri": {
+  "olay": "tur sayacı 0x106c0000+t DEREF DEĞİL — adres-değeri karıştırma",
+  "kanit": "OKU-PENCERE hedefli koşusu (v448s1): [0x106bff00, 0x106c0200) bölgesinde turlar sırasında 0 okuma (tur-0 ve tur-1) · 794 okumanın TAMAMI tur-öncesi: (a) erken evre insn 11,17M-11,19M: 768 ardışık bayt okuma — pencerenin TAMAMI, boşluksuz; (b) yürüyüş-sonu insn 120,52M: 1B/4B dönüşümlü 26 okuma @0x106c01bb+ (her okuma FARKLI eipden — talimat-başına tek okuma zinciri) · 0x106c0000ın tek okuması erken evrede (değer 0xff = dosya baytı birebir)",
+  "onem": "126 tur = 126 kod-baytı checksum YANLIŞ varsayım düzeltildi: sayaç ADRES DEĞERİ olarak veri düzlemine giriyor; bölge okumaları erken evre + yürüyüş-sonu taramalarında (V448-3, Y433)"
+ },
+ "yuruyus_dispatch_mimarisi": {
+  "olay": "yürüyüş = komit + sabit-24-handler çözme patlaması",
+  "kanit": "79 komitin 78inde dispatch patlaması TAM +18.496 talimat sonra (tek istisna b197 — çıkış yolu) · patlama yapısı: ~24 L2 dispatch · ~2.184 talimat · aralık 46-66 talimat/handler · 78 patlamanın İLK-8 handler zinciri BİREBİR AYNI (0x1074e87f→0x10bd3dba→0x10be6537→0x10bf5095→…) — stack-VM tur zinciriyle AYNI başlangıç · yürüyüş+arabet: 2.632 dispatch · 175 tekil hedef · 5 katman geçişi",
+  "onem": "blok-arası işleme = sabit çözme rutini (78 tekrar); yürüyüş ve stack-VM AYNI hesaplanmış-dispatch altyapısını paylaşıyor (V448-2)"
+ },
+ "tur_veri_tabani": {
+  "olay": "0x10702ec6 tur tabanı = sabit tablo; imleç geniş yörünge",
+  "kanit": "imaj içeriği yüksek-entropi dword'lar (0xefe3cbb0 vb.) · tur içinde EDI yörüngesi 0x105535ec-0x10bf953f (geniş kod aralığı), EBP imaj 0x10574298-0x1070a401 + yığın 0x2f70e0-0x2f7110 — ama yörüngeler turdan tura ÖZDEŞ",
+  "onem": "tur sabit hücre kümesi okuyor (adresler sabit), içerik sayaçla değişiyor (V448-1)"
+ }
+}

@@ -5621,3 +5621,27 @@ katmanının TEK çekirdek yürütme mekanizması.
 - DERS: sayaç eşitlikleri (n = n) tesadüf değilse akış grafiğinin
   kenar aidiyetini ispatlar; iki sayıyı karşılaştırmak bedava, anlamı
   büyük.
+
+## YÖNTEM Y432 — SABİT-STATE TUR AYRIŞTIRMASI: ANAHTAR/VERİ DÜZLEMİ (V448-1/1b)
+Turlar (periyodik yürütme blokları) satır-satır diff'lenir: YALNIZCA
+belirli yazmaçların farklı olduğu satır kümesi = DÜZLEMLER. V448:
+turlar %83,6 özdeş; fark YALNIZ ECX/EAX/EDX'de (veri düzlemi) — EBX
+(anahtar düzlemi), ESI/EDI/EBP (imleç düzlemi) turlar arası %100 sabit.
+EBX tur içinde 1.096 tekil durumdan geçip TOHUMA DÖNÜYOR — anahtar
+çizelgesi tur-döngüsel ve tur-bağımsız; tur farkı yalnız sayaç
+(0x106c0000+t) beslemesinden.
+- DERS: 'hangi yazmaç değişmiyor' sorusu 'hangi yazmaç değişiyor'dan
+  daha ayırt edicidir — sabit kalan düzlem mimarinin omurgasıdır.
+
+## YÖNTEM Y433 — ADRES-DEĞER KARIŞTIRMASI TESTİ: OKU-PENCERE YALANLAMASI (V448-3)
+İzde işaretçi değerleri göründüğünde 'bu işaretçi DEREF mi ediliyor'
+sorusu tahminle değil OKU-PENCERE koşusuyla kapatılır: şüpheli bölgeye
+adres-pencere konur, hedefli koşuda o bölgedeki TÜM okumalar
+(insn+adres+değer+eip ile) toplanır. V448: tur sayacı 0x106c0000+t
+bölgesi turlar sırasında 0 okuma → sayaç ADRES-DEĞERİ olarak
+karışıyor, kod baytı okunmuyor. (Bölge gerçekten okunduğunda: erken
+evre 768-bayt tam tarama + yürüyüş-sonrası 1B/4B dönüşümlü tarama
+gözlendi — okuyucu EIP'leri farklı: tarama zinciri talimat-başına tek
+okuma yapıyor.)
+- DERS: işaretçi görünümlü değerler için 'deref' varsayımı YALANLANABİLİR
+  bir hipotezdir; pasif oku-pencere koşusu ucuz ve kesindir.
