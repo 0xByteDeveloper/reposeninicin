@@ -1,0 +1,49 @@
+{
+ "zaman": "2026-12-09 10:39:41",
+ "tur_sayisi": 126,
+ "periyot": 238,
+ "tur_basi_profil": {
+  "edi": {
+   "ilk": "0x1078aff4",
+   "son": "0x1078aff4",
+   "tur_delta_top": [
+    "+0×125"
+   ]
+  },
+  "ebp": {
+   "ilk": "0x10702f06",
+   "son": "0x10702f06",
+   "tur_delta_top": [
+    "+0×125"
+   ]
+  },
+  "esi": {
+   "ilk": "0x2f710c",
+   "son": "0x2f710c",
+   "tur_delta_top": [
+    "+0×125"
+   ]
+  },
+  "eax": {
+   "ilk": "0x2f70bc",
+   "son": "0x2f70bc",
+   "tur_delta_top": [
+    "+0×125"
+   ]
+  }
+ },
+ "tur0_ic": {
+  "ebp": [
+   "0x10702f06",
+   "0x2f70e0"
+  ],
+  "edi": [
+   "0x1078aff4",
+   "0x10b86676"
+  ]
+ },
+ "taban_0x10702ec6": {
+  "dosya_konum": "0x1b32c6",
+  "ilk64_hex": "b0cbe3ef71c283895df6686b8405e23385c185e6066fe5f64559f3582a772b0c4bdaab58d9635956f483bcddfd0e9fce362a3d3c356939c9a7b9dd184bd75410"
+ }
+}
