@@ -5471,3 +5471,24 @@ veri-yolu (0x10be9651-69 girdileri).
 - DERS: 'sayım hipotezleri' komut-dizisi eşitliğiyle O(log) eforla
   yalanlanır; EIP dizilerini gruplamak (Counter) şablon çokluğunu tek
   bakışta verir — hipotez uzayını ucuz daraltma aracıdır.
+
+## YÖNTEM Y418 — Q KAPALI FORMÜLÜ: GİRDİ-TÜMLEYENİ EŞLEŞTİRMESİ (V442-2)
+Üretim bölgesinin (0x10be9651-69) girdileri izden çıkarılırken kritik adım:
+her girdinin TÜMLEYENİ ile bilinen nicelikler eşleştirilir. in2 = 0xffff908e
+tümleyeni 0x6f71 = 28.529 = GÖVDE — blok gövde uzunluğu bölgeye ~gövde
+olarak giriyor. Bu tek eşleştirme Q'nun tüm yapısını açtı: Q =
+gövde & ~in1, in1 = P|δ, δ⊆gövde, P∩gövde=0 — 13/13. V440'ın ~10⁻⁴¹
+olasılıklı 'Q ≤ gövde' kısıtı böylece TEOREM oldu (bit-VE alt-kümesi).
+- DERS: 'tümleyen eşleştirmesi' (complement matching) iz verisindeki
+  ~0xffff**** desenli değerlerin kimliğini bulmanın en hızlı yolu; küçük
+  değerler büyük tümleyenler olarak taşınır — arama her iki yönde yapılır.
+
+## YÖNTEM Y419 — KOPYALANAN TEST ŞABLONLARINDA DEĞİŞKEN TAZELİĞİ (V442-1)
+Olay-çapası karşılaştırması v439_1'den V441'e kadar stale dosya çiftini
+(v438u1↔v437u1) test ediyordu — şablon kopyalanırken dosya adları
+güncellenmemişti. Üç tur boyunca 'birebir' sonucu doğruydu ama HİÇBİR şey
+test etmiyordu (sanal doğrulama). V442'de düzeltildi + geriye dönük gerçek
+çift (v441↔v440) doğrulandı: 4/4 — gizli sorun yoktu.
+- DERS: kopyalanan test kodunda her tur DEĞİŞKEN LİSTESİ gözden geçirilir;
+  'doğrulama geçti' çıktısı, test edilen çiftin adıyla birlikte yazılır —
+  aksi halde doğrulama boşluğu sessiz kalır.

@@ -1,0 +1,116 @@
+{
+ "yazim_zamani": "2026-12-08 23:38:41",
+ "epok": 1796773121.1588328,
+ "disiplin": "Y398 \u2014 v442u1 izi OKUNMADAN yaz\u0131ld\u0131 (v441u1 izi okundu)",
+ "altyapi_notu": "V442-0 geri kurulum: sandbox geri-d\u00f6n\u00fc\u015f\u00fcm\u00fc sonras\u0131 em\u00fclat\u00f6r+DLL GitHub ar\u015fivinden kurtar\u0131ld\u0131; duman testi EP 0x1078777d birebir; SING kampanyas\u0131 ckpt 301den yeniden ba\u015flat\u0131ld\u0131",
+ "temel_kayitlar": {
+  "b178_komit": 117132623,
+  "b179_yuruyus": 117172117,
+  "b179_taban": "0x106a9a48",
+  "b179_govde": 28529,
+  "b179_cizelge": {
+   "A": "0x3e3ac775",
+   "X": "0x28446ba6",
+   "Y": "0xb07b059e"
+  },
+  "b180_B_uretim": {
+   "insn": 117171010,
+   "B": "0x937b73ea"
+  },
+  "w_b179_uretim": {
+   "kaynak": "shld @0x1061be48",
+   "w": "0x220204e5",
+   "r": 7,
+   "insn": 117168585
+  },
+  "y407_cozum": {
+   "w": "0xddfdfb1a",
+   "r": 7,
+   "aday_ile_uyum": true
+  }
+ },
+ "ongoruler": {
+  "b179_komit_insn": 117628586,
+  "b179_komit_crc": "0x9279017b",
+  "b179_komit_kaynak": "denklem (y\u00fcr\u00fcy\u00fc\u015f + 16\u00d7g\u00f6vde + 5) + statik crc (taban 0x106a9a48, g\u00f6vde 28.529) \u2014 YED\u0130NC\u0130 tur \u00fcst \u00fcste komit \u00d6NC\u00dcL\u00dc",
+  "b180_yuruyus_basi": 117668080,
+  "b180_taban_ongoru": "0x10b9262a",
+  "b180_taban_hesap": "A(\u00e7izelge)=0x93c255c0 \u2295 B(v441u1 izinden)=0x937b73ea",
+  "b180_not": "b180 komiti v442u1in kendi izinde (g\u00f6vde ko\u015fuda okunacak \u2014 Y405 ufuk s\u0131n\u0131r\u0131); b181 y\u00fcr\u00fcy\u00fc\u015f\u00fc \u00f6ng\u00f6r\u00fcs\u00fc komit denkleminden sonra kesinle\u015fir",
+  "cizelge_ileri_b180_b190": {
+   "180": {
+    "adres": "0x1074875f",
+    "A": "0x93c255c0",
+    "X": "0xbd00d362",
+    "Y": "0x3f494546"
+   },
+   "181": {
+    "adres": "0x1074876b",
+    "A": "0x8baee732",
+    "X": "0xfc5b75ed",
+    "Y": "0x20d2572d"
+   },
+   "182": {
+    "adres": "0x10748777",
+    "A": "0xd9832b86",
+    "X": "0xa15dd6a0",
+    "Y": "0x9ab65ea7"
+   },
+   "183": {
+    "adres": "0x10748783",
+    "A": "0x403d5c05",
+    "X": "0x43aae822",
+    "Y": "0xfc0ec73b"
+   },
+   "184": {
+    "adres": "0x1074878f",
+    "A": "0x9b5a6309",
+    "X": "0x9421319d",
+    "Y": "0x0501a5bd"
+   },
+   "185": {
+    "adres": "0x1074879b",
+    "A": "0x5775bb6d",
+    "X": "0xe7e0537f",
+    "Y": "0xd16d62eb"
+   },
+   "186": {
+    "adres": "0x107487a7",
+    "A": "0x35f5ced0",
+    "X": "0xcd7da8eb",
+    "Y": "0x441076b0"
+   },
+   "187": {
+    "adres": "0x107487b3",
+    "A": "0x9c97bcdc",
+    "X": "0x6798596f",
+    "Y": "0x70036959"
+   },
+   "188": {
+    "adres": "0x107487bf",
+    "A": "0xaa0366be",
+    "X": "0x5c993c50",
+    "Y": "0xbd7f17a9"
+   },
+   "189": {
+    "adres": "0x107487cb",
+    "A": "0xbe4f0937",
+    "X": "0x7aeff243",
+    "Y": "0xbf7c8406"
+   },
+   "190": {
+    "adres": "0x107487d7",
+    "A": "0x34d65b0c",
+    "X": "0x0bfda6f3",
+    "Y": "0x90fac8b6"
+   }
+  },
+  "y_kopru": "B_{k+1} = Y_k \u2295 (w_k \u2295 ROL(w_k,7)) \u2014 V436-2c/d + V438 PRE",
+  "pq_yasalari": "w = ~(P|Q) \u00b7 P\u22a5Q \u00b7 ~w = P+Q \u00b7 sahneleme=y\u00fcr\u00fcy\u00fc\u015f\u22124590 \u00b7 Q\u2264g\u00f6vde (V441-2: 23/23)",
+  "q_girdi_zinciri_hedefi": "Q-\u00fcretim b\u00f6lgesi 0x10be9651-69 (mov ecx,[ebp] \u2192 xor/shr/sar \u2192 mov eax,[ebp+4]) \u2014 v442u1 izinde girdi izi",
+  "on_altinci_capa": "v442u1 [101.0M, 117.219.784) \u2287 v441u1 tamam\u0131 \u2014 16.219.784 sat\u0131r",
+  "butce_v442": 119780000,
+  "butce_gerekce": "Y385/Y395: b179 komiti 117.628.586 + b180 y\u00fcr\u00fcy\u00fc\u015f\u00fc 117.668.080 + b180 komiti en k\u00f6t\u00fc (rekor g\u00f6vde 86.512: 119.052.277) + b181 y\u00fcr\u00fcy\u00fc\u015f\u00fc 119.091.771 + b181 komiti en k\u00f6t\u00fc 119.731.776 + pay ~48.000"
+ },
+ "kaynak_sha_dll": "4bbc8e5c0eaf4d2fb1698525b9cae19e2fe01c4c80ccf0a6b63cb05d2169e7b8"
+}

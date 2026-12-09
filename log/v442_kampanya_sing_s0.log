@@ -1,0 +1,43 @@
+=== V442 kampanya restart Tue Dec  8 23:34:15 UTC 2026 — ckpt 301 birim ===
+Traceback (most recent call last):
+  File "/home/z/my-project/scripts/v418_2c_sing_ucbayt.py", line 47, in <module>
+    spec.loader.exec_module(v2a)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/z/my-project/scripts/v417_2a_sing_tekbayt.py", line 27, in <module>
+    spec.loader.exec_module(m)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/z/my-project/scripts/v416_2b_sing_motoru.py", line 147, in <module>
+    adimlar = json.load(open(f'{W}/v416_2a_sing_yuruyus.json'))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/z/my-project/work/v393/v416_2a_sing_yuruyus.json'
+=== retry Tue Dec  8 23:35:29 UTC 2026 ===
+iniş adımı: 517 · model 818/818 (v417_3a)
+EBP giriş serisi izle birebir: True (819/819 beklenir)
+atfüzyon uzayı: 2606 bayt · hedef k=0x0702c7c1
+VAdim derleniyor...
+  819 adım · 0 sn
+derleyici↔skalar: 0 uyumsuzluk (0 olmalı) · 1 sn
+aday: 664530 (1-bayt)
+
+yamasız vektör yürüyüşü: k=0x8128c1fc (✓)
+s1 POZİTİF KONTROL: k=0x031244e6 (0x031244e6 beklenir) ✓
+s2 POZİTİF KONTROL: k=0xd2de0f0d (0xd2de0f0d beklenir) ✓
+
+TARAMA-A (budasız — saf Δk sınıf kapanışı)...
+  18 sn · bitiş 664530 · HIT 0
+TARAMA-B (iniş-budalı — yürüyüş-yasal alt küme)...
+  0 sn · inişte ölen 661178 · bitiş 3352 · HIT 0
+
+hit skalar doğrulama (A): 0/0
+hit skalar doğrulama (B): 0/0
+→ v417_2a_sing_tekbayt.json
+checkpoint: 301 birim tamam · 0 hit
+tarama: 1303 birim (shard 0) · hedef k=0x0702c7c1
+  birim 306/1303 p1=0x1070e466 lane=4.779e+11 (5.46e+08/sn) fork3=4.498e+09 hit=0 875 sn
+  birim 311/1303 p1=0x1070e470 lane=4.787e+11 (4.57e+08/sn) fork3=6.011e+09 hit=0 1048 sn
+  birim 316/1303 p1=0x1070e47a lane=4.803e+11 (3.65e+08/sn) fork3=8.285e+09 hit=0 1314 sn
+  birim 321/1303 p1=0x1070e484 lane=4.82e+11 (2.98e+08/sn) fork3=1.087e+10 hit=0 1618 sn
+  birim 326/1303 p1=0x1070e48e lane=4.85e+11 (2.28e+08/sn) fork3=1.497e+10 hit=0 2131 sn
+  birim 331/1303 p1=0x1070e498 lane=4.869e+11 (1.99e+08/sn) fork3=1.76e+10 hit=0 2441 sn
