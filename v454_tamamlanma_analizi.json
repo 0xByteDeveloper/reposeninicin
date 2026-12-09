@@ -1,0 +1,35 @@
+{
+ "tur": "V454",
+ "katman1_durum": "MOB 100,0 · SING 99,5 · GENEL %99,2 (V453)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu)",
+  "SING": "99,5 → 100,0 (+0,5 — tam bağımsız yeniden-oynatım: 126/126 karakter, 5.901×126 talimat, iz-yürütümsüz; mesaj/verdikt ekseninin son açık halkası kapandı)",
+  "GENEL": "99,2 → %99,3"
+ },
+ "seriler": {
+  "yasa": "197/197",
+  "denklem": "117/117",
+  "zincir": "90/90",
+  "a_cizelge": "65/65",
+  "oracle_dogrulama": "5.901/5.901 adım (EIP + 8 yazmaç)",
+  "bagimsiz_uretim": "126/126 karakter · mesaj özdeş TRUE",
+  "emulator_talimat": "79 mnemonic · 743.586 bağımsız adım",
+  "semantik_duzeltme": "8 belgelenmiş unicorn/qemu uç-davranışı",
+  "pay_birlesimi": "126/126 (V453)",
+  "role": "6×126/126 (V452)"
+ },
+ "canli": {
+  "sing_shard0": "ckpt 426 → tarama sürüyor (birim 427+) · hit 0",
+  "indirme": "28. tur · 8. deneme (429 deseni sürüyor)"
+ },
+ "kalan_basliklar": [
+  "KAMPANYA (operasyonel): SING shard-0 k-araması — 426/1303 birim, hedef k=0x0702c7c1; shard-0 sonrası shard-1..n hazırlığı",
+  "ORİJİNAL DOSYA (operasyonel): indirme 429'da — arşiv düğüm çeşitliliği / zaman penceresi stratejileri",
+  "KARAKTERLENDİRME DERİNLİĞİ (uzatma): 238 handler veri-akış grafiği, yürüyüş-fazı dispatch programının periyodik yapısı, f_A/f_B'nin cebirsel indirgenmesi (emülatör işlevsel tanımı zaten tam)"
+ ],
+ "v455_onerisi": [
+  "V455: kampanya hızlandırma değerlendirmesi (shard-0 bitiş projeksiyonu + shard-1 dilimleme) + handler veri-akış grafiğinin ilk yarısı;",
+  "alternatif: yürüyüş dispatch programı periyodiklik taraması.",
+  "indirme strateji gözden geçirme (429 kalıcı mı)."
+ ]
+}

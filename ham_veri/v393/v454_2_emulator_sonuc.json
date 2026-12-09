@@ -1,0 +1,890 @@
+{
+ "dogru": 126,
+ "toplam": 126,
+ "sonuclar": [
+  {
+   "tur": 0,
+   "char": 70,
+   "beklenen": 70,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 1,
+   "char": 105,
+   "beklenen": 105,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 2,
+   "char": 108,
+   "beklenen": 108,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 3,
+   "char": 101,
+   "beklenen": 101,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 4,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 5,
+   "char": 99,
+   "beklenen": 99,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 6,
+   "char": 111,
+   "beklenen": 111,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 7,
+   "char": 114,
+   "beklenen": 114,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 8,
+   "char": 114,
+   "beklenen": 114,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 9,
+   "char": 117,
+   "beklenen": 117,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 10,
+   "char": 112,
+   "beklenen": 112,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 11,
+   "char": 116,
+   "beklenen": 116,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 12,
+   "char": 101,
+   "beklenen": 101,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 13,
+   "char": 100,
+   "beklenen": 100,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 14,
+   "char": 33,
+   "beklenen": 33,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 15,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 16,
+   "char": 84,
+   "beklenen": 84,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 17,
+   "char": 104,
+   "beklenen": 104,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 18,
+   "char": 105,
+   "beklenen": 105,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 19,
+   "char": 115,
+   "beklenen": 115,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 20,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 21,
+   "char": 112,
+   "beklenen": 112,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 22,
+   "char": 114,
+   "beklenen": 114,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 23,
+   "char": 111,
+   "beklenen": 111,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 24,
+   "char": 103,
+   "beklenen": 103,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 25,
+   "char": 114,
+   "beklenen": 114,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 26,
+   "char": 97,
+   "beklenen": 97,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 27,
+   "char": 109,
+   "beklenen": 109,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 28,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 29,
+   "char": 104,
+   "beklenen": 104,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 30,
+   "char": 97,
+   "beklenen": 97,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 31,
+   "char": 115,
+   "beklenen": 115,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 32,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 33,
+   "char": 98,
+   "beklenen": 98,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 34,
+   "char": 101,
+   "beklenen": 101,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 35,
+   "char": 101,
+   "beklenen": 101,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 36,
+   "char": 110,
+   "beklenen": 110,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 37,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 38,
+   "char": 109,
+   "beklenen": 109,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 39,
+   "char": 97,
+   "beklenen": 97,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 40,
+   "char": 110,
+   "beklenen": 110,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 41,
+   "char": 105,
+   "beklenen": 105,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 42,
+   "char": 112,
+   "beklenen": 112,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 43,
+   "char": 117,
+   "beklenen": 117,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 44,
+   "char": 108,
+   "beklenen": 108,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 45,
+   "char": 97,
+   "beklenen": 97,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 46,
+   "char": 116,
+   "beklenen": 116,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 47,
+   "char": 101,
+   "beklenen": 101,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 48,
+   "char": 100,
+   "beklenen": 100,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 49,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 50,
+   "char": 97,
+   "beklenen": 97,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 51,
+   "char": 110,
+   "beklenen": 110,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 52,
+   "char": 100,
+   "beklenen": 100,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 53,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 54,
+   "char": 109,
+   "beklenen": 109,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 55,
+   "char": 97,
+   "beklenen": 97,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 56,
+   "char": 121,
+   "beklenen": 121,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 57,
+   "char": 98,
+   "beklenen": 98,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 58,
+   "char": 101,
+   "beklenen": 101,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 59,
+   "char": 10,
+   "beklenen": 10,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 60,
+   "char": 105,
+   "beklenen": 105,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 61,
+   "char": 116,
+   "beklenen": 116,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 62,
+   "char": 39,
+   "beklenen": 39,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 63,
+   "char": 115,
+   "beklenen": 115,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 64,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 65,
+   "char": 105,
+   "beklenen": 105,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 66,
+   "char": 110,
+   "beklenen": 110,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 67,
+   "char": 102,
+   "beklenen": 102,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 68,
+   "char": 101,
+   "beklenen": 101,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 69,
+   "char": 99,
+   "beklenen": 99,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 70,
+   "char": 116,
+   "beklenen": 116,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 71,
+   "char": 101,
+   "beklenen": 101,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 72,
+   "char": 100,
+   "beklenen": 100,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 73,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 74,
+   "char": 98,
+   "beklenen": 98,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 75,
+   "char": 121,
+   "beklenen": 121,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 76,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 77,
+   "char": 97,
+   "beklenen": 97,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 78,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 79,
+   "char": 86,
+   "beklenen": 86,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 80,
+   "char": 105,
+   "beklenen": 105,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 81,
+   "char": 114,
+   "beklenen": 114,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 82,
+   "char": 117,
+   "beklenen": 117,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 83,
+   "char": 115,
+   "beklenen": 115,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 84,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 85,
+   "char": 111,
+   "beklenen": 111,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 86,
+   "char": 114,
+   "beklenen": 114,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 87,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 88,
+   "char": 99,
+   "beklenen": 99,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 89,
+   "char": 114,
+   "beklenen": 114,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 90,
+   "char": 97,
+   "beklenen": 97,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 91,
+   "char": 99,
+   "beklenen": 99,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 92,
+   "char": 107,
+   "beklenen": 107,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 93,
+   "char": 101,
+   "beklenen": 101,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 94,
+   "char": 100,
+   "beklenen": 100,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 95,
+   "char": 46,
+   "beklenen": 46,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 96,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 97,
+   "char": 84,
+   "beklenen": 84,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 98,
+   "char": 104,
+   "beklenen": 104,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 99,
+   "char": 105,
+   "beklenen": 105,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 100,
+   "char": 115,
+   "beklenen": 115,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 101,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 102,
+   "char": 102,
+   "beklenen": 102,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 103,
+   "char": 105,
+   "beklenen": 105,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 104,
+   "char": 108,
+   "beklenen": 108,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 105,
+   "char": 101,
+   "beklenen": 101,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 106,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 107,
+   "char": 119,
+   "beklenen": 119,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 108,
+   "char": 111,
+   "beklenen": 111,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 109,
+   "char": 110,
+   "beklenen": 110,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 110,
+   "char": 39,
+   "beklenen": 39,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 111,
+   "char": 116,
+   "beklenen": 116,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 112,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 113,
+   "char": 119,
+   "beklenen": 119,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 114,
+   "char": 111,
+   "beklenen": 111,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 115,
+   "char": 114,
+   "beklenen": 114,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 116,
+   "char": 107,
+   "beklenen": 107,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 117,
+   "char": 32,
+   "beklenen": 32,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 118,
+   "char": 97,
+   "beklenen": 97,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 119,
+   "char": 110,
+   "beklenen": 110,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 120,
+   "char": 121,
+   "beklenen": 121,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 121,
+   "char": 109,
+   "beklenen": 109,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 122,
+   "char": 111,
+   "beklenen": 111,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 123,
+   "char": 114,
+   "beklenen": 114,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 124,
+   "char": 101,
+   "beklenen": 101,
+   "esit": true,
+   "adim": 5898
+  },
+  {
+   "tur": 125,
+   "char": 46,
+   "beklenen": 46,
+   "esit": true,
+   "adim": 5898
+  }
+ ],
+ "uretilen": "File corrupted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. This file won't work anymore.",
+ "mesaj_ozdes": true
+}

@@ -5783,3 +5783,25 @@ dizisi 126 tur özdeş, ebx/esi/edi/esp/ebp sıfır sapma, ilk sapma ecx@+222
 - DERS: 'ne değişiyor' sorusu tüm durumu saklamadan, referans-kilitli
   akışla O(1) bellekle cevaplanır; ilk sapma offseti kanalın GİRİŞ
   talimatıdır, sonrası o kanalın dalga izidir.
+
+## YÖNTEM Y447 — ORACLE-HATA-AYIKLAMA DÖNGÜSÜ (emülatör geliştirme) (V454-2)
+Bir x86 alt-kümesi emülatörü, iz-oracle'a (adım başına yazmaç durumu)
+karşı doğrulanarak geliştirilir: her uyumsuzlukta (adım, yazmaç, benim,
+beklenen) dörtlüsü yazdırılır, sorumlu talimat çözümlenir, semantik
+düzeltilir, döngü sıfırdan sürer. V454: 8 düzeltme (lahf→AH, bsf bayrak
+temizliği, imza maskeleri, shld çift-genişlik, AF kuralları, rcl carry)
+ile 5.901/5.901 uyuma ulaşıldı — her düzeltme izin kendisiyle KANITLI.
+- DERS: 'emülatör yaz' işi hipotez-test makinesidir: iz, her talimatın
+  beklenen girdi-çıktısını ücretsiz sağlar; uyumsuzluk noktası = bir sonraki
+  bilinmeyen semantik.
+
+## YÖNTEM Y448 — ÜRETİCİ-MOTOR KİMLİĞİ (Unicorn referans testi) (V454-2)
+İz/koşu hangi motor tarafından üretildiyse 'tanımsız' davranışlar O
+motorun tanımıdır: motor (unicorn/qemu) mini kod parçacıklarıyla doğrudan
+sınanır, gözlem izle eşleştirilir. V454: shld dx,si,0x32 → 0xC411;
+rcr ch,cl(20) → 2-mod-9 rotasyonu; bsf CF=0 — izin üreticisi unicorn
+olduğu bir düzinede testle kesinleşti; yanlış-test (yanlış yazmaç okuma)
+iki saatlik yanlış-yorum üretti: test yazarken OKUNAN yazmaç da beyan
+edilmelidir.
+- DERS: uç-davranış tartışması (spec mi? donanım mı?) motor-kimliğiyle
+  TEK testte kapanır; emülatör doğru motoru taklit etmeli, spec'u değil.

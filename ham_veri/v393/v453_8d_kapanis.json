@@ -1,5 +1,5 @@
 {
- "tur": "V453-8d",
- "zaman": "2026-12-09 14:55:56",
- "ana_bulgu": "pay mimarisi char=(~A)|(~B) 126/126 ayrik paylar · A@+5789 B@+4709 yazicilar 126/126 · t-sayaci hucresi [0x2f705c]=t 126/126 · [0,+5901) EIP-dizisi 126 tur ozdes + ebx/esi/edi/esp/ebp sifir sapma · t-rotasyon sifresi (rcl ax,cl)"
+ "tur": "V454-8d",
+ "zaman": "2026-12-09 15:20:33",
+ "ana_bulgu": "tam bagimsiz yeniden-oynatim 126/126 (mesaj ozdes TRUE) · oracle 5901/5901 adim · 79 mnemonic x86 alt kumesi · 743.586 bagimsiz adim · iz ureticisi unicorn 2.1.4 kimligi + 8 semantik duzeltme sozlugu · SING analitik eksen 100,0"
 }
