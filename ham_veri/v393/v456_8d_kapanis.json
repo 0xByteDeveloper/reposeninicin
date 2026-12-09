@@ -1,0 +1,5 @@
+{
+ "tur": "V456-8d",
+ "zaman": "2026-12-09 16:39:34",
+ "ana_bulgu": "en sert geri-donusum tam kurtarildi (regen sha uclusu V433 kayitlariyla TAM + determinizm kaniti 7: iki bagimsiz kosu walk bandi 820/820 birebir) + pozitif kontrol TEK hit + s0/s1 paralel restart + egress haritasi (429 = sandbox nginx katmani) + Y450"
+}

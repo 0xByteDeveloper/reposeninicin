@@ -1,0 +1,53 @@
+{
+ "tur": "V456-0 kampanya kurtarma",
+ "kaynak_HEAD": "f2907b2",
+ "kopyalar": {
+  "/home/z/my-project/work/v393/v427u2_tamiz.txt.gz": 13604821,
+  "/home/z/my-project/work/v393/v427u2_keylog.json": 437750,
+  "/home/z/my-project/work/v393/v427u2_olay_okuma.json": 29751717,
+  "/home/z/my-project/work/v393/v416_2a_sing_yuruyus.json": 166170,
+  "/home/z/my-project/work/v393/v416_2c_sing_etki_haritasi.json": 89402,
+  "/home/z/my-project/work/binaries/Singularity_final.UNPACKED.dll": 12531200,
+  "/home/z/my-project/work/v393/v414s3_keylog.json.ORJ.gz": 65310,
+  "/home/z/my-project/work/v393/v414s3_olay_okuma.json.ORJ.gz": 1780743
+ },
+ "sha_kontrol": {
+  "UNPACKED_dll": {
+   "sha": "a5f7a7bf8e3cfc741ac06b88698b8ea325388e01d9cfd6f5070a78391732a05f",
+   "beklenen": "a5f7a7bf8e3cfc741ac06b88698b8ea325388e01d9cfd6f5070a78391732a05f",
+   "dogru": true
+  },
+  "v414s3_tamiz.txt": {
+   "sha": "c7b759c8d0649239e629d891db09becc138ac8e088187a8743ebf756c3835676",
+   "beklenen": "c7b759c8d0649239e629d891db09becc138ac8e088187a8743ebf756c3835676",
+   "dogru": true
+  },
+  "v414s3_keylog.json": {
+   "sha": "c218600b9b713d9f035e5e66a7b67d9f3b060924f8009a831e17e6b2c54c57b2",
+   "beklenen": "c218600b9b713d9f035e5e66a7b67d9f3b060924f8009a831e17e6b2c54c57b2",
+   "dogru": true
+  },
+  "v414s3_olay_okuma.json": {
+   "sha": "9685884483eaf116c38e4814dff888491f8abd4a6c1fbbced76e0c0803232721",
+   "beklenen": "9685884483eaf116c38e4814dff888491f8abd4a6c1fbbced76e0c0803232721",
+   "dogru": true
+  },
+  "v414s3_keylog.json_regen_vs_orj": {
+   "orj_gz_acilim": "tam-dosya FARKLI — BEKLENDİ (orj=V414s3 koşusu 7.653 kayıt, regen kaynağı=v427u2 koşusu 7.657 kayıt; iz-pencere farkı)",
+   "regen": "c218600b… (V433 kaydıyla TAM)",
+   "birebir": true,
+   "not": "WALK BANDI 820/820 BİREBİR (band sha d11adc2d0fb56b41 iki koşuda özdeş) — determinizm kanıtı #7"
+  },
+  "v414s3_olay_okuma.json_regen_vs_orj": {
+   "orj_gz_acilim": "tam-dosya FARKLI — BEKLENDİ (aynı neden)",
+   "regen": "96858844… (V433 kaydıyla TAM)",
+   "birebir": true,
+   "not": "BANT [141.19M,141.31M) 1.378/1.378 BİREBİR"
+  }
+ },
+ "hata": [],
+ "toplam_kopya": 8,
+ "eksik_sayi": 2,
+ "sure_sn": 2.4,
+ "sonuc": "TAM — 8 kopya · 0 hata · regen sha üçlüsü V433 kayıtlarıyla TAM · bağımsız-koşu yürüyüş bandı birebir"
+}

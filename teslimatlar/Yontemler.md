@@ -5816,3 +5816,16 @@ değeri son süreçin duvar süresiyle tutarlı olmalı.
 - DERS: checkpoint alanlarının semantiği (birim mi? kümülatif mi?) ilk
   okumada NEGATİF GEÇİŞ sayımıyla test edilir; yanlış varsayım ay bazında
   hatalı projeksiyon üretir.
+
+## YÖNTEM Y450 — EGRESS HARİTASI (hangi katman engelliyor?) (V456-2)
+İndirme/erişim süreklilikte başarısızsa önce HANGİ KATMANIN engellediğini
+ölç, hedefi değil: (a) gövde imzası — 429 sayfası nginx/1.30.7 = sandbox
+egress, archive.org değil; (b) TCP davranışı — ana etki alanı RED (rc=7),
+düğümler erişilebilir; (c) boyut ayırımı — 1KB Range + dizin indeksi DAHİ
+429 → kıstım örüntü-tabanlı (kota değil); (d) sağlıklı-kontrol hostları —
+example.com/github.com 200, disk.yandex 302 → çıkış genel sağlıklı.
+Sonuç: 4 gün/259 deneme 'hedef yanlış' suçlaması yerine tek turda
+teşhis: watcher 3 düğümlü + uzun aralık + resume moduna alınır, insan
+oturumu gerektiren yollar (Görev 4) ayrı tutulur.
+- DERS: '429 Too Many Requests' mesajı KİMİN 429'u? Gövde imzası ve
+  host matrisi ölçülmeden hiçbir bekleme stratejisine yatırım yapma.

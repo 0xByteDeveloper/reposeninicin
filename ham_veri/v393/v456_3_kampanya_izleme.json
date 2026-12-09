@@ -1,0 +1,52 @@
+{
+ "zaman": "2026-12-09 16:31:48",
+ "kaynak": "v456 restart (s0: ckpt-ten 427+; s1: sıfırdan)",
+ "shardlar": {
+  "s0": {
+   "birim": 426,
+   "kalan": 877,
+   "eta_saat": 39.1,
+   "sure_profil": {
+    "medyan_sn": 45.0,
+    "ort_sn": 160.5,
+    "p90_sn": 221.3,
+    "agir_20dk": 9
+   },
+   "hit": 0,
+   "fork3": 13614629301210,
+   "c3_biten": 18845949081,
+   "son_birim": "0x1070e556"
+  },
+  "s1": {
+   "birim": 1,
+   "kalan": 1302,
+   "eta_saat": 49.5,
+   "sure_profil": {
+    "medyan_sn": 136.9,
+    "ort_sn": 136.9,
+    "p90_sn": 136.9,
+    "agir_20dk": 0
+   },
+   "hit": 0,
+   "fork3": 940559085,
+   "c3_biten": 3665,
+   "son_birim": "0x1070e200"
+  }
+ },
+ "kapsam": {
+  "birim": 427,
+  "toplam_uzay": 2606,
+  "yuzde": 16.39
+ },
+ "poisson": {
+  "model_lambda_tam": 3.0,
+  "lambda_simdi": 0.492,
+  "p0": 0.612,
+  "yorum": "0 hit beklenen aralıkta"
+ },
+ "agir_kuyruk": {
+  "adet": 9,
+  "toplam_dk": 530.5
+ },
+ "sure_sn": 0.0
+}

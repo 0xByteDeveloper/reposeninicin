@@ -1,0 +1,38 @@
+{
+ "hit": [
+  {
+   "p1": "0x1070e202",
+   "v1": 105,
+   "p2": "0x1070e21e",
+   "v2": 120,
+   "p3": "0x1070ec38",
+   "v3": 54,
+   "j_dogum": 818,
+   "k_skalar": "0x8128c102",
+   "dogrulandi": true
+  }
+ ],
+ "mod": "kontrol",
+ "hedef_k": "0x8128c102",
+ "yama": {
+  "0x1070e202": 105,
+  "0x1070e21e": 120,
+  "0x1070ec38": 54
+ },
+ "istat": {
+  "fork2": 255,
+  "fork3": 255,
+  "serit_adim": 3407,
+  "flush": 1,
+  "c1_olen": 254,
+  "c2_olen": 254,
+  "c3_olen": 0,
+  "c1_biten": 1,
+  "c2_biten": 1,
+  "c3_biten": 255
+ },
+ "c12_hit": {
+  "c1": 0,
+  "c2": 0
+ }
+}

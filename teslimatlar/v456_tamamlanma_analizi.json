@@ -1,0 +1,33 @@
+{
+ "tur": "V456",
+ "katman1_durum": "MOB 100,0 · SING 100,0 · GENEL %99,3 (V455)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu)",
+  "SING": "100,0 → 100,0 (korundu — V456 altyapı/operasyon turu: kurtarma + restart + izleme)",
+  "GENEL": "99,3 → %99,3 (korundu)"
+ },
+ "seriler": {
+  "yasa": "197/197",
+  "denklem": "117/117",
+  "zincir": "90/90",
+  "a_cizelge": "65/65",
+  "oracle": "5.901/5.901 (V454)",
+  "bagimsiz_uretim": "126/126 (V454)",
+  "determinizm": "7. kanıt (YENİ — V456: iki bağımsız koşu walk bandı 820/820 birebir)"
+ },
+ "canli": {
+  "sing_shard0": "426/1303 birim · restart sonrası devam · hit 0",
+  "sing_shard1": "1/1303 birim · sıfırdan · hit 0",
+  "tam_uzay_eta": "~2,5 gün (paralel — V455 ETA korundu)",
+  "indirme": "29. tur · 3 düğümlü watcher (900sn) · 429 deseni"
+ },
+ "kalan_basliklar": [
+  "KAMPANYA: s0+s1 paralel — tam uzay ~2,5 gün; hit izleme + tamamlanınca λ=3,0 sınaması",
+  "ORİJİNAL DOSYA: 429 (sandbox egress) — watcher açık; yansı yok",
+  "UZATMA: handler veri-akış grafiği L1 (105) · yürüyüş dispatch periyodikliği"
+ ],
+ "v457_onerisi": [
+  "handler veri-akış grafiği L1 kümesi (105 handler): çalışma penceresi başına FETCH/STORE hücre kümeleri + 126 tur küme-değişmezliği + tur-grafı bileşimi;",
+  "izleme: s1 ilk 50 birim dolunca hız profili güncellemesi."
+ ]
+}
