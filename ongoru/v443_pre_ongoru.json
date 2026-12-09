@@ -1,0 +1,114 @@
+{
+ "yazim_zamani": "2026-12-09 00:31:16",
+ "epok": 1796776277.000242,
+ "disiplin": "Y398 \u2014 v443u1 izi OKUNMADAN yaz\u0131ld\u0131 (v442u1 izi okundu)",
+ "temel_kayitlar": {
+  "b192_komit": 119301977,
+  "b193_yuruyus": 119341471,
+  "b193_taban": "0x105a06ac",
+  "b193_govde": 29110,
+  "b193_cizelge": {
+   "A": "0xe15ba039",
+   "X": "0x80893dea",
+   "Y": "0xde0ad8"
+  },
+  "b194_B_uretim": {
+   "insn": 119340364,
+   "B": "0x1757ae0c"
+  },
+  "w_b193_uretim": {
+   "kaynak": "shld @0x1061be48",
+   "w": "0x44a65ff6",
+   "r": 7,
+   "insn": 119337939
+  },
+  "y407_cozum": {
+   "w": "0x44a65ff6",
+   "r": 7,
+   "aday_ile_uyum": true
+  }
+ },
+ "ongoruler": {
+  "b193_komit_insn": 119807236,
+  "b193_komit_crc": "0x4478552e",
+  "b193_komit_kaynak": "denklem (y\u00fcr\u00fcy\u00fc\u015f + 16\u00d7g\u00f6vde + 5) + statik crc (taban 0x105a06ac, g\u00f6vde 29.110) \u2014 SEK\u0130Z\u0130NC\u0130 tur \u00fcst \u00fcste komit \u00d6NC\u00dcL\u00dc",
+  "b194_yuruyus_basi": 119846730,
+  "b194_taban_ongoru": "0x10605e38",
+  "b194_taban_hesap": "A(\u00e7izelge)=0x1737f034 \u2295 B(v442u1 izinden)=0x1757ae0c",
+  "cizelge_ileri_b194_b204": {
+   "194": {
+    "adres": "0x10748807",
+    "A": "0x1737f034",
+    "X": "0xabb76787",
+    "Y": "0x558ad876"
+   },
+   "195": {
+    "adres": "0x10748813",
+    "A": "0x588e6fe2",
+    "X": "0x1a5cdc38",
+    "Y": "0x4b437b15"
+   },
+   "196": {
+    "adres": "0x1074881f",
+    "A": "0x52407c17",
+    "X": "0x10509c18",
+    "Y": "0x1c757e85"
+   },
+   "197": {
+    "adres": "0x1074882b",
+    "A": "0x03583470",
+    "X": "0x9a571cff",
+    "Y": "0x61fc5116"
+   },
+   "198": {
+    "adres": "0x10748837",
+    "A": "0x40ce6090",
+    "X": "0x4cfa6c98",
+    "Y": "0x475911b5"
+   },
+   "199": {
+    "adres": "0x10748843",
+    "A": "0x4c7511aa",
+    "X": "0x58e01932",
+    "Y": "0x470f1eee"
+   },
+   "200": {
+    "adres": "0x1074884f",
+    "A": "0x291972af",
+    "X": "0x455b47fd",
+    "Y": "0x75511e1a"
+   },
+   "201": {
+    "adres": "0x1074885b",
+    "A": "0x602338ca",
+    "X": "0x16bb38a7",
+    "Y": "0x055a16cb"
+   },
+   "202": {
+    "adres": "0x10748867",
+    "A": "0x0f082715",
+    "X": "0x09521d5a",
+    "Y": "0x43373534"
+   },
+   "203": {
+    "adres": "0x10748873",
+    "A": "0x5830595a",
+    "X": "0x58af4ea4",
+    "Y": "0x5b9c481d"
+   },
+   "204": {
+    "adres": "0x1074887f",
+    "A": "0x688b34df",
+    "X": "0x68bd5d85",
+    "Y": "0x7d355679"
+   }
+  },
+  "y_kopru": "B_{k+1} = Y_k \u2295 (w_k \u2295 ROL(w_k,7)) \u2014 V436-2c/d",
+  "q_kapali_formulu": "Q = g\u00f6vde & ~in1 \u00b7 in2=~g\u00f6vde \u00b7 in1=P|\u03b4 \u00b7 \u03b4\u2286g\u00f6vde \u00b7 P\u2229g\u00f6vde=0 (V442-2: 13/13) \u2014 yeni hipotez: Q|\u03b4 = g\u00f6vde (b\u00f6l\u00fc\u015f\u00fcm \u2014 V443-2 testi)",
+  "delta_kokeni_hedefi": "in1 yazarlar\u0131n\u0131n (0x10718327/0x106ba3c1 ailesi) EDX/EAX kaynak izi \u2014 \u03b4 enjeksiyon noktas\u0131",
+  "on_yedinci_capa": "v443u1 [101.0M, 119.78M) \u2287 v442u1 tamam\u0131 \u2014 18.780.000 sat\u0131r",
+  "butce_v443": 122700000,
+  "butce_gerekce": "Y385/Y395: b193 komiti 119.807.236 + b194 y\u00fcr\u00fcy\u00fc\u015f\u00fc 119.846.730 + b194 komiti en k\u00f6t\u00fc (rekor g\u00f6vde 86.512: 121.230.927) + b195 y\u00fcr\u00fcy\u00fc\u015f\u00fc 121.270.421 + b195 komiti en k\u00f6t\u00fc 122.654.618 + pay ~45.000"
+ },
+ "kaynak_sha_dll": "4bbc8e5c0eaf4d2fb1698525b9cae19e2fe01c4c80ccf0a6b63cb05d2169e7b8"
+}

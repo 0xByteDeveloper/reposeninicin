@@ -1,0 +1,38 @@
+{
+ "tur": "V443 tamamlanma analizi (Katman 2 — Y375 etiketi) — b193/b194 + bölge-sonu turu",
+ "katman_2": {
+  "MOB": {
+   "V442": 100.0,
+   "V443": 100.0,
+   "kazanim": "b193-b197 BEŞ üç-eksen (yasa 197/197 · denklem 117/117 · zincir 90/90) · b193 komit ÖNCÜL BİREBİR (konum 119.807.236 + crc 0x4478552e — SEKİZİNCİ tur) · b194 TABAN ÖNCÜL BİREBİR (0x10605e38 — SEKİZİNCİ koşu-öncesi taban) · ON YEDİNCİ tam-band çapa 18.780.000/18.780.000 (on ikinci kez) · **YÜRÜYÜŞ BÖLGESİ SONU: b197** — +39.494 zincir kanunu b116dan beri ilk kez kırıldı; 6 far-jmp segment geçişi + yeni faz"
+  },
+  "SING": {
+   "V442": 93.5,
+   "V443": 94.0,
+   "kazanim": "Q|δ = gövde BÖLÜŞÜM YASASI 18/18 (13/13 v442u1 + 5/5 v443u1 — b193 iki izde çapraz) · δ enjeksiyon noktası: 0x106b7174-87 (not eax → and ecx,eax → staging) — in1 = ecx&~x üçüncü De Morgan halkası (w=~(P|q), Q=gövde&~in1, in1=ecx&~x) · üretim hattı 0x106b7161-6f → 0x106bea8b → 0x10be9651-69 boru hattı tanımlandı"
+  },
+  "GENEL": {
+   "V442": 97.4,
+   "V443": 97.6,
+   "formul": "MOB×0.6 + SING×0.4"
+  }
+ },
+ "yeni_faz_bulgesi": {
+  "olay": "b197 komitinden (+39.494) sonra b198 yürüyüşü YOK — 81 blokluk kesintisiz zincir b116→b197de tamamlandı",
+  "gecisler": "6 far-jmp (0xEA 33 00) + 6 segment-yükleme (0x8E) — ~2.116.000 sayılmayan talimat; boşluklar 490K/541K/666K/237K/90K/90K (azalan)",
+  "faz_profil": "stack-tarama döngüsü 8.183× (0x10581137→0x10bef3ba→0x1056e150 push/ret) + sabit-kontrol döngüsü 3.846× (cmp ebp, 0x44c220fe) · B=0x00000000 sentinel (@123.207.352 — P=Q=0xFFFFFFFF girdisi) · son EIP 0x106c2047: mov [esi],edx (yazma)",
+  "v444_hedefi": "yeni fazın gelişimi: bütçe 128M+ — yeni yürüyüş bölgesi mi, el-sıkışma mı, bölüm-deşifre mi?"
+ },
+ "kalan_basliklar": [
+  "payload (post-OEP, host EXE) — indirme 26. tur sürüyor",
+  "yeni fazın kimliği (b197 sonrası) — V444 ana hedefi",
+  "Q=0 kısa-yolu (b180/b185/b196/b197 — Q=0 bloklarında bölge eşleşmesi yok; trivial üretim yolu)",
+  "kampanya SING shard-0 sürüyor (hit 0)"
+ ],
+ "v444_onerisi": [
+  "yeni faz uzatma koşusu (bütçe 128M+ · TRACE_FROM=101.0M — ON SEKİZİNCİ çapa 21.700.000 satır)",
+  "stack-tarama döngüsünün semantiği (8.183 iterasyon — ne tarıyor?)",
+  "cmp ebp, 0x44c220fe sabit-kontrolün kimliği",
+  "Q=0 kısa-yolunun bulunması (bölge-dışı üretim)"
+ ]
+}

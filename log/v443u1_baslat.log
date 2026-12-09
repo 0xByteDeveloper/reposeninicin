@@ -1,0 +1,8 @@
+KOSU: v443u1 — b179 komit + b180/b181 zinciri (bütçe 122,70M, iz #101,0M'den, UZA0=0) 00:31:32
+bitti (0) 00:58:29
+[V373] TAM İZ AÇIK @#101,000,000 → v443u1_tamiz.txt
+[V372] bitti: insn=124,815,515 (1607s) crash=None geçiş=6 atlanan-seg=6
+[V373] TAM İZ kapatıldı (olay anı)
+[V373] *** OLAY: KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti) @insn#124,815,515 metin='' — yığın+ring+yazma döküldü (EIP=0x106c2047 ESP=0x002f705c) ***
+[V373] OLAY ÖZETİ: tipi='KOŞU-SONU (mesaj olayı YOK — ya geçti ya başka yoldan bitti)' insn=124815515 metin=''
+[V375] KEYLOG: 307707 EBX değişimi → v443u1_keylog.json

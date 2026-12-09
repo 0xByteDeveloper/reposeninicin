@@ -5492,3 +5492,23 @@ test etmiyordu (sanal doğrulama). V442'de düzeltildi + geriye dönük gerçek
 - DERS: kopyalanan test kodunda her tur DEĞİŞKEN LİSTESİ gözden geçirilir;
   'doğrulama geçti' çıktısı, test edilen çiftin adıyla birlikte yazılır —
   aksi halde doğrulama boşluğu sessiz kalır.
+
+## YÖNTEM Y420 — BÖLÜŞÜM YASASI AVI: İKİ KISITIN BİRLEŞİMÜNDEN ÜST-YASA (V443-2)
+V442-2 iki bağımsız kısıt bulmuştu: Q ≤ gövde ve δ ⊆ gövde. V443-2 bunların
+BİRLEŞİMİNİ test etti: Q|δ = gövde — 18/18 TAM. İki alt-küme kısıtı bir
+bölüşüm (partition) yasasına dönüşürse yapı TAMAMIYLA kapanır: gövde bitleri
+iki sınıfa ayrılır ve hiçbiri dışarı sızamaz. ~w = P+Q aritmetik yasasının
+gövde-yanı muadili.
+- DERS: alt-küme kısıtları bulunduğunda birleşimleri (OR), kesişimleri (AND)
+  ve tümleyenleri de daima test et — kısıt çifti çoğu kez bölüşüm yasasının
+  iki yarısıdır.
+
+## YÖNTEM Y421 — ZİNCİR KANUNUNUN KIRILMASI = YAPI SINIRI SİNYALİ (V443-1/3)
++39,494 zincir kanunu 81 blok (b116-b197) boyunca KUSURSUZDU — b197'den
+sonra kırılması hata değil, YAPI SINIRIDIR: yürüyüş bölgesi bitti. Kanun
+kırıldığında paniğe kapılmadan (a) kanunun geçerli olduğu aralığı kaydet,
+(b) kırılma noktasından sonraki fazı (geçişler, döngü profilleri, sentinel
+değerler) ayrı bir analiz ünitesi olarak karakterize et. Δ≠1 boşluklarının
+KONUMLARI geçişlerin haritasıdır (12 boşluk = 6 geçiş çifti).
+- DERS: uzun ömürlü kanunların kırılma anı, kanunun kendisinden daha
+  değerli bir keşiftir — bölge sınırlarını işaretler.
