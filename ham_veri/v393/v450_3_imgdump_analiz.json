@@ -1,0 +1,45 @@
+{
+ "zaman": "2026-12-09 13:24:24",
+ "dokum_fark": {
+  "123286833": 0,
+  "123320321": 0
+ },
+ "cozumler": {
+  "edx_yukleyici_1059303c": [
+   "0x10593030: cmovns ecx, ebx",
+   "0x10593033: dec ecx",
+   "0x10593034: dec al",
+   "0x10593036: xor bl, al",
+   "0x10593038: mov dx, word ptr [esp + eax]",
+   "0x1059303c: bswap ecx",
+   "0x1059303e: sub ebp, 2",
+   "0x10593044: bts cx, ax"
+  ],
+  "karakter_dogusu_106e18da": [
+   "0x106e18da: mov ecx, dword ptr [esi]",
+   "0x106e18dc: and edx, edi",
+   "0x106e18de: sbb dx, cx",
+   "0x106e18e1: lea esi, [esi + 4]",
+   "0x106e18e7: test sp, di",
+   "0x106e18ea: dec edx",
+   "0x106e18eb: movzx edx, byte ptr [ebp]",
+   "0x106e18f0: lea ebp, [ebp + 1]"
+  ],
+  "push_store_10593044": [
+   "0x10593044: bts cx, ax",
+   "0x10593048: mov word ptr [ebp], dx",
+   "0x1059304d: or ch, cl",
+   "0x1059304f: mov ecx, dword ptr [edi]",
+   "0x10593051: cmc ",
+   "0x10593052: lea edi, [edi + 4]"
+  ],
+  "tampon_yazici_10789d5a": [
+   "0x10789d50: mov ecx, dword ptr [ebp + 4]",
+   "0x10789d53: cmc ",
+   "0x10789d54: lea ebp, [ebp + 6]",
+   "0x10789d5a: mov word ptr [edx], cx",
+   "0x10789d5d: rcr edx, cl",
+   "0x10789d5f: mov edx, dword ptr [edi]"
+  ]
+ }
+}

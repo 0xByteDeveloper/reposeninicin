@@ -1,0 +1,29 @@
+{
+ "tur": "V450",
+ "zaman": "2026-12-09 13:35:00",
+ "t_enjeksiyon_noktasi": {
+  "olay": "t-bağımlılığın tek giriş noktası: sbb edx, ecx @ 0x105e464e — ECX = 0x2f7f00+t imleci çalışma durumundan çıkarılıyor",
+  "kanit": "5-tur girdi karşılaştırması (doğru sütunlarla): karakter-doğuş anında YALNIZ ECX = 0x2f7f00+t farklı (tur 0→0x2f7f00, 1→0x2f7f01, 2→0x2f7f02…); ESI=0x2f70f4, ESP=0x2f705c, EBP=0x1057d2a9, EAX=0 sabit · runtime döküm: 0x105e464e = 'sbb edx, ecx' (1b d1)",
+  "onem": "126 karakterlik mesajın tamamı TEK bir çıkarma işlemiyle t'den türeyiyor — imleç değeri (0x2f7f00+t) girdi olarak kripto durumuna karışıyor"
+ },
+ "kapali_form_kanitlandi": {
+  "olay": "char[t] = EDX @ tur-göreli +23.516 — mov dword [ebp], edx @ 0x1056cd87 ile sahneleniyor",
+  "kanit": "83/83 izlenebilir tur (1-83) BİREBİR: tur-1 EDX=0x69='i' · tur-2 0x6c='l' · tur-3 0x65='e' · tur-4 0x20=' ' · tur-5 0x63='c'… · sahnede diğer TÜM yazmaçlar sabit (eax=0x0c, ebx=0x4345c4cc, ecx=0xffe9de67, esi=0x106dfd73) · talimat: 89 54 25 00 = mov [ebp], edx (EBP=0x2f70f4 sahnelme yuvası) · tur-0 özel: 'F' EAX @ +18.932 üzerinden 0x105e8a73 mov [esi],eax (ilk karakterin ayrı yolu — u16 tampondaki 0x2f711c ayrı sahnelenmesiyle tutarlı)",
+  "onem": "V449'un mesaj fabrikası bulgusunun MATEMATİKSEL kapanışı: karakter = türetme hattının son EDX durumu; t imlecin tek sbb ile girdiği nokta"
+ },
+ "turetme_programi_cozuldu": {
+  "olay": "125 talimatlık tam türetme penceresi runtime çözümlemesiyle yeniden yapılandırıldı",
+  "kanit": "IMGDUMP koşusu (v450s1, bütçe 123,32M, 3 noktada retard0+1 dökümü 11.194.368 bayt): ÜÇ DÖKÜM %100 ÖZDEŞ (0/11.194.368 bayt fark — kendi-kendini-değiştiren kod KESİN ELENDİ) · pencere yapısı: ALU zinciri (xor dl,bl → sub dl,0x9e → not dl → inc dl → neg dl → xadd dl,dl) + görüntü-bayt okumaları (movzx edx,byte [ebp] · mov edx,[ebp] — EBP=0x1057d2xx görüntü imleci, +1/+4 adım) + anahtar durumu (xor ebx,edx · xor bl,dl) + HESAPLANMIŞ DİSPATCH (add edi,edx → jmp edi — kod adresi veriden türetiliyor!) · sabitler: 0x30683c42, 0x14e47915, 0xd99107f, 0x2016, 0x9e",
+  "onem": "VM iç-döngüsünün tam talimat dökümü: durum-EDX + görüntü-bayt anahtar + EBX anahtar çizelgesi → dispatch adresi kendisi veriden hesaplanıyor (hesaplanmış-dispatch mimarisinin talimat-düzeyi kanıtı)"
+ },
+ "iz_format_duzeltmesi": {
+  "olay": "tam-iz sütun sırası …ESI EDI ESP EBP (ESP sütun 9, EBP sütun 10) — önceki oturumlardaki tüm ebp/esp okumaları yer değişikti",
+  "kanit": "v373_diff.py kaynak satırı 2033-2035: write(f'…ESI) {ESP:08x} {EBP:08x}') · bswap/sbb çapraz doğrulamasıyla teyit: 'sub ebp,2' gerçekten EBP'yi 0x2f7104→0x2f7102 yapıyor, 'mov [ebp],dx' 0x2f7102'ye yazıyor (olay adresiyle birebir)",
+  "onem": "yöntem dersi: veri formatı YAZICININ KAYNAĞINDAN doğrulanır, varsayımdan değil; düzeltme tüm tur-analizlerinin EBP/ESP kimliklerini değiştirdi (0x2f705c = ESP'nin gösterdiği sahne alanı; 0x1057d2a9 = EBP görüntü imleci)"
+ },
+ "ebp_goruntu_imleci": {
+  "olay": "EBP = görüntü tarama imleci 0x1057d2a9 — türetme, çalışma-zamanı deşifre .retard1 bölgesini bayt-bayt VERİ olarak tüketiyor",
+  "kanit": "0x106e18eb 'movzx edx, byte [ebp]' + 0x106e18f0 'lea ebp,[ebp+1]' tarama çifti · 0x1057d000 sayfası 28.350 okuma (koşu istatistiği) · imleç konumu turlar arası SABİT (5-tur karşılaştırması) — anahtar materyali her turda AYNI görüntü baytları; t farkı yalnız sbb-imleçten",
+  "onem": "mesaj ikili-depolama yalanlamasının (V449-4) mekanizması: anahtar = görüntünün kendisi; mesaj = f(görüntü baytları, EBX çizelgesi, t)"
+ }
+}

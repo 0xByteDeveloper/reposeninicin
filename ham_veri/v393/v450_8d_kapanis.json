@@ -1,0 +1,12 @@
+{
+ "tur": "V450-8d",
+ "zaman": "2026-12-09 13:40:16",
+ "teslimat": [
+  "DURUM_RAPORU_V450.md",
+  "v450_kritik_bulgular.json",
+  "v450_tamamlanma_analizi.json"
+ ],
+ "ham_cikti": 9,
+ "betik": 5,
+ "ana_bulgu": "char[t]=EDX@tur+23.516 83/83 birebir (mov [ebp],edx @0x1056cd87) · t-enjeksiyon: sbb edx,ecx @0x105e464e (ECX=0x2f7f00+t) · 3 imgdump dökümü 0 bayt fark · 125-talimat türetme programı çözüldü (hesaplanmış dispatch add edi,edx; jmp edi dahil) · iz-format düzeltmesi (ESP/EBP sütun sırası kaynak-doğrulamalı)"
+}

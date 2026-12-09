@@ -1,0 +1,2130 @@
+[
+ {
+  "insn": 123250721,
+  "eip": "0x105f2dfd",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "000000ea",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d29f"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250722,
+  "eip": "0x105f2dfe",
+  "talimat": "test ebx, esp",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "000000ea",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d29f"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250723,
+  "eip": "0x105f2e00",
+  "talimat": "add ebp, 1",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "000000ea",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d29f"
+  },
+  "degisim": [
+   "EBP: 1057d29f→1057d2a0"
+  ]
+ },
+ {
+  "insn": 123250724,
+  "eip": "0x105f2e06",
+  "talimat": "xor dl, bl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "000000ea",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": [
+   "edx: 000000ea→000000ca"
+  ]
+ },
+ {
+  "insn": 123250725,
+  "eip": "0x105f2e08",
+  "talimat": "sub dl, 0x9e",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "000000ca",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": [
+   "edx: 000000ca→0000002c"
+  ]
+ },
+ {
+  "insn": 123250726,
+  "eip": "0x105f2e0b",
+  "talimat": "? (-48386B)",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "0000002c",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250727,
+  "eip": "0x105e7109",
+  "talimat": "not dl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "0000002c",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": [
+   "edx: 0000002c→000000d3"
+  ]
+ },
+ {
+  "insn": 123250728,
+  "eip": "0x105e710b",
+  "talimat": "? (-200169B)",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "000000d3",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250729,
+  "eip": "0x105b6322",
+  "talimat": "inc dl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "000000d3",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": [
+   "edx: 000000d3→000000d4"
+  ]
+ },
+ {
+  "insn": 123250730,
+  "eip": "0x105b6324",
+  "talimat": "stc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "000000d4",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250731,
+  "eip": "0x105b6325",
+  "talimat": "jmp 0x105ca00e",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "000000d4",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250732,
+  "eip": "0x105ca00e",
+  "talimat": "neg dl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "000000d4",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": [
+   "edx: 000000d4→0000002c"
+  ]
+ },
+ {
+  "insn": 123250733,
+  "eip": "0x105ca010",
+  "talimat": "stc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "0000002c",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250734,
+  "eip": "0x105ca011",
+  "talimat": "xor bl, dl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b320",
+   "ecx": "10ba4c69",
+   "edx": "0000002c",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": [
+   "ebx: 1056b320→1056b30c"
+  ]
+ },
+ {
+  "insn": 123250735,
+  "eip": "0x105ca013",
+  "talimat": "stc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "0000002c",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250736,
+  "eip": "0x105ca014",
+  "talimat": "test ax, si",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "0000002c",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250737,
+  "eip": "0x105ca017",
+  "talimat": "mov dword ptr [esp + edx], ecx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "0000002c",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250738,
+  "eip": "0x105ca01a",
+  "talimat": "xor dh, dl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "0000002c",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": [
+   "edx: 0000002c→00002c2c"
+  ]
+ },
+ {
+  "insn": 123250739,
+  "eip": "0x105ca01c",
+  "talimat": "and dl, 0x70",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "00002c2c",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": [
+   "edx: 00002c2c→00002c20"
+  ]
+ },
+ {
+  "insn": 123250740,
+  "eip": "0x105ca01f",
+  "talimat": "bts edx, ebx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "00002c20",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": [
+   "edx: 00002c20→00003c20"
+  ]
+ },
+ {
+  "insn": 123250741,
+  "eip": "0x105ca022",
+  "talimat": "mov edx, dword ptr [ebp]",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "00003c20",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": [
+   "edx: 00003c20→717c0c33"
+  ]
+ },
+ {
+  "insn": 123250742,
+  "eip": "0x105ca026",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "717c0c33",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250743,
+  "eip": "0x105ca027",
+  "talimat": "add ebp, 4",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "717c0c33",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a0"
+  },
+  "degisim": [
+   "EBP: 1057d2a0→1057d2a4"
+  ]
+ },
+ {
+  "insn": 123250744,
+  "eip": "0x105ca02d",
+  "talimat": "test cl, bh",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "717c0c33",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250745,
+  "eip": "0x105ca02f",
+  "talimat": "xor edx, ebx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "717c0c33",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: 717c0c33→612abf3f"
+  ]
+ },
+ {
+  "insn": 123250746,
+  "eip": "0x105ca031",
+  "talimat": "cmc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "612abf3f",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250747,
+  "eip": "0x105ca032",
+  "talimat": "stc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "612abf3f",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250748,
+  "eip": "0x105ca033",
+  "talimat": "not edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "612abf3f",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: 612abf3f→9ed540c0"
+  ]
+ },
+ {
+  "insn": 123250749,
+  "eip": "0x105ca035",
+  "talimat": "cmc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "9ed540c0",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250750,
+  "eip": "0x105ca036",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "9ed540c0",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250751,
+  "eip": "0x105ca037",
+  "talimat": "rol edx, 1",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "9ed540c0",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: 9ed540c0→3daa8181"
+  ]
+ },
+ {
+  "insn": 123250752,
+  "eip": "0x105ca039",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "3daa8181",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250753,
+  "eip": "0x105ca03a",
+  "talimat": "cmp eax, edi",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "3daa8181",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250754,
+  "eip": "0x105ca03c",
+  "talimat": "add edx, 0x30683c42",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "3daa8181",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: 3daa8181→6e12bdc3"
+  ]
+ },
+ {
+  "insn": 123250755,
+  "eip": "0x105ca042",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "6e12bdc3",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250756,
+  "eip": "0x105ca043",
+  "talimat": "rol edx, 2",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "6e12bdc3",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: 6e12bdc3→b84af70d"
+  ]
+ },
+ {
+  "insn": 123250757,
+  "eip": "0x105ca046",
+  "talimat": "test si, 0x59b7",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "b84af70d",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250758,
+  "eip": "0x105ca04b",
+  "talimat": "stc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "b84af70d",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250759,
+  "eip": "0x105ca04c",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "b84af70d",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250760,
+  "eip": "0x105ca04d",
+  "talimat": "neg edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "b84af70d",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: b84af70d→47b508f3"
+  ]
+ },
+ {
+  "insn": 123250761,
+  "eip": "0x105ca04f",
+  "talimat": "add edx, 0x14e47915",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "47b508f3",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: 47b508f3→5c998208"
+  ]
+ },
+ {
+  "insn": 123250762,
+  "eip": "0x105ca055",
+  "talimat": "rol edx, 3",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "5c998208",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: 5c998208→e4cc1042"
+  ]
+ },
+ {
+  "insn": 123250763,
+  "eip": "0x105ca058",
+  "talimat": "not edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "e4cc1042",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: e4cc1042→1b33efbd"
+  ]
+ },
+ {
+  "insn": 123250764,
+  "eip": "0x105ca05a",
+  "talimat": "? (-415936B)",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "1b33efbd",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250765,
+  "eip": "0x1056479a",
+  "talimat": "neg edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "1b33efbd",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: 1b33efbd→e4cc1043"
+  ]
+ },
+ {
+  "insn": 123250766,
+  "eip": "0x1056479c",
+  "talimat": "stc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "e4cc1043",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250767,
+  "eip": "0x1056479d",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "e4cc1043",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250768,
+  "eip": "0x1056479e",
+  "talimat": "ror edx, 1",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "e4cc1043",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: e4cc1043→f2660821"
+  ]
+ },
+ {
+  "insn": 123250769,
+  "eip": "0x105647a0",
+  "talimat": "jmp 0x105ea4ee",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "f2660821",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250770,
+  "eip": "0x105ea4ee",
+  "talimat": "xor edx, 0xd99107f",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "f2660821",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: f2660821→ffff185e"
+  ]
+ },
+ {
+  "insn": 123250771,
+  "eip": "0x105ea4f4",
+  "talimat": "jmp 0x1077af24",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "ffff185e",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250772,
+  "eip": "0x1077af24",
+  "talimat": "xor ebx, edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "1056b30c",
+   "ecx": "10ba4c69",
+   "edx": "ffff185e",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "ebx: 1056b30c→efa9ab52"
+  ]
+ },
+ {
+  "insn": 123250773,
+  "eip": "0x1077af26",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "10ba4c69",
+   "edx": "ffff185e",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250774,
+  "eip": "0x1077af27",
+  "talimat": "cmp sp, 0x4edf",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "10ba4c69",
+   "edx": "ffff185e",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250775,
+  "eip": "0x1077af2c",
+  "talimat": "stc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "10ba4c69",
+   "edx": "ffff185e",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250776,
+  "eip": "0x1077af2d",
+  "talimat": "add edi, edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "10ba4c69",
+   "edx": "ffff185e",
+   "esi": "002f70f0",
+   "edi": "105f2de9",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edi: 105f2de9→105e4647"
+  ]
+ },
+ {
+  "insn": 123250777,
+  "eip": "0x1077af2f",
+  "talimat": "push edi",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "10ba4c69",
+   "edx": "ffff185e",
+   "esi": "002f70f0",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "ESP: 002f705c→002f7058"
+  ]
+ },
+ {
+  "insn": 123250778,
+  "eip": "0x1077af30",
+  "talimat": "? (-1665257B)",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "10ba4c69",
+   "edx": "ffff185e",
+   "esi": "002f70f0",
+   "edi": "105e4647",
+   "ESP": "002f7058",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "ESP: 002f7058→002f705c"
+  ]
+ },
+ {
+  "insn": 123250779,
+  "eip": "0x105e4647",
+  "talimat": "mov ecx, dword ptr [esi]",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "10ba4c69",
+   "edx": "ffff185e",
+   "esi": "002f70f0",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "ecx: 10ba4c69→002f7f00"
+  ]
+ },
+ {
+  "insn": 123250780,
+  "eip": "0x105e4649",
+  "talimat": "or edx, esi",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "ffff185e",
+   "esi": "002f70f0",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: ffff185e→ffff78fe"
+  ]
+ },
+ {
+  "insn": 123250781,
+  "eip": "0x105e464b",
+  "talimat": "bts edx, esi",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "ffff78fe",
+   "esi": "002f70f0",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250782,
+  "eip": "0x105e464e",
+  "talimat": "sbb edx, ecx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "ffff78fe",
+   "esi": "002f70f0",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: ffff78fe→ffcff9fd"
+  ]
+ },
+ {
+  "insn": 123250783,
+  "eip": "0x105e4650",
+  "talimat": "lea esi, [esi + 4]",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "ffcff9fd",
+   "esi": "002f70f0",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "esi: 002f70f0→002f70f4"
+  ]
+ },
+ {
+  "insn": 123250784,
+  "eip": "0x105e4656",
+  "talimat": "add dx, 0x2016",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "ffcff9fd",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: ffcff9fd→ffcf1a13"
+  ]
+ },
+ {
+  "insn": 123250785,
+  "eip": "0x105e465b",
+  "talimat": "cwd ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "ffcf1a13",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: ffcf1a13→ffcf0000"
+  ]
+ },
+ {
+  "insn": 123250786,
+  "eip": "0x105e465d",
+  "talimat": "shrd dx, bp, 0xa",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "ffcf0000",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: ffcf0000→ffcfa900"
+  ]
+ },
+ {
+  "insn": 123250787,
+  "eip": "0x105e4662",
+  "talimat": "movzx edx, byte ptr [ebp]",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "ffcfa900",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "edx: ffcfa900→000000e8"
+  ]
+ },
+ {
+  "insn": 123250788,
+  "eip": "0x105e4667",
+  "talimat": "lea ebp, [ebp + 1]",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "000000e8",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a4"
+  },
+  "degisim": [
+   "EBP: 1057d2a4→1057d2a5"
+  ]
+ },
+ {
+  "insn": 123250789,
+  "eip": "0x105e466d",
+  "talimat": "xor dl, bl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "000000e8",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": [
+   "edx: 000000e8→000000ba"
+  ]
+ },
+ {
+  "insn": 123250790,
+  "eip": "0x105e466f",
+  "talimat": "sub dl, 0x9e",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "000000ba",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": [
+   "edx: 000000ba→0000001c"
+  ]
+ },
+ {
+  "insn": 123250791,
+  "eip": "0x105e4672",
+  "talimat": "not dl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "0000001c",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": [
+   "edx: 0000001c→000000e3"
+  ]
+ },
+ {
+  "insn": 123250792,
+  "eip": "0x105e4674",
+  "talimat": "? (-470284B)",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "000000e3",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250793,
+  "eip": "0x10571968",
+  "talimat": "inc dl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "000000e3",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": [
+   "edx: 000000e3→000000e4"
+  ]
+ },
+ {
+  "insn": 123250794,
+  "eip": "0x1057196a",
+  "talimat": "neg dl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "000000e4",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": [
+   "edx: 000000e4→0000001c"
+  ]
+ },
+ {
+  "insn": 123250795,
+  "eip": "0x1057196c",
+  "talimat": "test ebp, 0x3c304fb3",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "0000001c",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250796,
+  "eip": "0x10571972",
+  "talimat": "cmp edx, 0x57e353b9",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "0000001c",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250797,
+  "eip": "0x10571978",
+  "talimat": "jmp 0x107183f2",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "0000001c",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250798,
+  "eip": "0x107183f2",
+  "talimat": "xor bl, dl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab52",
+   "ecx": "002f7f00",
+   "edx": "0000001c",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": [
+   "ebx: efa9ab52→efa9ab4e"
+  ]
+ },
+ {
+  "insn": 123250799,
+  "eip": "0x107183f4",
+  "talimat": "test ch, dh",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "0000001c",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250800,
+  "eip": "0x107183f6",
+  "talimat": "mov dword ptr [esp + edx], ecx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "0000001c",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250801,
+  "eip": "0x107183f9",
+  "talimat": "ror dh, cl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "0000001c",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250802,
+  "eip": "0x107183fb",
+  "talimat": "cmc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "0000001c",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250803,
+  "eip": "0x107183fc",
+  "talimat": "xadd dl, dl",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "0000001c",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": [
+   "edx: 0000001c→00000038"
+  ]
+ },
+ {
+  "insn": 123250804,
+  "eip": "0x107183ff",
+  "talimat": "mov edx, dword ptr [ebp]",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "00000038",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": [
+   "edx: 00000038→5dadee5b"
+  ]
+ },
+ {
+  "insn": 123250805,
+  "eip": "0x10718403",
+  "talimat": "stc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "5dadee5b",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250806,
+  "eip": "0x10718404",
+  "talimat": "? (-1331817B)",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "5dadee5b",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250807,
+  "eip": "0x105d319b",
+  "talimat": "add ebp, 4",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "5dadee5b",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a5"
+  },
+  "degisim": [
+   "EBP: 1057d2a5→1057d2a9"
+  ]
+ },
+ {
+  "insn": 123250808,
+  "eip": "0x105d31a1",
+  "talimat": "cmp ch, 0x98",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "5dadee5b",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250809,
+  "eip": "0x105d31a4",
+  "talimat": "test sp, ax",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "5dadee5b",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250810,
+  "eip": "0x105d31a7",
+  "talimat": "xor edx, ebx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "5dadee5b",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: 5dadee5b→b2044515"
+  ]
+ },
+ {
+  "insn": 123250811,
+  "eip": "0x105d31a9",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "b2044515",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250812,
+  "eip": "0x105d31aa",
+  "talimat": "not edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "b2044515",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: b2044515→4dfbbaea"
+  ]
+ },
+ {
+  "insn": 123250813,
+  "eip": "0x105d31ac",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "4dfbbaea",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250814,
+  "eip": "0x105d31ad",
+  "talimat": "stc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "4dfbbaea",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250815,
+  "eip": "0x105d31ae",
+  "talimat": "jmp 0x10738c10",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "4dfbbaea",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250816,
+  "eip": "0x10738c10",
+  "talimat": "rol edx, 1",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "4dfbbaea",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: 4dfbbaea→9bf775d4"
+  ]
+ },
+ {
+  "insn": 123250817,
+  "eip": "0x10738c12",
+  "talimat": "cmp eax, 0x4dff181a",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "9bf775d4",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250818,
+  "eip": "0x10738c17",
+  "talimat": "add edx, 0x30683c42",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "9bf775d4",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: 9bf775d4→cc5fb216"
+  ]
+ },
+ {
+  "insn": 123250819,
+  "eip": "0x10738c1d",
+  "talimat": "rol edx, 2",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "cc5fb216",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: cc5fb216→317ec85b"
+  ]
+ },
+ {
+  "insn": 123250820,
+  "eip": "0x10738c20",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "317ec85b",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250821,
+  "eip": "0x10738c21",
+  "talimat": "neg edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "317ec85b",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: 317ec85b→ce8137a5"
+  ]
+ },
+ {
+  "insn": 123250822,
+  "eip": "0x10738c23",
+  "talimat": "add edx, 0x14e47915",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "ce8137a5",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: ce8137a5→e365b0ba"
+  ]
+ },
+ {
+  "insn": 123250823,
+  "eip": "0x10738c29",
+  "talimat": "rol edx, 3",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "e365b0ba",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: e365b0ba→1b2d85d7"
+  ]
+ },
+ {
+  "insn": 123250824,
+  "eip": "0x10738c2c",
+  "talimat": "stc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "1b2d85d7",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250825,
+  "eip": "0x10738c2d",
+  "talimat": "cmc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "1b2d85d7",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250826,
+  "eip": "0x10738c2e",
+  "talimat": "cmp esp, edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "1b2d85d7",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250827,
+  "eip": "0x10738c30",
+  "talimat": "not edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "1b2d85d7",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: 1b2d85d7→e4d27a28"
+  ]
+ },
+ {
+  "insn": 123250828,
+  "eip": "0x10738c32",
+  "talimat": "clc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "e4d27a28",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250829,
+  "eip": "0x10738c33",
+  "talimat": "neg edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "e4d27a28",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: e4d27a28→1b2d85d8"
+  ]
+ },
+ {
+  "insn": 123250830,
+  "eip": "0x10738c35",
+  "talimat": "stc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "1b2d85d8",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250831,
+  "eip": "0x10738c36",
+  "talimat": "ror edx, 1",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "1b2d85d8",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: 1b2d85d8→0d96c2ec"
+  ]
+ },
+ {
+  "insn": 123250832,
+  "eip": "0x10738c38",
+  "talimat": "cmc ",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "0d96c2ec",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250833,
+  "eip": "0x10738c39",
+  "talimat": "xor edx, 0xd99107f",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "0d96c2ec",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: 0d96c2ec→000fd293"
+  ]
+ },
+ {
+  "insn": 123250834,
+  "eip": "0x10738c3f",
+  "talimat": "? (-1102462B)",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "000fd293",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250835,
+  "eip": "0x1062b9c1",
+  "talimat": "xor ebx, edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa9ab4e",
+   "ecx": "002f7f00",
+   "edx": "000fd293",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "ebx: efa9ab4e→efa679dd"
+  ]
+ },
+ {
+  "insn": 123250836,
+  "eip": "0x1062b9c3",
+  "talimat": "? (-720397B)",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa679dd",
+   "ecx": "002f7f00",
+   "edx": "000fd293",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250837,
+  "eip": "0x1057bbb6",
+  "talimat": "add edi, edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa679dd",
+   "ecx": "002f7f00",
+   "edx": "000fd293",
+   "esi": "002f70f4",
+   "edi": "105e4647",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edi: 105e4647→106e18da"
+  ]
+ },
+ {
+  "insn": 123250838,
+  "eip": "0x1057bbb8",
+  "talimat": "? (-171815B)",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa679dd",
+   "ecx": "002f7f00",
+   "edx": "000fd293",
+   "esi": "002f70f4",
+   "edi": "106e18da",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250839,
+  "eip": "0x10551c91",
+  "talimat": "jmp edi",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa679dd",
+   "ecx": "002f7f00",
+   "edx": "000fd293",
+   "esi": "002f70f4",
+   "edi": "106e18da",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250840,
+  "eip": "0x106e18da",
+  "talimat": "mov ecx, dword ptr [esi]",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa679dd",
+   "ecx": "002f7f00",
+   "edx": "000fd293",
+   "esi": "002f70f4",
+   "edi": "106e18da",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "ecx: 002f7f00→00000046"
+  ]
+ },
+ {
+  "insn": 123250841,
+  "eip": "0x106e18dc",
+  "talimat": "and edx, edi",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa679dd",
+   "ecx": "00000046",
+   "edx": "000fd293",
+   "esi": "002f70f4",
+   "edi": "106e18da",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: 000fd293→000e1092"
+  ]
+ },
+ {
+  "insn": 123250842,
+  "eip": "0x106e18de",
+  "talimat": "sbb dx, cx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa679dd",
+   "ecx": "00000046",
+   "edx": "000e1092",
+   "esi": "002f70f4",
+   "edi": "106e18da",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "edx: 000e1092→000e104c"
+  ]
+ },
+ {
+  "insn": 123250843,
+  "eip": "0x106e18e1",
+  "talimat": "lea esi, [esi + 4]",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa679dd",
+   "ecx": "00000046",
+   "edx": "000e104c",
+   "esi": "002f70f4",
+   "edi": "106e18da",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": [
+   "esi: 002f70f4→002f70f8"
+  ]
+ },
+ {
+  "insn": 123250844,
+  "eip": "0x106e18e7",
+  "talimat": "test sp, di",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa679dd",
+   "ecx": "00000046",
+   "edx": "000e104c",
+   "esi": "002f70f8",
+   "edi": "106e18da",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ },
+ {
+  "insn": 123250845,
+  "eip": "0x106e18ea",
+  "talimat": "dec edx",
+  "girdi": {
+   "eax": "00000000",
+   "ebx": "efa679dd",
+   "ecx": "00000046",
+   "edx": "000e104c",
+   "esi": "002f70f8",
+   "edi": "106e18da",
+   "ESP": "002f705c",
+   "EBP": "1057d2a9"
+  },
+  "degisim": []
+ }
+]

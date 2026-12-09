@@ -5686,3 +5686,31 @@ talimat (0x10789d5a), imleç 0x2f711c+2t ile 127/127 birebir. UTF-16
 hedef arabellekleri u16 filtresiyle tek adımda bulunur.
 - DERS: olay günlüklerinde boyut bir 'kanal'dır — karışık analiz
   yerine kanal kanal okumak yapıyı anında gösterir.
+
+## YÖNTEM Y438 — ÇOK-NOKTA IMGDUMP STABİLİTE KANITI (V450-2)
+Runtime-deşifre kodun turdan tura DEĞİŞMEDİĞİNİ kanıtlamak için: aynı
+tur-göreli konumda (farklı turlarda) bellek dökümü al (V373_IMGDUMP=
+insn1,insn2,insn3) ve dökümleri BAYT-BAYT karşılaştır. V450: 3 döküm ×
+11.194.368 bayt = 0 fark → kendi-kendini-değiştiren kod kesin elendi;
+tüm t-bağımlılık veri/yazmaç kanalından.
+- DERS: 'kod değişiyor mu' sorusu döküm-diff ile TEK koşuda kapanır;
+  hipotez eleme maliyeti üç insn işaretinden ibaret.
+
+## YÖNTEM Y439 — KAYNAK-DOĞRULAMALI FORMAT OKUMA (V450-0)
+İz/olay günlükleri analiz edilmeden ÖNCE format YAZICININ KAYNAK KODUNDAN
+doğrulanır (sütun sırası, semantik: satır-eip = 'yürütülecek talimat' +
+yazmaçlar = önceki talimatın sonrası). V450: iz formatı …ESI EDI ESP EBP
+çıktı — önceki tüm okumalarda ebp/esp yer değişikti; bswap/sbb çapraz
+testleri (bilinen talimatın bilinen etkisi) semantiği tek geçişte doğruladı.
+- DERS: format varsayımı analiz boyunca sessizce yanıltır; kaynak-okuma +
+  bilinen-etki çaprazlaması iki dakikalık sigortadır.
+
+## YÖNTEM Y440 — TEK-DEĞİŞKEN LOKALİZASYONU (t-enjeksiyon avı) (V450-1)
+Döngü-değişken bir çıktının (char[t]) kaynağını bulmak için: aynı tur-göreli
+konumdaki yazmaç durumlarını turlar arasında karşılaştır — FARKLI TEK
+yazmaç = değişkenin giriş kanalı. V450: karakter-doğuş anında yalnız
+ECX=0x2f7f00+t farklı; runtime çözümleme sbb edx,ecx @ 0x105e464e = tek
+enjeksiyon noktası; sahne anında (mov [ebp],edx) yalnız EDX=char[t] —
+83/83 birebir. Zincir: giriş-noktası → sahne-noktası → aradaki program.
+- DERS: 'değişmeyen her şey' bağlam, 'değişen tek şey' kanaldır; ikisini
+  birlikte okumak mekanizmayı iki uçtan kilitler.
