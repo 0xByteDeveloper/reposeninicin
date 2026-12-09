@@ -1,0 +1,64 @@
+{
+ "tur": "V467-2 tespitçi test paketi",
+ "gecen": 7,
+ "toplam": 7,
+ "tum_gecit": true,
+ "testler": [
+  {
+   "sinif": "TP",
+   "dosya": "metin2-mobware-v3.dll",
+   "beklenen": "PACKED",
+   "bulunan": "PACKED — VMProtect 3.9.4 AİLESİ",
+   "guven": "5/5",
+   "sonuc": "GECTI"
+  },
+  {
+   "sinif": "TP",
+   "dosya": "Singularity_final.dll",
+   "beklenen": "PACKED",
+   "bulunan": "PACKED — VMProtect 3.9.4 AİLESİ",
+   "guven": "5/5",
+   "sonuc": "GECTI"
+  },
+  {
+   "sinif": "TN",
+   "dosya": "metin2-mobware-v3.UNPACKED.dll",
+   "beklenen": "ACILMIS",
+   "bulunan": "ACILMIS — bölümler maddeleşmiş, VM akışı hâlâ paketli (önceden unpack edilmiş kopya)",
+   "guven": "4/5",
+   "sonuc": "GECTI"
+  },
+  {
+   "sinif": "TN",
+   "dosya": "Singularity_final.UNPACKED.dll",
+   "beklenen": "ACILMIS",
+   "bulunan": "ACILMIS — bölümler maddeleşmiş, VM akışı hâlâ paketli (önceden unpack edilmiş kopya)",
+   "guven": "4/5",
+   "sonuc": "GECTI"
+  },
+  {
+   "sinif": "TN",
+   "dosya": "temiz_ornek.dll",
+   "beklenen": "TEMIZ",
+   "bulunan": "TEMIZ / FARKLI PACKER",
+   "guven": "1/5",
+   "sonuc": "GECTI"
+  },
+  {
+   "sinif": "TN",
+   "dosya": "python3.13",
+   "beklenen": "PE-DEGIL",
+   "bulunan": "PE-DEGIL",
+   "guven": 0,
+   "sonuc": "GECTI"
+  },
+  {
+   "sinif": "TN",
+   "dosya": "rastgele.bin",
+   "beklenen": "PE-DEGIL",
+   "bulunan": "PE-DEGIL",
+   "guven": 0,
+   "sonuc": "GECTI"
+  }
+ ]
+}

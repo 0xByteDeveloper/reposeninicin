@@ -1,0 +1,305 @@
+{
+ "tur": "V465 VM durum makinesi haritası",
+ "kaynak_hucreler": {
+  "faz": "0x2f710c",
+  "tip": "0x2f70f8"
+ },
+ "n_tur": 126,
+ "faz_sozcuk": {
+  "taban_sabit_0x83": true,
+  "degerler": [
+   131,
+   135,
+   147,
+   151
+  ],
+  "indeksleme": "0-tabanlı (V461f ile özdeş)",
+  "bit4_kesin": "126/126",
+  "bit2_taban_periyot": 48,
+  "bit2_taban_desen_i0_47": "010110011010010110100110010110011010011001011010",
+  "bit2_yapi": {
+   "lag48_kusur_konumlari": [
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+   ],
+   "lag48_kusur_sayisi": 16,
+   "lag96_kusur_sayisi": 0,
+   "yasa": "b2(t) = B[t mod 48] XOR (48<=t<96 AND 30<=t mod 48<=45)",
+   "orta_blok_ters_pencere": [
+    78,
+    93
+   ],
+   "ters_pencere_kontrol": "16/16 (tamamı tabanın tersi)",
+   "temiz_bolgeler_uyum": "78/78"
+  },
+  "t_t96_ozdeslik": "30/30",
+  "tam_uretim_formulu": "faz(t) = 0x83 | (b2(t)<<2) | (b4(t)<<4); b4=(t mod 8 ∈ {1..5}); b2=B[t mod 48] XOR [48<=t<96 AND 30<=t mod 48<=45]",
+  "tam_uretim_t_den_uyum": "126/126",
+  "uretim_kusurlari": []
+ },
+ "tip_sozcuk": {
+  "taban_sabit_0x2": true,
+  "degerler": [
+   2,
+   6
+  ],
+  "sayim": {
+   "0x2": 69,
+   "0x6": 57
+  },
+  "t_t96_ozdeslik": "16/30",
+  "tam_periyotlar": [],
+  "otokorelasyon_top5": {
+   "gecikme_31": -0.228,
+   "gecikme_1": 0.175,
+   "gecikme_50": -0.167,
+   "gecikme_45": 0.16,
+   "gecikme_24": 0.159
+  },
+  "gecis_matrisi": {
+   "0->0": 43,
+   "0->1": 26,
+   "1->0": 25,
+   "1->1": 31
+  },
+  "kosullu": {
+   "P(1|0)": 0.377,
+   "P(1|1)": 0.554
+  },
+  "run_length": {
+   "sayi": 52,
+   "dagilim": {
+    "1": 23,
+    "3": 7,
+    "4": 3,
+    "2": 12,
+    "8": 1,
+    "5": 3,
+    "10": 1,
+    "7": 1,
+    "6": 1
+   },
+   "maks": 10
+  },
+  "es_yapi_faz_b2": "56/126",
+  "es_yapi_faz_b4": "61/126",
+  "es_yapi_faz_b2_ters": "70/126",
+  "es_yapi_faz_b4_ters": "65/126",
+  "karakter_sinif_uyum": "75/126",
+  "kod_bit_testleri": {
+   "kod_bit0": "76/126",
+   "kod_bit1": "80/126",
+   "kod_bit2": "81/126",
+   "kod_bit3": "71/126",
+   "kod_bit4": "70/126",
+   "kod_bit5": "58/126",
+   "kod_bit6": "70/126",
+   "kod_parite": "76/126"
+  },
+  "t_mod_k_belirleyici": [],
+  "karakter_fonksiyonel": true,
+  "siniflandirici": {
+   "kural": "tip_b2 = f(karakter) — iki-sınıf karakter sınıflandırıcısı",
+   "sinif_0x2": [
+    "' '",
+    "'F'",
+    "'T'",
+    "'a'",
+    "'b'",
+    "'d'",
+    "'g'",
+    "'h'",
+    "'k'",
+    "'m'",
+    "'n'",
+    "'p'",
+    "'s'",
+    "'u'",
+    "'y'"
+   ],
+   "sinif_0x6": [
+    "'\\n'",
+    "'!'",
+    "\"'\"",
+    "'.'",
+    "'V'",
+    "'c'",
+    "'e'",
+    "'f'",
+    "'i'",
+    "'l'",
+    "'o'",
+    "'r'",
+    "'t'",
+    "'w'"
+   ],
+   "tekil_karakter": 29,
+   "coklu_esleme": 0,
+   "sesli_testi": "DÜŞTÜ (a,u→0; e,i,o→1 — dilbilgisel değil)",
+   "yorum": "VM iç veri-yolu etiketi: karakterin VM içindeki işleme yolunu etiketler (çok-yazarlı 0x2f70f8 trafiğinden) — mesaj anlamından bağımsız, VM-yönlendirme sınıfı"
+  },
+  "t_mod48_belirleyici": false
+ },
+ "birlesik": {
+  "durum_uzayi": [
+   "faz=0x83|tip=0x2",
+   "faz=0x83|tip=0x6",
+   "faz=0x87|tip=0x2",
+   "faz=0x87|tip=0x6",
+   "faz=0x93|tip=0x2",
+   "faz=0x93|tip=0x6",
+   "faz=0x97|tip=0x2",
+   "faz=0x97|tip=0x6"
+  ],
+  "gorulen_durum_sayisi": 8,
+  "durum_sayim": {
+   "faz=0x83|tip=0x2": 11,
+   "faz=0x83|tip=0x6": 12,
+   "faz=0x87|tip=0x2": 14,
+   "faz=0x87|tip=0x6": 9,
+   "faz=0x93|tip=0x2": 20,
+   "faz=0x93|tip=0x6": 20,
+   "faz=0x97|tip=0x2": 24,
+   "faz=0x97|tip=0x6": 16
+  },
+  "gecis_tablosu": {
+   "faz=0x83|tip=0x2": {
+    "faz=0x97|tip=0x6": 3,
+    "faz=0x87|tip=0x2": 2,
+    "faz=0x83|tip=0x2": 2,
+    "faz=0x97|tip=0x2": 4
+   },
+   "faz=0x97|tip=0x6": {
+    "faz=0x93|tip=0x6": 5,
+    "faz=0x97|tip=0x2": 2,
+    "faz=0x93|tip=0x2": 5,
+    "faz=0x83|tip=0x6": 1,
+    "faz=0x87|tip=0x6": 1,
+    "faz=0x87|tip=0x2": 1,
+    "faz=0x97|tip=0x6": 1
+   },
+   "faz=0x93|tip=0x6": {
+    "faz=0x97|tip=0x6": 5,
+    "faz=0x83|tip=0x6": 2,
+    "faz=0x93|tip=0x6": 4,
+    "faz=0x97|tip=0x2": 5,
+    "faz=0x93|tip=0x2": 3
+   },
+   "faz=0x97|tip=0x2": {
+    "faz=0x93|tip=0x6": 7,
+    "faz=0x83|tip=0x6": 2,
+    "faz=0x87|tip=0x6": 1,
+    "faz=0x97|tip=0x2": 4,
+    "faz=0x93|tip=0x2": 7,
+    "faz=0x87|tip=0x2": 2,
+    "faz=0x97|tip=0x6": 1
+   },
+   "faz=0x83|tip=0x6": {
+    "faz=0x87|tip=0x6": 3,
+    "faz=0x87|tip=0x2": 3,
+    "faz=0x83|tip=0x2": 4,
+    "faz=0x83|tip=0x6": 1,
+    "faz=0x97|tip=0x6": 1
+   },
+   "faz=0x87|tip=0x6": {
+    "faz=0x87|tip=0x6": 2,
+    "faz=0x93|tip=0x2": 1,
+    "faz=0x83|tip=0x6": 3,
+    "faz=0x93|tip=0x6": 2,
+    "faz=0x87|tip=0x2": 1
+   },
+   "faz=0x93|tip=0x2": {
+    "faz=0x97|tip=0x2": 9,
+    "faz=0x97|tip=0x6": 5,
+    "faz=0x93|tip=0x2": 1,
+    "faz=0x83|tip=0x2": 2,
+    "faz=0x87|tip=0x6": 1,
+    "faz=0x87|tip=0x2": 1,
+    "faz=0x83|tip=0x6": 1
+   },
+   "faz=0x87|tip=0x2": {
+    "faz=0x87|tip=0x2": 4,
+    "faz=0x93|tip=0x2": 3,
+    "faz=0x83|tip=0x2": 2,
+    "faz=0x93|tip=0x6": 2,
+    "faz=0x83|tip=0x6": 2,
+    "faz=0x87|tip=0x6": 1
+   }
+  },
+  "determinizm": {
+   "tek_succesorlu_durum": 0,
+   "cok_succesorlu_durum_sayisi": 8,
+   "cok_succesorlu": {
+    "faz=0x83|tip=0x2": {
+     "faz=0x97|tip=0x6": 3,
+     "faz=0x87|tip=0x2": 2,
+     "faz=0x83|tip=0x2": 2,
+     "faz=0x97|tip=0x2": 4
+    },
+    "faz=0x97|tip=0x6": {
+     "faz=0x93|tip=0x6": 5,
+     "faz=0x97|tip=0x2": 2,
+     "faz=0x93|tip=0x2": 5,
+     "faz=0x83|tip=0x6": 1,
+     "faz=0x87|tip=0x6": 1,
+     "faz=0x87|tip=0x2": 1,
+     "faz=0x97|tip=0x6": 1
+    },
+    "faz=0x93|tip=0x6": {
+     "faz=0x97|tip=0x6": 5,
+     "faz=0x83|tip=0x6": 2,
+     "faz=0x93|tip=0x6": 4,
+     "faz=0x97|tip=0x2": 5,
+     "faz=0x93|tip=0x2": 3
+    },
+    "faz=0x97|tip=0x2": {
+     "faz=0x93|tip=0x6": 7,
+     "faz=0x83|tip=0x6": 2,
+     "faz=0x87|tip=0x6": 1,
+     "faz=0x97|tip=0x2": 4,
+     "faz=0x93|tip=0x2": 7,
+     "faz=0x87|tip=0x2": 2,
+     "faz=0x97|tip=0x6": 1
+    },
+    "faz=0x83|tip=0x6": {
+     "faz=0x87|tip=0x6": 3,
+     "faz=0x87|tip=0x2": 3,
+     "faz=0x83|tip=0x2": 4,
+     "faz=0x83|tip=0x6": 1,
+     "faz=0x97|tip=0x6": 1
+    },
+    "faz=0x87|tip=0x6": {
+     "faz=0x87|tip=0x6": 2,
+     "faz=0x93|tip=0x2": 1,
+     "faz=0x83|tip=0x6": 3,
+     "faz=0x93|tip=0x6": 2,
+     "faz=0x87|tip=0x2": 1
+    }
+   }
+  },
+  "genisletilmis_tmod8_determinizm": {
+   "toplam_durum": 32,
+   "belirsiz_durum": 24
+  }
+ },
+ "tur_gecisi": {
+  "fringe_handler": "0x1060533d",
+  "rol": "#17 (t+1) yazarı — tur geçişinde t sayacını ilerletir",
+  "faz_makinesi": "t'nin SAF FONKSİYONU (karakterden bagimsiz - t<->t+96 ozdeslik)",
+  "not": "faz = tam zamanlı kontrol akışı; tip = veri-yolu etiketi"
+ }
+}

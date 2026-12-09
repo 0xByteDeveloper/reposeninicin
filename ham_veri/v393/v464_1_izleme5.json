@@ -1,0 +1,99 @@
+{
+ "tur": "V464-1 izleme-5",
+ "zaman": "2026-12-09 19:57:15",
+ "surecler": [
+  {
+   "pid": "3338",
+   "uptime": "01:02:20",
+   "cputime": "00:42:38",
+   "cpu": "68.4",
+   "shard": "0"
+  },
+  {
+   "pid": "3340",
+   "uptime": "01:02:20",
+   "cputime": "00:43:08",
+   "cpu": "69.1",
+   "shard": "1"
+  }
+ ],
+ "s0": {
+  "birim": 426,
+  "hit_toplam": 0,
+  "son_birim_no": 426,
+  "son_birim_kum_sure": 7659.7,
+  "surec_uptime_sn": 3740.0,
+  "mevcut_birim_sure_sn": 3740.0,
+  "not": "ckpt mtime eski çağdan; mevcut birim süresi = uptime"
+ },
+ "s1": {
+  "birim": 10,
+  "hit_toplam": 0
+ },
+ "s0_sure_dagilim": {
+  "n": 416,
+  "medyan_sn": 47.1,
+  "ort_sn": 164.3,
+  "maks_sn": 5495.2,
+  "over_20dk": 9
+ },
+ "s1_temiz_pencere": {
+  "birim_sayisi": 9,
+  "birim_sureleri_sn": [
+   945.7,
+   12.4,
+   165.2,
+   33.9,
+   1604.3,
+   164.6,
+   12.0,
+   147.1,
+   38.6
+  ],
+  "medyan_sn": 147.1,
+  "ort_sn": 347.1,
+  "min_sn": 12.0,
+  "maks_sn": 1604.3,
+  "birim_hizlari_Mlane_sn": [
+   4.412,
+   4.063,
+   4.359,
+   3.125,
+   4.998,
+   5.691,
+   4.183,
+   5.067,
+   2.683
+  ],
+  "hiz_medyan_M_sn": 4.359,
+  "hiz_ort_M_sn": 4.287
+ },
+ "kapsam": {
+  "birim": 436,
+  "toplam": 2606,
+  "yuzde": 16.73,
+  "lambda_simdi": 0.502,
+  "p_sifir_hit": 60.5,
+  "hit": 0,
+  "hedef_k": "0x0702c7c1"
+ },
+ "eta": {
+  "s0_kalan_birim": 877,
+  "s0_medyan_saat": 11.5,
+  "s0_ort_saat": 40.0,
+  "s1_kalan_birim": 1293,
+  "s1_medyan_saat": 52.8,
+  "s1_ort_saat": 124.7,
+  "tam_uzay_tahmin_saat": 124.7
+ },
+ "indirme": {
+  "son_5_satir": [
+   "  ia801500: HTTP 429 19:22",
+   "  S3 yönlendirme: http://ia803106.s3dns.us.archive.org:80/download/metin2-clients/BR/Metin2_Brasil_v23/Metin2_SetupFull_20231226-1a.bin",
+   "  ia801607: HTTP 429 19:40",
+   "  ia601607: HTTP 429 19:40",
+   "  ia801500: HTTP 429 19:40"
+  ],
+  "son_yazim": "2026-12-09 19:40:05"
+ }
+}

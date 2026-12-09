@@ -1,0 +1,336 @@
+{
+ "MOB_packed": {
+  "boyut": 7016448,
+  "makine": "0x14c",
+  "32bit": true,
+  "ep_rva": "0x78777d",
+  "img_taban": "0x10000000",
+  "import_rva": "0xbba0d0",
+  "export_rva": "0x0",
+  "bolumler": [
+   {
+    "ad": ".text",
+    "vsz": 1088033,
+    "va": 4096,
+    "rsz": 0,
+    "rsz_sifir": true,
+    "karakter": "0x60000020"
+   },
+   {
+    "ad": ".rdata",
+    "vsz": 161346,
+    "va": 1093632,
+    "rsz": 0,
+    "rsz_sifir": true,
+    "karakter": "0x40000040"
+   },
+   {
+    "ad": ".data",
+    "vsz": 132916,
+    "va": 1257472,
+    "rsz": 0,
+    "rsz_sifir": true,
+    "karakter": "0xc0000040"
+   },
+   {
+    "ad": ".retard0",
+    "vsz": 4177421,
+    "va": 1392640,
+    "rsz": 0,
+    "rsz_sifir": true,
+    "karakter": "0x60000060"
+   },
+   {
+    "ad": ".retard1",
+    "vsz": 7013152,
+    "va": 5570560,
+    "rsz": 7013376,
+    "rsz_sifir": false,
+    "karakter": "0x60000060"
+   },
+   {
+    "ad": ".reloc",
+    "vsz": 1484,
+    "va": 12587008,
+    "rsz": 1536,
+    "rsz_sifir": false,
+    "karakter": "0x40000040"
+   },
+   {
+    "ad": ".rsrc",
+    "vsz": 233,
+    "va": 12591104,
+    "rsz": 512,
+    "rsz_sifir": false,
+    "karakter": "0x40000040"
+   }
+  ],
+  "imzalar": {
+   "packer_info_face0100": 0,
+   "lzma_props_5d": [
+    1669315
+   ],
+   "face_konumlar": []
+  }
+ },
+ "MOB_unpack": {
+  "boyut": 12570112,
+  "makine": "0x14c",
+  "32bit": true,
+  "ep_rva": "0x78777d",
+  "img_taban": "0x10000000",
+  "import_rva": "0xbba0d0",
+  "export_rva": "0x0",
+  "bolumler": [
+   {
+    "ad": ".text",
+    "vsz": 1088033,
+    "va": 4096,
+    "rsz": 1088512,
+    "rsz_sifir": false,
+    "karakter": "0x60000020"
+   },
+   {
+    "ad": ".rdata",
+    "vsz": 161346,
+    "va": 1093632,
+    "rsz": 161792,
+    "rsz_sifir": false,
+    "karakter": "0x40000040"
+   },
+   {
+    "ad": ".data",
+    "vsz": 132916,
+    "va": 1257472,
+    "rsz": 125440,
+    "rsz_sifir": false,
+    "karakter": "0xc0000040"
+   },
+   {
+    "ad": ".retard0",
+    "vsz": 4177421,
+    "va": 1392640,
+    "rsz": 4177920,
+    "rsz_sifir": false,
+    "karakter": "0x60000060"
+   },
+   {
+    "ad": ".retard1",
+    "vsz": 7013152,
+    "va": 5570560,
+    "rsz": 7013376,
+    "rsz_sifir": false,
+    "karakter": "0x60000060"
+   },
+   {
+    "ad": ".reloc",
+    "vsz": 1484,
+    "va": 12587008,
+    "rsz": 1536,
+    "rsz_sifir": false,
+    "karakter": "0x40000040"
+   },
+   {
+    "ad": ".rsrc",
+    "vsz": 233,
+    "va": 12591104,
+    "rsz": 512,
+    "rsz_sifir": false,
+    "karakter": "0x40000040"
+   }
+  ],
+  "imzalar": {
+   "packer_info_face0100": 0,
+   "lzma_props_5d": [
+    1669315
+   ],
+   "face_konumlar": []
+  }
+ },
+ "SING_packed": {
+  "boyut": 7280640,
+  "makine": "0x14c",
+  "32bit": true,
+  "ep_rva": "0x5408d3",
+  "img_taban": "0x10000000",
+  "import_rva": "0xbc258c",
+  "export_rva": "0x0",
+  "bolumler": [
+   {
+    "ad": ".text",
+    "vsz": 544612,
+    "va": 4096,
+    "rsz": 0,
+    "rsz_sifir": true,
+    "karakter": "0x68000020"
+   },
+   {
+    "ad": ".rdata",
+    "vsz": 862664,
+    "va": 548864,
+    "rsz": 0,
+    "rsz_sifir": true,
+    "karakter": "0x48000040"
+   },
+   {
+    "ad": ".data",
+    "vsz": 377404,
+    "va": 1413120,
+    "rsz": 0,
+    "rsz_sifir": true,
+    "karakter": "0xc0000040"
+   },
+   {
+    "ad": ".UzA0",
+    "vsz": 3467395,
+    "va": 1794048,
+    "rsz": 0,
+    "rsz_sifir": true,
+    "karakter": "0x68000020"
+   },
+   {
+    "ad": ".UzA1",
+    "vsz": 1892,
+    "va": 5263360,
+    "rsz": 2048,
+    "rsz_sifir": false,
+    "karakter": "0xc0000040"
+   },
+   {
+    "ad": ".UzA2",
+    "vsz": 7274928,
+    "va": 5267456,
+    "rsz": 7275008,
+    "rsz_sifir": false,
+    "karakter": "0x68000020"
+   },
+   {
+    "ad": ".reloc",
+    "vsz": 1624,
+    "va": 12546048,
+    "rsz": 2048,
+    "rsz_sifir": false,
+    "karakter": "0x40000040"
+   },
+   {
+    "ad": ".rsrc",
+    "vsz": 469,
+    "va": 12550144,
+    "rsz": 512,
+    "rsz_sifir": false,
+    "karakter": "0x40000040"
+   }
+  ],
+  "imzalar": {
+   "packer_info_face0100": 0,
+   "lzma_props_5d": [
+    2109145
+   ],
+   "face_konumlar": []
+  }
+ },
+ "SING_unpack": {
+  "boyut": 12531200,
+  "makine": "0x14c",
+  "32bit": true,
+  "ep_rva": "0x5408d3",
+  "img_taban": "0x10000000",
+  "import_rva": "0xbc258c",
+  "export_rva": "0x0",
+  "bolumler": [
+   {
+    "ad": ".text",
+    "vsz": 544612,
+    "va": 4096,
+    "rsz": 544768,
+    "rsz_sifir": false,
+    "karakter": "0x68000020"
+   },
+   {
+    "ad": ".rdata",
+    "vsz": 862664,
+    "va": 548864,
+    "rsz": 862720,
+    "rsz_sifir": false,
+    "karakter": "0x48000040"
+   },
+   {
+    "ad": ".data",
+    "vsz": 377404,
+    "va": 1413120,
+    "rsz": 375296,
+    "rsz_sifir": false,
+    "karakter": "0xc0000040"
+   },
+   {
+    "ad": ".UzA0",
+    "vsz": 3467395,
+    "va": 1794048,
+    "rsz": 3467776,
+    "rsz_sifir": false,
+    "karakter": "0x68000020"
+   },
+   {
+    "ad": ".UzA1",
+    "vsz": 1892,
+    "va": 5263360,
+    "rsz": 2048,
+    "rsz_sifir": false,
+    "karakter": "0xc0000040"
+   },
+   {
+    "ad": ".UzA2",
+    "vsz": 7274928,
+    "va": 5267456,
+    "rsz": 7275008,
+    "rsz_sifir": false,
+    "karakter": "0x68000020"
+   },
+   {
+    "ad": ".reloc",
+    "vsz": 1624,
+    "va": 12546048,
+    "rsz": 2048,
+    "rsz_sifir": false,
+    "karakter": "0x40000040"
+   },
+   {
+    "ad": ".rsrc",
+    "vsz": 469,
+    "va": 12550144,
+    "rsz": 512,
+    "rsz_sifir": false,
+    "karakter": "0x40000040"
+   }
+  ],
+  "imzalar": {
+   "packer_info_face0100": 0,
+   "lzma_props_5d": [
+    2109145
+   ],
+   "face_konumlar": []
+  }
+ },
+ "ortak_stub_dilimleri": {
+  "aranan_dilim": 4033,
+  "bulunan": 3,
+  "ornekler": [
+   {
+    "mob_ofs": "0x40",
+    "sing_ofs": "0x40",
+    "uzunluk": 24
+   },
+   {
+    "mob_ofs": "0x50",
+    "sing_ofs": "0x50",
+    "uzunluk": 24
+   },
+   {
+    "mob_ofs": "0x60",
+    "sing_ofs": "0x60",
+    "uzunluk": 24
+   }
+  ],
+  "not": "24-bayt hizalı dilimler; MOB .text ön-bölgesinde SING ile birebir"
+ }
+}
