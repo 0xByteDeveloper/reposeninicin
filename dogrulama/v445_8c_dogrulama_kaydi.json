@@ -1,0 +1,18 @@
+{
+ "tur": "V445-8c bağımsız doğrulama",
+ "tam": 10,
+ "hata": 0,
+ "kontroller": [
+  "ON DOKUZUNCU çapa tam-band (verdikt yolu dahil)",
+  "olay çapaları (v445↔v444 doğru çift)",
+  "geçiş çiftleri = 6 (uyum)",
+  "b193-b197 beş üç-eksen yeniden üretimi 5/5",
+  "VERDİKT TEKRARI: MessageBoxW AYNI TALİMANDA",
+  "iz son satır = 128.141.564 (olay−1)",
+  "verdikt determinizmi kayıtlı (iki koşu aynı taliman)",
+  "handler cenazusu: 105/113 AYRIK küme (0 ortak)",
+  "anahtar evrimi: 182.867 değişim · 4,3× yoğunluk",
+  "kritik bulgular dosyası dolu"
+ ],
+ "hatalar": []
+}
