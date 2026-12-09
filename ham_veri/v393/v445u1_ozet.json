@@ -1,0 +1,15 @@
+{
+ "tag": "v445u1",
+ "dll": "metin2-mobware-v3.dll",
+ "olay": "MessageBoxW",
+ "olay_insn": 128141565,
+ "olay_metin": "File corrupted! This program has been manipulated and maybe\nit's infected by a Virus or cracked. This file won't work anymore.",
+ "insn": 128178817,
+ "crash": "None",
+ "pivot_sonuc": null,
+ "oep_adaylari": [],
+ "sync": [],
+ "zfpf": 0,
+ "iat_yaz": [],
+ "eax": "0x0"
+}

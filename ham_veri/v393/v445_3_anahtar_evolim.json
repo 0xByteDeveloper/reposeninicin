@@ -1,0 +1,181 @@
+{
+ "zaman": "2026-12-09 03:00:17",
+ "stack_vm_fazi": {
+  "degisim": 182867,
+  "aralik": [
+   120489888,
+   128141565
+  ],
+  "yogunluk_per_M": 23899,
+  "tekil_deger": 21304,
+  "en_sik_10": [
+   {
+    "ebx": "0x10702ec6",
+    "tekrar": 127
+   },
+   {
+    "ebx": "0xef8dc6d3",
+    "tekrar": 127
+   },
+   {
+    "ebx": "0xef8dc6d7",
+    "tekrar": 127
+   },
+   {
+    "ebx": "0xef821444",
+    "tekrar": 127
+   },
+   {
+    "ebx": "0xef821450",
+    "tekrar": 127
+   },
+   {
+    "ebx": "0xefc5037c",
+    "tekrar": 127
+   },
+   {
+    "ebx": "0xefc2f920",
+    "tekrar": 127
+   },
+   {
+    "ebx": "0xefc2f908",
+    "tekrar": 127
+   },
+   {
+    "ebx": "0x105b088f",
+    "tekrar": 127
+   },
+   {
+    "ebx": "0x105b08a3",
+    "tekrar": 127
+   }
+  ]
+ },
+ "yuruyus_fazi_karsilastirma": {
+  "degisim": 109044,
+  "yogunluk_per_M": 5595
+ },
+ "son_yaklasim": [
+  {
+   "insn": 128140825,
+   "ebx": "0x595d1f6d"
+  },
+  {
+   "insn": 128140856,
+   "ebx": "0x595d1f65"
+  },
+  {
+   "insn": 128140873,
+   "ebx": "0xa6a4a0cf"
+  },
+  {
+   "insn": 128140905,
+   "ebx": "0xa6a4a0db"
+  },
+  {
+   "insn": 128140924,
+   "ebx": "0xa6f46ff9"
+  },
+  {
+   "insn": 128140948,
+   "ebx": "0xa6f46fdd"
+  },
+  {
+   "insn": 128140976,
+   "ebx": "0x5903de4a"
+  },
+  {
+   "insn": 128141003,
+   "ebx": "0x5903de5e"
+  },
+  {
+   "insn": 128141025,
+   "ebx": "0xa69e2546"
+  },
+  {
+   "insn": 128141055,
+   "ebx": "0xae070a4f"
+  },
+  {
+   "insn": 128141082,
+   "ebx": "0xae60b5f9"
+  },
+  {
+   "insn": 128141110,
+   "ebx": "0xbe0d3638"
+  },
+  {
+   "insn": 128141139,
+   "ebx": "0xbe0c3ac2"
+  },
+  {
+   "insn": 128141171,
+   "ebx": "0xbe0c3aee"
+  },
+  {
+   "insn": 128141196,
+   "ebx": "0x4193a625"
+  },
+  {
+   "insn": 128141241,
+   "ebx": "0x41cb5420"
+  },
+  {
+   "insn": 128141277,
+   "ebx": "0x41cb5430"
+  },
+  {
+   "insn": 128141291,
+   "ebx": "0xbe7f54c3"
+  },
+  {
+   "insn": 128141323,
+   "ebx": "0x418da1bf"
+  },
+  {
+   "insn": 128141361,
+   "ebx": "0x41d30c31"
+  },
+  {
+   "insn": 128141403,
+   "ebx": "0x41d30c39"
+  },
+  {
+   "insn": 128141422,
+   "ebx": "0x41d058f2"
+  },
+  {
+   "insn": 128141444,
+   "ebx": "0x41d058ca"
+  },
+  {
+   "insn": 128141468,
+   "ebx": "0xbe46cd07"
+  },
+  {
+   "insn": 128141498,
+   "ebx": "0xbe46cd03"
+  },
+  {
+   "insn": 128141508,
+   "ebx": "0x4"
+  },
+  {
+   "insn": 128141529,
+   "ebx": "0x3"
+  },
+  {
+   "insn": 128141539,
+   "ebx": "0x2"
+  },
+  {
+   "insn": 128141549,
+   "ebx": "0x1"
+  },
+  {
+   "insn": 128141559,
+   "ebx": "0x0"
+  }
+ ],
+ "not": "EBX evrimi stack-VM faz\u0131nda y\u00fcr\u00fcy\u00fc\u015f faz\u0131ndan ~4.3x yo\u011fun \u2014 anahtar kar\u0131\u015ft\u0131rma devrede"
+}
