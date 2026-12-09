@@ -1,0 +1,933 @@
+{
+ "zaman": "2026-12-09 16:45:07",
+ "tur": 126,
+ "kayma": 1,
+ "yaz_hucre": 38,
+ "oku_hucre": 37,
+ "hucre_duzlemi": {
+  "0x2f7058": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 624,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x1078aff4",
+    "0x1078aff4",
+    "0x1078aff4",
+    "0x1078aff4",
+    "0x1078aff4",
+    "0x1078aff4"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f705c": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 17,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x2",
+    "0x6",
+    "0x6",
+    "0x6",
+    "0x2",
+    "0x6"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7060": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 17,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x17",
+    "0x17",
+    "0x17",
+    "0x17",
+    "0x17",
+    "0x17"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7064": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 14,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x86",
+    "0x86",
+    "0x86",
+    "0x86",
+    "0x86",
+    "0x86"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7068": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 11,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x17",
+    "0x17",
+    "0x17",
+    "0x17",
+    "0x17",
+    "0x17"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f706c": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 14,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x6",
+    "0x6",
+    "0x6",
+    "0x6",
+    "0x6",
+    "0x6"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7070": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 11,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x37a93a62",
+    "0x6f5274c4",
+    "0xdea4e988",
+    "0xbd49d311",
+    "0x7a93a623",
+    "0xf5274c46"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7074": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 15,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x2",
+    "0x2",
+    "0x2",
+    "0x2",
+    "0x2",
+    "0x2"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7078": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 19,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x46",
+    "0x2",
+    "0x2",
+    "0x6",
+    "0x2",
+    "0x6"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f707c": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 25,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x37a93a62",
+    "0x37a93a62",
+    "0x37a93a62",
+    "0x37a93a62",
+    "0x37a93a62",
+    "0x37a93a62"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7080": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 7,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x2f711c",
+    "0x2f711e",
+    "0x2f7120",
+    "0x2f7122",
+    "0x2f7124",
+    "0x2f7126"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7084": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 10,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x46",
+    "0x69",
+    "0x6c",
+    "0x65",
+    "0x20",
+    "0x63"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7088": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 6,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x2f7f00",
+    "0x2f7f01",
+    "0x2f7f02",
+    "0x2f7f03",
+    "0x2f7f04",
+    "0x2f7f05"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": true
+  },
+  "0x2f708c": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 9,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x0",
+    "0x1",
+    "0x2",
+    "0x3",
+    "0x4",
+    "0x5"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": true
+  },
+  "0x2f7090": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 14,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x6",
+    "0x2",
+    "0x886",
+    "0x87",
+    "0x803",
+    "0x882"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7094": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 18,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x6",
+    "0x6",
+    "0x6",
+    "0x6",
+    "0x6",
+    "0x6"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7098": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 23,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x6",
+    "0x6",
+    "0x6",
+    "0x6",
+    "0x6",
+    "0x6"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f70e0": {
+   "duzlem": "ANAHTAR",
+   "yaz_sayi_tur0": 6,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x1057cee7",
+    "0x1057cee7",
+    "0x1057cee7",
+    "0x1057cee7",
+    "0x1057cee7",
+    "0x1057cee7"
+   ],
+   "sabit_dizi": true,
+   "ardisila_artan": false
+  },
+  "0x2f70e4": {
+   "duzlem": "ANAHTAR",
+   "yaz_sayi_tur0": 6,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0"
+   ],
+   "sabit_dizi": true,
+   "ardisila_artan": false
+  },
+  "0x2f70e8": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 6,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x46",
+    "0x69",
+    "0x6c",
+    "0x65",
+    "0x20",
+    "0x63"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f70ec": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 6,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x0",
+    "0x1",
+    "0x2",
+    "0x3",
+    "0x4",
+    "0x5"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": true
+  },
+  "0x2f70f0": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 8,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x37a93a62",
+    "0x6f5274c4",
+    "0xdea4e988",
+    "0xbd49d311",
+    "0x7a93a623",
+    "0xf5274c46"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f70f2": {
+   "duzlem": "ANAHTAR",
+   "yaz_sayi_tur0": 2,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0"
+   ],
+   "sabit_dizi": true,
+   "ardisila_artan": false
+  },
+  "0x2f70f4": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 10,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x0",
+    "0x1",
+    "0x2",
+    "0x3",
+    "0x4",
+    "0x5"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": true
+  },
+  "0x2f70f6": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 6,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x106d3634",
+    "0x106d3634",
+    "0x106d3634",
+    "0x106d3634",
+    "0x106d3634",
+    "0x106d3634"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f70f8": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 18,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f70fa": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 7,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f70fc": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 37,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x106cf79a",
+    "0x106cf79a",
+    "0x106cf79a",
+    "0x106cf79a",
+    "0x106cf79a",
+    "0x106cf79a"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f70fe": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 18,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x0",
+    "0x1",
+    "0x2",
+    "0x3",
+    "0x4",
+    "0x5"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": true
+  },
+  "0x2f7100": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 66,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0",
+    "0x0"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7102": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 23,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x37a93a62",
+    "0x37a93a62",
+    "0x37a93a62",
+    "0x37a93a62",
+    "0x37a93a62",
+    "0x37a93a62"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7104": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 116,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x106cf796",
+    "0x106cf796",
+    "0x106cf796",
+    "0x106cf796",
+    "0x106cf796",
+    "0x106cf796"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f7106": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 29,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x0",
+    "0x1",
+    "0x2",
+    "0x3",
+    "0x4",
+    "0x5"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": true
+  },
+  "0x2f7108": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 123,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0xd24b60cf",
+    "0xd24b60cf",
+    "0xd24b60cf",
+    "0xd24b60cf",
+    "0xd24b60cf",
+    "0xd24b60cf"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f710a": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 18,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x106cf7aa",
+    "0x106cf7aa",
+    "0x106cf7aa",
+    "0x106cf7aa",
+    "0x106cf7aa",
+    "0x106cf7aa"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f710c": {
+   "duzlem": "VERİ",
+   "yaz_sayi_tur0": 57,
+   "genislik": 4,
+   "ilk_degerler": [
+    "0x2f7b40",
+    "0x2f7b40",
+    "0x2f7b40",
+    "0x2f7b40",
+    "0x2f7b40",
+    "0x2f7b40"
+   ],
+   "sabit_dizi": false,
+   "ardisila_artan": false
+  },
+  "0x2f710e": {
+   "duzlem": "ANAHTAR",
+   "yaz_sayi_tur0": 6,
+   "genislik": 2,
+   "ilk_degerler": [
+    "0xf06a",
+    "0xf06a",
+    "0xf06a",
+    "0xf06a",
+    "0xf06a",
+    "0xf06a"
+   ],
+   "sabit_dizi": true,
+   "ardisila_artan": false
+  },
+  "0x2f711c": {
+   "duzlem": "ANAHTAR",
+   "yaz_sayi_tur0": 1,
+   "genislik": 2,
+   "ilk_degerler": [
+    "0x46"
+   ],
+   "sabit_dizi": true,
+   "ardisila_artan": false
+  }
+ },
+ "anahtar_duzlemi": [
+  "0x2f70e0",
+  "0x2f70e4",
+  "0x2f70f2",
+  "0x2f710e",
+  "0x2f711c"
+ ],
+ "veri_duzlemi": [
+  "0x2f7058",
+  "0x2f705c",
+  "0x2f7060",
+  "0x2f7064",
+  "0x2f7068",
+  "0x2f706c",
+  "0x2f7070",
+  "0x2f7074",
+  "0x2f7078",
+  "0x2f707c",
+  "0x2f7080",
+  "0x2f7084",
+  "0x2f7088",
+  "0x2f708c",
+  "0x2f7090",
+  "0x2f7094",
+  "0x2f7098",
+  "0x2f70e8",
+  "0x2f70ec",
+  "0x2f70f0",
+  "0x2f70f4",
+  "0x2f70f6",
+  "0x2f70f8",
+  "0x2f70fa",
+  "0x2f70fc",
+  "0x2f70fe",
+  "0x2f7100",
+  "0x2f7102",
+  "0x2f7104",
+  "0x2f7106",
+  "0x2f7108",
+  "0x2f710a",
+  "0x2f710c"
+ ],
+ "sayac_adaylari": [
+  "0x2f7088",
+  "0x2f708c",
+  "0x2f70ec",
+  "0x2f70f4",
+  "0x2f70fe",
+  "0x2f7106"
+ ],
+ "veri_duzlemi_detay": {
+  "0x2f7058": {
+   "tur0_ilk": "0x1078aff4",
+   "tur0_son": "0x1074a96c",
+   "turSon_ilk": "0x1078aff4",
+   "turSon_son": "0x1060533d",
+   "uzunluk_tur0": 624,
+   "uzunluk_turSon": 616
+  },
+  "0x2f705c": {
+   "tur0_ilk": "0x2",
+   "tur0_son": "0x1",
+   "turSon_ilk": "0x6",
+   "turSon_son": "0x10702ec6",
+   "uzunluk_tur0": 17,
+   "uzunluk_turSon": 16
+  },
+  "0x2f7060": {
+   "tur0_ilk": "0x17",
+   "tur0_son": "0x0",
+   "turSon_ilk": "0x17",
+   "turSon_son": "0x0",
+   "uzunluk_tur0": 17,
+   "uzunluk_turSon": 16
+  },
+  "0x2f7064": {
+   "tur0_ilk": "0x86",
+   "tur0_son": "0x2f7f00",
+   "turSon_ilk": "0x86",
+   "turSon_son": "0x10000000",
+   "uzunluk_tur0": 14,
+   "uzunluk_turSon": 12
+  },
+  "0x2f7068": {
+   "tur0_ilk": "0x17",
+   "tur0_son": "0x2f7f00",
+   "turSon_ilk": "0x17",
+   "turSon_son": "0x2f7f7d",
+   "uzunluk_tur0": 11,
+   "uzunluk_turSon": 11
+  },
+  "0x2f706c": {
+   "tur0_ilk": "0x6",
+   "tur0_son": "0x2f711e",
+   "turSon_ilk": "0x6",
+   "turSon_son": "0x2f7218",
+   "uzunluk_tur0": 14,
+   "uzunluk_turSon": 14
+  },
+  "0x2f7070": {
+   "tur0_ilk": "0x37a93a62",
+   "tur0_son": "0x2f791a",
+   "turSon_ilk": "0x46f5274c",
+   "turSon_son": "0x2f7f7d",
+   "uzunluk_tur0": 11,
+   "uzunluk_turSon": 10
+  },
+  "0x2f7074": {
+   "tur0_ilk": "0x2",
+   "tur0_son": "0x83",
+   "turSon_ilk": "0x2",
+   "turSon_son": "0x93",
+   "uzunluk_tur0": 15,
+   "uzunluk_turSon": 15
+  },
+  "0x2f7078": {
+   "tur0_ilk": "0x46",
+   "tur0_son": "0x10ba4c69",
+   "turSon_ilk": "0x6",
+   "turSon_son": "0x10ba4c69",
+   "uzunluk_tur0": 19,
+   "uzunluk_turSon": 18
+  },
+  "0x2f707c": {
+   "tur0_ilk": "0x37a93a62",
+   "tur0_son": "0x2f791a",
+   "turSon_ilk": "0x37a93a62",
+   "turSon_son": "0x2f791a",
+   "uzunluk_tur0": 25,
+   "uzunluk_turSon": 25
+  },
+  "0x2f7080": {
+   "tur0_ilk": "0x2f711c",
+   "tur0_son": "0x2f711e",
+   "turSon_ilk": "0x2f7216",
+   "turSon_son": "0x2f7b48",
+   "uzunluk_tur0": 7,
+   "uzunluk_turSon": 6
+  },
+  "0x2f7084": {
+   "tur0_ilk": "0x46",
+   "tur0_son": "0x2f7b48",
+   "turSon_ilk": "0x2e",
+   "turSon_son": "0x2f791a",
+   "uzunluk_tur0": 10,
+   "uzunluk_turSon": 9
+  },
+  "0x2f7088": {
+   "tur0_ilk": "0x2f7f00",
+   "tur0_son": "0x10000000",
+   "turSon_ilk": "0x2f7f7d",
+   "turSon_son": "0x2f7218",
+   "uzunluk_tur0": 6,
+   "uzunluk_turSon": 5
+  },
+  "0x2f708c": {
+   "tur0_ilk": "0x0",
+   "tur0_son": "0x2f7f00",
+   "turSon_ilk": "0x7d",
+   "turSon_son": "0x7e",
+   "uzunluk_tur0": 9,
+   "uzunluk_turSon": 8
+  },
+  "0x2f7090": {
+   "tur0_ilk": "0x6",
+   "tur0_son": "0x82",
+   "turSon_ilk": "0x2",
+   "turSon_son": "0x82",
+   "uzunluk_tur0": 14,
+   "uzunluk_turSon": 14
+  },
+  "0x2f7094": {
+   "tur0_ilk": "0x6",
+   "tur0_son": "0x83",
+   "turSon_ilk": "0x6",
+   "turSon_son": "0x6",
+   "uzunluk_tur0": 18,
+   "uzunluk_turSon": 17
+  },
+  "0x2f7098": {
+   "tur0_ilk": "0x6",
+   "tur0_son": "0x6",
+   "turSon_ilk": "0x6",
+   "turSon_son": "0x6",
+   "uzunluk_tur0": 23,
+   "uzunluk_turSon": 23
+  },
+  "0x2f70e8": {
+   "tur0_ilk": "0x46",
+   "tur0_son": "0x2f791a",
+   "turSon_ilk": "0x2e",
+   "turSon_son": "0x2f791a",
+   "uzunluk_tur0": 6,
+   "uzunluk_turSon": 6
+  },
+  "0x2f70ec": {
+   "tur0_ilk": "0x0",
+   "tur0_son": "0x1",
+   "turSon_ilk": "0x7d",
+   "turSon_son": "0x7e",
+   "uzunluk_tur0": 6,
+   "uzunluk_turSon": 6
+  },
+  "0x2f70f0": {
+   "tur0_ilk": "0x37a93a62",
+   "tur0_son": "0x2f7b48",
+   "turSon_ilk": "0x46f5274c",
+   "turSon_son": "0x2f7b48",
+   "uzunluk_tur0": 8,
+   "uzunluk_turSon": 8
+  },
+  "0x2f70f4": {
+   "tur0_ilk": "0x0",
+   "tur0_son": "0x10000000",
+   "turSon_ilk": "0x7d",
+   "turSon_son": "0x10000000",
+   "uzunluk_tur0": 10,
+   "uzunluk_turSon": 10
+  },
+  "0x2f70f6": {
+   "tur0_ilk": "0x106d3634",
+   "tur0_son": "0x6",
+   "turSon_ilk": "0x106d3634",
+   "turSon_son": "0x6",
+   "uzunluk_tur0": 6,
+   "uzunluk_turSon": 6
+  },
+  "0x2f70f8": {
+   "tur0_ilk": "0x0",
+   "tur0_son": "0x83",
+   "turSon_ilk": "0x0",
+   "turSon_son": "0x93",
+   "uzunluk_tur0": 18,
+   "uzunluk_turSon": 18
+  },
+  "0x2f70fa": {
+   "tur0_ilk": "0x0",
+   "tur0_son": "0x2f711e",
+   "turSon_ilk": "0x0",
+   "turSon_son": "0x2f7218",
+   "uzunluk_tur0": 7,
+   "uzunluk_turSon": 7
+  },
+  "0x2f70fc": {
+   "tur0_ilk": "0x106cf79a",
+   "tur0_son": "0x2f711e",
+   "turSon_ilk": "0x106cf79a",
+   "turSon_son": "0x2f7218",
+   "uzunluk_tur0": 37,
+   "uzunluk_turSon": 37
+  },
+  "0x2f70fe": {
+   "tur0_ilk": "0x0",
+   "tur0_son": "0x2f711c",
+   "turSon_ilk": "0x7d",
+   "turSon_son": "0x2f7216",
+   "uzunluk_tur0": 18,
+   "uzunluk_turSon": 18
+  },
+  "0x2f7100": {
+   "tur0_ilk": "0x0",
+   "tur0_son": "0x10ba4c69",
+   "turSon_ilk": "0x0",
+   "turSon_son": "0x10ba4c69",
+   "uzunluk_tur0": 66,
+   "uzunluk_turSon": 66
+  },
+  "0x2f7102": {
+   "tur0_ilk": "0x37a93a62",
+   "tur0_son": "0x46",
+   "turSon_ilk": "0x37a93a62",
+   "turSon_son": "0x2e",
+   "uzunluk_tur0": 23,
+   "uzunluk_turSon": 23
+  },
+  "0x2f7104": {
+   "tur0_ilk": "0x106cf796",
+   "tur0_son": "0x2f7f00",
+   "turSon_ilk": "0x106cf796",
+   "turSon_son": "0x2f7f7d",
+   "uzunluk_tur0": 116,
+   "uzunluk_turSon": 116
+  },
+  "0x2f7106": {
+   "tur0_ilk": "0x0",
+   "tur0_son": "0x2",
+   "turSon_ilk": "0x7d",
+   "turSon_son": "0x2",
+   "uzunluk_tur0": 29,
+   "uzunluk_turSon": 29
+  },
+  "0x2f7108": {
+   "tur0_ilk": "0xd24b60cf",
+   "tur0_son": "0x2f791a",
+   "turSon_ilk": "0xd24b60cf",
+   "turSon_son": "0x2f791a",
+   "uzunluk_tur0": 123,
+   "uzunluk_turSon": 123
+  },
+  "0x2f710a": {
+   "tur0_ilk": "0x106cf7aa",
+   "tur0_son": "0x40",
+   "turSon_ilk": "0x106cf7aa",
+   "turSon_son": "0x40",
+   "uzunluk_tur0": 18,
+   "uzunluk_turSon": 18
+  },
+  "0x2f710c": {
+   "tur0_ilk": "0x2f7b40",
+   "tur0_son": "0x2f7b48",
+   "turSon_ilk": "0x2f7b40",
+   "turSon_son": "0x2f7f7d",
+   "uzunluk_tur0": 57,
+   "uzunluk_turSon": 56
+  }
+ },
+ "roller_hucre": {
+  "yalniz_okunan": [
+   "0x2f7b40"
+  ],
+  "yalniz_yazilan": [
+   "0x2f710e",
+   "0x2f711c"
+  ]
+ },
+ "ikili_graf": {
+  "kenar": 926,
+  "yogunluk": 0.312
+ },
+ "ebp_delta_dagilimi": {
+  "4": 7,
+  "5": 15,
+  "6": 2,
+  "8": 14,
+  "9": 2,
+  "10": 3,
+  "11": 1,
+  "13": 2,
+  "14": 2,
+  "15": 1,
+  "16": 1,
+  "17": 3,
+  "18": 3,
+  "19": 2,
+  "21": 1,
+  "22": 2,
+  "23": 2,
+  "27": 3,
+  "29": 1,
+  "34": 1,
+  "35": 1,
+  "36": 1,
+  "37": 1,
+  "44": 1,
+  "51": 1,
+  "64": 1,
+  "2146684526": 1,
+  "4023885242": 1
+ }
+}

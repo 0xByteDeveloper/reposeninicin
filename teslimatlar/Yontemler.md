@@ -5829,3 +5829,16 @@ teşhis: watcher 3 düğümlü + uzun aralık + resume moduna alınır, insan
 oturumu gerektiren yollar (Görev 4) ayrı tutulur.
 - DERS: '429 Too Many Requests' mesajı KİMİN 429'u? Gövde imzası ve
   host matrisi ölçülmeden hiçbir bekleme stratejisine yatırım yapma.
+
+## YÖNTEM Y451 — SIRA-İNDEKSLİ HÜCRE KANALI (N. yazma = semantik kanal) (V457)
+Yinelenen pencere yapısında (tur) bir yığın hücresine yapılan yazmalar
+SIRA ile indekslenir: 'her turun 9. yazması' gibi. Tur-değişmez graf
+(Jaccard 1,0) + değişen değerler → hangi sıra-indeksinin çapraz-tur
+değişkeni olduğuna bak; doğrulama koşunun KENDİ çıktısıyla (MessageBoxW
+metni) birebir karşılaştırma. V457: 0x2f705c #9 = mesaj karakteri
+(126/126 birebir); #16 = tur tabanı 0x10702ec6 (126/126 sabit); 5 hücrede
+ilk-yaz = t (0→125). Böylece '126'nın kökeni' gibi açık sorular hücre
+seviyesinde kapanır: sayı = çıktı uzunluğu (her tur bir karakter üretir).
+- DERS: değer trafiği gürültü gibi görünür; PENCERE + SIRA ile
+  indekslendiğinde her yazma bir anlam taşır. Referans (metin) koşunun
+  kendisinden gelir — dış kaynak aranmaz.
