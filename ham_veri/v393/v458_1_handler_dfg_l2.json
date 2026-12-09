@@ -1,0 +1,1041 @@
+{
+ "zaman": "2026-12-09 16:59:18",
+ "l2_handler": 41,
+ "l2_calisma_toplam": 8820,
+ "tam_cekirdek": 40,
+ "degismezlik_adet": 41,
+ "rol_dagilim": {
+  "dönüştürücü": 41
+ },
+ "roller": {
+  "0x106d331e": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 1,
+   "yaz_hucre": 2,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 1,
+     "birlesim": 1,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 2,
+     "birlesim": 2,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x107603a8": {
+   "rol": "dönüştürücü",
+   "calisma": 504,
+   "oku_hucre": 4,
+   "yaz_hucre": 4,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x105c47da": {
+   "rol": "dönüştürücü",
+   "calisma": 252,
+   "oku_hucre": 7,
+   "yaz_hucre": 10,
+   "edi_delta_ort": 4.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 7,
+     "birlesim": 7,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 10,
+     "birlesim": 10,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x1056fc2d": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 7,
+   "yaz_hucre": 8,
+   "edi_delta_ort": 16.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 7,
+     "birlesim": 7,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 8,
+     "birlesim": 8,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x1074e87f": {
+   "rol": "dönüştürücü",
+   "calisma": 252,
+   "oku_hucre": 1,
+   "yaz_hucre": 3,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 1,
+     "birlesim": 1,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x1062e95c": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 1,
+   "yaz_hucre": 2,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 1,
+     "birlesim": 1,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 2,
+     "birlesim": 2,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10bf39fe": {
+   "rol": "dönüştürücü",
+   "calisma": 504,
+   "oku_hucre": 3,
+   "yaz_hucre": 3,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10be6537": {
+   "rol": "dönüştürücü",
+   "calisma": 252,
+   "oku_hucre": 6,
+   "yaz_hucre": 10,
+   "edi_delta_ort": 12.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 6,
+     "birlesim": 6,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 10,
+     "birlesim": 10,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x106a3fcf": {
+   "rol": "dönüştürücü",
+   "calisma": 504,
+   "oku_hucre": 5,
+   "yaz_hucre": 5,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x106acdaf": {
+   "rol": "dönüştürücü",
+   "calisma": 378,
+   "oku_hucre": 4,
+   "yaz_hucre": 4,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x106f8423": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 4,
+   "yaz_hucre": 6,
+   "edi_delta_ort": 4.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 6,
+     "birlesim": 6,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10b8b750": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 4,
+   "yaz_hucre": 5,
+   "edi_delta_ort": 4.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10bbf16a": {
+   "rol": "dönüştürücü",
+   "calisma": 504,
+   "oku_hucre": 4,
+   "yaz_hucre": 5,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10bed115": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 3,
+   "yaz_hucre": 4,
+   "edi_delta_ort": 0.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10bf2f28": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 1,
+   "yaz_hucre": 2,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 1,
+     "birlesim": 1,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 2,
+     "birlesim": 2,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x1062575c": {
+   "rol": "dönüştürücü",
+   "calisma": 378,
+   "oku_hucre": 4,
+   "yaz_hucre": 3,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10b7912c": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 6,
+   "yaz_hucre": 8,
+   "edi_delta_ort": 8.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 6,
+     "birlesim": 6,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 8,
+     "birlesim": 8,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x106ddafb": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 1,
+   "yaz_hucre": 2,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 1,
+     "birlesim": 1,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 2,
+     "birlesim": 2,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10bad4b4": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 1,
+   "yaz_hucre": 2,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 1,
+     "birlesim": 1,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 2,
+     "birlesim": 2,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x1077051d": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 5,
+   "yaz_hucre": 8,
+   "edi_delta_ort": 8.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 8,
+     "birlesim": 8,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10bf8e43": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 5,
+   "yaz_hucre": 7,
+   "edi_delta_ort": 8.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 7,
+     "birlesim": 7,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x105a10c4": {
+   "rol": "dönüştürücü",
+   "calisma": 378,
+   "oku_hucre": 4,
+   "yaz_hucre": 4,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x106b6847": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 3,
+   "yaz_hucre": 4,
+   "edi_delta_ort": 0.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10be912d": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 1,
+   "yaz_hucre": 2,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 1,
+     "birlesim": 1,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 2,
+     "birlesim": 2,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10b817ff": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 5,
+   "yaz_hucre": 8,
+   "edi_delta_ort": 8.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 8,
+     "birlesim": 8,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x107585b9": {
+   "rol": "dönüştürücü",
+   "calisma": 504,
+   "oku_hucre": 5,
+   "yaz_hucre": 5,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10622e9f": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 1,
+   "yaz_hucre": 2,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 1,
+     "birlesim": 1,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 2,
+     "birlesim": 2,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x105ae358": {
+   "rol": "dönüştürücü",
+   "calisma": 252,
+   "oku_hucre": 6,
+   "yaz_hucre": 8,
+   "edi_delta_ort": 4.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 6,
+     "birlesim": 6,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 8,
+     "birlesim": 8,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10bd3dba": {
+   "rol": "dönüştürücü",
+   "calisma": 378,
+   "oku_hucre": 4,
+   "yaz_hucre": 4,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10bc4558": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 4,
+   "yaz_hucre": 5,
+   "edi_delta_ort": 4.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x1060f2a3": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 3,
+   "yaz_hucre": 4,
+   "edi_delta_ort": 0.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10764644": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 1,
+   "yaz_hucre": 2,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 1,
+     "birlesim": 1,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 2,
+     "birlesim": 2,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x106f39b7": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 5,
+   "yaz_hucre": 6,
+   "edi_delta_ort": 4.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 6,
+     "birlesim": 6,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x1060e95e": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 3,
+   "yaz_hucre": 4,
+   "edi_delta_ort": 0.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 4,
+     "birlesim": 4,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x105d0fa1": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 5,
+   "yaz_hucre": 6,
+   "edi_delta_ort": 4.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 6,
+     "birlesim": 6,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10721cee": {
+   "rol": "dönüştürücü",
+   "calisma": 252,
+   "oku_hucre": 3,
+   "yaz_hucre": 3,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10557307": {
+   "rol": "dönüştürücü",
+   "calisma": 252,
+   "oku_hucre": 3,
+   "yaz_hucre": 3,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 3,
+     "birlesim": 3,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10b7456c": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 13,
+   "yaz_hucre": 12,
+   "edi_delta_ort": 44.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 13,
+     "birlesim": 13,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 12,
+     "birlesim": 12,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x10bf5095": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 1,
+   "yaz_hucre": 2,
+   "edi_delta_ort": 4294967292.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 1,
+     "birlesim": 1,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 2,
+     "birlesim": 2,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x106e5bae": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 5,
+   "yaz_hucre": 5,
+   "edi_delta_ort": 4.0,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    },
+    "yaz": {
+     "cekirdek": 5,
+     "birlesim": 5,
+     "jaccard": 1.0
+    }
+   }
+  },
+  "0x1060533d": {
+   "rol": "dönüştürücü",
+   "calisma": 126,
+   "oku_hucre": 14,
+   "yaz_hucre": 12,
+   "edi_delta_ort": 270514323.41,
+   "degismezlik": {
+    "tur": 126,
+    "oku": {
+     "cekirdek": 2,
+     "birlesim": 14,
+     "jaccard": 0.1429
+    },
+    "yaz": {
+     "cekirdek": 1,
+     "birlesim": 12,
+     "jaccard": 0.0833
+    }
+   }
+  }
+ },
+ "birlesik_tur_grafi": {
+  "oku_hucre": 37,
+  "yaz_hucre": 163,
+  "ortak_hucre": 36,
+  "oku_hucreler": [
+   "0x2f7058",
+   "0x2f705c",
+   "0x2f7060",
+   "0x2f7064",
+   "0x2f7068",
+   "0x2f706c",
+   "0x2f7070",
+   "0x2f7074",
+   "0x2f7078",
+   "0x2f707c",
+   "0x2f7080",
+   "0x2f7084",
+   "0x2f7088",
+   "0x2f708c",
+   "0x2f7090",
+   "0x2f7094",
+   "0x2f7098",
+   "0x2f70e0",
+   "0x2f70e4",
+   "0x2f70e8",
+   "0x2f70ec",
+   "0x2f70f0",
+   "0x2f70f2",
+   "0x2f70f4",
+   "0x2f70f6",
+   "0x2f70f8",
+   "0x2f70fa",
+   "0x2f70fc",
+   "0x2f70fe",
+   "0x2f7100",
+   "0x2f7102",
+   "0x2f7104",
+   "0x2f7106",
+   "0x2f7108",
+   "0x2f710a",
+   "0x2f710c",
+   "0x2f7b40"
+  ],
+  "yaz_hucreler": [
+   "0x2f7058",
+   "0x2f705c",
+   "0x2f7060",
+   "0x2f7064",
+   "0x2f7068",
+   "0x2f706c",
+   "0x2f7070",
+   "0x2f7074",
+   "0x2f7078",
+   "0x2f707c",
+   "0x2f7080",
+   "0x2f7084",
+   "0x2f7088",
+   "0x2f708c",
+   "0x2f7090",
+   "0x2f7094",
+   "0x2f7098",
+   "0x2f70e0",
+   "0x2f70e4",
+   "0x2f70e8",
+   "0x2f70ec",
+   "0x2f70f0",
+   "0x2f70f2",
+   "0x2f70f4",
+   "0x2f70f6",
+   "0x2f70f8",
+   "0x2f70fa",
+   "0x2f70fc",
+   "0x2f70fe",
+   "0x2f7100",
+   "0x2f7102",
+   "0x2f7104",
+   "0x2f7106",
+   "0x2f7108",
+   "0x2f710a",
+   "0x2f710c",
+   "0x2f710e",
+   "0x2f711c",
+   "0x2f711e",
+   "0x2f7120",
+   "0x2f7122",
+   "0x2f7124",
+   "0x2f7126",
+   "0x2f7128",
+   "0x2f712a",
+   "0x2f712c",
+   "0x2f712e",
+   "0x2f7130",
+   "0x2f7132",
+   "0x2f7134",
+   "0x2f7136",
+   "0x2f7138",
+   "0x2f713a",
+   "0x2f713c",
+   "0x2f713e",
+   "0x2f7140",
+   "0x2f7142",
+   "0x2f7144",
+   "0x2f7146",
+   "0x2f7148",
+   "0x2f714a",
+   "0x2f714c",
+   "0x2f714e",
+   "0x2f7150",
+   "0x2f7152",
+   "0x2f7154",
+   "0x2f7156",
+   "0x2f7158",
+   "0x2f715a",
+   "0x2f715c",
+   "0x2f715e",
+   "0x2f7160",
+   "0x2f7162",
+   "0x2f7164",
+   "0x2f7166",
+   "0x2f7168",
+   "0x2f716a",
+   "0x2f716c",
+   "0x2f716e",
+   "0x2f7170",
+   "0x2f7172",
+   "0x2f7174",
+   "0x2f7176",
+   "0x2f7178",
+   "0x2f717a",
+   "0x2f717c",
+   "0x2f717e",
+   "0x2f7180",
+   "0x2f7182",
+   "0x2f7184",
+   "0x2f7186",
+   "0x2f7188",
+   "0x2f718a",
+   "0x2f718c",
+   "0x2f718e",
+   "0x2f7190",
+   "0x2f7192",
+   "0x2f7194",
+   "0x2f7196",
+   "0x2f7198",
+   "0x2f719a",
+   "0x2f719c",
+   "0x2f719e",
+   "0x2f71a0",
+   "0x2f71a2",
+   "0x2f71a4",
+   "0x2f71a6",
+   "0x2f71a8",
+   "0x2f71aa",
+   "0x2f71ac",
+   "0x2f71ae",
+   "0x2f71b0",
+   "0x2f71b2",
+   "0x2f71b4",
+   "0x2f71b6",
+   "0x2f71b8",
+   "0x2f71ba",
+   "0x2f71bc",
+   "0x2f71be",
+   "0x2f71c0",
+   "0x2f71c2",
+   "0x2f71c4",
+   "0x2f71c6",
+   "0x2f71c8",
+   "0x2f71ca",
+   "0x2f71cc",
+   "0x2f71ce",
+   "0x2f71d0",
+   "0x2f71d2",
+   "0x2f71d4",
+   "0x2f71d6",
+   "0x2f71d8",
+   "0x2f71da",
+   "0x2f71dc",
+   "0x2f71de",
+   "0x2f71e0",
+   "0x2f71e2",
+   "0x2f71e4",
+   "0x2f71e6",
+   "0x2f71e8",
+   "0x2f71ea",
+   "0x2f71ec",
+   "0x2f71ee",
+   "0x2f71f0",
+   "0x2f71f2",
+   "0x2f71f4",
+   "0x2f71f6",
+   "0x2f71f8",
+   "0x2f71fa",
+   "0x2f71fc",
+   "0x2f71fe",
+   "0x2f7200",
+   "0x2f7202",
+   "0x2f7204",
+   "0x2f7206",
+   "0x2f7208",
+   "0x2f720a",
+   "0x2f720c",
+   "0x2f720e",
+   "0x2f7210",
+   "0x2f7212",
+   "0x2f7214",
+   "0x2f7216"
+  ]
+ }
+}

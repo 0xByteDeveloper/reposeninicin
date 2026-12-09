@@ -5842,3 +5842,15 @@ seviyesinde kapanır: sayı = çıktı uzunluğu (her tur bir karakter üretir).
 - DERS: değer trafiği gürültü gibi görünür; PENCERE + SIRA ile
   indekslendiğinde her yazma bir anlam taşır. Referans (metin) koşunun
   kendisinden gelir — dış kaynak aranmaz.
+
+## YÖNTEM Y452 — PENCERE-KÜME FARKI (TAKAS) ANALİZİ (V458-2)
+Yinelenen pencerede (tur) sabit bir KÜME beklentisi varken küme BİR
+öğe takas ediyorsa: takas edilen ÖĞE = ilerleyen imleçtir. V458: her
+turun yaz-kümesi tur0'dan 0x2f711c düşürüp 0x2f711c+2t ekliyordu →
++1/−1 takas = ÇIKTI İMZGARASI (grid[t]=0x2f711c+2t, word genişlik,
+126/126 karakter birebir). Yanlış ilk hipotez (L2-sadece 0x2f711e+2k)
+BELGELENEREK düzeltildi — düzeltme yolu (tur-yaz-kümesi analizi) ayrı
+kayda geçti. Ek ders: sözlük dosyalarının kapsamı denetlenmeli (bud
+105 ≠ tam döküm; ızgara yazıcı 0x1073b5cd bud'da yoktu).
+- DERS: küme farkı (+yeni/−eski) matrisi, imleç/ızgara/yuva keşfinin
+  en ucuz aracıdır; hipotez yanlışsa düzeltme de bulgu olarak yazılır.

@@ -1,0 +1,35 @@
+{
+ "tur": "V458",
+ "zaman": "2026-12-09 17:15:00",
+ "cikti_tamponu": {
+  "olay": "MOB'ın mesaj makinesinin son halkası: çıktı tamponu 0x2f711c'de bulundu — grid[t]=0x2f711c+2t, word genişlik (GENİŞ KARAKTER / LPCWSTR)",
+  "kanit": "v458_2: 126/126 karakter birebir (koşunun kendi MessageBoxW metniyle) · yazıcı L1:0x1073b5cd 126/126 tur · genişlik 2 (126/126)",
+  "onem": "karakter üretimi (V457 #9) → sahne hücresi 0x2f705c → L1:0x1073b5cd kopyası → ızgara yuvası: uçtan-uca hücre yolu KAPALI"
+ },
+ "takas_analizi": {
+  "olay": "her turun yaz-kümesi tur0'dan 0x2f711c düşürüp 0x2f711c+2t ekliyor (+1/−1)",
+  "kanit": "126 turla birleşim 163 hücre = 38 çalışma seti + ilerleyen ızgara; her tur 38 hücre (dağılım sabit)",
+  "onem": "pencere-küme farkı ilerleyen imleci ele veriyor (Y452)"
+ },
+ "l2_dfg": {
+  "olay": "41 L2 handler bölgede (8.820 çalışma) — 40/41 Jaccard 1,0; TEK fringe: 0x1060533d (126 çalışma) = TUR-GEÇİŞ işleyicisi",
+  "kanit": "0x1060533d dispatch kuyruğu 0x2f7058'i 9 kez/tur + sayaç hücrelerini 1 kez/tur yazar · J(oku)=0,143 J(yaz)=0,083 — fringenin kaynağı ilerleyen ızgara + geçiş trafiği",
+  "onem": "L1∩L2 bölge popülasyonu 76+41=117 = V447'nin 116'sı + kayma artığı — birebir tutarlı"
+ },
+ "sozluk_duzeltmesi": {
+  "olay": "v447_1'in '105 L1' sözlüğü BUDANMIŞ alt kümeymiş — bölgenin gerçek L1 populasyonu 76",
+  "kanit": "0x1073b5cd (ızgara yazıcı, 126 çalışma) bud dosyasında yok ama bölgede 126 kez koşuyor",
+  "onem": "sayılar kaynak dosyanın kapsamına göre yorumlanmalı (bud ≠ tam döküm)"
+ },
+ "sablon": {
+  "olay": "0x2f705c'nin 17 yazması: 12 sabit + #9 karakter + #12/#17 t-türevli + #16 tur tabanı; #1 (2/6) ve #11 (0x83/87/93/97) AÇIK",
+  "kanit": "v458_2: #1 dağılım 69/57 · #11 bit-3 uyumu 88/126 (zayıf), doğrusal 0/126",
+  "onem": "iki küçük kanal sonraki oturuma not — mesaj makinesi ana halkaları kapalı"
+ },
+ "izleme2": {
+  "olay": "s0 426/1303 (restart-sonrası ilk birim 85+ dk — ağır kuyruk üst ucu) · s1 5/1303 (1.399 sn; 1.000 sn'lik doğal ağır)",
+  "kanit": "kapsam %16,5 (431/2606) · λ=0,50 · P(0)=%61 · hit 0 · contentİon (%63 CPU) tespit edildi → çekirdek sabitleme (taskset 0/1) uygulandı",
+  "onem": "sonraki ölçümler temiz pencerede"
+ },
+ "yontem": "pencere-küme farkı (takas) analizi + yanlış-hipotez düzeltme disiplini (belgelenmiş)"
+}

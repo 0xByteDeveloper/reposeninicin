@@ -1,0 +1,39 @@
+{
+ "zaman": "2026-12-09 17:09:19",
+ "not": "çekirdek sabitleme uygulandı (taskset 0/1) — bundan sonra hız ölçümleri temiz",
+ "shardlar": {
+  "s0": {
+   "birim": 426,
+   "kalan": 877,
+   "medyan_sn": 45.0,
+   "ort_sn": 160.5,
+   "ort_son3_sn": 27.4,
+   "eta_saat_profil": 39.1,
+   "eta_saat_son3": 6.7,
+   "hit": 0,
+   "son_birim": "0x1070e556",
+   "son_kumulatif_sn": 7660.0
+  },
+  "s1": {
+   "birim": 5,
+   "kalan": 1298,
+   "medyan_sn": 136.9,
+   "ort_sn": 274.9,
+   "ort_son3_sn": 79.3,
+   "eta_saat_profil": 99.1,
+   "eta_saat_son3": 28.6,
+   "hit": 0,
+   "son_birim": "0x1070e208",
+   "son_kumulatif_sn": 1399.0
+  }
+ },
+ "kapsam": {
+  "birim": 431,
+  "yuzde": 16.54
+ },
+ "poisson": {
+  "lambda_simdi": 0.496,
+  "p0": 0.609
+ },
+ "sure_sn": 0.0
+}
