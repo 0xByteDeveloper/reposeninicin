@@ -5805,3 +5805,14 @@ iki saatlik yanlış-yorum üretti: test yazarken OKUNAN yazmaç da beyan
 edilmelidir.
 - DERS: uç-davranış tartışması (spec mi? donanım mı?) motor-kimliğiyle
   TEK testte kapanır; emülatör doğru motoru taklit etmeli, spec'u değil.
+
+## YÖNTEM Y449 — SEGMENT-ARTIŞ SÜRE ANALİZİ (kümülatif-sayaç yanılsaması) (V455-2)
+Checkpoint günlüklerindeki süre alanı süreç-kümülatifse (restart'ta
+sıfırlanır), birim süreleri DOĞRUDAN okumak ETA'yı katlanarak şişirir
+(V455: 691 saat sanısı → gerçek 19 saat). Doğru okuma: negatif geçişleri
+restart sınırı say, segment-içi ARTIŞLARI birim süresi olarak topla. Sağlama:
+segment sayısı = beklenen restart sayısıyla eşleşmeli; son segmentin son
+değeri son süreçin duvar süresiyle tutarlı olmalı.
+- DERS: checkpoint alanlarının semantiği (birim mi? kümülatif mi?) ilk
+  okumada NEGATİF GEÇİŞ sayımıyla test edilir; yanlış varsayım ay bazında
+  hatalı projeksiyon üretir.

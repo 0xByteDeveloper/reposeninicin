@@ -1,5 +1,5 @@
 {
- "tur": "V454-8d",
- "zaman": "2026-12-09 15:20:33",
- "ana_bulgu": "tam bagimsiz yeniden-oynatim 126/126 (mesaj ozdes TRUE) · oracle 5901/5901 adim · 79 mnemonic x86 alt kumesi · 743.586 bagimsiz adim · iz ureticisi unicorn 2.1.4 kimligi + 8 semantik duzeltme sozlugu · SING analitik eksen 100,0"
+ "tur": "V455-8d",
+ "zaman": "2026-12-09 15:29:16",
+ "ana_bulgu": "cift-kosu tespit edilip kapatildi + shard-1 ilk kez paralel baslatildi (kontrol k=0xd2de0f0d ✓) · kumulatif-sure yanilsamasi duzeltildi (691 sa sanisi → gercek 19 sa CPU) · duzeltilmis ETA tam uzay ~59 sa ≈ 2,5 gun · Poisson P(0 hit)=61% alarmsiz · Y449"
 }
