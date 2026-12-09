@@ -1,0 +1,63 @@
+{
+ "tur": "V449-0 geri kurulum",
+ "kaynak_commit": "362c269",
+ "kopyalar": {
+  "/home/z/my-project/work/binaries/metin2-mobware-v3.dll": "60e54e0bdec01c4f",
+  "/home/z/my-project/work/binaries/metin2-mobware-v3.UNPACKED.dll": "4bbc8e5c0eaf4d2f",
+  "/home/z/my-project/work/binaries/Singularity_final.dll": "b978bcb6d8760106",
+  "/home/z/my-project/work/binaries/Singularity_final.UNPACKED.dll": "a5f7a7bf8e3cfc74",
+  "/home/z/my-project/work/v393/v445u1_olay_yazma.json": "91fb6acc551a9ff7",
+  "/home/z/my-project/work/v393/v445u1_olay_okuma.json": "fd7f71e1f3e1119a",
+  "/home/z/my-project/work/v393/v445u1_keylog.json": "0332ee04be6ed873",
+  "/home/z/my-project/work/v393/v445u1_api_insn.json": "dcf31342e06bb91f",
+  "/home/z/my-project/work/v393/v445u1_snap_idx.json": "8de25c782c4412aa",
+  "/home/z/my-project/work/v393/v445u1_rdtsc.json": "90fa58536d1d38fa",
+  "/home/z/my-project/work/v393/v445u1_ozet.json": "cd3fb7f877eb794e",
+  "/home/z/my-project/work/v393/v445u1_blob_sira.json": "6257f0c7a3a837c1",
+  "/home/z/my-project/work/v393/v445u1_canli.json": "eb8f41b0ac245ff3",
+  "/home/z/my-project/work/v393/v445u1_sayfa_okuma.json": "31439b441462b08d",
+  "/home/z/my-project/work/v393/v445u1_son_okuma.json": "bdd2da6a6508b239",
+  "/home/z/my-project/work/v393/v445u1_son_yazma.json": "8b7e063a236f596c",
+  "/home/z/my-project/work/v393/v448_1_tur_veri_akisi.json": "698496ac99e5bc5e",
+  "/home/z/my-project/work/v393/v448_1b_tur_degisken_cekirdek.json": "86417e61076929e2",
+  "/home/z/my-project/work/v393/v448_2_yuruyus_dispatch.json": "5eeafa53d27799ef",
+  "/home/z/my-project/work/v393/v448s1_oku_pencere.json": "51a240cd9029e5ac",
+  "/home/z/my-project/work/v393/v448s1_ozet.json": "3d94b546f1561936",
+  "/home/z/my-project/work/v393/v448_8c_dogrulama.json": "917a0b3c845cb363",
+  "/home/z/my-project/work/v393/v448_8d_kapanis.json": "e1f0f39bc783901e"
+ },
+ "sha_check": {
+  "v445u1": {
+   "not": "sha kaydı AÇILIM metni sha256 — gz bayt sha değil (v445_iz_sha.json: sha256_gz_acilim)",
+   "acilim_sha256_dogrulandi": true,
+   "satir": 25026050,
+   "satir_dogru": true,
+   "gz_boyut": 182525832,
+   "gz_boyut_kayit": 182525832
+  },
+  "v373_diff.py": "yerel==arsiv",
+  "v369_gercek_dunya.py": "yerel==arsiv",
+  "v372_ntdll_win7.py": "yerel==arsiv",
+  "v372_istisna.py": "yerel==arsiv",
+  "v367_kzincir.py": "yerel==arsiv",
+  "v367b_fake_modules.py": "yerel==arsiv"
+ },
+ "eksik": [],
+ "sha_metin2-mobware-v3.dll": "60e54e0bdec01c4f58fefd56a462a72b6b50e79ecdc7f3c6f5280fca77e1aadd",
+ "sha_metin2-mobware-v3.UNPACKED.dll": "4bbc8e5c0eaf4d2fb1698525b9cae19e2fe01c4c80ccf0a6b63cb05d2169e7b8",
+ "sha_Singularity_final.dll": "b978bcb6d8760106c5f2ff3bfedb555801a8a14d5cb310ad7a3a281959ace050",
+ "sha_Singularity_final.UNPACKED.dll": "a5f7a7bf8e3cfc741ac06b88698b8ea325388e01d9cfd6f5070a78391732a05f",
+ "kurtulan": {
+  "v418_2c_ckpt_s0.jsonl": {
+   "boyut": 64017,
+   "sha256": "4496e267b0f4aa2b"
+  },
+  "sing_runtime_dump.bin": {
+   "boyut": 12582912,
+   "sha256": "c4745ed2ea1a7e72"
+  }
+ },
+ "toplam_kopya": 23,
+ "eksik_sayi": 0,
+ "sure_sn": 8.1
+}

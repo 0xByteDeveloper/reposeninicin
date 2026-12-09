@@ -1,0 +1,14 @@
+{
+ "tur": "V449-8d",
+ "zaman": "2026-12-09 12:57:34",
+ "teslimat": [
+  "DURUM_RAPORU_V448.md (gecikmiş kapanış)",
+  "DURUM_RAPORU_V449.md",
+  "v449_kritik_bulgular.json",
+  "v449_tamamlanma_analizi.json"
+ ],
+ "ham_cikti": 16,
+ "betik": 12,
+ "ana_bulgu": "126 tur = 126 karakter (verdikt mesaj fabrikası) · karakter yazıcı 0x10593048 (+22.033) · u16 tampon [0x2f711c,0x2f7218) yazıcı 0x10789d5a imleç +2t 127/127 · tur girdisi 417 sabit hücre × 126 · MessageBoxW olay-metin birebir teyit · doğal bitiş 128.178.817",
+ "kurtarma": "23 dosya (4 DLL + v445u1 iz açılım-sha birebir + 12 JSON + 7 v448 çıktısı) + v414s3 deterministik üretim + OKPMAX env-yaması"
+}

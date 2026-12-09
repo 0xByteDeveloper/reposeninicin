@@ -1,0 +1,79 @@
+{
+ "v449s1": {
+  "pencere": "tur-tabanı [10702e00,10704000)",
+  "toplam": 53625,
+  "erken": 3708,
+  "yuruyus_sonu": 92,
+  "tur_ici": 48510,
+  "tur_sonrasi": 427,
+  "tur_basina_en_cok": [
+   [
+    0,
+    385
+   ],
+   [
+    1,
+    385
+   ],
+   [
+    2,
+    385
+   ],
+   [
+    3,
+    385
+   ],
+   [
+    4,
+    385
+   ]
+  ],
+  "yuruyus_sonu_adres": [
+   "0x10702e00",
+   "0x10703cd6"
+  ],
+  "erken_adres": [
+   "0x10702e00",
+   "0x10703cd6"
+  ]
+ },
+ "v449s2": {
+  "pencere": "orta-bölge [106c0000,10700000)",
+  "toplam": 428121,
+  "erken": 93297,
+  "yuruyus_sonu": 2020,
+  "tur_ici": 4032,
+  "tur_sonrasi": 973,
+  "tur_basina_en_cok": [
+   [
+    0,
+    32
+   ],
+   [
+    1,
+    32
+   ],
+   [
+    2,
+    32
+   ],
+   [
+    3,
+    32
+   ],
+   [
+    4,
+    32
+   ]
+  ],
+  "yuruyus_sonu_adres": [
+   "0x106c0000",
+   "0x106f8e73"
+  ],
+  "erken_adres": [
+   "0x106c0000",
+   "0x106f8e73"
+  ]
+ },
+ "zaman": "2026-12-09 12:53:10"
+}

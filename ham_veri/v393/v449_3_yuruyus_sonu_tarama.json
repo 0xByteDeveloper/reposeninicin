@@ -1,0 +1,14 @@
+{
+ "zaman": "2026-12-09 12:37:36",
+ "bölge_okuma": {
+  "boşluk": 16797
+ },
+ "hedef_bolge_okuma_sayisi": 0,
+ "hedef_insn_aralik": null,
+ "hedef_adres_aralik": null,
+ "artan_adres_orani": null,
+ "tekil_eip": null,
+ "ilk_20": [],
+ "son_10": [],
+ "genislik_deseni_60": ""
+}

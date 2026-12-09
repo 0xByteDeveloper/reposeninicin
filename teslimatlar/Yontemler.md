@@ -5645,3 +5645,44 @@ gözlendi — okuyucu EIP'leri farklı: tarama zinciri talimat-başına tek
 okuma yapıyor.)
 - DERS: işaretçi görünümlü değerler için 'deref' varsayımı YALANLANABİLİR
   bir hipotezdir; pasif oku-pencere koşusu ucuz ve kesindir.
+
+## YÖNTEM Y434 — UNIFORM-YAZIM PARMAK İZİ (V449-2)
+Döngüsel bir yürütme bölgesinin yapısını test etmek için: iterasyon
+pencerelerine (tur = [baş, baş+ADIM)) düşen YAZIM olayları sayılır ve
+adres kümesi çıkarılır. V449: 126 turun HER birinde tam 1.423 yazım ·
+38 SABİT yığın adresi · tur başına yazım profili tek sapmasız — döngü
+veri-bağımsız bir yazım iskeleti üretiyor; sapma aranan 'veri düzlemi'
+izidir (38 adresin 33'ünde değerler turdan tura değişiyor, 5'i sabit).
+- DERS: yazım ADESİ sabitliği + yazım DEĞERLERİ değişimi ikisi birlikte
+  okunmalı — iskelet sabit, akış değişkendir.
+
+## YÖNTEM Y435 — HÜCRE-EVRİM DİZİSİYLE İÇERİK KURTARMA (V449-2b)
+Bir bellek hücresinin İTERASYON-SONU (son yazım) değerleri dizi olarak
+okunur: hücre her turda 'bir şey' biriktiriyorsa dizi anlamlı içerik
+verir. V449: 0x2f7102 hücresinin 126 tur-sonu değeri = verdikt mesajının
+126 karakteri (F,i,l,e,…); 0x2f705c/0x2f70ec = paralel döngü sayaçları
+(1..126); imleç hücreleri (0x2f7104/08/24) = 0x2f7f00+t / 0x2f711e+2t.
+ASCII'ye serbest bırakılmış dizi hemen tanınabilir metin verir.
+- DERS: döngü içinde 'aynı adrese tekrar tekrar yazma' bilgi SİLİYOR
+  görünür; oysa iterasyon-sonu anlık görüntüleri dizisi bilgi ÜRETİR.
+
+## YÖNTEM Y436 — SON-YAZICI TALİMAT LOKALİZASYONU (V449-5)
+Bir hücreye iterasyon-sonu değeri yazan talimatı bulmak için: hücrenin
+tüm yazım olayları (insn, değer, eip) toplanır, her iterasyondaki SON
+yazımın EIP'sine bakılır. V449: 0x2f7102'nin tur-sonu yazımcısı
+0x10593048 — 126 turcha TEK talimat, tur-içi konumu sabit (+22.033),
+karakter EDX low-byte'ında (0x002f00XX deseni), talimat saf store.
+Statik çözümleme anlamsızsa (runtime-kod bölgesi) izden yazmaç-durumu
+okunur: talimat ÖNCESİ yazmaçlar girdiyi, SONRASI durumu verir.
+- DERS: 'kim yazdı SON' sorusu 'kim yazdı ÇOK'tan daha ayırt edicidir;
+  sabit konum + tek talimat = programın o iş için özelleşmiş hücresi.
+
+## YÖNTEM Y437 — BOYUT-FİLTRELİ YAZIM HARİTASI (V449-2c)
+Yazım olayları BOYUT sütununa göre ayrı ayrı analiz edilir (u32/u16/u8
+farklı amaçlar taşır). V449: koşu geneli 584.816 u32 + 9.128 u16 + 521
+u8; u16 alt kümesindeki ASCII-değerli yazımlar [0x2f711c, 0x2f7218)
+tamponunu açığa çıkardı — 126 kelime = tam mesaj uzunluğu, yazıcı tek
+talimat (0x10789d5a), imleç 0x2f711c+2t ile 127/127 birebir. UTF-16
+hedef arabellekleri u16 filtresiyle tek adımda bulunur.
+- DERS: olay günlüklerinde boyut bir 'kanal'dır — karışık analiz
+  yerine kanal kanal okumak yapıyı anında gösterir.
