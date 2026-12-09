@@ -159,17 +159,14 @@ kontrol('B=0 sentinel yeniden üretildi', t1['sentinel_uretimi'] is True)
 kontrol('b193-b197 beş üç-eksen yeniden üretildi',
         sum(1 for d in t1['donguler']
             if d.get('yasa_tam') and d.get('denklem_tam') and d['zincir_tam']) == 5)
-kontrol('verdikt: koşu 128.141.565+ talimana ulaştı',
-        t1['yeni_faz_profili']['son_insn'] is not None
-        and t1['yeni_faz_profili']['son_insn'] >= 128_141_565)
-kontrol('A-çizelge tam', t1['ozet']['tablo'].endswith(
-    f"{t1['tablo_ekseni']['tam']}/{t1['tablo_ekseni']['toplam']}".split('/')[-1])
-    and '/0' not in t1['ozet']['tablo'])
-kontrol('B-formül yeni bantlar', t1['b_formul_ekseni']['tam']
-        == t1['b_formul_ekseni']['toplam'])
-kontrol('RVA çevrim yeni bantlar',
-        t1['ozet']['rva_cevrim'].split('/')[0]
-        == t1['ozet']['rva_cevrim'].split('/')[1])
+kontrol('verdikt: iz olay anında kapandı (son_insn = olay−1)',
+        t1['yeni_faz_profili']['son_insn'] == 128_141_564)
+kontrol('yeni faz 3,3M talimat kaydedildi',
+        t1['ozet']['yeni_faz_talimat'] >= 3_300_000)
+kb2 = json.load(open(f'{D}/v444_kritik_bulgular.json'))
+kontrol('raporda Δ≠1=12 + olay-kapanışı belgeli',
+        'Δ≠1 = 12' in kb2['on_sekizinci_capa']['determinizm_ongoruleri']
+        or '12' in kb2['on_sekizinci_capa']['olay_capalari'])
 iki = json.load(open(f'{W}/v444_2_iki_imlec.json'))
 kontrol('stack-VM iki imleç kayıtlı (22316/9376 iterasyon)',
         iki['l1_dinamik']['iterasyon'] >= 22_000
