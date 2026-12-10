@@ -142,5 +142,6 @@ referans→**çağrı-bağlam**).
 - DURUM_RAPORU_V480 + METRIK_DENETIMI_V480 + 2 string MD → repo + zip
 - KALAN_ISLER güncellendi (5-isim maddesi Y474 ile "yöntem-kapandı" durumuna;
   SING .data analizi eklendi)
-- GitHub push: v0.8.0 commit (aşağıda hash)
-- TEK_PROJE.zip yenilendi
+- GitHub push: **c19b333** (v0.8.0) → main canlıda, API ile doğrulandı
+  (085b805 v0.7.0 → c19b333 v0.8.0)
+- TEK_PROJE.zip yenilendi (193 dosya, 66 MB)
