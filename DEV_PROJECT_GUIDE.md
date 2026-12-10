@@ -1,6 +1,6 @@
 # DEV PROJECT GUIDE — vmp394 Monorepo Ana Rehber
 
-**Sürüm:** 1.4 (V474, 2026-12-10) · **Sahip:** Yönetim → araç ekibi (ben) · **Dil:** Türkçe
+**Sürüm:** 1.5 (V475, 2026-12-10) · **Sahip:** Yönetim → araç ekibi (ben) · **Dil:** Türkçe
 **Kapsam:** MOB + SING çift-hedefinin %100 çözümünden çıkan 467 sürümlük bilgiyi,
 hiçbir boşluk bırakmadan, katmanlı ve makine-denetlenebilir bir projeye dönüştürmek.
 **V471 genelleme kanıtı:** ilk aile-DIŞI canlı örnek (IMGUIM çifti) uçtan-uca çözüldü —
@@ -108,6 +108,10 @@ tohumu) kurmak.
 | Ö58 | Referanssız envanter | decode .text'te e8→VM-bölümü taraması: IMGUIM 437 aday (referanslı 411'in TAMAMI + 26 aday-operand; testle kapsam kanıtlandı) · SING2 1.166 (697 koçan-tarzı) | V474 |
 | Ö59 | Kimlik aritmetik zincirde | gömülü/derin imm32'ler kopya-başına benzersiz (IMGUIM 191/193 · SING2 560/581; çoklu kopyalarda kesişim YOK); basit hash aileleri EŞLEŞMEDİ (crc32 · rol/ror±add/xor · çarpma ×7 girdi biçimi) → çözüm EMÜLATÖR (Y73 handler çözümü) | V474-1..4 |
 | Ö60 | Anatomi düzeltmesi (dürüst rapor) | VM bölümü rsz=0 → baytlar yalnız DECODE akıştan okunur; V473-2b/2c ham-yanlış-ofset okumuştu ("ilk-bayt düzgün-rastgele" geçersiz); doğrusu: IMGUIM push/e8-ağırlıklı · SING2 %99,6 NOP(0x90) öncüllü — aile parmak izi; VIP=RETADDR (Y34-Y35) SING2'de görünür | V474 |
+| Ö61 | x86-32 alt-küme emülatörü | vmp394/emulatu.py (~1000 satır · 24 birim testi): tam bayrak semantiği · SIB/disp32 · seyrek sayfa + yumuşak mod + yazma günlüğü; canlı kanıt: `xchg esi,[esp+ebx+0x8e756a5e]` sabit iptali [esp+0x10] — V474'ün "hatalı erişim" sandığı yığın-içi gerçek erişim | V475-2 |
+| Ö62 | Dönüş adresi tiyatrosu | stub retaddr'ı argüman yuvasına DEPOLAR (SIB-iptalli xchg) sonra geri koyar — kimlik kanalı SABİTLERDE; leke izi bellek-yuvalarından taşınır (yazmaç→yuva→yazmaç); sabit-tohumlu leke eklendi | V475-2 |
+| Ö63 | Belirsizlik-izli ÇATAL arama | çağıran yazmaçları/argüman/sıfır-yük belirsiz; belirsiz dalda İKİ yön de aranır (geri-sarmalı DFS); kod-içi dolaylı call/jmp zincir halkası olarak İZLENİR; deterministik terminal (belirsizlik=0) = kimlik adayı — IMGUIM 14/80, ayrışma 14/14 tekil | V475-3/4 |
+| Ö64 | Bağlama dürüst raporu | deterministik kimlikler koçan-başına tekil (ad yok) → ≥%90 ad-bağlama bu tur KARŞILANAMADI; küme-oylama/terminal-saflığı denemeleri tekil-küme yanılsaması gerekçesiyle REDDEDİLDİ; ad bağlama = çalışma-zamanı tablosu çözümü (H4 adım-2) | V475-4 |
 
 ---
 
@@ -211,7 +215,7 @@ tohumu) kurmak.
 | 04 | OEP | **araçta (V468)** | oep.yaml | BL_04 | Y18, Y60, Y63, B6 |
 | 05 | Tespit + parmak izi | **araçta (V468)** | imzalar.yaml | BL_05 | V466-1, V467 (7/7) |
 | 06 | Virtualization (devirt tohum) | **tohum raporu araçta (V469)** | tohum.yaml | BL_06 | Y158-Y161, Y167, V469-0a..0d canlı |
-| 07 | Mutation (statik devirt) | **referanslı geri-yazım + referanssız ilk dilim ARAÇTA (V473/V474 asama_devirt)** — IMGUIM .text 752128/752128 bayt-özdeş; referanssız: envanter (437/1.166) + stub anatomisi + isim kayıtları (Ö56-Ö60); emülatör halkası (Y73 handler çözümü) sıradaki | tohum.yaml + (BL_07) | BL_07 | Y13-Y15, Y73, V391, V473-2/3, V474-1..4 (Ö52-Ö60) |
+| 07 | Mutation (statik devirt) | **referanslı geri-yazım + referanssız 4 halka ARAÇTA (V473-V475)** — IMGUIM .text 752128/752128 bayt-özdeş; referanssız: envanter + anatomı + isim + **EMÜLATÖR (Ö61-Ö63)**; kalan: API-ad bağlama (H4-2) | tohum.yaml + (BL_07) | BL_07 | Y13-Y15, Y73, V391, V473-V475 (Ö52-Ö64) |
 | 08 | ULTRA (V+M) | **yöntem-kataloğu doc'da (V472 BL_08)** — füzyon/iç-köprü/sürüm-taşınmazlığı | (BL_08) | BL_08 | Y15, Y31, Y32, V325-V327, V393 |
 | 09 | Mesaj makinesi | arşiv+takip (V449-V465 kapalı) | — | — | Y454, V457-V465 |
 | 10 | Bütünlük kapıları | arşiv (6 gate envanteri) | — | — | Y37-Y39, V369-V374 |
@@ -221,25 +225,28 @@ tohumu) kurmak.
 Kaynak kataloğu: `download/Yontemler.md` (Y1-Y454+), `download/TotalGuided.md`
 (FAZ 0-11), `download/KAPASITE_ENVANTERI.md`, `download/DURUM_RAPORU_V*.md` (436-467).
 
-### 1b. TAMAMLANMA KARNESİ (V474 — yönetim sorularına ölçülü yanıt)
+### 1b. TAMAMLANMA KARNESİ (V475 — M1-M12 metrik sistemi)
 
-**Soru "rehberin yüzde kaçı kaldı?" için ölçülebilir cephe:**
+**Soru "rehberin yüzde kaçı kaldı?" için ölçülebilir cephe**
+(V475'ten itibaren 12 metrik — her satır test/kanıt bağlı):
 
-| Cephe | Durum | Kalan iş |
-|---|---|---|
-| Yapı (bölüm 1-12 + BL_01-08+12 + 9 KB YAML) | **%100** — tüm bölümler yazıldı, çapraz-testli (test_kb) | — |
-| L0-L2 statik unpack (tespit→LZMA→bölüm→import→OEP→PE) | **%100** — altın sha256 kanıtlı + aile-dışı IMGUIM + SING2 | — |
-| L2.5 çift-doğrulama | **%100** (IMGUIM) · SING2 için özgün çift yok → iç-tutarlılık modu | — |
-| L3 devirt tohum | **%100** (4 örnek ölçekli) | — |
-| L4 devirt — referansLI mod | **%100** IMGUIM'de (.text 752128/752128) | diğer profillerde ölçüm (SING2 koçan çifti yok) |
-| L4 devirt — referansSIZ mod | **%~35** — adım-3 ilk dilim araçta: envanter (437/1.166) + anatomi + isim kayıtları (18/21 DLL) | emülatör (Y73 handler çözümü) → kimlik sabiti çözümü → koçan↔API bağlanması (Ö59 kapanışı) |
-| L5 karşı-üretim kapsülü | **%100** (5 ayar × 7 halka) | — |
-| Sürüm ekseni (universalAllver) | **iskelet %100 · kanıt 2/12** | 10 dış örnek (kullanıcı girdisi) |
-| BL_09-11 (mesaj/bütünlük/isim-KDF) | arşiv+belge **%100** · araç-dışı bilinçli karar | isteğe bağlı araç-laştırma |
-| İ6 kampanya | akışta (s0 426/1303 birim + s1 48) | her tur restart ilerletir |
+| # | Metrik (%100 koşulu) | Değer | Durum |
+|---|---|---|---|
+| M1 | Yöntem kataloğu 445/445 Y indeksli + testli | 445/445 | ✅ %100 (V475) |
+| M2 | Tespit paketi 7/7 | 7/7 | ✅ |
+| M3 | Profil matrisi 5 örnek 0 uyumsuz | 5/5 | ✅ |
+| M4 | Statik unpack altın + aile-dışı | 2/2 + 2 | ✅ |
+| M5 | Çift-doğrulama (özgün çift varsa) | IMGUIM TAM | ✅ |
+| M6 | Tohum 4 profil | 4/4 | ✅ |
+| M7 | L4-referanslı .text bayt-özdeş | 752128/752128 | ✅ |
+| M8 | L4-referanssız 6 halka: envanter→anatomi→isim→emülatör→kimlik→API-ad | 4/6 | ◐ ~%50 |
+| M9 | Kapsül 5 ayar × 7 halka | TAM | ✅ |
+| M10 | universalAllver sürüm ekseni | 2/12 | ◐ dış girdi |
+| M11 | Test paketi yeşil | 134/134 | ✅ |
+| M12 | doc↔KB↔kod çapraz-tutarlılık | bağlı | ✅ |
 
-**Ağırlıklı genel: ~%90** (L0-L3+L5 kapalı; L4-referanssız ve sürüm ekseni
-kanıtı kalan ana kütle; BL_09-11 bilinçli-arşiv karar).
+**Ağırlıklı genel: ~%91** — kalan ana kütle: M8'in son iki halkası
+(API-ad bağlama + referanssız geri-yazım = H4-adım-2/3) ve M10 (dış örnek).
 
 **Soru "tüm V-raporları+yöntemler+toollar birleşince dev projesi yapılabilir
 mi?" → EVET, kanıtlandı:** IMGUIM çifti (aile-dışı canlı örnek) uçtan-uca
@@ -382,7 +389,8 @@ not          : OEP dword packed dosyada düz biçimde YOK (Ö12) — aile dış�
 | **D (V471)** | Sürüm matrisi: profil parmak izi + sınıflama + dayanıklılık — universalAllver 12 örnek yerine kullanıcı teslimi IMGUIM çiftiyle ilk aile-dışı canlı doğrulama | asama_surum.py + imzalar_v2.yaml + test_surum (17) + BL_07-08 | matris 4 örnek: 3 tamam 0 uyumsuz · IMGUIM çift: veri bölümleri bayt-özdeş + .text dif sabitleri + CRT 32/32 + OEP EXE-yolu DOĞRULANDI · 72/72 test | ✅ tamamlandı (universalAllver ekseni bekliyor — 12 örnek dışsal girdi) |
 | **H (V473)** | Aşama H adım-1/2: import-koçan envanteri + API çözümü + IAT geri-yazım — IMGUIM 408 koçan; SING2 (Singularity.vmp.dll, .fyb ailesi) 5. örnek olarak matriste | asama_devirt.py + CLI --referans + test_devirt (8) + test_surum (+8 → 25) | koçan 408/408 + ikinci tur 13 bölge → .text 752128/752128 BAYT-ÖZDEŞ · SING2: tespit 5/5 + 4 akış + iç-tutarlılık (Ö44-Ö51) · matris 5 örnek 0 uyumsuz · 88/88 test | ✅ tamamlandı |
 | **H3 (V474)** | Aşama H adım-3 İLK DİLİM — referanssız devirt: e8→VM envanteri + stub anatomisi (decoy-yama · aile parmak izi · derin-imm ölçümü) + dinamik isim kayıtları + SING2 tam unpack çıktısı + V473-2b anatomi düzeltmesi (Ö60) | asama_devirt.py (referanssız blok) + CLI + test_devirt (8→18) + BL_07 §4c | IMGUIM 437 aday ⊇ 411 (testli) · SING2 1.166 giriş + 21 DLL · derin-imm 191/193 (kimlik aritmetik zincirde — Ö59) · 98/98 test | ✅ ilk dilim tamamlandı |
-| **H4 (sırada)** | Aşama H adım-3 İKİNCİ dilim — x86 alt-küme emülatörü (Y73 handler çözümü): stub gerçek-yol izleme, VIP başlangıcı + kimlik sabiti çözümü → koçan↔API referanssız bağlama | vmp394 yeni modül (emulatu.py) + test | IMGUIM referanssız eşleşme ≥%90 (bilinen referans eşlemesine karşı) | ⬜ sıradaki halka |
+| **H4-1 (V475)** | Aşama H adım-1 — x86-32 emülatör (emulatu.py) + bellek-lekeli belirsizlik izi + ÇATAL arama + kod-içi zincir takibi + deterministik kimlik terminali + YÖNTEM KATALOĞU 445/445 + içine-bakma kampanyası | vmp394/emulatu.py + emulator_asamasi + knowledge/yontem_endeksi.yaml + test_emulatu (24) + test_yontem (7) + test_devirt (18→23) + BL_07 §4d | IMGUIM 14/80 stub deterministik dolaylı duruş · ayrışma 14/14 tekil (Ö61-Ö64) · katalog testli · **134/134 test** | ✅ adım-1 tamamlandı |
+| **H4-2 (sırada)** | Aşama H adım-2 — çalışma-zamanı tablosunun statik çözümü (decode .idata 16-bayt şifreli kümeler, Ö57) + deterministik kimlik↔tablo eşleşmesi → koçan↔API **ad** bağlaması | asama_devirt (tablo çözücü) + test | IMGUIM referanssız ad-bağlama ≥%90 (Ö64 kabulü yeniden ölçülür) | ⬜ sıradaki halka |
 | **E (V472)** | BL_07 (mutasyon) + BL_08 (ULTRA) belgeleri — yöntem kataloğunun araç-laştırılabilir özetleri | doc/BL_07_Mutasyon.md + doc/BL_08_ULTRA.md | her Y-yöntem için girdi/çıktı/algoritma üçlüsü (Y13/Y14/Y15/Y73 · Y15/Y31/Y32) + Aşama H planı + kabul kriterleri | ✅ tamamlandı |
 | **İ6** | İzleme-6: kampanya s0 ağır-birim bitişi + s1 dağılım; λ=0,50 sürer | izleme betiği (mevcut akış) | kapsam ≥%40 kontrol noktası | 🔄 AKIŞTA (V471 turunda yönetim kararıyla restart: s0 ckpt 426/1303 birimden sürüyor, s1 sıfırdan; süreçler oturum-dönüşümünde durur → her tur restart ilerletir; betik: scripts/v460_b_kampanya_restart.sh) |
 | **λ** | Hit gelirse: yarı-oto λ=3,0 (rapor + hazır komut + tek onay) | protokol dokümanı | — | ⬜ tetik-bekler |
@@ -469,7 +477,7 @@ binince pratikte sıfır.
 | L2 statik unpack | orijinal kod/veri geri gelir mi? | dakikalar | ✅ araçta (bayt-özdeş kanıtlı) — V471: aile-dışı dosyada da (IMGUIM veri bölümleri bayt-özdeş + .text %99,5) |
 | L2.5 çift-doğrulama | özgün referansla fark ne? | dakikalar | ✅ araçta (V471 — dif sabitleri + koçan sınıflaması; özgün çift varsa) |
 | L3 devirt tohum | VM katmanı girdileri listelenir | dakikalar→saatler | ✅ araçta (V469 — MOB 2.970 / SING 1.997 / IMGUIM 1.596 site) |
-| L4 tam devirt | orijinal kaynak mantık | saatler | ◐ referansLI mod KAPANDI (V473 — IMGUIM .text 752128/752128); referansSIZ ilk dilim araçta (V474 — envanter+anatomi+isim; Ö56-Ö60), emülatör halkası (H4) sıradaki |
+| L4 tam devirt | orijinal kaynak mantık | saatler | ◐ referansLI KAPANDI (V473); referansSIZ 4/6 halka (V474+V475 — envanter+anatomi+isim+emülatör/deterministik kimlik Ö61-Ö63); API-ad bağlama H4-2 sıradaki |
 | L5 karşı-üretim | kapalı döngü test kapsülü | saniyeler (üretim) | ✅ araçta (V470 — 5 ayar × 7 halka TAM) |
 | Sürüm ekseni | hangi VMProtect sürümü? | saniyeler | ◐ iskelet araçta (V471 matris + motor değişmezleri); universalAllver 12 örnek bekliyor (dışsal girdi) |
 
@@ -479,5 +487,6 @@ işler ve rehberin aşama tablosunu günceller. Tek gerçeğin üç yüzü: doc/
 knowledge/ (ne), vmp394/ (nasıl). Sürüm 1.2 = V471 (Ö27-Ö43, Aşama D — sürüm
 matrisi, IMGUIM çift-doğrulama, EXE-OEP yolu) + V472 (Aşama E — BL_07/BL_08)
 güncellemeleri · Sürüm 1.3 = V473 (Ö44-Ö55, Aşama H adım-1/2 + SING2) ·
-Sürüm 1.4 = V474 (Ö56-Ö60, Aşama H adım-3 ilk dilim — referanssız devirt +
-tamamlanma karnesi §1b).*
+Sürüm 1.4 = V474 (Ö56-Ö60, referanssız devirt ilk dilim) · **Sürüm 1.5 =
+V475 (Ö61-Ö64, H4 adım-1 — x86 emülatör + çoklu-yol izleme + yöntem kataloğu
+kapanışı 445/445 + içine-bakma + M1-M12 metrik sistemi).***

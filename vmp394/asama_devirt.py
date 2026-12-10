@@ -532,9 +532,79 @@ def referanssız_devirt(pak_pe, akislar):
     if girisler:
         sonuc['stub_anatomi'] = vm_stub_anatomi(pak_pe, akislar, girisler)
     sonuc['dinamik_isim_kayitlari'] = dinamik_isim_kayitlari(pak_pe, akislar)
+    try:
+        sonuc['emulator'] = emulator_asamasi(pak_pe, akislar)
+    except Exception as ex:                   # savunma: aşama asla düşmez
+        sonuc['emulator'] = {'hata': repr(ex)}
     sonuc['kalan_halka'] = (
-        'VM kimliği aritmetik zincirle üretiliyor (Ö59) — emülatör ile '
-        'handler çözümü (Y73 VIP serimi) sonraki V; referanslı mod '
-        '(--referans) .text geri-yazımını zaten kapatıyor (Ö54)')
+        'H4 adım-1 kapandı (emülatör + çoklu-yol izleme araçta); kalan: '
+        'kimlik→API ADI bağlama = çalışma-zamanı tablo çözümü (H4 adım-2); '
+        'referanslı mod (--referans) .text geri-yazımını zaten kapatıyor '
+        '(Ö54)')
     sonuc['kanit'] = 'V474 · Ö56-Ö60 · doc/BL_07 §4c · scripts/v474_1..4'
     return sonuc
+
+
+# ═══════════════════════════════════════════════════════════════════════
+# V475 — H4 ADIM-1: x86 alt-küme emülatörü + çoklu-yol gerçek-iz izleme
+# ═══════════════════════════════════════════════════════════════════════
+
+def emulator_asamasi(pak_pe, akislar, ornek_sayisi=40, kosu_butce=30000):
+    """H4 adım-1 (V475): stub'ları GERÇEK yoldan yürüt.
+
+    Yöntem (Ö61-Ö64): x86-32 alt-küme emülatörü (vmp394/emulatu.py) +
+    belirsizlik-izli ÇATAL arama — çağıran yazmaçları/argüman/
+    çalışma-zamanı sıfır-yükleri belirsizdir; belirsiz koşullu dallarda
+    iki devam da aranır (geri sarmalı DFS); kod-içi dolaylı
+    call/jmp zincir halkası olarak İZLENİR; yalnız dışsal hedef
+    (çalışma-zamanı tablo yuvası) gerçek terminaldir.
+
+    Çıktı: durum dağılımı + deterministik terminal (kimlik adayı:
+    belirsizliği sıfır dolaylı duruş — kopya-başına benzersiz sabitlerin
+    aritmetik zincir çıktısı, Ö59/Ö62) + kimlik (leke) istatistiği.
+    """
+    from .emulatu import bellek_gorseli, coklu_yol_izle
+    girisler, env_ozet = referanssız_envanter(pak_pe, akislar)
+    vm = vm_bolumu_bul(pak_pe, akislar)
+    if vm is None or not girisler:
+        return {'hata': 'VM bölümü ya da envanter yok'}
+    b, IB = bellek_gorseli(pak_pe, akislar)
+    kod_alani = (IB + vm.va, IB + vm.va + vm.vsz)
+
+    kt = [g for g in girisler if g['kocan_tarzi']]
+    sonuclar = []
+    for n, g in enumerate(kt[:ornek_sayisi]):
+        r = coklu_yol_izle(b, IB, g['vm_rva'], g['e8_rva'], kod_alani,
+                           yol_butce=3000, toplam_butce=kosu_butce,
+                           catal_siniri=400)
+        sonuclar.append(r)
+
+    from collections import Counter
+    durumlar = Counter(r['durum'] for r in sonuclar)
+    deterministik = [r for r in sonuclar
+                     if r.get('vip_belirsiz') == 0
+                     and r['durum'].startswith('dolaylı')]
+    return {
+        'kosulan_stub': len(sonuclar),
+        'durum_dagilimi': dict(durumlar),
+        'deterministik_terminal': len(deterministik),
+        'deterministik_oran': round(len(deterministik) / max(1, len(sonuclar)), 3),
+        'ortalama_catal': round(sum(r['catal'] for r in sonuclar)
+                                / max(1, len(sonuclar)), 1),
+        'terminal_ornekleri': [
+            {'e8_rva': hex(g['e8_rva']), 'durum': r['durum'],
+             'vip_aday': (hex(r['vip_aday']) if r['vip_aday'] is not None
+                          else None),
+             'vip_slot': (hex(r['vip_slot']) if r['vip_slot'] is not None
+                          else None),
+             'vip_belirsiz': r.get('vip_belirsiz'),
+             'yol': r['yol_sayisi'], 'adim': r['adim']}
+            for g, r in zip(kt, sonuclar) if r in deterministik][:10],
+        'kalan_halka': (
+            'H4 adım-2: deterministik kimlik değerleri koçan-başına tekil '
+            '(Ö63: 14/14 ayrışma) — API ADI bağlanması için çalışma-zamanı '
+            'tablosunun (decode .idata 16-bayt şifreli kümeler, Ö57) '
+            'statik çözümü ve Y73 VIP seriminin tablo-yürüyüşü gerekiyor'),
+        'kanit': 'V475-2..4 · Ö61-Ö64 · vmp394/emulatu.py (24 birim testi) '
+                 '· doc/BL_07 §4d',
+    }

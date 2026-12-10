@@ -181,3 +181,44 @@ referanssız API çözümü.
 - `doc/BL_06` — dispatch-site anatomisi (boru deseni; Y158 kuralları)
 - Kaynak katalog: `download/Yontemler.md` Y13-Y15, Y73;
   `download/KAPASITE_ENVANTERI.md` satır-7
+
+### 4d. H4 adım-1 — x86 emülatör + belirsizlik-izli çoklu-yol gerçek-iz izleme (V475, Ö61-Ö64)
+
+**Girdi:** paketli PE + decode akışları (lzma aşaması) + referanssız VM
+giriş envanteri (§4c). **Çıktı:** her koçan için (durum, vip_aday,
+vip_slot, deterministiklik, kimlik-leke) + aşama özeti.
+
+**Algoritma (vmp394/emulatu.py):**
+1. **Bellek görüntüsü** (`bellek_gorseli`): decode akışları + ham bölümler
+   VA uzayına; **yumuşak mod** — haritalanmamış erişim sıfır sayfa açar
+   (V473-2b dersi: VM bölümü yalnız decode'dan okunur; ayrıca mutasyon-junk
+   çağıran-yazmaç adresleriyle gerçek koşuda geçerli belleğe değer).
+2. **Yürütme** (`Emulator.adim`): x86-32 alt küme — ALU (adc/sbb dahil)
+   tam bayrak semantiği; inc/dec CF korur; shift sayısı &31; 66-önek
+   16-bit üst-yarı korunumu; SIB ölçek+taban+düz-iptali (canlı: ebx+
+   0x8e756a5e = +0x10 mod 2³²); pushfd/popfd; xadd/bt{,s,r,c}/movzx/
+   movsx/bswap/cmovcc/setcc; aam/aad/xlat/loop/jecxz.
+3. **Leke (taint)**: dönüş adresi tohumu (pop) + **sabit tohumu** (mov
+   reg,imm32 — Ö59: kopya-başına benzersiz) + **bellek-yuvası lekeleri**
+   (Ö62: stub retaddr'ı argüman yuvasına depolar — yazmaç↔yuva taşınır).
+4. **Belirsizlik izi**: çağıran yazmaçları + argüman + sıfır-değer
+   bellek yükleri (çalışma-zamanı tablo yuvası statikte sıfır — Ö57)
+   *belirsiz*; ALU/ycm bayraklara akar; **belirsiz koşullu dalda ÇATAL**
+   (`DalBelirsiz` — iki devam da geçerli; geri sarmalı DFS: yazmaç
+   anlık-görüntüsü + bellek yazma günlüğü geri-sarma).
+5. **Zincir takibi**: kod-içi dolaylı call/jmp terminal DEĞİL halka —
+   yürütme sürer; yalnız dışsal hedef (çalışma-zamanı yuvası) duruştur.
+6. **Terminal seçimi**: deterministik dolaylı (belirsizlik=0 — saf
+   sabit-aritmetiği çıktısı) > dolaylı > lekeli > ilk.
+
+**Kanıtlar:** IMGUIM 40-80 stub 0,5-2 sn; 14/80 deterministik dolaylı
+duruş; ayrışma 14/14 tekil; `fseek→0x70fad40e ≠ fseek→0x42026600` (aynı
+API, farklı koçan → kimlik koçan-başına; ad bağlama H4-2).
+
+**Dersler (dürüst):** (a) terminal-DEĞER küme saflığı yanıltıcıdır —
+tekil kümeler "%100" üretir (257→257); (b) çoklu-rastgele-restart
+uzlaşımı tek-başına yetersiz — belirsizlik İZİ + çatal gerekir; (c)
+retaddr pop+xchg dance tiyatrodur — kimlik sabitlerde.
+
+**Kalan (H4-2):** decode .idata 16-bayt şifreli kümelerinin çözümü →
+kimlik↔API-ad tablosu → ≥%90 ad-bağlama (Ö64 kabulü).

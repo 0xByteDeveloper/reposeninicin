@@ -1,5 +1,49 @@
 # CHANGELOG — vmp394 aracı
 
+## v0.5.0 — V475 (2026-12-10)
+
+H4 adım-1: **x86-32 alt-küme emülatörü** + belirsizlik-izli çoklu-yol
+gerçek-iz izleme (Ö61-Ö64) + **YÖNTEM KATALOĞU kapanışı** (445/445 Y) +
+içine-bakma kampanyası (lisans/ImGui/paket/pattern envanteri).
+
+### Eklenenler
+- **`vmp394/emulatu.py` (yeni, ~1000 satır):** x86-32 alt-küme yürütücü —
+  tam bayrak semantiği (inc/dec CF korur · imul taşması tam çarpımdan ·
+  shift &31 · 16-bit üst-yarı · 8-bit yazmaç eşlemesi), SIB/disp32,
+  pushfd/popfd, xadd/bt*/movzx/movsx/bswap/cmovcc/setcc, aam/aad/xlat,
+  loop/jecxz; seyrek sayfalı Bellek (yumuşak mod + yazma günlüğü ile
+  geri sarma); leke izi (retaddr tohumu + SABİT tohumu + bellek-yuvası
+  lekeleri — Ö62); belirsizlik izi + `DalBelirsiz` çatal sinyali.
+- **`coklu_yol_izle()`:** belirsiz koşullu dallarda İKİ yön de aranır
+  (geri-sarmalı DFS); kod-içi dolaylı call/jmp zincir halkası olarak
+  izlenir (yalnız dışsal/çalışma-zamanı hedef terminal); deterministik
+  terminal (belirsizlik=0) = kimlik adayı.
+- **`emulator_asamasi()` + CLI bağlantısı:** `--stage devirt`
+  (referanssız) artık `emulator` bloğu üretir — durum dağılımı,
+  deterministik terminal oranı, örnekler (kanıt alanlı).
+- **`knowledge/yontem_endeksi.yaml`:** 445/445 Y-yöntemin tam kataloğu
+  (başlık + kanıt + kategori + durum: 14 aracta · 13 belge · 418 arşiv);
+  durum iddiaları kod-gözlemiyle doğrulanır (öz-atıf kirliliği engelli).
+- **İçine bakma (scripts/v475_5):** üç hedefin decode+ham içeriğinde
+  lisans/ImGui/CG-protokol/pattern envanteri — SING2 token formu
+  (`[Singularity (Beta)] Enter your token:`), SING 72 HEADER_CG_* + 17
+  hook + 18 pattern imzası + cheat-engine/scylla tespiti, MOB
+  ActivationRequest sınıfları + imgui_impl_dx11, hepsi Dear ImGui 1.90.6.
+
+### Kanıtlar
+- IMGUIM canlı: 40-80 stub 0,5-2 sn; 14/80 deterministik dolaylı duruş;
+  küme ayrışması 14/14 tekil; `fseek→0x70fad40e ≠ fseek→0x42026600`
+  (kimlik koçan-başına — Ö64 dürüst kabul: ad-bağlama H4-2'de).
+- SIB sabit-iptali canlı: `xchg esi,[esp+ebx+0x8e756a5e]` → [esp+0x10];
+  `mov ebx,[esp+ecx+0x9dd9b30c]` → [esp+0xC] (V474-1 "hatalı erişim"
+  sanılan erişim gerçek).
+- Retaddr tiyatrosu çözüldü (Ö62): kimlik kanalı SABİTLERDE.
+
+### Testler
+- **134/134** (98 → 134): +24 test_emulatu (bayrak/SIB/decoy-yama/leke/
+  duruş birim testleri) · +7 test_yontem (katalog bütünlüğü: kayıp yok,
+  durum doğrulaması, çekirdek-14) · +5 test_devirt (emulator aşaması).
+
 ## v0.4.2 — V474 (2026-12-10)
 
 Aşama H adım-3 ilk dilim: REFERANSSIZ devirt — e8→VM envanteri + stub

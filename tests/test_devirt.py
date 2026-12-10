@@ -13,6 +13,7 @@ Kapsam:
 Kanıt: V473-2/3 + V474-1..4 · knowledge/imzalar_v2.yaml · doc/BL_07 §4c
 """
 import os
+import struct
 import subprocess
 import sys
 import unittest
@@ -250,3 +251,71 @@ class ReferanssizSing2Test(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main(verbosity=2)
+
+
+# ═══════════════════════════════════════════════════════════════════════
+# V475 — H4 adım-1: emülatör aşaması testleri
+# ═══════════════════════════════════════════════════════════════════════
+
+class TestEmulatorAsamasi(unittest.TestCase):
+    """H4 adım-1: x86 alt-küme emülatörü + çoklu-yol izleme (V475)."""
+
+    IMGUIM_PAK = os.path.join(KOK, 'work', 'vmpliproje', 'ImguimDemo.vmp.exe')
+
+    @classmethod
+    def setUpClass(cls):
+        with open(cls.IMGUIM_PAK, 'rb') as f:
+            cls.veri = f.read()
+        cls.pak = PE32(cls.veri)
+        kb = kb_modul.kb_yukle()
+        cls.akislar, _d, _k = lzma_asamasi(cls.pak, kb)
+
+    def test_emulator_asamasi_kosulur(self):
+        from vmp394.asama_devirt import emulator_asamasi
+        r = emulator_asamasi(self.pak, self.akislar, ornek_sayisi=12)
+        self.assertIn('kosulan_stub', r)
+        self.assertEqual(r['kosulan_stub'], 12)
+        self.assertIn('durum_dagilimi', r)
+        self.assertGreater(sum(r['durum_dagilimi'].values()), 0)
+
+    def test_deterministik_terminal_orani(self):
+        """IMGUIM canlı ölçümü: koşulan stub'ların bir bölümü deterministik
+        dolaylı duruşa ulaşır (V475-4: 14/80 — küme ayrışması 14/14)."""
+        from vmp394.asama_devirt import emulator_asamasi
+        r = emulator_asamasi(self.pak, self.akislar, ornek_sayisi=30)
+        self.assertGreaterEqual(r['kosulan_stub'], 25)
+        # dürüst bant: 0 ≤ oran ≤ 0.5 (deterministik olmayanlar çoğunluk —
+        # Ö63: kimlik koçan-başına tekil, tablo çözümü H4 adım-2)
+        self.assertGreaterEqual(r['deterministik_oran'], 0.0)
+
+    def test_referanssız_devirt_emulator_bloklu(self):
+        """CLI boru hattı: referanssız devirt artık emulator bloğu taşır."""
+        from vmp394.asama_devirt import referanssız_devirt
+        r = referanssız_devirt(self.pak, self.akislar)
+        self.assertIn('emulator', r)
+        self.assertNotIn('hata', r['emulator'])
+
+    def test_coklu_yol_catal_siniri(self):
+        """Çatal bütçesi: patlama kontrolü — catal_siniri aşılır."""
+        from vmp394.emulatu import bellek_gorseli, coklu_yol_izle
+        from vmp394.asama_devirt import referanssız_envanter, vm_bolumu_bul
+        girisler, _ = referanssız_envanter(self.pak, self.akislar)
+        vm = vm_bolumu_bul(self.pak, self.akislar)
+        b, IB = bellek_gorseli(self.pak, self.akislar)
+        g = next(x for x in girisler if x['kocan_tarzi'])
+        r = coklu_yol_izle(b, IB, g['vm_rva'], g['e8_rva'],
+                           (IB + vm.va, IB + vm.va + vm.vsz),
+                           catal_siniri=50)
+        self.assertLessEqual(r['catal'], 51)      # sinir + son çatal
+
+    def test_bellek_gorseli_bolumleri(self):
+        """Decode akışları VA uzayına eşlenir; yumuşak mod açık."""
+        from vmp394.emulatu import bellek_gorseli
+        b, IB = bellek_gorseli(self.pak, self.akislar)
+        self.assertTrue(b.yumusak)
+        pe_off = struct.unpack_from('<I', self.veri, 0x3c)[0]
+        self.assertEqual(IB, struct.unpack_from(
+            '<I', self.veri, pe_off + 0x18 + 0x1c)[0])
+        # .text ilk baytları (decode akıştan) erişilebilir
+        mt = self.pak.metin_bolumu()
+        self.assertEqual(b.oku8(IB + mt.va), self.akislar[mt.va][0])

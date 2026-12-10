@@ -7,4 +7,4 @@ kayıtları — Aşama H adım-3 ilk dilim).
 Sıfır dış bağımlılık — yalnız Python stdlib.
 """
 
-SURUM = "0.4.2"
+SURUM = "0.5.0"
