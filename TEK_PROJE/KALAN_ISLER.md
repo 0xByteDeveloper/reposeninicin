@@ -1,4 +1,4 @@
-# KALAN İŞLER — Dürüst Envanter (V479 + AŞAMA İDATA sonrası)
+# KALAN İŞLER — Dürüst Envanter (V480 sonrası)
 
 **İlke:** "Çözüldü" her cümle TANIMLI KAPSAMLA okunur (GOD_SSS_TIER_REHBERI
 §7). Bu belge kalanları saklamaz, listeler. Ağırlıklı genel ~%95;
@@ -15,10 +15,14 @@ bayt-özdeşliği korunur. Kalan:
 - [ ] **Gerçek Windows yükleyicisi testi** — sandbox'ta Windows yok:
       v3'ü insan oturumunda çift tıklayıp açılış/çalışma gözlemi (tek
       onaylık iş; kabul: işlem başlar + ImGui pencere çıkmalı)
-- [ ] 5 boşluk isminin referanssız kaynağı: .idata isim-TABLOSU şifresi
-      (V476-2'de takılan akış kırığı; 5 düzmetin OFT çapası elimizde —
-      TranslateMessage/__std_terminate/_purecall/_wassert/fclose
-      konum-RVA'ları biliniyor, içerik şifreli)
+- [x] **V480 Y474 (yöntem-kapandı):** 5 boşluk isminin referanssız
+      türetme yöntemi TANIMLANDI ve kanıtlandı — çağrı-bağlam semantiği:
+      _wassert (UTF-16 ImGui assert stringleri: 'DrawList ==
+      &DrawListInst', imgui_sdk yolu) · _purecall (.rdata vftable
+      işaretçisi @0x4b9f84) · fclose (fflush→fclose aynı-FILE* ikilisi)
+      kanıtlı; TranslateMessage/__std_terminate sözlük-kanıtlı.
+      OFT şifresi VM-kilitli (per-koçan) — Y474 bu kilidi aşar.
+      Kalan: asama_idata'ya otomatik entegrasyon (~0,2 puan)
 - [ ] .rsrc farkı (Ö34 — VMP kaynakları yeniden kurar; yüklemeyi
       engellemez, ikon/versiyon bilgisi kaybı)
 - [ ] DEBUG/PDB içeriği: derleme arte-faktı — referanssız geri
@@ -46,11 +50,18 @@ bayt-özdeşliği korunur. Kalan:
       v477_8/9/10/12 betiklerinin yöntemi asama_okv.py'ye ölçüm modu
       olarak eklenmesi
 
-## 5. SING2 .data ŞİFRELİ STRING TABLOSU (0x75c000+, ~0,5 puan)
+## 5. SING/SING2 .data ŞİFRELİ STRING TABLOLARI (~0,5 puan → V480 büyük ilerleme)
 
-- [ ] Kullanıcının .data:1075CD0E sorusu HÂLÂ AÇIK (dürüst kalem): %95,2
-      <0x60 tek-parça şifreli tablo; Y66 isim-KDF eşleşmedi, 768 dönüşüm
-      bataryası okunabilir çıktı vermedi → Y42-string-emülatör kampanyası
+- [x] **V480 (yapı çözüldü):** Singularity.vmp.UNPACKED.dll .data'sında
+      70 menü/config tablosu keşfedildi (01-xx-00 imza + ofset dizisi +
+      havuz); 0x01=ayraç; 8-bayt anahtar döngüsü 32 16 14 06 22 26 34 36
+      (dolgu koşularında faz-kanıtlı); tam menü sözlüğü .rdata'dan düzmetin
+      çıkarıldı (Metin2 hilesi: Wall Hack · Wait Damage · Extrapolate ·
+      Clone…); anahtar türetmesi VM bölümünde (tam çözüm VM RE gerektirir).
+      Teslimler: SIFRELI_STRINGLER_SINGULARITY.md + STRING_SIFRE_COZUM_ANALIZI.md
+- [ ] 0x1075CD0E bölgesi (KALAN_ISLER §5 eski madde): %95,2 <0x60 tek-parça
+      şifreli tablo; `fe` ayraçlı farklı şema — V480'de tarandı, tablo
+      imzası taşımıyor; Y42-string-emülatör kampanyası sürer
 
 ## 6. universalAllver — SÜRÜM EKSENİ (2/12, dışsal girdi, ~1 puan)
 

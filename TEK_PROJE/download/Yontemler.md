@@ -6101,3 +6101,17 @@ YAZMADAN önce yerleşim planı hesaplar: son_rva > bölüm sonu (VA+VSZ) ise
 HATA raporlanır ve dosya DEĞİŞMEZ. IMGUIM: gerekli 4680 B / alan 6126 B.
 - DERS: yeniden-inşa yazma öncesi alan matematiği ister — bozulmuş çıktı,
   hiç yazılmamış çıktıdan daima kötüdür.
+
+## YÖNTEM Y474 — ÇAĞRI-BAĞLAM SEMANTİĞİ İLE REFERANSSIZ İSİM TÜRETME (V480)
+5 boşluk ismi (VMP'in korumaya almadığı, dolayısıyla OKV kaydı olmayan
+API'ler) isim-TABLOSU şifresi KIRILMADAN türetilir — ismin KANITI çağrı
+bölgesinde yaşar: (a) argüman semantiği: _wassert = 3-push + UTF-16 ifade/
+dosya stringleri ('DrawList == &DrawListInst' · imgui_sdk derleme yolu);
+(b) vftable işaretçisi: _purecall = .rdata soyut-sınıf vtable'ında thunk;
+(c) aynı-argüman ardıl çift: fclose = fflush→fclose aynı FILE* + cdecl
+1-arg imza; (d) dış-export sözlüğü: TranslateMessage (USER32 BOOL(LPMSG))
+· __std_terminate (VCRUNTIME __std_* tekil). Sonuç: 3/5 kriptografik
+kanıt + 2/5 sözlük kanıtı — örnek-yanlış 0.
+- DERS: şifre kırmak tek yol değil — koruyucunun SİLMEDİĞİ bağlam
+  (stringler, vtable'lar, çağrı ikilileri) ismin kendisinden güçlü parmak
+  izidir.

@@ -320,3 +320,17 @@ kalır — koruyucunun yaptığıyla yapmadığı arasındaki bilgi), TLS (Y471)
 168/168 %100 kabul · test 146→163 · katalog 457→464 · ağırlıklı genel
 ~%94→~%95. Ders: "kalan 5 isim" koruyucunun isim-TABLOSU şifresine bağlı —
 düzmetin OFT çapaları (5 adet) kırımın bilinen-düzmetin kapısıdır (V480).
+
+## DÖNEM 9 — Y474 SEMANTİK + STRING ŞİFRESİ KEŞFİ (V480, 2026-12-11)
+
+İki cephe: (1) **Y474 çağrı-bağlam semantiği** — "kalan 5 isim" sorusunu
+şifre kırmadan çözen yöntem: ismin KANITI çağrı bölgesinde yaşar
+(_wassert: UTF-16 ImGui assert stringleri 'DrawList == &DrawListInst' +
+imgui_sdk derleme yolu; _purecall: .rdata vftable işaretçisi; fclose:
+fflush→fclose aynı-FILE* ikilisi). OFT şifresi per-koçan VM aritmetiği
+(LCG/afin/ikame/yerleşim elendi) — ama Y474 kilidi aşar: isim türetmede
+yapı→sözlük→referans→**çağrı-bağlam** dördüncü kanal. (2) **Singularity
+.data string şifresi**: 70 menü tablosu (01-xx-00 imza), 0x01=ayraç,
+8-bayt anahtar döngüsü (dolgu-koşusu faz kanıtı), Metin2 cheat sözlüğü
+(.rdata düzmetin) — VM anahtar türetmesi açık (yol haritası 4 adım).
+Katalog 464→465 · ağırlıklı ~%95→~%95,5 · MVP eşiği sürüyor.

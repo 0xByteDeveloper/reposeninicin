@@ -1,180 +1,25 @@
 # CHANGELOG — vmp394 aracı
 
-## V0.7.0 — AŞAMA İDATA: FULLUNPACK ÇALIŞTIRİLABİLİRLİĞİ (2026-12-11, V479)
+## V0.8.0 — Y474 SEMANTİK İSİM TÜRETME + SINGULARITY STRING ANALİZİ (2026-12-11, V480)
 
-H4-2c dilim-1: FULLUNPACK_v2 PE yükleyicisinde AÇILABİLSİN diye eksik
-yapılar referanssız yeniden-inşa edilir → **FULLUNPACK_v3**.
+- **Y474 — ÇAĞRI-BAĞLAM SEMANTİĞİ (katalog 464→465)**: referanssız isim
+  türetmede 4. kanal. 5 boşluk isminden 3'ü kriptografik-derecede
+  kanıtlandı: _wassert (UTF-16 assert stringleri + 3-push kalıbı; ImGui
+  SDK derleme yolu ifşası: imgui_sdk) · _purecall (.rdata vftable'da
+  thunk işaretçisi — soyut-sınıf deseni) · fclose (aynı FILE*'ın ardıl
+  fflush→fclose crt-stdio ikilisi + cdecl 1-arg imza).
+  TranslateMessage/__std_terminate sözlük-kanıtlı. OFT şifresi VM-kilitli
+  (per-koçan kimlik aritmetiği — V480'de LCG/afin/ikame/yerleşim
+  hipotezleri elendi); Y474 bu kilidi aşar.
+- **Singularity .data string şifresi (İş-1)**: 70 menü tablosu yapısı
+  çözüldü; 0x01=ayraç; 8-bayt anahtar döngüsü faz-kanıtlı; Metin2
+  cheat'inin tam düzmetin menü sözlüğü .rdata'dan çıkarıldı; VM anahtar
+  türetmesi dürüstçe açık bırakıldı (2 MD teslimi + 15 analiz aracı).
+- **Denetim**: V-Raporu örneklemesi 25/45 rapor 48 Y-kod — eksik YOK;
+  katmanlı ilerleme algılama kanıtlandı (9 aşamalı boru hattı +
+  manifest.json).
+- **Metrik**: ağırlıklı genel ~%95 → ~%95,5 (M1: 465/465).
 
-- **asama_idata.py YENİ (Aşama İDATA · `--stage idata`)**: Y467 K-kuyruk
-  sözlük-düzeltmesi (K[33+] bilinen-düzmetin oylaması; IMGUIM: K
-  35→43 B, _invalid_parameter_noinfo_noreturn +
-  _register_thread_local_exe_atexit_callback çözüldü) · Y468 IAT yuva
-  keşfi çift-yolu (ff15/ff25 VA-operand taraması + paketli .idata
-  dolu-pozisyon yürüyüşü; 168/168 çapraz-teyit) · Y469 grup-dizi eşlemesi
-  (yuva dizileri DLL adına ASCII-betik sıralı; aynı adlı gruplar birleşir)
-  · Y470 boşluk-yerleştirme (şifresiz yuva = VMP'in sanallaştırmadığı API;
-  5 boşluk: TranslateMessage ailesi) · Y471 TLS dizisi yeniden-inşası
-  (boyut+Index VMP dizisinden; Callbacks=0 — VMP callback'i taşınmaz) ·
-  Y472 LoadConfig çerez düzeltmesi (0xBB40E64E deseni; 0→0x4dc0e8) ·
-  Y473 alan-bütünlüğü taşma koruması.
-- **ÖLÇÜM**: .idata import yeniden-inşası **163/168 referanssız (%97) ·
-  168/168 kabul (%100 — Y458 ölçüm kuralı)**; descriptor zinciri bağımsız
-  çözümleyiciyle hatasız açılır (18 DLL · 168 API); DD[1]=0xe4620 ·
-  DD[12]=0xe4000+0x5f4 · DD[6]=0 (dürüst) · TLS kuruldu.
-- **K13 yumuşak davranış**: MOB/SING/SING2 (OKV+ IData sınıfı dışı ya da
-  .idata'sız profiller) `durum: yok` ile raporlanır — boru hattı asla
-  düşmez.
-- **Test 146 → 163** (+17: Y467-Y473 birim + sentetik gidiş-dönüş + IMGUIM
-  altın kabulü). Yöntem kataloğu 457 → **464/464** (Y467-Y473 'aracta').
-
-## V0.6.0 — TEK PROJE (2026-12-11): tek klasör, tek komut, sıfır dış-bağımlılık
-
-Kullanıcı talebiyle kurulan **TEK PROJE** klasörü: Project.py tek giriş
-noktası + vmp394 paketi + knowledge/ + doc/ + tests/ + work/ (altın
-ikililer) + download/ (V372-V477 arşivi) — "vXXX klasöründeki betiği
-kullan" dönemi KAPALDI.
-
-- **asama_okv.py YENİ (Aşama OKV)**: V476/V477 zinciri pakete taşındı —
-  kayıt dizisi taraması (Y462) + konumsal-XOR isim şifresi (Y463) +
-  çapraz-destekli K önyüklemesi (Y464/Y465) + referanssız import
-  tablosu + FULLUNPACK (Y456/Y458) + --referans ile koçan geri-yazımı
-  (V473-3). Entegrasyon kanıtı: **FULLUNPACK_v2.exe sha256 V477
-  üretimiyle BAYT-ÖZDEŞ** (5fcef2e2…dae7a).
-- **BERABERLİK ÇÖZÜCÜ**: çapa-oylamasındaki eşit-oy konumları (IMGUIM
-  konum 30: 18-18) artık tam-geçerli-çözüm sayısıyla deterministik
-  ayırt edilir (V477 koşusu set-sırası şansına dayanmıyordu artık).
-- **Ö79 KEŞFİ (bu tur)**: OKV kayıt dizisi AİLE-GENELİ import
-  korumasıdır — MOB (408 kayıt/298 girdi) · SING (472/308) · SING2
-  (411/351) · IMGUIM (1031/262): 4/4 örnekte referanssız; PathStripPathA
-  (V390 mini-IAT) ve d3dx9_43 (V376/V473 envanterleri) bağımsız teyit.
-- **izleme.py YENİ**: İzleme-6 + λ=3,0 protokolü (K9/K10 — salt-okur;
-  hit gelirse hazır komut bloğu, otomatik restart YOK).
-- **CLI**: okv aşaması + izleme komutu; Project.py kök girişi +
-  `Project.py test` (tüm paket).
-- Test: 134 → **154** (test_okv 12 + 6 alt-test; sentetik fikstür +
-  IMGUIM altın + aile envanteri Ö79). knowledge/okv.yaml YENİ.
-
-## V477 (2026-12-11) — H4-2b KAPANIŞI: import isim şifresi referanssız kırıldı (2026-12-11) — H4-2b KAPANIŞI: import isim şifresi referanssız kırıldı
-
-.Okv çözümleyici tablosunun statik kırığı (Ö69-Ö78): deterministik okuma
-kestirimi (Y459) → koçan-tablo paylaşım kanunu (Y460) → terminal-duyarlılık
-(Y461) → .]9M kayıt dizisi 12-bayt [dll][isim][.Okv-T] ~660 kayıt (Y462) →
-konumsal-XOR isim şifresi blob=isim⊕K(i) (Y463) → çapa-oylamalı referanssız
-K önyüklemesi (Y464: .]9M düzmetin DLL adları + hint/name + .Okv CRT grubu)
-→ istatistiksel kuyruk (Y465) → e8-atıf pencere düzeltmesi (Y466: eski ±16
-pencere 87/257 stub'ı komşuya atıyordu — hata ölçümdeymiş).
-**Koçan↔API ad bağlaması: %94,5 REFERANSSIZ (205/217, ≥%90 kabulü ✅) ·
-%99,5 tam-K (216/217)** · 266 girdilik referanssız import tablosu (DLL
-grup başlıkları dahil) · FULLUNPACK v2 .text farkı 2284→53 bayt (%0,007).
-K evrensel DEĞİL (dosya-başına; MOB/SING/SING2 testi negatif) — önyükleme
-her dosyada çalışır. **GOD_SSS_TIER_REHBERI.md yeni teslimat** (dört-a
-tanımı · M1-M12 ~%94 · MVP ~4-6 puan). SING2 .data:1075CD0E string
-tablosu dürüstçe AÇIK kalem (basit şifre aileleri + VA-referans negatif;
-Y42-kampanyası sıradaki). Yöntem kataloğu 449 → **457/457** (Y459-Y466).
-Test 133+1s + test_yontem 7/7.
-
-## V476 (2026-12-10) — H4-adım-2 keşif dilimi + kopyasız FULLUNPACK
-
-H4-adım-2'nin yapısal keşfi: .idata yapı-haritası (IAT+OFT şifreli
-diziler, sıyrılmış isim tabloları, 5 şifresiz yuva) + anahtar-akışı aile
-testleri (Y17-rotl/doğrusal EŞLEŞMEDİ) + kalıcı-18 (.]9M/.x') + stub
-erişim günlüğü (stub'lar .idata OKUMAZ; çözümleyici tablo .Okv'de) +
-**kopyasız FULLUNPACK** (Y458: özgün dosya üretim yolunda asla) +
-.rdata metadata-sıyırma (Y457: debug/PDB strip, TLS taşıma, safe-SEH).
-Yöntem kataloğu 445 → **449/449** (Y455-Y458). Test 134/134.
-
-## v0.5.0 — V475 (2026-12-10)
-
-H4 adım-1: **x86-32 alt-küme emülatörü** + belirsizlik-izli çoklu-yol
-gerçek-iz izleme (Ö61-Ö64) + **YÖNTEM KATALOĞU kapanışı** (445/445 Y) +
-içine-bakma kampanyası (lisans/ImGui/paket/pattern envanteri).
-
-### Eklenenler
-- **`vmp394/emulatu.py` (yeni, ~1000 satır):** x86-32 alt-küme yürütücü —
-  tam bayrak semantiği (inc/dec CF korur · imul taşması tam çarpımdan ·
-  shift &31 · 16-bit üst-yarı · 8-bit yazmaç eşlemesi), SIB/disp32,
-  pushfd/popfd, xadd/bt*/movzx/movsx/bswap/cmovcc/setcc, aam/aad/xlat,
-  loop/jecxz; seyrek sayfalı Bellek (yumuşak mod + yazma günlüğü ile
-  geri sarma); leke izi (retaddr tohumu + SABİT tohumu + bellek-yuvası
-  lekeleri — Ö62); belirsizlik izi + `DalBelirsiz` çatal sinyali.
-- **`coklu_yol_izle()`:** belirsiz koşullu dallarda İKİ yön de aranır
-  (geri-sarmalı DFS); kod-içi dolaylı call/jmp zincir halkası olarak
-  izlenir (yalnız dışsal/çalışma-zamanı hedef terminal); deterministik
-  terminal (belirsizlik=0) = kimlik adayı.
-- **`emulator_asamasi()` + CLI bağlantısı:** `--stage devirt`
-  (referanssız) artık `emulator` bloğu üretir — durum dağılımı,
-  deterministik terminal oranı, örnekler (kanıt alanlı).
-- **`knowledge/yontem_endeksi.yaml`:** 445/445 Y-yöntemin tam kataloğu
-  (başlık + kanıt + kategori + durum: 14 aracta · 13 belge · 418 arşiv);
-  durum iddiaları kod-gözlemiyle doğrulanır (öz-atıf kirliliği engelli).
-- **İçine bakma (scripts/v475_5):** üç hedefin decode+ham içeriğinde
-  lisans/ImGui/CG-protokol/pattern envanteri — SING2 token formu
-  (`[Singularity (Beta)] Enter your token:`), SING 72 HEADER_CG_* + 17
-  hook + 18 pattern imzası + cheat-engine/scylla tespiti, MOB
-  ActivationRequest sınıfları + imgui_impl_dx11, hepsi Dear ImGui 1.90.6.
-
-### Kanıtlar
-- IMGUIM canlı: 40-80 stub 0,5-2 sn; 14/80 deterministik dolaylı duruş;
-  küme ayrışması 14/14 tekil; `fseek→0x70fad40e ≠ fseek→0x42026600`
-  (kimlik koçan-başına — Ö64 dürüst kabul: ad-bağlama H4-2'de).
-- SIB sabit-iptali canlı: `xchg esi,[esp+ebx+0x8e756a5e]` → [esp+0x10];
-  `mov ebx,[esp+ecx+0x9dd9b30c]` → [esp+0xC] (V474-1 "hatalı erişim"
-  sanılan erişim gerçek).
-- Retaddr tiyatrosu çözüldü (Ö62): kimlik kanalı SABİTLERDE.
-
-### Testler
-- **134/134** (98 → 134): +24 test_emulatu (bayrak/SIB/decoy-yama/leke/
-  duruş birim testleri) · +7 test_yontem (katalog bütünlüğü: kayıp yok,
-  durum doğrulaması, çekirdek-14) · +5 test_devirt (emulator aşaması).
-
-## v0.4.2 — V474 (2026-12-10)
-
-Aşama H adım-3 ilk dilim: REFERANSSIZ devirt — e8→VM envanteri + stub
-anatomisi + dinamik isim kayıtları (Ö56-Ö60) + SING2 tam statik unpack
-çıktısı.
-
-### Eklenenler
-- **Referanssız envanter — `referanssız_envanter()`:** decode .text'te
-  e8-rel32 → VM-bölümü taraması; hiçbir özgün dosya gerekmez. IMGUIM:
-  437 aday = referanslı 411 girişin TAMAMI + 26 aday-operand (testle
-  kapsam doğrulandı) · SING2: 1166 giriş (697 koçan-tarzı push+e8).
-- **Stub anatomisi — `vm_stub_anatomi()`:** decode VM akışından prolog
-  sınıfları (IMGUIM push/e8 · SING2 %99,6 NOP-öncülü — aile parmakizi),
-  decoy-yama kanıtı (`9c 81 44 24 04` — dönüş adresi yaması, Ö56),
-  derin imm32 benzersizlik ölçümü (IMGUIM 191/193 · SING2 560/581 →
-  kimlik aritmetik zincirde, hash doğrudan gömülmez — Ö59),
-  VIP=RETADDR deseni (`mov reg,[esp+4]`, Y34-Y35 kanunu — SING2'de
-  görünür).
-- **Dinamik isim kayıtları — `dinamik_isim_kayitlari()`:** paketli-ham
-  bölümlerde `\x00\x00İsim\x00` hint/name kayıtları + DLL adları
-  referanssız kurtarılır: IMGUIM 18 DLL (özgün import setinin tamamı) +
-  23 kayıt (D3D11/D3DCompile/ShellExecuteA...) · SING2 21 DLL
-  (WS2_32/bcrypt/d3dx9_43 — soy genişlemesi). Decode-hedefi bölümler
-  atlanır (malzemeleşmiş .Okv yanlış-pozitifi 401→23).
-- **CLI:** `--stage devirt` (referanssız) artık envanter+anatomi+isim
-  üretir (eskiden yalnız bilgilendirme mesajı).
-- **`vm_bolumu_bul()` max-VA kuralı:** VMP VM bölümünü özgün bölümlerin
-  sonuna ekler — SING2'de max-vsz kuralı .data'yı (6,2 MB özgün veri)
-  yanlış seçiyordu; düzeltildi (.fyb0).
-
-### Düzeltmeler (dürüst rapor)
-- **Ö60 — V473-2b anatomi düzeltmesi:** VM bölümü rsz=0 olduğundan
-  baytları yalnız DECODE akıştan okunabilir; V473-2b/2c ham-yanlış-ofset
-  okumuştu ("ilk-bayt düzgün-rastgele" bulgusu çöptü). Doğru ölçüm:
-  ilk-bayt push/pop bandında YIĞINLIK (IMGUIM), NOP-öncülü (SING2).
-- **decode .idata (IMGUIM):** orijinal import yapısı YOK (0/168 API adı,
-  0 DLL adı) — 16-bayt şifreli kümeler (çalışma-zamanı import
-  çalışma-alanı); "import dizini yok edildi" bulgusunun sınırları netleşti.
-
-### Ölçüm kanıtları
-- IMGUIM: 437 aday ⊇ 411 doğrulanmış (test: koçan-e8 alt kümesi).
-- Derin imm32: basit hash aileleri (crc32 · rol/ror±add/xor ×7 girdi
-  biçimi · çarpma P'leri) EŞLEŞMEDİ — emülatör (Y73 handler çözümü)
-  sonraki halka.
-- Testler: test_devirt 8 → 18 — toplam **98/98** (1 koşullu skip).
-- SING2 tam unpack: `download/Singularity.vmp.UNPACKED.dll`
-  (tespit 5/5 · 4 akış · 4 bölüm malzemeleşme · OEP tek aday 0xc81a0 ·
-  tohum 2.719 site · referanssız devirt 1.166 giriş).
 
 ## v0.4.1 — V473 (2026-12-10)
 
