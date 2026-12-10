@@ -16,6 +16,7 @@ import sys
 from . import SURUM
 from . import kb as kb_modul
 from .asama_bolum import bolum_asamasi
+from .asama_devirt import devirt_asamasi
 from .asama_import import import_asamasi
 from .asama_lzma import HataRaporu, lzma_asamasi
 from .asama_oep import oep_asamasi
@@ -25,10 +26,12 @@ from .asama_tohum import tohum_asamasi
 from .manifest import ep_duzelt, manifest_olustur, sha256, yazdir
 from .pe32 import PE32, PEHata
 
-BUTUN_ASAMALAR = ('tespit', 'lzma', 'surum', 'bolum', 'import', 'oep', 'tohum')
+BUTUN_ASAMALAR = ('tespit', 'lzma', 'surum', 'bolum', 'import', 'oep',
+                  'tohum', 'devirt')
 
 
-def boru_hatti(girdi_yolu, asamalar, kb, cikti_koku, oep_duzurt_istegi):
+def boru_hatti(girdi_yolu, asamalar, kb, cikti_koku, oep_duzurt_istegi,
+               referans_yolu=None):
     """Aşama boru hattını koşur; (manifest, çıkan_dosyalar) döndürür."""
     with open(girdi_yolu, 'rb') as f:
         veri = f.read()
@@ -118,6 +121,27 @@ def boru_hatti(girdi_yolu, asamalar, kb, cikti_koku, oep_duzurt_istegi):
                                ensure_ascii=False, indent=1)
                 cikanlar['tohum_siteleri.json'] = tohum_yolu
                 tohum['tam_liste'] = 'tohum_siteleri.json'
+        if 'devirt' in asamalar:
+            # Aşama H (V473): import-koçan envanteri + geri-yazım —
+            # referans (özgün) dosya zorunlu (K6: her ikisi salt-okur)
+            if referans_yolu:
+                ref_veri = open(referans_yolu, 'rb').read()
+                orj_pe = PE32(ref_veri)
+                mt_o = orj_pe.metin_bolumu()
+                text_o = ref_veri[mt_o.ham:mt_o.ham + mt_o.rsz]
+                mt_p = pe.metin_bolumu()
+                text_p = akislar.get(mt_p.va) if akislar else None
+                if text_p is None:
+                    text_p = pe.veri[mt_p.ham:mt_p.ham + mt_p.rsz]
+                sonuclear['asamalar']['devirt'] = devirt_asamasi(
+                    pe, orj_pe, text_p, text_o)
+            else:
+                sonuclear['asamalar']['devirt'] = {
+                    'durum': 'referans yok — koçan envanteri referanssız '
+                             'mod Aşama H sonraki halkasıdır (VM çözücü '
+                             'hash çözümü); --referans <ozgun-dosya> veriniz',
+                    'kanit': 'V473-2/3 · doc/BL_07',
+                }
     except (HataRaporu, PEHata) as e:
         if isinstance(e, HataRaporu):
             hata = e.sozluk()
@@ -146,6 +170,8 @@ def ana(argv=None):
                    help="manifest.json çıktısını stdout'a bas")
     u.add_argument('--oep-duzurt', action='store_true', dest='oep_duzurt',
                    help="doğrulanmış OEP'yi EP'ye yaz (ayrı dosya)")
+    u.add_argument('--referans', default=None, dest='referans',
+                   help='devirt aşaması için özgün (paketlenmemiş) dosya')
     u.add_argument('--cikti-dizin', default='out', dest='cikti_koku',
                    help='çıktı kökü (varsayılan: out/)')
     alt.add_parser('surum', help='sürümü yazdır')
@@ -173,8 +199,14 @@ def ana(argv=None):
         if 'surum' in asamalar:
             asamalar = tuple(a for a in BUTUN_ASAMALAR
                              if a in asamalar or a in ('tespit', 'lzma'))
+        # devirt: tespit+lzma+bolum zinciri üzerinde koşar
+        if 'devirt' in asamalar:
+            asamalar = tuple(a for a in BUTUN_ASAMALAR
+                             if a in asamalar
+                             or a in ('tespit', 'lzma', 'bolum'))
         m, cikanlar = boru_hatti(arg.dosya, asamalar, kb,
-                                 arg.cikti_koku, arg.oep_duzurt)
+                                 arg.cikti_koku, arg.oep_duzurt,
+                                 referans_yolu=arg.referans)
         if arg.json:
             print(json.dumps(m, indent=1, ensure_ascii=False))
         else:

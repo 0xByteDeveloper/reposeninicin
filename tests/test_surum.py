@@ -1,10 +1,10 @@
-"""test_surum — V471 sürüm matrisi testleri.
+"""test_surum — V471/V473 sürüm matrisi testleri.
 
-Kapsam: KB yapısı · matris komutu (3 gerçek örnek + 1 özgün) · IMGUIM çift
+Kapsam: KB yapısı · matris komutu (4 gerçek örnek + 1 özgün) · IMGUIM çift
 doğrulaması (GENELLEME KANITI: ilk aile-dışı dosyada veri bölümleri bayt-özdeş
-+ .text dif sabitleri + CRT 32/32) · profil sınıflaması · universalAllver
-bekleyen slotları · CLI duman.
-Kanıt: V471-0a/0b/0c (Ö27-Ö43) · knowledge/imzalar_v2.yaml · knowledge/altin.yaml
++ .text dif sabitleri + CRT 32/32) · SING2 iç-tutarlılık (özgün çift YOK —
+V473) · profil sınıflaması · universalAllver bekleyen slotları · CLI duman.
+Kanıt: V471-0a/0b/0c (Ö27-Ö43) + V473-0/1 (Ö44-Ö51) · imzalar_v2.yaml · altin.yaml
 """
 import json
 import os
@@ -26,6 +26,7 @@ IMGUIM_PAK = os.path.join(KOK, 'work', 'vmpliproje', 'ImguimDemo.vmp.exe')
 IMGUIM_ORJ = os.path.join(KOK, 'work', 'vmpliproje', 'ImguimDemo.exe')
 MOB = os.path.join(KOK, 'work', 'binaries', 'metin2-mobware-v3.dll')
 SING = os.path.join(KOK, 'work', 'binaries', 'Singularity_final.dll')
+SING2 = os.path.join(KOK, 'work', 'binaries', 'Singularity.vmp.dll')
 
 
 class SurumKBTest(unittest.TestCase):
@@ -38,11 +39,23 @@ class SurumKBTest(unittest.TestCase):
 
     def test_imzalar_v2_yapi(self):
         iv2 = self.kb['imzalar_v2']
-        self.assertEqual(set(iv2['profiller']), {'MOB', 'SING', 'IMGUIM'})
-        self.assertEqual(len(iv2['ornekler']), 4)
+        self.assertEqual(set(iv2['profiller']), {'MOB', 'SING', 'SING2', 'IMGUIM'})
+        self.assertEqual(len(iv2['ornekler']), 5)
         for ad, blg in iv2['ornekler'].items():
             for alan in ('yol', 'sha256', 'profil', 'tespit'):
                 self.assertIn(alan, blg, f'{ad}.{alan} eksik')
+
+    def test_sing2_olcumler_yapi(self):
+        """SING2 ölçüm bloğu (V473) — iç-tutarlılık kanıtı alanları tam."""
+        s2 = self.kb['imzalar_v2']['sing2_olcumler']
+        self.assertEqual(s2['akis_uzunluklari'],
+                         {'text': 837120, 'rdata': 700928,
+                          'data': 6191616, 'fyb0': 3585024})
+        self.assertEqual(s2['oep']['aday_rva'], '0xc81a0')
+        self.assertEqual(s2['kalici_iat_fyb1']['gecerli_rva'], 32)
+        self.assertEqual(s2['kalici_iat_fyb1']['hepsi_ep_bolumu_fyb2'], 32)
+        self.assertEqual(s2['reloc']['tip3_highlow'], s2['reloc']['eski_sing_tip3'])
+        self.assertEqual(s2['tohum']['site_sayisi'], 2719)
 
     def test_motor_degismezleri(self):
         sabitler = self.kb['imzalar_v2']['motor_uyumlulugu']['sabitler']
@@ -203,16 +216,17 @@ class MatrisTest(unittest.TestCase):
         cls.m = matris_olustur(kb=cls.kb)
 
     def test_tum_ornekler_tamam(self):
-        self.assertEqual(self.m['ozet']['ornek_sayisi'], 4)
+        self.assertEqual(self.m['ozet']['ornek_sayisi'], 5)
         self.assertEqual(self.m['ozet']['uyumsuz'], [])
-        self.assertEqual(self.m['ozet']['tamam'], 3)
+        self.assertEqual(self.m['ozet']['tamam'], 4)
 
     def test_profil_ayristirmasi(self):
-        """Üç gerçek örnek üç FARKLI profili kesin ayırmalı."""
+        """Dört gerçek örnek dört FARKLI profili kesin ayırmalı."""
         profiller = {s['ornek']: s.get('profil')
                      for s in self.m['satirlar']}
         self.assertEqual(profiller['MOB_gercek'], 'MOB')
         self.assertEqual(profiller['SING_gercek'], 'SING')
+        self.assertEqual(profiller['SING2_gercek'], 'SING2')
         self.assertEqual(profiller['IMGUIM_paketli'], 'IMGUIM')
         self.assertEqual(profiller['IMGUIM_orijinal'], None)
 
@@ -230,7 +244,90 @@ class MatrisTest(unittest.TestCase):
             [sys.executable, '-m', 'vmp394', 'matris'],
             cwd=KOK, capture_output=True, text=True, timeout=900)
         self.assertEqual(r.returncode, 0, r.stderr + r.stdout)
-        self.assertIn('tamam: 3', r.stdout)
+        self.assertIn('tamam: 4', r.stdout)
+
+
+@unittest.skipUnless(os.path.isfile(SING2), 'SING2 ikilisi yok (work/)')
+class SING2IcTutarlilikTest(unittest.TestCase):
+    """V473 — Singularity.vmp.dll (.fyb ailesi): özgün çift YOK.
+
+    Kanıt modu: iç-tutarlılık + eski SING_final referansıyla yapısal paralellik
+    (Ö44-Ö51): kalıcı-IAT rolü · reloc koruma · OEP prolog · .rsrc farkı.
+    """
+
+    @classmethod
+    def setUpClass(cls):
+        cls.kb = kb_modul.kb_yukle()
+        kb_modul.kb_dogrula(cls.kb)
+        cls.veri = open(SING2, 'rb').read()
+        cls.pe = PE32(cls.veri)
+        cls.t = tespit_asamasi(cls.pe, cls.kb)
+        cls.akislar, cls.detay, _kanit = lzma_asamasi(cls.pe, cls.kb)
+
+    def test_tespit_kesin_5_5(self):
+        """Ö44: .fyb ailesi KB'ye eklenince S4 artık eşleşir → 5/5."""
+        self.assertTrue(self.t['teshis'].startswith('PACKED'))
+        imzalar = self.t['imzalar']
+        dogru = sum(1 for k in ('S1_rsz0_deseni', 'S2_lzma_props',
+                                'S3_ep_vm_akisinda', 'S4_ad_ailesi',
+                                'S5_32bit_dll') if imzalar[k])
+        self.assertEqual(dogru, 5)
+
+    def test_profil_sing2(self):
+        """Ö46: parmak izi SING2 profiliyle birebir."""
+        oz = parmak_izi(self.pe, self.akislar, self.kb)
+        self.assertEqual(profil_siniflandir(oz, self.kb), 'SING2')
+
+    def test_akis_uzunluklari(self):
+        """Ö47: 4 akış — uzunluklar KB ölçümleriyle tam eş."""
+        self.assertEqual(len(self.akislar), 4)
+        self.assertEqual(list(self.akislar),
+                         [0x1000, 0xce000, 0x17a000, 0x766000])
+        s2 = self.kb['imzalar_v2']['sing2_olcumler']['akis_uzunluklari']
+        for ad, dst in (('text', 0x1000), ('rdata', 0xce000),
+                        ('data', 0x17a000), ('fyb0', 0x766000)):
+            self.assertEqual(len(self.akislar[dst]), s2[ad],
+                             f'{ad} uzunluğu eş değil')
+
+    def test_oep_dllmain_prolog(self):
+        """Ö45: OEP 0xc81a0 — DllMain maskeli imza, tek aday; EP yazımı B6'yı bekler."""
+        o = oep_asamasi(self.pe, self.akislar, self.kb)
+        self.assertEqual(o['adaylar'], ['0xc81a0'])
+
+    def test_kalici_iat_rol_paraleli(self):
+        """Ö48: .fyb1 dword'ları .fyb2'ye (EP bölümü) işaret eder — .UzA1 rol paraleli."""
+        import struct
+        b = [x for x in self.pe.bolumler if x.ad == '.fyb1'][0]
+        ham = self.veri[b.ham:b.ham + b.rsz]
+        n = len(ham) // 4
+        dw = struct.unpack('<%dI' % n, ham[:n * 4])
+        fyb2 = [x for x in self.pe.bolumler if x.ad == '.fyb2'][0]
+        gecerli = [d for d in dw if d and fyb2.va <= d < fyb2.va + fyb2.vsz]
+        self.assertEqual(len(gecerli), 32)
+
+    def test_reloc_korunmus(self):
+        """Ö49: reloc blokları GERÇEK — 185 tip-3 girdi, eski SING ile özdeş sayı."""
+        import struct
+        b = [x for x in self.pe.bolumler if x.ad == '.reloc'][0]
+        rel = self.veri[b.ham:b.ham + b.rsz]
+        i, tip3 = 0, 0
+        while i + 8 <= len(rel):
+            rva, boyut = struct.unpack_from('<II', rel, i)
+            if boyut == 0 or boyut > len(rel) - i:
+                break
+            for j in range(i + 8, i + boyut, 2):
+                if struct.unpack_from('<H', rel, j)[0] >> 12 == 3:
+                    tip3 += 1
+            i += boyut
+        self.assertEqual(tip3, 185)
+
+    def test_kimlik_dizileri_soy(self):
+        """Ö50: aynı yazılım soyu — decode .rdata xinput + decode .fyb0 sbiedll."""
+        rdata = self.akislar[0xce000]
+        self.assertIn(b'xinput1_4.dll', rdata)
+        self.assertIn(b'metin2_map_c1', rdata)
+        # sbiedll decode .fyb0 akışında (ham rsz=0 — MOB .retard0 paraleli)
+        self.assertIn(b'sbiedll.dll', self.akislar[0x766000])
 
 
 if __name__ == '__main__':

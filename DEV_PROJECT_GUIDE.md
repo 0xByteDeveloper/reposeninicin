@@ -1,11 +1,15 @@
 # DEV PROJECT GUIDE — vmp394 Monorepo Ana Rehber
 
-**Sürüm:** 1.2 (V471+V472, 2026-12-10) · **Sahip:** Yönetim → araç ekibi (ben) · **Dil:** Türkçe
+**Sürüm:** 1.3 (V473, 2026-12-10) · **Sahip:** Yönetim → araç ekibi (ben) · **Dil:** Türkçe
 **Kapsam:** MOB + SING çift-hedefinin %100 çözümünden çıkan 467 sürümlük bilgiyi,
 hiçbir boşluk bırakmadan, katmanlı ve makine-denetlenebilir bir projeye dönüştürmek.
 **V471 genelleme kanıtı:** ilk aile-DIŞI canlı örnek (IMGUIM çifti) uçtan-uca çözüldü —
-tespit 3/5 doğru davranış · 7 akış decode · profil sınıflaması · EXE-OEP yolu ·
+tespit 3/5 (doğru davranış) · 7 akış decode · profil sınıflaması · EXE-OEP yolu ·
 çift-doğrulama (veri bölümleri bayt-özdeş, CRT 32/32).
+**V473 Aşama H kapanışı:** IMGUIM import-koçanları referanslı geri-yazımla
+752128/752128 bayt-özdeş kapandı (408 ff-koçanı + 12 IAT-erişim + 1 EP-thunk);
+SING2 (Singularity.vmp.dll, .fyb ailesi) 5. örnek olarak matriste — tespit 5/5,
+iç-tutarlılık kanıtı (özgün çift YOK).
 
 > **İlke 1 — Kayıp yok:** Her formül, kanıt ve yöntem ya `doc/` (insan-okur), ya
 > `knowledge/` (makine-okur), ya `vmp394/` (çalışan kod) içinde yaşar. Üçü
@@ -82,6 +86,18 @@ tohumu) kurmak.
 | Ö41 | IMGUIM OEP doğrulaması | sha-anahtarlı bilinen-dosya + CRT 32/32 birebir + thunk raporu (hedef_crt=yanlış, dürüst) — DOĞRULANDI; EP yazımı özgün başlık değeri 0x1a9b | V471-0c |
 | Ö42 | Tohum IMGUIM'de | 825 site (.Okv) + 771 (.]9M) = 1.596 — aile ölçeğiyle uyumlu; VM çözücü bayt kodu gerçek | V471 canlı |
 | Ö43 | Profil parmak izi | MOB/SING/IMGUIM üç profili YAPISAL alanlarla kesin ayrılır (dll/akis_sayisi/ad_ailesi/kalıcı_iat/idata/reloc) — matris 4 örnek × tamam, 0 uyumsuz | V471 matris |
+| Ö44 | SING2 tespiti (4. gerçek örnek) | Singularity.vmp.dll (.fyb ailesi) tespit 5/5 — .fyb KB ad-ailelerine eklendi; bölüm mimarisi SING'in birebir paraleli (.text/.rdata/.data rsz0 + .fyb0 VM + .fyb1 kalıcı-IAT + .fyb2 EP-bölümü + .reloc + .rsrc) | V473-0 |
+| Ö45 | SING2 OEP | 0xc81a0 TEK aday — DllMain maskeli imza (83 7D 0C 01 75, SING cmp varyantı); aile-bilinen değerle eşleşme yok (sha KB'de değil) → insan onayı bekler (B6) | V473-0 |
+| Ö46 | SING2 kalıcı-IAT rol paraleli | .fyb1: 640 dword, 35 nonzero, 32 geçerli-RVA ve 32'nin 32'si .fyb2'ye (EP bölümü) işaret ediyor — eski .UzA1→.UzA2 30/31 ile birebir aynı yapısal rol | V473-1 |
+| Ö47 | SING2 reloc KORUNMUŞ | 122 blok · 185 tip-3 HIGHLOW — eski SING ile ÖZDEŞ sayı; 0x1337 tek tip-1 işaretleyici (temizlik değil) — ilk okuma yanılgısı ham-veri çözümlemesiyle düzeltildi | V473-1 |
+| Ö48 | SING2 .rsrc | paketli-yeni vs paketli-eski 3/512 bayt farklı — aynı yazılım soyu; Ö34 paraleli (kaynaklar yeniden kurulur) | V473-1 |
+| Ö49 | SING2 kimlik dizileri | decode .rdata: xinput1_1..1_4+xinput9_1_0 (MOB paraleli) + [Singularity]+Metins+metin2_map_c1 · decode .fyb0: sbiedll.dll (MOB .retard0 paraleli) · CRT dizileri (TLOSS/SING/DOMAIN) | V473-1 |
+| Ö50 | SING2 farklı-bina kanıtı | decode .text ↔ eski UNPACKED .text 4K-blok örtüşmesi 0/204 — aynı yazılımın FARKLI (daha büyük) binası; .text %54 · .data 16× büyümüş; dürüst rapor: özgün çift YOK | V473-1 |
+| Ö51 | Matris 5 örnek | MOB+SING+SING2+IMGUIM×2: 4 tamam, 0 uyumsuz; motor sabiti dört örnekte özdeş (props MOB 0x1978c3 · SING 0x202ed9 · IMGUIM 0xbd6cae · SING2 0x72c68e) — universalAllver 2/12 | V473 matris |
+| Ö52 | IMGUIM koçan ölçeği (düzeltme) | özgün .text'te 1179 ff25/ff15; 1097'si geçerli IAT-slotlu; 408'i VM'ye yönlenmiş (e8±push-reg), 689'u BAYT-AYNI kalmış — VMP seçici koruma; V471'in "162 bölge" kümeleşmiş sayımdı, gerçek değişim noktası 421 | V473-2 |
+| Ö53 | IAT dizini kurtarma (referans) | özgün EXE'de DataDirectory.ImportTable RVA=0 — descriptor'lar .idata içinde NameRVA→ASCII-dll işaretleriyle GERİ bulundu; OFT+IAT 336 slot; ff25/ff15 operandları VA'dır (ImageBase düş) | V473-2 |
+| Ö54 | IAT geri-yazım kapanışı | 408/408 ff-koçanı özgün baytlarla geri yazıldı → birebir; ikinci tur 13 bölge (12 mov reg,[IAT] 8b/a1 + 1 EP-thunk Ö39) → .text 752128/752128 BAYT-ÖZDEŞ | V473-3 |
+| Ö55 | IMGUIM koruma sınıfı KESİNLEŞTİ | .text'in %100'ü geri-yazılabilir import-koçanı+IAT-erişimi — kod sanallaştırması YOK (V471 hipotezi ölçümle kesinleşti); VM girişleri (411) mutasyon-şifreli, doğrusal çözümlemeye dirençli (ULTRA sınıf) | V473-2/3 |
 
 ---
 
@@ -171,6 +187,7 @@ tohumu) kurmak.
 | Singularity_final.UNPACKED.dll | a5f7a7bf…1732a05f | Altın çıktı (SING) |
 | ImguimDemo.vmp.exe | 3338c473…08e04f7 | TP girdi (IMGUIM packed — aile-dışı, V471) |
 | ImguimDemo.exe | 042d0aff…08ac56f | Çift-doğrulama referansı (IMGUIM özgün) |
+| Singularity.vmp.dll | ec54b642…352dc8832 | TP girdi (SING2 packed — 4. gerçek örnek, V473) |
 
 ---
 
@@ -184,7 +201,7 @@ tohumu) kurmak.
 | 04 | OEP | **araçta (V468)** | oep.yaml | BL_04 | Y18, Y60, Y63, B6 |
 | 05 | Tespit + parmak izi | **araçta (V468)** | imzalar.yaml | BL_05 | V466-1, V467 (7/7) |
 | 06 | Virtualization (devirt tohum) | **tohum raporu araçta (V469)** | tohum.yaml | BL_06 | Y158-Y161, Y167, V469-0a..0d canlı |
-| 07 | Mutation (statik devirt) | **yöntem-kataloğu doc'da (V472 BL_07)** — Aşama H planı + girdi/çıktı/algoritma üçlüleri | (BL_07) | BL_07 | Y13-Y15, Y73, V391 |
+| 07 | Mutation (statik devirt) | **koçan envanteri + referanslı IAT geri-yazım ARAÇTA (V473 asama_devirt)** — IMGUIM .text 752128/752128 bayt-özdeş kapanış; referanssız mod (handler hash çözümü) sıradaki halka | tohum.yaml + (BL_07) | BL_07 | Y13-Y15, Y73, V391, V473-2/3 (Ö52-Ö55) |
 | 08 | ULTRA (V+M) | **yöntem-kataloğu doc'da (V472 BL_08)** — füzyon/iç-köprü/sürüm-taşınmazlığı | (BL_08) | BL_08 | Y15, Y31, Y32, V325-V327, V393 |
 | 09 | Mesaj makinesi | arşiv+takip (V449-V465 kapalı) | — | — | Y454, V457-V465 |
 | 10 | Bütünlük kapıları | arşiv (6 gate envanteri) | — | — | Y37-Y39, V369-V374 |
@@ -319,6 +336,7 @@ not          : OEP dword packed dosyada düz biçimde YOK (Ö12) — aile dış�
 | **B (V469)** | Devirt TOHUM raporu: dispatch-site taraması (Y158 süpürme+yürüyüş, x86mini sıfır-bağımlılık çözücüyle), tramplen kataloğu, L1/L2 adayları, VIP kanunu → "saatler" katmanına girdi listesi | asama_tohum.py + x86mini.py + BL_06 + tohum.yaml | MOB 2.970 (+%5,2) / SING 1.997 (−%5,2) — bant ±%6 (gerekçeli) · Y161/Y167 tramplen + L1/L2 üyelik doğrulandı | ✅ tamamlandı |
 | **C (V470)** | Karşı-üretim kapsülü: motor-vekiliyle bilinen-ayarlı test dosyaları → tespitçi/unpacker regresyon havuzu (kapalı döngü Y25) | uretici.py + karsi_uretim.yaml + BL_12 + test_karsi_uretim (16) | yeni dosya × 5 ayar: teşhis doğru + unpack tam — **5/5 TAM + CLI rc=0**; İKİ ölü-yol hatası yakalandı ve düzeltildi (Ö22); 55/55 test yeşil | ✅ tamamlandı |
 | **D (V471)** | Sürüm matrisi: profil parmak izi + sınıflama + dayanıklılık — universalAllver 12 örnek yerine kullanıcı teslimi IMGUIM çiftiyle ilk aile-dışı canlı doğrulama | asama_surum.py + imzalar_v2.yaml + test_surum (17) + BL_07-08 | matris 4 örnek: 3 tamam 0 uyumsuz · IMGUIM çift: veri bölümleri bayt-özdeş + .text dif sabitleri + CRT 32/32 + OEP EXE-yolu DOĞRULANDI · 72/72 test | ✅ tamamlandı (universalAllver ekseni bekliyor — 12 örnek dışsal girdi) |
+| **H (V473)** | Aşama H adım-1/2: import-koçan envanteri + API çözümü + IAT geri-yazım — IMGUIM 408 koçan; SING2 (Singularity.vmp.dll, .fyb ailesi) 5. örnek olarak matriste | asama_devirt.py + CLI --referans + test_devirt (8) + test_surum (+8 → 25) | koçan 408/408 + ikinci tur 13 bölge → .text 752128/752128 BAYT-ÖZDEŞ · SING2: tespit 5/5 + 4 akış + iç-tutarlılık (Ö44-Ö51) · matris 5 örnek 0 uyumsuz · 88/88 test | ✅ tamamlandı (referanssız mod: handler hash çözümü — sonraki halka) |
 | **E (V472)** | BL_07 (mutasyon) + BL_08 (ULTRA) belgeleri — yöntem kataloğunun araç-laştırılabilir özetleri | doc/BL_07_Mutasyon.md + doc/BL_08_ULTRA.md | her Y-yöntem için girdi/çıktı/algoritma üçlüsü (Y13/Y14/Y15/Y73 · Y15/Y31/Y32) + Aşama H planı + kabul kriterleri | ✅ tamamlandı |
 | **İ6** | İzleme-6: kampanya s0 ağır-birim bitişi + s1 dağılım; λ=0,50 sürer | izleme betiği (mevcut akış) | kapsam ≥%40 kontrol noktası | 🔄 AKIŞTA (V471 turunda yönetim kararıyla restart: s0 ckpt 426/1303 birimden sürüyor, s1 sıfırdan; süreçler oturum-dönüşümünde durur → her tur restart ilerletir; betik: scripts/v460_b_kampanya_restart.sh) |
 | **λ** | Hit gelirse: yarı-oto λ=3,0 (rapor + hazır komut + tek onay) | protokol dokümanı | — | ⬜ tetik-bekler |

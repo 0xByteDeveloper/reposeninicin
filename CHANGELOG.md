@@ -1,5 +1,34 @@
 # CHANGELOG — vmp394 aracı
 
+## v0.4.1 — V473 (2026-12-10)
+
+Aşama H adım-1/2: import-koçan envanteri + referanslı IAT geri-yazım (asama_devirt)
++ SING2 profili (Singularity.vmp.dll — 5. matris örneği).
+
+### Eklenenler
+- **Aşama H adım-1/2 — asama_devirt.py:** koçan envanteri (ff25/ff15 →
+  VA-operand düzeltmesi) + IAT dizini kurtarma (DataDirectory sıfırlı olsa
+  bile .idata NameRVA işaretlerinden — Ö53) + referanslı geri-yazım:
+  408/408 koçan + ikinci tur 13 bölge → IMGUIM .text 752128/752128
+  BAYT-ÖZDEŞ (Ö54). CLI: `--stage devirt --referans <özgün>`.
+- **SING2 profili (4. gerçek örnek):** Singularity.vmp.dll (.fyb ailesi) —
+  tespit 5/5 (KB ad-ailelerine .fyb eklendi) · 4 LZMA akışı · kalıcı-IAT
+  .fyb1 (32 hedef→.fyb2, .UzA1 rol paraleli) · reloc KORUNMUŞ (185 HIGHLOW,
+  eski SING ile özdeş) · aynı yazılım soyu (xinput+sbiedll+metin2_map_c1)
+  FARKLI bina (.text örtüşme 0/204 — Ö50) · OEP 0xc81a0 DllMain tek aday.
+- **KB:** imzalar_v2.yaml v2 — SING2 profili + sing2_olcumler bloğu +
+  motor sabiti dördüncü örnek (SING2 0x72c68e) · imzalar.yaml .fyb ailesi.
+- **Ölçüm düzeltmeleri (Ö52):** IMGUIM gerçek değişim 421 nokta (V471'in
+  162 kümeleşmiş bölge sayımı düzeltildi); VMP seçici koruma — 1179 ff'nin
+  689'u bayt-aynı kalmış.
+- **Testler:** test_devirt.py (8) + test_surum +8 → 25 — toplam **88/88**.
+
+### Kanıtlar
+- IMGUIM .text geri-yazım: tam_fark_bayt=0, 752128/752128 bayt-özdeş.
+- Matris: 5 örnek · 4 tamam · 0 uyumsuz; universalAllver 2/12.
+- VM girişleri (411 benzersiz) mutasyon-şifreli, gömülü API adı YOK —
+  referanssız mod (handler hash çözümü) sonraki halka.
+
 ## v0.4.0 — V471+V472 (2026-12-10)
 
 Sürüm matrisi (Aşama D) + EXE-OEP yolu + ilk aile-dışı canlı doğrulama (IMGUIM çifti)

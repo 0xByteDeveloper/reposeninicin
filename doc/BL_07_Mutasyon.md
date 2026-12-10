@@ -99,6 +99,37 @@ izlenir, API adı çözülür, `call [IAT]` geri yazılır. Kalan 9 bölge
 `8b/2d/a1` tek-talimat değişimleri — Y13 semantik eşdeğerlik sınıflarıyla
 kapanır (BL_08 ile birlikte, ULTRA bileşeni).
 
+## 4b. V473 AŞAMA H ADIM-1/2 KAPANIŞI (araçta — asama_devirt)
+
+**Ölçüm düzeltmesi (Ö52):** özgün .text'te 1179 `ff25/ff15`; 1097'si
+geçerli IAT-slotlu; **408'i VM'ye yönlenmiş** (`e8 rel32` ± `push reg`),
+689'u bayt-aynı kalmış (VMP seçici koruma). V471'in "162 bölge / 153 koçan"
+sayımı KÜMELEŞMİŞ bölgelerdi — gerçek değişim noktası 421 (408 ff-koçanı +
+12 `mov reg,[IAT]` (8b/a1) + 1 EP-thunk Ö39).
+
+**IAT dizini kurtarma (Ö53):** özgün EXE'de `DataDirectory.ImportTable`
+RVA=0 — descriptor'lar `.idata` içinde NameRVA→ASCII-dll işaretlerinden
+GERİ bulundu (18 DLL · OFT+IAT 336 slot); ff25/ff15 operandları VA'dır
+(ImageBase=0x400000 düşülür).
+
+**Geri-yazım kapanışı (Ö54):** 408/408 ff-koçanı özgün baytlarla geri
+yazıldı → koçan-bazlı birebir; ikinci tur 13 bölge (12 IAT-erişim +
+1 EP-thunk) → **.text 752128/752128 BAYT-ÖZDEŞ**. API dağılımı referanslı
+çözüldü: USER32 119 · KERNEL32 115 · CRT ailesi 125 · d3d11 1 (ImGui).
+
+**Koruma sınıfı kesinleşti (Ö55):** .text'in %100'ü geri-yazılabilir
+import-koçanı+IAT-erişimi — IMGUIM'de kod sanallaştırması YOK; VM
+girişleri (411 benzersiz) mutasyon-şifreli, doğrusal çözümlemeye dirençli
+(ULTRA sınıf — BL_08 füzyon deseni).
+
+**Araç yüzeyi:** `python3 -m vmp394 unpack <paketli> --stage devirt
+--referans <özgün>` → manifest `asamalar.devirt` (özet + geri-yazım +
+kocan_ornekleri + api_dagilimi, kanıt alanlı). Referanssız mod (handler
+hash çözümü → API adı VM'den türetme) Aşama H sonraki halkasıdır:
+VM girişlerinde gömülü API adı YOK (V473-2b taraması) — çözücü
+hash/index tabanlı; tohum siteleri (IMGUIM 1.596) + Y73 VIP serimi
+buradan devreye girer.
+
 ## 5. Bilgi tabanı bağları
 
 - `knowledge/tohum.yaml` — site envanteri + kalibrasyon (girdi üretimi)
