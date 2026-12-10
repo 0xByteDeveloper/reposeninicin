@@ -1,0 +1,99 @@
+# karsi_uretim.yaml — V470 karşı-üretim kapsülü kaydı (kapalı döngü Y24/Y25)
+# Üretici: vmp394/uretici.py — DETERMİNİSTİK (hashlib tohumları + LZMA
+# FORMAT_RAW); bu sha256ler yeniden-üretimle birebir çıkar
+# (tests/test_karsi_uretim.py test 15 çapraz-denetimi).
+# Havuz: work/karsi_uretim/ (regresyon dosyaları; yeniden üretilebilir).
+surum: 1
+kanit_kaynagi: "Y24, Y25, V470"
+kabul_kurali: "her ayar: tespit PACKED 5/5 + unpack altınla bayt-özdeş + import doğrulama (Mod A isim / Mod B key) + OEP aday gerçekle eşit + tohum koşusu hatasız + altın ACILMIS"
+
+ayarlar:
+  A_mob_temel:
+    aciklama: "MOB-benzeri temel — .retard* bölümleri, düzmetin import (ntdll/python27/sbiedll), OEP 0x9EB0 aile-bilinen + 32/32 KB baytları"
+    profil: MOB
+    packed_sha256: "faab724db27e761b918b9aac36fcb30c59f28934ac83097ecf01049002978b6b"
+    packed_boyut: 1051648
+    altin_sha256: "464159116436b60099c78b058c281f1fb9ff5515295dccf3adc410590386647d"
+    altin_boyut: 1240064
+    oep_rva: "0x9eb0"
+    oep_bilinen_eslesme: evet
+    akis_sayisi: 4
+    import_mod: A
+    kabul_tespit: gecti
+    kabul_unpack: gecti
+    kabul_import: gecti
+    kabul_oep: gecti
+    kabul_tohum: gecti
+    kabul_altin_acilmis: gecti
+
+  B_sing_iat:
+    aciklama: "SING-benzeri — .UzA* bölümleri, .UzA1 IAT işaretçi tablosu (24 geçerli RVA dwordu), OEP 0x5F070 aile-bilinen + 32/32 KB baytları"
+    profil: SING
+    packed_sha256: "840bc54ab95cbc36d7cd8dcad40bffdb39fbd10249d18b5310ea0336015a8028"
+    packed_boyut: 1053696
+    altin_sha256: "c1ec4f5ad612961bcdb7b58defe9db8f62f642cb6edb3fa56c02e6506a042e05"
+    altin_boyut: 1607168
+    oep_rva: "0x5f070"
+    oep_bilinen_eslesme: evet
+    akis_sayisi: 4
+    import_mod: A
+    kabul_tespit: gecti
+    kabul_unpack: gecti
+    kabul_import: gecti
+    kabul_oep: gecti
+    kabul_tohum: gecti
+    kabul_altin_acilmis: gecti
+
+  C_y17_sifreli:
+    aciklama: "Y17 şifreli import (Mod B) — düzmetin yok; 14 KB-bilinen metin + dolgu kayıtları key=0x7114E936 ile şifreli; tablo özgün .rdata içinde VE packed ham verisinde (V333 düzeni)"
+    profil: MOB
+    packed_sha256: "0035c345c9f69290827ccf4f6ccb42c57234d7480300dcaa72c28d1738fd75f4"
+    packed_boyut: 1051648
+    altin_sha256: "e06e0f1fb34897a74d6c4e708d67164708f21cef915076847970e41b7b6946da"
+    altin_boyut: 1240064
+    oep_rva: "0x4800"
+    oep_bilinen_eslesme: hayır
+    akis_sayisi: 4
+    import_mod: B
+    kabul_tespit: gecti
+    kabul_unpack: gecti
+    kabul_import: gecti
+    kabul_oep: gecti
+    kabul_tohum: gecti
+    kabul_altin_acilmis: gecti
+
+  D_hizasiz_coklu_aday:
+    aciklama: "Hizasız akış + çoklu OEP adayı — .data 0x1234 bayt (yuvarlama yolu), .text içinde gerçek OEP 0x24680 + yem 0xCF901 (gerçek MOB yem-adayı ile aynı RVA); insan-onay protokolü + --oep-duzurt reddi sınanır"
+    profil: MOB
+    packed_sha256: "3663c868788831ed1aba2c157b84e42b52ab667a781dec7b56e61028dea8f19d"
+    packed_boyut: 1051648
+    altin_sha256: "e25834d8bd494c941ae66b0e426e74e3041816fbf71991fbb93e08038bf2c5cd"
+    altin_boyut: 2015232
+    oep_rva: "0x24680"
+    oep_bilinen_eslesme: hayır
+    akis_sayisi: 4
+    import_mod: A
+    kabul_tespit: gecti
+    kabul_unpack: gecti
+    kabul_import: gecti
+    kabul_oep: gecti
+    kabul_tohum: gecti
+    kabul_altin_acilmis: gecti
+
+  E_akissiz_tuzak:
+    aciklama: "Akışsız rsz=0 bölüm tuzağı — 5 sanal bölümden .retard9 PACKER_INFO içinde karşılıksız (dokunulmazlık kuralı); props konumu 0x800, .rsrc yok (yerleşim varyasyonu)"
+    profil: MOB
+    packed_sha256: "01258ed8403429fcf8b27b78da96ecb77af075e03d9347874f974c1bb7f5bcb8"
+    packed_boyut: 1051136
+    altin_sha256: "3739097df4424b66281c208292e8d78e0bdcfd3d4c7e137938e83beb80e31f69"
+    altin_boyut: 1239552
+    oep_rva: "0x3000"
+    oep_bilinen_eslesme: hayır
+    akis_sayisi: 4
+    import_mod: A
+    kabul_tespit: gecti
+    kabul_unpack: gecti
+    kabul_import: gecti
+    kabul_oep: gecti
+    kabul_tohum: gecti
+    kabul_altin_acilmis: gecti

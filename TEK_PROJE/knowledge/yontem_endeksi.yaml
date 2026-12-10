@@ -1,0 +1,2297 @@
+# yontem_endeksi.yaml — YÖNTEM KATALOĞU (tam) · V475-6 üretimi
+# Kaynak: download/Yontemler.md (445 tanımlı Y) · durum alanı kod
+# gözlemiyle doğrulanır (vmp394+tests=aracta · doc+knowledge=belge ·
+# geri kalan=arşiv — Yontemler.md gövdesi depoda yaşamaya devam eder).
+# Test: tests/test_yontem.py (sayı + bütünlük + durum tutarlılığı).
+yontem_sayisi: 457
+uretim: V475
+yontemler:
+  Y1:
+    baslik: "CANLI RAM UI ANALİZİ (UMVP-QT menü envanteri"
+    kanit: "V301 V311"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y2:
+    baslik: "15+ VARYASYON MATRİSİ ÜRETİMİ"
+    kanit: "V308 V309"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y3:
+    baslik: "E2E PARİTE TESTİ (davranışsal doğrulama"
+    kanit: "V301"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y4:
+    baslik: "KAYNAK OKUMA PİVOTU (3.5.1 kaynağından format çözme"
+    kanit: "V312 V328 V332"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y5:
+    baslik: "3.5.1 ↔ 3.9.4 ÖZELLİK FARK ÇIKARIMI"
+    kanit: "V312"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y6:
+    baslik: "MYRepo KURTARMA (git reflog forensics"
+    kanit: "V313"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y7:
+    baslik: "YENİ KOMUT SANALLAŞTIRMA + ÖLÇÜM DÜZENİ"
+    kanit: "V314 V316"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y8:
+    baslik: "ÇOKLU-KOŞU DETERMİNİZM TESTİ"
+    kanit: "V320 V321"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y9:
+    baslik: "UNICORN KALDIRICI ZİNCİRİ (VM emülasyonu"
+    kanit: "V322"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: belge
+  Y10:
+    baslik: "SAHTE-WINDOWS ÇEVRE KURMA (TEB/PEB/Ldr/KUSER"
+    kanit: "V327"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y11:
+    baslik: "DOĞRU VM GİRİŞİ BULMA + ALDATMACA AKIŞ KRİTERİ"
+    kanit: "V322 V323"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y12:
+    baslik: "DOĞAL ORACLE DOĞRULAMASI (değer-değer birebir"
+    kanit: "V323"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y13:
+    baslik: "MUTASYON GÖVDESİNDEN BİREBİR STATİK ÇIKARMA"
+    kanit: "V324"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: belge
+  Y14:
+    baslik: "KOMUT→TİP SEMANTİK ETİKETLEME"
+    kanit: "V327"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: belge
+  Y15:
+    baslik: "SÜPEROPERATÖR FÜZYONU KEŞFİ"
+    kanit: "V325 V327"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: belge
+  Y16:
+    baslik: "LZMA PAKET FORMATI ÇÖZÜMÜ"
+    kanit: "V328"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: aracta
+  Y17:
+    baslik: "KNOWN-PLAINTEXT IMPORT ŞİFRE KIRMA"
+    kanit: "V333"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: aracta
+  Y18:
+    baslik: "OEP ELDE ETME (EP taşınır ama silinmez"
+    kanit: "V333 V334"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: aracta
+  Y19:
+    baslik: "DETERMİNİZM HATASI BULMA (rand_seed yakalama"
+    kanit: "V312"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y20:
+    baslik: "İSTİSNA-TABANLI UNPACKER TEŞHİSİ (ALL'ın gerçek mekanizması"
+    kanit: "V327"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: belge
+  Y21:
+    baslik: "3 KEZ BAŞARISIZLIK = YAKLAŞIM DEĞİŞTİR (koşu→statik pivotu"
+    kanit: "V329 V332"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y22:
+    baslik: "5 ADIMLI STATİK ALL UNPACK (SERİNİN TAÇI"
+    kanit: "V332 V334"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: aracta
+  Y23:
+    baslik: ".FYP AÇIK LOADER KEŞFİ (devirt madeni"
+    kanit: "V334"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y24:
+    baslik: "KAYNAK KURTARMA + LINUX-NATIVE DERLEME (recycle sigortası"
+    kanit: "V329"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: aracta
+  Y25:
+    baslik: "KAPALI DÖNGÜ (ürettiğini kendin çöz"
+    kanit: "V335 V338"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: aracta
+  Y26:
+    baslik: "EARLY-THUNK + .PDATA ŞİFRESESİ + BYTECODE ŞİFRESİ (nokta 114/115"
+    kanit: "V337"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y27:
+    baslik: "WINDOWS PE ÇAPRAZ DERLEME (root'suz MinGW + statik Qt"
+    kanit: "V339 V344"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y28:
+    baslik: "DERLEME HIZI KÖK-NEDEN ANALİZİ (instrumentasyonla"
+    kanit: "V342 V343"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: belge
+  Y29:
+    baslik: "ORJ ÇIKTI FARK ANALİZİ (DerlenenSonuclar.rar diferansiyeli"
+    kanit: "V345"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: belge
+  Y30:
+    baslik: "VARYANT TEŞHİSİ (ilk bayt stratejisi"
+    kanit: "V324"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y31:
+    baslik: "İÇ-KÖPRÜ GİRİŞLERİ KIRMA (c100/ultra/ultra_c100"
+    kanit: "V325 V326"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: belge
+  Y32:
+    baslik: "YANLIŞ-GİRİŞ ALDATMACASI ANATOMİSİ + SÜRÜM TAŞINMAZLIĞI [3_9_4_ALL §13"
+    kanit: ""
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: belge
+  Y33:
+    baslik: ".vmp XML + Lua API + KONSOL ANAHTARLARI (motor kontrolü"
+    kanit: "V312 V337"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: belge
+  Y34:
+    baslik: "VMPROTECT ÜRETİM MEKANİZMASI (kaynak seviyesi) [TersineCevirici §14"
+    kanit: ""
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: aracta
+  Y35:
+    baslik: "GHOSTSTEP YAPAY ZEKASI (yan ürün"
+    kanit: "V323"
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: aracta
+  Y36:
+    baslik: "RESMÎ SÜRÜM ENVANTERİ + PAKETLEME EVRİMİ [universalAllver.rar analizi"
+    kanit: ""
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y37:
+    baslik: "YANLIŞ/Başarısız YAKLAŞIMLAR KATALOĞU (negatif bilgi) [TersineCevirici §9"
+    kanit: ""
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: belge
+  Y38:
+    baslik: "EMÜLASYON/C++ TAŞINMA TUZAKLARI [TersineCevirici §8"
+    kanit: ""
+    kategori: "BÖLÜM 2 — YÖNTEMLER (tek tek, keşif sırasıyla)"
+    durum: arşiv
+  Y39:
+    baslik: "E8-CALL STUB GİRİŞ DESENİ (ORJ 3.9.4 Virtualization/ULTRA"
+    kanit: ""
+    kategori: "BÖLÜM 6 — test641 KORPUSU DOĞRULAMA TURU (2026-1"
+    durum: arşiv
+  Y40:
+    baslik: "VIP İLERİ-YÖN + 2 BAYT XOR PCODE (canlı gözlem"
+    kanit: ""
+    kategori: "BÖLÜM 6 — test641 KORPUSU DOĞRULAMA TURU (2026-1"
+    durum: arşiv
+  Y41:
+    baslik: "SIRA-DUYARSIZ EŞLEŞME KURALI (ölçüldü"
+    kanit: ""
+    kategori: "BÖLÜM 6 — test641 KORPUSU DOĞRULAMA TURU (2026-1"
+    durum: arşiv
+  Y42:
+    baslik: "DOSYA-BAŞINA ANAHTAR ÇOĞULLUĞU KANITI"
+    kanit: ""
+    kategori: "BÖLÜM 6 — test641 KORPUSU DOĞRULAMA TURU (2026-1"
+    durum: arşiv
+  Y43:
+    baslik: "ERKEN-THUNK K5 AİLESİ (42 blok, dosyada görünür"
+    kanit: ""
+    kategori: "BÖLÜM 6 — test641 KORPUSU DOĞRULAMA TURU (2026-1"
+    durum: arşiv
+  Y44:
+    baslik: "PACKER_INFO ÇÖP GİRDİLERİ"
+    kanit: ""
+    kategori: "BÖLÜM 6 — test641 KORPUSU DOĞRULAMA TURU (2026-1"
+    durum: arşiv
+  Y45:
+    baslik: "40MB V341 ALL ÇIKTISI DA STATİK ÇÖZÜLÜR"
+    kanit: "V341"
+    kategori: "BÖLÜM 6 — test641 KORPUSU DOĞRULAMA TURU (2026-1"
+    durum: arşiv
+  Y46:
+    baslik: "İstisna sevkiyatı mühendisliği dersleri"
+    kanit: "V372"
+    kategori: "Y46 — İstisna sevkiyatı mühendisliği dersleri (V"
+    durum: arşiv
+  Y47:
+    baslik: ".UzA0 enjeksiyonu tekniği"
+    kanit: "V372"
+    kategori: "Y47 — .UzA0 enjeksiyonu tekniği (V372h)"
+    durum: arşiv
+  Y48:
+    baslik: "VMP istisna-tabanlı VM mimarisi"
+    kanit: "V372"
+    kategori: "Y48 — VMP istisna-tabanlı VM mimarisi (V372 keşf"
+    durum: arşiv
+  Y49:
+    baslik: "Bütünlük mimarisi tam çözümü: CRC-32 + segment sistemi"
+    kanit: "V374"
+    kategori: "Y49 — Bütünlük mimarisi tam çözümü: CRC-32 + seg"
+    durum: arşiv
+  Y50:
+    baslik: "E-dizisi + X-decode kontrol zinciri"
+    kanit: "V374"
+    kategori: "Y50 — E-dizisi + X-decode kontrol zinciri (V374)"
+    durum: arşiv
+  Y51:
+    baslik: "TSC = gerçek ortam-bağımlılığı KANITLANDI"
+    kanit: "V374"
+    kategori: "Y51 — TSC = gerçek ortam-bağımlılığı KANITLANDI "
+    durum: arşiv
+  Y52:
+    baslik: "Komutlu-difflü bypass geliştirme döngüsü"
+    kanit: "V374"
+    kategori: "Y52 — Komutlu-difflü bypass geliştirme döngüsü ("
+    durum: arşiv
+  Y53:
+    baslik: "Emülatör-dışı araç entegrasyon notları"
+    kanit: "V374"
+    kategori: "Y53 — Emülatör-dışı araç entegrasyon notları (V3"
+    durum: arşiv
+  Y54:
+    baslik: "İz-tabanlı handler kataloğu yöntemi"
+    kanit: "V374"
+    kategori: "Y54 — İz-tabanlı handler kataloğu yöntemi (V374)"
+    durum: arşiv
+  Y55:
+    baslik: "Verdict anatomisinin TAM çözümü: değer-etkili devam, cmp aldatmacası"
+    kanit: "V375"
+    kategori: "Y55 — Verdict anatomisinin TAM çözümü: değer-etk"
+    durum: arşiv
+  Y56:
+    baslik: "KEYLOG: rolling anahtar zincirinin tam kaydı"
+    kanit: "V375"
+    kategori: "Y56 — KEYLOG: rolling anahtar zincirinin tam kay"
+    durum: arşiv
+  Y57:
+    baslik: "Ortam-duyarlılık matrisi: verdict üçlüsü invaryant"
+    kanit: "V375"
+    kategori: "Y57 — Ortam-duyarlılık matrisi: verdict üçlüsü i"
+    durum: arşiv
+  Y58:
+    baslik: "E+X çekileri = anahtar doğrulama çapaları"
+    kanit: "V375"
+    kategori: "Y58 — E+X çekileri = anahtar doğrulama çapaları "
+    durum: arşiv
+  Y59:
+    baslik: "Cerrahi verdict-force (VFORCE-a/b) ve konum-diverjansı kanıtı"
+    kanit: "V375"
+    kategori: "Y59 — Cerrahi verdict-force (VFORCE-a/b) ve konu"
+    durum: arşiv
+  Y60:
+    baslik: "Statik OEP kurtarma: çağıran-zinciri tırmanması"
+    kanit: "V375"
+    kategori: "Y60 — Statik OEP kurtarma: çağıran-zinciri tırma"
+    durum: aracta
+  Y61:
+    baslik: "Uygulama import mekânızması: .rdata thunk tablosu"
+    kanit: "V375"
+    kategori: "Y61 — Uygulama import mekânızması: .rdata thunk "
+    durum: arşiv
+  Y62:
+    baslik: "Sandbox dayanıklılığı: GitHub'dan modül kurtarma"
+    kanit: "V375"
+    kategori: "Y62 — Sandbox dayanıklılığı: GitHub'dan modül ku"
+    durum: arşiv
+  Y63:
+    baslik: "SING OEP: TLS-VA tuzağı + thread-spawner tırmanışı"
+    kanit: "V375"
+    kategori: "Y63 — SING OEP: TLS-VA tuzağı + thread-spawner t"
+    durum: aracta
+  Y64:
+    baslik: "Statik uygulama istihbaratı"
+    kanit: "V375"
+    kategori: "Y64 — Statik uygulama istihbaratı (V375)"
+    durum: arşiv
+  Y65:
+    baslik: "Üçlü eliminasyon: crack hükmünün deneysel kanıt zinciri"
+    kanit: "V375"
+    kategori: "Y65 — Üçlü eliminasyon: crack hükmünün deneysel "
+    durum: arşiv
+  Y66:
+    baslik: "İSİM-KDF'İN EMÜLATÖR İZİNDEN ÇÖZÜLMESİ"
+    kanit: "V376"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y67:
+    baslik: "TAM-BLOB STATİK İSİM TARAMASI (her ofsetten çöz + kelime filtresi"
+    kanit: ""
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y68:
+    baslik: "CFG-GUARD AYRIMI: 'thunk tablosu' yanılgısı (Y61 DÜZELTMESİ"
+    kanit: ""
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y69:
+    baslik: "PIVOT: bütünlük kararı SONRASI yapay çağrı (soğuk-çalıştırma"
+    kanit: ""
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y70:
+    baslik: "ÇEKİ-DELTA ANALİZİ: tasarım-değer kanıtı (çatlak lokalizasyonunda tuzak"
+    kanit: ""
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y71:
+    baslik: "bold97 KÖPRÜSÜ + vid-IAT STATİK UYGULAMASI (genelleştirme"
+    kanit: ""
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y72:
+    baslik: "KONTROL-KÜMESİ ZAMAN ÇİZELGESİ ARKEOLOJİSİ"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y73:
+    baslik: "VIP DECODER SERİMİNİN DİSASSEMBLY ÇIKARIMI"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: aracta
+  Y74:
+    baslik: "VERDICT FORMÜLÜNÜN TAM DOĞRULAMASI + STATİK-w KANITI"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y75:
+    baslik: "HASH2 TAM REKONSTRÜKSİYONU (bölge+SBOX+formül+init"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y76:
+    baslik: "Δk ÇAPRAZ-DOĞRULAMASI (iki bağımsız yol aynı sonuç"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y77:
+    baslik: "ZEHİR DOĞUŞ-ANI AVI (keylog'da hedef değerin ilk görünümü"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y78:
+    baslik: "SING APP-CHECK KEYED-CRC ÇÖZÜMÜ (ikinci katman"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y79:
+    baslik: "SAVRULMA-YÜRÜYÜŞ ANALİZİ (bölge sınıflandırma + +2 dedektörü"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y80:
+    baslik: "CRT RUNTIME-ERROR İMZASI (son sağlıklı okumalardan teşhis"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y81:
+    baslik: "CFG-GÖZETİMLİ ÇAĞRILARIN GERÇEK DOĞASI: vtable dispatch"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y82:
+    baslik: "API BAĞLAM İMZALARI (çalışma-anı gözlem + ring korelasyonu"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y83:
+    baslik: "FOREGROUND KOŞU DİSİPLİNİ (sandbox süreç-öldürme karşı"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y84:
+    baslik: "w/k AYRIMI HİPOTEZ-TEST DÜZENİ"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y85:
+    baslik: "İSİM-ÇÖZÜMLEMENİN OK-YOLU KANITI (import mekânizması"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y86:
+    baslik: "ÇAPRAZ-KOŞU DEĞER-KARŞILAŞTIRMASI ile hipotez eliminasyonu"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y87:
+    baslik: "BÖLGE-KARAKTERİ ÇAPRAZ-KOŞU TESTİ (statik mi dinamik mi"
+    kanit: "V377"
+    kategori: "V376 EKİ (1 Aralık 2026) — Y66-Y71: İSİM TABLOSU"
+    durum: arşiv
+  Y88:
+    baslik: "PE-EŞLEME DÜZELTMESİ: dosya-ofset ≠ RVA (SBOX orak kanıtı"
+    kanit: "V378"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y89:
+    baslik: "WALK-ZİNCİRİ TAM MODELİ: reset + saf-XOR + işaretçi tohumu"
+    kanit: "V378"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y90:
+    baslik: "FLİP-DİFERANSİYELİ ile dispatch-statikliği kanıtı"
+    kanit: "V378"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y91:
+    baslik: "DOĞAL ANAHTAR-DÜZELTMESİ: Δk REGPATCH"
+    kanit: "V378"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y92:
+    baslik: "OK-YOLU EL-SIKIŞMA KANITI: DLL-dışı hedef"
+    kanit: "V378"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y93:
+    baslik: "STATİK DEVİRT MODEL DOĞRULAMASI (Y73'ün nicelleşmesi"
+    kanit: "V378"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y94:
+    baslik: "BÖLGE KARAKTERİZASYONU: kod mu veri mi (entropi+opcode eğilimi"
+    kanit: "V378"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y95:
+    baslik: "TEMBEL-IMPORT MODELİ KANITI (MODREAD/SHIMLOG orakları"
+    kanit: "V378"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y96:
+    baslik: "BELLEK-MODELİ MUHASEBESİ: kurulum-yazmaları vs emülasyon-yazmaları"
+    kanit: "V378"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y97:
+    baslik: "GERİYE-TILING DISASSEMBLY ve SINIRI"
+    kanit: "V379"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y98:
+    baslik: "İZ-TABANLI GERİ-VERİAKIŞI (ring dilimleme"
+    kanit: "V379"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y99:
+    baslik: "BİRLEŞİK ZİNCİR DEĞERLENDİRİCİSİ = STATİK DEVİRRT ÇEKİRDEĞİ"
+    kanit: "V379"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y100:
+    baslik: "ÜÇ-KANALLI MODEL DOĞRULAMASI (daireselliği önleme"
+    kanit: "V379"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y101:
+    baslik: "FAZ-GENELLEŞME TESTİ (çift-akış keşfi"
+    kanit: "V379"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y102:
+    baslik: "ÇOKLU-ÖRNEK KARMAŞASI (hash sitesi bölge doğrulaması"
+    kanit: "V379"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y103:
+    baslik: "SENTİNEL FLIP-TARAMASI (tek-bayt dışlama kanıtı"
+    kanit: "V379"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y104:
+    baslik: "MINIHOST RET-SONDASI (tek-yönlü sözleşme karakterizasyonu"
+    kanit: "V379"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y105:
+    baslik: "ZİYARET-DİLİMLEMELİ DETERMİNİZM TESTİ (bileşik handler keşfi"
+    kanit: "V380"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y106:
+    baslik: "RING-KEYLOG ÇAPRAZ-DENETİMİ (no-op yazıcı keşfi"
+    kanit: "V380"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y107:
+    baslik: "ÇEVRİM-YAZMA DİFİ (döngü durumunun tekil izolasyonu"
+    kanit: "V380"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y108:
+    baslik: "ÇIKTI-KİMLİĞİ ÇÖZÜMÜ (üretilen veriyi insani formda oku"
+    kanit: "V380"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y109:
+    baslik: "PER-ÇEVRİM DEĞİŞKEN AYRIŞTIRMASI (okuma-dizisi hizalama"
+    kanit: "V380"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y110:
+    baslik: "UNICORN-SEMANTİK AYNALAMA (tanımsız-x86 davranışının ölçümü"
+    kanit: "V380"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y111:
+    baslik: "SAF-PYTHON YÜRÜYÜŞ MOTORU (ring'siz devirt son katmanı"
+    kanit: "V380"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y112:
+    baslik: "KRONOLOJİK BAYT-TOHUMU (çakışan hücre tuzağı"
+    kanit: "V380"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y113:
+    baslik: "GERİYE-DÖNÜK BULGU-DENETİM PROTOKOLÜ"
+    kanit: "V380"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y114:
+    baslik: "SABİT-FAZ MOTOR İV KURULUMU (yazar-devamı + tohum-zinciri + junk türetme"
+    kanit: "V381"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y115:
+    baslik: "BAYRAK-SADAKAT DÖNGÜSÜ (pushfd→pointer tuzası"
+    kanit: "V381"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y116:
+    baslik: "API EMÜLASYON KATMANI (thunk-tohum + stdcall + kanca-argüman"
+    kanit: "V381"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y117:
+    baslik: "KARAKTER-ÜRETİM GERİ-TAKİBİ (kopya-fanout zinciri"
+    kanit: "V381"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y118:
+    baslik: "ÇİFT DOĞRULAMA KANALI AYRIMI (enc-word vs bayt-akışı"
+    kanit: "V381"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y119:
+    baslik: "ROTASYON SAYI-MASKESİ ÖLÇÜMÜ (rcr/rcl &0x1F"
+    kanit: "V381"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y120:
+    baslik: "ÇATALLANMA-İKİLİ KOŞU (koşuya-özgü hücre → iki sonlanma"
+    kanit: "V381"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y121:
+    baslik: "ÖLÜM ÜRETİMİ (doğal koşunun crash'i motorla"
+    kanit: "V381"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y122:
+    baslik: "TSC-TOHUM (rdtsc anlık görüntüsü logdan enjekte"
+    kanit: "V381"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y123:
+    baslik: "YAZMA-DEĞER İKİLİ ARAMASI (ilk sapmanın izolasyonu"
+    kanit: "V381"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y124:
+    baslik: "ÇEVRİM-DELTA GERİ SARMA (periyodik fazın backward üretimi"
+    kanit: "V382"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y125:
+    baslik: "KAYNAK-FARKLI ORAK KATMANLARI (yazma > okuma > kayıt"
+    kanit: "V382"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y126:
+    baslik: "KAYIT-GERİ YAZMAÇ TÜRETİMİ (kl zincirinden IV"
+    kanit: "V382"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y127:
+    baslik: "JUNK-API ADRES EMÜLASYONU (görünmez IAT çözümlemesi"
+    kanit: "V382"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y128:
+    baslik: "UB-SEMANTİK ENVANTERİNİN BÜYÜMESİ (mul bayrakları, cmp bellek"
+    kanit: "V382"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y129:
+    baslik: "EIPS TEK-NOKTA KANITI (tek yazmaç dökümüyle kanal doğrulama"
+    kanit: "V382"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y130:
+    baslik: "OKUMA-TOHUMLU ROLLBACK (read-log'u tohum olarak kullanma"
+    kanit: "V383"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y131:
+    baslik: "DİNAMİK OKUMA-TOHUMU (insn+addr eşleşmeli ileri-hizalama"
+    kanit: "V383"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y132:
+    baslik: "İMGDUP: ANLIK İMAJ DÖKÜMÜ (canlı koşuda retard bölgesi"
+    kanit: "V383"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y133:
+    baslik: "RDTSC-DEĞER KANCASI (görünmez TSC yakalama"
+    kanit: "V383"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y134:
+    baslik: "GERÇEK-İZ TERSİNE EDI/ESP TÜRETİMİ (dispatch dönüş adresi"
+    kanit: "V383"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y135:
+    baslik: "MOTOR-GERÇEK EIP İZ HİZALAMASI (ilk sapma = kök neden"
+    kanit: "V383"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y136:
+    baslik: "SAHTE-MODÜL STUB_MAP DOĞRULAMASI (bilinmeyen thunk'ları kesinleştirme"
+    kanit: "V383"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y137:
+    baslik: "RET-OKUMA ADRESİNDEN ESP0 ÇÖZÜMÜ (kurulum IV"
+    kanit: "V384"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y138:
+    baslik: "KANCA SAYAÇ-KAYMASI TOHUMU (insn+1 alternatifi"
+    kanit: "V384"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y139:
+    baslik: "REP-STRING SAYAÇ HİZALAMASI (koşucu N+1 kuralı"
+    kanit: "V384"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y140:
+    baslik: "RING-BUFFER SINIRI = 'FARK SINIFI' TEŞHİSİ (log kapsam kontrolü"
+    kanit: "V384"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y141:
+    baslik: "KANAL-KOL AYRIMININ YAZMA-BİREBİR KANITI (junk EBP dalı"
+    kanit: "V384"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y142:
+    baslik: "KANAL-SEÇİCİ TEK-OKUMA MODELİ (fork ret-okuma + hücre biti cebri"
+    kanit: "V385"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y143:
+    baslik: "ENJEKTÖR EYLEM ZAMANLAMASI (koşu-içi MEMPATCH/REGPATCH, post-execution semantiği"
+    kanit: "V385"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y144:
+    baslik: "ÇAPRAZ-KANAL LOG BİRLEŞTİRME (kanal-özel tohum geçişi + üçüncü kopya"
+    kanit: "V385"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y145:
+    baslik: "KOŞU-SONU TAM YAZMA DÖKÜMÜ (olay-anı ring'i vs koşu-sonu deque'i"
+    kanit: "V385"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y146:
+    baslik: "QEMU KESİN BAYRAK MODELİ (kaynak türetimi + kompozisyon formülü + diferansiyel"
+    kanit: "V385"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y147:
+    baslik: "CRC ANAHTAR-İPTALİ + CEBİRSEL MITM ÇATLAK TARAMASI"
+    kanit: "V385"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y148:
+    baslik: "ÇATLAK ADAYLARININ ANLAMSAL SÜZGECİ (yürütme kapsaması + kırıcı profil + kod-bağlamı"
+    kanit: "V386"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y149:
+    baslik: "ŞANS-YOĞUNLUĞU KANIT TESTİ (gözlenen çözüm sayısı ↔ kombinatoryal beklenti"
+    kanit: "V386"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y150:
+    baslik: "KOŞU-SONU OKUMA DÖKÜMÜ (olay-anı dökümünün kör bölgesi — yazmanın okuma-tamamı"
+    kanit: "V386"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y151:
+    baslik: "TOHUM-MISS SINIFLAMASI (log-sonrası bölge + kancasız-ortam modeli + rep numaralandırması"
+    kanit: "V386"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y152:
+    baslik: "İMAJ-BÖLGESİ KAYIT-DÜZEYİ OKUMA RİNGİ (img_read modelinin canlı karşıtı"
+    kanit: "V387"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y153:
+    baslik: "SABİT-BÖLGE LAZY-DEĞER (değer yakalama maliyetini koşu-sonuna erteleme"
+    kanit: "V387"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y154:
+    baslik: "ÜÇ-BAYT ÇATLAK SINIFININ DIŞLANMASI (kapalı-biçim yoğunluk + kısıtlı MITM tam sayım + kategori profili"
+    kanit: "V387"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y155:
+    baslik: "MİNİ-HOST SÜRÜCÜSÜ (el-sıkışma yakalama + anlık görüntü geri-yükleme senaryo süpürmesi"
+    kanit: "V388"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y156:
+    baslik: "VM DISPATCH ÇEKİRDEĞİNİN YENİDEN ÜRETİMİ (δ-boru + imaj-içi iniş filtresi"
+    kanit: "V388"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y157:
+    baslik: "PROTOKOL ELİMİNASYONU (canlı senaryolarla hipotez sınıfı eleme"
+    kanit: "V388"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y158:
+    baslik: "SİTE→BORU TABLOSUNUN STATİK ÇIKARIMI (hizalı yürüyüş + süpürme envanteri"
+    kanit: "V389"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: aracta
+  Y159:
+    baslik: "δ'NIN STATİK ŞİFRE ÇÖZÜMÜ (anahtar-evrimi hakemliği"
+    kanit: "V389"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: belge
+  Y160:
+    baslik: "YAPISAL REZERV HARİTASI (hiç-yürütülmemiş kod × hiç-okunmamış veri kesişimi"
+    kanit: "V389"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: belge
+  Y161:
+    baslik: "UZAK-ZİNCİR TRAMPLEN KATALOĞU (kararlanabilir jcc ile statik kuyruk izleme"
+    kanit: "V390"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: aracta
+  Y162:
+    baslik: "MOTOR'SUZ VIP ZİNCİRİ (durum-yürütücü: baytkod + mutasyon + köprü"
+    kanit: "V390"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y163:
+    baslik: "REZERV SINIFLAMASI (4KB ızgara: dword-yapı × site-yoğunluk × akış-imzası"
+    kanit: "V390"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y164:
+    baslik: "GÜRÜLTÜ KALİBRASYONLU KISA-KAYIT SINIFLAMASI"
+    kanit: "V391"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y165:
+    baslik: "16-BİT MİNİ-DISPATCH IDIOM KATALOĞU + SERİ-KIRILIM KÖK-NEDEN ANALİZİ"
+    kanit: "V391"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y166:
+    baslik: "EİPS-LOG ÇAPALI TAM-YAZMAÇ SEGMENTİNDEN ALGORİTMA TÜRETİMİ"
+    kanit: "V391"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y167:
+    baslik: "AİLE-DEVRİ: MOB YÖNTEMİNİN İKİNCİ ÖRNEĞE STATİK AKTARIMI + FARK TABLOSU"
+    kanit: "V391"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: aracta
+  Y168:
+    baslik: "SÖZLÜK İNVERSİYONU: KDF'NİN BİT-KISIT ZİNCİRİYLE GERİ KAZANIMI"
+    kanit: "V392"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y169:
+    baslik: "PERİYODİK YAPI İDDİALARINDA KOD-VERİ AYRIMI ZORUNLULUĞU"
+    kanit: "V392"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y170:
+    baslik: "V373_PATCH: SABİT-YAMA + TB ÖNBELLEK TEMİZLİĞİ"
+    kanit: "V373 V392"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y171:
+    baslik: "SANDBOX ARKA-PLAN KISITININ İŞARETLEYİCİYLE ÖLÇÜMÜ"
+    kanit: "V392"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y172:
+    baslik: "ÇÖP-KARŞILAŞTIRMA TEŞHİSİ: BAYRAK-YIKIM ZİNCİRİ ANALİZİ"
+    kanit: "V392"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y173:
+    baslik: "KAPALI-FORM ADAY-SEED UZAYI TARAMASI"
+    kanit: "V393"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y174:
+    baslik: "KOD-FETCH ↔ ANAHTAR-MALZEMESİ AYIRIMI"
+    kanit: "V393"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y175:
+    baslik: "ÇOKLU-KARŞILAŞTIRMA DÜZELTMELİ KOİNSİDANS DEĞERLENDİRMESİ"
+    kanit: "V393"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y176:
+    baslik: "RUNTIME'SIZ ÖRNEKTE MUTASYON-TABLOSU: TAM-BORU ATAMASI + YAPISAL DOĞRULAMA PİLLERİ"
+    kanit: "V394"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y177:
+    baslik: "İMAJ-DESTEKSİZ FAZIN ÇOK-KANALLI KARAKTERİZASYONU"
+    kanit: "V394"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y178:
+    baslik: "ÜÇÜNCÜ-ÖRNEK AİLE-GENELLEMESİ SINAVI"
+    kanit: "V394"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y179:
+    baslik: "ÇİFTLİK-HANDLER'ların DİNAMİK-ULAŞILABİLİRLİK SINIFI"
+    kanit: "V394"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y180:
+    baslik: "RING-EMÜLASYONU ile δ ÜRETİMİ (iz-üzeri yazmaç zinciri"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y181:
+    baslik: "TERS-ÇAPA (inverse-anchoring): izi olmayan akışın konumu"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y182:
+    baslik: "İMG-RING DEĞER KANALI (kayıt-düzeyi imaj-okuma yeniden koşu"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y183:
+    baslik: "TABLO-ANATOMİ HİYERARŞİSİ (yanlış-hizalama ve sarma dersleri"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y184:
+    baslik: "İSN-PENCERELİ YAZ-KANALI (üretim anını yakalama"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y185:
+    baslik: "ÇEVRİM-DİFERANSİYELİ (periyodik sürecin akış-imleci avı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y186:
+    baslik: "ÇAPRAZ-ÖRNEK KAYIT-BİÇİMİ SÜREKLİLİĞİ (biçimden mimari kanıtı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y187:
+    baslik: "AKTARILMIŞ REZERV HARİTASI (kalibre edilmiş sınıflama"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y188:
+    baslik: "YAZMAÇLI TAM İZ (TRACEREG kanalı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y189:
+    baslik: "ÇEVRİM-DİFERANSİYELİ BELLEK AYRIŞTIRMASI"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y190:
+    baslik: "GERİ-DİLİMLEME (değer-kökeni izleme + kanal-birleştirme"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y191:
+    baslik: "İÇERİK-İKİZİ AYRIŞTIRMASI (32-mer çapraz-eşleşme"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y192:
+    baslik: "KALİBRE PENCERE-SAĞLIK KATOGRAFİSİ (kod/şifreli ayrımı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y193:
+    baslik: "SHLD-AYNALI ANAHTAR-ÇİZELGESİ TÜRETİMİ (kapalı form arayışı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y194:
+    baslik: "SAYFA-SAYAÇ/BAYT-HARİTA İKİLİSİ (okuma coğrafyası tamlığı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y195:
+    baslik: "BAYRAK-ZORLAMA YOKLAMA DENEYİ (yamalanabilirlik sınırı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y196:
+    baslik: "BİLİNEN-DÜZLEM STATİK ŞİFRE-TARAMASI (kapalı form → koşusuz keşif"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y197:
+    baslik: "BİLİNEN-AÇIK-METİN ct-ARAMASI (metin biliniyorsa blok anında bulunur"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y198:
+    baslik: "BÖLGE-FİLTRELİ ÇOKLU İMG-RİNG + SAYFA-HARİTA (tam-koşu okuma coğrafyası"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y199:
+    baslik: "SÜPÜRÜCÜ-KİMLİĞİ + ÖZET MAKİNESİ ÇÖZÜMLEMESİ (sayfa-harita eip grubu"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y200:
+    baslik: "GİRİŞ-TOHUMLU SAĞLIK-HİZALAMA + İMZA SINIFLAMASI (mutasyon çiftliği"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y201:
+    baslik: "İPTAL-ANAHTAR S-KUTUSU TESTİ ('anahtarlı-CRC' masalının çöküşü"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y202:
+    baslik: "EIPS KUYRUK-BİREBİRİ MAKİNE DOĞRULAMASI (koşu kayıtlarından yeniden-oynatım"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y203:
+    baslik: "BAYT-HİZALI İŞARETLEYİCİ ÇIKARMA + SEED-TABANLI ETİKET FORMÜLÜ"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y204:
+    baslik: "SAYFA-SAYAC TÜKETİM-AYRIMI (dormant yol kanıtı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y205:
+    baslik: "MAĞAZA-ARALIĞI KÜMELEMESİ (kesin segment tablosu"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y206:
+    baslik: "TAM-İMAJ ANLIK-DÖKÜM FARKI (içerik-farkı testi"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y207:
+    baslik: "TEK-DEĞİŞKENLİ NEDENSELLİK SONDASI (negatif sonuç = eleme"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y208:
+    baslik: "DOĞUM-ANI TAM-ZİNCİR ÇÖZÜMÜ (üç-kanal üçlemesi"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y209:
+    baslik: "ÇİFTE-GÖREV BAĞLAŞIM TESTİ (içerik-yaması yapısal sınırı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y210:
+    baslik: "MAĞAZA-ARALIĞI KÜMELEMESİ (iterasyon tablosu — paylaşılan epilog kümeleri"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y211:
+    baslik: "REGRING: YAZMAÇLI TALİMAT-İZİ (cmp-dışı desen avı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y212:
+    baslik: "ÖNGÖRÜ-VE-DOĞRULA (transfer cebirinin canlı kanıtı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y213:
+    baslik: "DOĞUM DENKLEMİNİN O(1) TERSİNÜ ÇÖZÜMÜ (bit-dilim + carry yayılımı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y214:
+    baslik: "ÖZ-TUTARLILIK ARGÜMANI (dosya çatılabilir mi? — akış-bütünlüğü"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y215:
+    baslik: "FAIL-BAŞLATICI MEKANİZMASI OKUMASI (yanlış-yorum düzeltmesi"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y216:
+    baslik: "GENİŞ-KEYLOG SOY-İZİ (EBX'in rolü yanlış biliniyordu"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y217:
+    baslik: "TOHUM-KÖKENİ HOP ANALİZİ (iş-listesi akümülatörü"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y218:
+    baslik: "ÇEVRE-KANALI TAM-KAPAMA PROTOKOLÜ (tampon vs dönüş değeri"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y219:
+    baslik: "FARK-KOŞUSU MATRİSİ (tek-değişkenli çevre-testi"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y220:
+    baslik: "İŞ-LİSTESİ İŞARETÇİ SENARYOLARI (v388'in test-etmediği köşe"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y221:
+    baslik: "İLK-İNİŞ CETVELİ: KANAL KATILIĞININ ÖNGÖRÜ-DOĞRULAMALI KANITI"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y222:
+    baslik: "SENARYO EIP KÜMESİ ÖNCE KÜMELENDİRİLİR, SONRA YORUMLANIR"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y223:
+    baslik: "SEED SABİTİNİ ARA: ÇÖZÜCÜLERİ BUL (statik→canlı köprüsü"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y224:
+    baslik: "WLDUMP: EL-SIKIŞMA ANINDA VERİ-KASASINI DÖK"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y225:
+    baslik: "İZLEYİCİ KANALI HEDEFİNİ İZLEMELİ (argüman ≠ sayfa"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y226:
+    baslik: "AYNI ÇEKİRDEK ≠ AYNI İŞLEV: API-ÇIKIŞINI ZİNCİRİN SONUNA DEK İZLE"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y227:
+    baslik: "'BÖLGE-İÇİ EİP' ≠ 'BÖLGE-İÇİ VERİ ERİŞİMİ' (izleyici-ayırtı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y228:
+    baslik: "ŞİFRELİ-C-DİZİSİ SONLANDIRICISINI TAMpondan DEĞİL BAYTTAN KANITLA"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y229:
+    baslik: "ÜRETEÇ-KAPSAM TUZAĞI: döküm kodunu İZOLE TEST ET"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y230:
+    baslik: "YAPAY-ÇAĞRI SÖZLEŞMESİ: push_ret İLE TEMİZ DÖNÜŞ"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y231:
+    baslik: "YAPAY-ÇAĞRI GİRİŞİNİ KANITLA; 'ÇALIŞIYOR' GÖRÜNÜMÜNÜ SAHTELER"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y232:
+    baslik: "KANCA-İÇİ İSTİSNA KAYIT DÜŞÜRÜR; ARGÜMANLARI EŞLENMİŞ BÖLGEYE OTURT"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y233:
+    baslik: "'KAYIT' MI 'BAYT-KOD' MU? OKUMA-KANALI TİPOLOJİSİYLE AYIRT ET"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y234:
+    baslik: "SENARYO ŞEMASI İLE YÜKLEYİCİ SORUMLULUĞUNU AYIR (tip-çakışması"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y235:
+    baslik: "İZ-İSTATİĞİ MİMARİ ALT-SINIRDIR; DESEN-TARAMASIYLA ÖLÇEKLE"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y236:
+    baslik: "'RASTGELE' TABLO AİLESİNDE TEK-MASTER TESTİ (S[i]^S[0] NORMALİZASYONU"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y237:
+    baslik: "DISPATCH MI CRC MI? LOOKUP SONUCUNUN AKİBETİNE BAK"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y238:
+    baslik: "EIP-EŞLEŞMELİ VERİ-OKUMA KANALI + INSN-PENCERE FİLTRESİ"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y239:
+    baslik: "SONUÇ-YAZMA KAYDI BÖLGE HARİTASI VERİR (EKP = bölge-sonu"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y240:
+    baslik: "PROLOG DOĞRULAMASI KOŞUDAN ÖNCE (Y232'nin kurumsallaşması"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y241:
+    baslik: "PENCERE-KANALI OLGUYU DEĞİL PENCEREYİ RAPOR EDER"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y242:
+    baslik: "ÇİFT-GEÇİŞ AYNI-DEĞER TESTİ: DEŞİFRE Mİ OKUMA MI"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y243:
+    baslik: "JMP-TAKİPLİ SEMBOLİK ZİNCİR ÇÖZÜMÜ (polimorfik decoder statik deşifresi"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y244:
+    baslik: "İZ-PENCERE KANALI (IZP): OKUMA-TETİKLİ TAM-YAZMAÇ İZİ"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y245:
+    baslik: "YAZMAÇ-EVRİMİ ÇAPRAZ-KANITI (k' = k ^ dec zinciri"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y246:
+    baslik: "SEMANTİK ORACI: BİLİNEN-YAZMAÇ-DELTA İLE FORMÜL DÜZELTME"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y247:
+    baslik: "ÇOK-AMAÇLI SLOT AYRIMI: DEPO ≠ TÜKETİCİ (CRC örneği"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y248:
+    baslik: "PENCERE-DIŞI-BÖLGE DERSİ (v408k kaybı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y249:
+    baslik: "ÇİFT-KANAL KAYIT SEMANTİĞİ: (bayt,dword) ADIM YAPISI"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y250:
+    baslik: "TAM-FAZ AKIŞ HARİTASI (bölge-kümeleme + bitişiklik testi"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y251:
+    baslik: "İKİZ-GEÇİŞ AYRIMI (yinelenen adımların kaynağı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y252:
+    baslik: "HARIÇ-TUTMA EIP KÜMESİNİN TAMLIĞI (tablo-okuyucu dersi"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y253:
+    baslik: "YAZMAÇ-ETKİSİ ÇAPRAZ DOĞRULAMASI (statik=canlı kanıtı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y254:
+    baslik: "SÖZLÜK-KESİŞİMİ AYNI-YAZILIM TESTİ"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y255:
+    baslik: "TANIMLAYICI-AKIŞI KANUNU (operand kaynakları da akıştır"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y256:
+    baslik: "KANAL-SINIRI YAPILANDIRMASI (IZPMAX + kapasite planı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y257:
+    baslik: "LEHÇE-BAĞIMSIZ GRAMER (anahtar-güncellemesi evrensel sinyal"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y258:
+    baslik: "BÜTÇE-ARTEFAKTI YASASI ('N olay toplamı' iddiaları"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y259:
+    baslik: "İNDEKS-YAZMAÇ DOĞRULAMASI (kayıt şeması hataları"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y260:
+    baslik: "HALKA-SONDASI YÖNTEMİ (bilinmeyen fazın kod kimliği"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y261:
+    baslik: "KARDEŞ-MOTOR TÜRETME YASASI (master⊕maske ailesi"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y262:
+    baslik: "AYNI-PROGRAM-FARKLI-VERİ TESTİ (şablon yasası"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y263:
+    baslik: "VA→DOSYA-OFSET BÖLÜM-EŞLEME ZORUNLULUĞU (RAW-düzen dökümler"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y264:
+    baslik: "TEK-ADIM MOTOR KANITI (formül kapanışı"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y265:
+    baslik: "PREP-MOTOR-SARMALAMA ZAMANLAMA MODELİ (erken yazımın kökeni"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y266:
+    baslik: "BEKLENEN-DEĞER ENVANTER YÖNTEMİ (pencere-tarama + statik doğrulama"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y267:
+    baslik: "AŞAĞI-YÜRÜYEN ŞİFRELİ PARAMETRE LİSTESİ DESENİ (motor orkestrasyonu"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y268:
+    baslik: "DOĞAL-BİTİŞ YAKALAMA YÖNTEMİ (tam yaşam döngüsü"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y269:
+    baslik: "ADD-BİRİKTİRİCİ KARŞILAŞTIRMA AVI (değer-akışı tersine"
+    kanit: "V412"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y270:
+    baslik: "NATİF-KARAR DIŞLAMA TESTİ (tam yazmaç iziyle karar sayımı"
+    kanit: "V412"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y271:
+    baslik: "AKIŞ-TÜKENİM UÇ-DOĞRULAMASI (OKP ofset yürüyüşü"
+    kanit: "V412"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y272:
+    baslik: "SESSİZLİK ANALİZİYLE BÖLGE FAZLARI (yazma-yoğunluğu kutulama"
+    kanit: "V412"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y273:
+    baslik: "NAMELOG İLE API-DİZESİ NİTELİĞİ (kontrol mü araç mı"
+    kanit: "V412"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y274:
+    baslik: "KOŞAN-CRC UZUNLUK ÇÖZÜMÜ (taban+CRC'den uzunluk statik üretimi"
+    kanit: "V413"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y275:
+    baslik: "AİLE-SABİTİ DOĞRULAMASI (aynı sayı iki üyede"
+    kanit: "V413"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y276:
+    baslik: "TSC ÇARPAN DİFERANSİYELİ (yol-ofset stabilizasyonu okuması"
+    kanit: "V413"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y277:
+    baslik: "YAZMAÇ-ROLİ TAKASINI ETKİN-ADRESLE ELE (ESP=akış imleci"
+    kanit: "V413"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y278:
+    baslik: "TESTERE-DİŞİ İMLEÇ ANALİZİ (döngü yapısını oku-pencereden"
+    kanit: "V413"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y279:
+    baslik: "SANDBOX-YENİLENMESİ KURTARMA PROTOKOLÜ"
+    kanit: "V413"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y280:
+    baslik: "BÜTÇE-FARKLI SAYFA-HARİTA DİFERANSİYELİ (faz coğrafyası"
+    kanit: "V413"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y281:
+    baslik: "YÜRÜYÜŞ-FORMÜL DOĞRULAMA PROTOKOLÜ (tek izden formül kanıtı"
+    kanit: "V414"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y282:
+    baslik: "TUTARLI-DURUM BYPASS'ININ GÜVENLİ-PENCERE KANITI"
+    kanit: "V414"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y283:
+    baslik: "POST-EL-SIKIŞMA NULL-YORUMU: ret hedefi + sıfır-kayma okuması"
+    kanit: "V414"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y284:
+    baslik: "SABİT-PROGRAM TANIMA: giriş-durumu özdeşlik testi"
+    kanit: "V414"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y285:
+    baslik: "SABİT-OFSET OLAY-ZİNCİRLEMESİ (+20.697 düzenliliği"
+    kanit: "V414"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y286:
+    baslik: "İZ SÜTUN ETİKETLERİNİN KAYNAK-DOĞRULAMASI"
+    kanit: "V414"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y287:
+    baslik: "İZ-DOĞRULAMALI GERİ-DİLİM REPLAY MOTORU (tam-bilgili atfüzyon zemini"
+    kanit: "V415"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y288:
+    baslik: "ÖZ-EŞİTLENEN ANAHTAR TAKVİMİ + ETKİ HARİTASI (atfüzyon uzayı daraltma"
+    kanit: "V415"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y289:
+    baslik: "EMÜLATÖR-MEMPATCH ÇAPRAZ SERTİFİKASI (üç granülarite"
+    kanit: "V415"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y290:
+    baslik: "MİKROSKOPİK-BÜTÇE FAZ-HEDEFLİ TAM İZ"
+    kanit: "V415"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y291:
+    baslik: "SABİT-PROGRAM TESPİTİ (tekrarlanan yürüyüşlerin özdeşlik imzası"
+    kanit: "V415"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y292:
+    baslik: "SÜTUN-ETİKET DENETİMİ (format-sözleşmesinin çapa-noktalı yeniden doğrulaması"
+    kanit: "V415"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y293:
+    baslik: "İNİŞ MODELİ: DISPATCH'İN KAPALI YİNELEMESİ"
+    kanit: "V416"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y294:
+    baslik: "POZİTİF KONTROL ZORUNLULUĞU (bilinen-cevap sınaması"
+    kanit: "V416"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y295:
+    baslik: "TAKVİM DİYALEKTİ KARAKTERİZASYONU (motor transferi protokolü"
+    kanit: "V416"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y296:
+    baslik: "ARAÇ-SEMANTİK DOĞRULAMASI (öngörü uyuşmazlığında ilk adım"
+    kanit: "V416"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y297:
+    baslik: "METADATA-API ENVANTERİ (sayfa kazıma yerine makine-okur uç"
+    kanit: "V416"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y298:
+    baslik: "SÜTUN-EŞLEME ÇAPRAZ-DOĞRULAMASI (iz-tabanlı model kurmadan önce"
+    kanit: "V417"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y299:
+    baslik: "SESSİZ DONDURMA TAMAMI (kayıt eksikse yapısal türetim"
+    kanit: "V417"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y300:
+    baslik: "İNİŞ-BUDASI GÜCÜNÜN ÖLÇÜLMESİ (tarama öncesi fizibilite"
+    kanit: "V417"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y301:
+    baslik: "KARŞIOĞUSAL / GERÇEKLEŞTİRİLEBİLİR AYRIMI (sapma kanıtıyla"
+    kanit: "V417"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y302:
+    baslik: "İZ-GÜDÜMLÜ EMÜLASYON (IV + tohum + satır-satır orak"
+    kanit: "V417"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y303:
+    baslik: "TANIMSIZ-BÖLGE SEMANTİĞİ DOĞRUDAN ÖLÇÜMLE"
+    kanit: "V417"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y304:
+    baslik: "HAM VERİ ARŞİV KAPSAMI (geri dönüşüm sigortası"
+    kanit: "V417"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y305:
+    baslik: "KONTROL-NOKTALI UZUN TARAMA (birim = seviye-1 dalı"
+    kanit: "V417"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y306:
+    baslik: "MALİYET MODELİ MOD-DİNAMİĞİ UYUMU"
+    kanit: "V418"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y307:
+    baslik: "ENSTRÜMANLI SAĞKALIM EĞRİSİ (çığ-sonrası-denge"
+    kanit: "V418"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y308:
+    baslik: "KESİN KALİBRE AĞAÇ MODELİ (ölçüm = teorem"
+    kanit: "V418"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y309:
+    baslik: "SINIF KAPANIŞININ RAPORLANMASI (negatif sonuç yazımı"
+    kanit: "V418"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y310:
+    baslik: "DÜZELTME YORUMU KODLA DOĞRULANIR (inc/dec CF"
+    kanit: "V418"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y311:
+    baslik: "TANIMSIZ BAYRAK BÖLGESİ ÖLÇÜMÜ (BSF/BSR CF"
+    kanit: "V418"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y312:
+    baslik: "ÇALIŞMA-ZAMANI KOD FARKININ İZLE PİNİ"
+    kanit: "V418"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y313:
+    baslik: "ÖLÇÜM HARNESS ALTYAZMAÇ TUZAĞI"
+    kanit: "V418"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y314:
+    baslik: "YAZIM-OLAY DOĞRULAMASI ETİKET DİKKATİ"
+    kanit: "V418"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y324:
+    baslik: "TANIMSIZ-BAYRAK ÖLÇÜMÜ TAM MATRİS ŞARTI"
+    kanit: "V420"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y325:
+    baslik: "İZ-PİNİ OPERAND OKUMA DOĞRULAMASI"
+    kanit: "V420"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y326:
+    baslik: "HARNESS İMAJ TOHUMU"
+    kanit: "V420"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y327:
+    baslik: "SAYI-KENARI BAYRAK SEMANTİĞİ"
+    kanit: "V420"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y328:
+    baslik: "MÜDAHALE DENEYİ DOLDURMA-KOŞULU DİSİPLİNİ"
+    kanit: "V420"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y329:
+    baslik: "İZ-UFKU UZATMA EKONOMİSİ"
+    kanit: "V420"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y330:
+    baslik: "YAZMA-TEKRARI TOHUMU"
+    kanit: "V421"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y331:
+    baslik: "CRC YÜRÜYÜŞARAMASI İLE BOYUT TÜRETİMİ"
+    kanit: "V421"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y332:
+    baslik: "MASKELİ-TABLO MOTORU TANIMA"
+    kanit: "V421"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y333:
+    baslik: "OLAY-KANCASI İZ KAPANIŞI VE POST-HÜKÜM SINIRI"
+    kanit: "V421"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y334:
+    baslik: "SAHTELENEBİLİR ÖNGÖRÜ DİSİPLİNİ"
+    kanit: "V421"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y335:
+    baslik: "GERİ-DÖNÜŞÜM SIGORTASI"
+    kanit: "V421"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y336:
+    baslik: "ARŞİV YOL DENETİMİ VE KAYNAK-TARAFLI TAMLIK"
+    kanit: "V421"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y337:
+    baslik: "FETCH-KANALI DEŞİFREMESİ AYRIMI"
+    kanit: "V422"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y338:
+    baslik: "CRC FORMÜLÜ VE FAZ KANITI"
+    kanit: "V422"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y339:
+    baslik: "ÖNGÖRÜ-KANIT ZİNCİRİ"
+    kanit: "V422"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y340:
+    baslik: "YAZMA-HALKASI (RING) SINIR DENETİMİ"
+    kanit: "V422"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y341:
+    baslik: "DİYALEKT MİMARİ AYNASI"
+    kanit: "V422"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y342:
+    baslik: "GERİ-DÖNÜŞÜM SIGORTASININ ÇALIŞMA KANITI"
+    kanit: "V422"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y343:
+    baslik: "ÇOK-PARÇALI TOHUM + DETERMİNİZM KÖPRÜSÜ"
+    kanit: "V423"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y344:
+    baslik: "ÜÇLÜ ÖNGÖRÜ TESTİ"
+    kanit: "V423"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y345:
+    baslik: "İZSİZ EŞDEĞERLİK TESTİ"
+    kanit: "V423"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y346:
+    baslik: "ECX-ZİNCİR İNVERSİYONU"
+    kanit: "V423"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y347:
+    baslik: "SONLANMA EĞRİSİ İZLEME"
+    kanit: "V423"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y348:
+    baslik: "SEMANTİK ÇÜRÜTME TESTİ"
+    kanit: "V423"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y349:
+    baslik: "TEŞHİS DOĞRULAMA: ENV DEĞİL DÖKÜM"
+    kanit: "V423"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y350:
+    baslik: "KANIT-ÇELİŞKİSİ HATA DEDEKTÖRÜ"
+    kanit: "V423"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y351:
+    baslik: "UZUN-KOŞU CANLI YÖNETİMİ"
+    kanit: "V423"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y352:
+    baslik: "HG KOORDİNAT AYRIMI: SATIR ≠ h.insn"
+    kanit: "V424"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y353:
+    baslik: "COMMIT TARAMASI ÖNCÜL FAZI DAHİL EDER"
+    kanit: "V424"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y354:
+    baslik: "BİRLEŞİK ÖZ-CHECKSUM YASASI b1-b110"
+    kanit: "V424"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y355:
+    baslik: "YÜRÜYÜŞ HIZI YASASI"
+    kanit: "V424"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y356:
+    baslik: "DÖKÜM-KAPAK YAMASI SAHA DOĞRULAMASI + TOLERANS"
+    kanit: "V424"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y357:
+    baslik: "İZ-DOSYASI SIRÇASI: DİSK BASKINI VERİ KAYBI"
+    kanit: "V425"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y358:
+    baslik: "İZ TAMAMLAMA DENETİMİ: Δ≠1 TARAMASI ZORUNLU"
+    kanit: "V425"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y359:
+    baslik: "YÜRÜYÜŞ-HIZ YASASI RAFİNESYONU: CRC KESİN, KONUM BANTLI"
+    kanit: "V425"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y360:
+    baslik: "SING DİSPATCH DERİNLİĞİ: YAZICI-HEDEF GRAFİĞİ"
+    kanit: "V425"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y361:
+    baslik: "YÜRÜYÜŞ SEMANTİĞİ ÇÖZÜLDÜ: XOR-KAMUFLE CRC32"
+    kanit: "V425"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y362:
+    baslik: "TAM KONUM DENKLEMİ: commit = yürüyüş-başı + 16×boyut + 5"
+    kanit: "V426"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y363:
+    baslik: "Y361 SEMANTİĞİ İZ-PROVA: 3.494.659 ADIM 0 UYUŞMAZLIK"
+    kanit: "V426"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y364:
+    baslik: "BÖLGE-BAŞI SIFIR-İNİT YASASI: ECX=0, ZİNCİR YOK"
+    kanit: "V426"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y365:
+    baslik: "COMMIT ÜRETİM + BÖLGE-YÜKLEYİCİ MEKANİZMASI"
+    kanit: "V426"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y366:
+    baslik: "SING VM-PROGRAM HARİTASI: 2-FAZLI İÇ ÇEVRİM + SABİT DIŞ GÖVDE"
+    kanit: "V426"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y367:
+    baslik: "SANDBOX GERİ-DÖNÜŞÜM PROTOKOLÜ: MOTOR-SOYU PROVASI"
+    kanit: "V426"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y368:
+    baslik: "SANDBOX GERİ-DÖNÜŞÜMÜ #2: KAPSAMLI KURTARMA PROTOKOLÜ"
+    kanit: "V427"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y369:
+    baslik: "BÖLGE PROGRAMININ KAYNAĞI: ÇALIŞTIRILIR, SAKLANMAZ"
+    kanit: "V427-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y370:
+    baslik: "SING DIŞ-GÖVDE PROLOG SEMANTİĞİ: 5×(FETCH+İLERLE+DEŞİFRE"
+    kanit: "V427-4"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y371:
+    baslik: "b117 ÇİFT EKSEN KESİN + ARDIŞIK KOŞU DETERMİNİZMİ"
+    kanit: "V427-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y372:
+    baslik: "b118 ÇİFT EKSEN KESİN #2 + ZİNCİR DENKLEMİ + İKİLİ-KATMAN ÇAPA"
+    kanit: "V428-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y373:
+    baslik: "ÜRETİCİ PROGRAMIN TAM TÜRETİMİ: SABİT PROGRAM, TEK GİRDİ"
+    kanit: "V428-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y374:
+    baslik: "SING HESAPLANMIŞ DISPATCH + KUYRUK SEMANTİĞİ TAM"
+    kanit: "V428-4"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y375:
+    baslik: "ÖLÇÜM EKSENİ AYRIMI (katalog dersi, x1 sorusu"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y376:
+    baslik: "b119 ÜÇ EKSEN KESİN + b120 KEŞFİ + ÜÇÜNCÜ İKİLİ-KATMAN ÇAPA"
+    kanit: "V429-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y377:
+    baslik: "ÜRETİCİ F'İN GİRDİ KANALI + AMPİRİK TERSİNE ÇEVİRME"
+    kanit: "V429-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y378:
+    baslik: "SING DIŞ-GÖVDE KAPALI FORMLARI + DIŞSALLAŞTIRILMIŞ MODEL"
+    kanit: "V429-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y379:
+    baslik: "MOB 3-BAYT KAMPANYASI KAPANDI (negatif sonuç) + SING SÜRÜYOR"
+    kanit: "V429-4"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y380:
+    baslik: "KURTARMA #3 + MOTOR GENİŞLETMESİ"
+    kanit: "V429-0"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y381:
+    baslik: "b120 ÜÇ EKSEN KESİN #4 + b121 KEŞFİ + DÖRDÜNCÜ ÇAPA"
+    kanit: "V430-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y382:
+    baslik: "G(crc)→taban YAPISAL AYRIŞIMI: SEÇİCİ + KELLEBEK"
+    kanit: "V430-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y383:
+    baslik: "SING İÇ-ÇEVRİM TAM SEMANTİK + MODEL v2"
+    kanit: "V430-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y384:
+    baslik: "SÜTUN ETİKET DİSİPLİNİ (Y378 DÜZELTMESİ — katalog dersi"
+    kanit: ""
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y385:
+    baslik: "BÜTÇE-PAYI ÖNGÖRÜSÜ: BİR SONRAKİ TURUN TESTİNİ AYNI KOŞUDA YAKALA"
+    kanit: "V431-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y386:
+    baslik: "İMZA-TEMELLİ TESPİ: KONUM DEĞİL İŞLEM TANIR"
+    kanit: "V431-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y387:
+    baslik: "'AİLE SABİTİ' YANILSAMASI: SABİT DİYE OKUNAN DURUM"
+    kanit: "V431-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y388:
+    baslik: "TOHUM DÜZELTMESİ: SABİT-GÖRÜNÜMLÜ DEĞER KOMUTLA DOĞRULANIR"
+    kanit: "V431-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y389:
+    baslik: "SATIR-KAYMASI DİSİPLİNİ: İZ SATIRI KOMUT-ÖNCESİ DURUM GÖSTERİR"
+    kanit: "V431-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y390:
+    baslik: "BÜTÇE ÜST-SEVİYESİ: ÖNGÖRÜ GÜCÜ KOŞU GETİRİSİNİ ÖLÇEKLER"
+    kanit: "V432-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y391:
+    baslik: "GÜRÜLTÜLÜ SLOT YAZMALARINI EIP İMZASIYLA AYIR"
+    kanit: "V432-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y392:
+    baslik: "GÖRÜNMEYEN DEĞER: İDİA İZ-TARAMAYLA ÇÖKERTİLİR"
+    kanit: "V432-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y393:
+    baslik: "TARAMA BETİĞİ DİSİPLİNİ: İLERLETME + ÖNBELLEK"
+    kanit: "V432-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y394:
+    baslik: "KAPALI FORM TUTMUYORSA GRAMER AİLESİ GENİŞLETİLİR"
+    kanit: "V432-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y395:
+    baslik: "BÜTÇE-PAYI ÜST-SEVİYE KALİBRE: REKOR GÖVDE GÜNCELLER"
+    kanit: "V433-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y396:
+    baslik: "PARALEL KOL ARAYIŞI: AYNI SLOT, AYNI KOMUT-AİLESİ"
+    kanit: "V433-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y397:
+    baslik: "KÜME-ÖRTÜSÜYLE GRAMER KAPANIŞI VE SIFIR-HİPOTEZ"
+    kanit: "V433-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y398:
+    baslik: "ÖNCÜL ÖNGÖRÜ DISIPLİNİ"
+    kanit: "V434-2c"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y399:
+    baslik: "YASANIN ALAN SINIRI: KÖK VE STATİK DÜZEY"
+    kanit: "V434-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y400:
+    baslik: "SABİT ARarken GRANÜLARİTE VE KAYNAK SINIFI"
+    kanit: "V434-2a"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y401:
+    baslik: "ÇOK SEVİYELİ BİRLEŞTİRME AĞACINI CEBİRSEL ÇÖKTÜR"
+    kanit: "V435-2a"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y402:
+    baslik: "İZ SÜTUN KİMLİĞİ DOĞRULANMADAN YAPISAL ÇIKARIM YAZILMAZ"
+    kanit: "V435-2a"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y403:
+    baslik: "SINIR İDDİASI: ANALİZ-ARTIĞI MI YAPISAL MI?"
+    kanit: "V435-2b"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y404:
+    baslik: "İZ-BAŞI YAPAY OLAYI BANT NUMARALANDIRMASINI BOZAR"
+    kanit: "V435-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y405:
+    baslik: "ÜRETİM-ÖNCESİ ÖNGÖRÜ UFUKLARI"
+    kanit: "V435-1 V436"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y406:
+    baslik: "SHLD SAYISI PRE-STATE TUZAĞI: POST-AÇIKLAMAYLA DOĞRULA"
+    kanit: "V436-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y407:
+    baslik: "YÖRÜNGE-PARİTE İLE ROTASYON-FARKI SİNAMA"
+    kanit: "V436-2c"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y408:
+    baslik: "ÜRETİCİ-İŞÇİ BİRLİKTELİĞİ: AYNI İŞLEYİCİ, AYNI CEBİR"
+    kanit: "V437-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y409:
+    baslik: "ÜÇ KAYNAKLI ÜÇGENLEME: İZ + YAZMA GÜNLÜĞÜ + STATİK ÇÖZÜMLEME"
+    kanit: "V438-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y410:
+    baslik: "DE MORGAN ÜRETİMİNİN ARİTMETİK KİMLİĞİ: P⊥Q BÖLÜŞÜMÜ"
+    kanit: "V438-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y411:
+    baslik: "DEDICATED RÖLE VE SABİT ÜRETİM-ZAMANI OFSETLERİ"
+    kanit: "V438-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y412:
+    baslik: "YASA SERİLEŞTİRME: İKİ İZ ARASI KESİNTİSİZLİK"
+    kanit: "V439-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y413:
+    baslik: "TEK-YÖRÜNGE DENKLEMİNİN İKİ KÖKÜ: TÜMLEYEN ÇİFTİ"
+    kanit: "V439"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y414:
+    baslik: "KISIT-BASELİ KÖKEN SINIFLANDIRMASI"
+    kanit: "V440-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y415:
+    baslik: "DİZGE BİÇİM TUZAĞI: DEĞER KARŞILAŞTIRMASI DİZEYLE DEĞİL"
+    kanit: "V440-8c"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y416:
+    baslik: "UFUK-TİPİ ÇEŞİTLİLİĞİ: YÜRÜYÜŞ ÖNCÜLÜ"
+    kanit: "V441"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y417:
+    baslik: "MİKROYOL HİPOTEZİNİN EIP-DÜZEYİNDE YALANLANMASI"
+    kanit: "V441-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y418:
+    baslik: "Q KAPALI FORMÜLÜ: GİRDİ-TÜMLEYENİ EŞLEŞTİRMESİ"
+    kanit: "V442-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y419:
+    baslik: "KOPYALANAN TEST ŞABLONLARINDA DEĞİŞKEN TAZELİĞİ"
+    kanit: "V442-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y420:
+    baslik: "BÖLÜŞÜM YASASI AVI: İKİ KISITIN BİRLEŞİMÜNDEN ÜST-YASA"
+    kanit: "V443-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y421:
+    baslik: "ZİNCİR KANUNUNUN KIRILMASI = YAPI SINIRI SİNYALİ"
+    kanit: "V443-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y422:
+    baslik: "DETERMİNİZM-ÖNGÖRÜSÜ TİPİ"
+    kanit: "V444"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y423:
+    baslik: "İKİ-İMLEÇ AYRIŞTIRMASI"
+    kanit: "V444-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y424:
+    baslik: "OLAY-TEKRARI KANITI: İKİ KOŞUDA AYNI TALİMAN"
+    kanit: "V445-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y425:
+    baslik: "GÖVDE-İZOLASYONU: HANDLER TAM ANALİZİ"
+    kanit: "V446-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y426:
+    baslik: "HESAPLANMIŞ DİSPATCH KANITI: GÖRELİ-ATLAMA ORANI"
+    kanit: "V446-1b"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y427:
+    baslik: "DEĞER-İZLEME KÜME TESTİ: TABLO TÜKETİM KANITI"
+    kanit: "V446-3b"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y428:
+    baslik: "ŞİFRE-YÖNETİCİSİ FORMÜLÜNÜN UC-DEĞERDEN ÇÖZÜLMESİ"
+    kanit: "V446-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y429:
+    baslik: "TAM-PERİYOT OTOKORELASYONU: VM PROGRAMININ ÇÖZÜLMESİ"
+    kanit: "V447-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y430:
+    baslik: "ÇİFT-KARŞILAŞTIRMA DECOY DESENİ"
+    kanit: "V447-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y431:
+    baslik: "SAYI-BİREBİRLİĞİ İLE AKIŞ-AİTLENDİRME"
+    kanit: "V447-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y432:
+    baslik: "SABİT-STATE TUR AYRIŞTIRMASI: ANAHTAR/VERİ DÜZLEMİ"
+    kanit: "V448-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y433:
+    baslik: "ADRES-DEĞER KARIŞTIRMASI TESTİ: OKU-PENCERE YALANLAMASI"
+    kanit: "V448-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y434:
+    baslik: "UNIFORM-YAZIM PARMAK İZİ"
+    kanit: "V449-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y435:
+    baslik: "HÜCRE-EVRİM DİZİSİYLE İÇERİK KURTARMA"
+    kanit: "V449-2b"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y436:
+    baslik: "SON-YAZICI TALİMAT LOKALİZASYONU"
+    kanit: "V449-5"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y437:
+    baslik: "BOYUT-FİLTRELİ YAZIM HARİTASI"
+    kanit: "V449-2c"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y438:
+    baslik: "ÇOK-NOKTA IMGDUMP STABİLİTE KANITI"
+    kanit: "V450-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y439:
+    baslik: "KAYNAK-DOĞRULAMALI FORMAT OKUMA"
+    kanit: "V450-0"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y440:
+    baslik: "TEK-DEĞİŞKEN LOKALİZASYONU (t-enjeksiyon avı"
+    kanit: "V450-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y441:
+    baslik: "İKİ-FAZ AYRIŞTIRMASI (kayıt/arama"
+    kanit: "V451"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y442:
+    baslik: "OLAY-İZ SAYAÇ HİZALAMASI"
+    kanit: "V452-1"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y443:
+    baslik: "KENDİNİ-DOĞRULAYAN ADAY TARAMASI"
+    kanit: "V452-4"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y444:
+    baslik: "SABİT-İNDEKS TEOREMİ / İNDEKS TİYATROSU TESPİTİ"
+    kanit: "V452-4"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y445:
+    baslik: "PAY AYRIŞTIRMA ANALİZİ (NOT-NOT-OR"
+    kanit: "V453-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y446:
+    baslik: "AKAN İLK-SAPMA TARAMASI (referans-kilitlemeli"
+    kanit: "V453-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y447:
+    baslik: "ORACLE-HATA-AYIKLAMA DÖNGÜSÜ (emülatör geliştirme"
+    kanit: "V454-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y448:
+    baslik: "ÜRETİCİ-MOTOR KİMLİĞİ (Unicorn referans testi"
+    kanit: "V454-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y449:
+    baslik: "SEGMENT-ARTIŞ SÜRE ANALİZİ (kümülatif-sayaç yanılsaması"
+    kanit: "V455-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y450:
+    baslik: "EGRESS HARİTASI (hangi katman engelliyor?"
+    kanit: "V456-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y451:
+    baslik: "SIRA-İNDEKSLİ HÜCRE KANALI (N. yazma = semantik kanal"
+    kanit: "V457"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y452:
+    baslik: "PENCERE-KÜME FARKI (TAKAS) ANALİZİ"
+    kanit: "V458-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y453:
+    baslik: "EGRESS HARİTASI v2: KISITIM KOZMOSU AYRIMI"
+    kanit: "V460-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y454:
+    baslik: "DEĞER-DOĞUŞ GERİYE-İZLEMESİ (kanal kimliği"
+    kanit: "V461"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y455:
+    baslik: ".İDATA YAPI-HARİTASI (konum-korunan şifreli dizi"
+    kanit: "V476-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: belge
+  Y456:
+    baslik: "YAPISAL OEP AYIRTICISI (çok-aday → tek"
+    kanit: "V476-4"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y457:
+    baslik: ".RDATA METADATA-SIYIRMA ANALİZİ"
+    kanit: "V476-4"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y458:
+    baslik: "KOPYASIZ FULLUNPACK KURALI"
+    kanit: "V476-4"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y459:
+    baslik: "DETERMİNİSTİK OKUMA KESTİRİMİ"
+    kanit: "V477-0"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y460:
+    baslik: "KOÇAN-TABLO PAYLAŞIM KANUNU"
+    kanit: "V477-0"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y461:
+    baslik: "TERMİNAL-DUYARLILIK DELTA TESTİ"
+    kanit: "V477-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y462:
+    baslik: "ÇÖZÜMCÜ KAYIT DİZİSİ KEŞFİ"
+    kanit: "V477-5"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y463:
+    baslik: "KONUMSAL-XOR İSİM ŞİFRESİ"
+    kanit: "V477-10"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y464:
+    baslik: "ÇAPA-OYLAMALI REFERANSSIZ K ÖNYÜKLEMESİ"
+    kanit: "V477-13"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y465:
+    baslik: "İSTATİSTİKSEL K KUYRUK UZATMASI"
+    kanit: "V477-13"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y466:
+    baslik: "e8-ATIF PENCERE DÜZELTMESİ"
+    kanit: "V477-13"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+ozet:
+  aracta: 14
+  belge: 14
+  arşiv: 429
