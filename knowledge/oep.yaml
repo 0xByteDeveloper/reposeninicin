@@ -1,0 +1,41 @@
+# oep.yaml — OEP keşfi + 32/32 doğrulama protokolü
+# Kaynak: Y18 (EP taşınır ama OEP baytları silinmez) · Y60 (MOB) · Y63 (SING) · B6
+surum: 1
+kanit_kaynagi: "Y18, Y60, Y63, B6, V468-0b (Ö12), V468-0c (Ö9)"
+
+dllmain_prolog_imzasi:
+  bayt: "55 8b ec 83 ?? 0c 01 75"
+  maske_not: "4. bayt maskeli — 0x6d (sub dword [ebp+0Ch],1) VE 0x7d (cmp dword [ebp+0Ch],1) iki varyant da DllMain girişidir; MOB=6d, SING=7d ölçüldü"
+  okunus: push ebp; mov ebp,esp; sub/cmp dword [ebp+0Ch],1; jne — DLL giriş (DllMain)
+  kesif: "V468-0c: MOB ve SING OEP'lerinde iki varyant ölçüldü"
+  kullanim: "çözülen .text akışında maske-taraması → OEP aday RVA listesi"
+
+aile_bilinen_degerler:
+  MOB:
+    oep_rva: "0x9eb0"
+    oep_va: "0x10009eb0"
+    yontem: "Y60 — çağıran-zinciri tırmanması (statik OEP kurtarma)"
+    ana_init_rva: "0x9cb0"
+  SING:
+    oep_rva: "0x5f070"
+    oep_va: "0x1005f070"
+    yontem: "Y63 — TLS-VA tuzağı + thread-spawner tırmanışı"
+
+dogrulama_protokolu_b6:
+  kural: "OEP iddiası tek tahminle değil — aday RVA'daki 32 bayt referansla (altın/orijinal) birebir eşleşmeli"
+  kanit: "V333-V337: her unpack-tam koşusu OEP 32/32 raporladı (5 varyant kapalı döngü dahil)"
+
+olculmus_32bayt_v468:
+  MOB_9eb0: "558bec836d0c017527568b750856e8b71d4900c36a006a006a0068b09c00106a"
+  SING_5f070: "558bec837d0c01751fff750853e8f58f30006a006a00ff75086870ef05106a00"
+
+kritik_olguler:
+  oep_dword_packedta_yok: "OEP değeri packed dosyada ne VA ne RVA dword biçiminde bulunmaz (V468-0b Ö12) — düz arama yeterli DEĞİL"
+  ep_tasiniyor: "VMP dosyanın EP'si VM girişini gösterir; özgün EP baytları çözülen .text içinde sapasağlam durur (Y18)"
+  altin_duzen_ep: "altın UNPACKED dosyalar EP'yi DEĞİŞTİRMEZ (V468-0d) — EP yazımı yalnız --oep-duzurt bayrağıyla"
+
+yeni_dosya_protokolu:
+  adim1: "DllMain prolog imzasıyla aday listesi üret"
+  adim2: "aday sayısı 1 ve aile-bilinen değerle eşleşiyorsa otomatik doğrula"
+  adim3: "çoklu aday → rapor + insan onayı (yanlış EP yazımı engellenir)"
+  adim4: "32/32 doğrulama referansı yoksa 'güçlü aday' etiketiyle bırak"

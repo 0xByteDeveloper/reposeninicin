@@ -1,0 +1,181 @@
+"""cli — tek-komut arayüz: dosya → teşhis → aç (K5).
+
+    python3 -m vmp394 unpack <dosya>
+        [--stage all|tespit|lzma|bolum|import|oep|tohum]
+        [--json] [--oep-duzurt] [--cikti-dizin out]
+
+Güvenlik (K6): girdi salt-okur; tüm çıktılar out/<girdi-sha256>/ kum havuzunda.
+Hata modu (K13): teşhis yumuşak, unpack katı (HataRaporu → ne/nerede/neden).
+"""
+import argparse
+import hashlib
+import json
+import os
+import sys
+
+from . import SURUM
+from . import kb as kb_modul
+from .asama_bolum import bolum_asamasi
+from .asama_import import import_asamasi
+from .asama_lzma import HataRaporu, lzma_asamasi
+from .asama_oep import oep_asamasi
+from .asama_tespit import tespit_asamasi
+from .asama_tohum import tohum_asamasi
+from .manifest import ep_duzelt, manifest_olustur, sha256, yazdir
+from .pe32 import PE32, PEHata
+
+BUTUN_ASAMALAR = ('tespit', 'lzma', 'bolum', 'import', 'oep', 'tohum')
+
+
+def boru_hatti(girdi_yolu, asamalar, kb, cikti_koku, oep_duzurt_istegi):
+    """Aşama boru hattını koşur; (manifest, çıkan_dosyalar) döndürür."""
+    with open(girdi_yolu, 'rb') as f:
+        veri = f.read()
+    girdi_sha = hashlib.sha256(veri).hexdigest()
+    kum = os.path.join(cikti_koku, girdi_sha)
+    os.makedirs(kum, exist_ok=True)
+
+    sonuclear = {'girdi_sha256': girdi_sha, 'girdi_boyut': len(veri),
+                 'asamalar': {}}
+    cikanlar = {}
+    hata = None
+    try:
+        pe = PE32(veri)
+        if 'tespit' in asamalar:
+            sonuclear['asamalar']['tespit'] = tespit_asamasi(pe, kb)
+            t = sonuclear['asamalar']['tespit']['teshis']
+            if not t.startswith('PACKED'):
+                raise HataRaporu(
+                    'tespit-kapısı', 'PACKED aile teşhisi', t,
+                    sonuclear['asamalar']['tespit']['guven'],
+                    'unpack boru hattı yalnız PACKED dosyada devam eder — '
+                    'kayıt için --stage tespit kullanın')
+        akislar = {}
+        if 'lzma' in asamalar:
+            akislar, detay, kanit = lzma_asamasi(pe, kb)
+            detay['kanit'] = kanit
+            sonuclear['asamalar']['lzma'] = detay
+        if 'bolum' in asamalar:
+            yeni_veri, malzelesenler = bolum_asamasi(pe, akislar)
+            cikanlar['unpacked.exe'] = os.path.join(kum, 'unpacked.exe')
+            with open(cikanlar['unpacked.exe'], 'wb') as f:
+                f.write(yeni_veri)
+            # altın karşılaştırması (KB'de varsa)
+            altin_esit = None
+            for ad, blg in kb['altin']['ikililer'].items():
+                if ad.endswith('_packed') and blg['sha256'] == girdi_sha:
+                    altin_ad = ad.replace('_packed', '_altin')
+                    altin_sha = kb['altin']['ikililer'][altin_ad]['sha256']
+                    altin_esit = (sha256(cikanlar['unpacked.exe'])
+                                  == altin_sha)
+                    break
+            sonuclear['asamalar']['bolum'] = {
+                'malzelesenler': malzelesenler,
+                'cikti': 'unpacked.exe',
+                'sha256': sha256(cikanlar['unpacked.exe']),
+                'sha256_altin_esit': altin_esit,
+                'kanit': 'V468-0d malzemeleştirme kuralı · doc/BL_02',
+            }
+            pe = PE32(yeni_veri)   # sonraki aşamalar malzemeleşmiş PE'de
+        if 'import' in asamalar:
+            sonuclear['asamalar']['import'] = import_asamasi(pe, akislar, kb)
+        if 'oep' in asamalar:
+            oep = oep_asamasi(pe, akislar, kb)
+            sonuclear['asamalar']['oep'] = oep
+            if oep_duzurt_istegi:
+                bilinen = oep.get('bilinen_adayda')
+                if bilinen and oep.get('aile_bilinen_oep'):
+                    rva = int(oep['aile_bilinen_oep'], 16)
+                    duzeltilmis = ep_duzelt(pe.veri, rva)
+                    cikanlar['unpacked_oep.exe'] = os.path.join(
+                        kum, 'unpacked_oep.exe')
+                    with open(cikanlar['unpacked_oep.exe'], 'wb') as f:
+                        f.write(duzeltilmis)
+                    sonuclear['asamalar']['oep']['ep_yazildi'] = hex(rva)
+                else:
+                    raise HataRaporu(
+                        'oep', 'doğrulanmış OEP (B6 protokolü)',
+                        f"adaylar {oep['adaylar']}",
+                        'doğrulama yok',
+                        '--oep-duzurt reddedildi: doğrulanmamış aday EP '
+                        'yazılamaz (yanlış EP riski)')
+        if 'tohum' in asamalar:
+            tohum = tohum_asamasi(pe, kb)
+            siteler = tohum.pop('siteler', [])
+            dsonlar = tohum.pop('dispatch_sonlari', [])
+            sonuclear['asamalar']['tohum'] = tohum
+            if siteler:
+                # saatler-katmanı tam girdi listesi kum havuzuna yazılır
+                import json as _json
+                tohum_yolu = os.path.join(kum, 'tohum_siteleri.json')
+                with open(tohum_yolu, 'w', encoding='utf-8') as f:
+                    _json.dump({'siteler': [hex(s) for s in siteler],
+                                'dispatch_sonlari': [hex(s) for s in dsonlar],
+                                'site_sayisi': len(siteler)}, f,
+                               ensure_ascii=False, indent=1)
+                cikanlar['tohum_siteleri.json'] = tohum_yolu
+                tohum['tam_liste'] = 'tohum_siteleri.json'
+    except (HataRaporu, PEHata) as e:
+        if isinstance(e, HataRaporu):
+            hata = e.sozluk()
+        else:
+            hata = {'asama': 'pe', 'neden': str(e), 'aranan': 'MZ/PE başlığı',
+                    'bakilan': 'dosya başı', 'bulunan': 'geçersiz'}
+    m = manifest_olustur(girdi_yolu, sonuclear, hata)
+    mj, rt = yazdir(kum, m)
+    cikanlar['manifest.json'] = mj
+    cikanlar['rapor.txt'] = rt
+    return m, cikanlar
+
+
+def ana(argv=None):
+    p = argparse.ArgumentParser(
+        prog='vmp394',
+        description='VMProtect 3.9.4 aile tespit + statik unpack '
+                    f'(v{SURUM}, sıfır bağımlılık)')
+    alt = p.add_subparsers(dest='komut')
+    u = alt.add_parser('unpack', help='dosya → teşhis → aç')
+    u.add_argument('dosya')
+    u.add_argument('--stage', default='all',
+                   choices=['all'] + list(BUTUN_ASAMALAR),
+                   help='aşama seçimi (varsayılan: all)')
+    u.add_argument('--json', action='store_true',
+                   help="manifest.json çıktısını stdout'a bas")
+    u.add_argument('--oep-duzurt', action='store_true', dest='oep_duzurt',
+                   help="doğrulanmış OEP'yi EP'ye yaz (ayrı dosya)")
+    u.add_argument('--cikti-dizin', default='out', dest='cikti_koku',
+                   help='çıktı kökü (varsayılan: out/)')
+    alt.add_parser('surum', help='sürümü yazdır')
+    arg = p.parse_args(argv)
+
+    if arg.komut == 'surum' or not arg.komut:
+        print(f'vmp394 v{SURUM} — python3 -m vmp394 unpack <dosya>')
+        return 0
+    if arg.komut == 'unpack':
+        if not os.path.isfile(arg.dosya):
+            print(f'hata: dosya yok: {arg.dosya}', file=sys.stderr)
+            return 2
+        try:
+            kb = kb_modul.kb_yukle()
+            kb_modul.kb_dogrula(kb)
+        except Exception as e:
+            print(f'hata: bilgi tabanı geçersiz: {e}', file=sys.stderr)
+            return 3
+        asamalar = (BUTUN_ASAMALAR if arg.stage == 'all'
+                    else (arg.stage,))
+        m, cikanlar = boru_hatti(arg.dosya, asamalar, kb,
+                                 arg.cikti_koku, arg.oep_duzurt)
+        if arg.json:
+            print(json.dumps(m, indent=1, ensure_ascii=False))
+        else:
+            kum = os.path.dirname(cikanlar['manifest.json'])
+            print(f"kum havuzu : {kum}")
+            for ad, yol in cikanlar.items():
+                print(f"  {ad:<18} {yol}")
+            if 'hata' in m:
+                print(f"HATA [{m['hata'].get('asama')}]: "
+                      f"{m['hata'].get('neden')}")
+                return 1
+        return 0
+    p.print_help()
+    return 0

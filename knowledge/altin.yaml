@@ -1,0 +1,74 @@
+# altin.yaml — Altın test matrisi: packed→unpacked bayt-özdeşlik hedefleri
+# Kaynak: V468-0d (tam akış eşitliği 8/8 + başlık difi + sha256 parmak izleri)
+surum: 1
+kanit_kaynagi: "V468-0b, V468-0c, V468-0d"
+
+ikililer:
+  MOB_packed:
+    yol: "work/binaries/metin2-mobware-v3.dll"
+    sha256: "60e54e0bdec01c4f58fefd56a462a72b6b50e79ecdc7f3c6f5280fca77e1aadd"
+    boyut: 7016448
+    ep_rva: "0x78777d"
+  SING_packed:
+    yol: "work/binaries/Singularity_final.dll"
+    sha256: "b978bcb6d8760106c5f2ff3bfedb555801a8a14d5cb310ad7a3a281959ace050"
+    boyut: 7280640
+    ep_rva: "0x5408d3"
+  MOB_altin:
+    yol: "work/binaries/metin2-mobware-v3.UNPACKED.dll"
+    sha256: "4bbc8e5c0eaf4d2fb1698525b9cae19e2fe01c4c80ccf0a6b63cb05d2169e7b8"
+    boyut: 12570112
+  SING_altin:
+    yol: "work/binaries/Singularity_final.UNPACKED.dll"
+    sha256: "a5f7a7bf8e3cfc741ac06b88698b8ea325388e01d9cfd6f5070a78391732a05f"
+    boyut: 12531200
+
+akis_bolum_eslemesi:
+  MOB:
+    metin:
+      dst_rva: "0x1000"
+      bolum: ".text"
+      uzunluk: 1088512
+    rdata:
+      dst_rva: "0x10b000"
+      bolum: ".rdata"
+      uzunluk: 161792
+    data:
+      dst_rva: "0x133000"
+      bolum: ".data"
+      uzunluk: 125440
+    retard0:
+      dst_rva: "0x154000"
+      bolum: ".retard0"
+      uzunluk: 4177920
+  SING:
+    metin:
+      dst_rva: "0x1000"
+      bolum: ".text"
+      uzunluk: 544768
+    rdata:
+      dst_rva: "0x86000"
+      bolum: ".rdata"
+      uzunluk: 862720
+    data:
+      dst_rva: "0x159000"
+      bolum: ".data"
+      uzunluk: 375296
+    UzA0:
+      dst_rva: "0x1b6000"
+      bolum: ".UzA0"
+      uzunluk: 3467776
+
+malzelestirme_hedefleri:
+  MOB:
+    text_ham: "0x6b1000"
+    rdata_ham: "0x7bac00"
+    data_ham: "0x7e2400"
+    retard0_ham: "0x800e00"
+  SING:
+    text_ham: "0x6f1800"
+    rdata_ham: "0x776800"
+    data_ham: "0x849200"
+    UzA0_ham: "0x8a4c00"
+
+kabul_kurali: "aracın yeniden-inşa ettiği dosyanın sha256'ı ilgili altın değerine EŞİT olmalı (bayt-özdeşlik — en güçlü regresyon testi)"
