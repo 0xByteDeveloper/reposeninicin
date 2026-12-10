@@ -1,6 +1,6 @@
 # DEV PROJECT GUIDE — vmp394 Monorepo Ana Rehber
 
-**Sürüm:** 1.0 (V468, 2026-12-10) · **Sahip:** Yönetim → araç ekibi (ben) · **Dil:** Türkçe
+**Sürüm:** 1.1 (V470, 2026-12-10) · **Sahip:** Yönetim → araç ekibi (ben) · **Dil:** Türkçe
 **Kapsam:** MOB + SING çift-hedefinin %100 çözümünden çıkan 467 sürümlük bilgiyi,
 hiçbir boşluk bırakmadan, katmanlı ve makine-denetlenebilir bir projeye dönüştürmek.
 
@@ -56,6 +56,12 @@ tohumu) kurmak.
 | Ö18 | x86mini ↔ capstone paritesi | küme-paritesi **%99,3 (MOB) / %99,5 (SING)** — 4,1 M talimat; farklar birkaç baytta iyileşen desync; capstone'dan türetilen gömülü tablolar: FPU mod=3 (364/512), FPU-bellek geçersiz (4 satır), grup /reg, 67-öneki | V469-1..2 |
 | Ö19 | Y158 süpürme alfabesi dersi | lodsd aday kümede DEĞİLSE SING −%8'de takılır (Y167'nin 'TÜM [esi/edi] yükleme' sözcüğü harfiyen doğru) · ret-iptal katı kuralı −%16 maliyetler (junk-ret geçişi doğru) | V469-0 |
 | Ö20 | Yükleme-sınır dersi (test) | yürüyüş sınırı son_rva HARİÇ tutar — tramplen bölüm son hizada olursa site kaybolur (sentetik fikstürde yakalandı: 2≠3 → tramplen +2 bayt kuyrukla çözüldü) | V469 test |
+| Ö21 | Kapalı döngü bağımsız-paritesi | V468-0d malzemeleştirme kuralı İKİ bağımsız kodlamada (uretici._altin_kur ↔ asama_bolum) **5/5 ayarda bayt-özdeş** — kural metni belirsiz değil | V470 |
+| Ö22 | Kapsülün ilk koşuşta yakaladığı İKİ ölü-yol hatası | (a) Mod B fallback KB yolu yanlıştı (`import.bilinen_metin_listesi` → doğru: `import.mod_b_sifreli_y17.bilinen_metin_listesi`) — V468'in 27 testi bu yolu hiç koşmamıştı; (b) x86mini tampon-ucu: işlenenleri bölüm sonunu aşan talimat (son baytta jcc disp8) IndexError üretirdi → `j>n` → 1-bayt skipdata koruması — 66 yeşil testin gizlediği iki hata, kapsül ilk koşuşta buldu | V470 |
+| Ö23 | Akışsız rsz=0 bölüm dokunulmazlığı (canlı) | 5 sanal bölümden biri PACKER_INFO'da karşılıksız bırakıldı → çıktıda rsz=0 olarak KALDI; tespit yine 5/5 — kural §5.3 adım-2'nin ilk uçtan-uca kanıtı | V470 Ayar E |
+| Ö24 | Hizasız akış yolu (canlı) | akış uzunluğu 0x1234 (0x200 hizası dışı) → rsz 0x1400 + 0xCC bayt sıfır-dolgu — risk tablosundaki 'düşük olasılık' yolu artık kalıcı regresyon testi | V470 Ayar D |
+| Ö25 | Çoklu-aday + insan-onayı protokolü (canlı) | yem aday 0xCF901 (gerçek MOB'daki ikinci adayın RVA'sı) ile 2 aday → `--oep-duzurt` REDDEDİLDİ (yanlış-EP koruması B6), unpack kendisi TAM; doğrulanmış adayda (Ayar A) EP yazımı çalıştı | V470 Ayar A/D |
+| Ö26 | İsim-yapışması dersi (üretici) | düzmetin isim bloğu öncesinde rastgele bayt varsa regex uzar ('ud3d9.dll' yanılsaması) — üretici öncü NUL yazar; gerçek dosyalarda NUL-sonlu kayıt düzeni sorunu doğal çözer | V470 test 06 |
 
 ---
 
@@ -93,33 +99,42 @@ tohumu) kurmak.
 │   ├── BL_03_Import_IAT.md      ← düzmetin mod + Y17 şifre kırma + IAT düzenleri
 │   ├── BL_04_OEP.md             ← prolog imzası + 32/32 protokol + aile değerleri
 │   ├── BL_05_Tespit.md          ← S1-S5 imzaları + parmak izi şeması
-│   └── BL_06..BL_12             ← (yol haritası Aşama H: devirt/ULTRA/mesaj/...)
+│   ├── BL_06_Devirt_Tohum.md    ← dispatch-site envanteri (V469)
+│   ├── BL_12_Kapali_Dongu.md    ← karşı-üretim kapsülü (V470)
+│   └── BL_07..BL_11             ← (Aşama E/I: mutation/ULTRA/mesaj/kapı/KDF)
 ├── knowledge/                   ← makine-okur bilgi tabanı (mini-YAML)
 │   ├── imzalar.yaml             ← S1-S5 eşikleri
 │   ├── lzma.yaml                ← props, filtreler, PACKER_INFO yapısı
 │   ├── bolumler.yaml            ← malzemeleştirme kuralı + aile profilleri
 │   ├── import.yaml              ← çift-mod + Y17 formülü + bilinen-metin listesi
 │   ├── oep.yaml                 ← prolog imzası + bilinen OEP değerleri
-│   └── altin.yaml               ← altın sha256 matrisi + akış→bölüm eşlemesi
+│   ├── altin.yaml               ← altın sha256 matrisi + akış→bölüm eşlemesi
+│   ├── tohum.yaml               ← dispatch-site referansları + kalibrasyon (V469)
+│   └── karsi_uretim.yaml        ← kapsül ayar kaydı + sha256'ler (V470)
 ├── vmp394/                      ← ÇALIŞAN ARAÇ (paket; python3 -m vmp394)
-│   ├── __init__.py __main__.py
+│   ├── __init__.py __main__.py cli.py
 │   ├── pe32.py                  ← PE32 ayrıştırıcı (bölüm/EP/RVA↔ham)
 │   ├── kb.py                    ← bilgi tabanı yükleme + doğrulama
 │   ├── asama_tespit.py          ← Aşama 1: teşhis + parmak izi
 │   ├── asama_lzma.py            ← Aşama 2: PACKER_INFO + decode
 │   ├── asama_bolum.py           ← Aşama 3: malzemeleştirme + PE yeniden-inşa
-│   ├── asama_import.py          ← Aşama 4: import/IAT raporu
+│   ├── asama_import.py          ← Aşama 4: import/IAT raporu (çift-mod)
 │   ├── asama_oep.py             ← Aşama 5: OEP adayları + 32/32
+│   ├── asama_tohum.py           ← Aşama 6: devirt tohum raporu (V469)
+│   ├── x86mini.py               ← sıfır-bağımlılık x86-32 çözücü (V469)
+│   ├── uretici.py               ← karşı-üretim kapsülü üreticisi (V470)
 │   └── manifest.py              ← kanıt-izli çıktı birleştirici
-├── tests/                       ← pytest-ssız saf testler (unittest)
+├── tests/                       ← pytest-ssız saf testler (unittest; 55 test)
 │   ├── test_altin.py            ← sha256 bayt-özdeşlik (2 dosya × yeniden-inşa)
 │   ├── test_tespit.py           ← 7/7 tespit paketi (V467 devamlılığı)
 │   ├── test_fikstur.py          ← sentetik PE roundtrip (LZMA+malzemeleştirme)
-│   └── test_kb.py               ← YAML↔MD↔kod çapraz-tutarlılık
+│   ├── test_kb.py               ← YAML↔MD↔kod çapraz-tutarlılık
+│   ├── test_tohum.py            ← tohum 12 testi (V469)
+│   └── test_karsi_uretim.py     ← kapsül 16 testi — kapalı döngü (V470)
 ├── download/                    ← V-rapor arşivi + kullanıcı teslimatları (DURUM_RAPORU_*.md, Yontemler.md, TotalGuided.md, KAPASITE_ENVANTERI.md, vmp394_tespitci.py, vmp394_aile.yar)
-├── scripts/                     ← V-betikleri (v430..v468; idempotent, arşiv)
+├── scripts/                     ← V-betikleri (v430..v470; idempotent, arşiv)
 ├── upload/                      ← kullanıcı girdileri (salt-okur)
-└── work/                        ← ikililer + kum havuzu (binaries/, v393/, orijinal/)
+└── work/                        ← ikililer + kum havuzu (binaries/, v393/, karsi_uretim/ orijinal/)
 ```
 
 **Altın ikililer** (`work/binaries/`, test girdileri — ASLA değiştirilmez):
@@ -148,7 +163,7 @@ tohumu) kurmak.
 | 09 | Mesaj makinesi | arşiv+takip (V449-V465 kapalı) | — | — | Y454, V457-V465 |
 | 10 | Bütünlük kapıları | arşiv (6 gate envanteri) | — | — | Y37-Y39, V369-V374 |
 | 11 | İsim-KDF | arşiv (tek tablo, SEED) | — | — | Y166, V393-x1 |
-| 12 | Kapalı döngü | arşiv + fikstür üreticisi → Aşama I | — | — | Y24, Y25, Y28-Y29 |
+| 12 | Kapalı döngü | **fikstür üreticisi + regresyon havuzu araçta (V470)** | karsi_uretim.yaml | BL_12 | Y24, Y25, Y28-Y29, V470 kabul turu 5/5 |
 
 Kaynak kataloğu: `download/Yontemler.md` (Y1-Y454+), `download/TotalGuided.md`
 (FAZ 0-11), `download/KAPASITE_ENVANTERI.md`, `download/DURUM_RAPORU_V*.md` (436-467).
@@ -267,10 +282,10 @@ not          : OEP dword packed dosyada düz biçimde YOK (Ö12) — aile dış�
 | **A7** | Altın + fikstür test paketi | tests/ | TÜM testler yeşil | ✅ bu tur |
 | **A8** | V468 raporu + commit + CHANGELOG v0.1.0 | DURUM_RAPORU_V468.md | kullanıcı teslimi | ✅ bu tur |
 | **B (V469)** | Devirt TOHUM raporu: dispatch-site taraması (Y158 süpürme+yürüyüş, x86mini sıfır-bağımlılık çözücüyle), tramplen kataloğu, L1/L2 adayları, VIP kanunu → "saatler" katmanına girdi listesi | asama_tohum.py + x86mini.py + BL_06 + tohum.yaml | MOB 2.970 (+%5,2) / SING 1.997 (−%5,2) — bant ±%6 (gerekçeli) · Y161/Y167 tramplen + L1/L2 üyelik doğrulandı | ✅ tamamlandı |
-| **C (V470)** | Karşı-üretim kapsülü: yamalı motorla bilinen-ayarlı test dosyaları → tespitçi/unpacker regresyon havuzu (kapalı döngü Y25) | fixtures-uretici | yeni dosya × 5 ayar: teşhis doğru + unpack tam | ⬜ |
+| **C (V470)** | Karşı-üretim kapsülü: motor-vekiliyle bilinen-ayarlı test dosyaları → tespitçi/unpacker regresyon havuzu (kapalı döngü Y25) | uretici.py + karsi_uretim.yaml + BL_12 + test_karsi_uretim (16) | yeni dosya × 5 ayar: teşhis doğru + unpack tam — **5/5 TAM + CLI rc=0**; İKİ ölü-yol hatası yakalandı ve düzeltildi (Ö22); 55/55 test yeşil | ✅ tamamlandı |
 | **D (V471)** | Sürüm matrisi: 3.5.1-3.9.4 arası imza dayanıklılığı (universalAllver 12 örnek) | imzalar-v2 | sürüm-başına tespit tablosu | ⬜ |
 | **E (V472)** | BL_06-08 belgeleri (devirt/mutation/ULTRA yöntem kataloğunun araç-laştırılabilir özetleri) | doc/ | her Y-yöntem için girdi/çıktı/algoritma üçlüsü | ⬜ |
-| **İ6** | İzleme-6: kampanya s0 ağır-birim bitişi + s1 dağılım; λ=0,50 sürer | izleme betiği (mevcut akış) | kapsam ≥%40 kontrol noktası | ⬜ paralel |
+| **İ6** | İzleme-6: kampanya s0 ağır-birim bitişi + s1 dağılım; λ=0,50 sürer | izleme betiği (mevcut akış) | kapsam ≥%40 kontrol noktası | ⬜ paralel ( süreçler oturum-dönüşümünde durdu — son kontrol noktası V464-1: kapsam %16,7 · hit 0 · λ=0,50; restart kararı kullanıcıya ait — betik hazır: scripts/v460_b_kampanya_restart.sh) |
 | **λ** | Hit gelirse: yarı-oto λ=3,0 (rapor + hazır komut + tek onay) | protokol dokümanı | — | ⬜ tetik-bekler |
 
 **Aşama bağımlılıkları:** A0→A1→A2→(A3‖A4)→A5→A6→A7→A8; B, A8 sonrası;
@@ -289,6 +304,14 @@ C, B sonrası (tohum taraması üretilen dosyalarda da koşmalı); D bağımsız
 4. **KB (test_kb.py):** her YAML alanı MD'deki karşılığıyla eşit; imza eşikleri
    koddaki sabitlerle eşit; altın sha256'ler work/binaries gerçek dosyalarıyla
    eşit (dosya bozulması/swap tespiti).
+5. **Tohum (test_tohum.py, V469):** altın bantlar (MOB/SING site sayıları) ·
+   bilinen tramplen/L1L2 üyeliği · sentetik mini-VM 3 sınıf + reddedilenler ·
+   x86mini semantik dumanı.
+6. **Karşı-üretim (test_karsi_uretim.py, V470):** 5 ayar × 7 halkalı kabul
+   zinciri (tespit 5/5 · akış↔altın birebir · unpack sha256 · import · OEP ·
+   tohum koşusu · altın ACILMIS) + `--oep-duzurt` kabul/RED + KB sha256 çaprazı
+   + havuz kararlılığı. **Kapsülün metrik değeri kanıtlandı: 66 yeşil testin
+   gizlediği iki ölü-yol hatasını ilk koşuşta yakaladı (Ö22).**
 
 **Test matematiği:** 4-dilim key türetmesinin yanlış-pozitif olasılığı =
 256^(-25) < 10^-60 (25 bağımsız doğrulama baytı); 3-dilim = 256^(-14)×256^-1…
@@ -313,7 +336,7 @@ binince pratikte sıfır.
 | Risk | Olasılık | Etki | Azaltıcı |
 |------|----------|------|----------|
 | Aile dışı dosyada Src=ham ofset çıkar (yapı varyasyonu) | orta | Aşama 2 durur | keşif deseni İKİ yorumu da dener (RVA önce, ham yedek); kanıt: Ö2 |
-| Akış uzunluğu 0x200 hizasız | düşük | PE inşası sapar | yuvarla+sıfır-dolgu; altın test hemen yakalar |
+| Akış uzunluğu 0x200 hizasız | düşük | PE inşası sapar | yuvarla+sıfır-dolgu; **V470 Ayar D'de canlı kanıtlandı** (0x1234→0x1400 + sıfır-dolgu; kalıcı test) |
 | Yeni dosyada düzmetin import YOK (Mod B gerekir) | orta | Aşama 4 zayıflar | Y17 fallback hazır; bilinen-metin listesi genişletilebilir (KB) |
 | OEP aile dışı dosyada çok-adaylı | yüksek | EP yazımı gecikir | aday listesi + insan onayı; aile-bilinen değerler KB'de |
 | work/ recycle kaybı | orta | testler koşamaz | Y24 idempotent kural; altın sha256'ler KB+repo'da; ikililer git-LFS dışı ama raporlarda parmak izi var |
@@ -330,8 +353,9 @@ binince pratikte sıfır.
 
 ## 11. SÜRÜMLEME VE TESLİM RİTMİ (K12/K15)
 
-- Araç: `v0.1.0` (V468 = A0-A8) → `v0.2.0` (V469 tohum) → … CHANGELOG.md'de
-  her sürüm: eklenen aşama + test sayısı + kanıt referansları.
+- Araç: `v0.1.0` (V468 = A0-A8) → `v0.2.0` (V469 tohum) → `v0.3.0` (V470
+  karşı-üretim kapsülü) → … CHANGELOG.md'de her sürüm: eklenen aşama + test
+  sayısı + kanıt referansları.
 - Her aşama ayrı commit; commit mesajı `V468-A5: malzemeleştirme + altın sha256 2/2`.
 - Rapor akışı V468, V469… download/DURUM_RAPORU_*.md olarak sürer.
 
@@ -342,11 +366,12 @@ binince pratikte sıfır.
 | L0 tespit | aynı aile mi? | saniyeler | ✅ araçta |
 | L1 parmak izi | hangi özelliklerle? | saniyeler | ✅ araçta (yapısal) |
 | L2 statik unpack | orijinal kod/veri geri gelir mi? | dakikalar | ✅ araçta (bayt-özdeş kanıtlı) |
-| L3 devirt tohum | VM katmanı girdileri listelenir | dakikalar→saatler | ⬜ V469 (yöntem transferi kanıtlı: Y167) |
+| L3 devirt tohum | VM katmanı girdileri listelenir | dakikalar→saatler | ✅ araçta (V469 — MOB 2.970 / SING 1.997 site) |
 | L4 tam devirt | orijinal kaynak mantık | saatler | yöntem kataloğu hazır (629 yöntem), araç-dışı |
-| L5 karşı-üretim | kapalı döngü test kapsülü | — | ⬜ V470 (Y25 kanıtlı) |
+| L5 karşı-üretim | kapalı döngü test kapsülü | saniyeler (üretim) | ✅ araçta (V470 — 5 ayar × 7 halka TAM) |
 
 ---
 *Bu rehber V468'de yazıldı; her V-raporu yeni bulguyu ilgili BL/KB dosyasına
 işler ve rehberin aşama tablosunu günceller. Tek gerçeğin üç yüzü: doc/ (neden),
-knowledge/ (ne), vmp394/ (nasıl).*
+knowledge/ (ne), vmp394/ (nasıl). Sürüm 1.1 = V469 (Ö16-Ö20, Aşama B) +
+V470 (Ö21-Ö26, Aşama C) güncellemeleri.*

@@ -138,9 +138,17 @@ def _duzmetin_dll(akislar):
 
 
 def _y17_fallback(veri, akislar, kb):
-    """Mod B: ham dosya + akışlarda 4-dilim saldırı (bilinen metin listesiyle)."""
+    """Mod B: ham dosya + akışlarda 4-dilim saldırı (bilinen metin listesiyle).
+
+    V470 düzeltmesi: KB yolu import.mod_b_sifreli_y17.bilinen_metin_listesi —
+    eski 'import.bilinen_metin_listesi' yolu V468'de hiçbir testte uçtan uca
+    koşmadığı için (Mod A her zaman doluydu) farkedilmemiş ölü-yol hatasıydı;
+    karşı-üretim kapsülü Ayar C'de ilk koşuşta yakaladı.
+    """
     bulgular = []
-    metinler = [m.encode('ascii') for m in kb['import']['bilinen_metin_listesi']
+    metinler = [m.encode('ascii')
+                for m in kb['import']['mod_b_sifreli_y17']
+                ['bilinen_metin_listesi']
                 if len(m) >= 25]
     hedefler = [('ham_dosya', veri)] + [
         (f'akis_{hex(dst)}', icerik) for dst, icerik in akislar.items()]

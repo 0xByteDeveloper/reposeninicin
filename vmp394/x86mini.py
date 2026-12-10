@@ -315,6 +315,13 @@ def coz_hizli(buf, i, adres):
         j += 6
     boyut = j - i
 
+    # V470 sınır dersi (karşı-üretim kapsülü Ayar E): işlenenleri bölüm
+    # tamponunun UCUNU AŞAN talimat (ör. son baytta jcc disp8'i) anlamsal
+    # eşlemede buf[j-1] ile IndexError üretiyordu — j>n → 1-bayt skipdata
+    # (geçersiz-talimat kuralıyla uyumlu; süpürme her bölüm boyunda güvenli).
+    if j > n:
+        return 1, 0, None, None
+
     # --- anlamsal eşleme ---
     if op == 0xC3:
         return boyut, 6, None, None

@@ -74,3 +74,46 @@ Aşama 6 — devirt tohum raporu: "saatler" katmanına (devirt) statik girdi ür
    stream>yığın değişmeziyle kararlanamaz — Y161 kümesinin ilkesel doğruluğu).
 4. Yükleme-sınırı: yürüyüş son_rva hariç tutar — tramplen bölüm sonundaysa
    site kaybolur (sentetik fikstür dersi).
+
+## v0.3.0 — V470 (2026-12-10)
+
+Karşı-üretim kapsülü: kapalı döngü (Y24/Y25) — üret → tespit → aç → kanıtıyla
+karşılaştır. Yeni dosya × 5 ayar: teşhis doğru + unpack tam.
+
+### Eklenenler
+- **uretici.py — motor-vekili fikstür üreticisi:** aile paketleme biçimini
+  (props + PACKER_INFO + FORMAT_RAW akışları + rsz=0 bölümleri + .UzA1 IAT
+  tablosu) birebir üretir; DETERMİNİSTİK (hashlib tohumları) → KB sha256'leri
+  yeniden-üretimle çapraz denetlenir.
+- **5 ayar kataloğu:** A MOB-temel (OEP 0x9EB0 + KB 32/32) · B SING/.UzA1 IAT
+  (24 geçerli RVA dwordu, OEP 0x5F070) · C Y17-şifreli import (Mod B,
+  key=0x7114E936, ham kopya = V333 düzeni) · D hizasız akış (0x1234→0x1400) +
+  çoklu OEP (gerçek 0x24680 + yem 0xCF901) · E akışsız rsz=0 bölüm tuzağı +
+  yerleşim varyasyonu.
+- **7 halkalı kabul zinciri (×5):** tespit 5/5 · akış↔altın bayt-bayt · unpack
+  sha256 ↔ BAĞIMSIZ altın kodlaması · import (Mod A isim / Mod B key) · OEP
+  aday gerçekle eşit · tohum koşusu · altın ACILMIS — **5/5 TAM + CLI rc=0**.
+- **Regresyon havuzu:** work/karsi_uretim/ (10 dosya, ~13 MB; yeniden
+  üretilebilir) + knowledge/karsi_uretim.yaml + doc/BL_12_Kapali_Dongu.md.
+- **Testler:** 16 yeni (test_karsi_uretim.py) → **55/55 yeşil**.
+
+### Düzeltilen hatalar (kapsülün ilk koşuşta yakaladıkları — Ö22)
+1. **asama_import Mod B ölü-yolu:** `_y17_fallback` KB'den yanlış yoldan okuyordu
+   (`import.bilinen_metin_listesi` → doğru: `import.mod_b_sifreli_y17.…`);
+   V468'in 27 testi Mod A hep dolu olduğundan bu yolu hiç koşmamıştı. Ayar C
+   ilk koşuşta KeyError ile yakaladı → düzeltildi + uçtan uca kanıtlandı.
+2. **x86mini tampon-ucu:** işlenenleri bölüm sonunu aşan talimat (son baytta
+   jcc disp8'i) `buf[j-1]` IndexError üretirdi → `j > n` → 1-bayt skipdata
+   koruması; süpürme artık her bölüm boyunda güvenli (V469'un 4,1 M talimatlık
+   gerçek-bölüm süpürmeleri bu uç-duruma rastlamamıştı).
+
+### Bilimsel bulgular (V470)
+1. V468-0d malzemeleştirme kuralı İKİ bağımsız kodlamada 5/5 ayarda
+   bayt-özdeş — kural metni belirsiz değil (Ö21).
+2. Akışsız rsz=0 bölüm dokunulmazlığı ilk kez uçtan uca kanıtlandı (Ö23).
+3. Hizasız akış yuvarlaması + sıfır-dolgu yolu canlı (risk tablosu maddesi
+   artık kalıcı test, Ö24).
+4. Çoklu-aday protokolü + `--oep-duzurt` RED kapısı canlı: doğrulanmamış adayla
+   EP yazımı engellendi, unpack kendisi TAM kaldı (Ö25).
+5. İsim-yapışması dersi: düzmetin isim bloğu öncesinde öncü NUL gerekli
+   ('ud3d9.dll' yanılsaması — Ö26).
