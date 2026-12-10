@@ -1,27 +1,39 @@
-# KALAN İŞLER — Dürüst Envanter (V477 + TEK PROJE v0.6.0 sonrası)
+# KALAN İŞLER — Dürüst Envanter (V479 + AŞAMA İDATA sonrası)
 
 **İlke:** "Çözüldü" her cümle TANIMLI KAPSAMLA okunur (GOD_SSS_TIER_REHBERI
-§7). Bu belge kalanları saklamaz, listeler. Ağırlıklı genel ~%94; MVP'ye
-kalan ~4-6 puan (universalAllver dışsal; saf teknik ~3-5).
+§7). Bu belge kalanları saklamaz, listeler. Ağırlıklı genel ~%95;
+MVP'ye kalan ~3-4 saf teknik puan (universalAllver dışsal).
 
-## 1. H4-2c — FULLUNPACK ÇALIŞTIRİLABİLİRLİĞİ (öncelik 1, ~1,5 puan)
+## 1. H4-2c — FULLUNPACK ÇALIŞTIRILABİLİRLİĞİ (öncelik 1 · dilim-1 ✅ V479)
 
-`FULLUNPACK_v2.exe` .text farkı 53 bayt (%0,007) ama PE henüz YÜKLEYİCİDE
-AÇILMAZ — .rdata meta-veri sıyırması (Y457) geri kurulmalı:
+**Dilim-1 TAMAM (V479, asama_idata.py):** .idata descriptor + hint/name +
+OFT + IAT yeniden-inşası (163/168 referanssız · 168/168 kabul %100) · TLS
+dizisi (Y471) · LoadConfig çerez düzeltmesi (Y472) · DD[6]=0 dürüst
+sıfırlama · DD[1]/DD[12] yönlendirme. FULLUNPACK_v3 üretildi; v2
+bayt-özdeşliği korunur. Kalan:
 
-- [ ] DEBUG dizini + PDB RSDS kaydı yeniden-inşa (0xd8690, 244 B + 0xd98fc)
-- [ ] TLS dizini taşımasının geri-yazımı (DD[9] → 0xd9148, 24 B)
-- [ ] safe-SEH işleyici listesi (~109 .text işaretçisi, 0xd95f0, 436 B)
-- [ ] .idata descriptor + hint/name tabloları yeniden yazımı — **isimler
-      artık elimizde** (referanssız 262 girdi · OKV aşaması; Ö79 ile 4 örnekte)
-- [ ] Kabul kriteri: çıktı PE yükleyicisinde açılır + bölümler malzemeleşmiş
+- [ ] **Gerçek Windows yükleyicisi testi** — sandbox'ta Windows yok:
+      v3'ü insan oturumunda çift tıklayıp açılış/çalışma gözlemi (tek
+      onaylık iş; kabul: işlem başlar + ImGui pencere çıkmalı)
+- [ ] 5 boşluk isminin referanssız kaynağı: .idata isim-TABLOSU şifresi
+      (V476-2'de takılan akış kırığı; 5 düzmetin OFT çapası elimizde —
+      TranslateMessage/__std_terminate/_purecall/_wassert/fclose
+      konum-RVA'ları biliniyor, içerik şifreli)
+- [ ] .rsrc farkı (Ö34 — VMP kaynakları yeniden kurar; yüklemeyi
+      engellemez, ikon/versiyon bilgisi kaybı)
+- [ ] DEBUG/PDB içeriği: derleme arte-faktı — referanssız geri
+      getirilemez (DD[6]=0 ile dürüst kapatıldı)
+- [ ] H4-2c dilim-2: MOB/SING/SING2 profilleri `.idata` bölüm adı
+      taşımıyor — import bölümlerinin profil-bazlı keşfi
 
-## 2. K-KUYRUĞU %100 (konum 33+, ~0,5 puan)
+## 2. K-KUYRUĞU %100 (V479: büyük ölçüde KAPANDI · ~0,2 puan kaldı)
 
-- [ ] Kayıt-içi NUL-yapısı kısıtıyla kuyruk uzatmasının kesinleştirilmesi
-      (tek belirsiz aile: 34+ karakter isimler — `_invalid_parameter_noinfo_noreturn`)
-- [ ] MOB/SING/SING2 K'larının referansla doğrulanıp okv.yaml'a altın değer
-      olarak işlenmesi (Ö79 devamı — referanssız üretim zaten çalışıyor)
+- [x] Y467 sözlük-düzeltmesi: K[33]/K[34] 4'er oyla düzeltildi; K 35→43
+      bayt; _invalid_parameter_noinfo_noreturn +
+      _register_thread_local_exe_atexit_callback çözüldü (V479)
+- [ ] Kalan 5 boşluk ismi (Yukarıdaki 1. maddeyle aynı kök: .idata
+      isim-tablosu şifresi) — MOB/SING/SING2 K'larının okv.yaml'a altın
+      işlenmesi (Ö79 devamı)
 
 ## 3. DÜZ-E8 DEVİRT — kalan 53 bayt .text (H5, ~1 puan)
 
@@ -30,9 +42,9 @@ AÇILMAZ — .rdata meta-veri sıyırması (Y457) geri kurulmalı:
 
 ## 4. MOB/SING/SING2 OKV BAĞLAMA ÖLÇÜMÜ (Ö79 devamı, ~0,5 puan)
 
-- [ ] IMGUIM'deki %94,5 ölçümünün (Y459-Y466: deterministik okuma kestirimi
-      → koçan↔T eşleme) diğer 3 örnekte koşulması — v477_8/9/10/12 betiklerinin
-      yöntemi asama_okv.py'ye ölçüm modu olarak eklenmesi
+- [ ] IMGUIM'deki %94,5 ölçümünün (Y459-Y466) diğer 3 örnekte koşulması —
+      v477_8/9/10/12 betiklerinin yöntemi asama_okv.py'ye ölçüm modu
+      olarak eklenmesi
 
 ## 5. SING2 .data ŞİFRELİ STRING TABLOSU (0x75c000+, ~0,5 puan)
 
@@ -77,6 +89,7 @@ AÇILMAZ — .rdata meta-veri sıyırması (Y457) geri kurulmalı:
 | MOB/SING runtime izleri (5-95M satır) | work/v393/ (402MB) | K1: taşınmaz; sha-parmak izleri raporlarda |
 
 **Net durum:** statik unpack hattı (L0→L2.5) 4/4 örnekte TEK KOMUTLA tam;
-L3 tohum + L4 referanslı kapalı + referanssız 5,5/6 halka; L5 kapsül TAM.
+L3 tohum + L4 referanslı kapalı + referanssız 5,5/6 halka; L5 kapsül TAM;
+**H4-2c dilim-1: .idata+TLS+çerez yeniden-inşası TAM (v3 — %100 kabul)**.
 Kalan kütle yukarıdaki 10 başlıkta — hiçbiri bilgi kaybı değil, ölçülmemiş
 veya dışsal-girdi bekleyen sınırlar.

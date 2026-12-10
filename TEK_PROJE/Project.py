@@ -3,7 +3,7 @@
 #
 # Kullanım:
 #   python3 Project.py unpack <paketli-dosya>            → dosya → teşhis → aç (TÜM aşamalar)
-#   python3 Project.py unpack <dosya> --stage okv        → OKV/import kırığı + FULLUNPACK
+#   python3 Project.py unpack <dosya> --stage idata      → OKV + .idata/TLS/çerez yeniden-inşası → FULLUNPACK_v3
 #   python3 Project.py unpack <dosya> --referans <özgün> → devirt + FULLUNPACK v2 geri-yazımı
 #   python3 Project.py matris                            → sürüm matrisi (bilinen örnekler)
 #   python3 Project.py izleme                            → kampanya durumu + λ=3,0 protokolü

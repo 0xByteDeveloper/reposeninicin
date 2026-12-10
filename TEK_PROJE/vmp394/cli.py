@@ -1,7 +1,7 @@
 """cli — tek-komut arayüz: dosya → teşhis → aç (K5).
 
     python3 -m vmp394 unpack <dosya>
-        [--stage all|tespit|lzma|bolum|import|oep|tohum|devirt|okv]
+        [--stage all|tespit|lzma|bolum|import|oep|tohum|devirt|okv|idata]
         [--json] [--oep-duzurt] [--referans orijinal] [--cikti-dizin out]
     python3 -m vmp394 matris
     python3 -m vmp394 izleme        (kampanya durumu + λ=3,0 protokolü)
@@ -19,6 +19,7 @@ from . import SURUM
 from . import kb as kb_modul
 from .asama_bolum import bolum_asamasi
 from .asama_devirt import devirt_asamasi, referanssız_devirt
+from .asama_idata import idata_asamasi
 from .asama_import import import_asamasi
 from .asama_lzma import HataRaporu, lzma_asamasi
 from .asama_oep import oep_asamasi
@@ -31,7 +32,7 @@ from .manifest import ep_duzelt, manifest_olustur, sha256, yazdir
 from .pe32 import PE32, PEHata
 
 BUTUN_ASAMALAR = ('tespit', 'lzma', 'surum', 'bolum', 'import', 'oep',
-                  'tohum', 'devirt', 'okv')
+                  'tohum', 'devirt', 'okv', 'idata')
 
 
 def boru_hatti(girdi_yolu, asamalar, kb, cikti_koku, oep_duzurt_istegi,
@@ -47,8 +48,9 @@ def boru_hatti(girdi_yolu, asamalar, kb, cikti_koku, oep_duzurt_istegi,
                  'asamalar': {}}
     cikanlar = {}
     hata = None
-    pak_pe = None            # okv aşaması paketli PE'ye de ihtiyaç duyar
+    pak_pe = None            # okv/idata aşamaları paketli PE'ye de ihtiyaç duyar
     pak_akislar = None
+    fu = fu2 = None          # FULLUNPACK v1/v2 baytları (idata girdisi)
     try:
         pe = PE32(veri)
         pak_pe = pe
@@ -179,6 +181,29 @@ def boru_hatti(girdi_yolu, asamalar, kb, cikti_koku, oep_duzurt_istegi,
                     json.dump(okv['referanssiz_import'], f, indent=1,
                               ensure_ascii=False)
                 cikanlar['referanssiz_import.json'] = imp_yolu
+        if 'idata' in asamalar:
+            # Aşama İDATA (V479 · H4-2c): FULLUNPACK çalıştırılabilirliği —
+            # .idata yeniden-inşası + TLS + DD düzeltmeleri. v2 (referans
+            # geri-yazımlı) varsa onun üstünde; yoksa v1 (referanssız,
+            # idata-yürüyüş modu). Asla hata üretmez (K13).
+            if fu2 is not None or fu is not None:
+                kaynak = fu2 if fu2 is not None else fu
+                idt = idata_asamasi(pak_pe, veri, pak_akislar or akislar,
+                                    kb, kaynak, PE32(kaynak),
+                                    referans_yolu=referans_yolu)
+                fu3 = idt.pop('_fu3_veri', None)
+                sonuclear['asamalar']['idata'] = idt
+                if fu3 is not None:
+                    fu3_yolu = os.path.join(kum, 'FULLUNPACK_v3.exe')
+                    with open(fu3_yolu, 'wb') as f:
+                        f.write(fu3)
+                    cikanlar['FULLUNPACK_v3.exe'] = fu3_yolu
+                    idt.setdefault('fullunpack_v3', {})[
+                        'sha256'] = sha256(fu3_yolu)
+            else:
+                sonuclear['asamalar']['idata'] = {
+                    'durum': 'yok',
+                    'neden': 'FULLUNPACK üretilemedi — okv aşaması gerekli'}
     except (HataRaporu, PEHata) as e:
         if isinstance(e, HataRaporu):
             hata = e.sozluk()
@@ -250,6 +275,11 @@ def ana(argv=None):
             asamalar = tuple(a for a in BUTUN_ASAMALAR
                              if a in asamalar
                              or a in ('tespit', 'lzma', 'bolum'))
+        # idata (V479): okv zinciri + okv aşaması gerekir
+        if 'idata' in asamalar:
+            asamalar = tuple(a for a in BUTUN_ASAMALAR
+                             if a in asamalar
+                             or a in ('tespit', 'lzma', 'bolum', 'okv'))
         m, cikanlar = boru_hatti(arg.dosya, asamalar, kb,
                                  arg.cikti_koku, arg.oep_duzurt,
                                  referans_yolu=arg.referans)

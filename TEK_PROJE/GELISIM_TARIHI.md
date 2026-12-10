@@ -304,3 +304,19 @@ transferi anında, veri çıkarma saatler (Y167).
 *Bu belge download/DURUM_RAPORLARI/ içindeki 100 raporun damıtımıdır;
 her sayı orijinal raporunda kanıtıyla yaşar. Tek gerçeğin üç yüzü:
 doc/ (neden) · knowledge/ (ne) · vmp394/ (nasıl).*
+
+
+## DÖNEM 8 — H4-2c: ÇALIŞTIRILABİLİRLİK (V478-V479, 2026-12-11)
+
+TEK PROJE kurulumu (V478: 100 raporluk tam arşiv taraması → GELISIM_TARIHI
++ KALAN_ISLER + KAYNAK_HARITASI; V476/V477 zinciri asama_okv.py olarak
+paketleşti; Ö79: OKV kırığı aile-geneli) → **V479 AŞAMA İDATA**: FULLUNPACK
+yükleyicide açılsın — K-kuyruk sözlük-düzeltmesi (Y467: K 35→43 B; uzun
+CRT isimleri bilinen-düzmetin oylamasıyla çözüldü), IAT yuva keşfi çift-yolu
+(Y468: 168/168), ASCII-betik grup eşleme (Y469), şifresiz-yuva boşluk
+yerleştirme (Y470: VMP'in sanallaştırmadığı API'lerin yuvaları şifresiz
+kalır — koruyucunun yaptığıyla yapmadığı arasındaki bilgi), TLS (Y471),
+çerez (Y472), taşma koruması (Y473). Sonuç: .idata 163/168 referanssız ·
+168/168 %100 kabul · test 146→163 · katalog 457→464 · ağırlıklı genel
+~%94→~%95. Ders: "kalan 5 isim" koruyucunun isim-TABLOSU şifresine bağlı —
+düzmetin OFT çapaları (5 adet) kırımın bilinen-düzmetin kapısıdır (V480).

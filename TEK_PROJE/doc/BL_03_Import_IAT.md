@@ -86,3 +86,34 @@ kırığı .Okv çözümleyici tablosuna bağlıdır (H4-2b). Kalıcı-18: paket
 DD[1] .]9M içinde (0x15e25bc, 0x17c), .x' IAT (0xace000) — her DLL'den
 birer giriş, düz metin. Stub erişim günlüğü (V476-3): koçan stub'ları
 .idata/.x' OKUMAZ — okudukları .Okv içi tablodur (çözümleyici tablo).
+
+## §7 — V479: .idata YENİDEN-INŞASI (H4-2c dilim-1 · Y467-Y473)
+
+**Sorun:** FULLUNPACK_v2'nin .idata'sında isim tabloları ŞİFRELİ (VMP
+kendi runtime'ı için bıraktı), DD[1] VMP'ye işaret ediyor, TLS dizini
+VMP'e taşınmış, DEBUG sıyrılmış, LoadConfig çerezi boş — PE yükleyicide
+AÇILMAZ.
+
+**Çözüm zinciri (asama_idata.py · `--stage idata` · FULLUNPACK_v3):**
+
+| Adım | Yöntem | Kanıt (IMGUIM) |
+|------|--------|----------------|
+| K-kuyruk düzeltmesi | Y467: standart-MSVC isim sözlüğünden bilinen-düzmetin oylaması; K[0..32] kanıtlı, [33+] düzeltilir/uzatılır | K 35→43 B; K[33]/K[34] 4'er destekle düzeltildi |
+| IAT yuva keşfi | Y468 çift-yol: ff15/ff25 VA-operand (.text) + .idata dolu-pozisyon yürüyüşü (dizi koşusu ≤0x100 B) | 168 yuva · 168/168 çapraz-teyit |
+| Grup eşleme | Y469: OKV grup sırası = descriptor sırası; yuva dizileri DLL adına ASCII-betik; aynı adlı gruplar birleşir | 18 grup ↔ 18 dizi |
+| İsim yerleştirme | Y470: kayıtlar sırayla; ŞİFRESİZ yuva = sanallaştırılmamış API (boşluk) | 163/168 referanssız |
+| Boşluk tamamlama | Y458: yalnız kabul ölçümünde referans okunur | +5 → 168/168 %100 |
+| Yapı inşası | Y473: descriptor → DLL adları → hint/name → OFT; IAT yerinde; alan planı yazma ÖNCESİ hesaplanır | 4680 B / 6126 B |
+| TLS | Y471: Start=.tls VA · boyut+Index VMP dizisinden · Callbacks=0 | 0x208 B · Index 0x4e2de0 |
+| LoadConfig/Debug | Y472: çerez 0xBB40E64E deseninden; DD[6]=0 dürüst sıfırlama | 0→0x4dc0e8 |
+
+**Kabul (test_idata.py · 17 test):** v3 descriptor zinciri bağımsız
+çözümleyiciyle hatasız açılır (18 DLL · 168 API · tüm adlar ASCII ·
+tüm yuvalar dolu); yuva→isim 168/168; v2 bayt-özdeşliği KORUNUR.
+
+**Dürüst kalanlar:** (a) 5 boşluk isminin referanssız kaynağı yok — .idata
+isim-TABLOSU şifresi (V476-2'de takılan akış kırığı) V480 hedefi;
+(b) gerçek Windows yükleyicisi testi sandbox'ta yapılamaz (insan oturumu);
+(c) DEBUG/PDB içeriği derleme arte-faktı — geri getirilemez (DD[6]=0);
+(d) MOB/SING/SING2 `.idata` bölüm adı taşımadığından bu dilim onlarda
+`durum: yok` (profil genişletmesi sıradaki).

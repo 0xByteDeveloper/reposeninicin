@@ -1,6 +1,6 @@
 # GOD_SSS_TIER_REHBERI — VMProtect 3.9.4 Evrensel Çözücü Rehberi
 
-**Sürüm:** 1.0 (V477, 2026-12-11) · **Sahip:** vmp394 araç ekibi · **Durum:** CANLI
+**Sürüm:** 1.1 (V479, 2026-12-11) · **Sahip:** vmp394 araç ekibi · **Durum:** CANLI
 **Kapsam:** "GOD SSS TIER"ın tanımı, bugünkü güç envanteri, metrik sistemi,
 MVP'ye kalan mesafe ve halka-yol haritası. Bu belge DEV_PROJECT_GUIDE.md'nin
 strateji katmanıdır; teknik çekirdek orada (§5), kanıt zinciri orada (§4).
@@ -15,7 +15,7 @@ Bir VMP 3.9.4 korumalı ikilide **GOD SSS TIER** = şu dört ölçütün TAMAMI:
 |---|---|---|---|
 | a | **Herhangi dosya** | Aile içi (MOB/SING) değil, aile DIŞI dosya da (IMGUIM kanıtı V471+) | ✅ 5 profil matriste |
 | b | **Referanssız** | Özgün dosya üretim yolunda ASLA okunmaz (Y458); kabul ölçümünde okunur | ✅ kural araçta |
-| c | **Tam statik unpack** | tespit → LZMA → bölüm → import → OEP → koçan geri-yazım → meta-veri | ✅ .text %99,993 (V477) · import isimleri %94,5 referanssız |
+| c | **Tam statik unpack** | tespit → LZMA → bölüm → import → OEP → koçan geri-yazım → meta-veri | ✅ .text %99,993 (V477) · import isimleri %94,5 referanssız · **.idata+TLS+çerez yeniden-inşası (V479): 168/168 %100 kabul — v3** |
 | d | **Devirt** | VM bayt-kodunun yerel koda geri çevrilmesi (handler yasaları + serim) | ◐ tohum %100 · ad-bağlama ✅ · tam fonksiyon-devirt kalan |
 
 **MVP eşiği:** a+b+c tam · d ≥ tohum+bağlama düzeyi · testli · tek-komut.
@@ -105,7 +105,7 @@ OLMAKADAN?
 
 | # | Metrik | Değer | V476 → V477 |
 |---|---|---|---|
-| M1 | Yöntem kataloğu | **449 → 457/457 %100** (+Y459-Y466) | +8 |
+| M1 | Yöntem kataloğu | **464/464 %100** (V479: +Y467-Y473) | +7 |
 | M2 | Tespit | 7/7 (2 TP 5/5 · 2 ACILMIS · 3 negatif) | ✅ |
 | M3 | Profil matrisi | 5/5 örnek × aşama uyumu | ✅ |
 | M4 | Altın karşı-üretim | 2/2 ayar bayt-özdeş (5×7 kabul) | ✅ |
@@ -113,13 +113,15 @@ OLMAKADAN?
 | M6 | Tohum | MOB/SING %100 · SING2 2.719 · IMGUIM ölçümü | ✅ |
 | M7 | L4-referanslı | .text bayt-özdeş 752128/752128 | ✅ |
 | M8 | L4-referanssız 6 halka | **5,5/6 (~%92)** — envanter·anatomi·isim·emülatör·kimlik ✅ + **API-ad ✅ (%94,5)** · tam-devirt ◐ | +1 |
+| — | *(V479 eki: H4-2c .idata inşası ayrı cephe — 163/168 referanssız · %100 kabul · 17 test)* | | |
 | M9 | Kapsül testleri | 5 ayar × 7 | ✅ |
-| M10 | Birim testleri | 134/134 (bu tur yeniden doğrulandı) | ✅ |
+| M10 | Birim testleri | **163/163** (V479: +17 idata) | ✅ |
 | M11 | Çapraz-tutarlılık | rehber↔kb↔kod üçlü-denetim | ✅ |
 | M12 | Sürüm ekseni | 2/12 (dış örnek — kullanıcı girdisi) | ◐ |
-| — | **Ağırlıklı genel** | **~%94** | +2 |
+| — | **Ağırlıklı genel** | **~%95** (V479) | +1 |
 
-**Ağırlıklı genel V475 ~%91 → V476 ~%92 → V477 ~%94.**
+**Ağırlıklı genel V475 ~%91 → V476 ~%92 → V477 ~%94 → V479 ~%95**
+(H4-2c dilim-1: .idata+TLS+çerez — açık 6,5→5,15 puan).
 
 ---
 
@@ -127,15 +129,16 @@ OLMAKADAN?
 
 | Halka | Durum | Engel | Tahmini ağırlık |
 |---|---|---|---|
-| K-kuyruğu %100 (konum 33+) | ◐ %94,5 | uzun-isim çapa seyrelmesi; çözüm: kayıt-içi NUL-yapısı kısıtı | ~0,5 puan |
-| FULLUNPACK çalıştırılabilirlik | ⬜ | .rdata 5 bölge yeniden-kurulum (DEBUG/PDB strip · TLS taşıma · safe-SEH) + .idata isim seti (artık elimizde!) | ~1,5 puan |
+| K-kuyruğu %100 | ◐→**◐✓** | **Y467 (V479): K[33/34] düzeltildi, K→43 B** — kalan 5 boşluk ismi (.idata isim-tablosu şifresi) | ~0,2 puan |
+| FULLUNPACK çalıştırılabilirlik | ⬜→**◐✓ dilim-1** | **V479: .idata 168/168 %100 + TLS + çerez kuruldu (v3)** — kalan: gerçek yükleyici testi (insan) + dilim-2 (MOB/SING/SING2) + .rsrc | ~0,45 puan |
 | Düz-e8 devirt (kalan 53 bayt .text) | ⬜ | L4 referanssız fonksiyon-devirt | ~1 puan |
 | MOB/SING handler-düzeyi tam devirt | ◐ | tohum %100; kalan VM bölümlerinin serimi | ~2 puan |
 | universalAllver | 2/12 | DIŞ ÖRNEK GİRDİSİ (kullanıcı) — bizim elimizde değil | ~1 puan |
 | SING2 .data string tablosu (0x75c000+) | ⬜ | Y42-emülatör kampanyası (kod-referansı hesaplanmış — VM-içi) | ~0,5 puan |
 
-**MVP eşiğine kalan: ~4-6 puan** (universalAllver dışsal; saf teknik kalan
-~3-5 puan). Önceki turdaki "~8 puan" tahmini H4-2b kapanışıyla daraldı.
+**MVP eşiğine kalan: ~5,15 puan** (universalAllver ~1 dışsal; insan
+oturumu ~0,45; saf teknik kalan ~3,7: düz-e8 1 + MOB/SING tam devirt 2 +
+SING2 string 0,5 + K-boşluk 0,2 + dilim-2 profilleri).
 
 ---
 
@@ -166,10 +169,11 @@ referansı taşır (Y-no + V-rapor + ham ofset). Girdi dosyası salt-okur.
 
 ## 6) YOL HARİTASI — SONRAKİ HALKALAR (öncelik sırasıyla)
 
-1. **H4-2c — FULLUNPACK çalıştırılabilirlik:** .rdata meta-veri
-   yeniden-kurulumu (Y457 tablosunun tersi işlemi) + .idata descriptor/
-   hint-name yeniden yazımı (isimler artık elimizde — 266 girdi).
-   Kabul: çıktı PE yükleyicisinde açılır + bölümler malzemeleşmiş.
+1. **H4-2c — DİLİM-1 ✅ (V479, asama_idata.py):** .idata descriptor/
+   hint-name/OFT/IAT yeniden-inşası (163/168 referanssız · 168/168 kabul
+   %100) + TLS (Y471) + çerez (Y472) → FULLUNPACK_v3. Kalan: gerçek
+   yükleyici testi (insan oturumu — tek onaylık) + dilim-2 profiller +
+   .idata isim-tablosu şifresi (5 boşluk ismi).
 2. **K-kuyruğu %100:** kayıt-içi NUL-yapı kısıtıyla kuyruk uzatmasının
    kesinleştirilmesi (tek belirsiz aile: 34+ karakter isimler).
 3. **Düz-e8 devirt (H5):** push'suz VM girişlerinin serimi — kalan

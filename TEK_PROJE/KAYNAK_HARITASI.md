@@ -64,6 +64,19 @@ KALAN_ISLER.md, bu dosya.
 | `DURUM_RAPORLARI/` | **V372→V477 arası 100 durum raporu** — her keşfin birincil kanıtı |
 | `vmp394_tespitci.py`, `vmp394_aile.yar` | bağımsız tespitçi prototipi + YARA kuralı |
 
+## V479 EKİ — AŞAMA İDATA
+
+| Yöntem | Nerede yaşar | Not |
+|--------|--------------|-----|
+| Y467 K-kuyruk sözlük-düzeltmesi | vmp394/asama_idata.py | K[33+] bilinen-düzmetin oylaması |
+| Y468 IAT yuva keşfi çift-yolu | vmp394/asama_idata.py | text-tarama + idata-yürüyüş |
+| Y469 grup-dizi eşlemesi | vmp394/asama_idata.py | ASCII-betik dizi düzeni |
+| Y470 boşluk-yerleştirme | vmp394/asama_idata.py | şifresiz yuva = kayıtsız API |
+| Y471 TLS yeniden-inşası | vmp394/asama_idata.py | VMP dizisinden boyut+Index |
+| Y472 LoadConfig çerez düzeltmesi | vmp394/asama_idata.py | 0xBB40E64E deseni |
+| Y473 alan-bütünlüğü koruması | vmp394/asama_idata.py | plan-öncesi hesap |
+| FULLUNPACK_v3 üretimi | Project.py --stage idata | 168/168 %100 kabul |
+
 ## 5) ARŞİV — MONOREPO (bu klasör DIŞINDA kalanlar, dürüst liste)
 
 | Bileşen | Monorepo yolu | Neden TEK PROJE'de değil |

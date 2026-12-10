@@ -6031,3 +6031,73 @@ referansla H4-2b ölçümü %65,7 → %99,5'e sıçradı — hata çözümde de�
 - DERS: kabul-referansının kendisi de sınanmalı — 'çözüm hatalı' görünümü,
   referansın atıf penceresi hatası olabilir; hata kümelenmesi (ardışık
   e8'lerde kayma) referans-yapısını işaret eder.
+
+## YÖNTEM Y467 — K-KUYRUK SÖZLÜK-DÜZELTMESİ (V479)
+Y465'in istatistiksel kuyruğu konum 33+'ta tek-aile isimlerde kesiliyordu
+(_invalid_parameter_noinfo_noreturn, 34 karakter). Çözüm: K[0..32] çapa-
+oylamasıyla KANITLI bölgedir (Y464); K[33+] kuyruğu standart-MSVC/Win32
+isim sözlüğünden OYLAMAYLA düzeltilir/uzatılır: sözlük ismi I, kayıt blob'u
+B, I XOR B = K-uzantısı — yalnız I'nın ilk 33 karakteri mevcut K ile TUTARLI
+çözünen kayıtlar oyuna girer (bilinen-düzmetin). Düzeltme ≥2 destek ister;
+uzatma tek desteği kabul eder (sözlük-çapalı bilinen-düzmetin — 33-bayt önek
+eşleşmesi yanlış-pozitifi pratikte sıfırlar). IMGUIM: K[33]=0x42→0x74,
+K[34]=0x8e→0xc9 (4'er destek), K 35→43 bayt; _register_thread_local_
+exe_atexit_callback (42 karakter) çözüldü.
+- DERS: istatistiksel kuyruk şansa bırakılmaz — kamuya açık ad-uzayı
+  (derleyici standart kütüphanesi) sınırsız bilinen-düzmetin kaynağıdır;
+  referans dosyası OKUNMAZ, ad bilgisi evrensel bilgidir.
+
+## YÖNTEM Y468 — IAT YUVA KEŞFİ ÇİFT-YOLU (V479)
+Geri-yazımlı .text'in ff15/ff25 VA-operand'ları (birincil; ImageBase
+çıkarımıyla yuvaya iner) + paketli-decode .idata dolu-pozisyon yürüyüşü
+(ikincil; dizi koşuları ≤0x100 bayt — ilk uzun koşu şifreli descriptor
+alanıdır, yürüyüş orada durur). IMGUIM: 168 yuva · iki yol 168/168 çapraz-
+teyit. Yuva KONUMLARI paketli dosyada birebir korunur (VMP yalnız
+DEĞERLERİ şifreler).
+- DERS: iki bağımsız keşif yolu birbirinin kanıtıdır; tek-yol keşif
+  referanssız modda kör nokta bırakır.
+
+## YÖNTEM Y469 — GRUP-DİZİ EŞLEMESİ (V479)
+OKV kayıt akışındaki DLL-grup sırası == özgün descriptor sırası; yuva
+dizileri ise DLL adına ASCII-BETİK sıralıdır (BÜYÜK harf önce: D3DCOMPILER
+< GDI32 < KERNEL32 < … < api-ms-* < d3d11 < dwmapi — linker kuralı).
+Aynı adlı gruplar (KERNEL32 toplayıcı penceresi) akış sırasında birleşir;
+boyut teyidi (dizi ≥ kayıt) atamayı kilitler. Taşan kayıtlar = dinamik-
+yükleme girdileri (CreateFileA, CreateToolhelp32Snapshot…).
+- DERS: koruyucunun tablo yerleşimini korumak zorundadır (runtime kendi
+  çözümleyicisi aynı düzeni okur) — yerleşim düzeni referanssız okunur.
+
+## YÖNTEM Y470 — BOŞLUK-YERLEŞTİRME (V479)
+Kaydı OLMAYAN API yuvası = paketli .idata'da ŞİFRESİZ kalan yuvadır
+(değeri düzmetin RVA'dır): VMP, sanallaştırmadığı API'nın (çağrı siteleri
+paketli .text'te düz ff15 kalan: _wassert ×673, fclose ×13…) yuvasını
+şifreleme ihtiyacı duymaz. Kayıtlar dizi yuvalarına sırayla, şifresiz
+yuvalar ATLANARAK yazılır. IMGUIM: 5 boşluk (TranslateMessage,
+__std_terminate, _purecall, _wassert, fclose) — 163/168 referanssız.
+- DERS: koruyucunun YAPTIĞI ile YAPMADIĞI arasında bilgi vardır —
+  şifrelememe kararı, sanallaştırmama kararının izidir.
+
+## YÖNTEM Y471 — TLS DİZİSİ YENİDEN-INŞASI (V479)
+Start=.tls bölüm VA'sı; boyut ve IndexVA VMP TLS dizisinden (VMP boyutu
+ve Index'i KORUR — kendi runtime'ı aynı TLS slot mekanizmasını kullanır);
+Callbacks=0 yazılır (özgün liste BOŞTU; VMP kendi callback'ini 0xb9928
+liste başına koyar — asla aynen taşıma, çöker). IMGUIM: 0x208 bayt,
+Index 0x4e2de0.
+- DERS: rakip koruyucunun yapıları da bilgi taşır — ama eklediği her
+  şey ters-yön zehirdir; okunur, kopyalanmaz.
+
+## YÖNTEM Y472 — LOADCONFIG ÇEREZ DÜZELTMESİ (V479)
+Güvenlik çerezi adresi .text'ten: 0xBB40E64E (MSVC varsayılan çerez
+sabiti) + hemen önceki `mov reg,[addr]` (a1 / 8b 0d-3b) deseni → çerez
+adresi (IMGUIM: 0x4dc0e8). VMP LoadConfig'inin SecurityCookie alanına
+(boş bırakılmış) yazılır. DEBUG dizini: DD[6]=0 dürüst sıfırlama —
+içerik Y457 sıyırmasıyla kaybolmuştur, yükleyici için opsiyoneldir.
+- DERS: derleyici arte-faktları kodda imza bırakır — kalıbı bilinen
+  derleyici çıktısından referanssız adres çıkarımı.
+
+## YÖNTEM Y473 — ALAN-BÜTÜNLÜĞÜ TAŞMA KORUMASI (V479)
+.idata yeniden-inşası (descriptor → DLL adları → hint/name → OFT dizileri)
+YAZMADAN önce yerleşim planı hesaplar: son_rva > bölüm sonu (VA+VSZ) ise
+HATA raporlanır ve dosya DEĞİŞMEZ. IMGUIM: gerekli 4680 B / alan 6126 B.
+- DERS: yeniden-inşa yazma öncesi alan matematiği ister — bozulmuş çıktı,
+  hiç yazılmamış çıktıdan daima kötüdür.

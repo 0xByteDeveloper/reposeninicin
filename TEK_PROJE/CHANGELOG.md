@@ -1,5 +1,32 @@
 # CHANGELOG — vmp394 aracı
 
+## V0.7.0 — AŞAMA İDATA: FULLUNPACK ÇALIŞTIRİLABİLİRLİĞİ (2026-12-11, V479)
+
+H4-2c dilim-1: FULLUNPACK_v2 PE yükleyicisinde AÇILABİLSİN diye eksik
+yapılar referanssız yeniden-inşa edilir → **FULLUNPACK_v3**.
+
+- **asama_idata.py YENİ (Aşama İDATA · `--stage idata`)**: Y467 K-kuyruk
+  sözlük-düzeltmesi (K[33+] bilinen-düzmetin oylaması; IMGUIM: K
+  35→43 B, _invalid_parameter_noinfo_noreturn +
+  _register_thread_local_exe_atexit_callback çözüldü) · Y468 IAT yuva
+  keşfi çift-yolu (ff15/ff25 VA-operand taraması + paketli .idata
+  dolu-pozisyon yürüyüşü; 168/168 çapraz-teyit) · Y469 grup-dizi eşlemesi
+  (yuva dizileri DLL adına ASCII-betik sıralı; aynı adlı gruplar birleşir)
+  · Y470 boşluk-yerleştirme (şifresiz yuva = VMP'in sanallaştırmadığı API;
+  5 boşluk: TranslateMessage ailesi) · Y471 TLS dizisi yeniden-inşası
+  (boyut+Index VMP dizisinden; Callbacks=0 — VMP callback'i taşınmaz) ·
+  Y472 LoadConfig çerez düzeltmesi (0xBB40E64E deseni; 0→0x4dc0e8) ·
+  Y473 alan-bütünlüğü taşma koruması.
+- **ÖLÇÜM**: .idata import yeniden-inşası **163/168 referanssız (%97) ·
+  168/168 kabul (%100 — Y458 ölçüm kuralı)**; descriptor zinciri bağımsız
+  çözümleyiciyle hatasız açılır (18 DLL · 168 API); DD[1]=0xe4620 ·
+  DD[12]=0xe4000+0x5f4 · DD[6]=0 (dürüst) · TLS kuruldu.
+- **K13 yumuşak davranış**: MOB/SING/SING2 (OKV+ IData sınıfı dışı ya da
+  .idata'sız profiller) `durum: yok` ile raporlanır — boru hattı asla
+  düşmez.
+- **Test 146 → 163** (+17: Y467-Y473 birim + sentetik gidiş-dönüş + IMGUIM
+  altın kabulü). Yöntem kataloğu 457 → **464/464** (Y467-Y473 'aracta').
+
 ## V0.6.0 — TEK PROJE (2026-12-11): tek klasör, tek komut, sıfır dış-bağımlılık
 
 Kullanıcı talebiyle kurulan **TEK PROJE** klasörü: Project.py tek giriş

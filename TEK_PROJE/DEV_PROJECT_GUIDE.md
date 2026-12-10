@@ -239,21 +239,22 @@ Kaynak kataloğu: `download/Yontemler.md` (Y1-Y454+), `download/TotalGuided.md`
 
 | # | Metrik (%100 koşulu) | Değer | Durum |
 |---|---|---|---|
-| M1 | Yöntem kataloğu 445/445 Y indeksli + testli | 445/445 | ✅ %100 (V475) |
+| M1 | Yöntem kataloğu Y indeksli + testli | **464/464** (V479) | ✅ %100 |
 | M2 | Tespit paketi 7/7 | 7/7 | ✅ |
 | M3 | Profil matrisi 5 örnek 0 uyumsuz | 5/5 | ✅ |
 | M4 | Statik unpack altın + aile-dışı | 2/2 + 2 | ✅ |
 | M5 | Çift-doğrulama (özgün çift varsa) | IMGUIM TAM | ✅ |
 | M6 | Tohum 4 profil | 4/4 | ✅ |
 | M7 | L4-referanslı .text bayt-özdeş | 752128/752128 | ✅ |
-| M8 | L4-referanssız 6 halka: envanter→anatomi→isim→emülatör→kimlik→API-ad | 4/6 | ◐ ~%50 |
+| M8 | L4-referanssız 6 halka: envanter→anatomi→isim→emülatör→kimlik→API-ad | 5,5/6 (V477; V479 eki: .idata inşası 163/168) | ◐ ~%92 |
 | M9 | Kapsül 5 ayar × 7 halka | TAM | ✅ |
 | M10 | universalAllver sürüm ekseni | 2/12 | ◐ dış girdi |
-| M11 | Test paketi yeşil | 134/134 | ✅ |
+| M11 | Test paketi yeşil | **163/163** (V479) | ✅ |
 | M12 | doc↔KB↔kod çapraz-tutarlılık | bağlı | ✅ |
 
-**Ağırlıklı genel: ~%91** — kalan ana kütle: M8'in son iki halkası
-(API-ad bağlama + referanssız geri-yazım = H4-adım-2/3) ve M10 (dış örnek).
+**Ağırlıklı genel: ~%95 (V479; V475 %91 → V477 %94)** — kalan ana kütle:
+M8 son halkası (tam fonksiyon-devirt) ve M10 (dış örnek). H4-2b (V477)
++ H4-2c dilim-1 (V479) kapandı.
 
 **Soru "tüm V-raporları+yöntemler+toollar birleşince dev projesi yapılabilir
 mi?" → EVET, kanıtlandı:** IMGUIM çifti (aile-dışı canlı örnek) uçtan-uca
@@ -400,7 +401,7 @@ not          : OEP dword packed dosyada düz biçimde YOK (Ö12) — aile dış�
 | **H4-2a (V476)** | Aşama H adım-2 KEŞİF dilimi — .idata yapı-haritası (IAT+OFT dizileri özgün yuvalarında şifreli akış; isim tabloları sıyrılmış; 5 yuva şifresiz) + anahtar-akışı aile testleri (Y17-rotl 16-bit ve doğrusal K+i·C EŞLEŞMEDİ) + kalıcı-18 (.]9M DD[1], .x' IAT) + stub erişim günlüğü (12 koçan: .idata/.x' OKUMAZ — çözümleyici tablo .Okv içinde) + kopyasız FULLUNPACK (Y458) + .rdata metadata-sıyırma (Y457) | scripts/v476_0..4 + BL_03 §5 + Y455-Y458 | IMGUIM: 168 yuva yapılandı · FULLUNPACK üretildi (EP=CRT 0xb1dcd) · .rdata 5 bölge kimliklendirildi · **≥%90 ad-bağlama H4-2b'de** | ◐ keşif tamam, tablo kırığı sıradaki |
 | **H4-2b (V477 — KAPANDI)** | .Okv çözümleyici tablosunun statik kırığı TAMAMLANDI (Ö69-Ö78): deterministik okuma kestirimi (Y459) → koçan-tablo paylaşım kanunu (Y460: aynı API = aynı .Okv adresi + aynı V) → terminal-duyarlılık delta testi (Y461) → çözücü kayıt dizisi (Y462: .]9M içinde 12-bayt adımlı [dll-grup][isim-blob][.Okv-T] ~660 kayıt) → konumsal-XOR isim şifresi (Y463: blob = isim ⊕ K(i), dosya-başı sabit K) → çapa-oylamalı referanssız K önyüklemesi (Y464: .]9M düzmetin DLL adları + hint/name + .Okv CRT grubu → K[0..32] kanıtlı) → istatistiksel kuyruk (Y465) → e8-atıf pencere düzeltmesi (Y466: ±16 pencere 87/257 stub'ı yanlış atıyordu — hata ölçümdeymiş) | scripts/v477_0..14 + Y459-Y466 + GOD_SSS_TIER_REHBERI.md | **bağlama: %94,5 REFERANSSIZ (205/217, ≥%90 kabulü ✅) · %99,5 tam-K ile (216/217)** · referanssız import tablosu 266 dll!api · FULLUNPACK v2 .text farkı 2284→53 bayt (%0,007) · K evrensel DEĞİL (dosya-başına; önyükleme zinciri referanssız) | ✅ kapanış — kalan: K-kuyruğu konum 33+ (tek aile) + H4-2c çalıştırılabilirlik |
 | **E (V472)** | BL_07 (mutasyon) + BL_08 (ULTRA) belgeleri — yöntem kataloğunun araç-laştırılabilir özetleri | doc/BL_07_Mutasyon.md + doc/BL_08_ULTRA.md | her Y-yöntem için girdi/çıktı/algoritma üçlüsü (Y13/Y14/Y15/Y73 · Y15/Y31/Y32) + Aşama H planı + kabul kriterleri | ✅ tamamlandı |
-| **H4-2c (sırada)** | FULLUNPACK çalıştırılabilirliği: .rdata meta-veri yeniden-kurulumu (Y457'nin tersi — DEBUG/PDB · TLS · safe-SEH) + .idata descriptor/hint-name yeniden yazımı (isimler artık elimizde: 266 girdi) + düz-e8 devirt (kalan 53 bayt .text) + K-kuyruğu %100 (konum 33+, tek belirsiz aile: 34+ karakter isimler) | scripts/v477_14 + yeni | kabul: çıktı PE yükleyicide açılır + bölümler malzemeleşmiş | ⬜ sıradaki halka |
+| **H4-2c (V479 dilim-1 ✅)** | FULLUNPACK çalıştırılabilirliği — DİLİM-1: .idata descriptor/hint-name/OFT/IAT yeniden-inşası (Y467 K-kuyruk sözlük-düzeltmesi: K 35→43 B · Y468 yuva keşfi çift-yolu: 168/168 çapraz-teyit · Y469 grup-dizi eşlemesi · Y470 boşluk-yerleştirme: 163/168 referanssız · Y471 TLS · Y472 çerez · Y473 taşma koruması) | vmp394/asama_idata.py + test_idata (17) + BL_03 §7 | kabul: yuva→isim 168/168 %100 (Y458 ölçüm) · descriptor zinciri bağımsız çözümleyicide hatasız · v2 bayt-özdeşliği korunur · 163/163 test | ◐ dilim-1 TAMAM — kalan: gerçek yükleyici testi (insan) · 5 boşluk ismi (.idata isim-tablosu şifresi) · dilim-2 (MOB/SING/SING2) · düz-e8 53 bayt |
 | **İ6** | İzleme-6: kampanya s0 ağır-birim bitişi + s1 dağılım; λ=0,50 sürer | izleme betiği (mevcut akış) | kapsam ≥%40 kontrol noktası | 🔄 AKIŞTA (V471 turunda yönetim kararıyla restart: s0 ckpt 426/1303 birimden sürüyor, s1 sıfırdan; süreçler oturum-dönüşümünde durur → her tur restart ilerletir; betik: scripts/v460_b_kampanya_restart.sh) |
 | **λ** | Hit gelirse: yarı-oto λ=3,0 (rapor + hazır komut + tek onay) | protokol dokümanı | — | ⬜ tetik-bekler |
 

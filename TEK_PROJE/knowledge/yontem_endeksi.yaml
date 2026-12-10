@@ -3,7 +3,7 @@
 # gözlemiyle doğrulanır (vmp394+tests=aracta · doc+knowledge=belge ·
 # geri kalan=arşiv — Yontemler.md gövdesi depoda yaşamaya devam eder).
 # Test: tests/test_yontem.py (sayı + bütünlük + durum tutarlılığı).
-yontem_sayisi: 457
+yontem_sayisi: 464
 uretim: V475
 yontemler:
   Y1:
@@ -2291,7 +2291,42 @@ yontemler:
     kanit: "V477-13"
     kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
     durum: arşiv
+  Y467:
+    baslik: "K-KUYRUK SÖZLÜK-DÜZELTMESİ (bilinen-düzmetin oylaması)"
+    kanit: "V479"
+    kategori: "V479 EKİ — H4-2c .idata YENIDEN-INŞASI"
+    durum: aracta
+  Y468:
+    baslik: "IAT YUVA KEŞFİ ÇİFT-YOLU (text-tarama + idata-yürüyüş)"
+    kanit: "V479"
+    kategori: "V479 EKİ — H4-2c .idata YENIDEN-INŞASI"
+    durum: aracta
+  Y469:
+    baslik: "GRUP-DİZİ EŞLEMESİ (ASCII-betik dizi düzeni + birleşme)"
+    kanit: "V479"
+    kategori: "V479 EKİ — H4-2c .idata YENIDEN-INŞASI"
+    durum: aracta
+  Y470:
+    baslik: "BOŞLUK-YERLEŞTİRME (şifresiz yuva = kayıtsız API)"
+    kanit: "V479"
+    kategori: "V479 EKİ — H4-2c .idata YENIDEN-INŞASI"
+    durum: aracta
+  Y471:
+    baslik: "TLS DİZİSİ YENİDEN-INŞASI (VMP dizisinden boyut+Index)"
+    kanit: "V479"
+    kategori: "V479 EKİ — H4-2c .idata YENIDEN-INŞASI"
+    durum: aracta
+  Y472:
+    baslik: "LOADCONFIG ÇEREZ DÜZELTMESİ (0xBB40E64E deseni)"
+    kanit: "V479"
+    kategori: "V479 EKİ — H4-2c .idata YENIDEN-INŞASI"
+    durum: aracta
+  Y473:
+    baslik: "ALAN-BÜTÜNLÜĞÜ TAŞMA KORUMASI (plan-öncesi hesap)"
+    kanit: "V479"
+    kategori: "V479 EKİ — H4-2c .idata YENIDEN-INŞASI"
+    durum: aracta
 ozet:
-  aracta: 14
+  aracta: 21
   belge: 14
   arşiv: 429

@@ -1,6 +1,10 @@
 # TEK PROJE — vmp394 (VMProtect 3.9.4 Çözücü) · Tek Klasör, Tek Komut
 
-**Bu klasör, 470+ sürümlük (V372→V477) ters-mühendislik bilgisinin TAMAMIdır.**
+**Bu klasör, 470+ sürümlük (V372→V479) ters-mühendislik bilgisinin TAMAMIdır.**
+
+> v0.7.0 (V479): **AŞAMA İDATA** — FULLUNPACK_v3: .idata + TLS + çerez
+> yeniden-inşası, 163/168 referanssız isim · **168/168 %100 kabul**.
+> Metrik durumu: [METRIK_DENETIMI_V479.md](METRIK_DENETIMI_V479.md)
 Project.py'ye bastığınız anda her şey çalışır — hiçbir `vXXX` klasöründen betik
 çalıştırmanız gerekmez. Visual Studio çözümü gibi: kaynak + bilgi tabanı +
 testler + altın ikililer + arşiv tek çatı altında.
@@ -27,6 +31,10 @@ python3 Project.py unpack dosya.vmp.exe --stage okv
 # 5) Özgün dosya ELİNİZDEYSE (yalnız ölçüm/geri-yazım — Y458 kopyasız kural):
 #    koçan geri-yazımı → FULLUNPACK_v2 (.text farkı %0,007'ye düşer)
 python3 Project.py unpack dosya.vmp.exe --stage okv --referans dosya.exe
+
+# 6) AŞAMA İDATA (V479 · H4-2c): .idata+TLS+çerez yeniden-inşası
+#    → FULLUNPACK_v3 — PE yükleyicisinde açılabilir yapı (168/168 %100)
+python3 Project.py unpack dosya.vmp.exe --stage idata --referans dosya.exe
 
 # 6) Sürüm matrisi (bilinen 5 örnek)
 python3 Project.py matris
