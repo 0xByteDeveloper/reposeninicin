@@ -1,4 +1,4 @@
-"""asama_devirt — V473 Aşama H: import-koçan envanteri + geri-yazım (L4 köprüsü).
+"""asama_devirt — Aşama H: import-koçan envanteri + geri-yazım (L4 köprüsü).
 
 IMGUIM profilinde kanıtlanan zincir (V473-2/3, Ö52-Ö55):
   1. KOÇAN ENVANTERİ (referanssız): decode .text'te VM'ye yönlenen
@@ -12,10 +12,23 @@ IMGUIM profilinde kanıtlanan zincir (V473-2/3, Ö52-Ö55):
      .text bayt-özdeşliği KANITLANIR (IMGUIM: 408/408 + 12 IAT-erişim +
      1 EP-thunk → 752128/752128).
 
-Referanssız mod (VM çözücüden API türetme) Aşama H sonraki halkasıdır:
-handler hash çözümü (İ6/L4) — bu modül envanteri ve ölçümleri hazır eder.
+REFERANSSIZ MOD (V474, Aşama H adım-3 ilk dilim — Ö56-Ö60):
+  4. REFERANSSIZ ENVANTER: decode .text'te e8-rel32 → VM-bölümü taraması
+     (IMGUIM: 437 aday = 411 doğrulanmış + 26 aday-operand; referans
+     gerektirmez — SING2: 1166 giriş).
+  5. STUB ANATOMİ: decode VM akışından her giriş için prolog sınıfı,
+     ilk-e8 hedefi, decoy-yama kanıtı (9c 81 44 24 04 — dönüş adresi
+     yaması), derin imm32 (kimlik adayı).
+  6. DİNAMİK İSİM KAYITLARI: ham bölümlerde `\x00\x00İsim\x00` hint/name
+     kayıtları + DLL adları — çalışma-zamanı import yeniden-kurulum
+     verisi (IMGUIM: 18 DLL + 19 kayıt; statik küme isimsiz → hash-çözümlü).
 
-Kanıt zinciri: Ö36/Ö38/Ö39 (V471-0c) + Ö52-Ö55 (V473-2/3) · doc/BL_07
+Kalan halka (sonraki V): VM kimliği aritmetik zincirle üretiliyor —
+gömülü imm32'ler kopya-başına benzersiz (Ö59: 175/182); çözüm =
+emülatör ile handler çözümü (Y73 VIP serimi, BL_07 §3 adım-5).
+
+Kanıt zinciri: Ö36/Ö38/Ö39 (V471-0c) + Ö52-Ö55 (V473-2/3) + Ö56-Ö60
+(V474) · doc/BL_07
 """
 import re
 import struct
@@ -255,3 +268,273 @@ def _api_dagilimi(kocanlar):
         if not k['paketli_ayni'] and k['vm_girisleri'] and k['api']:
             c[k['api'].split('!')[0]] += 1
     return dict(c.most_common())
+
+
+# ═══════════════════════════════════════════════════════════════════════
+# V474 — REFERANSSIZ MOD (Aşama H adım-3 ilk dilim, Ö56-Ö60)
+# ═══════════════════════════════════════════════════════════════════════
+
+def vm_bolumu_bul(pak_pe, akislar=None):
+    """Büyük VM bölümü (Ö27 sınıfı: IMGUIM .Okv · SING2 .fyb0 · MOB
+    .retard0 · SING .UzA0).
+
+    Seçim kuralı (V474 düzeltmesi): rsz=0/decode-hedefi bölümler
+    arasında vsz ≥ 1 MB olanlardan EN YÜKSEK VA'lısı — VMP VM bölümünü
+    özgün bölümlerin SONUNA ekler (aile kanıtı: 4 örnekte de VM bölümü
+    son rsz=0 bölüm). max-vsz kuralı SING2'de .data'yı (6,2 MB özgün
+    veri) yanlış seçiyordu — bu tur düzeltildi.
+    """
+    adaylar = [b for b in pak_pe.bolumler if b.vsz >= 0x100000]
+    if not adaylar:
+        return None
+    eslesen = [b for b in adaylar
+               if b.rsz == 0 or (akislar and b.va in akislar
+                                 and len(akislar[b.va]) >= 0x100000)]
+    return max(eslesen or adaylar, key=lambda b: b.va)
+
+
+def referanssız_envanter(pak_pe, akislar):
+    """Decode .text'te e8-rel32 → VM-bölümü taraması (referans GEREKMEZ).
+
+    IMGUIM canlı ölçümü: 437 aday = 411 doğrulanmış giriş (referanslı
+    envanterin tamamı) + 26 aday-operand (e8'nin talimat sınırında
+    olmadığı durumlar — her-hiza doğrulaması referanssız ayrılamaz,
+    dürüst rapor: 'aday').
+
+    Dönüş: (girisler, ozet)
+      girisler: [{e8_rva, vm_rva, on bayt push-reg mi (kocan_tarzi)}]
+    """
+    mt = pak_pe.metin_bolumu()
+    vm = vm_bolumu_bul(pak_pe, akislar)
+    if mt is None or vm is None:
+        return [], {'hata': 'VM bölümü ya da .text akışı yok'}
+    text = akislar.get(mt.va)
+    if text is None:
+        return [], {'hata': 'decode .text akışı yok (lzma aşaması gerekir)'}
+
+    lo, hi = vm.va, vm.va + vm.vsz
+    girisler = []
+    for i in range(len(text) - 5):
+        if text[i] != 0xe8:
+            continue
+        rel = struct.unpack_from('<i', text, i + 1)[0]
+        hedef = mt.va + i + 5 + rel
+        if lo <= hedef < hi:
+            kocan_tarzi = (i > 0 and 0x50 <= text[i - 1] <= 0x57)
+            girisler.append({'e8_rva': mt.va + i, 'vm_rva': hedef,
+                             'kocan_tarzi': kocan_tarzi})
+    ozet = {
+        'aday_giris': len(girisler),
+        'benzersiz_hedef': len({g['vm_rva'] for g in girisler}),
+        'kocan_tarzi_push_e8': sum(1 for g in girisler if g['kocan_tarzi']),
+        'duz_e8': sum(1 for g in girisler if not g['kocan_tarzi']),
+        'vm_bolumu': vm.ad,
+        'not': 'aday-operand filtresi her-hiza doğrulaması ister; IMGUIM '
+               'ölçümünde 26/437 aday-operand çıktı (Ö58) — gerçek oran '
+               'referansla doğrulanabilir',
+        'kanit': 'V474-1 · Ö58 · doc/BL_07 §4c',
+    }
+    return girisler, ozet
+
+
+def _e8_hedef(okv, taban, rva, pencere=64, adim=12, ust=None):
+    """okv: decode akış (ofset 0 = RVA `taban`) · rva: başlangıç RVA'sı.
+
+    Doğrusal yürüyüş (x86mini uzunlukları) ile ilk e8/e9-rel32 dalının
+    hedef RVA'sı (SING ailesi stub'ları e9 ile, IMGUIM e8 ile açılır —
+    V474 SING2 ölçümü: 90 e9 deseni); akış dışına düşen hedef None.
+    """
+    from . import x86mini
+    off = rva - taban
+    if off < 0:
+        return None
+    i = 0
+    n = 0
+    sinir = min(pencere, len(okv) - off - 5)
+    while i < sinir and n < adim:
+        if okv[off + i] in (0xe8, 0xe9):
+            rel = struct.unpack_from('<i', okv, off + i + 1)[0]
+            h = rva + i + 5 + rel
+            if ust is None or taban <= h < ust:
+                return h
+        boy, _tur, _a, _b = x86mini.coz_hizli(okv, off + i, rva + i)
+        i += boy if boy else 1
+        n += 1
+    return None
+
+
+def _ilk_b8_imm(okv, taban, rva, pencere=80, adim=14):
+    """İlk B8+r (mov reg,imm32) değeri → (imm, reg_idx) ya da (None, None)."""
+    from . import x86mini
+    off = rva - taban
+    if off < 0:
+        return None, None
+    i = 0
+    n = 0
+    sinir = min(pencere, len(okv) - off - 5)
+    while i < sinir and n < adim:
+        b = okv[off + i]
+        if 0xb8 <= b <= 0xbf:
+            return struct.unpack_from('<I', okv, off + i + 1)[0], b - 0xb8
+        boy, _tur, _a, _bb = x86mini.coz_hizli(okv, off + i, rva + i)
+        i += boy if boy else 1
+        n += 1
+    return None, None
+
+
+DECOY_DESEN = b'\x9c\x81\x44\x24\x04'   # pushfd; add dword [esp+4], imm32
+
+
+def vm_stub_anatomi(pak_pe, akislar, girisler, ornek_sayisi=12):
+    """Her VM girişinin decode-bayt anatomisi (Ö56/Ö59/Ö60).
+
+    Stub girişinde ilk e8'den SONRAki kod decoy'dur — dönüş adresi
+    `9c 81 44 24 04 <imm32>` yamasıyla yeniden yönlendirilir (Ö56);
+    gerçek akış sev-1 → sev-2 hedeflerinde gömülüdür. Derin imm32
+    kimlik ADAYIdır: kopya-başına benzersizliği ölçülür (Ö59: IMGUIM
+    175/182 benzersiz → aritmetik zincir, hash doğrudan gömülmez).
+    """
+    from . import x86mini
+    from collections import Counter
+    vm = vm_bolumu_bul(pak_pe, akislar)
+    okv = akislar.get(vm.va)
+    if okv is None:
+        return {'hata': 'decode VM akışı yok'}
+
+    prolog = Counter()
+    decoy = 0
+    derin_imm = []
+    ascii_ad = 0
+    vip_retaddr = 0          # mov reg,[esp+4] — VIP=RETADDR kanunu (Y34-Y35)
+    ornekler = []
+    for g in girisler:
+        off = g['vm_rva'] - vm.va
+        buf = okv[off:off + 96]
+        if len(buf) < 8:
+            continue
+        b0, b1 = buf[0], buf[1]
+        if b0 == 0x90 and b1 == 0xe9:
+            prolog['nop_jmp'] += 1          # SING ailesi (SING2: 169/400)
+        elif b0 == 0x90:
+            prolog['nop_diger'] += 1
+        elif 0x50 <= b0 <= 0x57 and b1 == 0xe8:
+            prolog['push_reg_e8'] += 1
+        elif b1 == 0xe8:
+            prolog['e8'] += 1
+        elif 0x50 <= b0 <= 0x5f:
+            prolog['push_pop_dizisi'] += 1
+        else:
+            prolog['diger'] += 1
+        # VIP=RETADDR kanıtı: 8b /r [esp+4] deseni (mov reg,[esp+4])
+        if re.search(rb'\x8b.[\x24\x04]', buf[:12]) and b'\x8b\x5c\x24\x04' in buf[:12]:
+            vip_retaddr += 1
+        # stub ilk-64B içinde okunabilir API adı (hash-çözücü kanıtı: ~0)
+        for m in re.finditer(rb'[A-Za-z_][A-Za-z0-9_@]{5,40}', buf[:64]):
+            ascii_ad += 1
+        # sev-1: ilk e8 hedefi; decoy-yama kanıtı
+        t1 = _e8_hedef(okv, vm.va, g['vm_rva'], ust=vm.va + vm.vsz)
+        yama = False
+        if t1 is not None:
+            t1_off = t1 - vm.va
+            parca = okv[t1_off:t1_off + 12]
+            if DECOY_DESEN in parca:
+                decoy += 1
+                yama = True
+            # sev-2 + derin imm
+            t2 = _e8_hedef(okv, vm.va, t1, ust=vm.va + vm.vsz)
+            if t2 is not None:
+                imm, reg = _ilk_b8_imm(okv, vm.va, t2)
+                if imm is not None:
+                    derin_imm.append(imm)
+                    if len(ornekler) < ornek_sayisi:
+                        ornekler.append({
+                            'vm_rva': hex(g['vm_rva']),
+                            'sev1': hex(t1), 'sev2': hex(t2),
+                            'decoy_yama': yama,
+                            'derin_imm': hex(imm),
+                            'imm_reg': x86mini.REG32[reg]})
+    imm_benzersiz = len(set(derin_imm))
+    return {
+        'prolog_dagilimi': dict(prolog),
+        'vip_retaddr_giris': vip_retaddr,
+        'ascii_ad_sayisi': ascii_ad,
+        'decoy_yamali_giris': decoy,
+        'derin_imm_olculen': len(derin_imm),
+        'derin_imm_benzersiz': imm_benzersiz,
+        'derin_imm_benzersiz_orani': (round(imm_benzersiz / len(derin_imm), 3)
+                                       if derin_imm else None),
+        'ornekler': ornekler,
+        'ders': 'derin imm32 kopya-başına benzersiz → kimlik aritmetik '
+                'zincirle üretiliyor; çözüm emülatör (Y73 handler çözümü, '
+                'sonraki halka) — hash doğrudan gömülmez (Ö59)',
+        'kanit': 'V474-1/2/3 · Ö56-Ö60 · doc/BL_07 §4c',
+    }
+
+
+def dinamik_isim_kayitlari(pak_pe, akislar=None):
+    """Paketli-ham bölümlerde çalışma-zamanı import verisi (Ö57).
+
+    Yalnız PAKETLİ dosyanın ham bölümleri taranır (decode hedefi
+    bölümler atlanır — malzemeleşmiş .Okv bayt-kodunda desen-
+    yanlış-pozitifleri çıkar: IMGUIM ölçümünde 401 kayıt → 21 gerçek).
+    `\x00\x00İsim\x00` hint/name kayıtları + DLL adları → dinamik çözüm
+    kümesi referanssız listelenir (IMGUIM: 18 DLL + 19 kayıt — D3D11,
+    D3DCompile, ShellExecuteA...; statik küme isimsiz → hash-çözümlü,
+    decode .idata 0/168 ad: orijinal yapı YOK, 16-bayt şifreli kümeler).
+    """
+    kayitlar = []
+    for b in pak_pe.bolumler:
+        if b.rsz <= 0:
+            continue
+        if akislar and b.va in akislar:
+            continue          # decode hedefi — malzemeleşmiş içerik, atla
+        ham = pak_pe.veri[b.ham:b.ham + b.rsz]
+        for m in re.finditer(
+                rb'\x00\x00([A-Za-z_?@][A-Za-z0-9_@<>\.\?]{2,60})\x00', ham):
+            ad = m.group(1).decode('ascii', 'replace')
+            kayitlar.append((b.ad, hex(b.va + m.start() + 2), ad))
+    # DLL adları hint/name biçiminde DEĞİL — ayrı düz tarama
+    dll_duz = []
+    for b in pak_pe.bolumler:
+        if b.rsz <= 0:
+            continue
+        if akislar and b.va in akislar:
+            continue
+        ham = pak_pe.veri[b.ham:b.ham + b.rsz]
+        for m in re.finditer(rb'(?i)([a-z0-9_\-\.]{3,40}\.dll)\x00', ham):
+            dll_duz.append(m.group(1).decode('ascii', 'replace'))
+    return {
+        'hint_name_kayit_sayisi': len(kayitlar),
+        'hint_name_ornekler': [{'bolum': b, 'rva': r, 'ad': a}
+                               for b, r, a in kayitlar[:24]],
+        'dll_adlari_benzersiz': sorted(set(dll_duz)),
+        'dll_ad_sayisi': len(set(dll_duz)),
+        'ders': 'dinamik çözüm kümesi İSİMLİ (LoadLibrary+GetProcAddress '
+                'yolu); statik import kümesi isimsiz → hash-çözücü (Ö57); '
+                'decode .idata çalışma-alanı — orijinal ad/descriptor YOK',
+        'kanit': 'V474 · Ö57 · .x\' kalıcı-IAT 19 girdisi bu kayıtlara '
+                 'işaret ediyor (IMGUIM, V471-0c paraleli)',
+    }
+
+
+def referanssız_devirt(pak_pe, akislar):
+    """Aşama H adım-3 referanssız blok: envanter + anatomi + isim kayıtları.
+
+    Referans (özgün dosya) YOKTUR — bu blok hiçbir özgün bilgiye
+    dayanmaz; tüm ölçümler paketli dosyanın kendi iç-tutarlılığından
+    gelir (K8 kanıt izi her alanda).
+    """
+    girisler, ozet = referanssız_envanter(pak_pe, akislar)
+    sonuc = {
+        'mod': 'referanssız (Aşama H adım-3 ilk dilim)',
+        'envanter_ozet': ozet,
+    }
+    if girisler:
+        sonuc['stub_anatomi'] = vm_stub_anatomi(pak_pe, akislar, girisler)
+    sonuc['dinamik_isim_kayitlari'] = dinamik_isim_kayitlari(pak_pe, akislar)
+    sonuc['kalan_halka'] = (
+        'VM kimliği aritmetik zincirle üretiliyor (Ö59) — emülatör ile '
+        'handler çözümü (Y73 VIP serimi) sonraki V; referanslı mod '
+        '(--referans) .text geri-yazımını zaten kapatıyor (Ö54)')
+    sonuc['kanit'] = 'V474 · Ö56-Ö60 · doc/BL_07 §4c · scripts/v474_1..4'
+    return sonuc

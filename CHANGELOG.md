@@ -1,5 +1,54 @@
 # CHANGELOG — vmp394 aracı
 
+## v0.4.2 — V474 (2026-12-10)
+
+Aşama H adım-3 ilk dilim: REFERANSSIZ devirt — e8→VM envanteri + stub
+anatomisi + dinamik isim kayıtları (Ö56-Ö60) + SING2 tam statik unpack
+çıktısı.
+
+### Eklenenler
+- **Referanssız envanter — `referanssız_envanter()`:** decode .text'te
+  e8-rel32 → VM-bölümü taraması; hiçbir özgün dosya gerekmez. IMGUIM:
+  437 aday = referanslı 411 girişin TAMAMI + 26 aday-operand (testle
+  kapsam doğrulandı) · SING2: 1166 giriş (697 koçan-tarzı push+e8).
+- **Stub anatomisi — `vm_stub_anatomi()`:** decode VM akışından prolog
+  sınıfları (IMGUIM push/e8 · SING2 %99,6 NOP-öncülü — aile parmakizi),
+  decoy-yama kanıtı (`9c 81 44 24 04` — dönüş adresi yaması, Ö56),
+  derin imm32 benzersizlik ölçümü (IMGUIM 191/193 · SING2 560/581 →
+  kimlik aritmetik zincirde, hash doğrudan gömülmez — Ö59),
+  VIP=RETADDR deseni (`mov reg,[esp+4]`, Y34-Y35 kanunu — SING2'de
+  görünür).
+- **Dinamik isim kayıtları — `dinamik_isim_kayitlari()`:** paketli-ham
+  bölümlerde `\x00\x00İsim\x00` hint/name kayıtları + DLL adları
+  referanssız kurtarılır: IMGUIM 18 DLL (özgün import setinin tamamı) +
+  23 kayıt (D3D11/D3DCompile/ShellExecuteA...) · SING2 21 DLL
+  (WS2_32/bcrypt/d3dx9_43 — soy genişlemesi). Decode-hedefi bölümler
+  atlanır (malzemeleşmiş .Okv yanlış-pozitifi 401→23).
+- **CLI:** `--stage devirt` (referanssız) artık envanter+anatomi+isim
+  üretir (eskiden yalnız bilgilendirme mesajı).
+- **`vm_bolumu_bul()` max-VA kuralı:** VMP VM bölümünü özgün bölümlerin
+  sonuna ekler — SING2'de max-vsz kuralı .data'yı (6,2 MB özgün veri)
+  yanlış seçiyordu; düzeltildi (.fyb0).
+
+### Düzeltmeler (dürüst rapor)
+- **Ö60 — V473-2b anatomi düzeltmesi:** VM bölümü rsz=0 olduğundan
+  baytları yalnız DECODE akıştan okunabilir; V473-2b/2c ham-yanlış-ofset
+  okumuştu ("ilk-bayt düzgün-rastgele" bulgusu çöptü). Doğru ölçüm:
+  ilk-bayt push/pop bandında YIĞINLIK (IMGUIM), NOP-öncülü (SING2).
+- **decode .idata (IMGUIM):** orijinal import yapısı YOK (0/168 API adı,
+  0 DLL adı) — 16-bayt şifreli kümeler (çalışma-zamanı import
+  çalışma-alanı); "import dizini yok edildi" bulgusunun sınırları netleşti.
+
+### Ölçüm kanıtları
+- IMGUIM: 437 aday ⊇ 411 doğrulanmış (test: koçan-e8 alt kümesi).
+- Derin imm32: basit hash aileleri (crc32 · rol/ror±add/xor ×7 girdi
+  biçimi · çarpma P'leri) EŞLEŞMEDİ — emülatör (Y73 handler çözümü)
+  sonraki halka.
+- Testler: test_devirt 8 → 18 — toplam **98/98** (1 koşullu skip).
+- SING2 tam unpack: `download/Singularity.vmp.UNPACKED.dll`
+  (tespit 5/5 · 4 akış · 4 bölüm malzemeleşme · OEP tek aday 0xc81a0 ·
+  tohum 2.719 site · referanssız devirt 1.166 giriş).
+
 ## v0.4.1 — V473 (2026-12-10)
 
 Aşama H adım-1/2: import-koçan envanteri + referanslı IAT geri-yazım (asama_devirt)

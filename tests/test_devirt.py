@@ -1,12 +1,16 @@
-"""test_devirt — V473 Aşama H adım-1/2 testleri (import-koçan + geri-yazım).
+"""test_devirt — Aşama H testleri: adım-1/2 (referanslı) + adım-3 ilk dilim
+(referanssız — V474).
 
-Kapsam: IMGUIM çifti üzerinde koçan envanteri (408 VM-yönelen · 689 aynı ·
-0 e8-yoksun), API çözümü (referanslı), geri-yazım (408/408 + ikinci tur
-13 bölge → .text 752128/752128 bayt-özdeş — Ö52-Ö55), CLI duman.
+Kapsam:
+  · IMGUIM çifti üzerinde koçan envanteri (408 VM-yönelen · 689 aynı ·
+    0 e8-yoksun), API çözümü (referanslı), geri-yazım (408/408 + ikinci tur
+    13 bölge → .text 752128/752128 bayt-özdeş — Ö52-Ö55).
+  · REFERANSSIZ mod (V474, Ö56-Ö60): e8→VM envanteri (IMGUIM 437 aday ⊇
+    411 doğrulanmış · SING2 1166), stub anatomisi (decoy-yama · derin-imm
+    benzersizliği · VIP=RETADDR), dinamik isim kayıtları (18/21 DLL),
+    vm_bolumu_bul max-VA kuralı (SING2 .data tuzağı düzeltmesi).
 
-Referanssız mod (VM çözücüden API türetme) Aşama H sonraki halkasıdır —
-bu test dosyası referanslı referans-modu kilitler.
-Kanıt: V473-2/3 · knowledge/imzalar_v2.yaml (sing2 değil imguim blokları)
+Kanıt: V473-2/3 + V474-1..4 · knowledge/imzalar_v2.yaml · doc/BL_07 §4c
 """
 import os
 import subprocess
@@ -16,13 +20,17 @@ import unittest
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from tests.ortak import KOK  # noqa: E402
 from vmp394 import kb as kb_modul  # noqa: E402
-from vmp394.asama_devirt import (devirt_asamasi, geri_yaz,  # noqa: E402
-                                 iat_slot_tablosu, kocan_envanteri)
+from vmp394.asama_devirt import (devirt_asamasi, dinamik_isim_kayitlari,  # noqa: E402
+                                 geri_yaz, iat_slot_tablosu,
+                                 kocan_envanteri, referanssız_devirt,
+                                 referanssız_envanter, vm_bolumu_bul,
+                                 vm_stub_anatomi)
 from vmp394.asama_lzma import lzma_asamasi  # noqa: E402
 from vmp394.pe32 import PE32  # noqa: E402
 
 IMGUIM_PAK = os.path.join(KOK, 'work', 'vmpliproje', 'ImguimDemo.vmp.exe')
 IMGUIM_ORJ = os.path.join(KOK, 'work', 'vmpliproje', 'ImguimDemo.exe')
+SING2_PAK = os.path.join(KOK, 'work', 'binaries', 'Singularity.vmp.dll')
 
 
 @unittest.skipUnless(os.path.isfile(IMGUIM_PAK) and os.path.isfile(IMGUIM_ORJ),
@@ -112,14 +120,132 @@ class DevirtCLITest(unittest.TestCase):
         self.assertIn('"vm_yonlenen": 408', r.stdout)
         self.assertIn('"tam_ozdeslik": true', r.stdout)
 
-    def test_cli_devirt_referanssiz_durum(self):
-        """Referans yoksa araç kategorik durum bildirir (K13 yumuşak)."""
+    def test_cli_devirt_referanssiz(self):
+        """V474: referanssız mod envanter+anatomi+isim üretir (K13)."""
         r = subprocess.run(
             [sys.executable, '-m', 'vmp394', 'unpack', IMGUIM_PAK,
              '--stage', 'devirt', '--json'],
             cwd=KOK, capture_output=True, text=True, timeout=1200)
         self.assertEqual(r.returncode, 0, r.stderr + r.stdout)
-        self.assertIn('referans yok', r.stdout)
+        self.assertIn('referanssız (Aşama H adım-3 ilk dilim)', r.stdout)
+        self.assertIn('"aday_giris": 437', r.stdout)
+        self.assertIn('"dll_ad_sayisi": 18', r.stdout)
+
+
+@unittest.skipUnless(os.path.isfile(IMGUIM_PAK) and os.path.isfile(IMGUIM_ORJ),
+                     'IMGUIM çifti yok (work/vmpliproje/)')
+class ReferanssizModTest(unittest.TestCase):
+    """V474 Aşama H adım-3 ilk dilim — referanssız ölçümler (Ö56-Ö60)."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.kb = kb_modul.kb_yukle()
+        cls.pak = PE32(open(IMGUIM_PAK, 'rb').read())
+        cls.orj = PE32(open(IMGUIM_ORJ, 'rb').read())
+        cls.akislar, _d, _k = lzma_asamasi(cls.pak, cls.kb)
+        cls.girisler, cls.ozet = referanssız_envanter(cls.pak, cls.akislar)
+
+    def test_envanter_olcegi_imguim(self):
+        """Ö58: 437 aday = 411 doğrulanmış + 26 aday-operand; 260 koçan-tarzı."""
+        self.assertEqual(self.ozet['aday_giris'], 437)
+        self.assertEqual(self.ozet['kocan_tarzi_push_e8'], 260)
+        self.assertEqual(self.ozet['vm_bolumu'], '.Okv')
+
+    def test_envanter_referans_kapsami(self):
+        """Referanssız aday kümesi, referanslı koçanların TAMAMINI içerir."""
+        text_o = self.orj.veri[self.orj.metin_bolumu().ham:
+                               self.orj.metin_bolumu().ham
+                               + self.orj.metin_bolumu().rsz]
+        kocanlar, _o = kocan_envanteri(self.akislar[0x1000], text_o,
+                                       self.orj, self.pak)
+        kocan_e8 = {k['vm_girisleri'][0]['e8_rva'] for k in kocanlar
+                    if not k['paketli_ayni'] and k['vm_girisleri']}
+        env = {g['e8_rva'] for g in self.girisler}
+        self.assertTrue(kocan_e8 <= env,
+                        f'{len(kocan_e8 - env)} koçan e8\'i referanssız '
+                        'envanterde eksik')
+
+    def test_stub_anatomi_hash_kaniti(self):
+        """Ö59/Ö60: stub'larda gömülü API adı YOK; derin-imm kopya-başına
+        benzersiz (≥0.95) → kimlik aritmetik zincirde."""
+        a = vm_stub_anatomi(self.pak, self.akislar, self.girisler)
+        self.assertLessEqual(a['ascii_ad_sayisi'], 8)      # ~0 (3 ölçüldü)
+        self.assertGreaterEqual(a['derin_imm_olculen'], 150)
+        self.assertGreaterEqual(a['derin_imm_benzersiz_orani'], 0.95)
+        self.assertGreater(a['decoy_yamali_giris'], 0)     # 9c/81/44/24/04
+        self.assertIn('kanit', a)
+
+    def test_dinamik_isim_kayitlari_imguim(self):
+        """Ö57: 18 DLL + isimli dinamik küme; decode-hedefi bölümler atlanır."""
+        dk = dinamik_isim_kayitlari(self.pak, self.akislar)
+        self.assertEqual(dk['dll_ad_sayisi'], 18)
+        self.assertIn('d3d11.dll', dk['dll_adlari_benzersiz'])
+        self.assertIn('api-ms-win-crt-runtime-l1-1-0.dll',
+                      dk['dll_adlari_benzersiz'])
+        adlar = [k['ad'] for k in dk['hint_name_ornekler']]
+        self.assertIn('ShellExecuteA', adlar)
+
+    def test_dinamik_isim_decode_atlama(self):
+        """Decode-hedefi bölümler atlanır — malzemeleşmiş .Okv yanlış-
+        pozitifi (401 kayıt) geri gelmez."""
+        dk_pak = dinamik_isim_kayitlari(self.pak, self.akislar)
+        # akislar VERİLMEZSE rsz=0 bölümler taranmaz ama ham bölümler aynı
+        dk_yok = dinamik_isim_kayitlari(self.pak)
+        self.assertEqual(dk_pak['hint_name_kayit_sayisi'],
+                         dk_yok['hint_name_kayit_sayisi'])
+
+    def test_vm_bolumu_bul_kurali(self):
+        """max-VA kuralı: IMGUIM .Okv; SING2'de .data (6,2 MB) tuzağına
+        düşmeden .fyb0 seçilir."""
+        self.assertEqual(vm_bolumu_bul(self.pak, self.akislar).ad, '.Okv')
+        if os.path.isfile(SING2_PAK):
+            sing2 = PE32(open(SING2_PAK, 'rb').read())
+            ak2, _d, _k = lzma_asamasi(sing2, self.kb)
+            self.assertEqual(vm_bolumu_bul(sing2, ak2).ad, '.fyb0')
+
+    def test_referanssız_devirt_blok_yapisi(self):
+        """Blok: mod + envanter + anatomi + isim + kalan_halka + kanıt (K8)."""
+        blok = referanssız_devirt(self.pak, self.akislar)
+        for alan in ('mod', 'envanter_ozet', 'stub_anatomi',
+                     'dinamik_isim_kayitlari', 'kalan_halka', 'kanit'):
+            self.assertIn(alan, blok)
+        self.assertIn('emülatör', blok['kalan_halka'])
+
+
+@unittest.skipUnless(os.path.isfile(SING2_PAK),
+                     'SING2 yok (work/binaries/)')
+class ReferanssizSing2Test(unittest.TestCase):
+    """SING2 (Singularity.vmp.dll) referanssız ölçümler — özgün çift YOK."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.kb = kb_modul.kb_yukle()
+        cls.pak = PE32(open(SING2_PAK, 'rb').read())
+        cls.akislar, _d, _k = lzma_asamasi(cls.pak, cls.kb)
+        cls.girisler, cls.ozet = referanssız_envanter(cls.pak, cls.akislar)
+
+    def test_envanter_sing2(self):
+        """1166 giriş · 697 koçan-tarzı · .fyb0 (kullanıcı teslimi canlı)."""
+        self.assertEqual(self.ozet['aday_giris'], 1166)
+        self.assertEqual(self.ozet['kocan_tarzi_push_e8'], 697)
+        self.assertEqual(self.ozet['vm_bolumu'], '.fyb0')
+
+    def test_anatomi_nop_aile_fingerprinti(self):
+        """SING ailesi girişleri 0x90 (NOP) ile başlar — nop_jmp+nop_diger
+        ≥ 1100/1166; VIP=RETADDR kanıtı (Y34-Y35) görünür."""
+        a = vm_stub_anatomi(self.pak, self.akislar, self.girisler)
+        nop = (a['prolog_dagilimi'].get('nop_jmp', 0)
+               + a['prolog_dagilimi'].get('nop_diger', 0))
+        self.assertGreaterEqual(nop, 1100)
+        self.assertGreaterEqual(a['vip_retaddr_giris'], 10)
+
+    def test_dinamik_isim_sing2(self):
+        """21 DLL referanssız kurtarılır (WS2_32/bcrypt/d3dx9_43 — MOB/SING
+        soyuyla uyumlu genişleme)."""
+        dk = dinamik_isim_kayitlari(self.pak, self.akislar)
+        self.assertEqual(dk['dll_ad_sayisi'], 21)
+        for ad in ('WS2_32.dll', 'bcrypt.dll', 'd3dx9_43.dll'):
+            self.assertIn(ad, dk['dll_adlari_benzersiz'])
 
 
 if __name__ == '__main__':

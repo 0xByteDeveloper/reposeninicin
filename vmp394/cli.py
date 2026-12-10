@@ -16,7 +16,7 @@ import sys
 from . import SURUM
 from . import kb as kb_modul
 from .asama_bolum import bolum_asamasi
-from .asama_devirt import devirt_asamasi
+from .asama_devirt import devirt_asamasi, referanssız_devirt
 from .asama_import import import_asamasi
 from .asama_lzma import HataRaporu, lzma_asamasi
 from .asama_oep import oep_asamasi
@@ -136,12 +136,10 @@ def boru_hatti(girdi_yolu, asamalar, kb, cikti_koku, oep_duzurt_istegi,
                 sonuclear['asamalar']['devirt'] = devirt_asamasi(
                     pe, orj_pe, text_p, text_o)
             else:
-                sonuclear['asamalar']['devirt'] = {
-                    'durum': 'referans yok — koçan envanteri referanssız '
-                             'mod Aşama H sonraki halkasıdır (VM çözücü '
-                             'hash çözümü); --referans <ozgun-dosya> veriniz',
-                    'kanit': 'V473-2/3 · doc/BL_07',
-                }
+                # V474: referanssız mod (Aşama H adım-3 ilk dilim) —
+                # envanter + stub anatomi + dinamik isim kayıtları
+                sonuclear['asamalar']['devirt'] = referanssız_devirt(
+                    pe, akislar)
     except (HataRaporu, PEHata) as e:
         if isinstance(e, HataRaporu):
             hata = e.sozluk()

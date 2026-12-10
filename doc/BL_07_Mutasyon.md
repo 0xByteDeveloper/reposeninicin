@@ -130,6 +130,49 @@ VM girişlerinde gömülü API adı YOK (V473-2b taraması) — çözücü
 hash/index tabanlı; tohum siteleri (IMGUIM 1.596) + Y73 VIP serimi
 buradan devreye girer.
 
+## 4c. V474 AŞAMA H ADIM-3 İLK DİLİM (referanssız — araçta, asama_devirt)
+
+**Ö56 — decoy-yama yapısı:** stub'taki ilk `e8`'den SONRAki kod decoy —
+sev-1 bloğu `9c 81 44 24 04 <imm32>` (pushfd; add dword [esp+4],imm32)
+ile DÖNÜŞ ADRESİNİ yamar, gerçek akış derine gömülür (canlı çözümleme:
+CreateWindowExW stub 0x42dc7c → 0x46fd82, ret 0x42dc82→0x3C7545).
+Doğrusal serim yanlış negatif üretir; yürüyüşçü dal-hedeflerini izlemeli.
+
+**Ö57 — import yeniden-kurulum verisi (referanssız):** paketli-ham
+bölümlerde `\x00\x00İsim\x00` hint/name kayıtları + DLL adları:
+IMGUIM 18 DLL (özgün import seti TAMAMI) + 19-23 isim (D3D11Create-
+DeviceAndSwapChain, D3DCompile, ShellExecuteA, qsort...) — bunlar
+`.x'` kalıcı-IAT'nin 19 girdisinin işaret ettiği DİNAMİK çözüm kümesi
+(LoadLibrary+GetProcAddress yolu). STATİK küme (~147 API) isimsiz →
+hash-çözücü kesinleşti; decode .idata 0/168 ad — orijinal yapı YOK,
+16-bayt şifreli kümeler (çalışma-alanı).
+
+**Ö58 — referanssız envanter:** decode .text'te e8-rel32 → VM-bölümü
+taraması: IMGUIM 437 aday (referanslı 411'in TAMAMI + 26 aday-operand —
+testle kapsam kanıtlandı) · SING2 **1.166** (697 koçan-tarzı push+e8).
+
+**Ö59 — kimlik aritmetik zincirde:** gömülü/derin imm32'ler kopya-başına
+benzersiz (IMGUIM 191/193 · SING2 560/581; ilk-15-talimat penceresi
+ÇOKLU kopyalarda kesişim YOK). Basit hash aileleri EŞLEŞMEDİ (crc32 ·
+rol/ror±add/xor s=1..31, başlangıç {0,-1} · çarpma P ∈ {31,33,37,131,
+16777619,0x9E3779B1,...} · girdi biçimleri ad/ad.lower/dll!ad/utf16/
+NUL-sonlu). Sonuç: kimlik değerleri talimat-aritmetiğiyle (XOR/ADD/ROL
+zincirleri) üretiliyor → çözüm EMÜLATÖR (Y73 handler çözümü, §3 adım-5).
+
+**Ö60 — anatomi düzeltmesi (dürüst rapor):** VM bölümü rsz=0 → baytlar
+yalnız DECODE akıştan okunur; V473-2b/2c ham-yanlış-ofset okumuştu
+("ilk-bayt düzgün-rastgele" bulgusu geçersiz). Doğru ölçüm: IMGUIM
+prolog push/e8-ağırlıklı, ilk-bayt 0x50-0x5f bandında yığılmalı ·
+SING2 %99,6 NOP (0x90) öncüllü — **aile parmak izi**; VIP=RETADDR
+deseni (`mov reg,[esp+4]` — Y34-Y35 kanunu) SING2'de görünür.
+
+**Araç yüzeyi (v0.4.2):** `--stage devirt` (referanssız) → envanter +
+anatomi + isim kayıtları; vm-bölümü seçimi max-VA kuralıyla (SING2
+.data tuzağı düzeltildi). Sonraki halka: x86 alt-küme emülatörü
+(vmp394 yeni modül) ile stub akışının gerçek-yol izlenmesi, VIP
+başlangıç değeri ve kimlik sabitinin çözülmesi → hash-tablosuz
+referanssız API çözümü.
+
 ## 5. Bilgi tabanı bağları
 
 - `knowledge/tohum.yaml` — site envanteri + kalibrasyon (girdi üretimi)
