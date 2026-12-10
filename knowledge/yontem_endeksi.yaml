@@ -3,7 +3,7 @@
 # gözlemiyle doğrulanır (vmp394+tests=aracta · doc+knowledge=belge ·
 # geri kalan=arşiv — Yontemler.md gövdesi depoda yaşamaya devam eder).
 # Test: tests/test_yontem.py (sayı + bütünlük + durum tutarlılığı).
-yontem_sayisi: 445
+yontem_sayisi: 449
 uretim: V475
 yontemler:
   Y1:
@@ -2231,7 +2231,27 @@ yontemler:
     kanit: "V461"
     kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
     durum: arşiv
+  Y455:
+    baslik: ".İDATA YAPI-HARİTASI (konum-korunan şifreli dizi"
+    kanit: "V476-2"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y456:
+    baslik: "YAPISAL OEP AYIRTICISI (çok-aday → tek"
+    kanit: "V476-4"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y457:
+    baslik: ".RDATA METADATA-SIYIRMA ANALİZİ"
+    kanit: "V476-4"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y458:
+    baslik: "KOPYASIZ FULLUNPACK KURALI"
+    kanit: "V476-4"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
 ozet:
   aracta: 14
   belge: 13
-  arşiv: 418
+  arşiv: 422

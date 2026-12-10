@@ -72,3 +72,17 @@ siwvid.sys/iceext.sys/syser.sys (SoftICE) · wine_get_version · Nt* syscall'lar
 - test_altin.py içinde: MOB .rdata'da 9 DLL adı bulunmalı (ntdll dâhil);
   SING .UzA0'da sbiedll bulunmalı; SING .UzA1 dword'ları RVA aralığında.
 - test_fikstur.py: Mod B roundtrip — düz metni Y17 ile şifrele → saldırı → key geri.
+
+
+## 5. V476 — .idata yapı-haritası (Y455)
+
+Paketli-decode .idata, özgün yapının AYNI konumlarında şifreli akış taşır
+(IAT ve OFT dizileri özgün yuva-RVA'larında; NULL sonlandırıcı sıfırları
+şifresiz kalır → akış sınırları dosyadan okunur). İsim/hint tabloları
+sıyrılmıştır (IMGUIM: özgün 173 isim → 1 çöp). 168 yuvadan 5'i
+ŞİFRESİZDİR (özgün nameRVA'nın kendisi). Anahtar-akışı (akış ⊕ özgün):
+Y17-rotl ailesi (16-bit uzay) ve doğrusal (K+i·C) EŞLEŞMEDİ — tablo
+kırığı .Okv çözümleyici tablosuna bağlıdır (H4-2b). Kalıcı-18: paketli
+DD[1] .]9M içinde (0x15e25bc, 0x17c), .x' IAT (0xace000) — her DLL'den
+birer giriş, düz metin. Stub erişim günlüğü (V476-3): koçan stub'ları
+.idata/.x' OKUMAZ — okudukları .Okv içi tablodur (çözümleyici tablo).

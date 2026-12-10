@@ -1,5 +1,15 @@
 # CHANGELOG — vmp394 aracı
 
+## V476 (2026-12-10) — H4-adım-2 keşif dilimi + kopyasız FULLUNPACK
+
+H4-adım-2'nin yapısal keşfi: .idata yapı-haritası (IAT+OFT şifreli
+diziler, sıyrılmış isim tabloları, 5 şifresiz yuva) + anahtar-akışı aile
+testleri (Y17-rotl/doğrusal EŞLEŞMEDİ) + kalıcı-18 (.]9M/.x') + stub
+erişim günlüğü (stub'lar .idata OKUMAZ; çözümleyici tablo .Okv'de) +
+**kopyasız FULLUNPACK** (Y458: özgün dosya üretim yolunda asla) +
+.rdata metadata-sıyırma (Y457: debug/PDB strip, TLS taşıma, safe-SEH).
+Yöntem kataloğu 445 → **449/449** (Y455-Y458). Test 134/134.
+
 ## v0.5.0 — V475 (2026-12-10)
 
 H4 adım-1: **x86-32 alt-küme emülatörü** + belirsizlik-izli çoklu-yol
