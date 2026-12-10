@@ -5939,3 +5939,95 @@ imkânsız kılar (özgün dosya üretim yolunda yoktur).
 - DERS: 'referans' ile 'kaynak' ayrımı ölçülebilir kural olmalıdır:
   kabul ölçümü özgünü OKUR, üretim özgünü OKUMAZ — kuralın kendisi
   kanıttır (denetim: üretim kodunda orj_veri yalnız diff bloğunda).
+
+## YÖNTEM Y459 — DETERMİNİSTİK OKUMA KESTİRİMİ (V477-0)
+Junk'ın gerçek-yol okumasından ayrımı: stub 4 kez koşulür — çağıran
+yazmaçları/yumuşak sayfalar her koşuda FARKLI rastgele. Junk okumaları
+çağıran-yazmaç aritmetiğinden türediği için koşular arası DEĞİŞİR; gerçek
+tablo okumaları koşular arası TEKRARLANIR → kesişim kümesi = deterministik
+okuma seti. IMGUIM ölçümü: her koçan stub'ı tam 1 adet .Okv tablo okuması
+üretir (40 stub → 19 adres; kalan okumaların tamamı junk).
+- DERS: determinizm filtresi 'aynı koşu, farklı tohum' kesişimidir —
+  rastgeleliğin kendisi ölçüm aracıdır (junk = tohum-duyarlı, gerçek =
+  tohum-bağımsız).
+
+## YÖNTEM Y460 — KOÇAN-TABLO PAYLAŞIM KANUNU (V477-0/8)
+Aynı API'nin tüm koçan stub kopyaları AYNI .Okv adresinden AYNI 4-bayt V
+değerini okur (kanıt: _invalid_parameter 9 kopya → 0x445b9f → 0x82a3848d;
+UpdateWindow kopyaları → 0x4a4f51 → 0x5f0a6b3f; fseek kopyaları →
+0xfdc48). V = API-başına kimlik sabiti; yükleme-zamanında çözümleyici
+.OKv[T]'yi API adresiyle YAMALAR, stub T = V + K_junk + sabit ile hedefe
+atlar. Tablo adresleri .Okv içine DAĞINIK yerleştirilmiştir (küme-yok).
+- DERS: 'tablo' bitişik dizi olmak zorunda değil — paylaşılan-okuma
+  kümelemesi dağınık tabloyu da bulur (adres tekrarı = tablo satırı).
+
+## YÖNTEM Y461 — TERMİNAL-DUYARLILIK DELTA TESTİ (V477-3)
+Stub'taki veri akışının kanıtı: tablo değerinin 32 biti tek tek çevrilir,
+terminal hedefindeki değişim ölçülür. MessageBoxA: T = V + K (toplama
+deseni — ödünç-taşıma desenleri: bit3→0xff8, bit7→0xf80, bit11→0x800);
+formül terminal = V + ecx_junk + imm32 (iz: mov edi,[esp+…] → mov
+edi,[edi+ecx*4+…] → lea edi,[edi+ecx+imm32]). Tek başına kimlik kanıtı
+değildir (junk katkısı koşuya bağlı) ama V→terminal akışını kesinler.
+- DERS: belirsiz junk içeren veri akışında BİT-DÜZEYİ扰 pertürbasyon,
+  fonksiyonel bağımlılığı aritmetik-tür düzeyinde sınıflar (xor/add/carry).
+
+## YÖNTEM Y462 — ÇÖZÜMCÜ KAYIT DİZİSİ KEŞFİ (V477-5/8)
+Import korumasının statik deposu: koruyucunun ham bölümünde (.]9M sınıfı)
+12-bayt adımlı kayıt dizisi: `[dw1: DLL-grup-başlığı RVA][dw2: isim-blob
+RVA][dw3: .Okv-T RVA]`. Bulgu zinciri: stub'ın okuduğu T adresleri ham
+bölümde kümeleşir (0xbb1000-0xbb3000, 354 tekil T) → 12-bayt grid →
+~660 kayıt. dw1 yalnız grup İLK kaydında geçerli DLL işaretçisidir
+(sonrakiler düzen-tutamağı); DLL isimleri de aynı şifreyle durur.
+- DERS: koruyucunun kendi çözümleyici verisi korunan bölümlerde DEĞİL,
+  koruyucunun eklediği ham bölümde durur — stub okuma adresleri oraya
+  işaret eden çapalardır.
+
+## YÖNTEM Y463 — KONUMSAL-XOR İSİM ŞİFRESİ (V477-10)
+İsim-blob şifresi: enc[i] = pt[i] ⊕ K(i) — K dosya-başı sabit konumsal
+anahtar-akışı (IMGUIM: 29 54 a9 51 a1 40 7c f3 e0 b9 6a cc 8f …, 43 bayta
+kadar türetildi). Kanıt-1: MessageBoxA/MessageBoxW şifreli önekleri ilk
+10 baytta ÖZDEŞ ('MessageBox'), 11. baytta ayrışır. Kanıt-2: UpdateWindow
+aynı K'yı doğrular. Kanıt-3: _invalid_parameter_noinfo_noreturn (35 bayt)
+tek kayıttan K[0..34] türetir ve çapraz tutarlıdır. K DOSYA-BAŞINA
+özgüdür (MOB/SING/SING2 ile eşleşmez — evrensellik testi negatif).
+- DERS: konumsal-XOR'da aynı-önek plaintext = aynı-önek ciphertext —
+  isim-çiftleri (XxxA/XxxW) şifre yapısını kendiliğinden ifşa eder.
+
+## YÖNTEM Y464 — ÇAPA-OYLAMALI REFERANSSIZ K ÖNYÜKLEMESİ (V477-13)
+Özgün dosya olmadan K türetimi: paketli dosyanın KENDİ düzmetin isimleri
+(]9M'deki yeni-import-dizini DLL adları: 'USER32.dll'… + hint/name
+kayıtları: 'MultiByteToWideChar'… + .Okv'deki CRT grubu: 'MessageBoxA'…)
+× kayıt blob'ları kartezyen çiftlenir; her çift aday-K öneki üretir;
+≥2-FARKLI-isim VE ≥2-FARKLI-blob desteği veren önek kazanır (yanlış
+çiftlerin önek-anlaşması 2^-96). ImgUIM: K[0..11] 8 çapayla kanıtlandı;
+çapa-oylaması (api-ms-win-crt-*.dll başlıkları 26-29 karakter) K'yı 33'e
+taşıdı. Tuzaklar: (a) aynı blob'dan iki isim (FlsSetValue/FlsGetValue
+aynı blob!) sahte destek üretir → farklı-blob şartı; (b) Fls↔Tls gibi
+tek-konum yanılgıları karakter-kümesi puanıyla AYRIŞMAZ ('j'/'A' ikisi de
+geçerli) → kazanan aday OLDUĞU GİBİ kullanılır, konum-yeniden-tarama
+yapılmaz.
+- DERS: referanssız kırma, dosyanın kendi iç-tutarlılığından çapa
+  üretir — koruyucu düzmetin bıraktığı her isim, kalanlarının anahtarıdır.
+
+## YÖNTEM Y465 — İSTATİSTİKSEL K KUYRUK UZATMASI (V477-13)
+Çapa desteğinin bittiği konumdan sonrası: K[j] adayı, j. konumda hâlâ
+isim-devam eden tüm kayıt bloblarınının j. baytını geçerli isim-karakter
+kümesine (A-Za-z0-9_@?$) çeviren değerdir. Kuyruk disiplini: TÜM aday
+baytlar geçerli olmalı (≥%60 değil — sahte kayıtlar gürültüsü kuyruğu
+sürükler; V477'de 0.42/0.52 oranlı sapma ölçüldü). Kalan tek belirsizlik:
+34+ karakter isimler (konum 33+ tek-aile).
+- DERS: istatistiksel uzatmada ölçüt 'çoğunluk geçerli' DEĞİL 'hepsi
+  geçerli'dir — tek yanlış konum sonraki konumların filtresini zehirler
+  (kendini-pekiştiren sapma).
+
+## YÖNTEM Y466 — e8-ATIF PENCERE DÜZELTMESİ (V477-13)
+Koçan e8-girişinin özgün ff-koçanına atfı: VMP yer-değişimi `ff 15/25
+[VA]` (6 bayt) → `push reg + e8 rel32` (6 bayt) — e8, ff konumunun +1'inde
+durur. Eski atıf penceresi (±16) KOMŞU koçanlara atıf ÇALIYORDU: 257
+stub'ın 87'si yanlış API'ye atanmıştı (ardışık CRT-init koçanlarında
+sistemik ofset). Doğru atıf: delta ∈ {-1, 0} (push'lu/push'suz). Düzeltilmiş
+referansla H4-2b ölçümü %65,7 → %99,5'e sıçradı — hata çözümde değil
+ÖLÇÜMDEYDİ.
+- DERS: kabul-referansının kendisi de sınanmalı — 'çözüm hatalı' görünümü,
+  referansın atıf penceresi hatası olabilir; hata kümelenmesi (ardışık
+  e8'lerde kayma) referans-yapısını işaret eder.

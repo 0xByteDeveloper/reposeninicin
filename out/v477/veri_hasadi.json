@@ -1,0 +1,4513 @@
+[
+ {
+  "e8": "0x670c",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x4f1327",
+  "okv_okuma": [],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0x6a75",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x38518f",
+  "okv_okuma": [
+   [
+    "0x445b9f",
+    "0x82a3848d"
+   ]
+  ],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0x6c06",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x3ede91",
+  "okv_okuma": [],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0x6eea",
+  "api": "USER32.dll!AdjustWindowRect",
+  "vm": "0x4b6cd5",
+  "okv_okuma": [
+   [
+    "0x7e781b",
+    "0x51904196"
+   ]
+  ],
+  "oft_slot": "0xe49e8",
+  "oft_deger": "0x70417889",
+  "iat_slot": "0xe424c",
+  "iat_deger": "0xf59cbe08"
+ },
+ {
+  "e8": "0x71b2",
+  "api": "USER32.dll!UpdateWindow",
+  "vm": "0x505b9d",
+  "okv_okuma": [
+   [
+    "0x4a4f51",
+    "0x5f0a6b3f"
+   ]
+  ],
+  "oft_slot": "0xe4a20",
+  "oft_deger": "0x578832a1",
+  "iat_slot": "0xe4284",
+  "iat_deger": "0x45bae1f4"
+ },
+ {
+  "e8": "0x71cd",
+  "api": "USER32.dll!DestroyWindow",
+  "vm": "0x6d2e90",
+  "okv_okuma": [
+   [
+    "0xfbc50",
+    "0x7f1f4d11"
+   ]
+  ],
+  "oft_slot": "0xe4a10",
+  "oft_deger": "0xf3fcf032",
+  "iat_slot": "0xe4274",
+  "iat_deger": "0x84cb248d"
+ },
+ {
+  "e8": "0x7b52",
+  "api": "USER32.dll!GetClientRect",
+  "vm": "0x419452",
+  "okv_okuma": [
+   [
+    "0xe800d",
+    "0xdbab3096"
+   ]
+  ],
+  "oft_slot": "0xe49ec",
+  "oft_deger": "0x67894292",
+  "iat_slot": "0xe4250",
+  "iat_deger": "0x4c3ae03c"
+ },
+ {
+  "e8": "0x7dce",
+  "api": "KERNEL32.dll!GetModuleFileNameA",
+  "vm": "0x376740",
+  "okv_okuma": [
+   [
+    "0x64ecc2",
+    "0xe08bdd2f"
+   ]
+  ],
+  "oft_slot": "0xe48bc",
+  "oft_deger": "0xab2f366b",
+  "iat_slot": "0xe4120",
+  "iat_deger": "0x26df44de"
+ },
+ {
+  "e8": "0x80ba",
+  "api": "KERNEL32.dll!GetFileAttributesA",
+  "vm": "0x78cc60",
+  "okv_okuma": [],
+  "oft_slot": "0xe48c4",
+  "oft_deger": "0x1cd33c47",
+  "iat_slot": "0xe4128",
+  "iat_deger": "0xf23a24df"
+ },
+ {
+  "e8": "0x82d1",
+  "api": "KERNEL32.dll!GetFileAttributesA",
+  "vm": "0x6353a2",
+  "okv_okuma": [
+   [
+    "0x3fc1ec",
+    "0xea014bbb"
+   ]
+  ],
+  "oft_slot": "0xe48c4",
+  "oft_deger": "0x1cd33c47",
+  "iat_slot": "0xe4128",
+  "iat_deger": "0xf23a24df"
+ },
+ {
+  "e8": "0x8333",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x7d73c7",
+  "okv_okuma": [
+   [
+    "0x445b9f",
+    "0x82a3848d"
+   ]
+  ],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0x8a71",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x883a1f",
+  "okv_okuma": [],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0x8c4f",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x401f00",
+  "okv_okuma": [],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0x8dc3",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x5dabde",
+  "okv_okuma": [
+   [
+    "0x445b9f",
+    "0x82a3848d"
+   ]
+  ],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0x8f11",
+  "api": "USER32.dll!CreateWindowExW",
+  "vm": "0x3ab6c7",
+  "okv_okuma": [
+   [
+    "0x56b1ac",
+    "0x93a2cb91"
+   ]
+  ],
+  "oft_slot": "0xe4a0c",
+  "oft_deger": "0x10bd6439",
+  "iat_slot": "0xe4270",
+  "iat_deger": "0xb867cb93"
+ },
+ {
+  "e8": "0x8ffa",
+  "api": "USER32.dll!MessageBoxW",
+  "vm": "0x381a35",
+  "okv_okuma": [
+   [
+    "0xfb13a",
+    "0x9f1244b9"
+   ]
+  ],
+  "oft_slot": "0xe49e4",
+  "oft_deger": "0x42929841",
+  "iat_slot": "0xe4248",
+  "iat_deger": "0xdce5fb42"
+ },
+ {
+  "e8": "0x906d",
+  "api": "USER32.dll!UpdateWindow",
+  "vm": "0x6b014a",
+  "okv_okuma": [
+   [
+    "0x624a60",
+    "0x8d9a48bb"
+   ]
+  ],
+  "oft_slot": "0xe4a20",
+  "oft_deger": "0x578832a1",
+  "iat_slot": "0xe4284",
+  "iat_deger": "0x45bae1f4"
+ },
+ {
+  "e8": "0x9075",
+  "api": "USER32.dll!UpdateWindow",
+  "vm": "0x358c90",
+  "okv_okuma": [
+   [
+    "0x4a4f51",
+    "0x5f0a6b3f"
+   ]
+  ],
+  "oft_slot": "0xe4a20",
+  "oft_deger": "0x578832a1",
+  "iat_slot": "0xe4284",
+  "iat_deger": "0x45bae1f4"
+ },
+ {
+  "e8": "0x9260",
+  "api": "USER32.dll!DispatchMessageW",
+  "vm": "0x7cb1a2",
+  "okv_okuma": [],
+  "oft_slot": "0xe49f4",
+  "oft_deger": "0xf8391e89",
+  "iat_slot": "0xe4258",
+  "iat_deger": "0x151d1de5"
+ },
+ {
+  "e8": "0x93a6",
+  "api": "USER32.dll!PostQuitMessage",
+  "vm": "0x3c0048",
+  "okv_okuma": [
+   [
+    "0xfb108",
+    "0x702d586"
+   ]
+  ],
+  "oft_slot": "0xe4a00",
+  "oft_deger": "0x12e79289",
+  "iat_slot": "0xe4264",
+  "iat_deger": "0xfa241471"
+ },
+ {
+  "e8": "0x951d",
+  "api": "USER32.dll!ShowWindow",
+  "vm": "0x1505c3",
+  "okv_okuma": [
+   [
+    "0x624a60",
+    "0x8d9a48bb"
+   ]
+  ],
+  "oft_slot": "0xe4a14",
+  "oft_deger": "0xb2edece8",
+  "iat_slot": "0xe4278",
+  "iat_deger": "0xb2f9957c"
+ },
+ {
+  "e8": "0x95eb",
+  "api": "USER32.dll!DestroyWindow",
+  "vm": "0x44fe4c",
+  "okv_okuma": [],
+  "oft_slot": "0xe4a10",
+  "oft_deger": "0xf3fcf032",
+  "iat_slot": "0xe4274",
+  "iat_deger": "0x84cb248d"
+ },
+ {
+  "e8": "0x973b",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x86114d",
+  "okv_okuma": [
+   [
+    "0x445b9f",
+    "0x82a3848d"
+   ]
+  ],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0x9adc",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x571228",
+  "okv_okuma": [
+   [
+    "0x445b9f",
+    "0x82a3848d"
+   ]
+  ],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0x9cac",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x5b3259",
+  "okv_okuma": [
+   [
+    "0x445b9f",
+    "0x82a3848d"
+   ]
+  ],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0xa18e",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x44dd32",
+  "okv_okuma": [
+   [
+    "0x445b9f",
+    "0x82a3848d"
+   ]
+  ],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0xa224",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x6b40fd",
+  "okv_okuma": [
+   [
+    "0x445b9f",
+    "0x82a3848d"
+   ]
+  ],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0xa6fd",
+  "api": "USER32.dll!MessageBoxA",
+  "vm": "0x3cc093",
+  "okv_okuma": [
+   [
+    "0x6a6fdd",
+    "0x9899a98a"
+   ]
+  ],
+  "oft_slot": "0xe49dc",
+  "oft_deger": "0x60b10a89",
+  "iat_slot": "0xe4240",
+  "iat_deger": "0x62bef767"
+ },
+ {
+  "e8": "0xa729",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x5a4a56",
+  "okv_okuma": [
+   [
+    "0x445b9f",
+    "0x82a3848d"
+   ]
+  ],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0xab71",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x89ce89",
+  "okv_okuma": [
+   [
+    "0x445b9f",
+    "0x82a3848d"
+   ]
+  ],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0xabbf",
+  "api": "USER32.dll!MessageBoxA",
+  "vm": "0x5e0ccd",
+  "okv_okuma": [],
+  "oft_slot": "0xe49dc",
+  "oft_deger": "0x60b10a89",
+  "iat_slot": "0xe4240",
+  "iat_deger": "0x62bef767"
+ },
+ {
+  "e8": "0xb670",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "vm": "0x451357",
+  "okv_okuma": [
+   [
+    "0x3ec8f7",
+    "0x6623228b"
+   ]
+  ],
+  "oft_slot": "0xe4c94",
+  "oft_deger": "0x5232b1e9",
+  "iat_slot": "0xe44f8",
+  "iat_deger": "0xd9b6059d"
+ },
+ {
+  "e8": "0xb6b7",
+  "api": "api-ms-win-crt-heap-l1-1-0.dll!free",
+  "vm": "0x551f10",
+  "okv_okuma": [
+   [
+    "0x108270",
+    "0xd8300205"
+   ]
+  ],
+  "oft_slot": "0xe4b2c",
+  "oft_deger": "0x85a1f096",
+  "iat_slot": "0xe4390",
+  "iat_deger": "0xf93fedc8"
+ },
+ {
+  "e8": "0xdc3a",
+  "api": "api-ms-win-crt-string-l1-1-0.dll!strncpy",
+  "vm": "0x6e7a9e",
+  "okv_okuma": [
+   [
+    "0x4bbf8e",
+    "0x1ba7af14"
+   ]
+  ],
+  "oft_slot": "0xe4cf0",
+  "oft_deger": "0xd56ae143",
+  "iat_slot": "0xe4554",
+  "iat_deger": "0x4e56789b"
+ },
+ {
+  "e8": "0x204aa",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fflush",
+  "vm": "0x66f1f9",
+  "okv_okuma": [
+   [
+    "0x7900ff",
+    "0x9e9a9e86"
+   ]
+  ],
+  "oft_slot": "0xe4cb0",
+  "oft_deger": "0x573b6bd7",
+  "iat_slot": "0xe4514",
+  "iat_deger": "0x31649c1e"
+ },
+ {
+  "e8": "0x285a1",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "vm": "0x406e8c",
+  "okv_okuma": [
+   [
+    "0xfdc48",
+    "0x3285c0a1"
+   ]
+  ],
+  "oft_slot": "0xe4ca8",
+  "oft_deger": "0x8592ab5b",
+  "iat_slot": "0xe450c",
+  "iat_deger": "0x70d6e6b5"
+ },
+ {
+  "e8": "0x285c0",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "vm": "0x3ee96f",
+  "okv_okuma": [
+   [
+    "0xfdc48",
+    "0x3285c0a1"
+   ]
+  ],
+  "oft_slot": "0xe4ca8",
+  "oft_deger": "0x8592ab5b",
+  "iat_slot": "0xe450c",
+  "iat_deger": "0x70d6e6b5"
+ },
+ {
+  "e8": "0x28669",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "vm": "0x3f715a",
+  "okv_okuma": [
+   [
+    "0x4a9dd4",
+    "0x50005554"
+   ]
+  ],
+  "oft_slot": "0xe4ca8",
+  "oft_deger": "0x8592ab5b",
+  "iat_slot": "0xe450c",
+  "iat_deger": "0x70d6e6b5"
+ },
+ {
+  "e8": "0x2868b",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "vm": "0x489190",
+  "okv_okuma": [],
+  "oft_slot": "0xe4ca8",
+  "oft_deger": "0x8592ab5b",
+  "iat_slot": "0xe450c",
+  "iat_deger": "0x70d6e6b5"
+ },
+ {
+  "e8": "0x286b1",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fread",
+  "vm": "0x50f59c",
+  "okv_okuma": [
+   [
+    "0x74ca18",
+    "0xcc85bb28"
+   ]
+  ],
+  "oft_slot": "0xe4cac",
+  "oft_deger": "0xa86f8d25",
+  "iat_slot": "0xe4510",
+  "iat_deger": "0xca3cbb94"
+ },
+ {
+  "e8": "0x2882e",
+  "api": "KERNEL32.dll!MultiByteToWideChar",
+  "vm": "0x676670",
+  "okv_okuma": [
+   [
+    "0x5dd82d",
+    "0xd5109da3"
+   ]
+  ],
+  "oft_slot": "0xe4840",
+  "oft_deger": "0x82d0642b",
+  "iat_slot": "0xe40a4",
+  "iat_deger": "0xcc5ed0f9"
+ },
+ {
+  "e8": "0x2884a",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!_wfopen",
+  "vm": "0x854790",
+  "okv_okuma": [],
+  "oft_slot": "0xe4cb8",
+  "oft_deger": "0xdae51560",
+  "iat_slot": "0xe451c",
+  "iat_deger": "0x6c7baa8b"
+ },
+ {
+  "e8": "0x28851",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!_wfopen",
+  "vm": "0x6053c4",
+  "okv_okuma": [
+   [
+    "0x38e540",
+    "0x3117949f"
+   ]
+  ],
+  "oft_slot": "0xe4cb8",
+  "oft_deger": "0xdae51560",
+  "iat_slot": "0xe451c",
+  "iat_deger": "0x6c7baa8b"
+ },
+ {
+  "e8": "0x289a0",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fwrite",
+  "vm": "0x3c2920",
+  "okv_okuma": [
+   [
+    "0x7a71a7",
+    "0x1290bf27"
+   ]
+  ],
+  "oft_slot": "0xe4ca0",
+  "oft_deger": "0x9d57de6a",
+  "iat_slot": "0xe4504",
+  "iat_deger": "0xf9dbc567"
+ },
+ {
+  "e8": "0x289e5",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "vm": "0x50e1b5",
+  "okv_okuma": [
+   [
+    "0x3ec8f7",
+    "0x6623228b"
+   ]
+  ],
+  "oft_slot": "0xe4c94",
+  "oft_deger": "0x5232b1e9",
+  "iat_slot": "0xe44f8",
+  "iat_deger": "0xd9b6059d"
+ },
+ {
+  "e8": "0x28adf",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "vm": "0x4ab09b",
+  "okv_okuma": [
+   [
+    "0x3ec8f7",
+    "0x6623228b"
+   ]
+  ],
+  "oft_slot": "0xe4c94",
+  "oft_deger": "0x5232b1e9",
+  "iat_slot": "0xe44f8",
+  "iat_deger": "0xd9b6059d"
+ },
+ {
+  "e8": "0x28c39",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "vm": "0x71db05",
+  "okv_okuma": [
+   [
+    "0x3ec8f7",
+    "0x6623228b"
+   ]
+  ],
+  "oft_slot": "0xe4c94",
+  "oft_deger": "0x5232b1e9",
+  "iat_slot": "0xe44f8",
+  "iat_deger": "0xd9b6059d"
+ },
+ {
+  "e8": "0x28cf3",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "vm": "0x61bfe4",
+  "okv_okuma": [
+   [
+    "0x3ec8f7",
+    "0x6623228b"
+   ]
+  ],
+  "oft_slot": "0xe4c94",
+  "oft_deger": "0x5232b1e9",
+  "iat_slot": "0xe44f8",
+  "iat_deger": "0xd9b6059d"
+ },
+ {
+  "e8": "0x2a0ea",
+  "api": "api-ms-win-crt-string-l1-1-0.dll!strncpy",
+  "vm": "0x429b4f",
+  "okv_okuma": [],
+  "oft_slot": "0xe4cf0",
+  "oft_deger": "0xd56ae143",
+  "iat_slot": "0xe4554",
+  "iat_deger": "0x4e56789b"
+ },
+ {
+  "e8": "0x2e3d9",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "vm": "0x487630",
+  "okv_okuma": [],
+  "oft_slot": "0xe4ca8",
+  "oft_deger": "0x8592ab5b",
+  "iat_slot": "0xe450c",
+  "iat_deger": "0x70d6e6b5"
+ },
+ {
+  "e8": "0x2e3f7",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "vm": "0x8fcd3b",
+  "okv_okuma": [
+   [
+    "0xfdc48",
+    "0x3285c0a1"
+   ]
+  ],
+  "oft_slot": "0xe4ca8",
+  "oft_deger": "0x8592ab5b",
+  "iat_slot": "0xe450c",
+  "iat_deger": "0x70d6e6b5"
+ },
+ {
+  "e8": "0x2e419",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fread",
+  "vm": "0x43139d",
+  "okv_okuma": [
+   [
+    "0x74ca18",
+    "0xcc85bb28"
+   ]
+  ],
+  "oft_slot": "0xe4cac",
+  "oft_deger": "0xa86f8d25",
+  "iat_slot": "0xe4510",
+  "iat_deger": "0xca3cbb94"
+ },
+ {
+  "e8": "0x2ebce",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fflush",
+  "vm": "0x43a5d4",
+  "okv_okuma": [
+   [
+    "0x7900ff",
+    "0x9e9a9e86"
+   ]
+  ],
+  "oft_slot": "0xe4cb0",
+  "oft_deger": "0x573b6bd7",
+  "iat_slot": "0xe4514",
+  "iat_deger": "0x31649c1e"
+ },
+ {
+  "e8": "0x2efc8",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fwrite",
+  "vm": "0x5d1a6a",
+  "okv_okuma": [
+   [
+    "0x7a71a7",
+    "0x1290bf27"
+   ]
+  ],
+  "oft_slot": "0xe4ca0",
+  "oft_deger": "0x9d57de6a",
+  "iat_slot": "0xe4504",
+  "iat_deger": "0xf9dbc567"
+ },
+ {
+  "e8": "0x2f150",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__acrt_iob_func",
+  "vm": "0x3feaf5",
+  "okv_okuma": [
+   [
+    "0x3d6d6a",
+    "0x1a062e81"
+   ]
+  ],
+  "oft_slot": "0xe4c90",
+  "oft_deger": "0x45436767",
+  "iat_slot": "0xe44f4",
+  "iat_deger": "0xc6540882"
+ },
+ {
+  "e8": "0x34d0d",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!ftell",
+  "vm": "0x97aa4c",
+  "okv_okuma": [
+   [
+    "0x58ff5e",
+    "0x72a6142d"
+   ]
+  ],
+  "oft_slot": "0xe4ca4",
+  "oft_deger": "0xc8033524",
+  "iat_slot": "0xe4508",
+  "iat_deger": "0x87f4abb5"
+ },
+ {
+  "e8": "0x34d26",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "vm": "0x4416ce",
+  "okv_okuma": [
+   [
+    "0xfdc48",
+    "0x3285c0a1"
+   ]
+  ],
+  "oft_slot": "0xe4ca8",
+  "oft_deger": "0x8592ab5b",
+  "iat_slot": "0xe450c",
+  "iat_deger": "0x70d6e6b5"
+ },
+ {
+  "e8": "0x34d38",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!ftell",
+  "vm": "0x523568",
+  "okv_okuma": [
+   [
+    "0x58ff5e",
+    "0x72a6142d"
+   ]
+  ],
+  "oft_slot": "0xe4ca4",
+  "oft_deger": "0xc8033524",
+  "iat_slot": "0xe4508",
+  "iat_deger": "0x87f4abb5"
+ },
+ {
+  "e8": "0x34d53",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "vm": "0x60c24f",
+  "okv_okuma": [],
+  "oft_slot": "0xe4ca8",
+  "oft_deger": "0x8592ab5b",
+  "iat_slot": "0xe450c",
+  "iat_deger": "0x70d6e6b5"
+ },
+ {
+  "e8": "0x34d82",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fread",
+  "vm": "0x5090b7",
+  "okv_okuma": [
+   [
+    "0x74ca18",
+    "0xcc85bb28"
+   ]
+  ],
+  "oft_slot": "0xe4cac",
+  "oft_deger": "0xa86f8d25",
+  "iat_slot": "0xe4510",
+  "iat_deger": "0xca3cbb94"
+ },
+ {
+  "e8": "0x34e2f",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fwrite",
+  "vm": "0xa461c7",
+  "okv_okuma": [
+   [
+    "0x7a71a7",
+    "0x1290bf27"
+   ]
+  ],
+  "oft_slot": "0xe4ca0",
+  "oft_deger": "0x9d57de6a",
+  "iat_slot": "0xe4504",
+  "iat_deger": "0xf9dbc567"
+ },
+ {
+  "e8": "0x37677",
+  "api": "USER32.dll!CloseClipboard",
+  "vm": "0x12564a",
+  "okv_okuma": [
+   [
+    "0x37f163",
+    "0x9976507"
+   ]
+  ],
+  "oft_slot": "0xe49d4",
+  "oft_deger": "0x61098ca8",
+  "iat_slot": "0xe4238",
+  "iat_deger": "0xf459ddac"
+ },
+ {
+  "e8": "0x37684",
+  "api": "KERNEL32.dll!GlobalLock",
+  "vm": "0x4c6393",
+  "okv_okuma": [
+   [
+    "0x3a1412",
+    "0x20bbc281"
+   ]
+  ],
+  "oft_slot": "0xe4874",
+  "oft_deger": "0x2fa09ca4",
+  "iat_slot": "0xe40d8",
+  "iat_deger": "0x5d0f3053"
+ },
+ {
+  "e8": "0x376d2",
+  "api": "KERNEL32.dll!WideCharToMultiByte",
+  "vm": "0xa3a4db",
+  "okv_okuma": [
+   [
+    "0x6b1ec6",
+    "0xed25c12c"
+   ]
+  ],
+  "oft_slot": "0xe4844",
+  "oft_deger": "0xf4ff721",
+  "iat_slot": "0xe40a8",
+  "iat_deger": "0x3c919080"
+ },
+ {
+  "e8": "0x376dc",
+  "api": "USER32.dll!CloseClipboard",
+  "vm": "0x3c667f",
+  "okv_okuma": [
+   [
+    "0x7752bf",
+    "0x53864b1e"
+   ]
+  ],
+  "oft_slot": "0xe49d4",
+  "oft_deger": "0x61098ca8",
+  "iat_slot": "0xe4238",
+  "iat_deger": "0xf459ddac"
+ },
+ {
+  "e8": "0x376e2",
+  "api": "USER32.dll!CloseClipboard",
+  "vm": "0x67706a",
+  "okv_okuma": [
+   [
+    "0x37f163",
+    "0x9976507"
+   ]
+  ],
+  "oft_slot": "0xe49d4",
+  "oft_deger": "0x61098ca8",
+  "iat_slot": "0xe4238",
+  "iat_deger": "0xf459ddac"
+ },
+ {
+  "e8": "0x37744",
+  "api": "SHELL32.dll!ShellExecuteA",
+  "vm": "0x3b2bad",
+  "okv_okuma": [
+   [
+    "0xab7c50",
+    "0x17b2be96"
+   ]
+  ],
+  "oft_slot": "0xe4954",
+  "oft_deger": "0xa569179d",
+  "iat_slot": "0xe41b8",
+  "iat_deger": "0xc94005c4"
+ },
+ {
+  "e8": "0x37767",
+  "api": "USER32.dll!OpenClipboard",
+  "vm": "0x4b89f3",
+  "okv_okuma": [
+   [
+    "0x97d1d5",
+    "0x62b5fe33"
+   ]
+  ],
+  "oft_slot": "0xe49d8",
+  "oft_deger": "0x42923859",
+  "iat_slot": "0xe423c",
+  "iat_deger": "0xc2c29293"
+ },
+ {
+  "e8": "0x37782",
+  "api": "KERNEL32.dll!MultiByteToWideChar",
+  "vm": "0x4c1118",
+  "okv_okuma": [
+   [
+    "0x5dd82d",
+    "0xd5109da3"
+   ]
+  ],
+  "oft_slot": "0xe4840",
+  "oft_deger": "0x82d0642b",
+  "iat_slot": "0xe40a4",
+  "iat_deger": "0xcc5ed0f9"
+ },
+ {
+  "e8": "0x37791",
+  "api": "KERNEL32.dll!GlobalAlloc",
+  "vm": "0x46ed83",
+  "okv_okuma": [
+   [
+    "0x51175f",
+    "0x9ab006bf"
+   ]
+  ],
+  "oft_slot": "0xe48b8",
+  "oft_deger": "0x42af58f3",
+  "iat_slot": "0xe411c",
+  "iat_deger": "0xccbfcedc"
+ },
+ {
+  "e8": "0x3779d",
+  "api": "KERNEL32.dll!GlobalLock",
+  "vm": "0x36d3c4",
+  "okv_okuma": [],
+  "oft_slot": "0xe4874",
+  "oft_deger": "0x2fa09ca4",
+  "iat_slot": "0xe40d8",
+  "iat_deger": "0x5d0f3053"
+ },
+ {
+  "e8": "0x377b4",
+  "api": "KERNEL32.dll!GlobalUnlock",
+  "vm": "0x895222",
+  "okv_okuma": [
+   [
+    "0x5dd82d",
+    "0xd5109da3"
+   ]
+  ],
+  "oft_slot": "0xe48b4",
+  "oft_deger": "0x105b7089",
+  "iat_slot": "0xe4118",
+  "iat_deger": "0x6f1fd554"
+ },
+ {
+  "e8": "0x377ba",
+  "api": "USER32.dll!EmptyClipboard",
+  "vm": "0x546cab",
+  "okv_okuma": [],
+  "oft_slot": "0xe49b4",
+  "oft_deger": "0x97c25487",
+  "iat_slot": "0xe4218",
+  "iat_deger": "0x355e688"
+ },
+ {
+  "e8": "0x377ca",
+  "api": "USER32.dll!SetClipboardData",
+  "vm": "0x47e14c",
+  "okv_okuma": [
+   [
+    "0x43a099",
+    "0xa855e13"
+   ],
+   [
+    "0x559ff2",
+    "0xf"
+   ],
+   [
+    "0x559ff3",
+    "0xb7"
+   ],
+   [
+    "0x559ff4",
+    "0xea"
+   ],
+   [
+    "0x559ff5",
+    "0x53"
+   ],
+   [
+    "0x559ff6",
+    "0xe8"
+   ],
+   [
+    "0x559ff7",
+    "0x17"
+   ],
+   [
+    "0x559ff8",
+    "0x38"
+   ],
+   [
+    "0x559ff9",
+    "0xf4"
+   ],
+   [
+    "0x559ffa",
+    "0xff"
+   ],
+   [
+    "0x559ffb",
+    "0xf7"
+   ],
+   [
+    "0x559ffc",
+    "0xd8"
+   ],
+   [
+    "0x559ffd",
+    "0x66"
+   ],
+   [
+    "0x559ffe",
+    "0xd3"
+   ],
+   [
+    "0x559fff",
+    "0xe9"
+   ],
+   [
+    "0x55a000",
+    "0x48"
+   ],
+   [
+    "0x55a001",
+    "0x66"
+   ],
+   [
+    "0x55a002",
+    "0x33"
+   ],
+   [
+    "0x55a003",
+    "0xc9"
+   ],
+   [
+    "0x55a004",
+    "0x66"
+   ],
+   [
+    "0x55a005",
+    "0xc1"
+   ]
+  ],
+  "oft_slot": "0xe49d0",
+  "oft_deger": "0x66015205",
+  "iat_slot": "0xe4234",
+  "iat_deger": "0xedf9bf8"
+ },
+ {
+  "e8": "0x377d4",
+  "api": "USER32.dll!CloseClipboard",
+  "vm": "0x669073",
+  "okv_okuma": [
+   [
+    "0xa5d4b5",
+    "0xa0335a82"
+   ]
+  ],
+  "oft_slot": "0xe49d4",
+  "oft_deger": "0x61098ca8",
+  "iat_slot": "0xe4238",
+  "iat_deger": "0xf459ddac"
+ },
+ {
+  "e8": "0x3c5d8",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fwrite",
+  "vm": "0x6a2cf5",
+  "okv_okuma": [
+   [
+    "0x7a71a7",
+    "0x1290bf27"
+   ]
+  ],
+  "oft_slot": "0xe4ca0",
+  "oft_deger": "0x9d57de6a",
+  "iat_slot": "0xe4504",
+  "iat_deger": "0xf9dbc567"
+ },
+ {
+  "e8": "0x3dc89",
+  "api": "api-ms-win-crt-string-l1-1-0.dll!strncpy",
+  "vm": "0x54c0b4",
+  "okv_okuma": [
+   [
+    "0x4bbf8e",
+    "0x1ba7af14"
+   ]
+  ],
+  "oft_slot": "0xe4cf0",
+  "oft_deger": "0xd56ae143",
+  "iat_slot": "0xe4554",
+  "iat_deger": "0x4e56789b"
+ },
+ {
+  "e8": "0x42684",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "vm": "0x7de148",
+  "okv_okuma": [
+   [
+    "0x43353b",
+    "0xc9af191f"
+   ]
+  ],
+  "oft_slot": "0xe4d24",
+  "oft_deger": "0xd968b76d",
+  "iat_slot": "0xe4588",
+  "iat_deger": "0xaade3e6b"
+ },
+ {
+  "e8": "0x431e1",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fwrite",
+  "vm": "0x6fe532",
+  "okv_okuma": [],
+  "oft_slot": "0xe4ca0",
+  "oft_deger": "0x9d57de6a",
+  "iat_slot": "0xe4504",
+  "iat_deger": "0xf9dbc567"
+ },
+ {
+  "e8": "0x4c3c8",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "vm": "0x54f326",
+  "okv_okuma": [
+   [
+    "0x3ec8f7",
+    "0x6623228b"
+   ]
+  ],
+  "oft_slot": "0xe4c94",
+  "oft_deger": "0x5232b1e9",
+  "iat_slot": "0xe44f8",
+  "iat_deger": "0xd9b6059d"
+ },
+ {
+  "e8": "0x4c485",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "vm": "0x6b07f4",
+  "okv_okuma": [
+   [
+    "0x3ec8f7",
+    "0x6623228b"
+   ]
+  ],
+  "oft_slot": "0xe4c94",
+  "oft_deger": "0x5232b1e9",
+  "iat_slot": "0xe44f8",
+  "iat_deger": "0xd9b6059d"
+ },
+ {
+  "e8": "0x4e9ba",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__acrt_iob_func",
+  "vm": "0x42d6a4",
+  "okv_okuma": [
+   [
+    "0x3d6d6a",
+    "0x1a062e81"
+   ]
+  ],
+  "oft_slot": "0xe4c90",
+  "oft_deger": "0x45436767",
+  "iat_slot": "0xe44f4",
+  "iat_deger": "0xc6540882"
+ },
+ {
+  "e8": "0x4e9d5",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vfprintf",
+  "vm": "0x64d3be",
+  "okv_okuma": [],
+  "oft_slot": "0xe4c9c",
+  "oft_deger": "0x71bb27d2",
+  "iat_slot": "0xe4500",
+  "iat_deger": "0xcd15d5a4"
+ },
+ {
+  "e8": "0x4ea0c",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsscanf",
+  "vm": "0x7fe445",
+  "okv_okuma": [
+   [
+    "0xe8156",
+    "0x9030ee1a"
+   ]
+  ],
+  "oft_slot": "0xe4c98",
+  "oft_deger": "0x1d8b2d77",
+  "iat_slot": "0xe44fc",
+  "iat_deger": "0xd875efc"
+ },
+ {
+  "e8": "0x69618",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "vm": "0x56c7c9",
+  "okv_okuma": [],
+  "oft_slot": "0xe4d24",
+  "oft_deger": "0xd968b76d",
+  "iat_slot": "0xe4588",
+  "iat_deger": "0xaade3e6b"
+ },
+ {
+  "e8": "0x6973b",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "vm": "0x6ddc0f",
+  "okv_okuma": [
+   [
+    "0x43353b",
+    "0xc9af191f"
+   ]
+  ],
+  "oft_slot": "0xe4d24",
+  "oft_deger": "0xd968b76d",
+  "iat_slot": "0xe4588",
+  "iat_deger": "0xaade3e6b"
+ },
+ {
+  "e8": "0x7e58b",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "vm": "0x37d25a",
+  "okv_okuma": [
+   [
+    "0xa782a2",
+    "0xa52feda3"
+   ]
+  ],
+  "oft_slot": "0xe4af0",
+  "oft_deger": "0xec8cf2b3",
+  "iat_slot": "0xe4354",
+  "iat_deger": "0x5e57dab"
+ },
+ {
+  "e8": "0x7e68b",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "vm": "0x6b8266",
+  "okv_okuma": [
+   [
+    "0xa782a2",
+    "0xa52feda3"
+   ]
+  ],
+  "oft_slot": "0xe4af0",
+  "oft_deger": "0xec8cf2b3",
+  "iat_slot": "0xe4354",
+  "iat_deger": "0x5e57dab"
+ },
+ {
+  "e8": "0x7e7a8",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "vm": "0x38b32f",
+  "okv_okuma": [],
+  "oft_slot": "0xe4af0",
+  "oft_deger": "0xec8cf2b3",
+  "iat_slot": "0xe4354",
+  "iat_deger": "0x5e57dab"
+ },
+ {
+  "e8": "0x7e8b8",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "vm": "0xab6747",
+  "okv_okuma": [
+   [
+    "0xa782a2",
+    "0xa52feda3"
+   ]
+  ],
+  "oft_slot": "0xe4af0",
+  "oft_deger": "0xec8cf2b3",
+  "iat_slot": "0xe4354",
+  "iat_deger": "0x5e57dab"
+ },
+ {
+  "e8": "0x7e9c7",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "vm": "0x4ec881",
+  "okv_okuma": [
+   [
+    "0xa782a2",
+    "0xa52feda3"
+   ]
+  ],
+  "oft_slot": "0xe4af0",
+  "oft_deger": "0xec8cf2b3",
+  "iat_slot": "0xe4354",
+  "iat_deger": "0x5e57dab"
+ },
+ {
+  "e8": "0x7eae8",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "vm": "0x35aedb",
+  "okv_okuma": [
+   [
+    "0xa782a2",
+    "0xa52feda3"
+   ]
+  ],
+  "oft_slot": "0xe4af0",
+  "oft_deger": "0xec8cf2b3",
+  "iat_slot": "0xe4354",
+  "iat_deger": "0x5e57dab"
+ },
+ {
+  "e8": "0x95be9",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "vm": "0x74f14c",
+  "okv_okuma": [
+   [
+    "0x43353b",
+    "0xc9af191f"
+   ]
+  ],
+  "oft_slot": "0xe4d24",
+  "oft_deger": "0xd968b76d",
+  "iat_slot": "0xe4588",
+  "iat_deger": "0xaade3e6b"
+ },
+ {
+  "e8": "0x984fc",
+  "api": "api-ms-win-crt-string-l1-1-0.dll!strncmp",
+  "vm": "0x50fb47",
+  "okv_okuma": [
+   [
+    "0x548ca8",
+    "0xa00cea8"
+   ]
+  ],
+  "oft_slot": "0xe4cf4",
+  "oft_deger": "0x97374aed",
+  "iat_slot": "0xe4558",
+  "iat_deger": "0xd96212e5"
+ },
+ {
+  "e8": "0xa1f95",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "vm": "0x653353",
+  "okv_okuma": [
+   [
+    "0x43353b",
+    "0xc9af191f"
+   ]
+  ],
+  "oft_slot": "0xe4d24",
+  "oft_deger": "0xd968b76d",
+  "iat_slot": "0xe4588",
+  "iat_deger": "0xaade3e6b"
+ },
+ {
+  "e8": "0xa3a12",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "vm": "0x69e3b6",
+  "okv_okuma": [
+   [
+    "0x43353b",
+    "0xc9af191f"
+   ]
+  ],
+  "oft_slot": "0xe4d24",
+  "oft_deger": "0xd968b76d",
+  "iat_slot": "0xe4588",
+  "iat_deger": "0xaade3e6b"
+ },
+ {
+  "e8": "0xae0c0",
+  "api": "dwmapi.dll!DwmIsCompositionEnabled",
+  "vm": "0x581856",
+  "okv_okuma": [
+   [
+    "0x50d17f",
+    "0xe20c6daf"
+   ]
+  ],
+  "oft_slot": "0xe4d8c",
+  "oft_deger": "0x1d6f8edd",
+  "iat_slot": "0xe45f0",
+  "iat_deger": "0xda759b56"
+ },
+ {
+  "e8": "0xae0f2",
+  "api": "dwmapi.dll!DwmGetColorizationColor",
+  "vm": "0x6dd21f",
+  "okv_okuma": [
+   [
+    "0x74cfc5",
+    "0x232a38be"
+   ]
+  ],
+  "oft_slot": "0xe4d88",
+  "oft_deger": "0xc3d4f82e",
+  "iat_slot": "0xe45ec",
+  "iat_deger": "0xa5a47a0a"
+ },
+ {
+  "e8": "0xae118",
+  "api": "dwmapi.dll!DwmEnableBlurBehindWindow",
+  "vm": "0x4d8423",
+  "okv_okuma": [
+   [
+    "0x4664a9",
+    "0x5e9ce5a8"
+   ]
+  ],
+  "oft_slot": "0xe4d84",
+  "oft_deger": "0xcf678e5e",
+  "iat_slot": "0xe45e8",
+  "iat_deger": "0x7f146592"
+ },
+ {
+  "e8": "0xae159",
+  "api": "GDI32.dll!DeleteObject",
+  "vm": "0x44a59a",
+  "okv_okuma": [
+   [
+    "0x47f06a",
+    "0x70ae4d93"
+   ]
+  ],
+  "oft_slot": "0xe47d4",
+  "oft_deger": "0x533042e6",
+  "iat_slot": "0xe4038",
+  "iat_deger": "0xb51f03d3"
+ },
+ {
+  "e8": "0xae21b",
+  "api": "KERNEL32.dll!GetProcAddress",
+  "vm": "0x5441c2",
+  "okv_okuma": [
+   [
+    "0xfeb4e",
+    "0xef24c1b2"
+   ]
+  ],
+  "oft_slot": "0xe485c",
+  "oft_deger": "0x9e67ca0e",
+  "iat_slot": "0xe40c0",
+  "iat_deger": "0x80e16d5a"
+ },
+ {
+  "e8": "0xae287",
+  "api": "KERNEL32.dll!LoadLibraryA",
+  "vm": "0x7139b5",
+  "okv_okuma": [
+   [
+    "0x385625",
+    "0xd431c9b5"
+   ]
+  ],
+  "oft_slot": "0xe4860",
+  "oft_deger": "0xb31aa221",
+  "iat_slot": "0xe40c4",
+  "iat_deger": "0xf0b07af8"
+ },
+ {
+  "e8": "0xae35d",
+  "api": "KERNEL32.dll!GetProcAddress",
+  "vm": "0x530c2f",
+  "okv_okuma": [
+   [
+    "0xfeb4e",
+    "0xef24c1b2"
+   ]
+  ],
+  "oft_slot": "0xe485c",
+  "oft_deger": "0x9e67ca0e",
+  "iat_slot": "0xe40c0",
+  "iat_deger": "0x80e16d5a"
+ },
+ {
+  "e8": "0xae39e",
+  "api": "USER32.dll!GetDC",
+  "vm": "0x3e5a62",
+  "okv_okuma": [
+   [
+    "0x389626",
+    "0xbe81ac81"
+   ]
+  ],
+  "oft_slot": "0xe499c",
+  "oft_deger": "0x426a97d6",
+  "iat_slot": "0xe4200",
+  "iat_deger": "0x119b4c33"
+ },
+ {
+  "e8": "0xae432",
+  "api": "KERNEL32.dll!LoadLibraryA",
+  "vm": "0x4f26b7",
+  "okv_okuma": [
+   [
+    "0x385625",
+    "0xd431c9b5"
+   ]
+  ],
+  "oft_slot": "0xe4860",
+  "oft_deger": "0xb31aa221",
+  "iat_slot": "0xe40c4",
+  "iat_deger": "0xf0b07af8"
+ },
+ {
+  "e8": "0xae513",
+  "api": "KERNEL32.dll!GetProcAddress",
+  "vm": "0x8d13ab",
+  "okv_okuma": [
+   [
+    "0xfeb4e",
+    "0xef24c1b2"
+   ]
+  ],
+  "oft_slot": "0xe485c",
+  "oft_deger": "0x9e67ca0e",
+  "iat_slot": "0xe40c0",
+  "iat_deger": "0x80e16d5a"
+ },
+ {
+  "e8": "0xae583",
+  "api": "USER32.dll!GetDC",
+  "vm": "0x4246c2",
+  "okv_okuma": [
+   [
+    "0x389626",
+    "0xbe81ac81"
+   ]
+  ],
+  "oft_slot": "0xe499c",
+  "oft_deger": "0x426a97d6",
+  "iat_slot": "0xe4200",
+  "iat_deger": "0x119b4c33"
+ },
+ {
+  "e8": "0xae58d",
+  "api": "GDI32.dll!GetDeviceCaps",
+  "vm": "0xa4b79e",
+  "okv_okuma": [],
+  "oft_slot": "0xe47cc",
+  "oft_deger": "0xfce4fe0e",
+  "iat_slot": "0xe4030",
+  "iat_deger": "0x9c8a057e"
+ },
+ {
+  "e8": "0xae5c3",
+  "api": "USER32.dll!ReleaseDC",
+  "vm": "0x84b7fb",
+  "okv_okuma": [
+   [
+    "0xfb541",
+    "0x79229e26"
+   ]
+  ],
+  "oft_slot": "0xe4984",
+  "oft_deger": "0xcd220186",
+  "iat_slot": "0xe41e8",
+  "iat_deger": "0x919cf02f"
+ },
+ {
+  "e8": "0xae6a1",
+  "api": "USER32.dll!GetMessageExtraInfo",
+  "vm": "0x81213f",
+  "okv_okuma": [],
+  "oft_slot": "0xe49a8",
+  "oft_deger": "0x97d6556d",
+  "iat_slot": "0xe420c",
+  "iat_deger": "0x2f81231c"
+ },
+ {
+  "e8": "0xae749",
+  "api": "KERNEL32.dll!QueryPerformanceFrequency",
+  "vm": "0x4c9c78",
+  "okv_okuma": [
+   [
+    "0x7d2d53",
+    "0x243c9727"
+   ]
+  ],
+  "oft_slot": "0xe4850",
+  "oft_deger": "0x2f2199a7",
+  "iat_slot": "0xe40b4",
+  "iat_deger": "0x293f22fa"
+ },
+ {
+  "e8": "0xae75c",
+  "api": "KERNEL32.dll!QueryPerformanceCounter",
+  "vm": "0x21ae61",
+  "okv_okuma": [
+   [
+    "0x52fcfa",
+    "0xc885593a"
+   ]
+  ],
+  "oft_slot": "0xe484c",
+  "oft_deger": "0x28e7cfdf",
+  "iat_slot": "0xe40b0",
+  "iat_deger": "0x432a3f5a"
+ },
+ {
+  "e8": "0xae7dc",
+  "api": "KERNEL32.dll!GetLocaleInfoA",
+  "vm": "0x4d1bfd",
+  "okv_okuma": [
+   [
+    "0x3783b2",
+    "0xfa33a4a6"
+   ]
+  ],
+  "oft_slot": "0xe4864",
+  "oft_deger": "0x11de963c",
+  "iat_slot": "0xe40c8",
+  "iat_deger": "0x18721b7a"
+ },
+ {
+  "e8": "0xae825",
+  "api": "KERNEL32.dll!LoadLibraryA",
+  "vm": "0x37964e",
+  "okv_okuma": [
+   [
+    "0x385625",
+    "0xd431c9b5"
+   ]
+  ],
+  "oft_slot": "0xe4860",
+  "oft_deger": "0xb31aa221",
+  "iat_slot": "0xe40c4",
+  "iat_deger": "0xf0b07af8"
+ },
+ {
+  "e8": "0xaf129",
+  "api": "USER32.dll!GetClientRect",
+  "vm": "0x4c023c",
+  "okv_okuma": [
+   [
+    "0xe800d",
+    "0xdbab3096"
+   ]
+  ],
+  "oft_slot": "0xe49ec",
+  "oft_deger": "0x67894292",
+  "iat_slot": "0xe4250",
+  "iat_deger": "0x4c3ae03c"
+ },
+ {
+  "e8": "0xaf15f",
+  "api": "KERNEL32.dll!QueryPerformanceCounter",
+  "vm": "0x69c656",
+  "okv_okuma": [
+   [
+    "0x52fcfa",
+    "0xc885593a"
+   ],
+   [
+    "0x774ff1",
+    "0xc0"
+   ],
+   [
+    "0x774ff2",
+    "0xe2"
+   ],
+   [
+    "0x774ff3",
+    "0x89"
+   ],
+   [
+    "0x774ff4",
+    "0x8d"
+   ],
+   [
+    "0x774ff5",
+    "0x8c"
+   ],
+   [
+    "0x774ff6",
+    "0x29"
+   ],
+   [
+    "0x774ff7",
+    "0x83"
+   ],
+   [
+    "0x774ff8",
+    "0x69"
+   ],
+   [
+    "0x774ff9",
+    "0x2a"
+   ],
+   [
+    "0x774ffa",
+    "0xf0"
+   ],
+   [
+    "0x774ffb",
+    "0x66"
+   ],
+   [
+    "0x774ffc",
+    "0xba"
+   ],
+   [
+    "0x774ffd",
+    "0x29"
+   ],
+   [
+    "0x774ffe",
+    "0xd2"
+   ],
+   [
+    "0x774fff",
+    "0x66"
+   ],
+   [
+    "0x775000",
+    "0x3"
+   ],
+   [
+    "0x775001",
+    "0xea"
+   ],
+   [
+    "0x775002",
+    "0x81"
+   ],
+   [
+    "0x775003",
+    "0xf5"
+   ],
+   [
+    "0x775004",
+    "0x1"
+   ],
+   [
+    "0x775005",
+    "0x48"
+   ],
+   [
+    "0x775006",
+    "0x3"
+   ],
+   [
+    "0x775007",
+    "0x64"
+   ],
+   [
+    "0x775008",
+    "0xe8"
+   ],
+   [
+    "0x775009",
+    "0xad"
+   ],
+   [
+    "0x77500a",
+    "0x70"
+   ],
+   [
+    "0x77500b",
+    "0xd1"
+   ],
+   [
+    "0x77500c",
+    "0xff"
+   ],
+   [
+    "0x77500d",
+    "0xa"
+   ],
+   [
+    "0x77500e",
+    "0xcc"
+   ]
+  ],
+  "oft_slot": "0xe484c",
+  "oft_deger": "0x28e7cfdf",
+  "iat_slot": "0xe40b0",
+  "iat_deger": "0x432a3f5a"
+ },
+ {
+  "e8": "0xaf1fc",
+  "api": "USER32.dll!ClientToScreen",
+  "vm": "0x2235ba",
+  "okv_okuma": [
+   [
+    "0x599983",
+    "0x7a93f09c"
+   ]
+  ],
+  "oft_slot": "0xe4994",
+  "oft_deger": "0xa297d655",
+  "iat_slot": "0xe41f8",
+  "iat_deger": "0x4c574432"
+ },
+ {
+  "e8": "0xaf20c",
+  "api": "USER32.dll!SetCursorPos",
+  "vm": "0x81b61e",
+  "okv_okuma": [
+   [
+    "0x37a28a",
+    "0xdf277e8d"
+   ]
+  ],
+  "oft_slot": "0xe4988",
+  "oft_deger": "0xbaca9297",
+  "iat_slot": "0xe41ec",
+  "iat_deger": "0x4c4b78cf"
+ },
+ {
+  "e8": "0xaf224",
+  "api": "USER32.dll!GetCursorPos",
+  "vm": "0x6d35ba",
+  "okv_okuma": [
+   [
+    "0x395b89",
+    "0xdd36a335"
+   ]
+  ],
+  "oft_slot": "0xe4990",
+  "oft_deger": "0xa572fac2",
+  "iat_slot": "0xe41f4",
+  "iat_deger": "0x119b4c6b"
+ },
+ {
+  "e8": "0xaf4a2",
+  "api": "KERNEL32.dll!FreeLibrary",
+  "vm": "0x4512e1",
+  "okv_okuma": [],
+  "oft_slot": "0xe4854",
+  "oft_deger": "0xa7d0670f",
+  "iat_slot": "0xe40b8",
+  "iat_deger": "0x6d438f9a"
+ },
+ {
+  "e8": "0xafafd",
+  "api": "USER32.dll!GetKeyboardLayout",
+  "vm": "0x21d4e7",
+  "okv_okuma": [],
+  "oft_slot": "0xe49b0",
+  "oft_deger": "0x53ea1e29",
+  "iat_slot": "0xe4214",
+  "iat_deger": "0x3dac344f"
+ },
+ {
+  "e8": "0xafb12",
+  "api": "KERNEL32.dll!GetLocaleInfoA",
+  "vm": "0x63f984",
+  "okv_okuma": [
+   [
+    "0x3783b2",
+    "0xfa33a4a6"
+   ]
+  ],
+  "oft_slot": "0xe4864",
+  "oft_deger": "0x11de963c",
+  "iat_slot": "0xe40c8",
+  "iat_deger": "0x18721b7a"
+ },
+ {
+  "e8": "0xafb79",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x6a1c98",
+  "okv_okuma": [
+   [
+    "0x705461",
+    "0x4027bd03"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafb8c",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x4b9b30",
+  "okv_okuma": [
+   [
+    "0x7529e1",
+    "0x211903a0"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafb93",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x5d55eb",
+  "okv_okuma": [
+   [
+    "0x705461",
+    "0x4027bd03"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafba5",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x4057d9",
+  "okv_okuma": [
+   [
+    "0x7529e1",
+    "0x211903a0"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafbac",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x8ea661",
+  "okv_okuma": [
+   [
+    "0x705461",
+    "0x4027bd03"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafbbe",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x3b36fa",
+  "okv_okuma": [
+   [
+    "0x3a2ff4",
+    "0x8b"
+   ],
+   [
+    "0x3a2ff5",
+    "0x9c"
+   ],
+   [
+    "0x3a2ff6",
+    "0xfb"
+   ],
+   [
+    "0x3a2ff7",
+    "0x78"
+   ],
+   [
+    "0x3a2ff8",
+    "0xaf"
+   ],
+   [
+    "0x3a2ff9",
+    "0x10"
+   ],
+   [
+    "0x3a2ffa",
+    "0x5d"
+   ],
+   [
+    "0x3a2ffb",
+    "0x81"
+   ],
+   [
+    "0x3a2ffc",
+    "0xbc"
+   ],
+   [
+    "0x3a2ffd",
+    "0x3c"
+   ],
+   [
+    "0x3a2ffe",
+    "0xf7"
+   ],
+   [
+    "0x3a2fff",
+    "0x15"
+   ],
+   [
+    "0x3a3000",
+    "0xa2"
+   ],
+   [
+    "0x3a3001",
+    "0xb"
+   ],
+   [
+    "0x3a3002",
+    "0x28"
+   ],
+   [
+    "0x3a3003",
+    "0x11"
+   ],
+   [
+    "0x3a3004",
+    "0x8d"
+   ],
+   [
+    "0x3a3005",
+    "0x95"
+   ],
+   [
+    "0x3a3006",
+    "0x89"
+   ],
+   [
+    "0x3a3007",
+    "0x7c"
+   ],
+   [
+    "0x3a3008",
+    "0x24"
+   ],
+   [
+    "0x3a3009",
+    "0xc"
+   ],
+   [
+    "0x3a300a",
+    "0xf"
+   ],
+   [
+    "0x7529e1",
+    "0x211903a0"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafbc5",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x89bece",
+  "okv_okuma": [
+   [
+    "0x705461",
+    "0x4027bd03"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafbdd",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x8ab8e8",
+  "okv_okuma": [
+   [
+    "0x705461",
+    "0x4027bd03"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafbf6",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x45c530",
+  "okv_okuma": [
+   [
+    "0x705461",
+    "0x4027bd03"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafc09",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x526f5d",
+  "okv_okuma": [
+   [
+    "0x7529e1",
+    "0x211903a0"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafc0f",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x56093e",
+  "okv_okuma": [
+   [
+    "0x705461",
+    "0x4027bd03"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafc22",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0x5081ec",
+  "okv_okuma": [
+   [
+    "0x7529e1",
+    "0x211903a0"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafc29",
+  "api": "USER32.dll!SetCursor",
+  "vm": "0xa3d9ea",
+  "okv_okuma": [
+   [
+    "0x705461",
+    "0x4027bd03"
+   ]
+  ],
+  "oft_slot": "0xe4a24",
+  "oft_deger": "0x47615a0",
+  "iat_slot": "0xe4288",
+  "iat_deger": "0x49024594"
+ },
+ {
+  "e8": "0xafd70",
+  "api": "USER32.dll!TrackMouseEvent",
+  "vm": "0x4eb53a",
+  "okv_okuma": [
+   [
+    "0x482ee5",
+    "0x5a17f722"
+   ]
+  ],
+  "oft_slot": "0xe49ac",
+  "oft_deger": "0xdb6f5a6a",
+  "iat_slot": "0xe4210",
+  "iat_deger": "0x55d31edc"
+ },
+ {
+  "e8": "0xafe9e",
+  "api": "USER32.dll!GetKeyState",
+  "vm": "0x6162aa",
+  "okv_okuma": [
+   [
+    "0x678ea1",
+    "0xd8a702ac"
+   ]
+  ],
+  "oft_slot": "0xe498c",
+  "oft_deger": "0x97d655c5",
+  "iat_slot": "0xe41f0",
+  "iat_deger": "0xd4e3119b"
+ },
+ {
+  "e8": "0xafeca",
+  "api": "USER32.dll!GetKeyState",
+  "vm": "0x460880",
+  "okv_okuma": [
+   [
+    "0x678ea1",
+    "0xd8a702ac"
+   ]
+  ],
+  "oft_slot": "0xe498c",
+  "oft_deger": "0x97d655c5",
+  "iat_slot": "0xe41f0",
+  "iat_deger": "0xd4e3119b"
+ },
+ {
+  "e8": "0xaff33",
+  "api": "USER32.dll!GetKeyState",
+  "vm": "0x59b712",
+  "okv_okuma": [],
+  "oft_slot": "0xe498c",
+  "oft_deger": "0x97d655c5",
+  "iat_slot": "0xe41f0",
+  "iat_deger": "0xd4e3119b"
+ },
+ {
+  "e8": "0xb0046",
+  "api": "KERNEL32.dll!MultiByteToWideChar",
+  "vm": "0x47747b",
+  "okv_okuma": [
+   [
+    "0x5dd82d",
+    "0xd5109da3"
+   ]
+  ],
+  "oft_slot": "0xe4840",
+  "oft_deger": "0x82d0642b",
+  "iat_slot": "0xe40a4",
+  "iat_deger": "0xcc5ed0f9"
+ },
+ {
+  "e8": "0xb008a",
+  "api": "USER32.dll!GetMessageExtraInfo",
+  "vm": "0x636335",
+  "okv_okuma": [
+   [
+    "0x45bc16",
+    "0x24a0e5a7"
+   ]
+  ],
+  "oft_slot": "0xe49a8",
+  "oft_deger": "0x97d6556d",
+  "iat_slot": "0xe420c",
+  "iat_deger": "0x2f81231c"
+ },
+ {
+  "e8": "0xb0158",
+  "api": "USER32.dll!ScreenToClient",
+  "vm": "0x71b963",
+  "okv_okuma": [
+   [
+    "0xfa7c9",
+    "0x30046513"
+   ]
+  ],
+  "oft_slot": "0xe49e0",
+  "oft_deger": "0xa894292",
+  "iat_slot": "0xe4244",
+  "iat_deger": "0xfc4f53bb"
+ },
+ {
+  "e8": "0xb0271",
+  "api": "USER32.dll!GetCapture",
+  "vm": "0x4709b6",
+  "okv_okuma": [],
+  "oft_slot": "0xe49c8",
+  "oft_deger": "0x3ab5b0ef",
+  "iat_slot": "0xe422c",
+  "iat_deger": "0xac95c351"
+ },
+ {
+  "e8": "0xb027e",
+  "api": "USER32.dll!SetCapture",
+  "vm": "0x3b36d8",
+  "okv_okuma": [],
+  "oft_slot": "0xe49c0",
+  "oft_deger": "0xc4498430",
+  "iat_slot": "0xe4224",
+  "iat_deger": "0x1c5e4ef7"
+ },
+ {
+  "e8": "0xb0309",
+  "api": "USER32.dll!ReleaseCapture",
+  "vm": "0x3688c6",
+  "okv_okuma": [
+   [
+    "0xf7176",
+    "0x340715b1"
+   ]
+  ],
+  "oft_slot": "0xe49a4",
+  "oft_deger": "0xca0ac297",
+  "iat_slot": "0xe4208",
+  "iat_deger": "0x71f2c68"
+ },
+ {
+  "e8": "0xb07e2",
+  "api": "KERNEL32.dll!GetProcAddress",
+  "vm": "0x6530c5",
+  "okv_okuma": [
+   [
+    "0xfeb4e",
+    "0xef24c1b2"
+   ]
+  ],
+  "oft_slot": "0xe485c",
+  "oft_deger": "0x9e67ca0e",
+  "iat_slot": "0xe40c0",
+  "iat_deger": "0x80e16d5a"
+ },
+ {
+  "e8": "0xb084e",
+  "api": "KERNEL32.dll!VerSetConditionMask",
+  "vm": "0x3ccb58",
+  "okv_okuma": [
+   [
+    "0x4db4d8",
+    "0xe1af1123"
+   ]
+  ],
+  "oft_slot": "0xe4848",
+  "oft_deger": "0x2199a7d8",
+  "iat_slot": "0xe40ac",
+  "iat_deger": "0x72844c2a"
+ },
+ {
+  "e8": "0xb08a9",
+  "api": "D3DCOMPILER_47.dll!D3DCompile",
+  "vm": "0x5ba871",
+  "okv_okuma": [
+   [
+    "0x55cffd",
+    "0xf"
+   ],
+   [
+    "0x55cffe",
+    "0x8c"
+   ],
+   [
+    "0x55cfff",
+    "0x46"
+   ],
+   [
+    "0x55d000",
+    "0x4d"
+   ],
+   [
+    "0x55d001",
+    "0xfc"
+   ],
+   [
+    "0x55d002",
+    "0xff"
+   ],
+   [
+    "0x55d003",
+    "0x8d"
+   ],
+   [
+    "0x55d004",
+    "0xac"
+   ],
+   [
+    "0x55d005",
+    "0x15"
+   ],
+   [
+    "0x55d006",
+    "0x5f"
+   ],
+   [
+    "0x55d007",
+    "0xac"
+   ],
+   [
+    "0x55d008",
+    "0xf9"
+   ],
+   [
+    "0x55d009",
+    "0x98"
+   ],
+   [
+    "0x55d00a",
+    "0xc0"
+   ],
+   [
+    "0x55d00b",
+    "0xe2"
+   ],
+   [
+    "0x55d00c",
+    "0xe4"
+   ],
+   [
+    "0x5878a2",
+    "0x8db62a12"
+   ]
+  ],
+  "oft_slot": "0xe479c",
+  "oft_deger": "0x7b96e421",
+  "iat_slot": "0xe4000",
+  "iat_deger": "0x62ccf509"
+ },
+ {
+  "e8": "0xb08af",
+  "api": "KERNEL32.dll!GetCurrentDirectoryA",
+  "vm": "0x40ccfc",
+  "okv_okuma": [
+   [
+    "0x5a5219",
+    "0xfa0ee480"
+   ]
+  ],
+  "oft_slot": "0xe4870",
+  "oft_deger": "0xec150f5",
+  "iat_slot": "0xe40d4",
+  "iat_deger": "0x88d6ea43"
+ },
+ {
+  "e8": "0xb08bb",
+  "api": "KERNEL32.dll!GetModuleFileNameA",
+  "vm": "0x97f08c",
+  "okv_okuma": [
+   [
+    "0x3fc1f8",
+    "0xa9108baf"
+   ]
+  ],
+  "oft_slot": "0xe48bc",
+  "oft_deger": "0xab2f366b",
+  "iat_slot": "0xe4120",
+  "iat_deger": "0x26df44de"
+ },
+ {
+  "e8": "0xb08c7",
+  "api": "KERNEL32.dll!GlobalUnlock",
+  "vm": "0x945d61",
+  "okv_okuma": [
+   [
+    "0x51175f",
+    "0x9ab006bf"
+   ]
+  ],
+  "oft_slot": "0xe48b4",
+  "oft_deger": "0x105b7089",
+  "iat_slot": "0xe4118",
+  "iat_deger": "0x6f1fd554"
+ },
+ {
+  "e8": "0xb08eb",
+  "api": "KERNEL32.dll!QueryPerformanceCounter",
+  "vm": "0x3ec782",
+  "okv_okuma": [
+   [
+    "0x4db4d8",
+    "0xe1af1123"
+   ]
+  ],
+  "oft_slot": "0xe484c",
+  "oft_deger": "0x28e7cfdf",
+  "iat_slot": "0xe40b0",
+  "iat_deger": "0x432a3f5a"
+ },
+ {
+  "e8": "0xb08f7",
+  "api": "KERNEL32.dll!FreeLibrary",
+  "vm": "0x3df1d9",
+  "okv_okuma": [
+   [
+    "0x7d2d53",
+    "0x243c9727"
+   ]
+  ],
+  "oft_slot": "0xe4854",
+  "oft_deger": "0xa7d0670f",
+  "iat_slot": "0xe40b8",
+  "iat_deger": "0x6d438f9a"
+ },
+ {
+  "e8": "0xb0909",
+  "api": "KERNEL32.dll!LoadLibraryA",
+  "vm": "0x381065",
+  "okv_okuma": [
+   [
+    "0xfeb4e",
+    "0xef24c1b2"
+   ]
+  ],
+  "oft_slot": "0xe4860",
+  "oft_deger": "0xb31aa221",
+  "iat_slot": "0xe40c4",
+  "iat_deger": "0xf0b07af8"
+ },
+ {
+  "e8": "0xb0915",
+  "api": "KERNEL32.dll!GetLocaleInfoA",
+  "vm": "0x86d5e5",
+  "okv_okuma": [
+   [
+    "0x3783b2",
+    "0xfa33a4a6"
+   ]
+  ],
+  "oft_slot": "0xe4864",
+  "oft_deger": "0x11de963c",
+  "iat_slot": "0xe40c8",
+  "iat_deger": "0x18721b7a"
+ },
+ {
+  "e8": "0xb0927",
+  "api": "USER32.dll!DefWindowProcW",
+  "vm": "0x6bd77c",
+  "okv_okuma": [
+   [
+    "0x792ff2",
+    "0x228b150d"
+   ]
+  ],
+  "oft_slot": "0xe49fc",
+  "oft_deger": "0x4292e8a1",
+  "iat_slot": "0xe4260",
+  "iat_deger": "0x5aa800a2"
+ },
+ {
+  "e8": "0xb092d",
+  "api": "USER32.dll!PostQuitMessage",
+  "vm": "0x1cea7d",
+  "okv_okuma": [
+   [
+    "0x69efd9",
+    "0xde9fa30e"
+   ]
+  ],
+  "oft_slot": "0xe4a00",
+  "oft_deger": "0x12e79289",
+  "iat_slot": "0xe4264",
+  "iat_deger": "0xfa241471"
+ },
+ {
+  "e8": "0xb094b",
+  "api": "USER32.dll!ShowWindow",
+  "vm": "0x3c8c0a",
+  "okv_okuma": [
+   [
+    "0xfbc50",
+    "0x7f1f4d11"
+   ]
+  ],
+  "oft_slot": "0xe4a14",
+  "oft_deger": "0xb2edece8",
+  "iat_slot": "0xe4278",
+  "iat_deger": "0xb2f9957c"
+ },
+ {
+  "e8": "0xb0957",
+  "api": "USER32.dll!GetSystemMetrics",
+  "vm": "0x38ce09",
+  "okv_okuma": [
+   [
+    "0x5befb6",
+    "0x7b223336"
+   ]
+  ],
+  "oft_slot": "0xe4a1c",
+  "oft_deger": "0x860d3ff4",
+  "iat_slot": "0xe4280",
+  "iat_deger": "0x9755a2b1"
+ },
+ {
+  "e8": "0xb095d",
+  "api": "USER32.dll!UpdateWindow",
+  "vm": "0x7562b0",
+  "okv_okuma": [
+   [
+    "0x7e299d",
+    "0xe037ecbc"
+   ]
+  ],
+  "oft_slot": "0xe4a20",
+  "oft_deger": "0x578832a1",
+  "iat_slot": "0xe4284",
+  "iat_deger": "0x45bae1f4"
+ },
+ {
+  "e8": "0xb096f",
+  "api": "USER32.dll!MessageBoxW",
+  "vm": "0x3ba025",
+  "okv_okuma": [
+   [
+    "0x7e781b",
+    "0x51904196"
+   ]
+  ],
+  "oft_slot": "0xe49e4",
+  "oft_deger": "0x42929841",
+  "iat_slot": "0xe4248",
+  "iat_deger": "0xdce5fb42"
+ },
+ {
+  "e8": "0xb097b",
+  "api": "USER32.dll!MessageBoxA",
+  "vm": "0x55a1e2",
+  "okv_okuma": [
+   [
+    "0xfa7c9",
+    "0x30046513"
+   ]
+  ],
+  "oft_slot": "0xe49dc",
+  "oft_deger": "0x60b10a89",
+  "iat_slot": "0xe4240",
+  "iat_deger": "0x62bef767"
+ },
+ {
+  "e8": "0xb0987",
+  "api": "USER32.dll!CloseClipboard",
+  "vm": "0x7f21f5",
+  "okv_okuma": [],
+  "oft_slot": "0xe49d4",
+  "oft_deger": "0x61098ca8",
+  "iat_slot": "0xe4238",
+  "iat_deger": "0xf459ddac"
+ },
+ {
+  "e8": "0xb098d",
+  "api": "USER32.dll!SetClipboardData",
+  "vm": "0x5233df",
+  "okv_okuma": [],
+  "oft_slot": "0xe49d0",
+  "oft_deger": "0x66015205",
+  "iat_slot": "0xe4234",
+  "iat_deger": "0xedf9bf8"
+ },
+ {
+  "e8": "0xb0993",
+  "api": "USER32.dll!GetClipboardData",
+  "vm": "0x649032",
+  "okv_okuma": [
+   [
+    "0x43a099",
+    "0xa855e13"
+   ]
+  ],
+  "oft_slot": "0xe49cc",
+  "oft_deger": "0xb0528c67",
+  "iat_slot": "0xe4230",
+  "iat_deger": "0x48b9fec2"
+ },
+ {
+  "e8": "0xb09a5",
+  "api": "USER32.dll!TrackMouseEvent",
+  "vm": "0x1e2a8b",
+  "okv_okuma": [
+   [
+    "0x580a0a",
+    "0x5e363229"
+   ]
+  ],
+  "oft_slot": "0xe49ac",
+  "oft_deger": "0xdb6f5a6a",
+  "iat_slot": "0xe4210",
+  "iat_deger": "0x55d31edc"
+ },
+ {
+  "e8": "0xb09b1",
+  "api": "USER32.dll!GetKeyState",
+  "vm": "0x46d242",
+  "okv_okuma": [
+   [
+    "0x45bc16",
+    "0x24a0e5a7"
+   ]
+  ],
+  "oft_slot": "0xe498c",
+  "oft_deger": "0x97d655c5",
+  "iat_slot": "0xe41f0",
+  "iat_deger": "0xd4e3119b"
+ },
+ {
+  "e8": "0xb09bd",
+  "api": "USER32.dll!SetCapture",
+  "vm": "0x50914b",
+  "okv_okuma": [
+   [
+    "0x5beb54",
+    "0x310c9b8"
+   ]
+  ],
+  "oft_slot": "0xe49c0",
+  "oft_deger": "0xc4498430",
+  "iat_slot": "0xe4224",
+  "iat_deger": "0x1c5e4ef7"
+ },
+ {
+  "e8": "0xb09cf",
+  "api": "USER32.dll!GetForegroundWindow",
+  "vm": "0x7ee5f4",
+  "okv_okuma": [
+   [
+    "0x808d97",
+    "0xca859581"
+   ]
+  ],
+  "oft_slot": "0xe49bc",
+  "oft_deger": "0x5332f2c2",
+  "iat_slot": "0xe4220",
+  "iat_deger": "0x73068fa4"
+ },
+ {
+  "e8": "0xb09f3",
+  "api": "USER32.dll!ClientToScreen",
+  "vm": "0x3d9c26",
+  "okv_okuma": [
+   [
+    "0x395b89",
+    "0xdd36a335"
+   ]
+  ],
+  "oft_slot": "0xe4994",
+  "oft_deger": "0xa297d655",
+  "iat_slot": "0xe41f8",
+  "iat_deger": "0x4c574432"
+ },
+ {
+  "e8": "0xb09f9",
+  "api": "USER32.dll!LoadCursorW",
+  "vm": "0x3dae1f",
+  "okv_okuma": [
+   [
+    "0x599983",
+    "0x7a93f09c"
+   ]
+  ],
+  "oft_slot": "0xe49c4",
+  "oft_deger": "0xb523101e",
+  "iat_slot": "0xe4228",
+  "iat_deger": "0x24f8841d"
+ },
+ {
+  "e8": "0xb09ff",
+  "api": "USER32.dll!MonitorFromWindow",
+  "vm": "0x4bc184",
+  "okv_okuma": [],
+  "oft_slot": "0xe49b8",
+  "oft_deger": "0x7543e087",
+  "iat_slot": "0xe421c",
+  "iat_deger": "0xa290debd"
+ },
+ {
+  "e8": "0xb0a0b",
+  "api": "GDI32.dll!CreateRectRgn",
+  "vm": "0x91e5cc",
+  "okv_okuma": [
+   [
+    "0x93e5ad",
+    "0xda1c9707"
+   ]
+  ],
+  "oft_slot": "0xe47d0",
+  "oft_deger": "0x80c2d58a",
+  "iat_slot": "0xe4034",
+  "iat_deger": "0xff85e8b5"
+ },
+ {
+  "e8": "0xb0a11",
+  "api": "GDI32.dll!DeleteObject",
+  "vm": "0x54fdf5",
+  "okv_okuma": [
+   [
+    "0xa30527",
+    "0x60b8dd8b"
+   ]
+  ],
+  "oft_slot": "0xe47d4",
+  "oft_deger": "0x533042e6",
+  "iat_slot": "0xe4038",
+  "iat_deger": "0xb51f03d3"
+ },
+ {
+  "e8": "0xb0a1d",
+  "api": "SHELL32.dll!ShellExecuteA",
+  "vm": "0x826771",
+  "okv_okuma": [
+   [
+    "0x596048",
+    "0x30377f8b"
+   ]
+  ],
+  "oft_slot": "0xe4954",
+  "oft_deger": "0xa569179d",
+  "iat_slot": "0xe41b8",
+  "iat_deger": "0xc94005c4"
+ },
+ {
+  "e8": "0xb0a23",
+  "api": "MSVCP140.dll!?_Xlength_error@std@@YAXPBD@Z",
+  "vm": "0x5d3e76",
+  "okv_okuma": [
+   [
+    "0xab7c50",
+    "0x17b2be96"
+   ]
+  ],
+  "oft_slot": "0xe4920",
+  "oft_deger": "0xdd3d3c09",
+  "iat_slot": "0xe4184",
+  "iat_deger": "0x5667b1ea"
+ },
+ {
+  "e8": "0xb0a2f",
+  "api": "MSVCP140.dll!?_Xbad_function_call@std@@YAXXZ",
+  "vm": "0x39998d",
+  "okv_okuma": [
+   [
+    "0x37716f",
+    "0x5bb6a697"
+   ]
+  ],
+  "oft_slot": "0xe4924",
+  "oft_deger": "0xe7da1c6",
+  "iat_slot": "0xe4188",
+  "iat_deger": "0x314e77c5"
+ },
+ {
+  "e8": "0xb1568",
+  "api": "KERNEL32.dll!IsProcessorFeaturePresent",
+  "vm": "0x752e4c",
+  "okv_okuma": [
+   [
+    "0x5bc9ca",
+    "0x6f0659bc"
+   ]
+  ],
+  "oft_slot": "0xe48d4",
+  "oft_deger": "0x9bb86c2",
+  "iat_slot": "0xe4138",
+  "iat_deger": "0xa1548a26"
+ },
+ {
+  "e8": "0xb1829",
+  "api": "KERNEL32.dll!GetModuleHandleW",
+  "vm": "0x5dc978",
+  "okv_okuma": [
+   [
+    "0x4876d2",
+    "0x3f15c4a6"
+   ]
+  ],
+  "oft_slot": "0xe488c",
+  "oft_deger": "0x42903c2d",
+  "iat_slot": "0xe40f0",
+  "iat_deger": "0xc2107f5e"
+ },
+ {
+  "e8": "0xb183a",
+  "api": "KERNEL32.dll!GetModuleHandleW",
+  "vm": "0x46069e",
+  "okv_okuma": [
+   [
+    "0x4876d2",
+    "0x3f15c4a6"
+   ]
+  ],
+  "oft_slot": "0xe488c",
+  "oft_deger": "0x42903c2d",
+  "iat_slot": "0xe40f0",
+  "iat_deger": "0xc2107f5e"
+ },
+ {
+  "e8": "0xb184c",
+  "api": "KERNEL32.dll!GetProcAddress",
+  "vm": "0x7db127",
+  "okv_okuma": [
+   [
+    "0xfeb4e",
+    "0xef24c1b2"
+   ]
+  ],
+  "oft_slot": "0xe485c",
+  "oft_deger": "0x9e67ca0e",
+  "iat_slot": "0xe40c0",
+  "iat_deger": "0x80e16d5a"
+ },
+ {
+  "e8": "0xb187d",
+  "api": "KERNEL32.dll!CreateEventW",
+  "vm": "0x52ca5a",
+  "okv_okuma": [
+   [
+    "0x446c3d",
+    "0xe2aacab5"
+   ]
+  ],
+  "oft_slot": "0xe4888",
+  "oft_deger": "0x8a09cfc5",
+  "iat_slot": "0xe40ec",
+  "iat_deger": "0xec252913"
+ },
+ {
+  "e8": "0xb18b9",
+  "api": "KERNEL32.dll!DeleteCriticalSection",
+  "vm": "0x944947",
+  "okv_okuma": [
+   [
+    "0x431056",
+    "0xfbbefead"
+   ]
+  ],
+  "oft_slot": "0xe4878",
+  "oft_deger": "0xfa90e874",
+  "iat_slot": "0xe40dc",
+  "iat_deger": "0x141f933"
+ },
+ {
+  "e8": "0xb18c9",
+  "api": "KERNEL32.dll!CloseHandle",
+  "vm": "0x5435b1",
+  "okv_okuma": [],
+  "oft_slot": "0xe4868",
+  "oft_deger": "0x58463961",
+  "iat_slot": "0xe40cc",
+  "iat_deger": "0x37744fcc"
+ },
+ {
+  "e8": "0xb18e0",
+  "api": "KERNEL32.dll!EnterCriticalSection",
+  "vm": "0x460841",
+  "okv_okuma": [],
+  "oft_slot": "0xe486c",
+  "oft_deger": "0xe141de66",
+  "iat_slot": "0xe40d0",
+  "iat_deger": "0xcd566d77"
+ },
+ {
+  "e8": "0xb18ee",
+  "api": "KERNEL32.dll!LeaveCriticalSection",
+  "vm": "0xa1d134",
+  "okv_okuma": [
+   [
+    "0x5d319c",
+    "0xc0adee2c"
+   ]
+  ],
+  "oft_slot": "0xe48cc",
+  "oft_deger": "0x8d2e0139",
+  "iat_slot": "0xe4130",
+  "iat_deger": "0xe81382b"
+ },
+ {
+  "e8": "0xb190e",
+  "api": "KERNEL32.dll!EnterCriticalSection",
+  "vm": "0x6035c4",
+  "okv_okuma": [
+   [
+    "0x16b714",
+    "0x5310150d"
+   ]
+  ],
+  "oft_slot": "0xe486c",
+  "oft_deger": "0xe141de66",
+  "iat_slot": "0xe40d0",
+  "iat_deger": "0xcd566d77"
+ },
+ {
+  "e8": "0xb196a",
+  "api": "KERNEL32.dll!EnterCriticalSection",
+  "vm": "0x30b438",
+  "okv_okuma": [
+   [
+    "0x16b714",
+    "0x5310150d"
+   ]
+  ],
+  "oft_slot": "0xe486c",
+  "oft_deger": "0xe141de66",
+  "iat_slot": "0xe40d0",
+  "iat_deger": "0xcd566d77"
+ },
+ {
+  "e8": "0xb19a8",
+  "api": "KERNEL32.dll!LeaveCriticalSection",
+  "vm": "0x63600d",
+  "okv_okuma": [
+   [
+    "0x5d319c",
+    "0xc0adee2c"
+   ]
+  ],
+  "oft_slot": "0xe48cc",
+  "oft_deger": "0x8d2e0139",
+  "iat_slot": "0xe4130",
+  "iat_deger": "0xe81382b"
+ },
+ {
+  "e8": "0xb19f7",
+  "api": "KERNEL32.dll!SetEvent",
+  "vm": "0x3856a7",
+  "okv_okuma": [
+   [
+    "0x70f3cd",
+    "0x79220bbf"
+   ]
+  ],
+  "oft_slot": "0xe487c",
+  "oft_deger": "0x8a5fae20",
+  "iat_slot": "0xe40e0",
+  "iat_deger": "0xe9d01e78"
+ },
+ {
+  "e8": "0xb1a03",
+  "api": "KERNEL32.dll!ResetEvent",
+  "vm": "0x83f47b",
+  "okv_okuma": [
+   [
+    "0xa8a952",
+    "0x3b371a14"
+   ]
+  ],
+  "oft_slot": "0xe4880",
+  "oft_deger": "0xfa17302c",
+  "iat_slot": "0xe40e4",
+  "iat_deger": "0xca296023"
+ },
+ {
+  "e8": "0xb1a54",
+  "api": "KERNEL32.dll!LeaveCriticalSection",
+  "vm": "0x508099",
+  "okv_okuma": [
+   [
+    "0x5d319c",
+    "0xc0adee2c"
+   ]
+  ],
+  "oft_slot": "0xe48cc",
+  "oft_deger": "0x8d2e0139",
+  "iat_slot": "0xe4130",
+  "iat_deger": "0xe81382b"
+ },
+ {
+  "e8": "0xb1a65",
+  "api": "KERNEL32.dll!EnterCriticalSection",
+  "vm": "0x70acbf",
+  "okv_okuma": [
+   [
+    "0x762705",
+    "0x22b29f17"
+   ]
+  ],
+  "oft_slot": "0xe486c",
+  "oft_deger": "0xe141de66",
+  "iat_slot": "0xe40d0",
+  "iat_deger": "0xcd566d77"
+ },
+ {
+  "e8": "0xb1a6b",
+  "api": "KERNEL32.dll!EnterCriticalSection",
+  "vm": "0x6c80ee",
+  "okv_okuma": [
+   [
+    "0x16b714",
+    "0x5310150d"
+   ]
+  ],
+  "oft_slot": "0xe486c",
+  "oft_deger": "0xe141de66",
+  "iat_slot": "0xe40d0",
+  "iat_deger": "0xcd566d77"
+ },
+ {
+  "e8": "0xb1f8d",
+  "api": "KERNEL32.dll!IsDebuggerPresent",
+  "vm": "0x6d78a4",
+  "okv_okuma": [
+   [
+    "0x3f5b2b",
+    "0xb813dcbe"
+   ]
+  ],
+  "oft_slot": "0xe4890",
+  "oft_deger": "0x941d7589",
+  "iat_slot": "0xe40f4",
+  "iat_deger": "0x24913bb"
+ },
+ {
+  "e8": "0xb1fad",
+  "api": "KERNEL32.dll!SetUnhandledExceptionFilter",
+  "vm": "0x3dce71",
+  "okv_okuma": [
+   [
+    "0x5cb6b2",
+    "0x5f38a207"
+   ]
+  ],
+  "oft_slot": "0xe4898",
+  "oft_deger": "0x42902cad",
+  "iat_slot": "0xe40fc",
+  "iat_deger": "0xfeca0249"
+ },
+ {
+  "e8": "0xb1fb6",
+  "api": "KERNEL32.dll!UnhandledExceptionFilter",
+  "vm": "0x50ee55",
+  "okv_okuma": [
+   [
+    "0x3850d7",
+    "0xc804d610"
+   ]
+  ],
+  "oft_slot": "0xe4894",
+  "oft_deger": "0x95894290",
+  "iat_slot": "0xe40f8",
+  "iat_deger": "0x13dba286"
+ },
+ {
+  "e8": "0xb2030",
+  "api": "KERNEL32.dll!GetStartupInfoW",
+  "vm": "0x36ca0f",
+  "okv_okuma": [
+   [
+    "0x543ecf",
+    "0x4786c503"
+   ]
+  ],
+  "oft_slot": "0xe489c",
+  "oft_deger": "0xc4e55c89",
+  "iat_slot": "0xe4100",
+  "iat_deger": "0x68628aac"
+ },
+ {
+  "e8": "0xb20b3",
+  "api": "KERNEL32.dll!SetUnhandledExceptionFilter",
+  "vm": "0x133889",
+  "okv_okuma": [
+   [
+    "0x5cb6b2",
+    "0x5f38a207"
+   ]
+  ],
+  "oft_slot": "0xe4898",
+  "oft_deger": "0x42902cad",
+  "iat_slot": "0xe40fc",
+  "iat_deger": "0xfeca0249"
+ },
+ {
+  "e8": "0xb23ee",
+  "api": "KERNEL32.dll!TerminateProcess",
+  "vm": "0x493111",
+  "okv_okuma": [],
+  "oft_slot": "0xe48a4",
+  "oft_deger": "0x4290d425",
+  "iat_slot": "0xe4108",
+  "iat_deger": "0x8618164f"
+ },
+ {
+  "e8": "0xb240b",
+  "api": "KERNEL32.dll!IsProcessorFeaturePresent",
+  "vm": "0x3a457e",
+  "okv_okuma": [
+   [
+    "0x549ff2",
+    "0xc7"
+   ],
+   [
+    "0x549ff3",
+    "0x44"
+   ],
+   [
+    "0x549ff4",
+    "0x24"
+   ],
+   [
+    "0x549ff5",
+    "0x10"
+   ],
+   [
+    "0x549ff6",
+    "0x2a"
+   ],
+   [
+    "0x549ff7",
+    "0xe4"
+   ],
+   [
+    "0x549ff8",
+    "0x95"
+   ],
+   [
+    "0x549ff9",
+    "0x7b"
+   ],
+   [
+    "0x549ffa",
+    "0x87"
+   ],
+   [
+    "0x549ffb",
+    "0x54"
+   ],
+   [
+    "0x549ffc",
+    "0x24"
+   ],
+   [
+    "0x549ffd",
+    "0x1c"
+   ],
+   [
+    "0x549ffe",
+    "0xff"
+   ],
+   [
+    "0x549fff",
+    "0x74"
+   ],
+   [
+    "0x54a000",
+    "0x24"
+   ],
+   [
+    "0x54a001",
+    "0x18"
+   ],
+   [
+    "0x54a002",
+    "0x9d"
+   ],
+   [
+    "0x54a003",
+    "0x8d"
+   ],
+   [
+    "0x54a004",
+    "0x64"
+   ],
+   [
+    "0x54a005",
+    "0x24"
+   ],
+   [
+    "0x54a006",
+    "0x1c"
+   ],
+   [
+    "0x54a007",
+    "0xc3"
+   ],
+   [
+    "0x54a008",
+    "0xba"
+   ],
+   [
+    "0x54a009",
+    "0x3d"
+   ],
+   [
+    "0x54a00a",
+    "0x63"
+   ],
+   [
+    "0x54a00b",
+    "0x1e"
+   ],
+   [
+    "0x54a00c",
+    "0x10"
+   ],
+   [
+    "0x54a00d",
+    "0xf"
+   ],
+   [
+    "0x5bc9ca",
+    "0x6f0659bc"
+   ]
+  ],
+  "oft_slot": "0xe48d4",
+  "oft_deger": "0x9bb86c2",
+  "iat_slot": "0xe4138",
+  "iat_deger": "0xa1548a26"
+ },
+ {
+  "e8": "0xb2552",
+  "api": "KERNEL32.dll!IsProcessorFeaturePresent",
+  "vm": "0x492d43",
+  "okv_okuma": [
+   [
+    "0x5bc9ca",
+    "0x6f0659bc"
+   ]
+  ],
+  "oft_slot": "0xe48d4",
+  "oft_deger": "0x9bb86c2",
+  "iat_slot": "0xe4138",
+  "iat_deger": "0xa1548a26"
+ },
+ {
+  "e8": "0xb27b4",
+  "api": "KERNEL32.dll!GetSystemTimeAsFileTime",
+  "vm": "0x3fdde6",
+  "okv_okuma": [
+   [
+    "0xfbe02",
+    "0xdc1137b8"
+   ]
+  ],
+  "oft_slot": "0xe48c8",
+  "oft_deger": "0xf73b1ec8",
+  "iat_slot": "0xe412c",
+  "iat_deger": "0xbb0498d6"
+ },
+ {
+  "e8": "0xb27cd",
+  "api": "KERNEL32.dll!GetCurrentProcessId",
+  "vm": "0x3b9966",
+  "okv_okuma": [
+   [
+    "0x39249d",
+    "0xa5a1592e"
+   ]
+  ],
+  "oft_slot": "0xe48a8",
+  "oft_deger": "0xa45d1789",
+  "iat_slot": "0xe410c",
+  "iat_deger": "0xe331b6ec"
+ },
+ {
+  "e8": "0xb27da",
+  "api": "KERNEL32.dll!QueryPerformanceCounter",
+  "vm": "0x475328",
+  "okv_okuma": [
+   [
+    "0x52fcfa",
+    "0xc885593a"
+   ]
+  ],
+  "oft_slot": "0xe484c",
+  "oft_deger": "0x28e7cfdf",
+  "iat_slot": "0xe40b0",
+  "iat_deger": "0x432a3f5a"
+ },
+ {
+  "e8": "0xb2877",
+  "api": "KERNEL32.dll!InitializeSListHead",
+  "vm": "0x755467",
+  "okv_okuma": [
+   [
+    "0x3af412",
+    "0xeb53d0e"
+   ]
+  ],
+  "oft_slot": "0xe48d0",
+  "oft_deger": "0xf03fb96f",
+  "iat_slot": "0xe4134",
+  "iat_deger": "0xd1fd1fe3"
+ },
+ {
+  "e8": "0xb297b",
+  "api": "IMM32.dll!ImmSetCandidateWindow",
+  "vm": "0x3a9bb4",
+  "okv_okuma": [
+   [
+    "0x3ebaa4",
+    "0x220107a0"
+   ]
+  ],
+  "oft_slot": "0xe480c",
+  "oft_deger": "0x420b3994",
+  "iat_slot": "0xe4070",
+  "iat_deger": "0x30e713c7"
+ },
+ {
+  "e8": "0xb2981",
+  "api": "dwmapi.dll!DwmEnableBlurBehindWindow",
+  "vm": "0x63882f",
+  "okv_okuma": [
+   [
+    "0x5716e8",
+    "0x65a3f3b3"
+   ]
+  ],
+  "oft_slot": "0xe4d84",
+  "oft_deger": "0xcf678e5e",
+  "iat_slot": "0xe45e8",
+  "iat_deger": "0x7f146592"
+ },
+ {
+  "e8": "0xb2987",
+  "api": "dwmapi.dll!DwmGetColorizationColor",
+  "vm": "0x952e91",
+  "okv_okuma": [
+   [
+    "0x4664a9",
+    "0x5e9ce5a8"
+   ]
+  ],
+  "oft_slot": "0xe4d88",
+  "oft_deger": "0xc3d4f82e",
+  "iat_slot": "0xe45ec",
+  "iat_deger": "0xa5a47a0a"
+ },
+ {
+  "e8": "0xb2993",
+  "api": "VCRUNTIME140.dll!strrchr",
+  "vm": "0x366d01",
+  "okv_okuma": [
+   [
+    "0x50d17f",
+    "0xe20c6daf"
+   ]
+  ],
+  "oft_slot": "0xe4aac",
+  "oft_deger": "0x7326bc23",
+  "iat_slot": "0xe4310",
+  "iat_deger": "0x956c3d47"
+ },
+ {
+  "e8": "0xb2999",
+  "api": "VCRUNTIME140.dll!__std_exception_copy",
+  "vm": "0x703428",
+  "okv_okuma": [],
+  "oft_slot": "0xe4aa8",
+  "oft_deger": "0x7a004c46",
+  "iat_slot": "0xe430c",
+  "iat_deger": "0xddc0131a"
+ },
+ {
+  "e8": "0xb29b1",
+  "api": "VCRUNTIME140.dll!memcpy",
+  "vm": "0x59f9de",
+  "okv_okuma": [
+   [
+    "0xaa5ff6",
+    "0x478c8303"
+   ]
+  ],
+  "oft_slot": "0xe4a98",
+  "oft_deger": "0xca9bcb2e",
+  "iat_slot": "0xe42fc",
+  "iat_deger": "0xd8003e12"
+ },
+ {
+  "e8": "0xb29b7",
+  "api": "VCRUNTIME140.dll!memmove",
+  "vm": "0x848105",
+  "okv_okuma": [
+   [
+    "0x54a609",
+    "0x2f1ce0ba"
+   ],
+   [
+    "0x69eff1",
+    "0x66"
+   ],
+   [
+    "0x69eff2",
+    "0x81"
+   ],
+   [
+    "0x69eff3",
+    "0x7c"
+   ],
+   [
+    "0x69eff4",
+    "0x24"
+   ],
+   [
+    "0x69eff5",
+    "0x8"
+   ],
+   [
+    "0x69eff6",
+    "0x1"
+   ],
+   [
+    "0x69eff7",
+    "0xd3"
+   ],
+   [
+    "0x69eff8",
+    "0x68"
+   ],
+   [
+    "0x69eff9",
+    "0x2b"
+   ],
+   [
+    "0x69effa",
+    "0xb1"
+   ],
+   [
+    "0x69effb",
+    "0x22"
+   ],
+   [
+    "0x69effc",
+    "0x73"
+   ],
+   [
+    "0x69effd",
+    "0xf"
+   ],
+   [
+    "0x69effe",
+    "0x8f"
+   ],
+   [
+    "0x69efff",
+    "0xfc"
+   ],
+   [
+    "0x69f000",
+    "0x3a"
+   ],
+   [
+    "0x69f001",
+    "0xe1"
+   ],
+   [
+    "0x69f002",
+    "0xff"
+   ],
+   [
+    "0x69f003",
+    "0x47"
+   ],
+   [
+    "0x69f004",
+    "0x20"
+   ],
+   [
+    "0x69f005",
+    "0xb9"
+   ],
+   [
+    "0x69f006",
+    "0x2b"
+   ],
+   [
+    "0x69f007",
+    "0x26"
+   ],
+   [
+    "0x69f008",
+    "0xb3"
+   ],
+   [
+    "0x69f009",
+    "0x7b"
+   ],
+   [
+    "0x69f00a",
+    "0x73"
+   ],
+   [
+    "0x69f00b",
+    "0xb4"
+   ],
+   [
+    "0x69f00c",
+    "0xce"
+   ]
+  ],
+  "oft_slot": "0xe4a94",
+  "oft_deger": "0x3764048b",
+  "iat_slot": "0xe42f8",
+  "iat_deger": "0x159a7464"
+ },
+ {
+  "e8": "0xb29c9",
+  "api": "VCRUNTIME140.dll!memset",
+  "vm": "0x321a93",
+  "okv_okuma": [
+   [
+    "0x64d72f",
+    "0xa21b6f19"
+   ]
+  ],
+  "oft_slot": "0xe4a8c",
+  "oft_deger": "0x21012815",
+  "iat_slot": "0xe42f0",
+  "iat_deger": "0x3df4b405"
+ },
+ {
+  "e8": "0xb29db",
+  "api": "VCRUNTIME140.dll!strchr",
+  "vm": "0x56abd6",
+  "okv_okuma": [
+   [
+    "0x3fb894",
+    "0xba0bd91b"
+   ]
+  ],
+  "oft_slot": "0xe4a7c",
+  "oft_deger": "0x82e55acf",
+  "iat_slot": "0xe42e0",
+  "iat_deger": "0xd4be5c4c"
+ },
+ {
+  "e8": "0xb29ed",
+  "api": "VCRUNTIME140.dll!_except_handler4_common",
+  "vm": "0x68fd7f",
+  "okv_okuma": [
+   [
+    "0x5c7552",
+    "0xaca7f7ac"
+   ]
+  ],
+  "oft_slot": "0xe4a74",
+  "oft_deger": "0x53be160c",
+  "iat_slot": "0xe42d8",
+  "iat_deger": "0xe4dec52e"
+ },
+ {
+  "e8": "0xb29f9",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "vm": "0x500ea8",
+  "okv_okuma": [
+   [
+    "0x398f76",
+    "0xdba0fe84"
+   ]
+  ],
+  "oft_slot": "0xe4c48",
+  "oft_deger": "0xd008fc91",
+  "iat_slot": "0xe44ac",
+  "iat_deger": "0x9803f52d"
+ },
+ {
+  "e8": "0xb29ff",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "vm": "0x46a0e1",
+  "okv_okuma": [
+   [
+    "0x445b9f",
+    "0x82a3848d"
+   ]
+  ],
+  "oft_slot": "0xe4c94",
+  "oft_deger": "0x5232b1e9",
+  "iat_slot": "0xe44f8",
+  "iat_deger": "0xd9b6059d"
+ },
+ {
+  "e8": "0xb2a05",
+  "api": "api-ms-win-crt-string-l1-1-0.dll!strncpy",
+  "vm": "0x2c0f72",
+  "okv_okuma": [],
+  "oft_slot": "0xe4cf0",
+  "oft_deger": "0xd56ae143",
+  "iat_slot": "0xe4554",
+  "iat_deger": "0x4e56789b"
+ },
+ {
+  "e8": "0xb2a0b",
+  "api": "api-ms-win-crt-string-l1-1-0.dll!strncpy",
+  "vm": "0x3895cd",
+  "okv_okuma": [
+   [
+    "0x4bbf8e",
+    "0x1ba7af14"
+   ]
+  ],
+  "oft_slot": "0xe4cf0",
+  "oft_deger": "0xd56ae143",
+  "iat_slot": "0xe4554",
+  "iat_deger": "0x4e56789b"
+ },
+ {
+  "e8": "0xb2a1d",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!_wfopen",
+  "vm": "0x6e661f",
+  "okv_okuma": [
+   [
+    "0x38e540",
+    "0x3117949f"
+   ]
+  ],
+  "oft_slot": "0xe4cb8",
+  "oft_deger": "0xdae51560",
+  "iat_slot": "0xe451c",
+  "iat_deger": "0x6c7baa8b"
+ },
+ {
+  "e8": "0xb2a29",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fread",
+  "vm": "0x48c954",
+  "okv_okuma": [],
+  "oft_slot": "0xe4cac",
+  "oft_deger": "0xa86f8d25",
+  "iat_slot": "0xe4510",
+  "iat_deger": "0xca3cbb94"
+ },
+ {
+  "e8": "0xb2a2f",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "vm": "0x729526",
+  "okv_okuma": [
+   [
+    "0x74ca18",
+    "0xcc85bb28"
+   ]
+  ],
+  "oft_slot": "0xe4ca8",
+  "oft_deger": "0x8592ab5b",
+  "iat_slot": "0xe450c",
+  "iat_deger": "0x70d6e6b5"
+ },
+ {
+  "e8": "0xb2a35",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!ftell",
+  "vm": "0x4f65e8",
+  "okv_okuma": [
+   [
+    "0xfdc48",
+    "0x3285c0a1"
+   ]
+  ],
+  "oft_slot": "0xe4ca4",
+  "oft_deger": "0xc8033524",
+  "iat_slot": "0xe4508",
+  "iat_deger": "0x87f4abb5"
+ },
+ {
+  "e8": "0xb2a41",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vfprintf",
+  "vm": "0x4853c4",
+  "okv_okuma": [
+   [
+    "0x7a71a7",
+    "0x1290bf27"
+   ]
+  ],
+  "oft_slot": "0xe4c9c",
+  "oft_deger": "0x71bb27d2",
+  "iat_slot": "0xe4500",
+  "iat_deger": "0xcd15d5a4"
+ },
+ {
+  "e8": "0xb2a53",
+  "api": "api-ms-win-crt-heap-l1-1-0.dll!malloc",
+  "vm": "0x637e08",
+  "okv_okuma": [
+   [
+    "0x108270",
+    "0xd8300205"
+   ]
+  ],
+  "oft_slot": "0xe4b20",
+  "oft_deger": "0xfb8253b4",
+  "iat_slot": "0xe4384",
+  "iat_deger": "0x201c79cb"
+ },
+ {
+  "e8": "0xb2a59",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "vm": "0x7c971c",
+  "okv_okuma": [],
+  "oft_slot": "0xe4d24",
+  "oft_deger": "0xd968b76d",
+  "iat_slot": "0xe4588",
+  "iat_deger": "0xaade3e6b"
+ },
+ {
+  "e8": "0xb2a5f",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_CIfmod",
+  "vm": "0x5648b3",
+  "okv_okuma": [
+   [
+    "0x43353b",
+    "0xc9af191f"
+   ]
+  ],
+  "oft_slot": "0xe4ba8",
+  "oft_deger": "0x3dfec1cf",
+  "iat_slot": "0xe440c",
+  "iat_deger": "0xd9533fcf"
+ },
+ {
+  "e8": "0xb2a65",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_cos_precise",
+  "vm": "0x62c3fc",
+  "okv_okuma": [
+   [
+    "0x4ee198",
+    "0x4b877b23"
+   ]
+  ],
+  "oft_slot": "0xe4bb0",
+  "oft_deger": "0x6af608cb",
+  "iat_slot": "0xe4414",
+  "iat_deger": "0xc0598ab"
+ },
+ {
+  "e8": "0xb2a71",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_acos_precise",
+  "vm": "0x733cd0",
+  "okv_okuma": [
+   [
+    "0x49e8ed",
+    "0x9d1e7634"
+   ]
+  ],
+  "oft_slot": "0xe4ba4",
+  "oft_deger": "0x4018e1af",
+  "iat_slot": "0xe4408",
+  "iat_deger": "0x25ecca3e"
+ },
+ {
+  "e8": "0xb2a77",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_sin_precise",
+  "vm": "0x5d0b5c",
+  "okv_okuma": [
+   [
+    "0x9b14b4",
+    "0xbcad0437"
+   ]
+  ],
+  "oft_slot": "0xe4bb4",
+  "oft_deger": "0x8b6c2ec8",
+  "iat_slot": "0xe4418",
+  "iat_deger": "0x70393941"
+ },
+ {
+  "e8": "0xb2a7d",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!ceil",
+  "vm": "0x3ec99f",
+  "okv_okuma": [
+   [
+    "0x5b4ede",
+    "0x9d94102d"
+   ]
+  ],
+  "oft_slot": "0xe4b9c",
+  "oft_deger": "0x9d80375",
+  "iat_slot": "0xe4400",
+  "iat_deger": "0x4c8e84be"
+ },
+ {
+  "e8": "0xb2a89",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "vm": "0x77d126",
+  "okv_okuma": [
+   [
+    "0x548ca8",
+    "0xa00cea8"
+   ]
+  ],
+  "oft_slot": "0xe4af0",
+  "oft_deger": "0xec8cf2b3",
+  "iat_slot": "0xe4354",
+  "iat_deger": "0x5e57dab"
+ },
+ {
+  "e8": "0xb2a8f",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_CIatan2",
+  "vm": "0x4cca92",
+  "okv_okuma": [],
+  "oft_slot": "0xe4b90",
+  "oft_deger": "0xd5cae106",
+  "iat_slot": "0xe43f4",
+  "iat_deger": "0x26a4ba2d"
+ },
+ {
+  "e8": "0xb2a95",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_log_precise",
+  "vm": "0x7e8c91",
+  "okv_okuma": [
+   [
+    "0x7b126b",
+    "0x9f324c11"
+   ],
+   [
+    "0x8d4ff4",
+    "0x81"
+   ],
+   [
+    "0x8d4ff5",
+    "0x44"
+   ],
+   [
+    "0x8d4ff6",
+    "0x24"
+   ],
+   [
+    "0x8d4ff7",
+    "0x4"
+   ],
+   [
+    "0x8d4ff8",
+    "0xa1"
+   ],
+   [
+    "0x8d4ff9",
+    "0xfb"
+   ],
+   [
+    "0x8d4ffa",
+    "0x12"
+   ],
+   [
+    "0x8d4ffb",
+    "0x0"
+   ],
+   [
+    "0x8d4ffc",
+    "0x66"
+   ],
+   [
+    "0x8d4ffd",
+    "0xc1"
+   ],
+   [
+    "0x8d4ffe",
+    "0xed"
+   ],
+   [
+    "0x8d4fff",
+    "0xb0"
+   ],
+   [
+    "0x8d5000",
+    "0xe8"
+   ],
+   [
+    "0x8d5001",
+    "0xed"
+   ],
+   [
+    "0x8d5002",
+    "0xf8"
+   ],
+   [
+    "0x8d5003",
+    "0xd4"
+   ],
+   [
+    "0x8d5004",
+    "0xff"
+   ],
+   [
+    "0x8d5005",
+    "0xf6"
+   ],
+   [
+    "0x8d5006",
+    "0xda"
+   ],
+   [
+    "0x8d5007",
+    "0xf"
+   ],
+   [
+    "0x8d5008",
+    "0x8d"
+   ],
+   [
+    "0x8d5009",
+    "0xf8"
+   ],
+   [
+    "0x8d500a",
+    "0xa7"
+   ],
+   [
+    "0x8d500b",
+    "0x1"
+   ]
+  ],
+  "oft_slot": "0xe4b94",
+  "oft_deger": "0x7add3bcf",
+  "iat_slot": "0xe43f8",
+  "iat_deger": "0x60cd6612"
+ },
+ {
+  "e8": "0xb2a9b",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_pow_precise",
+  "vm": "0x9bd04e",
+  "okv_okuma": [],
+  "oft_slot": "0xe4b98",
+  "oft_deger": "0x7be55989",
+  "iat_slot": "0xe43fc",
+  "iat_deger": "0x8598fe81"
+ },
+ {
+  "e8": "0xb2aa1",
+  "api": "api-ms-win-crt-heap-l1-1-0.dll!_callnewh",
+  "vm": "0x41489c",
+  "okv_okuma": [
+   [
+    "0x630b81",
+    "0xd18aa0a3"
+   ]
+  ],
+  "oft_slot": "0xe4b24",
+  "oft_deger": "0x42abaaef",
+  "iat_slot": "0xe4388",
+  "iat_deger": "0xc25b997d"
+ },
+ {
+  "e8": "0xb2aa7",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_seh_filter_dll",
+  "vm": "0x583e9f",
+  "okv_okuma": [
+   [
+    "0x4cacab",
+    "0xdcb3f300"
+   ]
+  ],
+  "oft_slot": "0xe4c34",
+  "oft_deger": "0x918449fc",
+  "iat_slot": "0xe4498",
+  "iat_deger": "0x3c5ffb91"
+ },
+ {
+  "e8": "0xb2ab3",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_initialize_narrow_environment",
+  "vm": "0x3b80bc",
+  "okv_okuma": [
+   [
+    "0x5438cf",
+    "0x4b0bbc2f"
+   ]
+  ],
+  "oft_slot": "0xe4c24",
+  "oft_deger": "0xa56edccc",
+  "iat_slot": "0xe4488",
+  "iat_deger": "0x50992df"
+ },
+ {
+  "e8": "0xb2ab9",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_initialize_onexit_table",
+  "vm": "0x427a79",
+  "okv_okuma": [
+   [
+    "0xa73c9c",
+    "0x8d2d9516"
+   ]
+  ],
+  "oft_slot": "0xe4c04",
+  "oft_deger": "0x9a8b5140",
+  "iat_slot": "0xe4468",
+  "iat_deger": "0x6da323dc"
+ },
+ {
+  "e8": "0xb2ac5",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_execute_onexit_table",
+  "vm": "0x6c2627",
+  "okv_okuma": [
+   [
+    "0x444787",
+    "0x42bb05b5"
+   ]
+  ],
+  "oft_slot": "0xe4bf8",
+  "oft_deger": "0x598253cb",
+  "iat_slot": "0xe445c",
+  "iat_deger": "0x35c05995"
+ },
+ {
+  "e8": "0xb2ad7",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_cexit",
+  "vm": "0x4ecbe8",
+  "okv_okuma": [
+   [
+    "0x5799ec",
+    "0x759a93bb"
+   ]
+  ],
+  "oft_slot": "0xe4bf0",
+  "oft_deger": "0xb2acebc",
+  "iat_slot": "0xe4454",
+  "iat_deger": "0xdbc2c524"
+ },
+ {
+  "e8": "0xb2af5",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!__setusermatherr",
+  "vm": "0x7f6add",
+  "okv_okuma": [],
+  "oft_slot": "0xe4bac",
+  "oft_deger": "0xd789af0b",
+  "iat_slot": "0xe4410",
+  "iat_deger": "0x7b8cd633"
+ },
+ {
+  "e8": "0xb2b07",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_get_wide_winmain_command_line",
+  "vm": "0x720acd",
+  "okv_okuma": [
+   [
+    "0x53cff9",
+    "0xff"
+   ],
+   [
+    "0x53cffa",
+    "0x74"
+   ],
+   [
+    "0x53cffb",
+    "0x24"
+   ],
+   [
+    "0x53cffc",
+    "0x0"
+   ],
+   [
+    "0x53cffd",
+    "0x9d"
+   ],
+   [
+    "0x53cffe",
+    "0x8d"
+   ],
+   [
+    "0x53cfff",
+    "0x64"
+   ],
+   [
+    "0x53d000",
+    "0x24"
+   ],
+   [
+    "0x53d001",
+    "0x14"
+   ],
+   [
+    "0x53d002",
+    "0xc2"
+   ],
+   [
+    "0x53d003",
+    "0x4"
+   ],
+   [
+    "0x53d004",
+    "0x0"
+   ],
+   [
+    "0x53d005",
+    "0xf"
+   ],
+   [
+    "0x53d006",
+    "0x85"
+   ],
+   [
+    "0x53d007",
+    "0xc8"
+   ],
+   [
+    "0x53d008",
+    "0x99"
+   ],
+   [
+    "0x53d009",
+    "0x21"
+   ],
+   [
+    "0x53d00a",
+    "0x0"
+   ],
+   [
+    "0x53d00b",
+    "0xf6"
+   ],
+   [
+    "0x53d00c",
+    "0xd2"
+   ],
+   [
+    "0x53d00d",
+    "0xf"
+   ],
+   [
+    "0x7041be",
+    "0x3d9ee0a0"
+   ]
+  ],
+  "oft_slot": "0xe4c10",
+  "oft_deger": "0xe1c85015",
+  "iat_slot": "0xe4474",
+  "iat_deger": "0x78765a55"
+ },
+ {
+  "e8": "0xb2b0d",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_initterm",
+  "vm": "0x3c8093",
+  "okv_okuma": [
+   [
+    "0x75d7ab",
+    "0xea388a17"
+   ]
+  ],
+  "oft_slot": "0xe4c14",
+  "oft_deger": "0x19df97f8",
+  "iat_slot": "0xe4478",
+  "iat_deger": "0xb410615b"
+ },
+ {
+  "e8": "0xb2b13",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_initterm_e",
+  "vm": "0x431d61",
+  "okv_okuma": [
+   [
+    "0x60427f",
+    "0x4a15a53a"
+   ]
+  ],
+  "oft_slot": "0xe4c18",
+  "oft_deger": "0xef669741",
+  "iat_slot": "0xe447c",
+  "iat_deger": "0x50992af"
+ },
+ {
+  "e8": "0xb2b19",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!exit",
+  "vm": "0x5dde04",
+  "okv_okuma": [
+   [
+    "0x3af430",
+    "0xafb4a594"
+   ]
+  ],
+  "oft_slot": "0xe4c1c",
+  "oft_deger": "0xa50442ac",
+  "iat_slot": "0xe4480",
+  "iat_deger": "0x92d3f8dd"
+ },
+ {
+  "e8": "0xb2b25",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!_set_fmode",
+  "vm": "0x3e2ea2",
+  "okv_okuma": [],
+  "oft_slot": "0xe4c8c",
+  "oft_deger": "0x9dd7825a",
+  "iat_slot": "0xe44f0",
+  "iat_deger": "0x7b10fedf"
+ },
+ {
+  "e8": "0xb2b37",
+  "api": "api-ms-win-crt-locale-l1-1-0.dll!_configthreadlocale",
+  "vm": "0x4061d0",
+  "okv_okuma": [
+   [
+    "0x436414",
+    "0xe23dc6b9"
+   ]
+  ],
+  "oft_slot": "0xe4b5c",
+  "oft_deger": "0x12f4e860",
+  "iat_slot": "0xe43c0",
+  "iat_deger": "0xdaff22ec"
+ },
+ {
+  "e8": "0xb2b3d",
+  "api": "api-ms-win-crt-heap-l1-1-0.dll!_set_new_mode",
+  "vm": "0x52345c",
+  "okv_okuma": [
+   [
+    "0x719890",
+    "0x6382a3b2"
+   ]
+  ],
+  "oft_slot": "0xe4b28",
+  "oft_deger": "0x92195e1c",
+  "iat_slot": "0xe438c",
+  "iat_deger": "0xd66fc9b7"
+ },
+ {
+  "e8": "0xb2b4f",
+  "api": "KERNEL32.dll!IsProcessorFeaturePresent",
+  "vm": "0x4f29e4",
+  "okv_okuma": [
+   [
+    "0x944981",
+    "0xaa021cae"
+   ]
+  ],
+  "oft_slot": "0xe48d4",
+  "oft_deger": "0x9bb86c2",
+  "iat_slot": "0xe4138",
+  "iat_deger": "0xa1548a26"
+ },
+ {
+  "e8": "0xb2b55",
+  "api": "KERNEL32.dll!CloseHandle",
+  "vm": "0x62c53d",
+  "okv_okuma": [
+   [
+    "0x3cbff4",
+    "0x8b"
+   ],
+   [
+    "0x3cbff5",
+    "0x94"
+   ],
+   [
+    "0x3cbff6",
+    "0x34"
+   ],
+   [
+    "0x3cbff7",
+    "0xc9"
+   ],
+   [
+    "0x3cbff8",
+    "0xc"
+   ],
+   [
+    "0x3cbff9",
+    "0x95"
+   ],
+   [
+    "0x3cbffa",
+    "0xb8"
+   ],
+   [
+    "0x3cbffb",
+    "0x81"
+   ],
+   [
+    "0x3cbffc",
+    "0xb4"
+   ],
+   [
+    "0x3cbffd",
+    "0x34"
+   ],
+   [
+    "0x3cbffe",
+    "0xd5"
+   ],
+   [
+    "0x3cbfff",
+    "0xc"
+   ],
+   [
+    "0x3cc000",
+    "0x95"
+   ],
+   [
+    "0x3cc001",
+    "0xb8"
+   ],
+   [
+    "0x3cc002",
+    "0x3b"
+   ],
+   [
+    "0x3cc003",
+    "0x1a"
+   ],
+   [
+    "0x3cc004",
+    "0xab"
+   ],
+   [
+    "0x3cc005",
+    "0x73"
+   ],
+   [
+    "0x3cc006",
+    "0x81"
+   ],
+   [
+    "0x3cc007",
+    "0xf6"
+   ],
+   [
+    "0x3cc008",
+    "0x86"
+   ],
+   [
+    "0x3cc009",
+    "0x78"
+   ],
+   [
+    "0x3cc00a",
+    "0x92"
+   ],
+   [
+    "0x5bc9ca",
+    "0x6f0659bc"
+   ]
+  ],
+  "oft_slot": "0xe4868",
+  "oft_deger": "0x58463961",
+  "iat_slot": "0xe40cc",
+  "iat_deger": "0x37744fcc"
+ },
+ {
+  "e8": "0xb2b7f",
+  "api": "KERNEL32.dll!WaitForSingleObjectEx",
+  "vm": "0x7039b3",
+  "okv_okuma": [
+   [
+    "0xa8a952",
+    "0x3b371a14"
+   ]
+  ],
+  "oft_slot": "0xe4884",
+  "oft_deger": "0x26cf5ad",
+  "iat_slot": "0xe40e8",
+  "iat_deger": "0x7d145d88"
+ },
+ {
+  "e8": "0xb2b8b",
+  "api": "KERNEL32.dll!GetModuleHandleW",
+  "vm": "0x5b02c1",
+  "okv_okuma": [
+   [
+    "0x446c3d",
+    "0xe2aacab5"
+   ]
+  ],
+  "oft_slot": "0xe488c",
+  "oft_deger": "0x42903c2d",
+  "iat_slot": "0xe40f0",
+  "iat_deger": "0xc2107f5e"
+ },
+ {
+  "e8": "0xb2bb5",
+  "api": "KERNEL32.dll!GetCurrentProcessId",
+  "vm": "0x5c39b1",
+  "okv_okuma": [
+   [
+    "0x907432",
+    "0xfe2c939a"
+   ]
+  ],
+  "oft_slot": "0xe48a8",
+  "oft_deger": "0xa45d1789",
+  "iat_slot": "0xe410c",
+  "iat_deger": "0xe331b6ec"
+ },
+ {
+  "e8": "0xb2bbb",
+  "api": "KERNEL32.dll!GetCurrentThreadId",
+  "vm": "0x5a8bea",
+  "okv_okuma": [
+   [
+    "0x39249d",
+    "0xa5a1592e"
+   ]
+  ],
+  "oft_slot": "0xe48ac",
+  "oft_deger": "0xd8894290",
+  "iat_slot": "0xe4110",
+  "iat_deger": "0x76f2a91d"
+ },
+ {
+  "e8": "0xb2bcd",
+  "api": "KERNEL32.dll!InitializeSListHead",
+  "vm": "0x4124bd",
+  "okv_okuma": [
+   [
+    "0x3af412",
+    "0xeb53d0e"
+   ],
+   [
+    "0x5dd82d",
+    "0xd5109da3"
+   ]
+  ],
+  "oft_slot": "0xe48d0",
+  "oft_deger": "0xf03fb96f",
+  "iat_slot": "0xe4134",
+  "iat_deger": "0xd1fd1fe3"
+ }
+]

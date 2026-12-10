@@ -1,0 +1,1521 @@
+[
+ {
+  "e8": "0x6a75",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "durum": "ret",
+  "T": "0x445b9f",
+  "aday": 1
+ },
+ {
+  "e8": "0x6eea",
+  "api": "USER32.dll!AdjustWindowRect",
+  "durum": "ret",
+  "T": "0x7e781b",
+  "aday": 1
+ },
+ {
+  "e8": "0x71b2",
+  "api": "USER32.dll!UpdateWindow",
+  "durum": "ret",
+  "T": "0x4a4f51",
+  "aday": 1
+ },
+ {
+  "e8": "0x71cd",
+  "api": "USER32.dll!DestroyWindow",
+  "yontem": "ret-degil",
+  "durum": "butce",
+  "T": null
+ },
+ {
+  "e8": "0x7b52",
+  "api": "USER32.dll!GetClientRect",
+  "durum": "ret",
+  "T": "0xe800d",
+  "aday": 1
+ },
+ {
+  "e8": "0x7dce",
+  "api": "KERNEL32.dll!GetModuleFileNameA",
+  "durum": "ret",
+  "T": "0x64ecc2",
+  "aday": 1
+ },
+ {
+  "e8": "0x82d1",
+  "api": "KERNEL32.dll!GetFileAttributesA",
+  "yontem": "ret-degil",
+  "durum": "butce",
+  "T": null
+ },
+ {
+  "e8": "0x8333",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x8dc3",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x8f11",
+  "api": "USER32.dll!CreateWindowExW",
+  "durum": "ret",
+  "T": "0x56b1ac",
+  "aday": 1
+ },
+ {
+  "e8": "0x8ffa",
+  "api": "USER32.dll!MessageBoxW",
+  "durum": "ret",
+  "T": "0xfb13a",
+  "aday": 1
+ },
+ {
+  "e8": "0x906d",
+  "api": "USER32.dll!UpdateWindow",
+  "durum": "ret",
+  "T": "0x624a60",
+  "aday": 1
+ },
+ {
+  "e8": "0x9075",
+  "api": "USER32.dll!UpdateWindow",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x93a6",
+  "api": "USER32.dll!PostQuitMessage",
+  "durum": "ret",
+  "T": "0xfb108",
+  "aday": 1
+ },
+ {
+  "e8": "0x951d",
+  "api": "USER32.dll!ShowWindow",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x973b",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x9adc",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x9cac",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "durum": "ret",
+  "T": "0x445b9f",
+  "aday": 1
+ },
+ {
+  "e8": "0xa18e",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xa224",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xa6fd",
+  "api": "USER32.dll!MessageBoxA",
+  "durum": "ret",
+  "T": "0x6a6fdd",
+  "aday": 1
+ },
+ {
+  "e8": "0xa729",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xab71",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb670",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "durum": "ret",
+  "T": "0x3ec8f7",
+  "aday": 1
+ },
+ {
+  "e8": "0xb6b7",
+  "api": "api-ms-win-crt-heap-l1-1-0.dll!free",
+  "durum": "ret",
+  "T": "0x108270",
+  "aday": 1
+ },
+ {
+  "e8": "0xdc3a",
+  "api": "api-ms-win-crt-string-l1-1-0.dll!strncpy",
+  "durum": "ret",
+  "T": "0x4bbf8e",
+  "aday": 1
+ },
+ {
+  "e8": "0x204aa",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fflush",
+  "durum": "ret",
+  "T": "0x7900ff",
+  "aday": 1
+ },
+ {
+  "e8": "0x285a1",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0x285c0",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0x28669",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "durum": "ret",
+  "T": null,
+  "aday": 0
+ },
+ {
+  "e8": "0x286b1",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fread",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0x2882e",
+  "api": "KERNEL32.dll!MultiByteToWideChar",
+  "durum": "ret",
+  "T": "0x5dd82d",
+  "aday": 1
+ },
+ {
+  "e8": "0x28851",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!_wfopen",
+  "durum": "ret",
+  "T": "0x38e540",
+  "aday": 1
+ },
+ {
+  "e8": "0x289a0",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fwrite",
+  "durum": "ret",
+  "T": "0x7a71a7",
+  "aday": 1
+ },
+ {
+  "e8": "0x289e5",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x28adf",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x28c39",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x28cf3",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x2e3f7",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0x2e419",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fread",
+  "durum": "ret",
+  "T": "0x74ca18",
+  "aday": 1
+ },
+ {
+  "e8": "0x2ebce",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fflush",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x2efc8",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fwrite",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x2f150",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__acrt_iob_func",
+  "durum": "ret",
+  "T": "0x3d6d6a",
+  "aday": 1
+ },
+ {
+  "e8": "0x34d0d",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!ftell",
+  "durum": "ret",
+  "T": "0x58ff5e",
+  "aday": 1
+ },
+ {
+  "e8": "0x34d26",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "durum": "ret",
+  "T": "0xfdc48",
+  "aday": 1
+ },
+ {
+  "e8": "0x34d38",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!ftell",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x34d82",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fread",
+  "durum": "ret",
+  "T": "0x74ca18",
+  "aday": 1
+ },
+ {
+  "e8": "0x34e2f",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fwrite",
+  "durum": "ret",
+  "T": "0x7a71a7",
+  "aday": 1
+ },
+ {
+  "e8": "0x37677",
+  "api": "USER32.dll!CloseClipboard",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x37684",
+  "api": "KERNEL32.dll!GlobalLock",
+  "durum": "ret",
+  "T": "0x3a1412",
+  "aday": 1
+ },
+ {
+  "e8": "0x376d2",
+  "api": "KERNEL32.dll!WideCharToMultiByte",
+  "durum": "ret",
+  "T": "0x6b1ec6",
+  "aday": 1
+ },
+ {
+  "e8": "0x376dc",
+  "api": "USER32.dll!CloseClipboard",
+  "durum": "ret",
+  "T": "0x7752bf",
+  "aday": 1
+ },
+ {
+  "e8": "0x376e2",
+  "api": "USER32.dll!CloseClipboard",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x37744",
+  "api": "SHELL32.dll!ShellExecuteA",
+  "durum": "ret",
+  "T": "0xab7c50",
+  "aday": 1
+ },
+ {
+  "e8": "0x37767",
+  "api": "USER32.dll!OpenClipboard",
+  "durum": "ret",
+  "T": "0x97d1d5",
+  "aday": 1
+ },
+ {
+  "e8": "0x37782",
+  "api": "KERNEL32.dll!MultiByteToWideChar",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x37791",
+  "api": "KERNEL32.dll!GlobalAlloc",
+  "durum": "ret",
+  "T": "0x51175f",
+  "aday": 1
+ },
+ {
+  "e8": "0x377b4",
+  "api": "KERNEL32.dll!GlobalUnlock",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x377ca",
+  "api": "USER32.dll!SetClipboardData",
+  "durum": "ret",
+  "T": "0x43a099",
+  "aday": 1
+ },
+ {
+  "e8": "0x377d4",
+  "api": "USER32.dll!CloseClipboard",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0x3c5d8",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fwrite",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x3dc89",
+  "api": "api-ms-win-crt-string-l1-1-0.dll!strncpy",
+  "durum": "ret",
+  "T": "0x4bbf8e",
+  "aday": 1
+ },
+ {
+  "e8": "0x42684",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "durum": "ret",
+  "T": "0x43353b",
+  "aday": 1
+ },
+ {
+  "e8": "0x4c3c8",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "durum": "ret",
+  "T": "0x3ec8f7",
+  "aday": 1
+ },
+ {
+  "e8": "0x4c485",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x4e9ba",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__acrt_iob_func",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x4ea0c",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsscanf",
+  "durum": "ret",
+  "T": "0xe8156",
+  "aday": 1
+ },
+ {
+  "e8": "0x6973b",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x7e58b",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "durum": "ret",
+  "T": "0xa782a2",
+  "aday": 1
+ },
+ {
+  "e8": "0x7e68b",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0x7e8b8",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0x7e9c7",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x7eae8",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0x95be9",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0x984fc",
+  "api": "api-ms-win-crt-string-l1-1-0.dll!strncmp",
+  "durum": "ret",
+  "T": "0x548ca8",
+  "aday": 1
+ },
+ {
+  "e8": "0xa1f95",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xa3a12",
+  "api": "api-ms-win-crt-utility-l1-1-0.dll!qsort",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xae0c0",
+  "api": "dwmapi.dll!DwmIsCompositionEnabled",
+  "durum": "ret",
+  "T": "0x50d17f",
+  "aday": 1
+ },
+ {
+  "e8": "0xae0f2",
+  "api": "dwmapi.dll!DwmGetColorizationColor",
+  "durum": "ret",
+  "T": "0x74cfc5",
+  "aday": 1
+ },
+ {
+  "e8": "0xae118",
+  "api": "dwmapi.dll!DwmEnableBlurBehindWindow",
+  "durum": "ret",
+  "T": "0x4664a9",
+  "aday": 1
+ },
+ {
+  "e8": "0xae159",
+  "api": "GDI32.dll!DeleteObject",
+  "durum": "ret",
+  "T": "0x47f06a",
+  "aday": 1
+ },
+ {
+  "e8": "0xae21b",
+  "api": "KERNEL32.dll!GetProcAddress",
+  "durum": "ret",
+  "T": "0xfeb4e",
+  "aday": 1
+ },
+ {
+  "e8": "0xae287",
+  "api": "KERNEL32.dll!LoadLibraryA",
+  "durum": "ret",
+  "T": "0x385625",
+  "aday": 1
+ },
+ {
+  "e8": "0xae35d",
+  "api": "KERNEL32.dll!GetProcAddress",
+  "durum": "ret",
+  "T": "0xfeb4e",
+  "aday": 1
+ },
+ {
+  "e8": "0xae39e",
+  "api": "USER32.dll!GetDC",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xae432",
+  "api": "KERNEL32.dll!LoadLibraryA",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xae513",
+  "api": "KERNEL32.dll!GetProcAddress",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xae583",
+  "api": "USER32.dll!GetDC",
+  "durum": "ret",
+  "T": "0x389626",
+  "aday": 1
+ },
+ {
+  "e8": "0xae5c3",
+  "api": "USER32.dll!ReleaseDC",
+  "durum": "ret",
+  "T": "0xfb541",
+  "aday": 1
+ },
+ {
+  "e8": "0xae749",
+  "api": "KERNEL32.dll!QueryPerformanceFrequency",
+  "durum": "ret",
+  "T": "0x7d2d53",
+  "aday": 1
+ },
+ {
+  "e8": "0xae75c",
+  "api": "KERNEL32.dll!QueryPerformanceCounter",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0xae7dc",
+  "api": "KERNEL32.dll!GetLocaleInfoA",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xae825",
+  "api": "KERNEL32.dll!LoadLibraryA",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0xaf129",
+  "api": "USER32.dll!GetClientRect",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xaf15f",
+  "api": "KERNEL32.dll!QueryPerformanceCounter",
+  "durum": "ret",
+  "T": "0x52fcfa",
+  "aday": 1
+ },
+ {
+  "e8": "0xaf1fc",
+  "api": "USER32.dll!ClientToScreen",
+  "durum": "ret",
+  "T": "0x599983",
+  "aday": 1
+ },
+ {
+  "e8": "0xaf20c",
+  "api": "USER32.dll!SetCursorPos",
+  "durum": "ret",
+  "T": "0x37a28a",
+  "aday": 1
+ },
+ {
+  "e8": "0xaf224",
+  "api": "USER32.dll!GetCursorPos",
+  "durum": "ret",
+  "T": "0x395b89",
+  "aday": 1
+ },
+ {
+  "e8": "0xafb12",
+  "api": "KERNEL32.dll!GetLocaleInfoA",
+  "durum": "ret",
+  "T": "0x3783b2",
+  "aday": 1
+ },
+ {
+  "e8": "0xafb79",
+  "api": "USER32.dll!SetCursor",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0xafb8c",
+  "api": "USER32.dll!SetCursor",
+  "durum": "ret",
+  "T": "0x7529e1",
+  "aday": 1
+ },
+ {
+  "e8": "0xafb93",
+  "api": "USER32.dll!SetCursor",
+  "durum": "ret",
+  "T": "0x705461",
+  "aday": 1
+ },
+ {
+  "e8": "0xafba5",
+  "api": "USER32.dll!SetCursor",
+  "durum": "ret",
+  "T": "0x7529e1",
+  "aday": 1
+ },
+ {
+  "e8": "0xafbac",
+  "api": "USER32.dll!SetCursor",
+  "durum": "ret",
+  "T": "0x705461",
+  "aday": 1
+ },
+ {
+  "e8": "0xafbbe",
+  "api": "USER32.dll!SetCursor",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xafbc5",
+  "api": "USER32.dll!SetCursor",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xafbdd",
+  "api": "USER32.dll!SetCursor",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xafbf6",
+  "api": "USER32.dll!SetCursor",
+  "durum": "ret",
+  "T": "0x705461",
+  "aday": 1
+ },
+ {
+  "e8": "0xafc09",
+  "api": "USER32.dll!SetCursor",
+  "durum": "ret",
+  "T": null,
+  "aday": 2
+ },
+ {
+  "e8": "0xafc0f",
+  "api": "USER32.dll!SetCursor",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xafc22",
+  "api": "USER32.dll!SetCursor",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0xafc29",
+  "api": "USER32.dll!SetCursor",
+  "durum": "ret",
+  "T": "0x705461",
+  "aday": 1
+ },
+ {
+  "e8": "0xafd70",
+  "api": "USER32.dll!TrackMouseEvent",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xafe9e",
+  "api": "USER32.dll!GetKeyState",
+  "durum": "ret",
+  "T": "0x678ea1",
+  "aday": 1
+ },
+ {
+  "e8": "0xafeca",
+  "api": "USER32.dll!GetKeyState",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb0046",
+  "api": "KERNEL32.dll!MultiByteToWideChar",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb008a",
+  "api": "USER32.dll!GetMessageExtraInfo",
+  "durum": "ret",
+  "T": "0x45bc16",
+  "aday": 1
+ },
+ {
+  "e8": "0xb0158",
+  "api": "USER32.dll!ScreenToClient",
+  "durum": "ret",
+  "T": "0xfa7c9",
+  "aday": 1
+ },
+ {
+  "e8": "0xb0309",
+  "api": "USER32.dll!ReleaseCapture",
+  "durum": "ret",
+  "T": "0xf7176",
+  "aday": 1
+ },
+ {
+  "e8": "0xb07e2",
+  "api": "KERNEL32.dll!GetProcAddress",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0xb084e",
+  "api": "KERNEL32.dll!VerSetConditionMask",
+  "durum": "ret",
+  "T": "0x4db4d8",
+  "aday": 1
+ },
+ {
+  "e8": "0xb08a9",
+  "api": "D3DCOMPILER_47.dll!D3DCompile",
+  "durum": "ret",
+  "T": "0x5878a2",
+  "aday": 1
+ },
+ {
+  "e8": "0xb08af",
+  "api": "KERNEL32.dll!GetCurrentDirectoryA",
+  "durum": "ret",
+  "T": "0x5a5219",
+  "aday": 1
+ },
+ {
+  "e8": "0xb08bb",
+  "api": "KERNEL32.dll!GetModuleFileNameA",
+  "durum": "ret",
+  "T": "0x3fc1f8",
+  "aday": 1
+ },
+ {
+  "e8": "0xb08c7",
+  "api": "KERNEL32.dll!GlobalUnlock",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb08eb",
+  "api": "KERNEL32.dll!QueryPerformanceCounter",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb08f7",
+  "api": "KERNEL32.dll!FreeLibrary",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb0909",
+  "api": "KERNEL32.dll!LoadLibraryA",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb0915",
+  "api": "KERNEL32.dll!GetLocaleInfoA",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb0927",
+  "api": "USER32.dll!DefWindowProcW",
+  "durum": "ret",
+  "T": "0x792ff2",
+  "aday": 1
+ },
+ {
+  "e8": "0xb092d",
+  "api": "USER32.dll!PostQuitMessage",
+  "durum": "ret",
+  "T": "0x69efd9",
+  "aday": 1
+ },
+ {
+  "e8": "0xb094b",
+  "api": "USER32.dll!ShowWindow",
+  "durum": "ret",
+  "T": "0xfbc50",
+  "aday": 1
+ },
+ {
+  "e8": "0xb0957",
+  "api": "USER32.dll!GetSystemMetrics",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb095d",
+  "api": "USER32.dll!UpdateWindow",
+  "durum": "ret",
+  "T": "0x7e299d",
+  "aday": 1
+ },
+ {
+  "e8": "0xb096f",
+  "api": "USER32.dll!MessageBoxW",
+  "durum": "ret",
+  "T": "0x7e781b",
+  "aday": 1
+ },
+ {
+  "e8": "0xb097b",
+  "api": "USER32.dll!MessageBoxA",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb0993",
+  "api": "USER32.dll!GetClipboardData",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb09a5",
+  "api": "USER32.dll!TrackMouseEvent",
+  "durum": "ret",
+  "T": "0x580a0a",
+  "aday": 1
+ },
+ {
+  "e8": "0xb09b1",
+  "api": "USER32.dll!GetKeyState",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb09bd",
+  "api": "USER32.dll!SetCapture",
+  "durum": "ret",
+  "T": "0x5beb54",
+  "aday": 1
+ },
+ {
+  "e8": "0xb09cf",
+  "api": "USER32.dll!GetForegroundWindow",
+  "durum": "ret",
+  "T": "0x808d97",
+  "aday": 1
+ },
+ {
+  "e8": "0xb09f3",
+  "api": "USER32.dll!ClientToScreen",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb09f9",
+  "api": "USER32.dll!LoadCursorW",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb0a0b",
+  "api": "GDI32.dll!CreateRectRgn",
+  "durum": "ret",
+  "T": "0x93e5ad",
+  "aday": 1
+ },
+ {
+  "e8": "0xb0a11",
+  "api": "GDI32.dll!DeleteObject",
+  "durum": "ret",
+  "T": "0xa30527",
+  "aday": 1
+ },
+ {
+  "e8": "0xb0a1d",
+  "api": "SHELL32.dll!ShellExecuteA",
+  "durum": "ret",
+  "T": "0x596048",
+  "aday": 1
+ },
+ {
+  "e8": "0xb0a23",
+  "api": "MSVCP140.dll!?_Xlength_error@std@@YAXPBD@Z",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb0a2f",
+  "api": "MSVCP140.dll!?_Xbad_function_call@std@@YAXXZ",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0xb1568",
+  "api": "KERNEL32.dll!IsProcessorFeaturePresent",
+  "durum": "ret",
+  "T": "0x5bc9ca",
+  "aday": 1
+ },
+ {
+  "e8": "0xb1829",
+  "api": "KERNEL32.dll!GetModuleHandleW",
+  "durum": "ret",
+  "T": "0x4876d2",
+  "aday": 1
+ },
+ {
+  "e8": "0xb183a",
+  "api": "KERNEL32.dll!GetModuleHandleW",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb184c",
+  "api": "KERNEL32.dll!GetProcAddress",
+  "durum": "ret",
+  "T": "0xfeb4e",
+  "aday": 1
+ },
+ {
+  "e8": "0xb187d",
+  "api": "KERNEL32.dll!CreateEventW",
+  "durum": "ret",
+  "T": "0x446c3d",
+  "aday": 1
+ },
+ {
+  "e8": "0xb18b9",
+  "api": "KERNEL32.dll!DeleteCriticalSection",
+  "durum": "ret",
+  "T": "0x431056",
+  "aday": 1
+ },
+ {
+  "e8": "0xb18ee",
+  "api": "KERNEL32.dll!LeaveCriticalSection",
+  "durum": "ret",
+  "T": "0x5d319c",
+  "aday": 1
+ },
+ {
+  "e8": "0xb190e",
+  "api": "KERNEL32.dll!EnterCriticalSection",
+  "durum": "ret",
+  "T": "0x16b714",
+  "aday": 1
+ },
+ {
+  "e8": "0xb196a",
+  "api": "KERNEL32.dll!EnterCriticalSection",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb19a8",
+  "api": "KERNEL32.dll!LeaveCriticalSection",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb19f7",
+  "api": "KERNEL32.dll!SetEvent",
+  "durum": "ret",
+  "T": "0x70f3cd",
+  "aday": 1
+ },
+ {
+  "e8": "0xb1a03",
+  "api": "KERNEL32.dll!ResetEvent",
+  "durum": "ret",
+  "T": "0xa8a952",
+  "aday": 1
+ },
+ {
+  "e8": "0xb1a54",
+  "api": "KERNEL32.dll!LeaveCriticalSection",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb1a65",
+  "api": "KERNEL32.dll!EnterCriticalSection",
+  "durum": "ret",
+  "T": "0x762705",
+  "aday": 1
+ },
+ {
+  "e8": "0xb1a6b",
+  "api": "KERNEL32.dll!EnterCriticalSection",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb1f8d",
+  "api": "KERNEL32.dll!IsDebuggerPresent",
+  "durum": "ret",
+  "T": "0x3f5b2b",
+  "aday": 1
+ },
+ {
+  "e8": "0xb1fad",
+  "api": "KERNEL32.dll!SetUnhandledExceptionFilter",
+  "durum": "ret",
+  "T": "0x5cb6b2",
+  "aday": 1
+ },
+ {
+  "e8": "0xb1fb6",
+  "api": "KERNEL32.dll!UnhandledExceptionFilter",
+  "durum": "ret",
+  "T": "0x3850d7",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2030",
+  "api": "KERNEL32.dll!GetStartupInfoW",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0xb20b3",
+  "api": "KERNEL32.dll!SetUnhandledExceptionFilter",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb240b",
+  "api": "KERNEL32.dll!IsProcessorFeaturePresent",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2552",
+  "api": "KERNEL32.dll!IsProcessorFeaturePresent",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb27b4",
+  "api": "KERNEL32.dll!GetSystemTimeAsFileTime",
+  "durum": "ret",
+  "T": "0xfbe02",
+  "aday": 1
+ },
+ {
+  "e8": "0xb27cd",
+  "api": "KERNEL32.dll!GetCurrentProcessId",
+  "durum": "ret",
+  "T": "0x39249d",
+  "aday": 1
+ },
+ {
+  "e8": "0xb27da",
+  "api": "KERNEL32.dll!QueryPerformanceCounter",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2877",
+  "api": "KERNEL32.dll!InitializeSListHead",
+  "durum": "ret",
+  "T": "0x3af412",
+  "aday": 1
+ },
+ {
+  "e8": "0xb297b",
+  "api": "IMM32.dll!ImmSetCandidateWindow",
+  "durum": "ret",
+  "T": "0x3ebaa4",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2981",
+  "api": "dwmapi.dll!DwmEnableBlurBehindWindow",
+  "durum": "ret",
+  "T": "0x5716e8",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2987",
+  "api": "dwmapi.dll!DwmGetColorizationColor",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2993",
+  "api": "VCRUNTIME140.dll!strrchr",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb29b1",
+  "api": "VCRUNTIME140.dll!memcpy",
+  "durum": "ret",
+  "T": "0xaa5ff6",
+  "aday": 1
+ },
+ {
+  "e8": "0xb29b7",
+  "api": "VCRUNTIME140.dll!memmove",
+  "durum": "ret",
+  "T": "0x54a609",
+  "aday": 1
+ },
+ {
+  "e8": "0xb29c9",
+  "api": "VCRUNTIME140.dll!memset",
+  "durum": "ret",
+  "T": "0x64d72f",
+  "aday": 1
+ },
+ {
+  "e8": "0xb29db",
+  "api": "VCRUNTIME140.dll!strchr",
+  "durum": "ret",
+  "T": "0x3fb894",
+  "aday": 1
+ },
+ {
+  "e8": "0xb29ed",
+  "api": "VCRUNTIME140.dll!_except_handler4_common",
+  "durum": "ret",
+  "T": "0x5c7552",
+  "aday": 1
+ },
+ {
+  "e8": "0xb29f9",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ },
+ {
+  "e8": "0xb29ff",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a0b",
+  "api": "api-ms-win-crt-string-l1-1-0.dll!strncpy",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a1d",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!_wfopen",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a2f",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a35",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!ftell",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a41",
+  "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vfprintf",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a53",
+  "api": "api-ms-win-crt-heap-l1-1-0.dll!malloc",
+  "durum": "ret",
+  "T": "0x108270",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a5f",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_CIfmod",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a65",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_cos_precise",
+  "durum": "ret",
+  "T": "0x4ee198",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a71",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_acos_precise",
+  "durum": "ret",
+  "T": "0x49e8ed",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a77",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_sin_precise",
+  "durum": "ret",
+  "T": "0x9b14b4",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a7d",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!ceil",
+  "durum": "ret",
+  "T": "0x5b4ede",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a89",
+  "api": "api-ms-win-crt-convert-l1-1-0.dll!atof",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2a95",
+  "api": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_log_precise",
+  "durum": "ret",
+  "T": "0x7b126b",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2aa1",
+  "api": "api-ms-win-crt-heap-l1-1-0.dll!_callnewh",
+  "durum": "ret",
+  "T": "0x630b81",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2aa7",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_seh_filter_dll",
+  "durum": "ret",
+  "T": "0x4cacab",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2ab3",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_initialize_narrow_environment",
+  "durum": "ret",
+  "T": "0x5438cf",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2ab9",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_initialize_onexit_table",
+  "durum": "ret",
+  "T": "0xa73c9c",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2ac5",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_execute_onexit_table",
+  "durum": "ret",
+  "T": "0x444787",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2ad7",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_cexit",
+  "durum": "ret",
+  "T": "0x5799ec",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2b07",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_get_wide_winmain_command_line",
+  "durum": "ret",
+  "T": "0x7041be",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2b0d",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_initterm",
+  "durum": "ret",
+  "T": "0x75d7ab",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2b13",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!_initterm_e",
+  "durum": "ret",
+  "T": "0x60427f",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2b19",
+  "api": "api-ms-win-crt-runtime-l1-1-0.dll!exit",
+  "durum": "ret",
+  "T": "0x3af430",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2b37",
+  "api": "api-ms-win-crt-locale-l1-1-0.dll!_configthreadlocale",
+  "durum": "ret",
+  "T": "0x436414",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2b3d",
+  "api": "api-ms-win-crt-heap-l1-1-0.dll!_set_new_mode",
+  "durum": "ret",
+  "T": "0x719890",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2b4f",
+  "api": "KERNEL32.dll!IsProcessorFeaturePresent",
+  "durum": "ret",
+  "T": "0x944981",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2b55",
+  "api": "KERNEL32.dll!CloseHandle",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2b7f",
+  "api": "KERNEL32.dll!WaitForSingleObjectEx",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2b8b",
+  "api": "KERNEL32.dll!GetModuleHandleW",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2bb5",
+  "api": "KERNEL32.dll!GetCurrentProcessId",
+  "durum": "ret",
+  "T": "0x907432",
+  "aday": 1
+ },
+ {
+  "e8": "0xb2bbb",
+  "api": "KERNEL32.dll!GetCurrentThreadId",
+  "durum": "ret",
+  "T": null,
+  "aday": 1
+ },
+ {
+  "e8": "0xb2bcd",
+  "api": "KERNEL32.dll!InitializeSListHead",
+  "yontem": "ret-degil",
+  "durum": "hata",
+  "T": null
+ }
+]

@@ -3,7 +3,7 @@
 # gözlemiyle doğrulanır (vmp394+tests=aracta · doc+knowledge=belge ·
 # geri kalan=arşiv — Yontemler.md gövdesi depoda yaşamaya devam eder).
 # Test: tests/test_yontem.py (sayı + bütünlük + durum tutarlılığı).
-yontem_sayisi: 449
+yontem_sayisi: 457
 uretim: V475
 yontemler:
   Y1:
@@ -2235,7 +2235,7 @@ yontemler:
     baslik: ".İDATA YAPI-HARİTASI (konum-korunan şifreli dizi"
     kanit: "V476-2"
     kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
-    durum: arşiv
+    durum: belge
   Y456:
     baslik: "YAPISAL OEP AYIRTICISI (çok-aday → tek"
     kanit: "V476-4"
@@ -2251,7 +2251,47 @@ yontemler:
     kanit: "V476-4"
     kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
     durum: arşiv
+  Y459:
+    baslik: "DETERMİNİSTİK OKUMA KESTİRİMİ"
+    kanit: "V477-0"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y460:
+    baslik: "KOÇAN-TABLO PAYLAŞIM KANUNU"
+    kanit: "V477-0"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y461:
+    baslik: "TERMİNAL-DUYARLILIK DELTA TESTİ"
+    kanit: "V477-3"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y462:
+    baslik: "ÇÖZÜMCÜ KAYIT DİZİSİ KEŞFİ"
+    kanit: "V477-5"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y463:
+    baslik: "KONUMSAL-XOR İSİM ŞİFRESİ"
+    kanit: "V477-10"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y464:
+    baslik: "ÇAPA-OYLAMALI REFERANSSIZ K ÖNYÜKLEMESİ"
+    kanit: "V477-13"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y465:
+    baslik: "İSTATİSTİKSEL K KUYRUK UZATMASI"
+    kanit: "V477-13"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
+  Y466:
+    baslik: "e8-ATIF PENCERE DÜZELTMESİ"
+    kanit: "V477-13"
+    kategori: "V378 EKİ (2 Aralık 2026) — Y88-Y96: ANAHTAR FORM"
+    durum: arşiv
 ozet:
   aracta: 14
-  belge: 13
-  arşiv: 422
+  belge: 14
+  arşiv: 429

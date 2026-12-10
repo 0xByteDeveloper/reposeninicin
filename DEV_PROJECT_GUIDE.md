@@ -1,6 +1,6 @@
 # DEV PROJECT GUIDE — vmp394 Monorepo Ana Rehber
 
-**Sürüm:** 1.5 (V475, 2026-12-10) · **Sahip:** Yönetim → araç ekibi (ben) · **Dil:** Türkçe
+**Sürüm:** 1.7 (V477, 2026-12-11) · **Sahip:** Yönetim → araç ekibi (ben) · **Dil:** Türkçe
 **Kapsam:** MOB + SING çift-hedefinin %100 çözümünden çıkan 467 sürümlük bilgiyi,
 hiçbir boşluk bırakmadan, katmanlı ve makine-denetlenebilir bir projeye dönüştürmek.
 **V471 genelleme kanıtı:** ilk aile-DIŞI canlı örnek (IMGUIM çifti) uçtan-uca çözüldü —
@@ -15,6 +15,13 @@ iç-tutarlılık kanıtı (özgün çift YOK).
 izi · derin-imm kopya-başına benzersiz → kimlik aritmetik zincirde, Ö59),
 dinamik isim kayıtları (18/21 DLL referanssız kurtarıldı); V473-2b anatomi
 okuma hatası düzeltildi (Ö60 — dürüst rapor).
+**V477 H4-2b KAPANIŞI (bu sürüm):** import korumasının isim şifresi
+referanssız kırıldı — kayıt dizisi (.]9M, 12-bayt [dll][isim][T]) +
+konumsal-XOR anahtar-akışı (Y463) + çapa-oylamalı K önyüklemesi (Y464,
+özgün dosya YOK): koçan↔API **ad** bağlaması %94,5 referanssız /
+%99,5 tam-K · 266 girdilik import tablosu · FULLUNPACK v2 .text
+2284→53 bayt. K-kuyruğu (33+) ve çalıştırılabilirlik H4-2c'de.
+Strateji belgesi: download/GOD_SSS_TIER_REHBERI.md (yeni).
 
 > **İlke 1 — Kayıp yok:** Her formül, kanıt ve yöntem ya `doc/` (insan-okur), ya
 > `knowledge/` (makine-okur), ya `vmp394/` (çalışan kod) içinde yaşar. Üçü
@@ -391,8 +398,9 @@ not          : OEP dword packed dosyada düz biçimde YOK (Ö12) — aile dış�
 | **H3 (V474)** | Aşama H adım-3 İLK DİLİM — referanssız devirt: e8→VM envanteri + stub anatomisi (decoy-yama · aile parmak izi · derin-imm ölçümü) + dinamik isim kayıtları + SING2 tam unpack çıktısı + V473-2b anatomi düzeltmesi (Ö60) | asama_devirt.py (referanssız blok) + CLI + test_devirt (8→18) + BL_07 §4c | IMGUIM 437 aday ⊇ 411 (testli) · SING2 1.166 giriş + 21 DLL · derin-imm 191/193 (kimlik aritmetik zincirde — Ö59) · 98/98 test | ✅ ilk dilim tamamlandı |
 | **H4-1 (V475)** | Aşama H adım-1 — x86-32 emülatör (emulatu.py) + bellek-lekeli belirsizlik izi + ÇATAL arama + kod-içi zincir takibi + deterministik kimlik terminali + YÖNTEM KATALOĞU 445/445 + içine-bakma kampanyası | vmp394/emulatu.py + emulator_asamasi + knowledge/yontem_endeksi.yaml + test_emulatu (24) + test_yontem (7) + test_devirt (18→23) + BL_07 §4d | IMGUIM 14/80 stub deterministik dolaylı duruş · ayrışma 14/14 tekil (Ö61-Ö64) · katalog testli · **134/134 test** | ✅ adım-1 tamamlandı |
 | **H4-2a (V476)** | Aşama H adım-2 KEŞİF dilimi — .idata yapı-haritası (IAT+OFT dizileri özgün yuvalarında şifreli akış; isim tabloları sıyrılmış; 5 yuva şifresiz) + anahtar-akışı aile testleri (Y17-rotl 16-bit ve doğrusal K+i·C EŞLEŞMEDİ) + kalıcı-18 (.]9M DD[1], .x' IAT) + stub erişim günlüğü (12 koçan: .idata/.x' OKUMAZ — çözümleyici tablo .Okv içinde) + kopyasız FULLUNPACK (Y458) + .rdata metadata-sıyırma (Y457) | scripts/v476_0..4 + BL_03 §5 + Y455-Y458 | IMGUIM: 168 yuva yapılandı · FULLUNPACK üretildi (EP=CRT 0xb1dcd) · .rdata 5 bölge kimliklendirildi · **≥%90 ad-bağlama H4-2b'de** | ◐ keşif tamam, tablo kırığı sıradaki |
-| **H4-2b (sırada)** | .Okv çözümleyici tablosunun statik kırılması (stub'ların okuduğu VM-içi tablo) → kimlik↔giriş eşleşmesi → koçan↔API ad bağlaması + FULLUNPACK'a .text geri-yazımı (L4-referanssız) | asama_devirt + emulatu | IMGUIM ≥%90 (Ö64 kabulü) | ⬜ sıradaki halka |
+| **H4-2b (V477 — KAPANDI)** | .Okv çözümleyici tablosunun statik kırığı TAMAMLANDI (Ö69-Ö78): deterministik okuma kestirimi (Y459) → koçan-tablo paylaşım kanunu (Y460: aynı API = aynı .Okv adresi + aynı V) → terminal-duyarlılık delta testi (Y461) → çözücü kayıt dizisi (Y462: .]9M içinde 12-bayt adımlı [dll-grup][isim-blob][.Okv-T] ~660 kayıt) → konumsal-XOR isim şifresi (Y463: blob = isim ⊕ K(i), dosya-başı sabit K) → çapa-oylamalı referanssız K önyüklemesi (Y464: .]9M düzmetin DLL adları + hint/name + .Okv CRT grubu → K[0..32] kanıtlı) → istatistiksel kuyruk (Y465) → e8-atıf pencere düzeltmesi (Y466: ±16 pencere 87/257 stub'ı yanlış atıyordu — hata ölçümdeymiş) | scripts/v477_0..14 + Y459-Y466 + GOD_SSS_TIER_REHBERI.md | **bağlama: %94,5 REFERANSSIZ (205/217, ≥%90 kabulü ✅) · %99,5 tam-K ile (216/217)** · referanssız import tablosu 266 dll!api · FULLUNPACK v2 .text farkı 2284→53 bayt (%0,007) · K evrensel DEĞİL (dosya-başına; önyükleme zinciri referanssız) | ✅ kapanış — kalan: K-kuyruğu konum 33+ (tek aile) + H4-2c çalıştırılabilirlik |
 | **E (V472)** | BL_07 (mutasyon) + BL_08 (ULTRA) belgeleri — yöntem kataloğunun araç-laştırılabilir özetleri | doc/BL_07_Mutasyon.md + doc/BL_08_ULTRA.md | her Y-yöntem için girdi/çıktı/algoritma üçlüsü (Y13/Y14/Y15/Y73 · Y15/Y31/Y32) + Aşama H planı + kabul kriterleri | ✅ tamamlandı |
+| **H4-2c (sırada)** | FULLUNPACK çalıştırılabilirliği: .rdata meta-veri yeniden-kurulumu (Y457'nin tersi — DEBUG/PDB · TLS · safe-SEH) + .idata descriptor/hint-name yeniden yazımı (isimler artık elimizde: 266 girdi) + düz-e8 devirt (kalan 53 bayt .text) + K-kuyruğu %100 (konum 33+, tek belirsiz aile: 34+ karakter isimler) | scripts/v477_14 + yeni | kabul: çıktı PE yükleyicide açılır + bölümler malzemeleşmiş | ⬜ sıradaki halka |
 | **İ6** | İzleme-6: kampanya s0 ağır-birim bitişi + s1 dağılım; λ=0,50 sürer | izleme betiği (mevcut akış) | kapsam ≥%40 kontrol noktası | 🔄 AKIŞTA (V471 turunda yönetim kararıyla restart: s0 ckpt 426/1303 birimden sürüyor, s1 sıfırdan; süreçler oturum-dönüşümünde durur → her tur restart ilerletir; betik: scripts/v460_b_kampanya_restart.sh) |
 | **λ** | Hit gelirse: yarı-oto λ=3,0 (rapor + hazır komut + tek onay) | protokol dokümanı | — | ⬜ tetik-bekler |
 

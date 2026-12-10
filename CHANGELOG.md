@@ -1,5 +1,24 @@
 # CHANGELOG — vmp394 aracı
 
+## V477 (2026-12-11) — H4-2b KAPANIŞI: import isim şifresi referanssız kırıldı
+
+.Okv çözümleyici tablosunun statik kırığı (Ö69-Ö78): deterministik okuma
+kestirimi (Y459) → koçan-tablo paylaşım kanunu (Y460) → terminal-duyarlılık
+(Y461) → .]9M kayıt dizisi 12-bayt [dll][isim][.Okv-T] ~660 kayıt (Y462) →
+konumsal-XOR isim şifresi blob=isim⊕K(i) (Y463) → çapa-oylamalı referanssız
+K önyüklemesi (Y464: .]9M düzmetin DLL adları + hint/name + .Okv CRT grubu)
+→ istatistiksel kuyruk (Y465) → e8-atıf pencere düzeltmesi (Y466: eski ±16
+pencere 87/257 stub'ı komşuya atıyordu — hata ölçümdeymiş).
+**Koçan↔API ad bağlaması: %94,5 REFERANSSIZ (205/217, ≥%90 kabulü ✅) ·
+%99,5 tam-K (216/217)** · 266 girdilik referanssız import tablosu (DLL
+grup başlıkları dahil) · FULLUNPACK v2 .text farkı 2284→53 bayt (%0,007).
+K evrensel DEĞİL (dosya-başına; MOB/SING/SING2 testi negatif) — önyükleme
+her dosyada çalışır. **GOD_SSS_TIER_REHBERI.md yeni teslimat** (dört-a
+tanımı · M1-M12 ~%94 · MVP ~4-6 puan). SING2 .data:1075CD0E string
+tablosu dürüstçe AÇIK kalem (basit şifre aileleri + VA-referans negatif;
+Y42-kampanyası sıradaki). Yöntem kataloğu 449 → **457/457** (Y459-Y466).
+Test 133+1s + test_yontem 7/7.
+
 ## V476 (2026-12-10) — H4-adım-2 keşif dilimi + kopyasız FULLUNPACK
 
 H4-adım-2'nin yapısal keşfi: .idata yapı-haritası (IAT+OFT şifreli

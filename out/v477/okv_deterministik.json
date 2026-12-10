@@ -1,0 +1,866 @@
+{
+ "stab_sayisi": 40,
+ "kosu": 4,
+ "okv_ad_sayim": {
+  "0x445b9f": 10,
+  "0x7e781b": 1,
+  "0x4a4f51": 2,
+  "0xfbc50": 1,
+  "0xe800d": 1,
+  "0x64ecc2": 1,
+  "0x3fc1ec": 1,
+  "0x56b1ac": 1,
+  "0xfb13a": 1,
+  "0x624a60": 2,
+  "0xfb108": 1,
+  "0x6a6fdd": 1,
+  "0x3ec8f7": 1,
+  "0x108270": 1,
+  "0x4bbf8e": 1,
+  "0x7900ff": 1,
+  "0xfdc48": 2,
+  "0x4a9dd4": 1,
+  "0x74ca18": 1
+ },
+ "okv_ad_deger": {
+  "0x445b9f": {
+   "0x82a3848d": 10
+  },
+  "0x7e781b": {
+   "0x51904196": 1
+  },
+  "0x4a4f51": {
+   "0x5f0a6b3f": 2
+  },
+  "0xfbc50": {
+   "0x7f1f4d11": 1
+  },
+  "0xe800d": {
+   "0xdbab3096": 1
+  },
+  "0x64ecc2": {
+   "0xe08bdd2f": 1
+  },
+  "0x3fc1ec": {
+   "0xea014bbb": 1
+  },
+  "0x56b1ac": {
+   "0x93a2cb91": 1
+  },
+  "0xfb13a": {
+   "0x9f1244b9": 1
+  },
+  "0x624a60": {
+   "0x8d9a48bb": 2
+  },
+  "0xfb108": {
+   "0x702d586": 1
+  },
+  "0x6a6fdd": {
+   "0x9899a98a": 1
+  },
+  "0x3ec8f7": {
+   "0x6623228b": 1
+  },
+  "0x108270": {
+   "0xd8300205": 1
+  },
+  "0x4bbf8e": {
+   "0x1ba7af14": 1
+  },
+  "0x7900ff": {
+   "0x9e9a9e86": 1
+  },
+  "0xfdc48": {
+   "0x3285c0a1": 2
+  },
+  "0x4a9dd4": {
+   "0x50005554": 1
+  },
+  "0x74ca18": {
+   "0xcc85bb28": 1
+  }
+ },
+ "bolgeler": [
+  [
+   "0xe800d",
+   "0xe800d"
+  ],
+  [
+   "0xfb108",
+   "0xfb13a"
+  ],
+  [
+   "0xfbc50",
+   "0xfbc50"
+  ],
+  [
+   "0xfdc48",
+   "0xfdc48"
+  ],
+  [
+   "0x108270",
+   "0x108270"
+  ],
+  [
+   "0x3ec8f7",
+   "0x3ec8f7"
+  ],
+  [
+   "0x3fc1ec",
+   "0x3fc1ec"
+  ],
+  [
+   "0x445b9f",
+   "0x445b9f"
+  ],
+  [
+   "0x4a4f51",
+   "0x4a4f51"
+  ],
+  [
+   "0x4a9dd4",
+   "0x4a9dd4"
+  ],
+  [
+   "0x4bbf8e",
+   "0x4bbf8e"
+  ],
+  [
+   "0x56b1ac",
+   "0x56b1ac"
+  ],
+  [
+   "0x624a60",
+   "0x624a60"
+  ],
+  [
+   "0x64ecc2",
+   "0x64ecc2"
+  ],
+  [
+   "0x6a6fdd",
+   "0x6a6fdd"
+  ],
+  [
+   "0x74ca18",
+   "0x74ca18"
+  ],
+  [
+   "0x7900ff",
+   "0x7900ff"
+  ],
+  [
+   "0x7e781b",
+   "0x7e781b"
+  ]
+ ],
+ "stublar": [
+  {
+   "e8": "0x670c",
+   "vm": "0x4f1327",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "hata",
+    "hata",
+    "hata",
+    "hata"
+   ],
+   "det_okuma_toplam": 3,
+   "okv_okuma": []
+  },
+  {
+   "e8": "0x6a75",
+   "vm": "0x38518f",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 15,
+   "okv_okuma": [
+    [
+     "0x445b9f",
+     4,
+     "0x82a3848d"
+    ]
+   ]
+  },
+  {
+   "e8": "0x6c06",
+   "vm": "0x3ede91",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 2,
+   "okv_okuma": []
+  },
+  {
+   "e8": "0x6eea",
+   "vm": "0x4b6cd5",
+   "api": "USER32.dll!AdjustWindowRect",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 7,
+   "okv_okuma": [
+    [
+     "0x7e781b",
+     4,
+     "0x51904196"
+    ]
+   ]
+  },
+  {
+   "e8": "0x71b2",
+   "vm": "0x505b9d",
+   "api": "USER32.dll!UpdateWindow",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 19,
+   "okv_okuma": [
+    [
+     "0x4a4f51",
+     4,
+     "0x5f0a6b3f"
+    ]
+   ]
+  },
+  {
+   "e8": "0x71cd",
+   "vm": "0x6d2e90",
+   "api": "USER32.dll!DestroyWindow",
+   "durumlar": [
+    "ret",
+    "ret",
+    "butce",
+    "ret"
+   ],
+   "det_okuma_toplam": 9,
+   "okv_okuma": [
+    [
+     "0xfbc50",
+     4,
+     "0x7f1f4d11"
+    ]
+   ]
+  },
+  {
+   "e8": "0x7b52",
+   "vm": "0x419452",
+   "api": "USER32.dll!GetClientRect",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 22,
+   "okv_okuma": [
+    [
+     "0xe800d",
+     4,
+     "0xdbab3096"
+    ]
+   ]
+  },
+  {
+   "e8": "0x7dce",
+   "vm": "0x376740",
+   "api": "KERNEL32.dll!GetModuleFileNameA",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 10,
+   "okv_okuma": [
+    [
+     "0x64ecc2",
+     4,
+     "0xe08bdd2f"
+    ]
+   ]
+  },
+  {
+   "e8": "0x80ba",
+   "vm": "0x78cc60",
+   "api": "KERNEL32.dll!GetFileAttributesA",
+   "durumlar": [
+    "hata",
+    "hata",
+    "hata",
+    "hata"
+   ],
+   "det_okuma_toplam": 2,
+   "okv_okuma": []
+  },
+  {
+   "e8": "0x82d1",
+   "vm": "0x6353a2",
+   "api": "KERNEL32.dll!GetFileAttributesA",
+   "durumlar": [
+    "butce",
+    "butce",
+    "butce",
+    "butce"
+   ],
+   "det_okuma_toplam": 3572,
+   "okv_okuma": [
+    [
+     "0x3fc1ec",
+     4,
+     "0xea014bbb"
+    ]
+   ]
+  },
+  {
+   "e8": "0x8333",
+   "vm": "0x7d73c7",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 13,
+   "okv_okuma": [
+    [
+     "0x445b9f",
+     4,
+     "0x82a3848d"
+    ]
+   ]
+  },
+  {
+   "e8": "0x8a71",
+   "vm": "0x883a1f",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "hata",
+    "hata",
+    "hata",
+    "hata"
+   ],
+   "det_okuma_toplam": 1,
+   "okv_okuma": []
+  },
+  {
+   "e8": "0x8c4f",
+   "vm": "0x401f00",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "hata",
+    "hata",
+    "hata",
+    "hata"
+   ],
+   "det_okuma_toplam": 4,
+   "okv_okuma": []
+  },
+  {
+   "e8": "0x8dc3",
+   "vm": "0x5dabde",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 17,
+   "okv_okuma": [
+    [
+     "0x445b9f",
+     4,
+     "0x82a3848d"
+    ]
+   ]
+  },
+  {
+   "e8": "0x8f11",
+   "vm": "0x3ab6c7",
+   "api": "USER32.dll!CreateWindowExW",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 21,
+   "okv_okuma": [
+    [
+     "0x56b1ac",
+     4,
+     "0x93a2cb91"
+    ]
+   ]
+  },
+  {
+   "e8": "0x8ffa",
+   "vm": "0x381a35",
+   "api": "USER32.dll!MessageBoxW",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 13,
+   "okv_okuma": [
+    [
+     "0xfb13a",
+     4,
+     "0x9f1244b9"
+    ]
+   ]
+  },
+  {
+   "e8": "0x906d",
+   "vm": "0x6b014a",
+   "api": "USER32.dll!UpdateWindow",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 23,
+   "okv_okuma": [
+    [
+     "0x624a60",
+     4,
+     "0x8d9a48bb"
+    ]
+   ]
+  },
+  {
+   "e8": "0x9075",
+   "vm": "0x358c90",
+   "api": "USER32.dll!UpdateWindow",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 8,
+   "okv_okuma": [
+    [
+     "0x4a4f51",
+     4,
+     "0x5f0a6b3f"
+    ]
+   ]
+  },
+  {
+   "e8": "0x9260",
+   "vm": "0x7cb1a2",
+   "api": "USER32.dll!DispatchMessageW",
+   "durumlar": [
+    "hata",
+    "hata",
+    "hata",
+    "hata"
+   ],
+   "det_okuma_toplam": 0,
+   "okv_okuma": []
+  },
+  {
+   "e8": "0x93a6",
+   "vm": "0x3c0048",
+   "api": "USER32.dll!PostQuitMessage",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 15,
+   "okv_okuma": [
+    [
+     "0xfb108",
+     4,
+     "0x702d586"
+    ]
+   ]
+  },
+  {
+   "e8": "0x951d",
+   "vm": "0x1505c3",
+   "api": "USER32.dll!ShowWindow",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 10,
+   "okv_okuma": [
+    [
+     "0x624a60",
+     4,
+     "0x8d9a48bb"
+    ]
+   ]
+  },
+  {
+   "e8": "0x95eb",
+   "vm": "0x44fe4c",
+   "api": "USER32.dll!DestroyWindow",
+   "durumlar": [
+    "ret",
+    "ret",
+    "dolaylı-call",
+    "ret"
+   ],
+   "det_okuma_toplam": 10,
+   "okv_okuma": []
+  },
+  {
+   "e8": "0x973b",
+   "vm": "0x86114d",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 13,
+   "okv_okuma": [
+    [
+     "0x445b9f",
+     4,
+     "0x82a3848d"
+    ]
+   ]
+  },
+  {
+   "e8": "0x9adc",
+   "vm": "0x571228",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 10,
+   "okv_okuma": [
+    [
+     "0x445b9f",
+     4,
+     "0x82a3848d"
+    ]
+   ]
+  },
+  {
+   "e8": "0x9cac",
+   "vm": "0x5b3259",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 15,
+   "okv_okuma": [
+    [
+     "0x445b9f",
+     4,
+     "0x82a3848d"
+    ]
+   ]
+  },
+  {
+   "e8": "0xa18e",
+   "vm": "0x44dd32",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 11,
+   "okv_okuma": [
+    [
+     "0x445b9f",
+     4,
+     "0x82a3848d"
+    ]
+   ]
+  },
+  {
+   "e8": "0xa224",
+   "vm": "0x6b40fd",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 14,
+   "okv_okuma": [
+    [
+     "0x445b9f",
+     4,
+     "0x82a3848d"
+    ]
+   ]
+  },
+  {
+   "e8": "0xa6fd",
+   "vm": "0x3cc093",
+   "api": "USER32.dll!MessageBoxA",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 8,
+   "okv_okuma": [
+    [
+     "0x6a6fdd",
+     4,
+     "0x9899a98a"
+    ]
+   ]
+  },
+  {
+   "e8": "0xa729",
+   "vm": "0x5a4a56",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 19,
+   "okv_okuma": [
+    [
+     "0x445b9f",
+     4,
+     "0x82a3848d"
+    ]
+   ]
+  },
+  {
+   "e8": "0xab71",
+   "vm": "0x89ce89",
+   "api": "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 21,
+   "okv_okuma": [
+    [
+     "0x445b9f",
+     4,
+     "0x82a3848d"
+    ]
+   ]
+  },
+  {
+   "e8": "0xabbf",
+   "vm": "0x5e0ccd",
+   "api": "USER32.dll!MessageBoxA",
+   "durumlar": [
+    "hata",
+    "hata",
+    "hata",
+    "hata"
+   ],
+   "det_okuma_toplam": 7,
+   "okv_okuma": []
+  },
+  {
+   "e8": "0xb670",
+   "vm": "0x451357",
+   "api": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 17,
+   "okv_okuma": [
+    [
+     "0x3ec8f7",
+     4,
+     "0x6623228b"
+    ]
+   ]
+  },
+  {
+   "e8": "0xb6b7",
+   "vm": "0x551f10",
+   "api": "api-ms-win-crt-heap-l1-1-0.dll!free",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 19,
+   "okv_okuma": [
+    [
+     "0x108270",
+     4,
+     "0xd8300205"
+    ]
+   ]
+  },
+  {
+   "e8": "0xdc3a",
+   "vm": "0x6e7a9e",
+   "api": "api-ms-win-crt-string-l1-1-0.dll!strncpy",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 10,
+   "okv_okuma": [
+    [
+     "0x4bbf8e",
+     4,
+     "0x1ba7af14"
+    ]
+   ]
+  },
+  {
+   "e8": "0x204aa",
+   "vm": "0x66f1f9",
+   "api": "api-ms-win-crt-stdio-l1-1-0.dll!fflush",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 14,
+   "okv_okuma": [
+    [
+     "0x7900ff",
+     4,
+     "0x9e9a9e86"
+    ]
+   ]
+  },
+  {
+   "e8": "0x285a1",
+   "vm": "0x406e8c",
+   "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+   "durumlar": [
+    "hata",
+    "hata",
+    "hata",
+    "hata"
+   ],
+   "det_okuma_toplam": 21,
+   "okv_okuma": [
+    [
+     "0xfdc48",
+     4,
+     "0x3285c0a1"
+    ]
+   ]
+  },
+  {
+   "e8": "0x285c0",
+   "vm": "0x3ee96f",
+   "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+   "durumlar": [
+    "hata",
+    "hata",
+    "hata",
+    "hata"
+   ],
+   "det_okuma_toplam": 4,
+   "okv_okuma": [
+    [
+     "0xfdc48",
+     4,
+     "0x3285c0a1"
+    ]
+   ]
+  },
+  {
+   "e8": "0x28669",
+   "vm": "0x3f715a",
+   "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+   "durumlar": [
+    "ret",
+    "ret",
+    "ret",
+    "ret"
+   ],
+   "det_okuma_toplam": 21,
+   "okv_okuma": [
+    [
+     "0x4a9dd4",
+     4,
+     "0x50005554"
+    ]
+   ]
+  },
+  {
+   "e8": "0x2868b",
+   "vm": "0x489190",
+   "api": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+   "durumlar": [
+    "hata",
+    "hata",
+    "hata",
+    "hata"
+   ],
+   "det_okuma_toplam": 1,
+   "okv_okuma": []
+  },
+  {
+   "e8": "0x286b1",
+   "vm": "0x50f59c",
+   "api": "api-ms-win-crt-stdio-l1-1-0.dll!fread",
+   "durumlar": [
+    "hata",
+    "hata",
+    "hata",
+    "hata"
+   ],
+   "det_okuma_toplam": 6,
+   "okv_okuma": [
+    [
+     "0x74ca18",
+     4,
+     "0xcc85bb28"
+    ]
+   ]
+  }
+ ]
+}

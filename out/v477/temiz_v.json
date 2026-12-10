@@ -1,0 +1,567 @@
+{
+ "api-ms-win-crt-runtime-l1-1-0.dll!_invalid_parameter_noinfo_noreturn": [
+  "0x82a3848d",
+  10,
+  11
+ ],
+ "USER32.dll!AdjustWindowRect": [
+  "0x51904196",
+  1,
+  1
+ ],
+ "USER32.dll!UpdateWindow": [
+  "0x5f0a6b3f",
+  2,
+  4
+ ],
+ "USER32.dll!DestroyWindow": [
+  "0x7f1f4d11",
+  1,
+  1
+ ],
+ "USER32.dll!GetClientRect": [
+  "0xdbab3096",
+  2,
+  2
+ ],
+ "KERNEL32.dll!GetModuleFileNameA": [
+  "0xe08bdd2f",
+  1,
+  2
+ ],
+ "KERNEL32.dll!GetFileAttributesA": [
+  "0xea014bbb",
+  1,
+  1
+ ],
+ "USER32.dll!CreateWindowExW": [
+  "0x93a2cb91",
+  1,
+  1
+ ],
+ "USER32.dll!MessageBoxW": [
+  "0x9f1244b9",
+  1,
+  2
+ ],
+ "USER32.dll!PostQuitMessage": [
+  "0x702d586",
+  1,
+  2
+ ],
+ "USER32.dll!ShowWindow": [
+  "0x8d9a48bb",
+  1,
+  2
+ ],
+ "USER32.dll!MessageBoxA": [
+  "0x9899a98a",
+  1,
+  2
+ ],
+ "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf": [
+  "0x6623228b",
+  7,
+  8
+ ],
+ "api-ms-win-crt-heap-l1-1-0.dll!free": [
+  "0xd8300205",
+  1,
+  1
+ ],
+ "api-ms-win-crt-string-l1-1-0.dll!strncpy": [
+  "0x1ba7af14",
+  3,
+  3
+ ],
+ "api-ms-win-crt-stdio-l1-1-0.dll!fflush": [
+  "0x9e9a9e86",
+  2,
+  2
+ ],
+ "api-ms-win-crt-stdio-l1-1-0.dll!fseek": [
+  "0x3285c0a1",
+  4,
+  6
+ ],
+ "api-ms-win-crt-stdio-l1-1-0.dll!fread": [
+  "0xcc85bb28",
+  3,
+  3
+ ],
+ "KERNEL32.dll!MultiByteToWideChar": [
+  "0xd5109da3",
+  3,
+  3
+ ],
+ "api-ms-win-crt-stdio-l1-1-0.dll!_wfopen": [
+  "0x3117949f",
+  2,
+  2
+ ],
+ "api-ms-win-crt-stdio-l1-1-0.dll!fwrite": [
+  "0x1290bf27",
+  4,
+  4
+ ],
+ "api-ms-win-crt-stdio-l1-1-0.dll!__acrt_iob_func": [
+  "0x1a062e81",
+  2,
+  2
+ ],
+ "api-ms-win-crt-stdio-l1-1-0.dll!ftell": [
+  "0x72a6142d",
+  2,
+  3
+ ],
+ "USER32.dll!CloseClipboard": [
+  "0x9976507",
+  2,
+  4
+ ],
+ "KERNEL32.dll!GlobalLock": [
+  "0x20bbc281",
+  1,
+  1
+ ],
+ "KERNEL32.dll!WideCharToMultiByte": [
+  "0xed25c12c",
+  1,
+  1
+ ],
+ "SHELL32.dll!ShellExecuteA": [
+  "0x17b2be96",
+  1,
+  2
+ ],
+ "USER32.dll!OpenClipboard": [
+  "0x62b5fe33",
+  1,
+  1
+ ],
+ "KERNEL32.dll!GlobalAlloc": [
+  "0x9ab006bf",
+  1,
+  1
+ ],
+ "KERNEL32.dll!GlobalUnlock": [
+  "0xd5109da3",
+  1,
+  2
+ ],
+ "USER32.dll!SetClipboardData": [
+  "0x66",
+  3,
+  21
+ ],
+ "api-ms-win-crt-utility-l1-1-0.dll!qsort": [
+  "0xc9af191f",
+  5,
+  5
+ ],
+ "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsscanf": [
+  "0x9030ee1a",
+  1,
+  1
+ ],
+ "api-ms-win-crt-convert-l1-1-0.dll!atof": [
+  "0xa52feda3",
+  5,
+  6
+ ],
+ "api-ms-win-crt-string-l1-1-0.dll!strncmp": [
+  "0xa00cea8",
+  1,
+  1
+ ],
+ "dwmapi.dll!DwmIsCompositionEnabled": [
+  "0xe20c6daf",
+  1,
+  1
+ ],
+ "dwmapi.dll!DwmGetColorizationColor": [
+  "0x232a38be",
+  1,
+  2
+ ],
+ "dwmapi.dll!DwmEnableBlurBehindWindow": [
+  "0x5e9ce5a8",
+  1,
+  2
+ ],
+ "GDI32.dll!DeleteObject": [
+  "0x70ae4d93",
+  1,
+  2
+ ],
+ "KERNEL32.dll!GetProcAddress": [
+  "0xef24c1b2",
+  5,
+  5
+ ],
+ "KERNEL32.dll!LoadLibraryA": [
+  "0xd431c9b5",
+  3,
+  4
+ ],
+ "USER32.dll!GetDC": [
+  "0xbe81ac81",
+  2,
+  2
+ ],
+ "USER32.dll!ReleaseDC": [
+  "0x79229e26",
+  1,
+  1
+ ],
+ "KERNEL32.dll!QueryPerformanceFrequency": [
+  "0x243c9727",
+  1,
+  1
+ ],
+ "KERNEL32.dll!QueryPerformanceCounter": [
+  "0xc885593a",
+  3,
+  34
+ ],
+ "KERNEL32.dll!GetLocaleInfoA": [
+  "0xfa33a4a6",
+  3,
+  3
+ ],
+ "USER32.dll!ClientToScreen": [
+  "0x7a93f09c",
+  1,
+  2
+ ],
+ "USER32.dll!SetCursorPos": [
+  "0xdf277e8d",
+  1,
+  1
+ ],
+ "USER32.dll!GetCursorPos": [
+  "0xdd36a335",
+  1,
+  1
+ ],
+ "USER32.dll!SetCursor": [
+  "0x4027bd03",
+  8,
+  36
+ ],
+ "USER32.dll!TrackMouseEvent": [
+  "0x5a17f722",
+  1,
+  2
+ ],
+ "USER32.dll!GetKeyState": [
+  "0xd8a702ac",
+  2,
+  3
+ ],
+ "USER32.dll!GetMessageExtraInfo": [
+  "0x24a0e5a7",
+  1,
+  1
+ ],
+ "USER32.dll!ScreenToClient": [
+  "0x30046513",
+  1,
+  1
+ ],
+ "USER32.dll!ReleaseCapture": [
+  "0x340715b1",
+  1,
+  1
+ ],
+ "KERNEL32.dll!VerSetConditionMask": [
+  "0xe1af1123",
+  1,
+  1
+ ],
+ "D3DCOMPILER_47.dll!D3DCompile": [
+  "0xac",
+  2,
+  17
+ ],
+ "KERNEL32.dll!GetCurrentDirectoryA": [
+  "0xfa0ee480",
+  1,
+  1
+ ],
+ "KERNEL32.dll!FreeLibrary": [
+  "0x243c9727",
+  1,
+  1
+ ],
+ "USER32.dll!DefWindowProcW": [
+  "0x228b150d",
+  1,
+  1
+ ],
+ "USER32.dll!GetSystemMetrics": [
+  "0x7b223336",
+  1,
+  1
+ ],
+ "USER32.dll!GetClipboardData": [
+  "0xa855e13",
+  1,
+  1
+ ],
+ "USER32.dll!SetCapture": [
+  "0x310c9b8",
+  1,
+  1
+ ],
+ "USER32.dll!GetForegroundWindow": [
+  "0xca859581",
+  1,
+  1
+ ],
+ "USER32.dll!LoadCursorW": [
+  "0x7a93f09c",
+  1,
+  1
+ ],
+ "GDI32.dll!CreateRectRgn": [
+  "0xda1c9707",
+  1,
+  1
+ ],
+ "MSVCP140.dll!?_Xlength_error@std@@YAXPBD@Z": [
+  "0x17b2be96",
+  1,
+  1
+ ],
+ "MSVCP140.dll!?_Xbad_function_call@std@@YAXXZ": [
+  "0x5bb6a697",
+  1,
+  1
+ ],
+ "KERNEL32.dll!IsProcessorFeaturePresent": [
+  "0x24",
+  4,
+  32
+ ],
+ "KERNEL32.dll!GetModuleHandleW": [
+  "0x3f15c4a6",
+  2,
+  3
+ ],
+ "KERNEL32.dll!CreateEventW": [
+  "0xe2aacab5",
+  1,
+  1
+ ],
+ "KERNEL32.dll!DeleteCriticalSection": [
+  "0xfbbefead",
+  1,
+  1
+ ],
+ "KERNEL32.dll!LeaveCriticalSection": [
+  "0xc0adee2c",
+  3,
+  3
+ ],
+ "KERNEL32.dll!EnterCriticalSection": [
+  "0x5310150d",
+  3,
+  4
+ ],
+ "KERNEL32.dll!SetEvent": [
+  "0x79220bbf",
+  1,
+  1
+ ],
+ "KERNEL32.dll!ResetEvent": [
+  "0x3b371a14",
+  1,
+  1
+ ],
+ "KERNEL32.dll!IsDebuggerPresent": [
+  "0xb813dcbe",
+  1,
+  1
+ ],
+ "KERNEL32.dll!SetUnhandledExceptionFilter": [
+  "0x5f38a207",
+  2,
+  2
+ ],
+ "KERNEL32.dll!UnhandledExceptionFilter": [
+  "0xc804d610",
+  1,
+  1
+ ],
+ "KERNEL32.dll!GetStartupInfoW": [
+  "0x4786c503",
+  1,
+  1
+ ],
+ "KERNEL32.dll!GetSystemTimeAsFileTime": [
+  "0xdc1137b8",
+  1,
+  1
+ ],
+ "KERNEL32.dll!GetCurrentProcessId": [
+  "0xa5a1592e",
+  1,
+  2
+ ],
+ "KERNEL32.dll!InitializeSListHead": [
+  "0xeb53d0e",
+  2,
+  3
+ ],
+ "IMM32.dll!ImmSetCandidateWindow": [
+  "0x220107a0",
+  1,
+  1
+ ],
+ "VCRUNTIME140.dll!strrchr": [
+  "0xe20c6daf",
+  1,
+  1
+ ],
+ "VCRUNTIME140.dll!memcpy": [
+  "0x478c8303",
+  1,
+  1
+ ],
+ "VCRUNTIME140.dll!memmove": [
+  "0x2b",
+  2,
+  29
+ ],
+ "VCRUNTIME140.dll!memset": [
+  "0xa21b6f19",
+  1,
+  1
+ ],
+ "VCRUNTIME140.dll!strchr": [
+  "0xba0bd91b",
+  1,
+  1
+ ],
+ "VCRUNTIME140.dll!_except_handler4_common": [
+  "0xaca7f7ac",
+  1,
+  1
+ ],
+ "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vfprintf": [
+  "0x1290bf27",
+  1,
+  1
+ ],
+ "api-ms-win-crt-heap-l1-1-0.dll!malloc": [
+  "0xd8300205",
+  1,
+  1
+ ],
+ "api-ms-win-crt-math-l1-1-0.dll!_CIfmod": [
+  "0xc9af191f",
+  1,
+  1
+ ],
+ "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_cos_precise": [
+  "0x4b877b23",
+  1,
+  1
+ ],
+ "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_acos_precise": [
+  "0x9d1e7634",
+  1,
+  1
+ ],
+ "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_sin_precise": [
+  "0xbcad0437",
+  1,
+  1
+ ],
+ "api-ms-win-crt-math-l1-1-0.dll!ceil": [
+  "0x9d94102d",
+  1,
+  1
+ ],
+ "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_log_precise": [
+  "0xed",
+  2,
+  25
+ ],
+ "api-ms-win-crt-heap-l1-1-0.dll!_callnewh": [
+  "0xd18aa0a3",
+  1,
+  1
+ ],
+ "api-ms-win-crt-runtime-l1-1-0.dll!_seh_filter_dll": [
+  "0xdcb3f300",
+  1,
+  1
+ ],
+ "api-ms-win-crt-runtime-l1-1-0.dll!_initialize_narrow_environment": [
+  "0x4b0bbc2f",
+  1,
+  1
+ ],
+ "api-ms-win-crt-runtime-l1-1-0.dll!_initialize_onexit_table": [
+  "0x8d2d9516",
+  1,
+  1
+ ],
+ "api-ms-win-crt-runtime-l1-1-0.dll!_execute_onexit_table": [
+  "0x42bb05b5",
+  1,
+  1
+ ],
+ "api-ms-win-crt-runtime-l1-1-0.dll!_cexit": [
+  "0x759a93bb",
+  1,
+  1
+ ],
+ "api-ms-win-crt-runtime-l1-1-0.dll!_get_wide_winmain_command_line": [
+  "0x0",
+  3,
+  22
+ ],
+ "api-ms-win-crt-runtime-l1-1-0.dll!_initterm": [
+  "0xea388a17",
+  1,
+  1
+ ],
+ "api-ms-win-crt-runtime-l1-1-0.dll!_initterm_e": [
+  "0x4a15a53a",
+  1,
+  1
+ ],
+ "api-ms-win-crt-runtime-l1-1-0.dll!exit": [
+  "0xafb4a594",
+  1,
+  1
+ ],
+ "api-ms-win-crt-locale-l1-1-0.dll!_configthreadlocale": [
+  "0xe23dc6b9",
+  1,
+  1
+ ],
+ "api-ms-win-crt-heap-l1-1-0.dll!_set_new_mode": [
+  "0x6382a3b2",
+  1,
+  1
+ ],
+ "KERNEL32.dll!CloseHandle": [
+  "0x34",
+  2,
+  24
+ ],
+ "KERNEL32.dll!WaitForSingleObjectEx": [
+  "0x3b371a14",
+  1,
+  1
+ ],
+ "KERNEL32.dll!GetCurrentThreadId": [
+  "0xa5a1592e",
+  1,
+  1
+ ]
+}

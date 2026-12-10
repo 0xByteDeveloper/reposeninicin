@@ -1,0 +1,123 @@
+{
+ "K": "2954a9000040000000000000000000000000000000000000",
+ "K_boyut": 24,
+ "temiz_cozulen": {
+  "0xa84c8c": "3",
+  "0x46948b": "j#_{",
+  "0x2cde28": "$"
+ },
+ "olcum": {
+  "per_stub": {
+   "dogru": 0,
+   "yanlis": 216,
+   "oran": 0.0
+  },
+  "per_api": {
+   "dogru": 0,
+   "yanlis": 93,
+   "oran": 0.0
+  }
+ },
+ "hatalar": [
+  [
+   "0x6a75",
+   "_invalid_parameter_noinfo_noreturn",
+   "_in'"
+  ],
+  [
+   "0x6eea",
+   "AdjustWindowRect",
+   "Adj$"
+  ],
+  [
+   "0x71b2",
+   "UpdateWindow",
+   "Upd0"
+  ],
+  [
+   "0x71cd",
+   "DestroyWindow",
+   "Des%"
+  ],
+  [
+   "0x7b52",
+   "GetClientRect",
+   "Get"
+  ],
+  [
+   "0x7dce",
+   "GetModuleFileNameA",
+   "Get"
+  ],
+  [
+   "0x8333",
+   "_invalid_parameter_noinfo_noreturn",
+   "_in'"
+  ],
+  [
+   "0x8dc3",
+   "_invalid_parameter_noinfo_noreturn",
+   "_in'"
+  ],
+  [
+   "0x8f11",
+   "CreateWindowExW",
+   "Cre0"
+  ],
+  [
+   "0x8ffa",
+   "MessageBoxW",
+   "Mes\""
+  ],
+  [
+   "0x906d",
+   "UpdateWindow",
+   "Sho&"
+  ],
+  [
+   "0x9075",
+   "UpdateWindow",
+   "Upd0"
+  ],
+  [
+   "0x93a6",
+   "PostQuitMessage",
+   "Pos%"
+  ],
+  [
+   "0x951d",
+   "ShowWindow",
+   "Sho&"
+  ],
+  [
+   "0x973b",
+   "_invalid_parameter_noinfo_noreturn",
+   "_in'"
+  ],
+  [
+   "0x9adc",
+   "_invalid_parameter_noinfo_noreturn",
+   "_in'"
+  ],
+  [
+   "0x9cac",
+   "_invalid_parameter_noinfo_noreturn",
+   "_in'"
+  ],
+  [
+   "0xa18e",
+   "_invalid_parameter_noinfo_noreturn",
+   "_in'"
+  ],
+  [
+   "0xa224",
+   "_invalid_parameter_noinfo_noreturn",
+   "_in'"
+  ],
+  [
+   "0xa6fd",
+   "MessageBoxA",
+   "Mes\""
+  ]
+ ]
+}
