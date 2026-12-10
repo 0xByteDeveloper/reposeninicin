@@ -1,0 +1,354 @@
+{
+ "girdi": {
+  "orijinal": {
+   "yol": "/home/z/my-project/work/vmpliproje/ImguimDemo.exe",
+   "boyut": 935424,
+   "sha256": "042d0aff7b6fc5d814e9777ff15646e714159d37a3b44ae2d8db549b108ac56f"
+  },
+  "paketli": {
+   "yol": "/home/z/my-project/work/vmpliproje/ImguimDemo.vmp.exe",
+   "boyut": 18900992,
+   "sha256": "3338c473bc26c066e88c3e9ece938d360a8784ee20639ad013f29e16708e04f7"
+  }
+ },
+ "bolumler": {
+  "orijinal": [
+   {
+    "ad": ".text",
+    "va": 4096,
+    "vsz": 751845,
+    "rsz": 752128,
+    "ham": 1024
+   },
+   {
+    "ad": ".rdata",
+    "va": 757760,
+    "vsz": 143006,
+    "rsz": 143360,
+    "ham": 753152
+   },
+   {
+    "ad": ".data",
+    "va": 901120,
+    "vsz": 29140,
+    "rsz": 1536,
+    "ham": 896512
+   },
+   {
+    "ad": ".idata",
+    "va": 933888,
+    "vsz": 7694,
+    "rsz": 8192,
+    "ham": 898048
+   },
+   {
+    "ad": ".tls",
+    "va": 942080,
+    "vsz": 777,
+    "rsz": 1024,
+    "ham": 906240
+   },
+   {
+    "ad": ".00cfg",
+    "va": 946176,
+    "vsz": 265,
+    "rsz": 512,
+    "ham": 907264
+   },
+   {
+    "ad": ".rsrc",
+    "va": 950272,
+    "vsz": 1084,
+    "rsz": 1536,
+    "ham": 907776
+   },
+   {
+    "ad": ".reloc",
+    "va": 954368,
+    "vsz": 25914,
+    "rsz": 26112,
+    "ham": 909312
+   }
+  ],
+  "paketli": [
+   {
+    "ad": ".text",
+    "va": 4096,
+    "vsz": 751845,
+    "rsz": 0,
+    "ham": 0
+   },
+   {
+    "ad": ".rdata",
+    "va": 757760,
+    "vsz": 143006,
+    "rsz": 0,
+    "ham": 0
+   },
+   {
+    "ad": ".data",
+    "va": 901120,
+    "vsz": 29140,
+    "rsz": 0,
+    "ham": 0
+   },
+   {
+    "ad": ".idata",
+    "va": 933888,
+    "vsz": 7694,
+    "rsz": 0,
+    "ham": 0
+   },
+   {
+    "ad": ".tls",
+    "va": 942080,
+    "vsz": 777,
+    "rsz": 0,
+    "ham": 0
+   },
+   {
+    "ad": ".00cfg",
+    "va": 946176,
+    "vsz": 265,
+    "rsz": 0,
+    "ham": 0
+   },
+   {
+    "ad": ".Okv",
+    "va": 950272,
+    "vsz": 10378460,
+    "rsz": 0,
+    "ham": 0
+   },
+   {
+    "ad": ".x\\'",
+    "va": 11329536,
+    "vsz": 692,
+    "rsz": 1024,
+    "ham": 1024
+   },
+   {
+    "ad": ".]9M",
+    "va": 11333632,
+    "vsz": 18898256,
+    "rsz": 18898432,
+    "ham": 2048
+   },
+   {
+    "ad": ".rsrc",
+    "va": 30232576,
+    "vsz": 469,
+    "rsz": 512,
+    "ham": 18900480
+   }
+  ]
+ },
+ "props": {
+  "konumlar": [
+   12414126
+  ],
+  "sayi": 1
+ },
+ "tablo": [
+  {
+   "uzay": "rva",
+   "tablo_ham": 2538332,
+   "props_ham": 12414126,
+   "girdi_sayisi": 8,
+   "girdiler": [
+    {
+     "i": 0,
+     "src": 23745710,
+     "dst": 5,
+     "src_ham": 12414126,
+     "src_ham_gecerli": true
+    },
+    {
+     "i": 1,
+     "src": 23160817,
+     "dst": 4096,
+     "src_ham": 11829233,
+     "src_ham_gecerli": true
+    },
+    {
+     "i": 2,
+     "src": 11853847,
+     "dst": 757760,
+     "src_ham": 522263,
+     "src_ham_gecerli": true
+    },
+    {
+     "i": 3,
+     "src": 13058814,
+     "dst": 901120,
+     "src_ham": 1727230,
+     "src_ham_gecerli": true
+    },
+    {
+     "i": 4,
+     "src": 23568365,
+     "dst": 933888,
+     "src_ham": 12236781,
+     "src_ham_gecerli": true
+    },
+    {
+     "i": 5,
+     "src": 22930311,
+     "dst": 942080,
+     "src_ham": 11598727,
+     "src_ham_gecerli": true
+    },
+    {
+     "i": 6,
+     "src": 13722079,
+     "dst": 946176,
+     "src_ham": 2390495,
+     "src_ham_gecerli": true
+    },
+    {
+     "i": 7,
+     "src": 14149070,
+     "dst": 950272,
+     "src_ham": 2817486,
+     "src_ham_gecerli": true
+    }
+   ]
+  }
+ ],
+ "akis_karsilastirma": [
+  {
+   "dst_rva": "0x1000",
+   "akis_uzunluk": 752128,
+   "paketli_bolum": ".text",
+   "orijinal_bolum": ".text",
+   "orijinal_kalan": 752128,
+   "kapsam_esit": false,
+   "kapsam_n": 752128,
+   "tasma": 0
+  },
+  {
+   "dst_rva": "0xb9000",
+   "akis_uzunluk": 143360,
+   "paketli_bolum": ".rdata",
+   "orijinal_bolum": ".rdata",
+   "orijinal_kalan": 143360,
+   "kapsam_esit": false,
+   "kapsam_n": 143360,
+   "tasma": 0
+  },
+  {
+   "dst_rva": "0xdc000",
+   "akis_uzunluk": 1536,
+   "paketli_bolum": ".data",
+   "orijinal_bolum": ".data",
+   "orijinal_kalan": 1536,
+   "kapsam_esit": true,
+   "kapsam_n": 1536,
+   "tasma": 0
+  },
+  {
+   "dst_rva": "0xe4000",
+   "akis_uzunluk": 8192,
+   "paketli_bolum": ".idata",
+   "orijinal_bolum": ".idata",
+   "orijinal_kalan": 8192,
+   "kapsam_esit": false,
+   "kapsam_n": 8192,
+   "tasma": 0
+  },
+  {
+   "dst_rva": "0xe6000",
+   "akis_uzunluk": 1024,
+   "paketli_bolum": ".tls",
+   "orijinal_bolum": ".tls",
+   "orijinal_kalan": 1024,
+   "kapsam_esit": true,
+   "kapsam_n": 1024,
+   "tasma": 0
+  },
+  {
+   "dst_rva": "0xe7000",
+   "akis_uzunluk": 512,
+   "paketli_bolum": ".00cfg",
+   "orijinal_bolum": ".00cfg",
+   "orijinal_kalan": 512,
+   "kapsam_esit": true,
+   "kapsam_n": 512,
+   "tasma": 0
+  },
+  {
+   "dst_rva": "0xe8000",
+   "akis_uzunluk": 10378752,
+   "paketli_bolum": ".Okv",
+   "orijinal_bolum": ".rsrc",
+   "orijinal_kalan": 1536,
+   "kapsam_esit": false,
+   "kapsam_n": 1536,
+   "tasma": 10377216
+  }
+ ],
+ "oep": {
+  "orijinal_ep_rva": "0x1a9b",
+  "ep_ham": "0xe9b",
+  "ep_bayt48": "e92d030b00e9ebaa0400e946890500e9e1be0500e99cc40600e9f7410900e9220a0200e96dc60400e988d70000e94381",
+  "decoded_textte_ep_ilk8_konum_rva": [],
+  "not": "EXE girişi DllMain değil — CRT başlangıç; aile imzası (55 8B EC 83 7D 0C 01 75) bu profilde YOK — asama_oep EXE-varyantı gerekir (Ö31)"
+ },
+ "surum_isaretleri": {
+  "orijinal": [],
+  "paketli": [
+   {
+    "dize": "3.6",
+    "ham": "0x786734",
+    "bağlam": "14cb9d7f2d2cb2ca235cbc902771f1d3332e3603706c1928ccdf4d5f898419df8a1ebe77fb345ce5700eabd7ecdcbde0"
+   },
+   {
+    "dize": "3.7",
+    "ham": "0x3485a3",
+    "bağlam": "886777fe4bc20c7557fcc50142a780e7332e37a3f58791bf027e6a3cfeebb9c07768158aedcc413a441ab0566e6b01f3"
+   },
+   {
+    "dize": "3.8",
+    "ham": "0x250878",
+    "bağlam": "5cf7cdfed508333bd2dc1707827ab1bb332e383db15722abf402a813d9a6753f0f3725631150f5aaf41ae4b6ac990463"
+   }
+  ]
+ },
+ "iat": {
+  "bolum": ".idata",
+  "akis_uzunluk": 8192,
+  "gecerli_rva_dword": 6,
+  "ornek": [
+   "0xe4f62",
+   "0xe5424",
+   "0xe540e",
+   "0xe551e",
+   "0xe5546",
+   "0x1d5b"
+  ]
+ },
+ "rsrc": {
+  "orijinal": {
+   "va": "0xe8000",
+   "vsz": 1084,
+   "rsz": 1536
+  },
+  "paketli": {
+   "va": "0x1cd5000",
+   "vsz": 469,
+   "rsz": 512
+  },
+  "icerik_esit": false,
+  "not": "VMProtect kaynakları yeniden-inşa eder (Ö34) — fark beklenir"
+ },
+ "duzmetin_dll_rdata": [
+  "ntdll.dll",
+  "shcore.dll",
+  "user32.dll",
+  "xinput1_1.dll",
+  "xinput1_2.dll",
+  "xinput1_3.dll",
+  "xinput1_4.dll",
+  "xinput9_1_0.dll"
+ ]
+}

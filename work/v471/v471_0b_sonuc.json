@@ -1,0 +1,247 @@
+{
+ "text": {
+  "boyut": 752128,
+  "ham_fark_bayt": 2284,
+  "ham_fark_oran": 0.304,
+  "ham_bolge_sayisi": 348,
+  "islev_bolge_sayisi": 162,
+  "islev_bolge_boyut_dagilimi": {
+   "min": 3,
+   "max": 611,
+   "medyan": 6,
+   "toplam": 3667
+  },
+  "ep_rva": "0x1a9b",
+  "ep_icdeki": "0xa9b",
+  "ep_fark_bolgesinde": false,
+  "ep_bolge": null,
+  "koçan_desenleri": {
+   "diğer:37d5": 1,
+   "diğer:57e8": 14,
+   "call-rel32": 74,
+   "diğer:53e8": 8,
+   "diğer:56e8": 10,
+   "diğer:52e8": 8,
+   "diğer:50e8": 17,
+   "diğer:51e8": 16,
+   "diğer:55e8": 10,
+   "diğer:5be8": 3,
+   "diğer:5ee8": 1
+  },
+  "ilk_12_bolge": [
+   {
+    "ofset": "0xa9c",
+    "uzunluk": 3,
+    "özgün": "2d030b00e9ebaa04",
+    "yeni": "37d52700e9ebaa04"
+   },
+   {
+    "ofset": "0x570b",
+    "uzunluk": 4,
+    "özgün": "ff25ac444e00cccc",
+    "yeni": "57e816ac4e00cccc"
+   },
+   {
+    "ofset": "0x58c4",
+    "uzunluk": 6,
+    "özgün": "ff15ac444e00e817",
+    "yeni": "e891333700c3e817"
+   },
+   {
+    "ofset": "0x5a74",
+    "uzunluk": 5,
+    "özgün": "ff15ac444e00e867",
+    "yeni": "53e815e73700e867"
+   },
+   {
+    "ofset": "0x5c05",
+    "uzunluk": 5,
+    "özgün": "ff15ac444e00cccc",
+    "yeni": "56e886723e00cccc"
+   },
+   {
+    "ofset": "0x5c6d",
+    "uzunluk": 6,
+    "özgün": "ff15ac444e00cccc",
+    "yeni": "e8b25e3c00c3cccc"
+   },
+   {
+    "ofset": "0x5ee9",
+    "uzunluk": 18,
+    "özgün": "ff154c424e008b45",
+    "yeni": "52e8e6fd4a008b45"
+   },
+   {
+    "ofset": "0x5fd2",
+    "uzunluk": 6,
+    "özgün": "ff1570424e008d4d",
+    "yeni": "e8a56c4200c38d4d"
+   },
+   {
+    "ofset": "0x61a8",
+    "uzunluk": 41,
+    "özgün": "ff1578424e00ff73",
+    "yeni": "e89cb93a00c3ff73"
+   },
+   {
+    "ofset": "0x6999",
+    "uzunluk": 6,
+    "özgün": "ff15ac444e00e84f",
+    "yeni": "e841a33d00c3e84f"
+   },
+   {
+    "ofset": "0x6b46",
+    "uzunluk": 16,
+    "özgün": "ff1544424e008d45",
+    "yeni": "e80a7b4300d68d45"
+   },
+   {
+    "ofset": "0x6dcd",
+    "uzunluk": 5,
+    "özgün": "ff1520414e008d85",
+    "yeni": "50e86de936008d85"
+   }
+  ],
+  "ep_koçan": {
+   "orijinal_16": "e92d030b00e9ebaa0400e946890500e9",
+   "cozulmus_16": "e937d52700e9ebaa0400e946890500e9"
+  }
+ },
+ "okv": {
+  "akis_uzunluk": 10378752,
+  "basi_rsrc_esit": false,
+  "reloc_konum_esit": false,
+  "reloc_ofset": "0x1000",
+  "vm_veri_basi": "0x7600",
+  "not": "Ö37 — .Okv akışı = özgün .rsrc + .reloc + VM verisi (paketli düzende birleştirilmiş sanal görüntü)"
+ },
+ "rdata": {
+  "boyut_orij": 143360,
+  "boyut_akis": 143360,
+  "fark_bayt": 809,
+  "fark_oran": 0.56,
+  "bolge_sayisi": 8,
+  "ilk_8": [
+   {
+    "ofset": "0x928",
+    "uzunluk": 4,
+    "orij": "0000000000000000",
+    "yeni": "bbb6af3b00000000"
+   },
+   {
+    "ofset": "0x1f690",
+    "uzunluk": 144,
+    "orij": "00000000c666196b",
+    "yeni": "688b0df317969df8"
+   },
+   {
+    "ofset": "0x1f724",
+    "uzunluk": 96,
+    "orij": "0000000000000000",
+    "yeni": "e735ab87baf304e4"
+   },
+   {
+    "ofset": "0x20148",
+    "uzunluk": 24,
+    "orij": "00604e0008624e00",
+    "yeni": "96fb8efee28eb334"
+   },
+   {
+    "ofset": "0x205f0",
+    "uzunluk": 201,
+    "orij": "b9210b004d4b0b00",
+    "yeni": "ad055dcc9080443f"
+   },
+   {
+    "ofset": "0x206ba",
+    "uzunluk": 61,
+    "orij": "0b00d0590b00005a",
+    "yeni": "f5413e4fff332167"
+   },
+   {
+    "ofset": "0x206f8",
+    "uzunluk": 172,
+    "orij": "2d5d0b00705d0b00",
+    "yeni": "a02c61d66eff3b24"
+   },
+   {
+    "ofset": "0x208fc",
+    "uzunluk": 107,
+    "orij": "52534453da015496",
+    "yeni": "50652c45de781c3b"
+   }
+  ]
+ },
+ "idata": {
+  "boyut_orij": 8192,
+  "boyut_akis": 8192,
+  "fark_bayt": 5147,
+  "fark_oran": 62.83,
+  "bolge_sayisi": 146,
+  "ilk_8": [
+   {
+    "ofset": "0x0",
+    "uzunluk": 4,
+    "orij": "e64d0e0000000000",
+    "yeni": "09f5cc6200000000"
+   },
+   {
+    "ofset": "0x30",
+    "uzunluk": 12,
+    "orij": "50520e0030520e00",
+    "yeni": "7e058a9cb5e885ff"
+   },
+   {
+    "ofset": "0x68",
+    "uzunluk": 16,
+    "orij": "e6520e00fa520e00",
+    "yeni": "628064eceb993d37"
+   },
+   {
+    "ofset": "0xa4",
+    "uzunluk": 152,
+    "orij": "864e0e009c4e0e00",
+    "yeni": "f9d05ecc8090913c"
+   },
+   {
+    "ofset": "0x184",
+    "uzunluk": 8,
+    "orij": "86520e00a6520e00",
+    "yeni": "eab16756c5774e31"
+   },
+   {
+    "ofset": "0x1b8",
+    "uzunluk": 4,
+    "orij": "6a520e0000000000",
+    "yeni": "c40540c900000000"
+   },
+   {
+    "ofset": "0x1e8",
+    "uzunluk": 108,
+    "orij": "a2510e00ae510e00",
+    "yeni": "2ff09c91cf784b4c"
+   },
+   {
+    "ofset": "0x258",
+    "uzunluk": 52,
+    "orij": "764f0e008a4f0e00",
+    "yeni": "e51d1d1576eb7218"
+   }
+  ]
+ },
+ "ozet": {
+  "text_değişen_bayt": 3667,
+  "text_değişen_oran": 0.49,
+  "korunan_bölümler": [
+   ".data",
+   ".tls",
+   ".00cfg"
+  ],
+  "değişen_bölümler": [
+   ".text",
+   ".rdata",
+   ".idata"
+  ],
+  "not": "Ö39 — sanallaştırma ayak izi: .text işlev bölgeleri koçanla değişti; EP thunk bölgesi değişim kümesinde → OEP statik prolog taramasıyla bu profilde geri gelmez (referans çiftten bilinen-değer yolu)"
+ }
+}

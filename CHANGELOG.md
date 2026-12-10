@@ -1,5 +1,37 @@
 # CHANGELOG — vmp394 aracı
 
+## v0.4.0 — V471+V472 (2026-12-10)
+
+Sürüm matrisi (Aşama D) + EXE-OEP yolu + ilk aile-dışı canlı doğrulama (IMGUIM çifti)
++ BL_07/BL_08 yöntem-kataloğu belgeleri (Aşama E).
+
+### Eklenenler
+- **Aşama S — sürüm matrisi (V471):** asama_surum.py — profil parmak izi
+  (11 yapısal alan) + sınıflama (MOB/SING/IMGUIM) + motor değişmezleri;
+  `python3 -m vmp394 matris` tek komut; `--stage surum` unpack hattına gömülü.
+- **IMGUIM profili (ilk aile-dışı canlı örnek):** kullanıcı teslimi çift
+  (ImguimDemo.vmp.exe + ImguimDemo.exe) — tespit 3/5 doğru davranış;
+  7 LZMA akışı decode; .data/.tls/.00cfg özgünle BAYT-ÖZDEŞ; .text %99,5
+  özdeş (162 bölge: 153 import-koçanı); .idata %62,8 yok-edilmiş;
+  CRT 0xb1dcd bayt-özdeş sağlam.
+- **EXE-OEP yolu (Ö31/Ö40-41):** CRT kuyruk-zincir imzası
+  (e8????????e9????????cccc) — 3 aday/0 yanlış-pozitif; sha-anahtarlı
+  bilinen-dosya doğrulaması + thunk raporu (VM yönlendirmesi dürüst raporlanır).
+- **KB:** imzalar_v2.yaml (profiller + parmak izi + motor değişmezleri +
+  universalAllver 12 bekleyen slot) · oep.yaml EXE bölümü · altin.yaml
+  IMGUIM çifti + bölüm-düzeyi kabul kuralı.
+- **Belgeler (V472):** BL_07_Mutasyon.md (Y13/Y14/Y73 üçlüleri + Aşama H
+  planı) · BL_08_ULTRA.md (Y15/Y31/Y32 + sürüm taşınmazlığı uyarısı).
+- **Testler:** test_surum.py (17): matris 4 örnek · IMGUIM çift-doğrulama
+  (dif sabitleri + CRT 32/32 + profil ayrıştırma + CLI duman) — toplam 72/72.
+
+### Kanıtlar
+- Matris: 3 gerçek örnek tamam / 0 uyumsuz; IMGUIM_orijinal TEMIZ.
+- Çift: .data/.tls/.00cfg bayt-özdeş; .text dif 2.284 B / 162 bölge /
+  4×ff25+149×ff15 (ölçülmüş sabitler, kalıcı regresyon).
+- OEP: CRT 32/32 birebir; adaylar [0x94eec, 0xb1b7c, 0xb1dcd] gerçek dahil.
+- Motor değişmezleri: props tekil × 3 örnek · tablo Src=RVA × 3 · decode ≠ ∅ × 3.
+
 ## v0.1.0 — V468 (2026-12-10)
 
 İlk sürüm: tek-komut "dosya → teşhis → aç" hattı (KAPASITE_ENVANTERİ D-2 çekirdeği).

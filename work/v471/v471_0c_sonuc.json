@@ -1,0 +1,86 @@
+{
+ "kocan_turleri": {
+  "import-jmp-ff25": 4,
+  "import-call-ff15": 149,
+  "diger-opcode": {
+   "2d": 1,
+   "8b": 7,
+   "a1": 1
+  }
+ },
+ "bolge_sayisi": 162,
+ "ep_thunk": {
+  "ep_rva": "0x1a9b",
+  "orijinal_hedef_rva": "0xb1dcd",
+  "yeni_hedef_rva": "0x27efd7",
+  "yeni_hedef_bolum": ".Okv (VM)",
+  "crt_baslangic": {
+   "rva": "0xb1dcd",
+   "cozulmus_textte_32_bayt_esit": true,
+   "dif_bolgesinde": false,
+   "dif_bolge": null,
+   "orijinal_baytlar": "e8950df5ffe9b1fdffffcccc558bec83"
+  }
+ },
+ "en_buyuk_5_bolge": [
+  {
+   "ofset": "0xb196e",
+   "rva": "0xb296e",
+   "uzunluk": 611,
+   "orijinal_32": "ff2574404e00ff2568404e00ff256c404e00ff2570404e00ff25e8454e00ff25",
+   "cozulmus_32": "e8a3f64f0024e8837d7d004957e834722f0051e8a95e580056e805058a00e8b6",
+   "esit_mi": false
+  },
+  {
+   "ofset": "0xaf8a8",
+   "rva": "0xb08a8",
+   "uzunluk": 395,
+   "orijinal_32": "ff25b8454e00ff2500404e00ff25d4404e00ff2528414e00ff2520414e00ff25",
+   "cozulmus_32": "57e8c39f500057e848c43500e8a03785007952e8cce78c00e836df4100bb52e8",
+   "esit_mi": false
+  },
+  {
+   "ofset": "0xaeb72",
+   "rva": "0xafb72",
+   "uzunluk": 200,
+   "orijinal_32": "ff1528424e0050ff1588424e00b0015dc3b8867f0000506a00ff1528424e0050",
+   "cozulmus_32": "e8686b83008d50e81a215f0098b0015dc3b8867f0000506a0053e89f9f400050",
+   "esit_mi": false
+  },
+  {
+   "ofset": "0x36743",
+   "rva": "0x37743",
+   "uzunluk": 157,
+   "orijinal_32": "ff15b8414e0083f8200f9fc05dc3cccccccccccccccccccccccccccccc558bec",
+   "cozulmus_32": "50e864b4370083f8200f9fc05dc3cccccccccccccccccccccccccccccc558bec",
+   "esit_mi": false
+  },
+  {
+   "ofset": "0x2764d",
+   "rva": "0x2864d",
+   "uzunluk": 106,
+   "orijinal_32": "8b1d08454e0056ffd38bf883c40483ffff0f84a10000006a026a0056ff150c45",
+   "cozulmus_32": "5be8630c530056ffd38bf883c40483ffff0f84a10000006a026a0056e8ecea3c",
+   "esit_mi": false
+  }
+ ],
+ "okv_ilk_64_bayt": "32d348d3c180d23ee8712f8d009630abdbccccccccccccccccccccccccccccccc0b48c4947b4ec446689840ed0112dfbe8cbf492000f31e8dc835f0003cccccc",
+ "okv_ilk_dwordler": [
+  "0xd348d332",
+  "0x3ed280c1",
+  "0x8d2f71e8",
+  "0xab309600",
+  "0xccccccdb",
+  "0xcccccccc",
+  "0xcccccccc",
+  "0xcccccccc",
+  "0x498cb4c0",
+  "0x44ecb447",
+  "0xe848966",
+  "0xfb2d11d0",
+  "0x92f4cbe8",
+  "0xe8310f00",
+  "0x5f83dc",
+  "0xcccccc03"
+ ]
+}

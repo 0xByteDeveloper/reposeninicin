@@ -19,12 +19,13 @@ from .asama_bolum import bolum_asamasi
 from .asama_import import import_asamasi
 from .asama_lzma import HataRaporu, lzma_asamasi
 from .asama_oep import oep_asamasi
+from .asama_surum import matris_olustur, surum_asamasi
 from .asama_tespit import tespit_asamasi
 from .asama_tohum import tohum_asamasi
 from .manifest import ep_duzelt, manifest_olustur, sha256, yazdir
 from .pe32 import PE32, PEHata
 
-BUTUN_ASAMALAR = ('tespit', 'lzma', 'bolum', 'import', 'oep', 'tohum')
+BUTUN_ASAMALAR = ('tespit', 'lzma', 'surum', 'bolum', 'import', 'oep', 'tohum')
 
 
 def boru_hatti(girdi_yolu, asamalar, kb, cikti_koku, oep_duzurt_istegi):
@@ -55,6 +56,8 @@ def boru_hatti(girdi_yolu, asamalar, kb, cikti_koku, oep_duzurt_istegi):
             akislar, detay, kanit = lzma_asamasi(pe, kb)
             detay['kanit'] = kanit
             sonuclear['asamalar']['lzma'] = detay
+        if 'surum' in asamalar:
+            sonuclear['asamalar']['surum'] = surum_asamasi(pe, akislar, kb)
         if 'bolum' in asamalar:
             yeni_veri, malzelesenler = bolum_asamasi(pe, akislar)
             cikanlar['unpacked.exe'] = os.path.join(kum, 'unpacked.exe')
@@ -80,7 +83,7 @@ def boru_hatti(girdi_yolu, asamalar, kb, cikti_koku, oep_duzurt_istegi):
         if 'import' in asamalar:
             sonuclear['asamalar']['import'] = import_asamasi(pe, akislar, kb)
         if 'oep' in asamalar:
-            oep = oep_asamasi(pe, akislar, kb)
+            oep = oep_asamasi(pe, akislar, kb, girdi_sha=girdi_sha)
             sonuclear['asamalar']['oep'] = oep
             if oep_duzurt_istegi:
                 bilinen = oep.get('bilinen_adayda')
@@ -146,6 +149,9 @@ def ana(argv=None):
     u.add_argument('--cikti-dizin', default='out', dest='cikti_koku',
                    help='çıktı kökü (varsayılan: out/)')
     alt.add_parser('surum', help='sürümü yazdır')
+    m2 = alt.add_parser('matris', help='sürüm matrisi (V471) — bilinen örnekler')
+    m2.add_argument('--json', action='store_true',
+                    help='matris JSON çıktısını stdout\'a bas')
     arg = p.parse_args(argv)
 
     if arg.komut == 'surum' or not arg.komut:
@@ -163,6 +169,10 @@ def ana(argv=None):
             return 3
         asamalar = (BUTUN_ASAMALAR if arg.stage == 'all'
                     else (arg.stage,))
+        # bağımlılık genişletmesi: surum aşaması tespit+lzma çıktısına ihtiyaç duyar
+        if 'surum' in asamalar:
+            asamalar = tuple(a for a in BUTUN_ASAMALAR
+                             if a in asamalar or a in ('tespit', 'lzma'))
         m, cikanlar = boru_hatti(arg.dosya, asamalar, kb,
                                  arg.cikti_koku, arg.oep_duzurt)
         if arg.json:
@@ -176,6 +186,32 @@ def ana(argv=None):
                 print(f"HATA [{m['hata'].get('asama')}]: "
                       f"{m['hata'].get('neden')}")
                 return 1
+        return 0
+    if arg.komut == 'matris':
+        try:
+            kb = kb_modul.kb_yukle()
+            kb_modul.kb_dogrula(kb)
+        except Exception as e:
+            print(f'hata: bilgi tabanı geçersiz: {e}', file=sys.stderr)
+            return 3
+        m = matris_olustur(kb=kb)
+        kok = os.path.join('out', 'matris')
+        os.makedirs(kok, exist_ok=True)
+        with open(os.path.join(kok, 'surum_matrisi.json'), 'w',
+                  encoding='utf-8') as f:
+            json.dump(m, f, ensure_ascii=False, indent=1)
+        if arg.json:
+            print(json.dumps(m, indent=1, ensure_ascii=False))
+        else:
+            print(f"örnek: {m['ozet']['ornek_sayisi']} · tamam: "
+                  f"{m['ozet']['tamam']} · uyumsuz: {m['ozet']['uyumsuz']}")
+            for s in m['satirlar']:
+                print(f"  {s['ornek']:<18} {str(s.get('profil')):<8} "
+                      f"{str(s.get('tespit', s.get('durum')))[:44]:<44} "
+                      f"{s.get('durum', '')}")
+            print(f"universalAllver: {m['ozet']['universalallver_durum']} "
+                  f"(gereken {m['ozet']['universalallver_gereken']} örnek)")
+            print(f"matris dosyası: {os.path.join(kok, 'surum_matrisi.json')}")
         return 0
     p.print_help()
     return 0

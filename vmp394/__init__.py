@@ -4,4 +4,4 @@ Katmanlar: tespit (saniyeler) → statik unpack (dakikalar) → [V469] devirt to
 Sıfır dış bağımlılık — yalnız Python stdlib.
 """
 
-SURUM = "0.3.0"
+SURUM = "0.4.0"

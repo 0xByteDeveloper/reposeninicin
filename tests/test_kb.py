@@ -46,10 +46,10 @@ class KBTest(unittest.TestCase):
                              f'{ad} prolog maskesiyle eşleşmiyor')
 
     def test_bl_belgeleri_var(self):
-        """K2 kararı: BL_01-05 belgeleri yerinde ve boş değil."""
-        for i, ad in enumerate(
-                ('BL_01_LZMA', 'BL_02_Bolumler', 'BL_03_Import_IAT',
-                 'BL_04_OEP', 'BL_05_Tespit'), start=1):
+        """K2 kararı: BL_01-08 + BL_12 belgeleri yerinde ve boş değil."""
+        for ad in ('BL_01_LZMA', 'BL_02_Bolumler', 'BL_03_Import_IAT',
+                   'BL_04_OEP', 'BL_05_Tespit', 'BL_06_Devirt_Tohum',
+                   'BL_07_Mutasyon', 'BL_08_ULTRA', 'BL_12_Kapali_Dongu'):
             yol = os.path.join(KOK, 'doc', f'{ad}.md')
             self.assertTrue(os.path.isfile(yol), f'{ad}.md yok')
             icerik = open(yol, encoding='utf-8').read()

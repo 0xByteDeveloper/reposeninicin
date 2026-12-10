@@ -1,8 +1,11 @@
 # DEV PROJECT GUIDE — vmp394 Monorepo Ana Rehber
 
-**Sürüm:** 1.1 (V470, 2026-12-10) · **Sahip:** Yönetim → araç ekibi (ben) · **Dil:** Türkçe
+**Sürüm:** 1.2 (V471+V472, 2026-12-10) · **Sahip:** Yönetim → araç ekibi (ben) · **Dil:** Türkçe
 **Kapsam:** MOB + SING çift-hedefinin %100 çözümünden çıkan 467 sürümlük bilgiyi,
 hiçbir boşluk bırakmadan, katmanlı ve makine-denetlenebilir bir projeye dönüştürmek.
+**V471 genelleme kanıtı:** ilk aile-DIŞI canlı örnek (IMGUIM çifti) uçtan-uca çözüldü —
+tespit 3/5 doğru davranış · 7 akış decode · profil sınıflaması · EXE-OEP yolu ·
+çift-doğrulama (veri bölümleri bayt-özdeş, CRT 32/32).
 
 > **İlke 1 — Kayıp yok:** Her formül, kanıt ve yöntem ya `doc/` (insan-okur), ya
 > `knowledge/` (makine-okur), ya `vmp394/` (çalışan kod) içinde yaşar. Üçü
@@ -62,6 +65,23 @@ tohumu) kurmak.
 | Ö24 | Hizasız akış yolu (canlı) | akış uzunluğu 0x1234 (0x200 hizası dışı) → rsz 0x1400 + 0xCC bayt sıfır-dolgu — risk tablosundaki 'düşük olasılık' yolu artık kalıcı regresyon testi | V470 Ayar D |
 | Ö25 | Çoklu-aday + insan-onayı protokolü (canlı) | yem aday 0xCF901 (gerçek MOB'daki ikinci adayın RVA'sı) ile 2 aday → `--oep-duzurt` REDDEDİLDİ (yanlış-EP koruması B6), unpack kendisi TAM; doğrulanmış adayda (Ayar A) EP yazımı çalıştı | V470 Ayar A/D |
 | Ö26 | İsim-yapışması dersi (üretici) | düzmetin isim bloğu öncesinde rastgele bayt varsa regex uzar ('ud3d9.dll' yanılsaması) — üretici öncü NUL yazar; gerçek dosyalarda NUL-sonlu kayıt düzeni sorunu doğal çözer | V470 test 06 |
+| Ö27 | IMGUIM bölüm mimarisi (aile-dışı) | 6 özgün bölüm rsz=0 akış + .Okv (10,4 MB VM bölümü, O DA sikıştırılmış!) + .]9M (EP bölümü, ham 0x1205E00) + .rsrc korunmuş (0x600→0x200 yeniden-inşa) + .reloc YOK — 10 bölüm vs özgün 8 | V471-0a |
+| Ö28 | IMGUIM akış↔özgün eşitliği | .data/.tls/.00cfg BAYT-ÖZDEŞ; .text %99,5 özdeş; .rdata 809 B / .idata %62,8 fark — veri bölümü kanıtı: decode doğruluğu bölüm tipine bakmaksızın | V471-0b |
+| Ö29 | IMGUIM PACKER_INFO | 8 girdi (props + 7 akış) · tablo ham 0x26bb5c · Src=RVA uzayı — aile formatı BİREBİR (girdi sayısı değişken: 4→7) | V471-0a |
+| Ö30 | props tekil konum | IMGUIM 0xbd6cae (.]9M içinde) — üç gerçek örnekte de TEK aday; motor çekirdeği (3.5.1-türevi hat) örnekler-arası özdeş | V471-0a |
+| Ö31 | EXE girişinde DllMain YOK | IMGUIM OEP taraması aile imzasıyla BOŞ çıktı — DLL_PROCESS_ATTACH sınaması DLL'e özgü; EXE yolu için CRT imzası gerekli (Ö41) | V471-0a |
+| Ö32 | Sürüm dizesi YOK | '3.6/3.7/3.8' bulguları şifreli bölgede rastgele baytlar — dosya-içi güvenilir sürüm göstergesi yok; sürüm ekseni yalnız external örnek kümesiyle (universalAllver) | V471-0a |
+| Ö33 | IMGUIM .x' = kalıcı IAT | 256 dword · 19'u VM bölümüne işaret · 236 sıfır — SING .UzA1 ile aynı yapısal rol | V471-0c |
+| Ö34 | .rsrc yeniden-inşa | özgün rsz 0x600 → paketli 0x200; içerik FARKLI — VMProtect kaynakları yeniden kurar (beklenen davranış, hata değil) | V471-0a |
+| Ö35 | Sanallaştırma ayak izi | .text 752.128 B → ham fark 2.284 B (%0,30) · 162 işlev bölgesi (3.667 B) — KOYU tahmin değil ÖLÇÜM: ilk kez özgün çift eldesiyle | V471-0b |
+| Ö36 | Koçan desenleri | 153/162 saf import-koçanı: 4× ff25 + 149× ff15 → push-reg/e8-call VM'ye — koruma sınıfı: PAKETLEYİCİ + IMPORT-KORUMA (kod sanallaştırması değil!) | V471-0c |
+| Ö37 | .Okv akışı başı | özgün .rsrc/.reloc içermez — saf VM verisi; kaynak/reloc ayrı işlenmiş | V471-0b |
+| Ö38 | .rdata/.idata difi | .rdata 809 B/8 bölge (IAT-vari tablolar) · .idata 5.147 B/%62,8/146 bölge — import dizini YOK EDİLMİŞ (runtime'da VM çözücude yeniden kurulur) | V471-0b |
+| Ö39 | OEP statik kurtarımı (bu profil) | EP thunk 0x1a9b çözülmüş .text'te DURUYOR ama rel32 VM'ye yöneldi (0x27efd7 .Okv); CRT başlangıcı 0xb1dcd bayt-özdeş sağlam | V471-0c |
+| Ö40 | EXE-CRT imzası | e8????????e9????????cccc → 3 aday (gerçek 0xb1dcd listede); MOB/SING çözülmüş .text'inde 0 aday — yanlış-pozitif yok | V471-0c canlı |
+| Ö41 | IMGUIM OEP doğrulaması | sha-anahtarlı bilinen-dosya + CRT 32/32 birebir + thunk raporu (hedef_crt=yanlış, dürüst) — DOĞRULANDI; EP yazımı özgün başlık değeri 0x1a9b | V471-0c |
+| Ö42 | Tohum IMGUIM'de | 825 site (.Okv) + 771 (.]9M) = 1.596 — aile ölçeğiyle uyumlu; VM çözücü bayt kodu gerçek | V471 canlı |
+| Ö43 | Profil parmak izi | MOB/SING/IMGUIM üç profili YAPISAL alanlarla kesin ayrılır (dll/akis_sayisi/ad_ailesi/kalıcı_iat/idata/reloc) — matris 4 örnek × tamam, 0 uyumsuz | V471 matris |
 
 ---
 
@@ -100,15 +120,17 @@ tohumu) kurmak.
 │   ├── BL_04_OEP.md             ← prolog imzası + 32/32 protokol + aile değerleri
 │   ├── BL_05_Tespit.md          ← S1-S5 imzaları + parmak izi şeması
 │   ├── BL_06_Devirt_Tohum.md    ← dispatch-site envanteri (V469)
-│   ├── BL_12_Kapali_Dongu.md    ← karşı-üretim kapsülü (V470)
-│   └── BL_07..BL_11             ← (Aşama E/I: mutation/ULTRA/mesaj/kapı/KDF)
+│   ├── BL_07_Mutasyon.md        ← junk-ayıklama + birebir geri kazanım (V472)
+│   ├── BL_08_ULTRA.md           ← süperoperatör füzyonu + iç-köprü (V472)
+│   └── BL_12_Kapali_Dongu.md    ← karşı-üretim kapsülü (V470) · BL_09-11 arşiv+takip
 ├── knowledge/                   ← makine-okur bilgi tabanı (mini-YAML)
 │   ├── imzalar.yaml             ← S1-S5 eşikleri
 │   ├── lzma.yaml                ← props, filtreler, PACKER_INFO yapısı
 │   ├── bolumler.yaml            ← malzemeleştirme kuralı + aile profilleri
 │   ├── import.yaml              ← çift-mod + Y17 formülü + bilinen-metin listesi
-│   ├── oep.yaml                 ← prolog imzası + bilinen OEP değerleri
-│   ├── altin.yaml               ← altın sha256 matrisi + akış→bölüm eşlemesi
+│   ├── oep.yaml                 ← prolog imzası + bilinen OEP değerleri + EXE-CRT + bilinen-dosyalar (V471)
+│   ├── altin.yaml               ← altın sha256 matrisi + akış→bölüm eşlemesi + IMGUIM çifti
+│   ├── imzalar_v2.yaml          ← sürüm matrisi: profiller + parmak izi + universalAllver (V471)
 │   ├── tohum.yaml               ← dispatch-site referansları + kalibrasyon (V469)
 │   └── karsi_uretim.yaml        ← kapsül ayar kaydı + sha256'ler (V470)
 ├── vmp394/                      ← ÇALIŞAN ARAÇ (paket; python3 -m vmp394)
@@ -119,25 +141,27 @@ tohumu) kurmak.
 │   ├── asama_lzma.py            ← Aşama 2: PACKER_INFO + decode
 │   ├── asama_bolum.py           ← Aşama 3: malzemeleştirme + PE yeniden-inşa
 │   ├── asama_import.py          ← Aşama 4: import/IAT raporu (çift-mod)
-│   ├── asama_oep.py             ← Aşama 5: OEP adayları + 32/32
+│   ├── asama_oep.py             ← Aşama 5: OEP adayları + 32/32 (DLL+EXE çift-yol)
+│   ├── asama_surum.py           ← Aşama S: profil parmak izi + sürüm matrisi (V471)
 │   ├── asama_tohum.py           ← Aşama 6: devirt tohum raporu (V469)
 │   ├── x86mini.py               ← sıfır-bağımlılık x86-32 çözücü (V469)
 │   ├── uretici.py               ← karşı-üretim kapsülü üreticisi (V470)
 │   └── manifest.py              ← kanıt-izli çıktı birleştirici
-├── tests/                       ← pytest-ssız saf testler (unittest; 55 test)
+├── tests/                       ← pytest-ssız saf testler (unittest; 72 test)
 │   ├── test_altin.py            ← sha256 bayt-özdeşlik (2 dosya × yeniden-inşa)
 │   ├── test_tespit.py           ← 7/7 tespit paketi (V467 devamlılığı)
 │   ├── test_fikstur.py          ← sentetik PE roundtrip (LZMA+malzemeleştirme)
-│   ├── test_kb.py               ← YAML↔MD↔kod çapraz-tutarlılık
+│   ├── test_kb.py               ← YAML↔MD↔kod çapraz-tutarlılık (BL_01-08+12)
 │   ├── test_tohum.py            ← tohum 12 testi (V469)
-│   └── test_karsi_uretim.py     ← kapsül 16 testi — kapalı döngü (V470)
+│   ├── test_karsi_uretim.py     ← kapsül 16 testi — kapalı döngü (V470)
+│   └── test_surum.py            ← sürüm matrisi 17 testi — IMGUIM çift doğrulama (V471)
 ├── download/                    ← V-rapor arşivi + kullanıcı teslimatları (DURUM_RAPORU_*.md, Yontemler.md, TotalGuided.md, KAPASITE_ENVANTERI.md, vmp394_tespitci.py, vmp394_aile.yar)
 ├── scripts/                     ← V-betikleri (v430..v470; idempotent, arşiv)
 ├── upload/                      ← kullanıcı girdileri (salt-okur)
 └── work/                        ← ikililer + kum havuzu (binaries/, v393/, karsi_uretim/ orijinal/)
 ```
 
-**Altın ikililer** (`work/binaries/`, test girdileri — ASLA değiştirilmez):
+**Altın ikililer** (`work/binaries/` + `work/vmpliproje/`, test girdileri — ASLA değiştirilmez):
 
 | Dosya | sha256 | Rol |
 |-------|--------|-----|
@@ -145,6 +169,8 @@ tohumu) kurmak.
 | Singularity_final.dll | b978bcb6…95ace050 | TP girdi (SING packed) |
 | metin2-mobware-v3.UNPACKED.dll | 4bbc8e5c…2169e7b8 | Altın çıktı (MOB) |
 | Singularity_final.UNPACKED.dll | a5f7a7bf…1732a05f | Altın çıktı (SING) |
+| ImguimDemo.vmp.exe | 3338c473…08e04f7 | TP girdi (IMGUIM packed — aile-dışı, V471) |
+| ImguimDemo.exe | 042d0aff…08ac56f | Çift-doğrulama referansı (IMGUIM özgün) |
 
 ---
 
@@ -158,8 +184,8 @@ tohumu) kurmak.
 | 04 | OEP | **araçta (V468)** | oep.yaml | BL_04 | Y18, Y60, Y63, B6 |
 | 05 | Tespit + parmak izi | **araçta (V468)** | imzalar.yaml | BL_05 | V466-1, V467 (7/7) |
 | 06 | Virtualization (devirt tohum) | **tohum raporu araçta (V469)** | tohum.yaml | BL_06 | Y158-Y161, Y167, V469-0a..0d canlı |
-| 07 | Mutation (statik devirt) | yöntem-kataloğu → Aşama H | (BL_07 plan) | — | Y13-Y15, Y73, V391 |
-| 08 | ULTRA (V+M) | yöntem-kataloğu → Aşama H | (BL_08 plan) | — | Y15, Y31, V325-V327, V393 |
+| 07 | Mutation (statik devirt) | **yöntem-kataloğu doc'da (V472 BL_07)** — Aşama H planı + girdi/çıktı/algoritma üçlüleri | (BL_07) | BL_07 | Y13-Y15, Y73, V391 |
+| 08 | ULTRA (V+M) | **yöntem-kataloğu doc'da (V472 BL_08)** — füzyon/iç-köprü/sürüm-taşınmazlığı | (BL_08) | BL_08 | Y15, Y31, Y32, V325-V327, V393 |
 | 09 | Mesaj makinesi | arşiv+takip (V449-V465 kapalı) | — | — | Y454, V457-V465 |
 | 10 | Bütünlük kapıları | arşiv (6 gate envanteri) | — | — | Y37-Y39, V369-V374 |
 | 11 | İsim-KDF | arşiv (tek tablo, SEED) | — | — | Y166, V393-x1 |
@@ -244,16 +270,25 @@ IAT düzeni teşhisi:
     MOB tipi  → kalıcı IAT YOK (çağrı-başına çözümleme; IAT deliği 168B/27 slot)
 ```
 
-### 5.5 OEP (Aşama 5; Ö9/Ö12 + Y60/Y63/B6)
+### 5.5 OEP (Aşama 5; Ö9/Ö12 + Y60/Y63/B6 + V471 Ö31/Ö40-41)
 
 ```
-aday üretimi : çözülen .text içinde DllMain prolog imzası ara:
-               55 8B EC 83 7D 0C 01 75   (push ebp; mov ebp,esp; cmp [ebp+0Ch],1; jne)
-               → RVA listesi (MOB: 0x9EB0 tek güçlü aday; SING: 0x5F070)
+giriş tipi seçimi: pe.dll → DllMain imzası · EXE → CRT kuyruk-zincir imzası
+DLL yolu:
+  aday üretimi : çözülen .text içinde DllMain prolog imzası ara:
+                 55 8B EC 83 7D 0C 01 75   (push ebp; mov ebp,esp; cmp [ebp+0Ch],1; jne)
+                 → RVA listesi (MOB: 0x9EB0 tek güçlü aday; SING: 0x5F070)
+EXE yolu (V471):
+  aday üretimi : e8 ?? ?? ?? ?? e9 ?? ?? ?? ?? cc cc
+                 (call security-init-cookie; jmp mainCRTStartup; cc dolgu)
+                 → IMGUIM'de 3 aday, gerçek giriş listede; MOB/SING'de 0 (FP yok)
+  aday = CRT KOD BAŞLANGICI; özgün başlık EP'si buna zıplayan thunk olabilir
 aile-bilinen : knowledge/oep.yaml — MOB 0x9EB0 (Y60 çağıran-zinciri), SING 0x5F070
-               (Y63 TLS-VA) → doğrudan karşılaştırma
+               (Y63 TLS-VA) → doğrudan karşılaştırma; sha-anahtarlı bilinen-dosyalar
+               (V471): IMGUIM oep 0x1a9b · crt 0xb1dcd
 32/32 doğrulama (B6): aday RVA'daki 32 bayt, altın/orijinal referansla birebir
-               olmalı; referans yoksa prolog+bağlam analiziyle "güçlü aday" raporu
+               olmalı; EXE'de doğrulama CRT RVA'da yapılır (EP thunk rel32'si
+               değişmiş olabilir — Ö39); referans yoksa "güçlü aday" raporu
 EP yazımı    : yalnız --oep-duzurt bayrağıyla; varsayılan altın düzen (EP dokunmaz)
 not          : OEP dword packed dosyada düz biçimde YOK (Ö12) — aile dışı yeni
                dosyada aday listesi + insan onayı protokolü uygulanır
@@ -283,9 +318,9 @@ not          : OEP dword packed dosyada düz biçimde YOK (Ö12) — aile dış�
 | **A8** | V468 raporu + commit + CHANGELOG v0.1.0 | DURUM_RAPORU_V468.md | kullanıcı teslimi | ✅ bu tur |
 | **B (V469)** | Devirt TOHUM raporu: dispatch-site taraması (Y158 süpürme+yürüyüş, x86mini sıfır-bağımlılık çözücüyle), tramplen kataloğu, L1/L2 adayları, VIP kanunu → "saatler" katmanına girdi listesi | asama_tohum.py + x86mini.py + BL_06 + tohum.yaml | MOB 2.970 (+%5,2) / SING 1.997 (−%5,2) — bant ±%6 (gerekçeli) · Y161/Y167 tramplen + L1/L2 üyelik doğrulandı | ✅ tamamlandı |
 | **C (V470)** | Karşı-üretim kapsülü: motor-vekiliyle bilinen-ayarlı test dosyaları → tespitçi/unpacker regresyon havuzu (kapalı döngü Y25) | uretici.py + karsi_uretim.yaml + BL_12 + test_karsi_uretim (16) | yeni dosya × 5 ayar: teşhis doğru + unpack tam — **5/5 TAM + CLI rc=0**; İKİ ölü-yol hatası yakalandı ve düzeltildi (Ö22); 55/55 test yeşil | ✅ tamamlandı |
-| **D (V471)** | Sürüm matrisi: 3.5.1-3.9.4 arası imza dayanıklılığı (universalAllver 12 örnek) | imzalar-v2 | sürüm-başına tespit tablosu | ⬜ |
-| **E (V472)** | BL_06-08 belgeleri (devirt/mutation/ULTRA yöntem kataloğunun araç-laştırılabilir özetleri) | doc/ | her Y-yöntem için girdi/çıktı/algoritma üçlüsü | ⬜ |
-| **İ6** | İzleme-6: kampanya s0 ağır-birim bitişi + s1 dağılım; λ=0,50 sürer | izleme betiği (mevcut akış) | kapsam ≥%40 kontrol noktası | ⬜ paralel ( süreçler oturum-dönüşümünde durdu — son kontrol noktası V464-1: kapsam %16,7 · hit 0 · λ=0,50; restart kararı kullanıcıya ait — betik hazır: scripts/v460_b_kampanya_restart.sh) |
+| **D (V471)** | Sürüm matrisi: profil parmak izi + sınıflama + dayanıklılık — universalAllver 12 örnek yerine kullanıcı teslimi IMGUIM çiftiyle ilk aile-dışı canlı doğrulama | asama_surum.py + imzalar_v2.yaml + test_surum (17) + BL_07-08 | matris 4 örnek: 3 tamam 0 uyumsuz · IMGUIM çift: veri bölümleri bayt-özdeş + .text dif sabitleri + CRT 32/32 + OEP EXE-yolu DOĞRULANDI · 72/72 test | ✅ tamamlandı (universalAllver ekseni bekliyor — 12 örnek dışsal girdi) |
+| **E (V472)** | BL_07 (mutasyon) + BL_08 (ULTRA) belgeleri — yöntem kataloğunun araç-laştırılabilir özetleri | doc/BL_07_Mutasyon.md + doc/BL_08_ULTRA.md | her Y-yöntem için girdi/çıktı/algoritma üçlüsü (Y13/Y14/Y15/Y73 · Y15/Y31/Y32) + Aşama H planı + kabul kriterleri | ✅ tamamlandı |
+| **İ6** | İzleme-6: kampanya s0 ağır-birim bitişi + s1 dağılım; λ=0,50 sürer | izleme betiği (mevcut akış) | kapsam ≥%40 kontrol noktası | 🔄 AKIŞTA (V471 turunda yönetim kararıyla restart: s0 ckpt 426/1303 birimden sürüyor, s1 sıfırdan; süreçler oturum-dönüşümünde durur → her tur restart ilerletir; betik: scripts/v460_b_kampanya_restart.sh) |
 | **λ** | Hit gelirse: yarı-oto λ=3,0 (rapor + hazır komut + tek onay) | protokol dokümanı | — | ⬜ tetik-bekler |
 
 **Aşama bağımlılıkları:** A0→A1→A2→(A3‖A4)→A5→A6→A7→A8; B, A8 sonrası;
@@ -354,7 +389,8 @@ binince pratikte sıfır.
 ## 11. SÜRÜMLEME VE TESLİM RİTMİ (K12/K15)
 
 - Araç: `v0.1.0` (V468 = A0-A8) → `v0.2.0` (V469 tohum) → `v0.3.0` (V470
-  karşı-üretim kapsülü) → … CHANGELOG.md'de her sürüm: eklenen aşama + test
+  karşı-üretim kapsülü) → `v0.4.0` (V471 sürüm matrisi + EXE-OEP yolu +
+  IMGUIM çift-doğrulama) → … CHANGELOG.md'de her sürüm: eklenen aşama + test
   sayısı + kanıt referansları.
 - Her aşama ayrı commit; commit mesajı `V468-A5: malzemeleştirme + altın sha256 2/2`.
 - Rapor akışı V468, V469… download/DURUM_RAPORU_*.md olarak sürer.
@@ -364,14 +400,18 @@ binince pratikte sıfır.
 | Katman | Soru | Süre (yeni dosya) | Araç durumu |
 |--------|------|-------------------|-------------|
 | L0 tespit | aynı aile mi? | saniyeler | ✅ araçta |
+| L0.5 profil | hangi koruma profili? | saniyeler | ✅ araçta (V471 — MOB/SING/IMGUIM parmak iziyle kesin ayrım) |
 | L1 parmak izi | hangi özelliklerle? | saniyeler | ✅ araçta (yapısal) |
-| L2 statik unpack | orijinal kod/veri geri gelir mi? | dakikalar | ✅ araçta (bayt-özdeş kanıtlı) |
-| L3 devirt tohum | VM katmanı girdileri listelenir | dakikalar→saatler | ✅ araçta (V469 — MOB 2.970 / SING 1.997 site) |
-| L4 tam devirt | orijinal kaynak mantık | saatler | yöntem kataloğu hazır (629 yöntem), araç-dışı |
+| L2 statik unpack | orijinal kod/veri geri gelir mi? | dakikalar | ✅ araçta (bayt-özdeş kanıtlı) — V471: aile-dışı dosyada da (IMGUIM veri bölümleri bayt-özdeş + .text %99,5) |
+| L2.5 çift-doğrulama | özgün referansla fark ne? | dakikalar | ✅ araçta (V471 — dif sabitleri + koçan sınıflaması; özgün çift varsa) |
+| L3 devirt tohum | VM katmanı girdileri listelenir | dakikalar→saatler | ✅ araçta (V469 — MOB 2.970 / SING 1.997 / IMGUIM 1.596 site) |
+| L4 tam devirt | orijinal kaynak mantık | saatler | yöntem kataloğu + Aşama H planı hazır (BL_07/BL_08 — V472), araç-dışı |
 | L5 karşı-üretim | kapalı döngü test kapsülü | saniyeler (üretim) | ✅ araçta (V470 — 5 ayar × 7 halka TAM) |
+| Sürüm ekseni | hangi VMProtect sürümü? | saniyeler | ◐ iskelet araçta (V471 matris + motor değişmezleri); universalAllver 12 örnek bekliyor (dışsal girdi) |
 
 ---
 *Bu rehber V468'de yazıldı; her V-raporu yeni bulguyu ilgili BL/KB dosyasına
 işler ve rehberin aşama tablosunu günceller. Tek gerçeğin üç yüzü: doc/ (neden),
-knowledge/ (ne), vmp394/ (nasıl). Sürüm 1.1 = V469 (Ö16-Ö20, Aşama B) +
-V470 (Ö21-Ö26, Aşama C) güncellemeleri.*
+knowledge/ (ne), vmp394/ (nasıl). Sürüm 1.2 = V471 (Ö27-Ö43, Aşama D — sürüm
+matrisi, IMGUIM çift-doğrulama, EXE-OEP yolu) + V472 (Aşama E — BL_07/BL_08)
+güncellemeleri.*
