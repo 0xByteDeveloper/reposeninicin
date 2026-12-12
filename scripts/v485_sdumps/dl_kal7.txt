@@ -1,0 +1,6 @@
+dump_host pid=3252 hedef=dlls\Singularity.vmp.dll etiket=kal7 gecik=6000
+[ana] yükleme ipliği başlatılıyor
+[iplik] LoadLibraryA('dlls\Singularity.vmp.dll') başlıyor
+[ana] taban=0x73480000 (yükleme handle=0x00000000 hata=0)
+anlık 1: OK fark_onceki=-1 ilk16=e0940c10da940c10ec940c103a950c10
+[iplik] LoadLibraryA dönüş=0x73480000 hata=18

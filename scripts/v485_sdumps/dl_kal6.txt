@@ -1,0 +1,3 @@
+dump_host pid=1032 hedef=dlls\Singularity.vmp.dll etiket=kal6 gecik=6000
+[ana] yükleme ipliği başlatılıyor
+[iplik] LoadLibraryA('dlls\Singularity.vmp.dll') başlıyor

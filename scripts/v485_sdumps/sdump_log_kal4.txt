@@ -1,0 +1,3 @@
+izleyici pid=2980 hedef=dump_host.exe dll=Singularity etiket=kal4
+modul tabani=0x0
+MODUL YOK — 60 sn içinde görünmedi
