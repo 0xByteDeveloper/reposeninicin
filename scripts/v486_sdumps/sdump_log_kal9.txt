@@ -1,0 +1,2 @@
+izleyici pid=104 hedef=d3dx_host.exe dll=Singularity etiket=kal9
+hedef süreç yok

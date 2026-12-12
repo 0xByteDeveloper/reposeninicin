@@ -1,0 +1,5 @@
+izleyici pid=1724 hedef=d3dx_host.exe dll=Singularity etiket=kal10
+modul tabani=0x724d0000
+anlık 1: okundu=53248 (OK) fark_onceki=-1 ilk16=e0940c10da940c10ec940c103a950c10
+anlık 2: okundu=0 (OKUMA-HATASI) fark_onceki=-1 ilk16=
+anlık 3: okundu=0 (OKUMA-HATASI) fark_onceki=-1 ilk16=

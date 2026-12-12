@@ -128,3 +128,10 @@ veya dışsal-girdi bekleyen sınırlar.
 - [ ] **F tablosu** (kullanıcı 15'in tam düzmetini) — yol: oyun-içi döküm / kriptogram
 - [ ] İş-3 devirt derinleşmesi (RVAlar hazır)
 - [ ] offs (sayfa ofset-dizisi) işlevi
+
+## V486 (2026-12-13)
+- [x] F tablosu: 18 kanıtlı çift (Name: %s, DriveName, generic, 3.11.3 imzaları)
+- [x] kalkan cikis_guard modu + kalkan-önce enjeksiyon sırası kanıtı (VMP yükleme bozulmadan)
+- [x] D3D panel koşuları (kal8/9/10) — havuzların oyun-dışı çözülmediği + +0x75361 VEH'i aşıyor
+- [ ] F kalanı (~20): ?sName, ri?s, ??e :?ea?s, ??D?%? — çok-dil tablosu / oyun-içi döküm
+- [ ] VEH +0x75361 sessiz-ölüm nedeni (çifte-hata şüphesi)

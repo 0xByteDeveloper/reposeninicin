@@ -208,3 +208,9 @@ karşılaştır. Yeni dosya × 5 ayar: teşhis doğru + unpack tam.
 - Yeni araçlar: dump_host.exe / dump_host2.exe (koşu-zamanı .data anlık-görüntüleme)
 - Teslim: SIFRELI_STRINGLER_SINGULARITY_V485.md + STRING_SIFRE_COZUM_V485.md + DENETIM_VRAPOR_TARAMA_V485.md
 - Metrik: GOD_SSS_TIER ~%97 · DEV_PROJECT_GUIDE ~%96
+
+## V486 (2026-12-13)
+- F: 8→18 kanıtlı çift (imza-eşleşme çapa yöntemi: DriveName/generic/3.11.3)
+- 26-bayt tablo periyodu + .rdata HWID alan-tablosu bağlamı (0xaa3940)
+- kalkan cikis_guard=acik modu (A4-only) — kalkan-önce sırası VMP yükleme bozmadı (kanıtlı)
+- D3D panel: kal8/9/10; +0x75361 Event1003... Event1000 + VEH sessiz — dürüst rapor
