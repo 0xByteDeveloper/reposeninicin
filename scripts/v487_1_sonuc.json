@@ -1,0 +1,22 @@
+{
+ "rva": "0x75361",
+ "dosya_ofseti": "0x9aa961",
+ "bolum": ".text",
+ "prolog_adaylari": [
+  "0x75200",
+  "0x752a0",
+  "0x752be"
+ ],
+ "referanslar": [
+  [
+   "0x75329",
+   "push 0x10170e20",
+   "0x10170e20"
+  ],
+  [
+   "0x7539f",
+   "push 0x10170e80",
+   "0x10170e80"
+  ]
+ ]
+}

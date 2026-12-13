@@ -107,8 +107,18 @@ static int   g_crashModCanli = 1;      /* cfg mod=canli(1)|teshis(0) */
 static DWORD g_karaEsik = 3;          /* cfg kara_esik=N */
 static int   g_stealth = 1;           /* V484 cfg stealth=acik(1)|kapali(0): inline kancalar KAPALI */
 static int   g_cikisGuard = 0;        /* V486 cfg cikis_guard=acik(1): stealth icinde SADECE A4 kurulur */
+static int   g_genelKoruma = 0;       /* V487 cfg genel_koruma=acik: sistem modülleri dışındaki TÜM bölgeler koruma altında */
+static int   g_guvenliOkuma = 0;      /* V487 cfg guvenli_okuma=acik: serbest sayfaya erişimde sıfır sayfa bağla, sürdür */
+static int   g_hedefYukle = 1;        /* V487 cfg hedef_yukle=kapali: hedef adları koruma için kaydedilir ama yüklenmez */
+static DWORD g_sayfaBagla = 0;        /* V487: güvenli-okuma ile bağlanan sayfa sayısı */
+static DWORD g_iptalSay = 0;          /* V487c: toplam IPTAL (hız limiti) */
+static DWORD g_iptalTid = 0;          /* V487c: son IPTAL yığının thread'i */
+static DWORD g_iptalAyni = 0;         /* V487c: AYNI thread'de ardışık IPTAL sayısı */
 static DWORD g_vehIci = 0;            /* VEH yeniden-giris kilidi */
 static volatile LONG g_vehKilit = 0;  /* RVA tablosu spin-kilidi */
+static DWORD g_sonHaritaTick = 0;     /* V487: VEH içi harita tazeleme kısıcı */
+static BYTE  g_yedekYigin[4][16384];  /* V487: yığın taşıması kurtarma yığınları */
+static volatile LONG g_yiginIdx = 0;
 struct CrashRva { char mod[64]; DWORD rva; DWORD sayi; int karaYazildi; };
 static struct CrashRva g_crashRva[256];
 static int g_crashRvaSay = 0;
@@ -556,6 +566,29 @@ static void kara_yaz(const char* mod, DWORD rva, DWORD kod, const char* tur, DWO
     fclose(f);
 }
 
+/* sistem modülü mü? (bunların hataları koruma DIŞI — sadece log) */
+static int sistem_modulu_mu(const char* ad)
+{
+    static const char* S[] = {
+        "ntdll.dll", "kernel32.dll", "kernelbase.dll", "user32.dll",
+        "gdi32.dll", "gdi32full.dll", "ucrtbase.dll", "msvcrt.dll",
+        "msvcp_win.dll", "combase.dll", "rpcrt4.dll", "shcore.dll",
+        "imm32.dll", "win32u.dll", "sechost.dll", "bcryptprimitives.dll",
+        "sspicli.dll", "cryptbase.dll", "profapi.dll", "dwmapi.dll",
+        "uxtheme.dll", "msctf.dll", "ole32.dll", "oleaut32.dll",
+        "advapi32.dll", "shlwapi.dll", "ws2_32.dll", "wldap32.dll",
+        "d3d9.dll", "d3d11.dll", "dxgi.dll", "d3d10.dll", "d3d10_1.dll",
+        "d3dx9_43.dll", "d3dx11_43.dll", "d3dcompiler_43.dll",
+        "vm3dum.dll", "vm3dum_10.dll", "vm3dum_loader.dll", "dxcore.dll",
+        "windows.storage.dll", "cfgmgr32.dll", "powrprof.dll",
+        "msimg32.dll", "winmm.dll", "version.dll", "setupapi.dll",
+        "d3dx_host.exe", "zbx_inject.exe", "dump_host2.exe", 0 };
+    if (!ad || ad[0] == '?') return 0;
+    for (int i = 0; S[i]; i++)
+        if (_stricmp(ad, S[i]) == 0) return 1;
+    return 0;
+}
+
 /* "crash veren fonksiyon calismasin": patlayan fonksiyonu govdesinin ortasinda
  * IPTAL eder — donus adresine atlar, EAX=0 birakir. Cagiran NULL/0 alir,
  * surec yasamaya devam eder. Pointer'i olmayan (oyun baglami yok) her fonksiyon
@@ -566,7 +599,8 @@ static LONG WINAPI zbx_veh(PEXCEPTION_POINTERS ep)
     CONTEXT* cx = ep->ContextRecord;
     DWORD eip = cx->Eip;
 
-    /* 1) yalnizca ilk sans + isledigimiz istisna turleri */
+    /* 1) yalnizca ilk sans + isledigimiz istisna turleri
+     *    V487: YIĞIN TAŞMASI (0xC00000FD) artık kapsamda — sessiz ölüm YOK */
     if (er->ExceptionFlags & (EXCEPTION_UNWINDING | EXCEPTION_EXIT_UNWIND | EXCEPTION_TARGET_UNWIND))
         return EXCEPTION_CONTINUE_SEARCH;
     if (er->ExceptionCode != EXCEPTION_ACCESS_VIOLATION &&
@@ -574,28 +608,114 @@ static LONG WINAPI zbx_veh(PEXCEPTION_POINTERS ep)
         er->ExceptionCode != EXCEPTION_ILLEGAL_INSTRUCTION &&
         er->ExceptionCode != EXCEPTION_PRIV_INSTRUCTION &&
         er->ExceptionCode != EXCEPTION_INT_DIVIDE_BY_ZERO &&
-        er->ExceptionCode != EXCEPTION_DATATYPE_MISALIGNMENT)
+        er->ExceptionCode != EXCEPTION_DATATYPE_MISALIGNMENT &&
+        er->ExceptionCode != 0xC00000FD)   /* STATUS_STACK_OVERFLOW */
         return EXCEPTION_CONTINUE_SEARCH;
 
     /* 2) patlayan yer nerede?
-     * - normal mod: yalniz KAYITLI hedef bolgeleri (kalkan/host dislanir)
-     * - yukleme penceresi (g_modAsili=1, V482-g, kullanici emri "crash veren fonksiyon
-     *   calismasin"): hedefin kayitli-olmayan govdesi (taze modul) VE sistem cagrilari
-     *   dahil yakala — Themida/VMP acilma stub'u patlarsa iptal et, host yasar */
-    if (!hedefBolgesi_mi(eip)) {
-        if (eip >= g_kalkanBase && eip < g_kalkanSon) return EXCEPTION_CONTINUE_SEARCH;
-        if (g_hostBase && eip >= g_hostBase && eip < g_hostSon) return EXCEPTION_CONTINUE_SEARCH;
-        if (!g_modAsili) return EXCEPTION_CONTINUE_SEARCH;
-        /* yukleme sirasi: yakala (asagida iptal edilir) */
-    } else if (eip >= g_kalkanBase && eip < g_kalkanSon) return EXCEPTION_CONTINUE_SEARCH;
+     *    V487 DÜZELTME: koruma artık ÜÇ yoldan tanınır —
+     *    (a) kayıtlı hedef bölgesi, (b) modül ADI cfg hedeflerinden biri
+     *    (dışarıdan enjekte edilmiş olsa bile), (c) genel_koruma=acik ise
+     *    sistem modülleri/kalkan/host DIŞI her yer (VMP VM yığınları dahil).
+     *    Kapsam dışı geçişler artık SESSİZ DEĞİL — 'GEC' satırıyla loglanır. */
+    DWORD rvaBak = 0;
+    const char* modBak = kime_ait(eip, &rvaBak);
+    if (modBak && modBak[0] == '?') {
+        /* harita bayat olabilir: en fazla 2 sn'de bir tazele */
+        DWORD simdi = GetTickCount();
+        if (simdi - g_sonHaritaTick > 2000) {
+            g_sonHaritaTick = simdi;
+            harita_yenile();
+            modBak = kime_ait(eip, &rvaBak);
+        }
+    }
+    int hedefBolge = hedefBolgesi_mi(eip);
+    int hedefAdli = 0;
+    if (!hedefBolge && modBak && modBak[0] != '?')
+        for (int i = 0; i < g_hedefSay; i++)
+            if (_stricmp(modBak, g_hedef[i].ad) == 0) { hedefAdli = 1; break; }
+    int kalkanda = (eip >= g_kalkanBase && eip < g_kalkanSon);
+    int hostta = (g_hostBase && eip >= g_hostBase && eip < g_hostSon);
+    if (!hedefBolge && !hedefAdli) {
+        if (kalkanda || hostta) return EXCEPTION_CONTINUE_SEARCH;
+        int sistem = sistem_modulu_mu(modBak);
+        if (!g_modAsili && !g_genelKoruma) {
+            OLAY("GEC", "kod=%08lX eip=%08lX (%s!+%06lX) — kapsam dışı (hedef kayıtlı değil, genel_koruma kapalı) — sonraki handlere",
+                 (unsigned long)er->ExceptionCode, (unsigned long)eip,
+                 modBak ? modBak : "?", (unsigned long)rvaBak);
+            return EXCEPTION_CONTINUE_SEARCH;
+        }
+        if (sistem && !g_modAsili) {
+            OLAY("GEC", "kod=%08lX eip=%08lX (%s!+%06lX) — SİSTEM modülü koruma dışı — sonraki handlere",
+                 (unsigned long)er->ExceptionCode, (unsigned long)eip,
+                 modBak ? modBak : "?", (unsigned long)rvaBak);
+            return EXCEPTION_CONTINUE_SEARCH;
+        }
+        /* yukleme sirasi ya da genel koruma: yakala (asagida islem gorur) */
+    }
     if (g_vehIci) return EXCEPTION_CONTINUE_SEARCH;   /* biz patlarsak karismayiz */
     g_vehIci = 1;
 
-    /* 3) stack siniri dogrula — [ESP] donus adresi adayi */
+    /* 2b) V487: GÜVENLİ-OKUMA/YAZMA — erişim ihlali SERBEST sayfaya ise
+     *     sıfır sayfa bağla ve İŞLEME DEVAM ET (IPTAL yok — menü inşası sürer).
+     *     Yazma-korumalı sayfaya yazım → sayfayı RW yap ve devam. Tavan: 256. */
+    if (g_guvenliOkuma &&
+        (er->ExceptionCode == EXCEPTION_ACCESS_VIOLATION ||
+         er->ExceptionCode == EXCEPTION_IN_PAGE_ERROR) &&
+        er->NumberParameters >= 2 &&
+        (er->ExceptionInformation[0] == 0 || er->ExceptionInformation[0] == 1)) {
+        DWORD erisilen = (DWORD)er->ExceptionInformation[1];
+        if (erisilen >= 0x10000 && erisilen < 0x80000000 && g_sayfaBagla < 256) {
+            MEMORY_BASIC_INFORMATION mbi;
+            int iyiyse = 0;
+            if (VirtualQuery((void*)(size_t)erisilen, &mbi, sizeof(mbi))) {
+                if (mbi.State == MEM_FREE) {
+                    DWORD blok = erisilen & 0xFFFF0000;   /* 64K ayırma tanecikliği */
+                    if (VirtualAlloc((void*)(size_t)blok, 0x10000,
+                                     MEM_RESERVE | MEM_COMMIT, PAGE_READWRITE))
+                        iyiyse = 1;
+                } else if (mbi.State == MEM_RESERVE) {
+                    if (VirtualAlloc((void*)(size_t)(erisilen & 0xFFFFF000), 0x1000,
+                                     MEM_COMMIT, PAGE_READWRITE))
+                        iyiyse = 1;
+                } else if (mbi.State == MEM_COMMIT &&
+                           er->ExceptionInformation[0] == 1) {
+                    /* yazma koruması: sayfayı RW yap */
+                    DWORD eskik = 0;
+                    if (VirtualProtect((void*)(size_t)(erisilen & 0xFFFFF000), 0x1000,
+                                       PAGE_EXECUTE_READWRITE, &eskik))
+                        iyiyse = 1;
+                }
+            }
+            if (iyiyse) {
+                g_sayfaBagla++;
+                OLAY("SAYFA", "güvenli-erisim: %08lX için sayfa bağlandı/koruma açıldı (%lu.) — yürütme SÜRÜYOR (fonksiyon iptal edilmedi)",
+                     (unsigned long)erisilen, (unsigned long)g_sayfaBagla);
+                g_vehIci = 0;
+                return EXCEPTION_CONTINUE_EXECUTION;
+            }
+        }
+    }
+
+    /* 3) stack siniri dogrula — [ESP] donus adresi adayi
+     *    V487: yığın taşmasında [ESP] guard sayfasında olabilir — çift-hata
+     *    önlemi için güvenli okuma (RPM) kullan; esp'yi YEDEK yığına taşı. */
     DWORD stackBase = fsdword(0x04), stackLimit = fsdword(0x08);
     DWORD esp = cx->Esp;
+    int yiginTasmasi = (er->ExceptionCode == 0xC00000FD);
     int espSaglam = (esp >= stackLimit + 8 && esp < stackBase);
-    DWORD retAd = espSaglam ? *(DWORD*)esp : 0;
+    DWORD retAd = 0;
+    if (yiginTasmasi) {
+        DWORD v = 0;
+        if (ReadProcessMemory(GetCurrentProcess(), (void*)(size_t)esp, &v, 4, NULL))
+            retAd = v;
+        /* yedek yığına geç — taşan yığın terk edilir, süreç yaşar */
+        LONG k = InterlockedIncrement(&g_yiginIdx) & 3;
+        cx->Esp = (DWORD)(g_yedekYigin[k] + sizeof(g_yedekYigin[k]) - 64);
+        espSaglam = 0;   /* eski yığın artık kullanılmaz — tarama yapma */
+    } else {
+        retAd = espSaglam ? *(DWORD*)esp : 0;
+    }
 
     /* 4) kim, nerede, neye takildi */
     DWORD rva = 0; const char* mod = kime_ait(eip, &rva);
@@ -620,12 +740,20 @@ static LONG WINAPI zbx_veh(PEXCEPTION_POINTERS ep)
     InterlockedExchange(&g_vehKilit, 0);
 
     g_crashSay++;
-    OLAY("CRASH", "kod=%08lX %s eip=%s!+%06lX hedefAdres=%08lX (%s) [%lu. kez]",
+    OLAY("CRASH", "kod=%08lX %s eip=%s!+%06lX hedefAdres=%08lX (%s) [%lu. kez]%s",
          (unsigned long)er->ExceptionCode, tur, mod, (unsigned long)rva,
          (unsigned long)hedefAd,
          ((er->ExceptionCode == EXCEPTION_ACCESS_VIOLATION) && hedefAd < 0x10000)
              ? "NULL/bozuk POINTER — oyun baglami yok" : "gecersiz adres",
-         (unsigned long)sayi);
+         (unsigned long)sayi,
+         yiginTasmasi ? " — YIĞIN TAŞMASI (yedek yığına geçildi)" : "");
+    /* V487c: kayıt dökümü — +0x75361'de EAX = imza-taramasının BULDUĞU adres,
+     * +0x75364'te EAX = [G+1] (bulunan yerin işareti). Teşhis için kritik. */
+    if (sayi <= 3)
+        OLAY("CRASH", "kayitlar: EAX=%08lX EBX=%08lX ECX=%08lX EDX=%08lX ESI=%08lX EDI=%08lX EBP=%08lX ESP=%08lX",
+             (unsigned long)cx->Eax, (unsigned long)cx->Ebx, (unsigned long)cx->Ecx,
+             (unsigned long)cx->Edx, (unsigned long)cx->Esi, (unsigned long)cx->Edi,
+             (unsigned long)cx->Ebp, (unsigned long)cx->Esp);
     if (sayi <= 3)
         simdi_stack_yaz("crash aninda stack (fonksiyon nereden cagrildi)", 10);
 
@@ -677,6 +805,18 @@ static LONG WINAPI zbx_veh(PEXCEPTION_POINTERS ep)
         }
     }
     if (g_crashModCanli && retAd && retMod[0] != '?' && adres_calisabilir(retAd)) {  /* V485 son kapı */
+        /* V487c: IPTAL hız limiti — aynı thread'de 16 ardışık İPTAL = init
+         * zinciri çökmüş demektir; temiz thread çıkışı yap (kaskad yığın
+         * bozulması + sert ölüm önlenir, SÜREÇ YAŞAR). */
+        DWORD benimTid = GetCurrentThreadId();
+        if (benimTid == g_iptalTid) g_iptalAyni++; else { g_iptalTid = benimTid; g_iptalAyni = 1; }
+        g_iptalSay++;
+        if (g_iptalAyni > 16) {
+            OLAY("IPTAL-SINIR", "aynı thread'de %lu İPTAL (%lu. toplam) — thread temiz çıkıyor, süreç YAŞAR",
+                 (unsigned long)g_iptalAyni, (unsigned long)g_iptalSay);
+            g_vehIci = 0;
+            ExitThread(1);   /* temiz thread ölümü — süreç devam */
+        }
         g_crashKurtar++;
         if (cx->Esp == esp)               /* yedek tarama tasimadiysa normal cek */
             cx->Esp = esp + 4;            /* donus adresi yiginndan cekildi */
@@ -931,7 +1071,7 @@ static DWORD WINAPI init(LPVOID x)
         g_hostBase = (DWORD)(size_t)hexe;
         g_hostSon = g_hostBase + modul_boyut(hexe);
     }
-    OLAY("BANNER", "ZBX kalkan V484-stealth (A6 VEH crash-guard + refcount + watchdog; inline kancalar stealth=%d ile yonetilir) — pid=%lu kalkan=%08lX..%08lX host=%08lX..%08lX",
+    OLAY("BANNER", "ZBX kalkan V487 (A6 VEH: isim+genel koruma · güvenli-okuma · yığın-taşması kurtarma · refcount + watchdog; inline kancalar stealth=%d) — pid=%lu kalkan=%08lX..%08lX host=%08lX..%08lX",
          g_stealth, (unsigned long)GetCurrentProcessId(),
          (unsigned long)g_kalkanBase, (unsigned long)g_kalkanSon,
          (unsigned long)g_hostBase, (unsigned long)g_hostSon);
@@ -974,8 +1114,26 @@ static DWORD WINAPI init(LPVOID x)
                     g_cikisGuard = (_stricmp(satir + 12, "acik") == 0) ? 1 : 0;
                     OLAY("A2-cfg", "cikis_guard=%s (%s)",
                          g_cikisGuard ? "acik" : "kapali",
-                         g_cikisGuard ? "stealth icinde SADECE A4 cikis-guard kurulur (VMP yuklemesini bozan A3a/A3c YOK)"
+                         g_cikisGuard ? "stealth icinde SADECE cikis-guard kurulur (VMP yuklemesini bozan A3a/A3c YOK)"
                                       : "standart davranis");
+                } else if (!strncmp(satir, "genel_koruma=", 13)) {
+                    g_genelKoruma = (_stricmp(satir + 13, "acik") == 0) ? 1 : 0;
+                    OLAY("A2-cfg", "genel_koruma=%s (%s)",
+                         g_genelKoruma ? "acik" : "kapali",
+                         g_genelKoruma ? "sistem modülleri/kalkan/host DIŞI her bölge VEH korumasında (VMP VM yığınları dahil)"
+                                       : "yalnız kayıtlı hedef bölgeleri korunur");
+                } else if (!strncmp(satir, "guvenli_okuma=", 14)) {
+                    g_guvenliOkuma = (_stricmp(satir + 14, "acik") == 0) ? 1 : 0;
+                    OLAY("A2-cfg", "guvenli_okuma=%s (%s)",
+                         g_guvenliOkuma ? "acik" : "kapali",
+                         g_guvenliOkuma ? "serbest sayfaya erişimde sıfır sayfa bağlanır, fonksiyon İPTAL EDİLMEZ (menü inşası sürer)"
+                                        : "erisim ihlallerinde yalnız IPTAL yolu");
+                } else if (!strncmp(satir, "hedef_yukle=", 12)) {
+                    g_hedefYukle = (_stricmp(satir + 12, "kapali") == 0) ? 0 : 1;
+                    OLAY("A2-cfg", "hedef_yukle=%s (%s)",
+                         g_hedefYukle ? "acik" : "kapali",
+                         g_hedefYukle ? "kalkan hedefleri kendisi yükler (A3b)"
+                                      : "hedef adları YALNIZ koruma için kaydedilir — yükleme dışarıdan (zbx_inject)");
                 } else if (satir[0] && !liste[0]) {
                     strncpy(liste, satir, sizeof(liste) - 1);
                 }
@@ -1027,8 +1185,17 @@ static DWORD WINAPI init(LPVOID x)
      * ORIJINAL DLL + stealth kalkan = ikisi de YOK. Koruma: VEH crash-guard
      * (A6) + refcount kilidi (A3b) + watchdog (A5) — tek bayt yama yok. */
     if (g_stealth && g_cikisGuard) {
-        OLAY("STEALTH+", "cikis_guard=acik: A3a/A3c ATLANIYOR (VMP yuklemesini bozan kancalar yok) — "
-             "SADECE A4 cikis-guard kuruluyor (ExitProcess park sistemi)");
+        /* V487 DÜZELTME: bu dal V486'da HİÇBİR kanca kurmuyordu (log 'A4 kuruluyor'
+         * diyordu ama kod boştu — sessiz ölümün nedenlerinden). Şimdi GERÇEKTEN
+         * yalnız ÇIKIŞ-guard'lar kurulur: ExitProcess + TerminateProcess +
+         * NtTerminateProcess (park sistemi). LoadLibraryA/GetProcAddress kancaları
+         * (VMP yüklemesini bozanlar) HÂLÂ YOK. */
+        kanca_kur(&k_exit, "kernel32.dll", "ExitProcess", (void*)gu_ExitProcess);
+        kanca_kur(&k_term, "kernel32.dll", "TerminateProcess", (void*)gu_TerminateProcess);
+        kanca_kur(&k_ntp, "ntdll.dll", "NtTerminateProcess", (void*)gu_NtTerminateProcess);
+        OLAY("STEALTH+", "cikis_guard=acik (V487 düzeltmesi — eskiden bu dal boştu): "
+             "SADECE çıkış-guard kuruldu (ExitProcess/TerminateProcess/NtTerminateProcess park) — "
+             "LoadLibrary/GPA kancaları YOK (VMP yüklemesi temiz)");
     } else if (g_stealth) {
         OLAY("STEALTH", "inline kancalar (A3a log + A3c izleme + A4 guard) TOPLUCA ATLANDI — "
              "surecte TEK yamali bayt yok; kalan koruma = VEH crash-guard + refcount + watchdog");
@@ -1068,7 +1235,14 @@ static DWORD WINAPI init(LPVOID x)
     }
 
     /* A3b: hedefleri yukle — V482-c: KENDI THREAD'INDE + ZAMAN ASIMLI
-     * (DllMain asilirsa kalkan bloklanmaz; asilma noktasi dokulur) */
+     * (DllMain asilirsa kalkan bloklanmaz; asilma noktasi dokulur)
+     * V487: hedef_yukle=kapali ise yükleme YAPILMAZ — hedef adları yalnız
+     * VEH isim-koruması için kayıtlıdır (enjeksiyon zbx_inject ile dışarıdan). */
+    if (!g_hedefYukle) {
+        OLAY("A3b", "hedef_yukle=kapali — yükleme atlandı; %d hedef adı VEH isim-korumasında",
+             g_hedefSay);
+        g_modAsili = 0;
+    } else {
     g_modAsili = 1;
     for (int i = 0; i < g_hedefSay; i++) {
         struct Hedef* h = &g_hedef[i];
@@ -1109,6 +1283,7 @@ static DWORD WINAPI init(LPVOID x)
         }
     }
     g_modAsili = 0;
+    }   /* V487: hedef_yukle=acik bloğunun kapanışı */
 
     /* A5: watchdog */
     OLAY("A5", "watchdog basladi (500ms dongu)");

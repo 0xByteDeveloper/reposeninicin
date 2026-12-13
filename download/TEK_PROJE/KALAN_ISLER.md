@@ -4,20 +4,21 @@
 §7). Bu belge kalanları saklamaz, listeler. Ağırlıklı genel ~%96;
 MVP'ye kalan ~2-3 saf teknik puan (universalAllver dışsal).
 
-## 0. .DATA STRING ŞİFRESİ (V481 · İş-1 — YENİ bölüm)
+## 0. .DATA STRING ŞİFRESİ (V487 · İş-1 — model düzeltmesi uygulandı)
 
-**Model KANITLANDI (V481):** `havuz = S(P) ⊕ CYCLE[(i+φ)%8]` — 2.336
-CYCLE-literal koşusu (null-dolgu, S(0)=0) · 112 sayfa · kullanıcı 15'i iki
-sayfaya haritalı · S-kutusu 20/74 (çapalar: Name/Mobs/ntdll/DESKTOP-).
-`--stage strings` entegre (v0.8.0, 178/178 test). Kalan:
+**Model KANITLANDI (V485) ve DÜZELTİLDİ (V487):** `havuz[i] = F(düzmetin[i])`
+— mono-F tek-alfabetik ikame. V481'in `S ⊕ CYCLE[(i+φ)%8]` modeli V485'te
+ÇÜRÜTÜLDÜ (Δ20/Δ194/Δ30 bayt-tekrarları 8'in katı değil; '14 06 2b 01' 8
+hizanın tümünde). F 18/74 kanıtlı çift (Tohum-A 'Name: %s', 'DriveName',
+'generic', '3.11.3'). `--stage strings` v2 entegre (v0.9.0, 17 yeni test).
+Kalan:
 
-- [ ] **S-tamamlama (~54 karakter)** — yöntem kanıtlandı (çapa tarama turu);
-      tek geçiş. Sonrası: kullanıcı 15'inin tam düzmetini + iki MD'nin
-      nihai güncellemesi (~0,5 puan)
-- [ ] Padding'siz sayfaların fazı — near-duplicate kısıtı (0xC0 aralıklı
-      sayfa çiftleri aynı içeriği paylaşır → faz denklemi)
-- [ ] φ_sayfa'nın VM-öncesi türetimi: faz ≠ pool_va%8 ≠ va%8 ≠ hdr%8
-      (V481'de ölçüldü) — VM-kilitli kalabilir; S tamamlanınca önemsizleşir
+- [ ] **F-tamamlama (~20 giriş)** — ?sName×16 / ri?s×9 / ??e :?ea?s×6
+      satırları muhtemelen çok-dil menü tablosu (.rdata'da en/fr/de/it/pt/
+      ru/nl/ar kodları var); satır-satır şablon çözümü (F_ogren hazır)
+- [ ] **Oyun-içi döküm** — menü inşası havuzu yerinde çözer; F'yi tek
+      geçişte tamamlar (V487 panel + imza-bahçesi zinciri bunu hedefler)
+- [x] ~~S-tamamlama (V481 planı)~~ — model değişti; F planına dönüştü
 
 ## 1. H4-2c — FULLUNPACK ÇALIŞTIRILABİLİRLİĞİ (öncelik 1 · dilim-1 ✅ V479)
 

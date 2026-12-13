@@ -78,9 +78,12 @@ int main(int argc, char** argv) {
     unsigned char* onceki = malloc(AILE_UZUN);
     unsigned char* buf = malloc(AILE_UZUN);
     memset(onceki, 0, AILE_UZUN);
-    const int bekle[5] = {500, 4500, 20000, 60000, 90000};
+    /* V487: sıklaşmış anlık görüntü çizelgesi — menü inşasının ÇÖZME anını
+     * yakalamak için erken ölçüm yoğunlaştırıldı (9 nokta). */
+    const int bekle[9] = {400, 600, 1000, 2000, 4000, 8000, 15000,
+                          45000, 90000};
     int ilk = 1;
-    for (int i = 0; i < 5; i++) {
+    for (int i = 0; i < 9; i++) {
         Sleep(bekle[i]);
         SIZE_T okundu = 0;
         unsigned char* aile = (unsigned char*)(taban + AILE_OFSET);

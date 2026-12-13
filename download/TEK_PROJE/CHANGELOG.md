@@ -1,9 +1,39 @@
 # CHANGELOG — vmp394 aracı
 
+## V0.9.0 — AŞAMA STRINGS v2: MONO-F MODELİ (2026-12-13, V487)
+
+İş-1 (V485-V487 dizisi): Singularity .data havuz şifresi — model mono-F
+(tek-alfabetik ikame), F 18 kanıtlı çift; V481'in S⊕CYCLE modeli ÇÜRÜTÜLDÜ.
+
+- **string_sifre.py YENİDEN YAZILDI (Aşama STRINGS v2)**: model
+  `havuz[i] = F(düzmetin[i])` — konumdan bağımsız ikame. V485 kanıtları:
+  Δ20/Δ194/Δ30 bayt-tekrarları 8'in katı değil (konum-XOR elenir); '14 06 2b 01'
+  (Name) 8 hizanın tümünde 93 kez; en sık bayt 0x01 (2044×) = F('e').
+  F_KANITLI 18 çift: Tohum-A 'Name: %s' (N,a,m,e,:,boşluk,%,s) + 'DriveName'
+  (D,r,i,v) + 'generic' (g,n,c — r/i çapraz-doğrulama) + '3.11.3' (3,.,1).
+  V481 S-kutusu ve 'ltE/ob/ET' okumaları GEÇERSİZ (faz-kirliliği) — kaldırıldı.
+- **Şablon makinesi**: sablon_kalibi/sablon_esle (bilinen-bayt birebir eşleşme)
+  + F_ogren (tüm konumlarda tutarlı + çelişkisiz aday kabulü — V486 dürüstlük
+  kuralı koda gömüldü).
+- **Yapı ölçümü (V487 dürüst düzeltme)**: satir_tekrar_analiz — tekrar satır
+  kalıpları gerçek (≥460 grup; 'DriveName: %s' tarzı); V486 raporundaki
+  '26-bayt sabit periyot' iddiası doğrulanamadı (aralıklar değişken: baskın
+  64 ve 172-182). HWID alan-tablosu adresi düzeltildi: **0x10171934**
+  (MachineGUID/DriveSerial/MACAddress/ProcessorID/DriveName/PCName +
+  '...: %s' şablonları, hwid_data.json) — V486'daki 0xaa3940 yanlıştı.
+- **CLI**: `--stage strings` artık mono-F sonucu döner (model anahtarı güncel).
+- **Testler**: test_string_sifre.py 17 testle yeniden yazıldı (F enjektifliği,
+  Tohum-A 18 konum, DriveName/generic imzaları, 112 sayfa, 15→2 sayfa eşleme,
+  tekrar satır, uçtan uca + K13).
+- **Kalan (dürüst)**: F'nin ~20 girişi; ?sName×16 / ??e :?ea?s×6 çok-dil menü
+  satırları (fr/de/it/pt/ru/nl/ar kodları .rdata'da) — satır-satır şablon
+  çözümü yöntem hazır; oyun-içi döküm F'yi tek geçişte tamamlar.
+
 ## V0.8.0 — AŞAMA STRINGS: .DATA PROGRAM-İÇİ STRING ŞİFRESİ (2026-12-11, V481)
 
 İş-1 (V480 dizisi): Singularity .data menü sayfalarının şifresi — model
 KANITLANDI, S-kutusu 20/74 karakter, kullanıcı 15'i sayfa-haritalı.
+(**V487 notu**: bu sürümün S⊕CYCLE modeli V485'te çürütüldü — yukarıya bakın.)
 
 - **string_sifre.py YENİ (Aşama STRINGS · `--stage strings`)**: Y481 model
   `havuz = S(P) ⊕ CYCLE[(i+φ)%8]` — CYCLE (32 16 14 06 22 26 34 36) literal

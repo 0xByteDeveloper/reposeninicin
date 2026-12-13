@@ -1,0 +1,61 @@
+04:02:19.743 [T10FC] BANNER ZBX kalkan V487 (A6 VEH: isim+genel koruma · güvenli-okuma · yığın-taşması kurtarma · refcount + watchdog; inline kancalar stealth=1) — pid=3236 kalkan=738D0000..73957000 host=00400000..00450000
+04:02:19.743 [T10FC] BANNER modul haritasi: 51 kayit — yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+04:02:19.743 [T10FC] STACK A1: INJECT STACK (DllMain cagrisi buradan geliyor) (15 kare):
+04:02:19.743 [T10FC] STACK   #00 738D5313  kalkan.dll!+005313
+04:02:19.743 [T10FC] STACK   #01 771C1D36  ntdll.dll!+071D36
+04:02:19.743 [T10FC] STACK   #02 77185558  ntdll.dll!+035558
+04:02:19.743 [T10FC] STACK   #03 77193EDF  ntdll.dll!+043EDF
+04:02:19.743 [T10FC] STACK   #04 77194786  ntdll.dll!+044786
+04:02:19.743 [T10FC] STACK   #05 771A40C4  ntdll.dll!+0540C4
+04:02:19.743 [T10FC] STACK   #06 77184FDC  ntdll.dll!+034FDC
+04:02:19.743 [T10FC] STACK   #07 77194DEC  ntdll.dll!+044DEC
+04:02:19.743 [T10FC] STACK   #08 77194D13  ntdll.dll!+044D13
+04:02:19.743 [T10FC] STACK   #09 74A30A8F  KERNELBASE.dll!+0F0A8F
+04:02:19.743 [T10FC] STACK   #10 74A2F7A6  KERNELBASE.dll!+0EF7A6
+04:02:19.743 [T10FC] STACK   #11 74A2F652  KERNELBASE.dll!+0EF652
+04:02:19.743 [T10FC] STACK   #12 762A6359  KERNEL32.DLL!+016359
+04:02:19.743 [T10FC] STACK   #13 771B7B74  ntdll.dll!+067B74
+04:02:19.743 [T10FC] STACK   #14 771B7B44  ntdll.dll!+067B44
+04:02:19.743 [T10FC] A2-cfg stealth=acik (inline kancalar YOK — VEH-only koruma (Themida tespitine gorunmezlik))
+04:02:19.743 [T10FC] A2-cfg cikis_guard=acik (stealth icinde SADECE cikis-guard kurulur (VMP yuklemesini bozan A3a/A3c YOK))
+04:02:19.743 [T10FC] A2-cfg genel_koruma=acik (sistem modülleri/kalkan/host DIŞI her bölge VEH korumasında (VMP VM yığınları dahil))
+04:02:19.743 [T10FC] A2-cfg guvenli_okuma=acik (serbest sayfaya erişimde sıfır sayfa bağlanır, fonksiyon İPTAL EDİLMEZ (menü inşası sürer))
+04:02:19.743 [T10FC] A2-cfg hedef_yukle=kapali (hedef adları YALNIZ koruma için kaydedilir — yükleme dışarıdan (zbx_inject))
+04:02:19.743 [T10FC] A2-cfg kara_esik=9999
+04:02:19.743 [T10FC] A2-cfg mod=canli (crash-guard: canli — crash veren fonksiyon IPTAL)
+04:02:19.743 [T10FC] A2 hedef listesi: C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\dlls\Singularity.vmp.dll
+04:02:19.743 [T10FC] A2 gecerli hedef sayisi: 1
+04:02:19.743 [T10FC] A6 crash-guard VEH kuruldu handle=001A3C88 mod=canli kara_esik=9999 — hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+04:02:19.743 [T10FC] KANCA kernel32.dll!ExitProcess kuruldu fonk=762B58F0 tramp=07250000 guard=738D3670
+04:02:19.743 [T10FC] KANCA kernel32.dll!TerminateProcess kuruldu fonk=762AF420 tramp=07260000 guard=738D3710
+04:02:19.743 [T10FC] KANCA ntdll.dll!NtTerminateProcess kuruldu fonk=771C2030 tramp=07270000 guard=738D37C0
+04:02:19.743 [T10FC] STEALTH+ cikis_guard=acik (V487 düzeltmesi — eskiden bu dal boştu): SADECE çıkış-guard kuruldu (ExitProcess/TerminateProcess/NtTerminateProcess park) — LoadLibrary/GPA kancaları YOK (VMP yüklemesi temiz)
+04:02:19.743 [T10FC] A3b hedef_yukle=kapali — yükleme atlandı; 1 hedef adı VEH isim-korumasında
+04:02:19.743 [T10FC] A5 watchdog basladi (500ms dongu)
+04:02:22.759 [T10EC] CRASH kod=C0000005 OKUMA eip=Singularity.vmp.dll!+075364 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+04:02:22.759 [T10EC] CRASH kayitlar: EAX=00000000 EBX=724C0000 ECX=070AB348 EDX=000F0000 ESI=00400000 EDI=762AF2F0 EBP=0A5EFF6C ESP=0A5EFF10
+04:02:22.759 [T10EC] STACK crash aninda stack (fonksiyon nereden cagrildi) (8 kare):
+04:02:22.759 [T10EC] STACK   #00 738D4E5B  kalkan.dll!+004E5B
+04:02:22.759 [T10EC] STACK   #01 738D2D88  kalkan.dll!+002D88
+04:02:22.759 [T10EC] STACK   #02 771BBBA6  ntdll.dll!+06BBA6
+04:02:22.759 [T10EC] STACK   #03 771B808B  ntdll.dll!+06808B
+04:02:22.759 [T10EC] STACK   #04 771C4216  ntdll.dll!+074216
+04:02:22.759 [T10EC] STACK   #05 72529DAB  Singularity.vmp.dll!+069DAB
+04:02:22.759 [T10EC] STACK   #06 771B7B74  ntdll.dll!+067B74
+04:02:22.759 [T10EC] STACK   #07 771B7B44  ntdll.dll!+067B44
+04:02:22.759 [T10EC] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+04:02:22.759 [T10EC] IPTAL Singularity.vmp.dll!+075364 calismadan sonlandirildi — cagiran Singularity.vmp.dll!+069DA0'e 0 dondu (crash veren fonksiyon calismaz)
+04:02:22.759 [T10EC] CRASH kod=C0000005 OKUMA eip=Singularity.vmp.dll!+075364 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [2. kez]
+04:02:22.759 [T10EC] CRASH kayitlar: EAX=00000000 EBX=724C0000 ECX=070AB348 EDX=000F0000 ESI=00400000 EDI=762AF2F0 EBP=0A5EFF14 ESP=0A5EFEB8
+04:02:22.759 [T10EC] STACK crash aninda stack (fonksiyon nereden cagrildi) (9 kare):
+04:02:22.759 [T10EC] STACK   #00 738D4E5B  kalkan.dll!+004E5B
+04:02:22.759 [T10EC] STACK   #01 738D2D88  kalkan.dll!+002D88
+04:02:22.759 [T10EC] STACK   #02 771BBBA6  ntdll.dll!+06BBA6
+04:02:22.759 [T10EC] STACK   #03 771B808B  ntdll.dll!+06808B
+04:02:22.775 [T10EC] STACK   #04 771C4216  ntdll.dll!+074216
+04:02:22.775 [T10EC] STACK   #05 72529DAB  Singularity.vmp.dll!+069DAB
+04:02:22.775 [T10EC] STACK   #06 72529DAB  Singularity.vmp.dll!+069DAB
+04:02:22.775 [T10EC] STACK   #07 771B7B74  ntdll.dll!+067B74
+04:02:22.775 [T10EC] STACK   #08 771B7B44  ntdll.dll!+067B44
+04:02:22.775 [T10EC] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+04:02:22.775 [T10EC] IPTAL Singularity.vmp.dll!+075364 calismadan sonlandirildi — cagiran KERNEL32.DLL!+01F2F0'e 0 dondu (crash veren fonksiyon calismaz)

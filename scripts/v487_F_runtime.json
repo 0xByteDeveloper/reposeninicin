@@ -1,0 +1,89 @@
+{
+ "anliklar": [
+  {
+   "anlik": 1,
+   "toplam_fark": 0,
+   "cozulen_havuz_bayt": 0,
+   "ascii_genel": 0.349,
+   "oylama": 0
+  },
+  {
+   "anlik": 2,
+   "toplam_fark": 0,
+   "cozulen_havuz_bayt": 0,
+   "ascii_genel": 0.349,
+   "oylama": 0
+  },
+  {
+   "anlik": 3,
+   "toplam_fark": 0,
+   "cozulen_havuz_bayt": 0,
+   "ascii_genel": 0.349,
+   "oylama": 0
+  },
+  {
+   "anlik": 4,
+   "toplam_fark": 0,
+   "cozulen_havuz_bayt": 0,
+   "ascii_genel": 0.357,
+   "oylama": 0
+  },
+  {
+   "anlik": 5,
+   "toplam_fark": 0,
+   "cozulen_havuz_bayt": 0,
+   "ascii_genel": 0.357,
+   "oylama": 0
+  },
+  {
+   "anlik": 6,
+   "toplam_fark": 0,
+   "cozulen_havuz_bayt": 0,
+   "ascii_genel": 0.357,
+   "oylama": 0
+  },
+  {
+   "anlik": 7,
+   "toplam_fark": 0,
+   "cozulen_havuz_bayt": 0,
+   "ascii_genel": 0.357,
+   "oylama": 0
+  },
+  {
+   "anlik": 8,
+   "toplam_fark": 0,
+   "cozulen_havuz_bayt": 0,
+   "ascii_genel": 0.357,
+   "oylama": 0
+  },
+  {
+   "anlik": 9,
+   "toplam_fark": 0,
+   "cozulen_havuz_bayt": 0,
+   "ascii_genel": 0.357,
+   "oylama": 0
+  }
+ ],
+ "F": {
+  "0x1": "e",
+  "0x6": "a",
+  "0xd": ".",
+  "0x10": "1",
+  "0x11": "s",
+  "0x13": "3",
+  "0x14": "N",
+  "0x16": "i",
+  "0x17": "c",
+  "0x1d": "v",
+  "0x22": ":",
+  "0x26": " ",
+  "0x2b": "m",
+  "0x32": "r",
+  "0x33": "D",
+  "0x35": "%",
+  "0x3b": "n",
+  "0x3e": "g"
+ },
+ "kanitlar": [],
+ "en_iyi_anlik": null
+}
