@@ -1,0 +1,321 @@
+01:27:25.244 [T0908] BANNER ZBX kalkan V491 (V490'dan fark: park=acik — temiz modda A10/A18 de kurulur) (A9 temiz-PEB · A10 tam ölüm-parkı · A11 EIP-izleyici · A12 ImGui-form-tarayıcı · A13 havuz-dökümcü · A14 cfg-bahçe · A6 VEH · refcount + watchdog; inline kancalar stealth=1 kancalar=0 park=1) — pid=1204 kalkan=00940000..00000000 host=00940000..009CD000
+01:27:25.247 [T0908] BANNER modul haritasi: 49 kayit — yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+01:27:25.249 [T0908] STACK A1: INJECT STACK (DllMain cagrisi buradan geliyor) (16 kare):
+01:27:25.251 [T0908] STACK   #00 73D18FB3  kalkan_v491b.dll!+008FB3
+01:27:25.252 [T0908] STACK   #01 73D18F2F  kalkan_v491b.dll!+008F2F
+01:27:25.252 [T0908] STACK   #02 771C1D36  ntdll.dll!+071D36
+01:27:25.253 [T0908] STACK   #03 77185558  ntdll.dll!+035558
+01:27:25.254 [T0908] STACK   #04 77193EDF  ntdll.dll!+043EDF
+01:27:25.254 [T0908] STACK   #05 77194786  ntdll.dll!+044786
+01:27:25.254 [T0908] STACK   #06 771A40C4  ntdll.dll!+0540C4
+01:27:25.254 [T0908] STACK   #07 77184FDC  ntdll.dll!+034FDC
+01:27:25.254 [T0908] STACK   #08 77194DEC  ntdll.dll!+044DEC
+01:27:25.254 [T0908] STACK   #09 77194D13  ntdll.dll!+044D13
+01:27:25.255 [T0908] STACK   #10 74A30A8F  KERNELBASE.dll!+0F0A8F
+01:27:25.255 [T0908] STACK   #11 74A2F7A6  KERNELBASE.dll!+0EF7A6
+01:27:25.255 [T0908] STACK   #12 74A2F652  KERNELBASE.dll!+0EF652
+01:27:25.256 [T0908] STACK   #13 762A6359  KERNEL32.DLL!+016359
+01:27:25.256 [T0908] STACK   #14 771B7B74  ntdll.dll!+067B74
+01:27:25.256 [T0908] STACK   #15 771B7B44  ntdll.dll!+067B44
+01:27:25.257 [T0908] A2-cfg mod=canli (crash-guard: canli — crash veren fonksiyon IPTAL)
+01:27:25.257 [T0908] A2-cfg genel_koruma=acik (sistem modülleri/kalkan/host DIŞI her bölge VEH korumasında (VMP VM yığınları dahil))
+01:27:25.257 [T0908] A2-cfg guvenli_okuma=acik (serbest sayfaya erişimde sıfır sayfa bağlanır, fonksiyon İPTAL EDİLMEZ (menü inşası sürer))
+01:27:25.257 [T0908] A2-cfg park=acik (A10 olum-parki (12 kanca) + A18 anti-antidebug temiz modda DA kurulur (V491 duzeltmesi — 3-4 sn olumun kapanisi))
+01:27:25.258 [T0908] A2-cfg bahce=kapali (bahce dikilmez)
+01:27:25.258 [T0908] A2-cfg kancalar=kapali (log/izleme kancalari YOK — park=acik ise olum-parki YINE kurulur (V491))
+01:27:25.258 [T0908] A2-cfg eip_ms=250 (0=kapali)
+01:27:25.258 [T0908] A2-cfg hedef_yukle=kapali (hedef adları YALNIZ koruma için kaydedilir — yükleme dışarıdan (zbx_inject))
+01:27:25.258 [T0908] A2 hedef listesi: iptal_limit=400
+01:27:25.259 [T0908] A2 hedef yok: iptal_limit=400
+01:27:25.259 [T0908] A2 gecerli hedef sayisi: 0
+01:27:25.259 [T0908] A9 PEB: BeingDebugged=0→0 NtGlobalFlag=00000000→0 ProcessHeap=020F0000 — temiz (VMP loader.cc-1798 doğal geçer)
+01:27:25.259 [T0908] A6 crash-guard VEH kuruldu handle=021BC4F0 mod=canli kara_esik=3 — hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+01:27:25.259 [T0908] KANCA kernel32.dll!ExitProcess kuruldu fonk=762B58F0 tramp=084D0000 guard=73D16130
+01:27:25.260 [T0908] KANCA kernel32.dll!TerminateProcess kuruldu fonk=762AF420 tramp=084E0000 guard=73D161D0
+01:27:25.260 [T0908] KANCA ntdll.dll!NtTerminateProcess kuruldu fonk=771C2030 tramp=084F0000 guard=73D16280
+01:27:25.260 [T0908] KANCA kernel32.dll!RaiseFailFastException kuruldu fonk=74AEA330 tramp=08500000 guard=73D17D80
+01:27:25.261 [T0908] KANCA ntdll.dll!RtlExitUserProcess kuruldu fonk=771A1340 tramp=08510000 guard=73D17E30
+01:27:25.261 [T0908] KANCA ntdll.dll!RtlReportSilentProcessExit kuruldu fonk=771A1410 tramp=08520000 guard=73D17EE0
+01:27:25.261 [T0908] KANCA kernel32.dll!FatalAppExitA: yonlendirme 762C44E0 -> 74AE6340 (gercek islev orada)
+01:27:25.262 [T0908] KANCA kernel32.dll!FatalAppExitA kuruldu fonk=74AE6340 tramp=08530000 guard=73D17FA0
+01:27:25.262 [T0908] KANCA ntdll.dll!NtRaiseHardError kuruldu fonk=771C3380 tramp=08540000 guard=73D18060
+01:27:25.262 [T0908] KANCA ucrtbase.dll!abort kuruldu fonk=74E0E6A0 tramp=08550000 guard=73D18110
+01:27:25.263 [T0908] KANCA msvcrt.dll!abort kuruldu fonk=76F4B750 tramp=08560000 guard=73D18110
+01:27:25.265 [T0908] KANCA ntdll.dll!NtSetInformationThread kuruldu fonk=771C1E20 tramp=08570000 guard=73D181C0
+01:27:25.265 [T0908] KANCA ntdll.dll!NtQueryInformationProcess kuruldu fonk=771C1EE0 tramp=08580000 guard=73D18200
+01:27:25.265 [T0908] A10 tam olum-parki kuruldu (12 kanca) — kullanici emri: olum yollari  kontrol
+01:27:25.265 [T0908] A18 anti-anti-debug kancalari kuruldu: NtSetInformationThread(ThreadHide yut) + NtQueryInformationProcess(debug-sinif sifirla) — VMP 3.5.1 loader.cc:1810-1830 kontrolleri artik kalkan elinde
+01:27:25.265 [T0908] KANCA kancalar=kapali + park=acik (V491 DUZELTMESI) — olum-parki (A10+A18) KURULDU; log/izleme kancalari YOK → Themida'ya gorunen TEK kanca blogu: olum-parki. VEH + bahce + A12 tarayici + A13 havuz aktif
+01:27:25.266 [T0908] A3b hedef_yukle=kapali — yükleme atlandı; 0 hedef adı VEH isim-korumasında
+01:27:25.266 [T0908] A15 SSN ŞÜPHELİ: 458796 (>0x4000) — stub baytları E9 4B 42 B5 FC — doğrulama için A16 histogramına bakılacak
+01:27:25.290 [T0908] A15 WOW64 syscall KAPISI kuruldu: SSN(NtTerminateProcess)=458796 orijinal-geçit=77146000 kapı=08590000 +0 thread — doğrudan-syscall NtTerminateProcess artık PARK EDİLİR + A16 syscall-histogram aktif (ölüm anı izi)
+01:27:25.290 [T0908] A5 watchdog basladi (500ms dongu)
+01:27:25.558 [T0380] EIP thread 3976 şurada: ntdll.dll!+0720BC
+01:27:25.558 [T0380] EIP thread 4980 şurada: ntdll.dll!+073A4C
+01:27:25.558 [T0380] EIP thread 1380 şurada: ntdll.dll!+073A4C
+01:27:25.560 [T0380] EIP thread 3804 şurada: ntdll.dll!+073A4C
+01:27:25.560 [T0380] EIP thread 2312 şurada: ntdll.dll!+0720BC
+01:27:25.561 [T0380] EIP thread 3864 şurada: ntdll.dll!+0720BC
+01:27:25.561 [T0380] EIP thread 4924 şurada: ntdll.dll!+0720BC
+01:27:25.562 [T0380] EIP thread 3156 şurada: ntdll.dll!+0720BC
+01:27:25.564 [T0380] EIP thread 1852 şurada: ntdll.dll!+0720BC
+01:27:28.294 [T133C] A16 tur 1: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+01:27:30.306 [T0908] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+01:27:31.296 [T133C] A16 tur 2: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+01:27:34.298 [T133C] A16 tur 3: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+01:27:35.310 [T0380] EIP thread 3976 şurada: ?bellek!+73C67E3E
+01:27:35.317 [T0908] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+01:27:36.876 [T0380] EIP thread 3976 şurada: ?bellek!+736F1E34
+01:27:37.299 [T133C] A16 tur 4: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+01:27:38.454 [T0380] EIP thread 3976 şurada: ?bellek!+735F7880
+01:27:38.958 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+01:27:38.966 [T0688] CRASH kayitlar: EAX=0B55EB00 EBX=0B55F714 ECX=00000000 EDX=020F0000 ESI=732231D0 EDI=0B55F6B0 EBP=0B55F700 ESP=0B55EAD0
+01:27:38.971 [T0688] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+01:27:38.983 [T0688] STACK   #00 73D17C1B  kalkan_v491b.dll!+007C1B
+01:27:38.990 [T0688] STACK   #01 73D13FE1  kalkan_v491b.dll!+003FE1
+01:27:38.996 [T0688] STACK   #02 771BBBA6  ntdll.dll!+06BBA6
+01:27:39.000 [T0688] STACK   #03 771B808B  ntdll.dll!+06808B
+01:27:39.034 [T0688] STACK   #04 771C4216  ntdll.dll!+074216
+01:27:39.038 [T0688] STACK   #05 7310C553  metin2-mobware-v3.dll!+00C553
+01:27:39.042 [T0688] STACK   #06 73109E90  metin2-mobware-v3.dll!+009E90
+01:27:39.050 [T0688] STACK   #07 762A6359  KERNEL32.DLL!+016359
+01:27:39.054 [T0688] STACK   #08 771B7B74  ntdll.dll!+067B74
+01:27:39.060 [T0688] STACK   #09 771B7B44  ntdll.dll!+067B44
+01:27:39.070 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:39.256 [T0688] SAYFA güvenli-erisim: 001E425A için sayfa bağlandı/koruma açıldı (1.) — yürütme SÜRÜYOR (fonksiyon iptal edilmedi)
+01:27:39.265 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+01:27:39.272 [T0688] CRASH kayitlar: EAX=00000000 EBX=0B55F714 ECX=00000000 EDX=00000000 ESI=73109CB0 EDI=73109CB0 EBP=0B55F5EC ESP=0B55F598
+01:27:39.279 [T0688] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+01:27:39.288 [T0688] STACK   #00 73D17C1B  kalkan_v491b.dll!+007C1B
+01:27:39.292 [T0688] STACK   #01 73D13FE1  kalkan_v491b.dll!+003FE1
+01:27:39.299 [T0688] STACK   #02 771BBBA6  ntdll.dll!+06BBA6
+01:27:39.303 [T0688] STACK   #03 771B808B  ntdll.dll!+06808B
+01:27:39.309 [T0688] STACK   #04 771C4216  ntdll.dll!+074216
+01:27:39.320 [T0688] STACK   #05 73101140  metin2-mobware-v3.dll!+001140
+01:27:39.326 [T0688] STACK   #06 731B38D1  metin2-mobware-v3.dll!+0B38D1
+01:27:39.337 [T0688] STACK   #07 7310C57C  metin2-mobware-v3.dll!+00C57C
+01:27:39.343 [T0688] STACK   #08 73109E90  metin2-mobware-v3.dll!+009E90
+01:27:39.357 [T0688] STACK   #09 762A6359  KERNEL32.DLL!+016359
+01:27:39.372 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:39.383 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:39.396 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [2. kez]
+01:27:39.402 [T0688] CRASH kayitlar: EAX=0B55E680 EBX=0B55F294 ECX=00000000 EDX=020F0000 ESI=732231D0 EDI=0B55F230 EBP=0B55F280 ESP=0B55E650
+01:27:39.405 [T0688] STACK crash aninda stack (fonksiyon nereden cagrildi) (7 kare):
+01:27:39.408 [T0688] STACK   #00 73D17C1B  kalkan_v491b.dll!+007C1B
+01:27:39.416 [T0688] STACK   #01 73D13FE1  kalkan_v491b.dll!+003FE1
+01:27:39.422 [T0688] STACK   #02 771BBBA6  ntdll.dll!+06BBA6
+01:27:39.426 [T0688] STACK   #03 771B808B  ntdll.dll!+06808B
+01:27:39.438 [T0688] STACK   #04 771C4216  ntdll.dll!+074216
+01:27:39.446 [T0688] STACK   #05 7310C553  metin2-mobware-v3.dll!+00C553
+01:27:39.450 [T0688] STACK   #06 73109E90  metin2-mobware-v3.dll!+009E90
+01:27:39.459 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:39.600 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [2. kez]
+01:27:39.605 [T0688] CRASH kayitlar: EAX=00000000 EBX=0B55F294 ECX=00000000 EDX=00000000 ESI=73109CB0 EDI=73109CB0 EBP=0B55F16C ESP=0B55F118
+01:27:39.611 [T0688] STACK crash aninda stack (fonksiyon nereden cagrildi) (9 kare):
+01:27:39.618 [T0688] STACK   #00 73D17C1B  kalkan_v491b.dll!+007C1B
+01:27:39.628 [T0688] STACK   #01 73D13FE1  kalkan_v491b.dll!+003FE1
+01:27:39.632 [T0688] STACK   #02 771BBBA6  ntdll.dll!+06BBA6
+01:27:39.636 [T0688] STACK   #03 771B808B  ntdll.dll!+06808B
+01:27:39.640 [T0688] STACK   #04 771C4216  ntdll.dll!+074216
+01:27:39.649 [T0688] STACK   #05 73101140  metin2-mobware-v3.dll!+001140
+01:27:39.656 [T0688] STACK   #06 731B38D1  metin2-mobware-v3.dll!+0B38D1
+01:27:39.660 [T0688] STACK   #07 7310C57C  metin2-mobware-v3.dll!+00C57C
+01:27:39.665 [T0688] STACK   #08 73109E90  metin2-mobware-v3.dll!+009E90
+01:27:39.684 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:39.690 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:39.702 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [3. kez]
+01:27:39.708 [T0688] CRASH kayitlar: EAX=0B55E200 EBX=0B55EE14 ECX=00000000 EDX=020F0000 ESI=732231D0 EDI=0B55EDB0 EBP=0B55EE00 ESP=0B55E1D0
+01:27:39.713 [T0688] STACK crash aninda stack (fonksiyon nereden cagrildi) (7 kare):
+01:27:39.719 [T0688] STACK   #00 73D17C1B  kalkan_v491b.dll!+007C1B
+01:27:39.730 [T0688] STACK   #01 73D13FE1  kalkan_v491b.dll!+003FE1
+01:27:39.735 [T0688] STACK   #02 771BBBA6  ntdll.dll!+06BBA6
+01:27:39.739 [T0688] STACK   #03 771B808B  ntdll.dll!+06808B
+01:27:39.749 [T0688] STACK   #04 771C4216  ntdll.dll!+074216
+01:27:39.755 [T0688] STACK   #05 7310C553  metin2-mobware-v3.dll!+00C553
+01:27:39.758 [T0688] STACK   #06 73109E90  metin2-mobware-v3.dll!+009E90
+01:27:39.777 [T0688] KARA ?bellek!+000000 kara listeye alindi (3 kez crash) — iptal modu surekli
+01:27:39.782 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:39.940 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [3. kez]
+01:27:39.949 [T0688] CRASH kayitlar: EAX=00000000 EBX=0B55EE14 ECX=00000000 EDX=00000000 ESI=73109CB0 EDI=73109CB0 EBP=0B55ECEC ESP=0B55EC98
+01:27:39.956 [T0688] STACK crash aninda stack (fonksiyon nereden cagrildi) (9 kare):
+01:27:39.966 [T0688] STACK   #00 73D17C1B  kalkan_v491b.dll!+007C1B
+01:27:39.972 [T0688] STACK   #01 73D13FE1  kalkan_v491b.dll!+003FE1
+01:27:39.976 [T0688] STACK   #02 771BBBA6  ntdll.dll!+06BBA6
+01:27:39.984 [T0688] STACK   #03 771B808B  ntdll.dll!+06808B
+01:27:39.991 [T0688] STACK   #04 771C4216  ntdll.dll!+074216
+01:27:40.002 [T0688] STACK   #05 73101140  metin2-mobware-v3.dll!+001140
+01:27:40.013 [T0688] STACK   #06 731B38D1  metin2-mobware-v3.dll!+0B38D1
+01:27:40.019 [T0688] STACK   #07 7310C57C  metin2-mobware-v3.dll!+00C57C
+01:27:40.023 [T0688] STACK   #08 73109E90  metin2-mobware-v3.dll!+009E90
+01:27:40.036 [T0688] KARA metin2-mobware-v3.dll!+001196 kara listeye alindi (3 kez crash) — iptal modu surekli
+01:27:40.053 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:40.063 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:40.074 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [4. kez]
+01:27:40.085 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:40.137 [T0380] EIP thread 1672 şurada: metin2-mobware-v3.dll!+0B5F36
+01:27:40.250 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [4. kez]
+01:27:40.263 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:40.272 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:40.277 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [5. kez]
+01:27:40.281 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:40.300 [T133C] A16 tur 5: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+01:27:40.403 [T0908] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=9 iptal=9 gecilen=0 karaRva=2
+01:27:40.457 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [5. kez]
+01:27:40.475 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:40.489 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:40.499 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [6. kez]
+01:27:40.507 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:40.696 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [6. kez]
+01:27:40.711 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:40.723 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:40.737 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [7. kez]
+01:27:40.745 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:40.908 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [7. kez]
+01:27:40.932 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:40.943 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:41.021 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [8. kez]
+01:27:41.025 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:41.200 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [8. kez]
+01:27:41.216 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:41.227 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:41.233 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [9. kez]
+01:27:41.244 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:41.411 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [9. kez]
+01:27:41.435 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:41.446 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:41.452 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [10. kez]
+01:27:41.461 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:41.642 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [10. kez]
+01:27:41.665 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:41.673 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:41.679 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [11. kez]
+01:27:41.690 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:41.835 [T0380] EIP thread 1672 şurada: metin2-mobware-v3.dll!+0B5F52
+01:27:41.864 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [11. kez]
+01:27:41.875 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:41.909 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:41.923 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [12. kez]
+01:27:41.928 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:42.073 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [12. kez]
+01:27:42.082 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:42.090 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:42.096 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [13. kez]
+01:27:42.100 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:42.263 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [13. kez]
+01:27:42.284 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:42.295 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:42.305 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [14. kez]
+01:27:42.314 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:42.489 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [14. kez]
+01:27:42.516 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:42.526 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:42.539 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [15. kez]
+01:27:42.549 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:42.669 [T0380] EIP thread 3976 şurada: ntdll.dll!+071D9C
+01:27:42.724 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [15. kez]
+01:27:42.734 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:42.739 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:42.743 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [16. kez]
+01:27:42.751 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:42.870 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [16. kez]
+01:27:42.888 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:42.896 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:42.907 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [17. kez]
+01:27:42.921 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:43.109 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [17. kez]
+01:27:43.136 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:43.143 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:43.208 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [18. kez]
+01:27:43.217 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:43.306 [T133C] A16 tur 6: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+01:27:43.407 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [18. kez]
+01:27:43.443 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:43.451 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:43.460 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [19. kez]
+01:27:43.470 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:43.568 [T0380] EIP thread 1672 şurada: metin2-mobware-v3.dll!+0B5F56
+01:27:43.646 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [19. kez]
+01:27:43.657 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:43.665 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:43.673 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [20. kez]
+01:27:43.681 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:43.839 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [20. kez]
+01:27:43.866 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:43.876 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:43.887 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [21. kez]
+01:27:43.891 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:44.078 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [21. kez]
+01:27:44.101 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:44.110 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:44.122 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [22. kez]
+01:27:44.129 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:44.320 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [22. kez]
+01:27:44.340 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:44.351 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:44.362 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [23. kez]
+01:27:44.372 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:44.454 [T0380] EIP thread 3976 şurada: win32u.dll!+004D0C
+01:27:44.537 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [23. kez]
+01:27:44.555 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:44.589 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:44.616 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [24. kez]
+01:27:44.621 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:44.771 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [24. kez]
+01:27:44.797 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:44.805 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:44.816 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [25. kez]
+01:27:44.820 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:45.008 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [25. kez]
+01:27:45.030 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:45.043 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:45.056 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [26. kez]
+01:27:45.066 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:45.253 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [26. kez]
+01:27:45.274 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:45.281 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:45.353 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [27. kez]
+01:27:45.362 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:45.372 [T0380] EIP thread 1672 şurada: metin2-mobware-v3.dll!+0B5F44
+01:27:45.421 [T0908] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=53 iptal=53 gecilen=0 karaRva=2
+01:27:45.514 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [27. kez]
+01:27:45.532 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:45.538 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:45.550 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [28. kez]
+01:27:45.556 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:45.698 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [28. kez]
+01:27:45.727 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:45.735 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:45.747 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [29. kez]
+01:27:45.756 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:45.936 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [29. kez]
+01:27:45.952 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:45.959 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:45.970 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [30. kez]
+01:27:45.980 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:46.169 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [30. kez]
+01:27:46.193 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:46.207 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:46.219 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [31. kez]
+01:27:46.222 [T0380] EIP thread 3976 şurada: win32u.dll!+004D0C
+01:27:46.225 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:46.313 [T133C] A16 tur 7: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+01:27:46.371 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [31. kez]
+01:27:46.388 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:46.395 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:46.403 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [32. kez]
+01:27:46.407 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:46.541 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [32. kez]
+01:27:46.566 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:46.571 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:46.579 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [33. kez]
+01:27:46.589 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:46.752 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [33. kez]
+01:27:46.768 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:46.778 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:46.812 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [34. kez]
+01:27:46.820 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:46.991 [T0688] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [34. kez]
+01:27:47.008 [T0688] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+01:27:47.018 [T0688] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+01:27:47.030 [T0688] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [35. kez]
+01:27:47.037 [T0688] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)

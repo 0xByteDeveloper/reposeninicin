@@ -1,0 +1,562 @@
+[H495] =================================================
+[H495]   MWH v495 — HIBRIT HOST + GERCEK-IMZA BAHCESI + YAKALAYICI
+[H495]   hedef: menü-inşa izi — DLL yüklemesi ORIJINAL dosyadan
+[H495] =================================================
+[H495] taze yigit: 01EBFC00
+[H495] !!! YAKALAYICI [sabit-0x042bb869] @0x042BB869 kurulamadi — hata 487 (bolge mevcut)
+[H495] V495 BAHCE: 49 GERÇEK imza (2352 bayt) 91 kopya ile 00400000..01630000 aralığına dikildi (ilk=00400000, 49 slot-37 relret-yama/kopya) — taramalar artık NULL dönmeyecek
+[BAHCE] imzalar:
+   1. (anonim)
+   2. GETETER_FUNCTION
+   3. ETERPACKMANAGER_INSTANCE
+   4. NETWORKSTREAM_INSTANCE
+   5. PYTHONAPPLICATIONPROCESS_FUNCTION
+   6. PYTHONAPPLICATION_INSTANCE
+   7. PYTHONBACKGROUND_INSTANCE
+   8. PYTHONBACKGROUNDGETWARPMAPNAME_FUNCTION
+   9. PYTHONPLAYER_INSTANCE
+  10. InstanceBaseNEW_GetPixelPosition_FUNCTION
+  11. PythonPlayerNEW_GetMainActorPtr_FUNCTION
+  12. InstanceBaseNEW_MoveToDestPixelPositionDirection_FUNCTION
+  13. PythonNetworkStreamSendCharacterStatePacket_FUNCTION
+  14. InstanceBaseSCRIPT_SetPixelPosition_FUNCTION
+  15. InstanceBaseGetRotation_FUNCTION
+  16. EterPackManagerIsExist_FUNCTION
+  17. InstanceBaseIsWaiting_FUNCTION
+  18. InstanceBaseIsDead_FUNCTION
+  19. InstanceBaseGetInstanceType_FUNCTION
+  20. PYTHCHARMANAGER_INSTANCE
+  21. PYTHNONPLAYER_INSTANCE
+  22. PyCallClassMemberFunc_FUNCTION
+  23. InstanceBaseIsMountingHorse_FUNCTION
+  24. InstanceBaseGetGuildID_FUNCTION
+  25. PythonPlayerIsSkillActive_FUNCTION
+  26. PythonNetworkStreamSendCommandPacket_FUNCTION
+  27. PythonPlayerClickSkillSlot_FUNCTION
+  28. PythonPlayerIsSkillCoolTime_FUNCTION
+  29. PythonNetworkStreamSendGuildOfferPacket_FUNCTION
+  30. InstanceBaseGetLevel_FUNCTION
+  31. PythonPlayerGetName_FUNCTION
+  32. ITEMMANAGER_INSTANCE
+  33. PythonNetworkStreamSendItemUsePacket_FUNCTION
+  34. PythonNetworkStreamSendSpecial_FUNCTION
+  35. NetworkStreamSendSequence_FUNCTION
+  36. ItemDataGetISellItemPrice_FUNCTION
+  37. ItemManagerGetItemDataPointer_FUNCTION
+  38. PythonNetworkStreamSendItemPickUpPacket_FUNCTION
+  39. NetworkStream__DirectEnterMode_Set_FUNCTION
+  40. NetworkStreamConnect_FUNCTION
+  41. PythonNetworkStreamSendAddFlyTargetingPacket_FUNCTION
+  42. PythonNetworkStreamSendShootPacket_FUNCTION
+  43. PYTHONITEM_INSTANCE
+  44. ItemDataGetName_FUNCTION
+  45. CAMERAMANAGER_INSTANCE
+  46. PythonNetworkStreamGetServerInfo_FUNCTION
+  47. PythonNetworkStreamSendOnClickPacket_FUNCTION
+  48. PythonNetworkStreamSendScriptAnswerPacket_FUNCTION
+  49. RVA_SetCameraMaxDistance
+
+===== BOLGE DOKUMU acilis-bahce [01:27:22] 0x00400000..0x01630000 =====
+  00400000..00401000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00401000..00410000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00410000..00411000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00411000..00420000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00420000..00421000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00421000..00430000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00430000..00431000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00431000..00440000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00440000..00441000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00441000..00450000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00450000..00451000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00451000..00460000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00460000..00461000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00461000..00470000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00470000..00471000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00471000..00480000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00480000..00481000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00481000..00490000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00490000..00491000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00491000..004A0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004A0000..004A1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004A1000..004B0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004B0000..004B1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004B1000..004C0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004C0000..004C1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004C1000..004D0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004D0000..004D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004D1000..004E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004E0000..004E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004E1000..004F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004F0000..004F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004F1000..00500000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00500000..00501000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00501000..00510000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00510000..00511000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00511000..00520000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00520000..00521000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00521000..00530000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00530000..00531000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00531000..00540000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00540000..00541000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00541000..00550000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00550000..00551000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00551000..00560000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00560000..00561000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00561000..00570000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00570000..00571000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00571000..00580000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00580000..00581000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00581000..00590000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00590000..00591000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00591000..005A0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005A0000..005A1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005A1000..005B0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005B0000..005B1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005B1000..005C0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005C0000..005C1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005C1000..005D0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005D0000..005D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005D1000..005E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005E0000..005E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005E1000..005F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005F0000..005F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005F1000..00600000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00600000..00601000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00601000..00610000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00610000..00611000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00611000..00620000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00620000..00621000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00621000..00630000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00630000..00631000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00631000..00640000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00640000..00641000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00641000..00650000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00650000..00651000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00651000..00660000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00660000..00661000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00661000..00670000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00670000..00671000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00671000..00680000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00680000..00681000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00681000..00690000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00690000..00691000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00691000..006A0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006A0000..006A1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006A1000..006B0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006B0000..006B1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006B1000..006C0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006C0000..006C1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006C1000..006D0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006D0000..006D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006D1000..006E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006E0000..006E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006E1000..006F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006F0000..006F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006F1000..00700000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00700000..00701000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00701000..00710000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00710000..00711000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00711000..00720000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00720000..00721000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00721000..00730000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00730000..00731000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00731000..00740000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00740000..00741000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00741000..00750000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00750000..00751000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00751000..00760000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00760000..00761000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00761000..00770000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00770000..00771000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00771000..00780000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00780000..00781000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00781000..00790000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00790000..00791000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00791000..007A0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007A0000..007A1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007A1000..007B0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007B0000..007B1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007B1000..007C0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007C0000..007C1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007C1000..007D0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007D0000..007D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007D1000..007E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007E0000..007E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007E1000..007F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007F0000..007F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007F1000..00800000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00800000..00801000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00801000..00810000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00810000..00811000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00811000..00820000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00820000..00821000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00821000..00830000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00830000..00831000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00831000..00840000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00840000..00841000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00841000..00850000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00850000..00851000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00851000..00860000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00860000..00861000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00861000..00870000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00870000..00871000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00871000..00880000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00880000..00881000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00881000..00890000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00890000..00891000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00891000..008A0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008A0000..008A1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008A1000..008B0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008B0000..008B1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008B1000..008C0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008C0000..008C1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008C1000..008D0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008D0000..008D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008D1000..008E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008E0000..008E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008E1000..008F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008F0000..008F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008F1000..00900000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00900000..00901000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00901000..00910000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00910000..00911000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00911000..00920000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00920000..00921000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00921000..00930000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00930000..00931000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00931000..00940000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00940000..00941000  durum=COMMIT boyut=4096 korunum=00000002 tur=IMAGE
+  00941000..0098D000  durum=COMMIT boyut=311296 korunum=00000020 tur=IMAGE
+  0098D000..00999000  durum=COMMIT boyut=49152 korunum=00000002 tur=IMAGE
+  00999000..0099A000  durum=COMMIT boyut=4096 korunum=00000004 tur=IMAGE
+  0099A000..009B8000  durum=COMMIT boyut=122880 korunum=00000008 tur=IMAGE
+  009B8000..009BC000  durum=COMMIT boyut=16384 korunum=00000004 tur=IMAGE
+  009BC000..009BE000  durum=COMMIT boyut=8192 korunum=00000008 tur=IMAGE
+  009BE000..009C4000  durum=COMMIT boyut=24576 korunum=00000002 tur=IMAGE
+  009C4000..009C5000  durum=COMMIT boyut=4096 korunum=00000008 tur=IMAGE
+  009C5000..009CD000  durum=COMMIT boyut=32768 korunum=00000002 tur=IMAGE
+  009CD000..009D0000  durum=FREE boyut=12288 korunum=00000001 tur=?
+  009D0000..009D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  009D1000..009E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  009E0000..009E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  009E1000..009F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  009F0000..009F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  009F1000..00A00000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00A00000..00A01000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00A01000..00A10000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00A10000..00A11000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00A11000..00A20000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00A20000..00A21000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00A21000..00A30000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00A30000..00A40000  durum=COMMIT boyut=65536 korunum=00000004 tur=MAPPED
+  00A40000..00A41000  durum=COMMIT boyut=4096 korunum=00000004 tur=PRIVATE
+  00A41000..00A4E000  durum=RESERVE boyut=53248 korunum=00000000 tur=PRIVATE
+  00A4E000..00A50000  durum=FREE boyut=8192 korunum=00000001 tur=?
+  00A50000..00A54000  durum=COMMIT boyut=16384 korunum=00000002 tur=MAPPED
+  00A54000..00A58000  durum=RESERVE boyut=16384 korunum=00000000 tur=MAPPED
+  00A58000..00A60000  durum=FREE boyut=32768 korunum=00000001 tur=?
+  00A60000..00A7B000  durum=COMMIT boyut=110592 korunum=00000002 tur=MAPPED
+  00A7B000..00A80000  durum=FREE boyut=20480 korunum=00000001 tur=?
+  00A80000..00AB5000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  00AB5000..00AB8000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  00AB8000..00AC0000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  00AC0000..00AC4000  durum=COMMIT boyut=16384 korunum=00000002 tur=MAPPED
+  00AC4000..00AD0000  durum=FREE boyut=49152 korunum=00000001 tur=?
+  00AD0000..00AD2000  durum=COMMIT boyut=8192 korunum=00000004 tur=PRIVATE
+  00AD2000..00AE0000  durum=FREE boyut=57344 korunum=00000001 tur=?
+  00AE0000..00BA7000  durum=COMMIT boyut=815104 korunum=00000002 tur=MAPPED
+  00BA7000..00BB0000  durum=FREE boyut=36864 korunum=00000001 tur=?
+  00BB0000..00BE5000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  00BE5000..00BE8000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  00BE8000..00BF0000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  00BF0000..00BF1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00BF1000..00C00000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00C00000..00CDD000  durum=RESERVE boyut=905216 korunum=00000000 tur=PRIVATE
+  00CDD000..00CEB000  durum=COMMIT boyut=57344 korunum=00000004 tur=PRIVATE
+  00CEB000..00E00000  durum=RESERVE boyut=1134592 korunum=00000000 tur=PRIVATE
+  00E00000..01DFA000  durum=RESERVE boyut=16752640 korunum=00000000 tur=PRIVATE
+  (bolge dokumu tamam — dump dosyasi V495'te atlandi, bolge BILINEN)
+[H495] D3D9 cihaz OK dev=02148E60
+[H495] D3D9 vtable=0214BDEC Present=748663E0 EndScene=747E46A0
+[H495] D3D11 OK dev=021ACA74 ctx=069E00E4 sc=021BD4B0
+[H495] SwapChain vtable=744A1834 Present(index8)=7450DFC0
+[H495] Baz moduller: 48
+[H495] YENI PENCERE (süreç-içi): 'Metin2' sinif='Metin2Window' boyut=(130,130 1296x759) hwnd=006B03CE
+[H495] YENI PENCERE (süreç-içi): '' sinif='ConsoleWindowClass' boyut=(104,104 993x519) hwnd=0060035C
+[H495] YENI PENCERE (süreç-içi): 'Default IME' sinif='IME' boyut=(0,0 0x0) hwnd=004603D4
+[H495] YENI PENCERE (süreç-içi): 'MSCTFIME UI' sinif='MSCTFIME UI' boyut=(0,0 0x0) hwnd=003E033A
+[H495] --bekle 12 sn: kalkan enjeksiyonu icin pencere
+[H495]   beklenen 1/12
+[H495]   beklenen 2/12
+[H495]   beklenen 3/12
+[H495]   beklenen 4/12
+[H495]   beklenen 5/12
+[H495]   beklenen 6/12
+[H495]   beklenen 7/12
+[H495]   beklenen 8/12
+[H495]   beklenen 9/12
+[H495]   beklenen 10/12
+[H495]   beklenen 11/12
+[H495]   beklenen 12/12
+[H495] LoadLibraryW cagriliyor — ORIJINAL dosya (bütünlük doğal geçmeli)...
+[H495] DLL yuklendi taban=73100000 — DllMain calisti
+[H495] V495 hesaplanan inis: taban 0x73100000 + 0x042BB869 - 0x10000000 = 0x673BB869
+[H495] YAKALAYICI [hesaplanan-inis] kuruldu: 0x673BB869 (sayfa 0x673BB000) — stub 23 bayt
+  yakalayici-stub @673BB869 (23 bayt):
+    673BB869: 60 9C 54 E8 EF 57 58 99 83 C4 04 9D 61 BC 00 FC  | `.T..WX.....a...
+    673BB879: EB 01 E9 C0 61 58 99  | ....aX.
+[H495]   (dll-sonrasi) yeni pencere yok — toplam 4
+
+===== BOLGE DOKUMU dll-sonrasi-bolge [01:27:38] 0x00400000..0x01630000 =====
+  00400000..00401000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00401000..00410000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00410000..00411000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00411000..00420000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00420000..00421000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00421000..00430000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00430000..00431000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00431000..00440000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00440000..00441000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00441000..00450000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00450000..00451000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00451000..00460000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00460000..00461000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00461000..00470000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00470000..00471000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00471000..00480000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00480000..00481000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00481000..00490000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00490000..00491000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00491000..004A0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004A0000..004A1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004A1000..004B0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004B0000..004B1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004B1000..004C0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004C0000..004C1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004C1000..004D0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004D0000..004D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004D1000..004E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004E0000..004E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004E1000..004F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  004F0000..004F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  004F1000..00500000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00500000..00501000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00501000..00510000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00510000..00511000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00511000..00520000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00520000..00521000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00521000..00530000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00530000..00531000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00531000..00540000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00540000..00541000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00541000..00550000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00550000..00551000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00551000..00560000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00560000..00561000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00561000..00570000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00570000..00571000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00571000..00580000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00580000..00581000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00581000..00590000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00590000..00591000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00591000..005A0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005A0000..005A1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005A1000..005B0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005B0000..005B1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005B1000..005C0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005C0000..005C1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005C1000..005D0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005D0000..005D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005D1000..005E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005E0000..005E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005E1000..005F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  005F0000..005F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  005F1000..00600000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00600000..00601000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00601000..00610000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00610000..00611000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00611000..00620000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00620000..00621000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00621000..00630000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00630000..00631000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00631000..00640000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00640000..00641000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00641000..00650000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00650000..00651000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00651000..00660000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00660000..00661000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00661000..00670000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00670000..00671000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00671000..00680000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00680000..00681000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00681000..00690000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00690000..00691000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00691000..006A0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006A0000..006A1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006A1000..006B0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006B0000..006B1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006B1000..006C0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006C0000..006C1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006C1000..006D0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006D0000..006D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006D1000..006E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006E0000..006E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006E1000..006F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  006F0000..006F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  006F1000..00700000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00700000..00701000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00701000..00710000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00710000..00711000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00711000..00720000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00720000..00721000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00721000..00730000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00730000..00731000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00731000..00740000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00740000..00741000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00741000..00750000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00750000..00751000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00751000..00760000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00760000..00761000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00761000..00770000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00770000..00771000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00771000..00780000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00780000..00781000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00781000..00790000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00790000..00791000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00791000..007A0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007A0000..007A1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007A1000..007B0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007B0000..007B1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007B1000..007C0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007C0000..007C1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007C1000..007D0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007D0000..007D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007D1000..007E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007E0000..007E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007E1000..007F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  007F0000..007F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  007F1000..00800000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00800000..00801000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00801000..00810000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00810000..00811000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00811000..00820000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00820000..00821000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00821000..00830000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00830000..00831000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00831000..00840000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00840000..00841000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00841000..00850000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00850000..00851000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00851000..00860000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00860000..00861000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00861000..00870000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00870000..00871000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00871000..00880000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00880000..00881000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00881000..00890000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00890000..00891000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00891000..008A0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008A0000..008A1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008A1000..008B0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008B0000..008B1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008B1000..008C0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008C0000..008C1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008C1000..008D0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008D0000..008D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008D1000..008E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008E0000..008E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008E1000..008F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  008F0000..008F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  008F1000..00900000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00900000..00901000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00901000..00910000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00910000..00911000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00911000..00920000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00920000..00921000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00921000..00930000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00930000..00931000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00931000..00940000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00940000..00941000  durum=COMMIT boyut=4096 korunum=00000002 tur=IMAGE
+  00941000..0098D000  durum=COMMIT boyut=311296 korunum=00000020 tur=IMAGE
+  0098D000..00999000  durum=COMMIT boyut=49152 korunum=00000002 tur=IMAGE
+  00999000..0099A000  durum=COMMIT boyut=4096 korunum=00000004 tur=IMAGE
+  0099A000..009B8000  durum=COMMIT boyut=122880 korunum=00000008 tur=IMAGE
+  009B8000..009BC000  durum=COMMIT boyut=16384 korunum=00000004 tur=IMAGE
+  009BC000..009BE000  durum=COMMIT boyut=8192 korunum=00000008 tur=IMAGE
+  009BE000..009C4000  durum=COMMIT boyut=24576 korunum=00000002 tur=IMAGE
+  009C4000..009C5000  durum=COMMIT boyut=4096 korunum=00000008 tur=IMAGE
+  009C5000..009CD000  durum=COMMIT boyut=32768 korunum=00000002 tur=IMAGE
+  009CD000..009D0000  durum=FREE boyut=12288 korunum=00000001 tur=?
+  009D0000..009D1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  009D1000..009E0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  009E0000..009E1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  009E1000..009F0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  009F0000..009F1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  009F1000..00A00000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00A00000..00A01000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00A01000..00A10000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00A10000..00A11000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00A11000..00A20000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00A20000..00A21000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00A21000..00A30000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00A30000..00A40000  durum=COMMIT boyut=65536 korunum=00000004 tur=MAPPED
+  00A40000..00A42000  durum=COMMIT boyut=8192 korunum=00000004 tur=PRIVATE
+  00A42000..00A4E000  durum=RESERVE boyut=49152 korunum=00000000 tur=PRIVATE
+  00A4E000..00A50000  durum=FREE boyut=8192 korunum=00000001 tur=?
+  00A50000..00A54000  durum=COMMIT boyut=16384 korunum=00000002 tur=MAPPED
+  00A54000..00A58000  durum=RESERVE boyut=16384 korunum=00000000 tur=MAPPED
+  00A58000..00A60000  durum=FREE boyut=32768 korunum=00000001 tur=?
+  00A60000..00A7B000  durum=COMMIT boyut=110592 korunum=00000002 tur=MAPPED
+  00A7B000..00A80000  durum=FREE boyut=20480 korunum=00000001 tur=?
+  00A80000..00AB5000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  00AB5000..00AB8000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  00AB8000..00AC0000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  00AC0000..00AC4000  durum=COMMIT boyut=16384 korunum=00000002 tur=MAPPED
+  00AC4000..00AD0000  durum=FREE boyut=49152 korunum=00000001 tur=?
+  00AD0000..00AD2000  durum=COMMIT boyut=8192 korunum=00000004 tur=PRIVATE
+  00AD2000..00AE0000  durum=FREE boyut=57344 korunum=00000001 tur=?
+  00AE0000..00BA7000  durum=COMMIT boyut=815104 korunum=00000002 tur=MAPPED
+  00BA7000..00BB0000  durum=FREE boyut=36864 korunum=00000001 tur=?
+  00BB0000..00BE5000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  00BE5000..00BE8000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  00BE8000..00BF0000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  00BF0000..00BF1000  durum=COMMIT boyut=4096 korunum=00000040 tur=PRIVATE
+  00BF1000..00C00000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  00C00000..00CDD000  durum=RESERVE boyut=905216 korunum=00000000 tur=PRIVATE
+  00CDD000..00CEB000  durum=COMMIT boyut=57344 korunum=00000004 tur=PRIVATE
+  00CEB000..00CEE000  durum=RESERVE boyut=12288 korunum=00000000 tur=PRIVATE
+  00CEE000..00CF1000  durum=COMMIT boyut=12288 korunum=00000004 tur=PRIVATE
+  00CF1000..00CF4000  durum=RESERVE boyut=12288 korunum=00000000 tur=PRIVATE
+  00CF4000..00D03000  durum=COMMIT boyut=61440 korunum=00000004 tur=PRIVATE
+  00D03000..00E00000  durum=RESERVE boyut=1036288 korunum=00000000 tur=PRIVATE
+  00E00000..01DF9000  durum=RESERVE boyut=16748544 korunum=00000000 tur=PRIVATE
+  (bolge dokumu tamam — dump dosyasi V495'te atlandi, bolge BILINEN)
+[H495] Render dongusu. [F2=tara] [F12=SS] [ESC=cikis] --oto=15 sn
+[H495] --oto: periyodik SS cifti
+[H495] SS9: SYSTEMMEM yedek kullanildi
+[H495]   (oto) yeni pencere yok — toplam 4
+[H495] Yeni modul sonrasi taramalar:
+[H495]   D3D9: kanca YOK
+[H495]   D3D11: kanca YOK
+[H495]   (yeni-modul) yeni pencere yok — toplam 4
+[H495] Yeni modul sonrasi taramalar:
+[H495]   D3D9: kanca YOK
+[H495]   D3D11: kanca YOK
+[H495]   (yeni-modul) yeni pencere yok — toplam 4
+[H495] Yeni modul sonrasi taramalar:
+[H495]   D3D9: kanca YOK
+[H495]   D3D11: kanca YOK
+[H495]   (yeni-modul) yeni pencere yok — toplam 4
+[H495] Yeni modul sonrasi taramalar:
+[H495]   D3D9: kanca YOK
+[H495]   D3D11: kanca YOK
+[H495]   (yeni-modul) yeni pencere yok — toplam 4
+[H495] Yeni modul sonrasi taramalar:
+[H495]   D3D9: kanca YOK
+[H495]   D3D11: kanca YOK
+[H495]   (yeni-modul) yeni pencere yok — toplam 4
+[H495] Yeni modul sonrasi taramalar:
+[H495]   D3D9: kanca YOK
+[H495]   D3D11: kanca YOK
+[H495]   (yeni-modul) yeni pencere yok — toplam 4
+[H495] FPS: 13.2 (67 frame / 5062 ms)
