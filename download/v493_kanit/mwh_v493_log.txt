@@ -1,0 +1,102 @@
+[H493] =================================================
+[H493]   MWH v493 — HIBRIT HOST + EL-SIKISMA YAKALAYICI
+[H493]   hedef: 0x042bb869 kontrat yakalama + menu gozlemi
+[H493] =================================================
+[H493] taze yigit: 0117fc00
+[H493] YAKALAYICI kuruldu: 0x042BB869 (sayfa 0x042BB000) — stub 23 bayt
+  yakalayici-stub @042BB869 (23 bayt):
+    042BB869: 60 9C 54 E8 7F 6B A0 FC 83 C4 04 9D 61 BC 00 FC  | `.T..k......a...
+    042BB879: 17 01 E9 D0 6E A0 FC  | ....n..
+
+===== BOLGE DOKUMU acilis [22:27:58] 0x00400000..0x04400000 =====
+  00400000..009F0000  durum=FREE boyut=6225920 korunum=00000001 tur=?
+  009F0000..00A00000  durum=COMMIT boyut=65536 korunum=00000004 tur=MAPPED
+  00A00000..00AE4000  durum=RESERVE boyut=933888 korunum=00000000 tur=PRIVATE
+  00AE4000..00AF2000  durum=COMMIT boyut=57344 korunum=00000004 tur=PRIVATE
+  00AF2000..00C00000  durum=RESERVE boyut=1105920 korunum=00000000 tur=PRIVATE
+  00C00000..00C01000  durum=COMMIT boyut=4096 korunum=00000004 tur=PRIVATE
+  00C01000..00C0E000  durum=RESERVE boyut=53248 korunum=00000000 tur=PRIVATE
+  00C0E000..00C10000  durum=FREE boyut=8192 korunum=00000001 tur=?
+  00C10000..00C14000  durum=COMMIT boyut=16384 korunum=00000002 tur=MAPPED
+  00C14000..00C18000  durum=RESERVE boyut=16384 korunum=00000000 tur=MAPPED
+  00C18000..00C20000  durum=FREE boyut=32768 korunum=00000001 tur=?
+  00C20000..00C3B000  durum=COMMIT boyut=110592 korunum=00000002 tur=MAPPED
+  00C3B000..00C40000  durum=FREE boyut=20480 korunum=00000001 tur=?
+  00C40000..00C75000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  00C75000..00C78000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  00C78000..00C80000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  00C80000..00C84000  durum=COMMIT boyut=16384 korunum=00000002 tur=MAPPED
+  00C84000..00C90000  durum=FREE boyut=49152 korunum=00000001 tur=?
+  00C90000..00C92000  durum=COMMIT boyut=8192 korunum=00000004 tur=PRIVATE
+  00C92000..00CC0000  durum=FREE boyut=188416 korunum=00000001 tur=?
+  00CC0000..00CC1000  durum=COMMIT boyut=4096 korunum=00000002 tur=IMAGE
+  00CC1000..00CFA000  durum=COMMIT boyut=233472 korunum=00000020 tur=IMAGE
+  00CFA000..00CFB000  durum=COMMIT boyut=4096 korunum=00000004 tur=IMAGE
+  00CFB000..00D13000  durum=COMMIT boyut=98304 korunum=00000002 tur=IMAGE
+  00D13000..00D15000  durum=COMMIT boyut=8192 korunum=00000004 tur=IMAGE
+  00D15000..00D16000  durum=COMMIT boyut=4096 korunum=00000002 tur=IMAGE
+  00D16000..00D17000  durum=COMMIT boyut=4096 korunum=00000008 tur=IMAGE
+  00D17000..00D69000  durum=COMMIT boyut=335872 korunum=00000002 tur=IMAGE
+  00D69000..00D70000  durum=FREE boyut=28672 korunum=00000001 tur=?
+  00D70000..00F6A000  durum=RESERVE boyut=2072576 korunum=00000000 tur=PRIVATE
+  00F6A000..00F6C000  durum=COMMIT boyut=8192 korunum=00000104 tur=PRIVATE
+  00F6C000..00F70000  durum=COMMIT boyut=16384 korunum=00000004 tur=PRIVATE
+  00F70000..01037000  durum=COMMIT boyut=815104 korunum=00000002 tur=MAPPED
+  01037000..01040000  durum=FREE boyut=36864 korunum=00000001 tur=?
+  01040000..01075000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  01075000..01078000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  01078000..01080000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  01080000..010B0000  durum=FREE boyut=196608 korunum=00000001 tur=?
+  010B0000..010B6000  durum=COMMIT boyut=24576 korunum=00000004 tur=PRIVATE
+  010B6000..010C0000  durum=RESERVE boyut=40960 korunum=00000000 tur=PRIVATE
+  010C0000..010F5000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  010F5000..010F8000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  010F8000..01100000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  01100000..01135000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  01135000..01138000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  01138000..01140000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  01140000..01180000  durum=COMMIT boyut=262144 korunum=00000004 tur=PRIVATE
+  01180000..011C0000  durum=FREE boyut=262144 korunum=00000001 tur=?
+  011C0000..011C9000  durum=COMMIT boyut=36864 korunum=00000004 tur=PRIVATE
+  011C9000..011D0000  durum=RESERVE boyut=28672 korunum=00000000 tur=PRIVATE
+  011D0000..01230000  durum=FREE boyut=393216 korunum=00000001 tur=?
+  01230000..0124A000  durum=COMMIT boyut=106496 korunum=00000004 tur=PRIVATE
+  0124A000..01330000  durum=RESERVE boyut=942080 korunum=00000000 tur=PRIVATE
+  01330000..0152A000  durum=RESERVE boyut=2072576 korunum=00000000 tur=PRIVATE
+  0152A000..0152C000  durum=COMMIT boyut=8192 korunum=00000104 tur=PRIVATE
+  0152C000..01530000  durum=COMMIT boyut=16384 korunum=00000004 tur=PRIVATE
+  01530000..0172C000  durum=RESERVE boyut=2080768 korunum=00000000 tur=PRIVATE
+  0172C000..0172E000  durum=COMMIT boyut=8192 korunum=00000104 tur=PRIVATE
+  0172E000..01730000  durum=COMMIT boyut=8192 korunum=00000004 tur=PRIVATE
+  01730000..0192D000  durum=RESERVE boyut=2084864 korunum=00000000 tur=PRIVATE
+  0192D000..0192F000  durum=COMMIT boyut=8192 korunum=00000104 tur=PRIVATE
+  0192F000..01930000  durum=COMMIT boyut=4096 korunum=00000004 tur=PRIVATE
+  01930000..0193A000  durum=COMMIT boyut=40960 korunum=00000002 tur=MAPPED
+  0193A000..01B30000  durum=RESERVE boyut=2056192 korunum=00000000 tur=MAPPED
+  01B30000..01CB1000  durum=COMMIT boyut=1576960 korunum=00000002 tur=MAPPED
+  01CB1000..01CC0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  01CC0000..01D21000  durum=COMMIT boyut=397312 korunum=00000002 tur=MAPPED
+  01D21000..030C1000  durum=RESERVE boyut=20578304 korunum=00000000 tur=MAPPED
+  030C1000..042B0000  durum=FREE boyut=18804736 korunum=00000001 tur=?
+  042B0000..042BD000  durum=COMMIT boyut=53248 korunum=00000040 tur=PRIVATE
+  042BD000..74480000  durum=FREE boyut=1880895488 korunum=00000001 tur=?
+  (bolge doku toplam 4456448 bayt → dump400000_acilis_1213_222758.bin)
+[H493] D3D9 cihaz OK dev=012906a0
+[H493] D3D9 vtable=0129362c Present=746863e0 EndScene=746046a0
+[H493] D3D11 OK dev=012f2c54 ctx=052e00e4 sc=01301b88
+[H493] SwapChain vtable=744d1834 Present(index8)=7453dfc0
+[H493] Baz moduller: 49
+[H493] --bekle 12 sn: kalkan enjeksiyonu icin pencere
+[H493]   beklenen 1/12
+[H493]   beklenen 2/12
+[H493]   beklenen 3/12
+[H493]   beklenen 4/12
+[H493]   beklenen 5/12
+[H493]   beklenen 6/12
+[H493]   beklenen 7/12
+[H493]   beklenen 8/12
+[H493]   beklenen 9/12
+[H493]   beklenen 10/12
+[H493]   beklenen 11/12
+[H493]   beklenen 12/12
+[H493] LoadLibraryW cagriliyor (tercih tabani 0x10000000'a dusmesi beklenir)...

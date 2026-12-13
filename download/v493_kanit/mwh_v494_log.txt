@@ -1,0 +1,110 @@
+[H494] =================================================
+[H494]   MWH v494 — HIBRIT HOST + HESAPLANAN-INIS YAKALAYICI
+[H494]   hedef: hesaplanan-inis (base+0x042BB869-0x10000000) kontrat yakalama
+[H494] =================================================
+[H494] taze yigit: 0137fc00
+[H494] YAKALAYICI [sabit-0x042bb869] kuruldu: 0x042BB869 (sayfa 0x042BB000) — stub 23 bayt
+  yakalayici-stub @042BB869 (23 bayt):
+    042BB869: 60 9C 54 E8 FF 6C 96 FC 83 C4 04 9D 61 BC 00 FC  | `.T..l......a...
+    042BB879: 37 01 E9 50 70 96 FC  | 7..Pp..
+
+===== BOLGE DOKUMU acilis [22:49:15] 0x00400000..0x04400000 =====
+  00400000..00C20000  durum=FREE boyut=8519680 korunum=00000001 tur=?
+  00C20000..00C21000  durum=COMMIT boyut=4096 korunum=00000002 tur=IMAGE
+  00C21000..00C5A000  durum=COMMIT boyut=233472 korunum=00000020 tur=IMAGE
+  00C5A000..00C5B000  durum=COMMIT boyut=4096 korunum=00000004 tur=IMAGE
+  00C5B000..00C73000  durum=COMMIT boyut=98304 korunum=00000002 tur=IMAGE
+  00C73000..00C75000  durum=COMMIT boyut=8192 korunum=00000004 tur=IMAGE
+  00C75000..00C76000  durum=COMMIT boyut=4096 korunum=00000002 tur=IMAGE
+  00C76000..00C77000  durum=COMMIT boyut=4096 korunum=00000008 tur=IMAGE
+  00C77000..00CC9000  durum=COMMIT boyut=335872 korunum=00000002 tur=IMAGE
+  00CC9000..00CD0000  durum=FREE boyut=28672 korunum=00000001 tur=?
+  00CD0000..00CE0000  durum=COMMIT boyut=65536 korunum=00000004 tur=MAPPED
+  00CE0000..00CE1000  durum=COMMIT boyut=4096 korunum=00000004 tur=PRIVATE
+  00CE1000..00CEE000  durum=RESERVE boyut=53248 korunum=00000000 tur=PRIVATE
+  00CEE000..00CF0000  durum=FREE boyut=8192 korunum=00000001 tur=?
+  00CF0000..00CF4000  durum=COMMIT boyut=16384 korunum=00000002 tur=MAPPED
+  00CF4000..00CF8000  durum=RESERVE boyut=16384 korunum=00000000 tur=MAPPED
+  00CF8000..00D00000  durum=FREE boyut=32768 korunum=00000001 tur=?
+  00D00000..00D1B000  durum=COMMIT boyut=110592 korunum=00000002 tur=MAPPED
+  00D1B000..00D20000  durum=FREE boyut=20480 korunum=00000001 tur=?
+  00D20000..00D55000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  00D55000..00D58000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  00D58000..00D60000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  00D60000..00D64000  durum=COMMIT boyut=16384 korunum=00000002 tur=MAPPED
+  00D64000..00D70000  durum=FREE boyut=49152 korunum=00000001 tur=?
+  00D70000..00D72000  durum=COMMIT boyut=8192 korunum=00000004 tur=PRIVATE
+  00D72000..00D80000  durum=FREE boyut=57344 korunum=00000001 tur=?
+  00D80000..00DB5000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  00DB5000..00DB8000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  00DB8000..00DC0000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  00DC0000..00DF5000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  00DF5000..00DF8000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  00DF8000..00E00000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  00E00000..00E6C000  durum=RESERVE boyut=442368 korunum=00000000 tur=PRIVATE
+  00E6C000..00E7A000  durum=COMMIT boyut=57344 korunum=00000004 tur=PRIVATE
+  00E7A000..01000000  durum=RESERVE boyut=1597440 korunum=00000000 tur=PRIVATE
+  01000000..011FA000  durum=RESERVE boyut=2072576 korunum=00000000 tur=PRIVATE
+  011FA000..011FC000  durum=COMMIT boyut=8192 korunum=00000104 tur=PRIVATE
+  011FC000..01200000  durum=COMMIT boyut=16384 korunum=00000004 tur=PRIVATE
+  01200000..012C7000  durum=COMMIT boyut=815104 korunum=00000002 tur=MAPPED
+  012C7000..012D0000  durum=FREE boyut=36864 korunum=00000001 tur=?
+  012D0000..01305000  durum=RESERVE boyut=217088 korunum=00000000 tur=PRIVATE
+  01305000..01308000  durum=COMMIT boyut=12288 korunum=00000104 tur=PRIVATE
+  01308000..01310000  durum=COMMIT boyut=32768 korunum=00000004 tur=PRIVATE
+  01310000..01316000  durum=COMMIT boyut=24576 korunum=00000004 tur=PRIVATE
+  01316000..01320000  durum=RESERVE boyut=40960 korunum=00000000 tur=PRIVATE
+  01320000..01330000  durum=FREE boyut=65536 korunum=00000001 tur=?
+  01330000..01339000  durum=COMMIT boyut=36864 korunum=00000004 tur=PRIVATE
+  01339000..01340000  durum=RESERVE boyut=28672 korunum=00000000 tur=PRIVATE
+  01340000..01380000  durum=COMMIT boyut=262144 korunum=00000004 tur=PRIVATE
+  01380000..01410000  durum=FREE boyut=589824 korunum=00000001 tur=?
+  01410000..0142E000  durum=COMMIT boyut=122880 korunum=00000004 tur=PRIVATE
+  0142E000..01510000  durum=RESERVE boyut=925696 korunum=00000000 tur=PRIVATE
+  01510000..0170A000  durum=RESERVE boyut=2072576 korunum=00000000 tur=PRIVATE
+  0170A000..0170C000  durum=COMMIT boyut=8192 korunum=00000104 tur=PRIVATE
+  0170C000..01710000  durum=COMMIT boyut=16384 korunum=00000004 tur=PRIVATE
+  01710000..0190C000  durum=RESERVE boyut=2080768 korunum=00000000 tur=PRIVATE
+  0190C000..0190E000  durum=COMMIT boyut=8192 korunum=00000104 tur=PRIVATE
+  0190E000..01910000  durum=COMMIT boyut=8192 korunum=00000004 tur=PRIVATE
+  01910000..01B0D000  durum=RESERVE boyut=2084864 korunum=00000000 tur=PRIVATE
+  01B0D000..01B0F000  durum=COMMIT boyut=8192 korunum=00000104 tur=PRIVATE
+  01B0F000..01B10000  durum=COMMIT boyut=4096 korunum=00000004 tur=PRIVATE
+  01B10000..01B1A000  durum=COMMIT boyut=40960 korunum=00000002 tur=MAPPED
+  01B1A000..01D10000  durum=RESERVE boyut=2056192 korunum=00000000 tur=MAPPED
+  01D10000..01E91000  durum=COMMIT boyut=1576960 korunum=00000002 tur=MAPPED
+  01E91000..01EA0000  durum=FREE boyut=61440 korunum=00000001 tur=?
+  01EA0000..01F01000  durum=COMMIT boyut=397312 korunum=00000002 tur=MAPPED
+  01F01000..032A1000  durum=RESERVE boyut=20578304 korunum=00000000 tur=MAPPED
+  032A1000..042B0000  durum=FREE boyut=16838656 korunum=00000001 tur=?
+  042B0000..042BD000  durum=COMMIT boyut=53248 korunum=00000040 tur=PRIVATE
+  042BD000..74480000  durum=FREE boyut=1880895488 korunum=00000001 tur=?
+  (bolge doku toplam 4472832 bayt → dump400000_acilis_1213_224915.bin)
+[H494] D3D9 cihaz OK dev=01473880
+[H494] D3D9 vtable=0147680c Present=746863e0 EndScene=746046a0
+[H494] D3D11 OK dev=014d4ce4 ctx=040300e4 sc=014e3d58
+[H494] SwapChain vtable=744d1834 Present(index8)=7453dfc0
+[H494] Baz moduller: 49
+[H494] --bekle 12 sn: kalkan enjeksiyonu icin pencere
+[H494]   beklenen 1/12
+[H494]   beklenen 2/12
+[H494]   beklenen 3/12
+[H494]   beklenen 4/12
+[H494]   beklenen 5/12
+[H494]   beklenen 6/12
+[H494]   beklenen 7/12
+[H494]   beklenen 8/12
+[H494]   beklenen 9/12
+[H494]   beklenen 10/12
+[H494]   beklenen 11/12
+[H494]   beklenen 12/12
+[H494] LoadLibraryW cagriliyor (tercih tabani 0x10000000'a dusmesi beklenir)...
+[H494] DLL yuklendi taban=72ed0000 — DllMain calisti
+[H494] V494 hesaplanan inis: taban 0x72ED0000 + 0x042BB869 - 0x10000000 = 0x6718B869
+[H494] YAKALAYICI [hesaplanan-inis] kuruldu: 0x6718B869 (sayfa 0x6718B000) — stub 23 bayt
+  yakalayici-stub @6718B869 (23 bayt):
+    6718B869: 60 9C 54 E8 FF 6C A9 99 83 C4 04 9D 61 BC 00 FC  | `.T..l......a...
+    6718B879: 37 01 E9 50 70 A9 99  | 7..Pp..
+[H494] Render dongusu. [F2=tara] [F12=SS] [ESC=cikis] --oto=20 sn
+[H494] --oto: periyodik SS cifti
+[H494] SS9: SYSTEMMEM yedek kullanildi

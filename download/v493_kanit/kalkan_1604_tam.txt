@@ -1,0 +1,143 @@
+22:28:01.189 [T12B0] BANNER ZBX kalkan V491 (V490'dan fark: park=acik — temiz modda A10/A18 de kurulur) (A9 temiz-PEB · A10 tam ölüm-parkı · A11 EIP-izleyici · A12 ImGui-form-tarayıcı · A13 havuz-dökümcü · A14 cfg-bahçe · A6 VEH · refcount + watchdog; inline kancalar stealth=1 kancalar=0 park=1) — pid=1604 kalkan=00CC0000..00000000 host=00CC0000..00D69000
+22:28:01.194 [T12B0] BANNER modul haritasi: 50 kayit — yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+22:28:01.194 [T12B0] STACK A1: INJECT STACK (DllMain cagrisi buradan geliyor) (16 kare):
+22:28:01.195 [T12B0] STACK   #00 73AE8FB3  kalkan_v491b.dll!+008FB3
+22:28:01.196 [T12B0] STACK   #01 73AE8F2F  kalkan_v491b.dll!+008F2F
+22:28:01.196 [T12B0] STACK   #02 771C1D36  ntdll.dll!+071D36
+22:28:01.196 [T12B0] STACK   #03 77185558  ntdll.dll!+035558
+22:28:01.197 [T12B0] STACK   #04 77193EDF  ntdll.dll!+043EDF
+22:28:01.197 [T12B0] STACK   #05 77194786  ntdll.dll!+044786
+22:28:01.197 [T12B0] STACK   #06 771A40C4  ntdll.dll!+0540C4
+22:28:01.197 [T12B0] STACK   #07 77184FDC  ntdll.dll!+034FDC
+22:28:01.197 [T12B0] STACK   #08 77194DEC  ntdll.dll!+044DEC
+22:28:01.197 [T12B0] STACK   #09 77194D13  ntdll.dll!+044D13
+22:28:01.198 [T12B0] STACK   #10 74A30A8F  KERNELBASE.dll!+0F0A8F
+22:28:01.198 [T12B0] STACK   #11 74A2F7A6  KERNELBASE.dll!+0EF7A6
+22:28:01.198 [T12B0] STACK   #12 74A2F652  KERNELBASE.dll!+0EF652
+22:28:01.198 [T12B0] STACK   #13 762A6359  KERNEL32.DLL!+016359
+22:28:01.198 [T12B0] STACK   #14 771B7B74  ntdll.dll!+067B74
+22:28:01.198 [T12B0] STACK   #15 771B7B44  ntdll.dll!+067B44
+22:28:01.199 [T12B0] A2-cfg mod=canli (crash-guard: canli — crash veren fonksiyon IPTAL)
+22:28:01.199 [T12B0] A2-cfg genel_koruma=acik (sistem modülleri/kalkan/host DIŞI her bölge VEH korumasında (VMP VM yığınları dahil))
+22:28:01.199 [T12B0] A2-cfg guvenli_okuma=acik (serbest sayfaya erişimde sıfır sayfa bağlanır, fonksiyon İPTAL EDİLMEZ (menü inşası sürer))
+22:28:01.199 [T12B0] A2-cfg park=acik (A10 olum-parki (12 kanca) + A18 anti-antidebug temiz modda DA kurulur (V491 duzeltmesi — 3-4 sn olumun kapanisi))
+22:28:01.200 [T12B0] A2-cfg bahce=acik (A14 dikim aktif)
+22:28:01.200 [T12B0] A2-cfg kancalar=kapali (log/izleme kancalari YOK — park=acik ise olum-parki YINE kurulur (V491))
+22:28:01.200 [T12B0] A2-cfg eip_ms=250 (0=kapali)
+22:28:01.200 [T12B0] A2-cfg hedef_yukle=kapali (hedef adları YALNIZ koruma için kaydedilir — yükleme dışarıdan (zbx_inject))
+22:28:01.200 [T12B0] A2 hedef listesi: C:\Users\Admib\Desktop\deploy493\dlls\mob_sabit.dll
+22:28:01.201 [T12B0] A2 gecerli hedef sayisi: 1
+22:28:01.201 [T12B0] A9 PEB: BeingDebugged=0→0 NtGlobalFlag=00000000→0 ProcessHeap=01230000 — temiz (VMP loader.cc-1798 doğal geçer)
+22:28:01.201 [T12B0] A14 ilk dikim BAŞARISIZ 009F0000 err=487 state=4096 type=262144 protect=00000004 boyut=65536 — kim işgal ediyor?
+22:28:01.202 [T12B0] A14 İMZA-BAHÇE TÜM ARALIĞA DİKİLDİ: 95 blok (196 dolu adrese girilemedi) aralık 00400000..01630000 64K adım, blok=4096 B, ilki=00400000 — tarayıcı bir sonraki turunda bulacak (menü inşası + havuz çözümü bekle)
+22:28:01.202 [T12B0] A6 crash-guard VEH kuruldu handle=013029F0 mod=canli kara_esik=3 — hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+22:28:01.203 [T12B0] KANCA kernel32.dll!ExitProcess kuruldu fonk=762B58F0 tramp=03260000 guard=73AE6130
+22:28:01.203 [T12B0] KANCA kernel32.dll!TerminateProcess kuruldu fonk=762AF420 tramp=03270000 guard=73AE61D0
+22:28:01.203 [T12B0] KANCA ntdll.dll!NtTerminateProcess kuruldu fonk=771C2030 tramp=03280000 guard=73AE6280
+22:28:01.203 [T12B0] KANCA kernel32.dll!RaiseFailFastException kuruldu fonk=74AEA330 tramp=03290000 guard=73AE7D80
+22:28:01.204 [T12B0] KANCA ntdll.dll!RtlExitUserProcess kuruldu fonk=771A1340 tramp=032A0000 guard=73AE7E30
+22:28:01.204 [T12B0] KANCA ntdll.dll!RtlReportSilentProcessExit kuruldu fonk=771A1410 tramp=04250000 guard=73AE7EE0
+22:28:01.204 [T12B0] KANCA kernel32.dll!FatalAppExitA: yonlendirme 762C44E0 -> 74AE6340 (gercek islev orada)
+22:28:01.204 [T12B0] KANCA kernel32.dll!FatalAppExitA kuruldu fonk=74AE6340 tramp=04260000 guard=73AE7FA0
+22:28:01.205 [T12B0] KANCA ntdll.dll!NtRaiseHardError kuruldu fonk=771C3380 tramp=04270000 guard=73AE8060
+22:28:01.205 [T12B0] KANCA ucrtbase.dll!abort kuruldu fonk=74E0E6A0 tramp=04280000 guard=73AE8110
+22:28:01.205 [T12B0] KANCA msvcrt.dll!abort kuruldu fonk=76F4B750 tramp=04290000 guard=73AE8110
+22:28:01.205 [T12B0] KANCA ntdll.dll!NtSetInformationThread kuruldu fonk=771C1E20 tramp=042A0000 guard=73AE81C0
+22:28:01.206 [T12B0] KANCA ntdll.dll!NtQueryInformationProcess kuruldu fonk=771C1EE0 tramp=05770000 guard=73AE8200
+22:28:01.206 [T12B0] A10 tam olum-parki kuruldu (12 kanca) — kullanici emri: olum yollari  kontrol
+22:28:01.206 [T12B0] A18 anti-anti-debug kancalari kuruldu: NtSetInformationThread(ThreadHide yut) + NtQueryInformationProcess(debug-sinif sifirla) — VMP 3.5.1 loader.cc:1810-1830 kontrolleri artik kalkan elinde
+22:28:01.206 [T12B0] KANCA kancalar=kapali + park=acik (V491 DUZELTMESI) — olum-parki (A10+A18) KURULDU; log/izleme kancalari YOK → Themida'ya gorunen TEK kanca blogu: olum-parki. VEH + bahce + A12 tarayici + A13 havuz aktif
+22:28:01.206 [T12B0] A3b hedef_yukle=kapali — yükleme atlandı; 1 hedef adı VEH isim-korumasında
+22:28:01.206 [T12B0] A15 SSN ŞÜPHELİ: 458796 (>0x4000) — stub baytları E9 4B 42 92 FC — doğrulama için A16 histogramına bakılacak
+22:28:01.222 [T12B0] A15 WOW64 syscall KAPISI kuruldu: SSN(NtTerminateProcess)=458796 orijinal-geçit=77146000 kapı=05780000 +0 thread — doğrudan-syscall NtTerminateProcess artık PARK EDİLİR + A16 syscall-histogram aktif (ölüm anı izi)
+22:28:01.223 [T12B0] A5 watchdog basladi (500ms dongu)
+22:28:01.493 [T0394] EIP thread 1996 şurada: ntdll.dll!+0720BC
+22:28:01.495 [T0394] EIP thread 4664 şurada: ntdll.dll!+073A4C
+22:28:01.496 [T0394] EIP thread 1972 şurada: ntdll.dll!+073A4C
+22:28:01.497 [T0394] EIP thread 4740 şurada: ntdll.dll!+073A4C
+22:28:01.497 [T0394] EIP thread 4784 şurada: ntdll.dll!+0720BC
+22:28:01.497 [T0394] EIP thread 4600 şurada: ntdll.dll!+0720BC
+22:28:01.499 [T0394] EIP thread 3972 şurada: ntdll.dll!+0720BC
+22:28:01.507 [T0394] EIP thread 1504 şurada: ntdll.dll!+0720BC
+22:28:01.508 [T0394] EIP thread 712 şurada: ntdll.dll!+0720BC
+22:28:04.225 [T0F84] A16 tur 1: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:06.236 [T12B0] DURUM mob_sabit.dll:YOK  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:28:07.228 [T0F84] A16 tur 2: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:10.230 [T0F84] A16 tur 3: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:11.097 [T0394] EIP thread 1996 şurada: win32u.dll!+002C5C
+22:28:11.200 [T02C8] A13 havuz S0 alındı: mob_sabit.dll!0017A000..00766000 (6209536 B tampon OK) — menü inşası sonrası farklar havuz_delta'ya akacak
+22:28:11.200 [T02C8] A13 S0 TAM DÖKÜM ANINDA yazıldı: C:\Users\Admib\Desktop\deploy493\havuz_tam_1604.bin — yüklenme-zamanı çözülmüş havuz kanıtı
+22:28:11.593 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:28:11.600 [T05E0] A18 NtQueryInformationProcess(sinif=7) cikisi SIFIRLANDI — VMP loader.cc:1810-1830 debug-kontrolu temiz gecer
+22:28:11.601 [T05E0] A18 NtQueryInformationProcess(sinif=7) cikisi SIFIRLANDI — VMP loader.cc:1810-1830 debug-kontrolu temiz gecer
+22:28:11.621 [T0394] EIP thread 1504 şurada: ntdll.dll!+07232C
+22:28:12.348 [T05E0] GUARD NtTerminateProcess(ENGELLENDI (kendi) kod=0x80000001) cagiran=kalkan_v491b.dll!+0062D7 (SISTEM) — surec park ediliyor, DLL kalir
+22:28:12.348 [T05E0] STACK NtTerminateProcess cagri stack'i (kim olduruyor?) (4 kare):
+22:28:12.348 [T05E0] STACK   #00 73AE7C1B  kalkan_v491b.dll!+007C1B
+22:28:12.350 [T05E0] STACK   #01 73AE62FF  kalkan_v491b.dll!+0062FF
+22:28:12.350 [T05E0] STACK   #02 771F2911  ntdll.dll!+0A2911
+22:28:12.350 [T05E0] STACK   #03 771B7B44  ntdll.dll!+067B44
+22:28:13.231 [T0F84] A16 tur 4: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:16.232 [T0F84] A16 tur 5: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:16.837 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:28:19.235 [T0F84] A16 tur 6: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:21.507 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC
+22:28:21.848 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:28:22.236 [T0F84] A16 tur 7: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:25.240 [T0F84] A16 tur 8: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:26.685 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC
+22:28:26.861 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:28:28.243 [T0F84] A16 tur 9: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:28.550 [T0394] EIP thread 1600 şurada: ntdll.dll!+071D9C
+22:28:31.245 [T0F84] A16 tur 10: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:31.749 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC
+22:28:31.870 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:28:34.246 [T0F84] A16 tur 11: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:36.884 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:28:37.247 [T0F84] A16 tur 12: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:40.248 [T0F84] A16 tur 13: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:41.913 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:28:42.232 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC
+22:28:43.249 [T0F84] A16 tur 14: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:46.251 [T0F84] A16 tur 15: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:46.924 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:28:47.376 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC
+22:28:49.253 [T0F84] A16 tur 16: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:51.938 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:28:52.255 [T0F84] A16 tur 17: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:52.558 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC
+22:28:55.259 [T0F84] A16 tur 18: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:28:56.952 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:28:58.260 [T0F84] A16 tur 19: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:01.261 [T0F84] A16 tur 20: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:01.965 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:29:04.262 [T0F84] A16 tur 21: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:06.975 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:29:07.264 [T0F84] A16 tur 22: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:10.265 [T0F84] A16 tur 23: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:11.986 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:29:13.265 [T0F84] A16 tur 24: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:13.334 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC
+22:29:13.565 [T02C8] A13 TAM DÖKÜM yazıldı: C:\Users\Admib\Desktop\deploy493\havuz_tam_1604.bin (tetik: yeni ImGui penceresi / periyodik) — S-kutusu çıkarımına hazır
+22:29:16.267 [T0F84] A16 tur 25: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:16.999 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:29:19.270 [T0F84] A16 tur 26: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:22.011 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:29:22.273 [T0F84] A16 tur 27: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:23.876 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC
+22:29:25.275 [T0F84] A16 tur 28: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:27.024 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:29:27.357 [T05E0] GUARD NtTerminateProcess hala engelli (5. tur)
+22:29:28.276 [T0F84] A16 tur 29: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:29.023 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC
+22:29:31.277 [T0F84] A16 tur 30: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:32.037 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:29:34.171 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC
+22:29:34.278 [T0F84] A16 tur 31: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:37.048 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:29:37.279 [T0F84] A16 tur 32: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:39.310 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC
+22:29:40.280 [T0F84] A16 tur 33: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:42.057 [T12B0] DURUM mob_sabit.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+22:29:43.283 [T0F84] A16 tur 34: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+22:29:44.500 [T0394] EIP thread 712 şurada: ntdll.dll!+071FAC

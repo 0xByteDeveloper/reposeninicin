@@ -1,0 +1,46 @@
+[V372] DLL=Singularity.vmp.dll BUILD=7601 yeni-ntdll=True istisna=True bütçe=150,000,000
+[K] IAT dolduruldu: 34 slot
+    0x10ad2000 d3dx9_43.dll                   D3DXVec4Transform
+    0x10ad2008 WS2_32.dll                     ordinal#18
+    0x10ad2010 WLDAP32.dll                    ordinal#79
+    0x10ad2018 KERNEL32.dll                   FindNextFileW
+    0x10ad2020 USER32.dll                     GetCursorPos
+    0x10ad2028 ADVAPI32.dll                   CryptHashData
+    0x10ad2030 ole32.dll                      CoCreateGuid
+    0x10ad2038 IMM32.dll                      ImmSetCompositionWindow
+    0x10ad2040 MSVCP140.dll                   ?cerr@std@@3V?$basic_ostream@DU?$char_traits@D@std@@@1@A
+    0x10ad2048 bcrypt.dll                     BCryptGenRandom
+    0x10ad2050 VCRUNTIME140.dll               _except_handler4_common
+    0x10ad2058 api-ms-win-crt-stdio-l1-1-0.dll _read
+    0x10ad2060 api-ms-win-crt-utility-l1-1-0.dll qsort
+    0x10ad2068 api-ms-win-crt-string-l1-1-0.dll _wcsdup
+    0x10ad2070 api-ms-win-crt-heap-l1-1-0.dll calloc
+    0x10ad2078 api-ms-win-crt-convert-l1-1-0.dll strtoll
+    0x10ad2080 api-ms-win-crt-runtime-l1-1-0.dll __sys_errlist
+    0x10ad2088 api-ms-win-crt-math-l1-1-0.dll _dsign
+    0x10ad2090 api-ms-win-crt-filesystem-l1-1-0.dll _lock_file
+    0x10ad2098 api-ms-win-crt-locale-l1-1-0.dll localeconv
+    0x10ad20a0 api-ms-win-crt-time-l1-1-0.dll _gmtime64
+    0x10ad20a8 KERNEL32.dll                   GetSystemTimeAsFileTime
+    0x10ad20b0 USER32.dll                     CharUpperBuffW
+    0x10ad20b8 KERNEL32.dll                   LocalAlloc
+    0x10ad20bc KERNEL32.dll                   LocalFree
+    0x10ad20c0 KERNEL32.dll                   GetModuleFileNameW
+    0x10ad20c4 KERNEL32.dll                   GetProcessAffinityMask
+    0x10ad20c8 KERNEL32.dll                   SetProcessAffinityMask
+    0x10ad20cc KERNEL32.dll                   SetThreadAffinityMask
+    0x10ad20d0 KERNEL32.dll                   Sleep
+    0x10ad20d4 KERNEL32.dll                   ExitProcess
+    0x10ad20d8 KERNEL32.dll                   LoadLibraryA
+    0x10ad20dc KERNEL32.dll                   GetModuleHandleA
+    0x10ad20e0 KERNEL32.dll                   GetProcAddress
+[V372] LDR girdileri taşındı: 22 modül → 0x7ffe2000+
+[V372] ntdll değişti: 1149 isim / 1729 fonksiyon, KiFastSystemCall=0x77c166b0, syscall stub=644
+[V372h] enjeksiyon hatası: 'Unable to read the DOS Header, possibly a truncated file.'
+[V373] motor=V373Motor TAG=v493s5 SNAP=118000000+250000
+[V372] syscall tablosu: 322 SSN, 28 impl
+[V375] KEYLOG: EBX zinciri [140,000,000,150,000,000] + rdtsc siteleri
+[V373] HardError olay kancası kuruldu (SSN=0xd8)
+[V379] MINIHOST: 0x042bb000+0x2000 eşlendi, ret (0xC3) dolduruldu — el-sıkışma 0x042bb869 artık yakalanabilir
+[K] EP: 0x113c683a, talimat bütçesi: 150,000,000
+[SEH] fs:[0] → 0x002f7fb4 @insn#15,958 (Next=0xffffffff, Handler=0x107851a0)
