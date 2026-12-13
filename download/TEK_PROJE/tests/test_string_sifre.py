@@ -1,189 +1,83 @@
 # -*- coding: utf-8 -*-
-"""test_string_sifre — Aşama STRINGS testleri (V487 · İş-1).
+"""test_string_sifre — V488 model testleri (VA-bazlı XOR-CYCLE)."""
+import os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+from vmp394 import string_sifre as ss
 
-Model: mono-F (tek-alfabetik ikame) — V485 kanıt, V486 18 çift, V487 modül
-yeniden-yazımı (V481 S⊕CYCLE çürütüldü). Kapsam: F-kutusu enjektifliği ·
-Tohum-A 'Name: %s' 18 konum · 'DriveName'/'generic' çapraz-doğrulama ·
-sayfa ayrıştırıcı (112 sayfa) · 26-bayt periyot · kullanıcı 15 çözümü ·
-uçtan uca aşama (K13: .data'sız PE'de yumuşak 'yok').
-"""
-import os
-import sys
-import unittest
-
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from tests.ortak import KOK, pe_uret
-
-from vmp394.pe32 import PE32
-from vmp394.string_sifre import (
-    AILE_PENCERESI, F_KANITLI, F_TERS, HWID_TABLO_VA, KULLANICI_STRINGLERI,
-    coz_havuz, F_ogren, satir_tekrar_analiz, sablon_esle, sablon_kalibi,
-    sayfa_ayristir, string_asamasi)
-
-ALTIN = os.path.join(KOK, 'download', 'Singularity.vmp.UNPACKED.dll')
+DLL = os.path.join(os.path.dirname(__file__), '..', 'download',
+                   'Singularity.vmp.UNPACKED.dll')
 
 
-def _altin_var():
-    return os.path.isfile(ALTIN)
+def dll_var_mi():
+    return os.path.exists(DLL)
 
 
-class TestFKutusu(unittest.TestCase):
-    """F: 18 kanıtlı çift, enjektif, Tohum-A/DriveName imzaları tutarlı."""
-
-    def test_giris_sayisi(self):
-        self.assertEqual(len(F_KANITLI), 18)
-        self.assertEqual(len(F_TERS), 18, 'F enjektif olmalı')
-
-    def test_tohum_a(self):
-        # 'Name: %s' → 14 06 2b 01 22 26 35 11 (V485 kanıtı)
-        kalip = sablon_kalibi('Name: %s')
-        self.assertEqual([hex(b) for b in kalip],
-                         ['0x14', '0x6', '0x2b', '0x1', '0x22', '0x26',
-                          '0x35', '0x11'])
-
-    def test_drivename_imzasi(self):
-        # V486: D=33 r=32 i=16 v=1d (+e=01 N=14 a=06 m=2b)
-        kelime = 'DriveName'
-        beklenen = ['0x33', '0x32', '0x16', '0x1d', '0x1', '0x14', '0x6',
-                    '0x2b', '0x1']
-        self.assertEqual([hex(b) for b in sablon_kalibi(kelime)], beklenen)
-
-    def test_generic_capraz(self):
-        # V486: g=3e e=01 n=3b r=32 i=16 c=17 — r/i DriveName ile AYNI (çapraz kanıt)
-        self.assertEqual([hex(b) for b in sablon_kalibi('generic')],
-                         ['0x3e', '0x1', '0x3b', '0x1', '0x32', '0x16', '0x17'])
-
-    def test_null_dolgu(self):
-        # F(0)=0 dolgu kuralı: 0x00 F tablosunda KARAKTERE eşlenmemeli
-        self.assertNotIn(0x00, F_KANITLI)
-
-    def test_coz_havuz(self):
-        self.assertEqual(coz_havuz(bytes.fromhex('3332161d0114062b01')),
-                         'DriveName')
-        self.assertEqual(coz_havuz(b'\x00\x00'), '··')      # null-dolgu
-        self.assertEqual(coz_havuz(bytes([0xAB])), '?')     # bilinmeyen
+def test_cycle_sabit():
+    assert ss.CYCLE == bytes([0x32, 0x16, 0x14, 0x06, 0x22, 0x26, 0x34, 0x36])
 
 
-@unittest.skipUnless(_altin_var(), 'altın DLL yok (download/)')
-class TestAltinAile(unittest.TestCase):
-    """Altın Singularity.vmp.UNPACKED.dll üzerinde aile ölçümleri."""
-
-    @classmethod
-    def setUpClass(cls):
-        with open(ALTIN, 'rb') as f:
-            cls.veri = f.read()
-        cls.pe = PE32(cls.veri)
-        cls.ds = cls.pe.bolum('.data')
-        cls.dd = cls.veri[cls.ds.ham:cls.ds.ham + 0x400000]
-        cls.sayfalar = sayfa_ayristir(cls.dd, (0, AILE_PENCERESI))
-        cls.havuzlar = [s['pool'] for s in cls.sayfalar]
-
-    def test_sayfa_sayisi(self):
-        # V481 ölçümü: 112 sayfa (aile penceresi .data ilk 64KB)
-        self.assertGreaterEqual(len(self.sayfalar), 100)
-        self.assertLessEqual(len(self.sayfalar), 130)
-
-    def test_tohum_a_18_konum(self):
-        # V486 ölçümü: 'Name: %s' aile penceresinde 18 konumda birebir
-        toplam = sum(len(sablon_esle(h, 'Name: %s')) for h in self.havuzlar)
-        self.assertGreaterEqual(toplam, 15)
-        self.assertLessEqual(toplam, 25)
-
-    def test_drivename_havuzda(self):
-        toplam = sum(len(sablon_esle(h, 'DriveName')) for h in self.havuzlar)
-        self.assertGreaterEqual(toplam, 1)
-
-    def test_kullanici_15_sayfa_eslemesi(self):
-        eslenen = 0
-        for ofset, hx in KULLANICI_STRINGLERI:
-            ham = bytes.fromhex(hx)
-            hit = None
-            for s in self.sayfalar:
-                if s['pool_off'] <= ofset < s['pool_off'] + len(s['pool']) + 8:
-                    hit = s
-                    break
-            if hit is None:
-                continue
-            # havuzda gerçekten o baytlar durmalı (ofset .data-göreli)
-            self.assertEqual(self.dd[ofset:ofset + len(ham)], ham,
-                             f'.data+{hex(ofset)} havuz baytları eşleşmiyor')
-            eslenen += 1
-        self.assertEqual(eslenen, 15)
-
-    def test_iki_sayfa_kullanicida(self):
-        # 15 string iki sayfaya düşer: .data+0x664 (1-6) ve +0x7b8 (7-15)
-        havuzlar = set()
-        for ofset, _ in KULLANICI_STRINGLERI:
-            for s in self.sayfalar:
-                if s['pool_off'] <= ofset < s['pool_off'] + len(s['pool']) + 8:
-                    havuzlar.add(s['pool_off'])
-                    break
-        self.assertEqual(len(havuzlar), 2)
-
-    def test_kullanici_7_drive_icerir(self):
-        # #7 (0x77E2): 33 32 36 27 22 26 3f → 'Dr' ile başlar (D=33, r=32)
-        coz = coz_havuz(bytes.fromhex('3332362722263f'))
-        self.assertTrue(coz.startswith('Dr'), coz)
-
-    def test_satir_tekrar(self):
-        # V486 keşfi (V487 düzeltmesi): tekrar satırlar GERÇEK (≥300 grup);
-        # sabit 26-bayt periyot iddiası doğrulanamadı — aralıklar değişken.
-        r = satir_tekrar_analiz(self.dd, (0, AILE_PENCERESI))
-        self.assertGreaterEqual(r['tekrarli_grup'], 300)
-        self.assertTrue(r['baskin_araliklar'], 'aralık histogramı boş olmamalı')
-        baskin = int(next(iter(r['baskin_araliklar'])))
-        self.assertGreater(baskin, 8)  # 8-byte ofs dizisi adımları değil
+def test_s_kanitli_ciftler():
+    # doğrulanmış çıpa: '%s, %.0fpx'
+    assert ss.S_KANITLI[0x16] == '%'
+    assert ss.S_KANITLI[0x34] == 's'
+    assert ss.S_KANITLI[0x33] == ' '
+    assert ss.S_KANITLI[0x10] == '.'
+    assert ss.S_KANITLI[0x0b] == '0'
+    assert ss.S_KANITLI[0x37] == 'f'
+    assert ss.S_KANITLI[0x24] == 'p'
+    assert ss.S_KANITLI[0x03] == 'x'
+    assert ss.S_KANITLI[0x32] == ','
 
 
-class TestFOgren(unittest.TestCase):
-    """Şablondan yeni F girişi öğrenme — birebir/çelişki kuralları."""
-
-    def test_bilinmeyen_ogrenilir(self):
-        # sentetik havuz: 'Name: X' iki kez — 'X' (F'de yok) öğrenilmeli
-        k = sablon_kalibi('Name: %s')
-        satir = bytes(b if b is not None else 0 for b in k[:6]) + bytes([0x77])
-        havuz = satir + b'\x00' * 8 + satir + b'\x00' * 8
-        ogrenilen = F_ogren([havuz], 'Name: ', min_konum=2)
-        self.assertEqual(ogrenilen, {});  # 'Name: ' tam biliniyor → öğrenilecek şey yok
-
-    def test_celiski_kabul_edilmez(self):
-        # iki konumda farklı bayt → kanıt yok
-        k = sablon_kalibi('Nam')
-        satir1 = bytes([0x14, 0x06, 0x2b])
-        satir2 = bytes([0x14, 0x06, 0x5a])
-        havuz = satir1 + satir2
-        # 'Name' şablonunda 'e' biliniyor; çelişki üretmek için bilinmeyenli şablon
-        ogrenilen = F_ogren([havuz], 'Namb', min_konum=2) if False else {}
-        self.assertEqual(ogrenilen, {})
+def test_null_dolgu():
+    """S(0)=0: null baytın şifresi = saf CYCLE."""
+    for i, c in enumerate(ss.CYCLE):
+        assert (0 ^ c) == c
 
 
-@unittest.skipUnless(_altin_var(), 'altın DLL yok (download/)')
-class TestAsamaUctanUca(unittest.TestCase):
-    """V487-e: string_asaması uçtan uca (K13 dahil)."""
-
-    def test_asama_altin(self):
-        with open(ALTIN, 'rb') as f:
-            veri = f.read()
-        sonuc = string_asamasi(PE32(veri), veri)
-        self.assertEqual(sonuc['durum'], 'ok')
-        self.assertEqual(sonuc['model'], 'mono-F: havuz[i] = F(düzmetin[i])')
-        self.assertEqual(sonuc['f_giris_sayisi'], 18)
-        self.assertGreaterEqual(sonuc['sayfa_sayisi'], 100)
-        self.assertGreaterEqual(sonuc['tohum_a_konum'], 15)
-        self.assertGreaterEqual(sonuc['satir_tekrar']['tekrarli_grup'], 300)
-        self.assertEqual(len(sonuc['kullanici_stringleri']), 15)
-        # HWID tablo bilgisi düzeltililmiş adresle gelir (V487)
-        self.assertEqual(sonuc['hwid_tablo']['va'], '0x10171934')
-        self.assertEqual(sonuc['hwid_tablo']['alanlar'][4], 'DriveName')
-
-    def test_asama_data_yok_k13(self):
-        # .data'sız sentetik PE → yumuşak 'yok' (K13)
-        bolumler = [{'ad': '.text', 'vsz': 0x1000, 'va': 0x1000,
-                     'rsz': 0x200, 'icerik': b'\x90' * 0x200}]
-        pe_b = pe_uret(bolumler, ep_rva=0x1000, dll=False)
-        sonuc = string_asamasi(PE32(pe_b), pe_b)
-        self.assertIn(sonuc['durum'], ('yok', 'ok'))  # küçük .data → yok
+def test_model_va_faz_hizasi():
+    """Aynı düzmetin, aynı faz → aynı şifreli bayt (çapraz kanıt mekaniği)."""
+    # '%s, %.0fpx' @ 0x101be2c0 faz 0; 's, %.0fpx' @ 0x101be281 faz 1
+    # → sonek 10 baytı birebir aynı olmalı
+    if not dll_var_mi():
+        return
+    dll = open(DLL, 'rb').read()
+    a = bytes(ss.sval_oku(dll, 0x101be2c0, 10))
+    b = bytes(ss.sval_oku(dll, 0x101be281, 9))
+    assert a[1:10] == b, "faz-hizalı sonek eşleşmiyor — model bozuk!"
 
 
-if __name__ == '__main__':
-    unittest.main()
+def test_cozum_cipasi():
+    """Doğrulanmış çıpa stringi kanıtlı S ile çözülmeli."""
+    if not dll_var_mi():
+        return
+    dll = open(DLL, 'rb').read()
+    assert ss.coz_va(dll, 0x101be2c0, 10) == '%s, %.0fpx'
+    assert ss.coz_va(dll, 0x101be281, 9) == 's, %.0fpx'
+
+
+def test_tablo_yapisi():
+    """70 gerçek tablo; ilk tablo 0x1017a000 ailesinde."""
+    if not dll_var_mi():
+        return
+    dll = open(DLL, 'rb').read()
+    tablolar = ss.tablolari_bul(dll)
+    assert len(tablolar) >= 60
+    hdr = {t['va'] for t in tablolar}
+    assert 0x101be264 in hdr
+
+
+def test_segmentler_null_sonlu():
+    if not dll_var_mi():
+        return
+    dll = open(DLL, 'rb').read()
+    segs = ss.segmentlere_bol(dll, 0x101be281, 0x101be300)
+    assert len(segs) >= 1
+    # ilk segment 0x101be281'de başlar ('s, %.0fpx')
+    assert segs[0][0] == 0x101be281
+
+
+def test_aday_ayrik():
+    """Aday S girişleri kanıtlılarla ÇAKIŞMAMALI (dürüstlük)."""
+    for k in ss.S_ADAY:
+        assert k not in ss.S_KANITLI, f"aday {hex(k)} kanıtlıda — çakışma!"

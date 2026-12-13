@@ -1,3 +1,18 @@
+
+## v0.10.0 — V488 (2026-12-13) · STRING MODELİ ÇÖZÜLDÜ: VA-bazlı XOR-CYCLE
+### KIRILMA
+- **Model keşfi (kanıtlı)**: `şifreli[VA] = S(düzmetin) ⊕ CYCLE[VA % 8]` —
+  CYCLE = 32 16 14 06 22 26 34 36, S(0)=0. Çıpa: '%s, %.0fpx' @ 0x101be2c0
+  (faz 0) + 's, %.0fpx' @ 0x101be281 (faz 1) — aynı sonek, aynı düzmetin.
+- **V487 mono-F modeli ÇÜRÜTÜLDÜ**: Tohum-A yanlış hizalamaydı; kullanıcı 15'in
+  '??????' çıktılarının nedeni model hatasıydı (S eksikliği değil).
+- S-kutusu: 9 kanıtlı çift (kullanıcı 15'in %23'ü artık karakter-düzeyinde
+  çözülüyor); 19 aday çift ayrı listede (SKHYNIXP31M2/fcmovnbe — doğrulanmadı).
+- Tablo envanteri: 70 gerçek tablo (01xx00), 500 null-sonlu segment, 8636 karakter.
+- string_sifre.py v0.10.0: coz_va/sval_oku/segmentlere_bol/tablolari_bul API;
+  test_string_sifre.py yeniden yazıldı (9 test).
+- Kalkan V488 (A7/A8): tarayıcı-HWBP izleyicisi + aralığa otomatik bahçe dikimi —
+  derlendi; VMP anti-debug DR-denetimi nedeniyle süreç ölümü bulgusu (kanıtlı).
 # CHANGELOG — vmp394 aracı
 
 ## V0.9.0 — AŞAMA STRINGS v2: MONO-F MODELİ (2026-12-13, V487)

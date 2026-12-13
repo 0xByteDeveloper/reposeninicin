@@ -1,0 +1,36 @@
+06:21:58.893 [T045C] BANNER ZBX kalkan V487 (A6 VEH: isim+genel koruma · güvenli-okuma · yığın-taşması kurtarma · refcount + watchdog; inline kancalar stealth=1) — pid=284 kalkan=00400000..00000000 host=00400000..00450000
+06:21:58.907 [T045C] BANNER modul haritasi: 52 kayit — yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+06:21:58.907 [T045C] STACK A1: INJECT STACK (DllMain cagrisi buradan geliyor) (16 kare):
+06:21:58.907 [T045C] STACK   #00 736E5417  kalkan488.dll!+005417
+06:21:58.907 [T045C] STACK   #01 736E539A  kalkan488.dll!+00539A
+06:21:58.907 [T045C] STACK   #02 771C1D36  ntdll.dll!+071D36
+06:21:58.907 [T045C] STACK   #03 77185558  ntdll.dll!+035558
+06:21:58.907 [T045C] STACK   #04 77193EDF  ntdll.dll!+043EDF
+06:21:58.907 [T045C] STACK   #05 77194786  ntdll.dll!+044786
+06:21:58.907 [T045C] STACK   #06 771A40C4  ntdll.dll!+0540C4
+06:21:58.907 [T045C] STACK   #07 77184FDC  ntdll.dll!+034FDC
+06:21:58.907 [T045C] STACK   #08 77194DEC  ntdll.dll!+044DEC
+06:21:58.907 [T045C] STACK   #09 77194D13  ntdll.dll!+044D13
+06:21:58.907 [T045C] STACK   #10 74A30A8F  KERNELBASE.dll!+0F0A8F
+06:21:58.907 [T045C] STACK   #11 74A2F7A6  KERNELBASE.dll!+0EF7A6
+06:21:58.907 [T045C] STACK   #12 74A2F652  KERNELBASE.dll!+0EF652
+06:21:58.907 [T045C] STACK   #13 762A6359  KERNEL32.DLL!+016359
+06:21:58.907 [T045C] STACK   #14 771B7B74  ntdll.dll!+067B74
+06:21:58.907 [T045C] STACK   #15 771B7B44  ntdll.dll!+067B44
+06:21:58.907 [T045C] A2-cfg stealth=acik (inline kancalar YOK — VEH-only koruma (Themida tespitine gorunmezlik))
+06:21:58.907 [T045C] A2-cfg cikis_guard=acik (stealth icinde SADECE cikis-guard kurulur (VMP yuklemesini bozan A3a/A3c YOK))
+06:21:58.907 [T045C] A2-cfg genel_koruma=acik (sistem modülleri/kalkan/host DIŞI her bölge VEH korumasında (VMP VM yığınları dahil))
+06:21:58.907 [T045C] A2-cfg guvenli_okuma=acik (serbest sayfaya erişimde sıfır sayfa bağlanır, fonksiyon İPTAL EDİLMEZ (menü inşası sürer))
+06:21:58.907 [T045C] A2-cfg hedef_yukle=kapali (hedef adları YALNIZ koruma için kaydedilir — yükleme dışarıdan (zbx_inject))
+06:21:58.907 [T045C] A2-cfg kara_esik=9999
+06:21:58.907 [T045C] A2-cfg mod=canli (crash-guard: canli — crash veren fonksiyon IPTAL)
+06:21:58.907 [T045C] A2 hedef listesi: C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\dlls\Singularity.vmp.dll
+06:21:58.907 [T045C] A2 gecerli hedef sayisi: 1
+06:21:58.907 [T045C] A6 crash-guard VEH kuruldu handle=078BC1C0 mod=canli kara_esik=9999 — hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+06:21:58.907 [T045C] KANCA kernel32.dll!ExitProcess kuruldu fonk=762B58F0 tramp=07950000 guard=736E3695
+06:21:58.907 [T045C] KANCA kernel32.dll!TerminateProcess kuruldu fonk=762AF420 tramp=07960000 guard=736E3720
+06:21:58.907 [T045C] KANCA ntdll.dll!NtTerminateProcess kuruldu fonk=771C2030 tramp=07970000 guard=736E37B9
+06:21:58.907 [T045C] STEALTH+ cikis_guard=acik (V487 düzeltmesi — eskiden bu dal boştu): SADECE çıkış-guard kuruldu (ExitProcess/TerminateProcess/NtTerminateProcess park) — LoadLibrary/GPA kancaları YOK (VMP yüklemesi temiz)
+06:21:58.907 [T045C] A3b hedef_yukle=kapali — yükleme atlandı; 1 hedef adı VEH isim-korumasında
+06:21:58.907 [T045C] A5 watchdog basladi (500ms dongu)
+06:22:03.956 [T045C] DURUM Singularity.vmp.dll:YOK  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
