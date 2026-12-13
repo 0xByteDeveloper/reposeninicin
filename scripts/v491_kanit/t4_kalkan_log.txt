@@ -1,0 +1,69 @@
+=0
+17:21:59.096 [T0F7C] A16 tur 82: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:02.111 [T0F7C] A16 tur 83: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:03.221 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:22:05.127 [T0F7C] A16 tur 84: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:08.143 [T0F7C] A16 tur 85: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:08.361 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:22:11.158 [T0F7C] A16 tur 86: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:13.486 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:22:14.174 [T0F7C] A16 tur 87: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:17.189 [T0F7C] A16 tur 88: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:18.613 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:22:20.220 [T0F7C] A16 tur 89: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:23.236 [T0F7C] A16 tur 90: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:23.424 [T0848] EIP thread 4392 ?urada: win32u.dll!+004D0C
+17:22:23.721 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:22:25.330 [T0848] EIP thread 4392 ?urada: win32u.dll!+004D0C
+17:22:26.253 [T0F7C] A16 tur 91: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:26.754 [T0848] EIP thread 4392 ?urada: ntdll.dll!+071D9C
+17:22:28.806 [T0848] EIP thread 4392 ?urada: win32u.dll!+004D0C
+17:22:28.839 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:22:29.275 [T0F7C] A16 tur 92: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:30.509 [T0848] EIP thread 4392 ?urada: win32u.dll!+004D0C
+17:22:32.212 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:22:32.290 [T0F7C] A16 tur 93: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:33.931 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:22:34.884 [T0848] EIP thread 4392 ?urada: win32u.dll!+004D0C
+17:22:35.306 [T0F7C] A16 tur 94: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:37.243 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:22:38.322 [T0F7C] A16 tur 95: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:39.103 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:22:39.462 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:22:41.337 [T0F7C] A16 tur 96: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:41.463 [T0848] EIP thread 4392 ?urada: win32u.dll!+004D0C
+17:22:43.196 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:22:44.228 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:22:44.352 [T0F7C] A16 tur 97: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:44.993 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:22:46.042 [T0848] EIP thread 4696 ?urada: ntdll.dll!+073A4C
+17:22:46.509 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:22:47.369 [T0F7C] A16 tur 98: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:48.259 [T0848] EIP thread 4392 ?urada: win32u.dll!+004D0C
+17:22:49.370 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:22:49.760 [T0848] EIP thread 4392 ?urada: win32u.dll!+004D0C
+17:22:50.384 [T0F7C] A16 tur 99: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:51.634 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:22:53.290 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:22:53.400 [T0F7C] A16 tur 100: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:54.478 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:22:55.385 [T0848] EIP thread 4392 ?urada: win32u.dll!+004D0C
+17:22:56.415 [T0F7C] A16 tur 101: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:57.478 [T0848] EIP thread 4392 ?urada: win32u.dll!+004D0C
+17:22:59.166 [T0848] EIP thread 4392 ?urada: win32u.dll!+004D0C
+17:22:59.431 [T0F7C] A16 tur 102: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:22:59.588 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:23:00.776 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:23:02.337 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:23:02.447 [T0F7C] A16 tur 103: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:23:04.181 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:23:04.697 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:23:05.463 [T0F7C] A16 tur 104: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:23:06.259 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:23:07.712 [T0848] EIP thread 4392 ?urada: ntdll.dll!+071D9C
+17:23:08.478 [T0F7C] A16 tur 105: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:23:08.603 [T05C8] GUARD NtTerminateProcess hala engelli (20. tur)
+17:23:09.478 [T0848] EIP thread 4392 ?urada: ntdll.dll!+0720BC
+17:23:09.853 [T057C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:23:11.494 [T0F7C] A16 tur 106: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+

@@ -1,0 +1,2 @@
+17:29:05.759 [T0734] ZBX zbx_inject V482-a — asama-loglu enjektor
+17:29:05.759 [T0734] S1 HATA hedef bulunamadi

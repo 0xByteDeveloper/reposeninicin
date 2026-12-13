@@ -1,0 +1,9 @@
+17:18:00.271 [T0FC0] ZBX zbx_inject V482-a — asama-loglu enjektor
+17:18:00.287 [T0FC0] S1 OK pid=2152
+17:18:00.287 [T0FC0] S2 OK OpenProcess handle=000000FC hedef pid=2152
+17:18:00.287 [T0FC0] S3 OK [1/1] C:\Users\Admib\Desktop\deploy491\dlls\metin2-mobware-v3.dll boyut=7016448 bayt
+17:18:00.302 [T0FC0] S4 OK uzakTampon=081F0000 yaz=60 oku=60 dogrulama=TAM
+17:18:00.302 [T0FC0] S5 OK kernel32=76290000 LoadLibraryA=762B2990
+17:18:07.021 [T0FC0] S6 OK bekleme=0 LoadLibrary donusu=0x723F0000 (modul tabani) sure=6729.0ms
+17:18:07.037 [T0FC0] S7 OK modul listesinde: metin2-mobware-v3.dll taban=0x723F0000 eslesme=TAM
+17:18:07.037 [T0FC0] OZET dll=1 hepsi=1 — enjektor bitiriyor

@@ -1,0 +1,51 @@
+16:43:33.142 [T111C] BANNER ZBX kalkan V491 (V490'dan fark: park=acik ? temiz modda A10/A18 de kurulur) (A9 temiz-PEB ? A10 tam ?l?m-park? ? A11 EIP-izleyici ? A12 ImGui-form-taray?c? ? A13 havuz-d?k?mc? ? A14 cfg-bah?e ? A6 VEH ? refcount + watchdog; inline kancalar stealth=1 kancalar=0 park=1) ? pid=1388 kalkan=00BD0000..00000000 host=00BD0000..00C12000
+16:43:33.159 [T111C] BANNER modul haritasi: 52 kayit ? yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+16:43:33.174 [T111C] A2-cfg mod=canli (crash-guard: canli ? crash veren fonksiyon IPTAL)
+16:43:33.174 [T111C] A2-cfg kancalar=acik (kanca kurulumu normal)
+16:43:33.174 [T111C] A2-cfg stealth=acik (inline kancalar YOK ? VEH-only koruma (Themida tespitine gorunmezlik))
+16:43:33.174 [T111C] A2-cfg park=acik (A10 olum-parki (12 kanca) + A18 anti-antidebug temiz modda DA kurulur (V491 duzeltmesi ? 3-4 sn olumun kapanisi))
+16:43:33.174 [T111C] A2-cfg hedef_yukle=kapali (hedef adlar? YALNIZ koruma i?in kaydedilir ? y?kleme d??ar?dan (zbx_inject))
+16:43:33.174 [T111C] A2 hedef listesi: dlls\Singularity.vmp.dll
+16:43:33.174 [T111C] A2 hedef yok: dlls\Singularity.vmp.dll
+16:43:33.174 [T111C] A2 gecerli hedef sayisi: 0
+16:43:33.174 [T111C] A6 crash-guard VEH kuruldu handle=0867CED8 mod=canli kara_esik=3 ? hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+16:43:33.174 [T111C] KANCA kernel32.dll!ExitProcess kuruldu fonk=762B58F0 tramp=08870000 guard=72F66130
+16:43:33.174 [T111C] KANCA kernel32.dll!TerminateProcess kuruldu fonk=762AF420 tramp=08880000 guard=72F661D0
+16:43:33.174 [T111C] KANCA ntdll.dll!NtTerminateProcess kuruldu fonk=771C2030 tramp=08890000 guard=72F66280
+16:43:33.174 [T111C] KANCA kernel32.dll!RaiseFailFastException kuruldu fonk=74AEA330 tramp=088A0000 guard=72F67D80
+16:43:33.174 [T111C] KANCA ntdll.dll!RtlExitUserProcess kuruldu fonk=771A1340 tramp=088B0000 guard=72F67E30
+16:43:33.174 [T111C] KANCA ntdll.dll!RtlReportSilentProcessExit kuruldu fonk=771A1410 tramp=08940000 guard=72F67EE0
+16:43:33.174 [T111C] KANCA kernel32.dll!FatalAppExitA: yonlendirme 762C44E0 -> 74AE6340 (gercek islev orada)
+16:43:33.189 [T111C] KANCA kernel32.dll!FatalAppExitA kuruldu fonk=74AE6340 tramp=08950000 guard=72F67FA0
+16:43:33.189 [T111C] KANCA ntdll.dll!NtRaiseHardError kuruldu fonk=771C3380 tramp=08960000 guard=72F68060
+16:43:33.189 [T111C] KANCA ucrtbase.dll!abort kuruldu fonk=74E0E6A0 tramp=08970000 guard=72F68110
+16:43:33.189 [T111C] KANCA msvcrt.dll!abort kuruldu fonk=76F4B750 tramp=08980000 guard=72F68110
+16:43:33.189 [T111C] KANCA ntdll.dll!NtSetInformationThread kuruldu fonk=771C1E20 tramp=08990000 guard=72F681C0
+16:43:33.189 [T111C] KANCA ntdll.dll!NtQueryInformationProcess kuruldu fonk=771C1EE0 tramp=089A0000 guard=72F68200
+16:43:33.189 [T111C] A10 tam olum-parki kuruldu (12 kanca) ? kullanici emri: olum yollari  kontrol
+16:43:33.189 [T111C] A18 anti-anti-debug kancalari kuruldu: NtSetInformationThread(ThreadHide yut) + NtQueryInformationProcess(debug-sinif sifirla) ? VMP 3.5.1 loader.cc:1810-1830 kontrolleri artik kalkan elinde
+16:43:33.189 [T111C] STEALTH+ cikis_guard=acik (V487 d?zeltmesi ? eskiden bu dal bo?tu): SADECE ??k??-guard kuruldu (ExitProcess/TerminateProcess/NtTerminateProcess park) ? LoadLibrary/GPA kancalar? YOK (VMP y?klemesi temiz)
+16:43:33.189 [T111C] A3b hedef_yukle=kapali ? y?kleme atland?; 0 hedef ad? VEH isim-korumas?nda
+16:43:33.205 [T111C] A15 WOW64 syscall KAPISI kuruldu: SSN(NtTerminateProcess)=458796 orijinal-ge?it=77146000 kap?=089B0000 +0 thread ? do?rudan-syscall NtTerminateProcess art?k PARK EDILIR + A16 syscall-histogram aktif (?l?m an? izi)
+16:43:38.345 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:43:43.458 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:43:48.080 [T0F20] GEC kod=C0000005 eip=71BC5364 (Singularity.vmp.dll!+075364) ? kapsam d??? (hedef kay?tl? de?il, genel_koruma kapal?) ? sonraki handlere
+16:43:49.189 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:43:49.220 [T0F20] GUARD NtTerminateProcess(ENGELLENDI (kendi) kod=0xC0000005) cagiran=kalkan_v491.dll!+0062D7 (SISTEM) ? surec park ediliyor, DLL kalir
+16:43:54.346 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:43:59.470 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:44:04.583 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:44:09.720 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:44:14.864 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:44:20.004 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:44:25.144 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:44:30.268 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:44:35.378 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:44:40.504 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:44:45.660 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:44:50.769 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:44:55.880 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:45:01.019 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:45:06.221 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:45:11.363 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:45:16.487 [T111C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) 
