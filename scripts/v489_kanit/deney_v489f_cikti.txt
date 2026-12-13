@@ -1,0 +1,21 @@
+[14:28:02.60] host baslat
+14:28:02.638 [T0D18] ZBX zbx_inject V482-a — asama-loglu enjektor
+14:28:02.638 [T0D18] S1 OK pid=1816
+14:28:02.638 [T0D18] S2 OK OpenProcess handle=000000F4 hedef pid=1816
+14:28:02.638 [T0D18] S3 OK [1/1] C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\bin\kalkan489.dll boyut=266752 bayt
+14:28:02.638 [T0D18] S4 OK uzakTampon=00020000 yaz=63 oku=63 dogrulama=TAM
+14:28:02.638 [T0D18] S5 OK kernel32=76290000 LoadLibraryA=762B2990
+14:28:02.841 [T0D18] S6 OK bekleme=0 LoadLibrary donusu=0x74870000 (modul tabani) sure=200.1ms
+14:28:02.841 [T0D18] S7 OK modul listesinde: kalkan489.dll taban=0x74870000 eslesme=TAM
+14:28:02.860 [T0D18] OZET dll=1 hepsi=1 — enjektor bitiriyor
+[14:28:09.84] MOBWARE enjekte (kancalar=kapali — Themida temiz mod)
+14:28:09.856 [T07D0] ZBX zbx_inject V482-a — asama-loglu enjektor
+14:28:09.856 [T07D0] S1 OK pid=1816
+14:28:09.856 [T07D0] S2 OK OpenProcess handle=000000FC hedef pid=1816
+14:28:09.874 [T07D0] S3 OK [1/1] C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\dlls\metin2-mobware-v3.dll boyut=7016448 bayt
+14:28:09.874 [T07D0] S4 OK uzakTampon=01510000 yaz=72 oku=72 dogrulama=TAM
+14:28:09.874 [T07D0] S5 OK kernel32=76290000 LoadLibraryA=762B2990
+14:28:13.216 [T07D0] S6 OK bekleme=0 LoadLibrary donusu=0x80000001 (modul tabani) sure=3349.8ms
+14:28:13.216 [T07D0] S7 OK modul listesinde: metin2-mobware-v3.dll taban=0x72CB0000 eslesme=FARKLI
+14:28:13.216 [T07D0] OZET dll=1 hepsi=1 — enjektor bitiriyor
+[14:28:13.24] 75 sn bekle

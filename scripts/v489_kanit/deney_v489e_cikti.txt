@@ -1,0 +1,18 @@
+14:24:38.330 [T0B80] ZBX zbx_inject V482-a — asama-loglu enjektor
+14:24:38.330 [T0B80] S1 OK pid=2348
+14:24:38.330 [T0B80] S2 OK OpenProcess handle=000000F4 hedef pid=2348
+14:24:38.330 [T0B80] S3 OK [1/1] C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\bin\kalkan489.dll boyut=266752 bayt
+14:24:38.330 [T0B80] S4 OK uzakTampon=00020000 yaz=63 oku=63 dogrulama=TAM
+14:24:38.330 [T0B80] S5 OK kernel32=76290000 LoadLibraryA=762B2990
+14:24:38.518 [T0B80] S6 OK bekleme=0 LoadLibrary donusu=0x747F0000 (modul tabani) sure=184.9ms
+14:24:38.518 [T0B80] S7 OK modul listesinde: kalkan489.dll taban=0x747F0000 eslesme=TAM
+14:24:38.518 [T0B80] OZET dll=1 hepsi=1 — enjektor bitiriyor
+14:24:45.471 [T0D04] ZBX zbx_inject V482-a — asama-loglu enjektor
+14:24:45.486 [T0D04] S1 OK pid=2348
+14:24:45.486 [T0D04] S2 OK OpenProcess handle=000000F8 hedef pid=2348
+14:24:45.486 [T0D04] S3 OK [1/1] C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\dlls\Singularity.vmp.dll boyut=9659904 bayt
+14:24:45.486 [T0D04] S4 OK uzakTampon=02400000 yaz=70 oku=70 dogrulama=TAM
+14:24:45.486 [T0D04] S5 OK kernel32=76290000 LoadLibraryA=762B2990
+14:24:52.346 [T0D04] S6 OK bekleme=0 LoadLibrary donusu=0x724B0000 (modul tabani) sure=6858.6ms
+14:24:52.346 [T0D04] S7 OK modul listesinde: Singularity.vmp.dll taban=0x724B0000 eslesme=TAM
+14:24:52.346 [T0D04] OZET dll=1 hepsi=1 — enjektor bitiriyor

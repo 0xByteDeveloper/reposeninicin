@@ -1,0 +1,23 @@
+[14:13:43.90] temizlik + kanit temizligi
+[14:13:44.12] d3dx_host baslat — kalkan HEMEN arkasindan (D3D9 bolge isgalinden ONCE bahce dikmek icin)
+14:13:44.139 [T114C] ZBX zbx_inject V482-a — asama-loglu enjektor
+14:13:44.139 [T114C] S1 OK pid=1592
+14:13:44.139 [T114C] S2 OK OpenProcess handle=000000F4 hedef pid=1592
+14:13:44.139 [T114C] S3 OK [1/1] C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\bin\kalkan489.dll boyut=266752 bayt
+14:13:44.139 [T114C] S4 OK uzakTampon=00020000 yaz=63 oku=63 dogrulama=TAM
+14:13:44.139 [T114C] S5 OK kernel32=76290000 LoadLibraryA=762B2990
+14:13:44.232 [T114C] S6 OK bekleme=0 LoadLibrary donusu=0x74870000 (modul tabani) sure=102.1ms
+14:13:44.248 [T114C] S7 OK modul listesinde: kalkan489.dll taban=0x74870000 eslesme=TAM
+14:13:44.248 [T114C] OZET dll=1 hepsi=1 — enjektor bitiriyor
+[14:13:50.68] izleyici (aile bolgesi sdump)
+[14:13:50.70] Singularity enjekte
+14:13:50.702 [T0C24] ZBX zbx_inject V482-a — asama-loglu enjektor
+14:13:50.718 [T0C24] S1 OK pid=1592
+14:13:50.718 [T0C24] S2 OK OpenProcess handle=000000F4 hedef pid=1592
+14:13:50.718 [T0C24] S3 OK [1/1] C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\dlls\Singularity.vmp.dll boyut=9659904 bayt
+14:13:50.718 [T0C24] S4 OK uzakTampon=01530000 yaz=70 oku=70 dogrulama=TAM
+14:13:50.718 [T0C24] S5 OK kernel32=76290000 LoadLibraryA=762B2990
+14:13:52.922 [T0C24] S6 OK bekleme=0 LoadLibrary donusu=0x724B0000 (modul tabani) sure=2209.0ms
+14:13:52.922 [T0C24] S7 OK modul listesinde: Singularity.vmp.dll taban=0x724B0000 eslesme=TAM
+14:13:52.922 [T0C24] OZET dll=1 hepsi=1 — enjektor bitiriyor
+[14:13:52.93] 90 sn bekle (bahce bulunmasi + men insasi + havuz cozulumu)

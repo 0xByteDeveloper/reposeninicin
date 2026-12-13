@@ -1,0 +1,64 @@
+Exception calling "ReadAllBytes" with "1" argument(s): "Could not find file 'C:\Windows\SysWOW64\wow64cpu.dll'."
+At C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\v489_stub_oku.ps1:21 char:1
++ $w=[IO.File]::ReadAllBytes('C:\Windows\SysWOW64\wow64cpu.dll');
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : FileNotFoundException
+ 
+Exception calling "ToInt32" with "2" argument(s): "Value cannot be null.
+Parameter name: value"
+At C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\v489_stub_oku.ps1:22 char:1
++ $pe2=[BitConverter]::ToInt32($w,0x3C); $opt2=[BitConverter]::ToUInt16 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentNullException
+ 
+Exception calling "ToUInt16" with "2" argument(s): "Value cannot be null.
+Parameter name: value"
+At C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\v489_stub_oku.ps1:22 char:40
++ ... oInt32($w,0x3C); $opt2=[BitConverter]::ToUInt16($w,$pe2+0x14); $nsec2 ...
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentNullException
+ 
+Exception calling "ToUInt16" with "2" argument(s): "Value cannot be null.
+Parameter name: value"
+At C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\v489_stub_oku.ps1:22 char:86
++ ... t16($w,$pe2+0x14); $nsec2=[BitConverter]::ToUInt16($w,$pe2+6); $secOf ...
++                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentNullException
+ 
+Exception calling "ToUInt32" with "2" argument(s): "Value cannot be null.
+Parameter name: value"
+At C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\v489_stub_oku.ps1:24 char:1
++ $eo2=R2OW([int64][BitConverter]::ToUInt32($w,$pe2+0x18+0x60));
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentNullException
+ 
+Exception calling "ToUInt32" with "2" argument(s): "Value cannot be null.
+Parameter name: value"
+At C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\v489_stub_oku.ps1:25 char:1
++ $nn2=[BitConverter]::ToUInt32($w,$eo2+0x18);
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentNullException
+ 
+Exception calling "ToUInt32" with "2" argument(s): "Value cannot be null.
+Parameter name: value"
+At C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\v489_stub_oku.ps1:26 char:1
++ $na2=R2OW([BitConverter]::ToUInt32($w,$eo2+0x20));
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentNullException
+ 
+Exception calling "ToUInt32" with "2" argument(s): "Value cannot be null.
+Parameter name: value"
+At C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\v489_stub_oku.ps1:27 char:1
++ $ad2=R2OW([BitConverter]::ToUInt32($w,$eo2+0x24));
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : ArgumentNullException
+ 
+DONE
