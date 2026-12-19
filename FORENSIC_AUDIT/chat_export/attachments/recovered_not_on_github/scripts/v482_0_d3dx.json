@@ -1,0 +1,199 @@
+{
+ "Singularity_final.UNPACKED.dll": {
+  "makine": "0x14c",
+  "dll_sayisi": 20,
+  "d3d_girdileri": [
+   {
+    "dll": "d3dx9_43.dll",
+    "adet": 1,
+    "isimler": [
+     "D3DXVec4Transform"
+    ]
+   }
+  ],
+  "tum_dll_isimleri": [
+   "d3dx9_43.dll",
+   "KERNEL32.dll",
+   "USER32.dll",
+   "SHELL32.dll",
+   "ole32.dll",
+   "IMM32.dll",
+   "MSVCP140.dll",
+   "VCRUNTIME140.dll",
+   "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api-ms-win-crt-utility-l1-1-0.dll",
+   "api-ms-win-crt-string-l1-1-0.dll",
+   "api-ms-win-crt-heap-l1-1-0.dll",
+   "api-ms-win-crt-convert-l1-1-0.dll",
+   "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api-ms-win-crt-math-l1-1-0.dll",
+   "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "api-ms-win-crt-locale-l1-1-0.dll",
+   "KERNEL32.dll",
+   "USER32.dll",
+   "KERNEL32.dll"
+  ]
+ },
+ "metin2-mobware-v3.UNPACKED.dll": {
+  "makine": "0x14c",
+  "dll_sayisi": 15,
+  "d3d_girdileri": [
+   {
+    "dll": "d3d11.dll",
+    "adet": 1,
+    "isimler": [
+     "D3D11CreateDeviceAndSwapChain"
+    ]
+   },
+   {
+    "dll": "d3dx11_43.dll",
+    "adet": 1,
+    "isimler": [
+     "D3DX11CreateShaderResourceViewFromFileA"
+    ]
+   },
+   {
+    "dll": "D3DCOMPILER_43.dll",
+    "adet": 1,
+    "isimler": [
+     "D3DCompile"
+    ]
+   }
+  ],
+  "tum_dll_isimleri": [
+   "d3d11.dll",
+   "SHLWAPI.dll",
+   "KERNEL32.dll",
+   "USER32.dll",
+   "GDI32.dll",
+   "SHELL32.dll",
+   "d3dx11_43.dll",
+   "IMM32.dll",
+   "D3DCOMPILER_43.dll",
+   "dwmapi.dll",
+   "WTSAPI32.dll",
+   "KERNEL32.dll",
+   "USER32.dll",
+   "KERNEL32.dll",
+   "USER32.dll"
+  ]
+ },
+ "Singularity.vmp.dll": {
+  "makine": "0x14c",
+  "dll_sayisi": 24,
+  "d3d_girdileri": [
+   {
+    "dll": "d3dx9_43.dll",
+    "adet": 1,
+    "isimler": [
+     "D3DXVec4Transform"
+    ]
+   }
+  ],
+  "tum_dll_isimleri": [
+   "d3dx9_43.dll",
+   "WS2_32.dll",
+   "WLDAP32.dll",
+   "KERNEL32.dll",
+   "USER32.dll",
+   "ADVAPI32.dll",
+   "ole32.dll",
+   "IMM32.dll",
+   "MSVCP140.dll",
+   "bcrypt.dll",
+   "VCRUNTIME140.dll",
+   "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api-ms-win-crt-utility-l1-1-0.dll",
+   "api-ms-win-crt-string-l1-1-0.dll",
+   "api-ms-win-crt-heap-l1-1-0.dll",
+   "api-ms-win-crt-convert-l1-1-0.dll",
+   "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api-ms-win-crt-math-l1-1-0.dll",
+   "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "api-ms-win-crt-locale-l1-1-0.dll",
+   "api-ms-win-crt-time-l1-1-0.dll",
+   "KERNEL32.dll",
+   "USER32.dll",
+   "KERNEL32.dll"
+  ]
+ },
+ "metin2-mobware-v3.dll": {
+  "makine": "0x14c",
+  "dll_sayisi": 15,
+  "d3d_girdileri": [
+   {
+    "dll": "d3d11.dll",
+    "adet": 1,
+    "isimler": [
+     "D3D11CreateDeviceAndSwapChain"
+    ]
+   },
+   {
+    "dll": "d3dx11_43.dll",
+    "adet": 1,
+    "isimler": [
+     "D3DX11CreateShaderResourceViewFromFileA"
+    ]
+   },
+   {
+    "dll": "D3DCOMPILER_43.dll",
+    "adet": 1,
+    "isimler": [
+     "D3DCompile"
+    ]
+   }
+  ],
+  "tum_dll_isimleri": [
+   "d3d11.dll",
+   "SHLWAPI.dll",
+   "KERNEL32.dll",
+   "USER32.dll",
+   "GDI32.dll",
+   "SHELL32.dll",
+   "d3dx11_43.dll",
+   "IMM32.dll",
+   "D3DCOMPILER_43.dll",
+   "dwmapi.dll",
+   "WTSAPI32.dll",
+   "KERNEL32.dll",
+   "USER32.dll",
+   "KERNEL32.dll",
+   "USER32.dll"
+  ]
+ },
+ "Singularity_final.dll": {
+  "makine": "0x14c",
+  "dll_sayisi": 20,
+  "d3d_girdileri": [
+   {
+    "dll": "d3dx9_43.dll",
+    "adet": 1,
+    "isimler": [
+     "D3DXVec4Transform"
+    ]
+   }
+  ],
+  "tum_dll_isimleri": [
+   "d3dx9_43.dll",
+   "KERNEL32.dll",
+   "USER32.dll",
+   "SHELL32.dll",
+   "ole32.dll",
+   "IMM32.dll",
+   "MSVCP140.dll",
+   "VCRUNTIME140.dll",
+   "api-ms-win-crt-stdio-l1-1-0.dll",
+   "api-ms-win-crt-utility-l1-1-0.dll",
+   "api-ms-win-crt-string-l1-1-0.dll",
+   "api-ms-win-crt-heap-l1-1-0.dll",
+   "api-ms-win-crt-convert-l1-1-0.dll",
+   "api-ms-win-crt-runtime-l1-1-0.dll",
+   "api-ms-win-crt-math-l1-1-0.dll",
+   "api-ms-win-crt-filesystem-l1-1-0.dll",
+   "api-ms-win-crt-locale-l1-1-0.dll",
+   "KERNEL32.dll",
+   "USER32.dll",
+   "KERNEL32.dll"
+  ]
+ }
+}

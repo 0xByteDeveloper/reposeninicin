@@ -1,0 +1,25 @@
+{
+ "mod": "iz",
+ "sure_s": 0.44587087631225586,
+ "eip": 3925994,
+ "cpuid_kayit": [],
+ "found": [],
+ "leaves_mask": 0,
+ "log": [
+  "loader: base=0x400000 EP_RVA=0x7bf6f1 imgsz=0x8a6000 nsec=6",
+  "  bölüm .text      VA=0x1000 vsz=0x8dbf1 raw=0x0 rsz=0x0",
+  "  bölüm .rdata     VA=0x8f000 vsz=0x27854 raw=0x0 rsz=0x0",
+  "  bölüm .data      VA=0xb7000 vsz=0x1344 raw=0x0 rsz=0x0",
+  "  bölüm .dumbass   VA=0xb9000 vsz=0x3005a1 raw=0x0 rsz=0x0",
+  "  bölüm .dumbass   VA=0x3ba000 vsz=0x4ea500 raw=0x400 rsz=0x4ea600",
+  "  bölüm .rsrc      VA=0x8a5000 vsz=0x1d5 raw=0x4eaa00 rsz=0x200",
+  "ntdll@0x7bc00000 (1432 export) · kernel32@0x7b800000 (1390 export)",
+  "GDT bootstrap (SS32-onarımlı): 0f01150000050066b808008ee066b810008ed066b818008ec066b818008ed8e9cdf6b700 → EP 0xbbf6f1",
+  "EMU BAŞLIYOR: BOOT=0x40000 → EP=0xbbf6f1 mod=iz",
+  "BİLİNMEYEN DIŞ-YÜRÜTME 0x3be7ea byt=0000000000000000",
+  "EMU DURDU: 0.4s EIP=0x3be7ea cpuid_sayısı=0 ek_sayfa=3867"
+ ],
+ "hatalar": [
+  "bilinmeyen dış-yürütme 0x3be7ea byt=0000000000000000"
+ ]
+}

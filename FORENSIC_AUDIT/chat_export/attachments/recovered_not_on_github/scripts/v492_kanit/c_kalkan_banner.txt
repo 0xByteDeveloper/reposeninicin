@@ -1,0 +1,20 @@
+20:37:18.816 [T0C60] BANNER ZBX kalkan V491 (V490'dan fark: park=acik — temiz modda A10/A18 de kurulur) (A9 temiz-PEB · A10 tam ölüm-parkı · A11 EIP-izleyici · A12 ImGui-form-tarayıcı · A13 havuz-dökümcü · A14 cfg-bahçe · A6 VEH · refcount + watchdog; inline kancalar stealth=1 kancalar=0 park=1) — pid=4460 kalkan=00B00000..00000000 host=00B00000..00BCC000
+20:37:18.820 [T0C60] BANNER modul haritasi: 43 kayit — yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+20:37:18.825 [T0C60] A2-cfg mod=canli (crash-guard: canli — crash veren fonksiyon IPTAL)
+20:37:18.825 [T0C60] A2-cfg genel_koruma=acik (sistem modülleri/kalkan/host DIŞI her bölge VEH korumasında (VMP VM yığınları dahil))
+20:37:18.825 [T0C60] A2-cfg guvenli_okuma=acik (serbest sayfaya erişimde sıfır sayfa bağlanır, fonksiyon İPTAL EDİLMEZ (menü inşası sürer))
+20:37:18.826 [T0C60] A2-cfg park=acik (A10 olum-parki (12 kanca) + A18 anti-antidebug temiz modda DA kurulur (V491 duzeltmesi — 3-4 sn olumun kapanisi))
+20:37:18.826 [T0C60] A2-cfg bahce=acik (A14 dikim aktif)
+20:37:18.826 [T0C60] A2-cfg kancalar=kapali (log/izleme kancalari YOK — park=acik ise olum-parki YINE kurulur (V491))
+20:37:18.827 [T0C60] A2-cfg eip_ms=250 (0=kapali)
+20:37:18.827 [T0C60] A2-cfg eip_izleyici=acik
+20:37:18.828 [T0C60] A2-cfg imgui_tara=acik
+20:37:18.828 [T0C60] A2-cfg imgui_ms=3000
+20:37:18.829 [T0C60] A2-cfg havuz_ms=3000 (0=kapali)
+20:37:18.829 [T0C60] A2-cfg wow64_kapi=acik (A15 TEB+fs:[C0] kapisi — dogrudan-syscall terminate PARK edilir)
+20:37:18.830 [T0C60] A2-cfg hedef_yukle=kapali (hedef adları YALNIZ koruma için kaydedilir — yükleme dışarıdan (zbx_inject))
+20:37:18.830 [T0C60] A2 hedef listesi: metin2-mobware-v3.dll
+20:37:18.831 [T0C60] A2 hedef yok: metin2-mobware-v3.dll
+20:37:18.832 [T0C60] A2 gecerli hedef sayisi: 0
+20:37:18.835 [T0C60] A6 crash-guard VEH kuruldu handle=00DE4C48 mod=canli kara_esik=3 — hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+20:37:18.841 [T0C60] A3b hedef_yukle=kapali — yükleme atlandı; 0 hedef adı VEH isim-korumasında

@@ -1,0 +1,4 @@
+mod=canli
+stealth=acik
+kara_esik=3
+C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\dlls\metin2-mobware-v3.dll

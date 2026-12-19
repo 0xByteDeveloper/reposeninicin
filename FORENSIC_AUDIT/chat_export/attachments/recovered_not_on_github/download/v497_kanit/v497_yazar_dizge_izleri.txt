@@ -1,0 +1,19 @@
+.rdata    RVA 0x0ae1f9: "metin2-mobware-v3.dll"
+.rdata    RVA 0x0ad968: "xinput1_3.dll"
+    atıf: .text RVA 0x05745a
+.rdata    RVA 0x090168: "C:\mobware_mt2"
+    atıf: .text RVA 0x0125f1
+    atıf: .text RVA 0x012cab
+    atıf: .text RVA 0x013348
+    atıf: .text RVA 0x013968
+    atıf: .text RVA 0x0140eb
+    atıf: .text RVA 0x07a923
+.rdata    RVA 0x09018c: "saved_items"
+    atıf: .text RVA 0x012ff4
+    atıf: .text RVA 0x013030
+    atıf: .text RVA 0x013053
+    atıf: .text RVA 0x0133b4
+.rdata    RVA 0x090198: ".route"
+    atıf: .text RVA 0x013ac0
+    atıf: .text RVA 0x0141b4
+.dumbass  RVA 0x0dae38: "sbiedll.dll"

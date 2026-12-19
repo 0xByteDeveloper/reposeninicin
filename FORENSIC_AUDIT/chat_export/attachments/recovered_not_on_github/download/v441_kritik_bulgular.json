@@ -1,0 +1,41 @@
+{
+ "tur": "V441",
+ "b173_oncul_yeni_ufuk": {
+  "yuruyus_ongoru": 115785587,
+  "yuruyus_gercek": 115785587,
+  "sonuc": "BİREBİR — yürüyüş önceki bütçenin 19.561 komut ötesinden öngörüldü (b173 gövdesi bilinmeden zincir denklemiyle)",
+  "taban_onculu": "0x106ba7dc — ALTINCI koşu-öncesi TABAN (b148, b152, b156, b160, b163, b173) — BİREBİR",
+  "uc_eksen": "TAM (komit @115.827.048 · denklem +0 · crc ✓ · gövde 2.591 koşuda okundu)"
+ },
+ "b174_b179": {
+  "ozet": "b174 (13 B) · b175 (18.394 B) · b176 (10.409 B) · b177 (2.338 B) · b178 (38.101 B) — BEŞİ üç-eksen TAM + b179 zinciri (28.529 B · komit denklem 117.628.586 → V442)"
+ },
+ "on_besinci_capa": {
+  "ham_iz_tamband": "14.766.026/14.766.026 satır birebir [101.0M, 115.766.026) — önceki izin (v440u1) TAMAMI; onuncu kez üst üste tam-iz",
+  "olay_capalari": "5/5 · iz 16.219.784 satır · Δ≠1 = 0"
+ },
+ "pq_yasalari_23": {
+  "ayriklik_ve_aritmetik": "P⊥Q ∧ ~w = P+Q — 23/23 (b155-b179, dört izde kesintisiz)",
+  "sahneleme_ofseti": "yürüyüş − 4.590 — 23/23",
+  "q_kisit": "Q ≤ gövde — 23/23",
+  "sablon_kaniti": "yürüyüş 16-komut şablonu EIP-düzeyinde TEKDÜZE (b167/b170/b172 analizinde yalnız 2 şablon:normal döngü + son-bayt komit çıkışı) — Q mikroyol sayıcı hipotezi KANITLA çürütüldü",
+  "q_uretim_bolgesi": "0x10be9651-69: mov ecx,[ebp] (P-yanı değer yükler) · xor al,dl · shr al,cl · sar ax,cl · mov eax,[ebp+4] — Q bu zincirden çıkıyor; b174 örneği: eax=0x28, sar ile 0 (Q=0)"
+ },
+ "a_cizelge_ekseni": {
+  "dogrulama": "b133-b179 = 47/47 (v441u1) — seri b117-b179 = 63/63",
+  "oncul": "b173-b179 = 7/7 ÖNCÜL (v441_pre_ongoru — koşu-öncesi)"
+ },
+ "rva_kapali_cevrim": {
+  "dogrulama": "b173-b179 = 7/7 yeni bant · toplam seri 38/38"
+ },
+ "b_formul_seri": {
+  "ust_birlestirme": "V441: 16/16 — toplam 170/170",
+  "y_kopru": "w_b172 = 0x77accf30 (shld @115.740.908 = Y407 çözümü AYNI kök — beşinci çifte-yol, ilk kez tümleyen değil birebir)"
+ },
+ "v441_ongorusu_v442": {
+  "b179_komit_denklem": 117628586,
+  "b180_yuruyus": 117668080,
+  "b180_taban": "0x10b9262a — A_b180(çizelge 0x93c255c0) ⊕ B_b180 (0x937b73ea — v441u1 izinden @117.171.010)",
+  "butce": "118.672.533 (Y385/Y395 — rekor gövde 86.512)"
+ }
+}

@@ -1,0 +1,30 @@
+kalkan_744.log — V484 KOŞUSU (stealth + eski İPTAL) — KAYITTAN YENİDEN ÜRETİLMİŞTİR
+[Not: Bu dosya kosu_v485.bat'ın 'del logs\*.log' temizliği silindi; içerik canlı oturum
+ çıktısından (19:16:48–19:16:52) kelimesi kelimesine aktarılmıştır.]
+========================================================================================
+19:16:48.215 [T04CC] BANNER ZBX kalkan V484-stealth (A6 VEH crash-guard + refcount + watchdog; inline kancalar stealth=1 ile yonetilir) — pid=744 kalkan=73A20000..73A96000 host=006D0000..0071B000
+19:16:48.218 [T04CC] BANNER modul haritasi: 52 kayit — yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+19:16:48.219 [T04CC] STACK A1: INJECT STACK (DllMain cagrisi buradan geliyor) (15 kare):
+              #00 kalkan.dll!+004C73 ... #14 ntdll.dll!+067B44 (zbx_inject→KERNEL32!LoadLibraryA→LdrpLoadDll→kalkan DllMain zinciri)
+19:16:48.229 [T04CC] A2-cfg mod=canli (crash-guard: canli — crash veren fonksiyon IPTAL)
+19:16:48.229 [T04CC] A2-cfg stealth=acik (inline kancalar YOK — VEH-only koruma)
+19:16:48.229 [T04CC] A2-cfg kara_esik=3
+19:16:48.230 [T04CC] A2 hedef listesi: C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\dlls\metin2-mobware-v3.dll
+19:16:48.230 [T04CC] A6 crash-guard VEH kuruldu handle=07C0CB30 mod=canli kara_esik=3
+19:16:48.231 [T04CC] STEALTH inline kancalar (A3a log + A3c izleme + A4 guard) TOPLUCA ATLANDI — surecte TEK yamali bayt yok
+19:16:48.231 [T04CC] A3 [1/1] yukleniyor (zaman asimi 25 sn): ...metin2-mobware-v3.dll
+19:16:51.369 [T03EC] A3   ref0 ILK YUKLEME OK handle=72E10000 — DllMain TAMAMLANDI    << "File corrupted!" DIYALOGU YOK
+19:16:51.377 [T0BBC] STACK crash aninda stack: #05 ?bellek!+72E1C553 #06 ?bellek!+72E19E90 #07 KERNEL32!+016359 (thread başlangıcı)
+19:16:51.384 [T04CC] A3   KILIT: metin2-mobware-v3.dll base=72E10000 son=73A13000 refcount+=6 — tek FreeLibrary artik dusuremez
+19:16:51.387 [T04CC] A5 watchdog basladi (500ms dongu)
+19:16:51.446 [T0BBC] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu
+19:16:51.683 [T0BBC] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+0A2963 hedefAdres=00000002 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+19:16:51.749 [T0BBC] IPTAL metin2-mobware-v3.dll!+0A2963 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+12284C'e 0 dondu
+19:16:51.754 [T0BBC] CRASH kod=C0000005 CALISTIRMA eip=metin2-mobware-v3.dll!+12284C hedefAdres=72F3284C (gecersiz adres) [1. kez]
+              ^^^ +12284C bir VERİ sayfası çıktı — İPTAL'in dönüş adresi sandı; atlayınca CALIŞTIRMA hatası
+19:16:51.841 [T0BBC] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+19:16:51.846 [T0BBC] IPTAL metin2-mobware-v3.dll!+12284C calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu
+--- SON SATIR ---
+[19:16:52 civarı: süreç SESSİZCE öldü — üçüncü crash kaydı yok, watchdog DURUM satırı yok,
+ Event1000 kaydı YOK → çökme değil, Mobware/Themida kaynaklı kendi kendine kapanış.
+ V485'te bu zincir exec-doğrulamasıyla kırıldı (bkz. kalkan_4816.log).]

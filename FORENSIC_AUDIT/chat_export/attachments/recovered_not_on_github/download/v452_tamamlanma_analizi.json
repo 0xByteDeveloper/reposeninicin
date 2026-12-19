@@ -1,0 +1,36 @@
+{
+ "tur": "V452",
+ "katman1_durum": "MOB 100,0 · SING 98,5 · GENEL %99,0 (V451)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu)",
+  "SING": "98,5 → 99,0 (+0,5 — sembolik yeniden-oynatma sapma 0 + indeks sabitlik teoremi + röle 6×126/126)",
+  "GENEL": "99,0 → %99,1"
+ },
+ "seriler": {
+  "yasa": "197/197",
+  "denklem": "117/117",
+  "zincir": "90/90",
+  "a_cizelge": "65/65",
+  "uretim_okumalari": "126/126 (tek nokta +23512 · slot 0x2f7068 · indeks 12)",
+  "role_kontrol_noktalari": "6 × 126/126 (+5901/+6287/+21551/+22034/+22702/+23512)",
+  "tablo_envanteri": "11 yazım/tur × 126 tur = 1.386 yazım profilli",
+  "indeks_alu": "ALU(0x99, 0xc0) = 12 · yeniden-hesap 126/126",
+  "mesaj_yeniden_uretim": "126/126 karakter · sapma 0 · metin özdeş"
+ },
+ "canli": {
+  "sing_shard0": "ckpt 387 kayıttan sürdürülecek (sandbox dönüşümü sonrası yeniden başlatma gerekli)",
+  "indirme": "28. tur düzeni — yeniden başlatılacak"
+ },
+ "kalan_basliklar": [
+  "char DEĞERİNİN KÖKENİ: +5901 yazısının (0x1074e857) yazmaç kaynağı — değer hesaplaması zincirinin izlenmesi (V453 ana hedefi)",
+  "anahtar çizelgesi bl osilasyonu: xor bl,al (c0→cc) tur içinde geri alınıyor — EBX düşük-bayt yörüngesinin tam çevrimi",
+  "Y-tablosu b198-b419 girişleri (ikinci bölge koşulu)",
+  "verdikt anahtar soyu (21.304 tekil değer)",
+  "handler gövde semantiği (105+113)"
+ ],
+ "v453_onerisi": [
+  "char değeri kökeni: +5901 penceresinin izlenmesi + değer doğuş talimatının çözümlenmesi (t-kanalın hesaplama düzlemine girişi);",
+  "EBX bl-yörünge çevrimi (c0→cc→c0 geri alma noktası);",
+  "SING shard-0 akışının yeniden başlatılması; indirme turları."
+ ]
+}

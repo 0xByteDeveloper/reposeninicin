@@ -1,0 +1,446 @@
+# ÇÖZÜLMÜŞ STRINGLER — SINGULARITY V490 (2026-12-13) · DÜRÜST DURUM
+
+## V490 model-düzeltmeleri (V489 hataları telafi edildi)
+1. **Doğru dosya:** analizler `download/Singularity.vmp.UNPACKED.dll` üzerinde (.data VA=0x1017a000). V489 yanlışlıkla `work/binaries/Singularity_final.UNPACKED.dll` kullanmıştı (farklı restorasyon, .data 0x159000) — VA etiketleri 0x21000 kayıktı.
+2. **Doğru S çıpaları:** v488_S8.json kanıtı `%=16 s=34 ,=32 ' '=33 .=10 0=0b f=37 p=24 x=03`. V489 transcription hatası (,=20 ' '=21 .=0A) yüzünden kapsama sanaldı.
+3. **Yeniden doğrulama:** `%s, %.0fpx` → 0x101be281/0x101be2c0 (tablo 0x101be264) ÜÇ slot birebir çözüldü. Model kesin: `cipher[VA]=S(plain)⊕CYCLE[VA%8]`.
+
+## Havuz yapısı: 70 tablo · 427 kayıt · 7523 karakter
+- Kayıtların doğası (kanıt-tablo analizi): **format şablonları** (`%s, %.0fpx` ×3), sayı listeleri (15-periyotlu `%s0.%` blokları — VA 0x10242cf4), kısa etiketler; İngilizce cümle .rdata'da açıkta (şifresiz).
+- **Neden %100 statik çözüm yok:** mono-S istatistik kırımı 4 farklı yöntemle denendi (4-gram, 2-gram+SA, sözlük+desen 300K kelime, tablo-bazlı faz); X entropisi 5.85 bit — dil değil, şifreli format/kod verisi. S'in kalan 208 girişi decryptor'dadır (VMP VM'i), menü inşasında yazılır → A13 havuz dökümcüsü (kurulu) menü anında alacak.
+
+## Kanıt karakterleriyle kısmi çözüm (9 kanıt + S(0)=0; · = henüz kanıtlanmamış)
+Model: kayıt VA'larının %8 fazıyla X = cipher⊕CYCLE; S^-1 bilinenler.
+
+- `0x1017EC71` tablo `0x1017EC5C` (11 b, 27% kanıt): `p···· ··.··`
+- `0x1017EC7E` tablo `0x1017EC5C` (3 b, 33% kanıt): `·f·`
+- `0x1017EC82` tablo `0x1017EC5C` (18 b, 22% kanıt): `··.···s··p·······f`
+- `0x1017EC98` tablo `0x1017EC5C` (11 b, 36% kanıt): `·p···.x· ··`
+- `0x1017ECA5` tablo `0x1017EC5C` (4 b, 0% kanıt): `····`
+- `0x1017ECA9` tablo `0x1017EC5C` (8 b, 12% kanıt): `·····%··`
+- `0x1017ECB2` tablo `0x1017EC5C` (3 b, 0% kanıt): `···`
+- `0x1017ECB5` tablo `0x1017EC5C` (12 b, 25% kanıt): `··s·s··s····`
+- `0x1017ECC1` tablo `0x1017EC5C` (12 b, 17% kanıt): `····p··p····`
+- `0x1017ECCE` tablo `0x1017EC5C` (9 b, 56% kanıt): `0f··x.··,`
+- `0x1017ECD7` tablo `0x1017EC5C` (6 b, 17% kanıt): `·.····`
+- `0x1017ECE0` tablo `0x1017EC5C` (16 b, 19% kanıt): `·· ···%.········`
+- `0x1017ECF0` tablo `0x1017EC5C` (20 b, 20% kanıt): `···s·p·····p·······s`
+- `0x10180777` tablo `0x1018076C` (7 b, 29% kanıt): `·p··p··`
+- `0x1018077E` tablo `0x1018076C` (8 b, 25% kanıt): `··p··p··`
+- `0x10180786` tablo `0x1018076C` (12 b, 25% kanıt): `·········fsx`
+- `0x10180793` tablo `0x1018076C` (17 b, 29% kanıt): `·s···p0····,·.···`
+- `0x101807A6` tablo `0x1018076C` (13 b, 46% kanıt): `··xs,····· s `
+- `0x10180B41` tablo `0x10180B38` (7 b, 43% kanıt): `s,,····`
+- `0x10180B48` tablo `0x10180B38` (84 b, 14% kanıt): `·p··p···············p·%······.·.··, %··················f··%·············.···········`
+- `0x10180B9F` tablo `0x10180B38` (19 b, 11% kanıt): `······.·········· ·`
+- `0x10181675` tablo `0x10181664` (6 b, 33% kanıt): `···p.·`
+- `0x10181680` tablo `0x10181664` (4 b, 50% kanıt): `·px·`
+- `0x10181684` tablo `0x10181664` (13 b, 31% kanıt): `·.···.,···%··`
+- `0x10181694` tablo `0x10181664` (11 b, 45% kanıt): `····ss, %··`
+- `0x101816A1` tablo `0x10181664` (4 b, 50% kanıt): `·· %`
+- `0x101816A6` tablo `0x10181664` (3 b, 33% kanıt): `%··`
+- `0x101816AA` tablo `0x10181664` (31 b, 35% kanıt): `x.····s·····x.···ss,,·.··.·····`
+- `0x101816C9` tablo `0x10181664` (15 b, 20% kanıt): `···s ···s······`
+- `0x101816D9` tablo `0x10181664` (4 b, 0% kanıt): `····`
+- `0x101816DE` tablo `0x10181664` (10 b, 10% kanıt): `···· ·····`
+- `0x10183638` tablo `0x10183620` (10 b, 40% kanıt): `···,··%·sx`
+- `0x10183643` tablo `0x10183620` (3 b, 33% kanıt): `.··`
+- `0x10183646` tablo `0x10183620` (9 b, 22% kanıt): `·····p··x`
+- `0x10183650` tablo `0x10183620` (4 b, 25% kanıt): `··,·`
+- `0x10183655` tablo `0x10183620` (7 b, 14% kanıt): `·,·····`
+- `0x1018365C` tablo `0x10183620` (12 b, 17% kanıt): `····ss······`
+- `0x10183668` tablo `0x10183620` (12 b, 25% kanıt): `····p··f···s`
+- `0x10183674` tablo `0x10183620` (10 b, 20% kanıt): `····ss····`
+- `0x1018367F` tablo `0x10183620` (5 b, 0% kanıt): `·····`
+- `0x10184C3D` tablo `0x10184C30` (7 b, 57% kanıt): `···ss,,`
+- `0x10184C44` tablo `0x10184C30` (40 b, 20% kanıt): `··········%.·· .····s··p···.········p···`
+- `0x10184C6C` tablo `0x10184C30` (8 b, 12% kanıt): `·····p··`
+- `0x10184C75` tablo `0x10184C30` (16 b, 19% kanıt): `··x······%· ····`
+- `0x10184C85` tablo `0x10184C30` (15 b, 20% kanıt): `··.·· ·····s···`
+- `0x101859BF` tablo `0x101859AC` (7 b, 43% kanıt): `····ss,`
+- `0x101859C6` tablo `0x101859AC` (8 b, 50% kanıt): `,····ss,`
+- `0x101859CE` tablo `0x101859AC` (26 b, 31% kanıt): `··p0··p······,···.···ss ··`
+- `0x101859E8` tablo `0x101859AC` (8 b, 25% kanıt): `·s··s···`
+- `0x101859F0` tablo `0x101859AC` (11 b, 9% kanıt): `······,····`
+- `0x101859FC` tablo `0x101859AC` (8 b, 12% kanıt): `·····f··`
+- `0x10185A04` tablo `0x101859AC` (12 b, 17% kanıt): `····s··p····`
+- `0x10185A10` tablo `0x101859AC` (12 b, 25% kanıt): `·p·,····s···`
+- `0x10185D8D` tablo `0x10185D80` (7 b, 57% kanıt): `···ss,,`
+- `0x10185D94` tablo `0x10185D80` (22 b, 18% kanıt): `··,·····.···········sx`
+- `0x10185DAB` tablo `0x10185D80` (3 b, 0% kanıt): `···`
+- `0x10185DB0` tablo `0x10185D80` (26 b, 27% kanıt): `····p·,··s····x·f··,···f··`
+- `0x10185DCB` tablo `0x10185D80` (6 b, 0% kanıt): `······`
+- `0x10185DD1` tablo `0x10185D80` (3 b, 0% kanıt): `···`
+- `0x10185DD5` tablo `0x10185D80` (13 b, 15% kanıt): `··.········ ·`
+- `0x10188A43` tablo `0x10188A38` (7 b, 43% kanıt): `pp,····`
+- `0x10188A4A` tablo `0x10188A38` (8 b, 50% kanıt): `·ss,,···`
+- `0x1018A7F3` tablo `0x1018A7E8` (18 b, 39% kanıt): `pp ···x· ····p···%`
+- `0x1018A806` tablo `0x1018A7E8` (28 b, 29% kanıt): `···.fp····s······f.···%··.··`
+- `0x1018A822` tablo `0x1018A7E8` (8 b, 38% kanıt): `·,····ss`
+- `0x1018B0C7` tablo `0x1018B0BC` (30 b, 23% kanıt): `· ···s·,.s······f···.·········`
+- `0x1018B0E6` tablo `0x1018B0BC` (4 b, 75% kanıt): `·,p.`
+- `0x1018B0EC` tablo `0x1018B0BC` (15 b, 33% kanıt): `s··fpp·····.···`
+- `0x1018B0FC` tablo `0x1018B0BC` (12 b, 0% kanıt): `············`
+- `0x1018B108` tablo `0x1018B0BC` (16 b, 6% kanıt): `·······s········`
+- `0x1018BB3F` tablo `0x1018BB34` (7 b, 57% kanıt): `·ss,,··`
+- `0x1018BB46` tablo `0x1018BB34` (8 b, 38% kanıt): `··pp·,··`
+- `0x1018BB4E` tablo `0x1018BB34` (19 b, 16% kanıt): `·········· ····,·f·`
+- `0x1018BB62` tablo `0x1018BB34` (3 b, 33% kanıt): `··p`
+- `0x1018D325` tablo `0x1018D31C` (23 b, 13% kanıt): `· ·s···············p···`
+- `0x1018D33C` tablo `0x1018D31C` (7 b, 0% kanıt): `·······`
+- `0x1018E9D3` tablo `0x1018E9C0` (7 b, 29% kanıt): `·p····p`
+- `0x1018E9DA` tablo `0x1018E9C0` (8 b, 62% kanıt): `%ss,,···`
+- `0x1018E9E2` tablo `0x1018E9C0` (8 b, 25% kanıt): `··p····p`
+- `0x1018E9EA` tablo `0x1018E9C0` (8 b, 38% kanıt): `.·p····p`
+- `0x1018E9F2` tablo `0x1018E9C0` (8 b, 50% kanıt): `·ss,,···`
+- `0x1018E9FA` tablo `0x1018E9C0` (8 b, 50% kanıt): `·ss,,···`
+- `0x1018EA02` tablo `0x1018E9C0` (8 b, 50% kanıt): `·ss,,···`
+- `0x1018FD9B` tablo `0x1018FD90` (7 b, 57% kanıt): `ss,,···`
+- `0x1018FDA2` tablo `0x1018FD90` (8 b, 62% kanıt): `·.f,·f·x`
+- `0x1018FDAC` tablo `0x1018FD90` (16 b, 19% kanıt): `··,·.······f····`
+- `0x1018FDBE` tablo `0x1018FD90` (14 b, 29% kanıt): `·········f·px.`
+- `0x1018FDCC` tablo `0x1018FD90` (8 b, 25% kanıt): `···x··,·`
+- `0x1018FDD5` tablo `0x1018FD90` (7 b, 14% kanıt): `· ·····`
+- `0x1018FE5F` tablo `0x1018FE54` (7 b, 57% kanıt): `·ss,,··`
+- `0x1018FE66` tablo `0x1018FE54` (8 b, 38% kanıt): `··pp·,··`
+- `0x1018FE6E` tablo `0x1018FE54` (15 b, 13% kanıt): ` ····.·········`
+- `0x10191D77` tablo `0x10191D6C` (7 b, 29% kanıt): `·s··s··`
+- `0x10191D7E` tablo `0x10191D6C` (8 b, 38% kanıt): `.·p··p··`
+- `0x10191D86` tablo `0x10191D6C` (8 b, 25% kanıt): `··p··p··`
+- `0x10193741` tablo `0x10193738` (3 b, 0% kanıt): `···`
+- `0x10193745` tablo `0x10193738` (31 b, 29% kanıt): `··· ·x.··········,· s,····· ··s`
+- `0x10193764` tablo `0x10193738` (14 b, 21% kanıt): `···f····.···p·`
+- `0x10197C3B` tablo `0x10197C30` (7 b, 29% kanıt): `·p····p`
+- `0x10197C42` tablo `0x10197C30` (8 b, 38% kanıt): `.·s····s`
+- `0x10197C4A` tablo `0x10197C30` (14 b, 43% kanıt): `x····f.···%.·f`
+- `0x1019AEA3` tablo `0x1019AE98` (7 b, 43% kanıt): `pp,····`
+- `0x1019AEAA` tablo `0x1019AE98` (8 b, 50% kanıt): `·ss,,···`
+- `0x1019AEB2` tablo `0x1019AE98` (8 b, 50% kanıt): `·ss,,···`
+- `0x1019E48B` tablo `0x1019E480` (7 b, 29% kanıt): `·p····p`
+- `0x1019E492` tablo `0x1019E480` (8 b, 38% kanıt): `.·s····s`
+- `0x1019E49A` tablo `0x1019E480` (18 b, 28% kanıt): `· %··x··0·s·······`
+- `0x1019FB7D` tablo `0x1019FB70` (7 b, 57% kanıt): `···ss,,`
+- `0x1019FB87` tablo `0x1019FB70` (11 b, 36% kanıt): `· ······fsx`
+- `0x1019FB93` tablo `0x1019FB70` (15 b, 33% kanıt): `······xfp···· p`
+- `0x1019FBA2` tablo `0x1019FB70` (16 b, 31% kanıt): `·ss ··s··p······`
+- `0x1019FBB6` tablo `0x1019FB70` (12 b, 25% kanıt): `···.f·.·····`
+- `0x101A1DFB` tablo `0x101A1DF0` (7 b, 29% kanıt): `p····p·`
+- `0x101A1E02` tablo `0x101A1DF0` (10 b, 50% kanıt): `x.f,·f····`
+- `0x101A1E0D` tablo `0x101A1DF0` (16 b, 38% kanıt): `···ss ···%·.·x··`
+- `0x101A1E1E` tablo `0x101A1DF0` (10 b, 10% kanıt): `······.···`
+- `0x101A1E29` tablo `0x101A1DF0` (24 b, 17% kanıt): `······· px····· ········`
+- `0x101A1E42` tablo `0x101A1DF0` (5 b, 60% kanıt): `x.··x`
+- `0x101A1E48` tablo `0x101A1DF0` (3 b, 67% kanıt): `·px`
+- `0x101A1E4B` tablo `0x101A1DF0` (9 b, 44% kanıt): `·.··f·.f·`
+- `0x101A1E56` tablo `0x101A1DF0` (5 b, 20% kanıt): `·f···`
+- `0x101A7C71` tablo `0x101A7C64` (7 b, 57% kanıt): `··ss,,·`
+- `0x101A7C78` tablo `0x101A7C64` (23 b, 17% kanıt): `·······f·······.·····.x`
+- `0x101A7C91` tablo `0x101A7C64` (8 b, 0% kanıt): `········`
+- `0x101A7C9A` tablo `0x101A7C64` (8 b, 38% kanıt): `x.····s·`
+- `0x101A7CA2` tablo `0x101A7C64` (8 b, 12% kanıt): `····,···`
+- `0x101A7CAA` tablo `0x101A7C64` (9 b, 11% kanıt): `········ `
+- `0x101A7CB4` tablo `0x101A7C64` (11 b, 18% kanıt): `f,·········`
+- `0x101A7CC0` tablo `0x101A7C64` (12 b, 8% kanıt): `··········s·`
+- `0x101ABBD7` tablo `0x101ABBCC` (7 b, 29% kanıt): `·p··p··`
+- `0x101ABBDE` tablo `0x101ABBCC` (13 b, 38% kanıt): `x·px···· ·p··`
+- `0x101ABBEC` tablo `0x101ABBCC` (28 b, 25% kanıt): `··%·.···s·····f·p·%.········`
+- `0x101ABC0A` tablo `0x101ABBCC` (3 b, 67% kanıt): `· %`
+- `0x101ABC0E` tablo `0x101ABBCC` (18 b, 28% kanıt): `%······.x· ···p···`
+- `0x101B0DDF` tablo `0x101B0DD0` (10 b, 0% kanıt): `··········`
+- `0x101B0DE9` tablo `0x101B0DD0` (6 b, 0% kanıt): `······`
+- `0x101B0DF2` tablo `0x101B0DD0` (7 b, 29% kanıt): `···· · `
+- `0x101B0DF9` tablo `0x101B0DD0` (4 b, 0% kanıt): `····`
+- `0x101B0DFE` tablo `0x101B0DD0` (12 b, 42% kanıt): `%· . ·····p·`
+- `0x101B0E0A` tablo `0x101B0DD0` (17 b, 35% kanıt): `·.f,,·····.·,····`
+- `0x101B0E1C` tablo `0x101B0DD0` (3 b, 0% kanıt): `···`
+- `0x101B0E20` tablo `0x101B0DD0` (4 b, 50% kanıt): `·· s`
+- `0x101B0E24` tablo `0x101B0DD0` (15 b, 27% kanıt): `···fs·,·····p··`
+- `0x101B0E34` tablo `0x101B0DD0` (5 b, 0% kanıt): `·····`
+- `0x101B1727` tablo `0x101B1718` (4 b, 25% kanıt): `·p··`
+- `0x101B172C` tablo `0x101B1718` (10 b, 10% kanıt): `·········.`
+- `0x101B1736` tablo `0x101B1718` (8 b, 50% kanıt): `,····ss,`
+- `0x101B1740` tablo `0x101B1718` (4 b, 25% kanıt): `p···`
+- `0x101B1746` tablo `0x101B1718` (6 b, 33% kanıt): `·.···s`
+- `0x101B174C` tablo `0x101B1718` (8 b, 50% kanıt): `····ss,,`
+- `0x101B1754` tablo `0x101B1718` (8 b, 12% kanıt): `·····s··`
+- `0x101B27C9` tablo `0x101B27BC` (7 b, 14% kanıt): `··p····`
+- `0x101B27D0` tablo `0x101B27BC` (6 b, 50% kanıt): `ss ···`
+- `0x101B27D8` tablo `0x101B27BC` (10 b, 20% kanıt): `·p·······s`
+- `0x101B27E2` tablo `0x101B27BC` (13 b, 23% kanıt): `··f,·····,···`
+- `0x101B27EF` tablo `0x101B27BC` (3 b, 0% kanıt): `···`
+- `0x101B27F3` tablo `0x101B27BC` (22 b, 27% kanıt): `····f·.fp········· x··`
+- `0x101B280A` tablo `0x101B27BC` (18 b, 11% kanıt): `x············· ···`
+- `0x101B28BB` tablo `0x101B28B0` (18 b, 22% kanıt): `.·········.0f·····`
+- `0x101B28CE` tablo `0x101B28B0` (11 b, 55% kanıt): `0f·p0··.f··`
+- `0x101B28D9` tablo `0x101B28B0` (7 b, 0% kanıt): `·······`
+- `0x101B28E0` tablo `0x101B28B0` (8 b, 25% kanıt): `·s·····x`
+- `0x101B3B81` tablo `0x101B3B68` (7 b, 29% kanıt): `p··p···`
+- `0x101B3B88` tablo `0x101B3B68` (8 b, 38% kanıt): `pp··p···`
+- `0x101B3B90` tablo `0x101B3B68` (8 b, 38% kanıt): `·s,,····`
+- `0x101B3B98` tablo `0x101B3B68` (8 b, 38% kanıt): `sp··p···`
+- `0x101B3BA0` tablo `0x101B3B68` (8 b, 25% kanıt): `·p··p···`
+- `0x101B3BA8` tablo `0x101B3B68` (8 b, 25% kanıt): `·p··p···`
+- `0x101B3BB0` tablo `0x101B3B68` (24 b, 33% kanıt): `·p·· ,,··s,  ···········`
+- `0x101B3BC8` tablo `0x101B3B68` (4 b, 50% kanıt): `·x· `
+- `0x101B3BCF` tablo `0x101B3B68` (4 b, 25% kanıt): `.···`
+- `0x101B3BD6` tablo `0x101B3B68` (8 b, 25% kanıt): `··p··p··`
+- `0x101BAB03` tablo `0x101BAAF8` (87 b, 24% kanıt): `ss ··········s··p···········0 ···p·······f,·f.··,···· ··,····p0······ p·········ss·····`
+- `0x101BAB5A` tablo `0x101BAAF8` (64 b, 19% kanıt): `··f······ss··········· ··,····p0······s··p···········0 ···p·····`
+- `0x101BAB9A` tablo `0x101BAAF8` (64 b, 19% kanıt): `······s··p···········0 ···p·······f······ss··········· ··,····px`
+- `0x101BE281` tablo `0x101BE264` (9 b, 100% kanıt): `s, %.0fpx`
+- `0x101BE28E` tablo `0x101BE264` (8 b, 38% kanıt): `·····.f,`
+- `0x101BE296` tablo `0x101BE264` (10 b, 20% kanıt): `··p0······`
+- `0x101BE2A0` tablo `0x101BE264` (10 b, 90% kanıt): `·s, %.0fpx`
+- `0x101BE2AE` tablo `0x101BE264` (8 b, 38% kanıt): `·····.f,`
+- `0x101BE2B6` tablo `0x101BE264` (10 b, 30% kanıt): ` ·p0······`
+- `0x101BE2C0` tablo `0x101BE264` (10 b, 100% kanıt): `%s, %.0fpx`
+- `0x101BE2CB` tablo `0x101BE264` (10 b, 20% kanıt): `·.··f·····`
+- `0x101BE2D5` tablo `0x101BE264` (11 b, 27% kanıt): `.%.········`
+- `0x101BE2E0` tablo `0x101BE264` (46 b, 30% kanıt): `fp···,,· x·ss···s··p······· ···0 ······· ·····`
+- `0x101BE310` tablo `0x101BE264` (14 b, 14% kanıt): `···.·······,··`
+- `0x101BE31E` tablo `0x101BE264` (11 b, 9% kanıt): `.··········`
+- `0x101BE329` tablo `0x101BE264` (10 b, 20% kanıt): `··.···x···`
+- `0x101BF09D` tablo `0x101BF094` (7 b, 14% kanıt): `····p··`
+- `0x101BF0A4` tablo `0x101BF094` (6 b, 50% kanıt): `·· ·px`
+- `0x101BF0AB` tablo `0x101BF094` (24 b, 4% kanıt): `············f···········`
+- `0x101BF0C4` tablo `0x101BF094` (4 b, 50% kanıt): `··,.`
+- `0x101C1079` tablo `0x101C1070` (7 b, 14% kanıt): `··p····`
+- `0x101C1080` tablo `0x101C1070` (20 b, 30% kanıt): `·p··· ······f, ··.··`
+- `0x101C1096` tablo `0x101C1070` (30 b, 27% kanıt): `·f··x.p·········0f·······f·.··`
+- `0x101C10B6` tablo `0x101C1070` (46 b, 11% kanıt): `·f································ ·····%· 0··`
+- `0x101C10E5` tablo `0x101C1070` (30 b, 23% kanıt): `···p0··p··s····.·······.· ····`
+- `0x101C1E5F` tablo `0x101C1E50` (7 b, 29% kanıt): `·p··p··`
+- `0x101C1E66` tablo `0x101C1E50` (4 b, 25% kanıt): `x···`
+- `0x101C1E6C` tablo `0x101C1E50` (41 b, 29% kanıt): `· ········ ····.f,,· s,·····.······· ···%`
+- `0x101C1E97` tablo `0x101C1E50` (14 b, 29% kanıt): `0 ······f····.`
+- `0x101C1EA5` tablo `0x101C1E50` (16 b, 12% kanıt): `····s·····f·····`
+- `0x101C1EB6` tablo `0x101C1E50` (11 b, 9% kanıt): `·.·········`
+- `0x101C1EC4` tablo `0x101C1E50` (6 b, 33% kanıt): `·· ··x`
+- `0x101C1ECB` tablo `0x101C1E50` (3 b, 100% kanıt): `...`
+- `0x101C1ECE` tablo `0x101C1E50` (8 b, 25% kanıt): `···p··p·`
+- `0x101C32E9` tablo `0x101C32E0` (7 b, 14% kanıt): `··p····`
+- `0x101C32F0` tablo `0x101C32E0` (15 b, 33% kanıt): `···.··,· s ····`
+- `0x101C3300` tablo `0x101C32E0` (28 b, 25% kanıt): `········p··s·.·.·····p·· ·,·`
+- `0x101C331D` tablo `0x101C32E0` (36 b, 19% kanıt): `··f·s ····· ···········s··x···s·····`
+- `0x101C3343` tablo `0x101C32E0` (5 b, 60% kanıt): `··,,f`
+- `0x101C364D` tablo `0x101C3640` (7 b, 57% kanıt): `···ss,,`
+- `0x101C3654` tablo `0x101C3640` (21 b, 19% kanıt): `···· ······f····.··f·`
+- `0x101C366A` tablo `0x101C3640` (10 b, 10% kanıt): `·······.··`
+- `0x101C3676` tablo `0x101C3640` (14 b, 21% kanıt): `·fs···p·······`
+- `0x101C3686` tablo `0x101C3640` (12 b, 17% kanıt): `·f········p·`
+- `0x101C3692` tablo `0x101C3640` (10 b, 20% kanıt): `· ···.····`
+- `0x101C369D` tablo `0x101C3640` (10 b, 40% kanıt): `··f·x· s··`
+- `0x101C36A8` tablo `0x101C3640` (4 b, 0% kanıt): `····`
+- `0x101C36AF` tablo `0x101C3640` (27 b, 11% kanıt): `.···········.· ············`
+- `0x101C4591` tablo `0x101C4588` (7 b, 14% kanıt): `··p····`
+- `0x101C459A` tablo `0x101C4588` (60 b, 22% kanıt): `··· ······p·······..·f·· ····· s··p··f·······0 ·······p·····`
+- `0x101C4CB3` tablo `0x101C4CA8` (7 b, 57% kanıt): `ss,,···`
+- `0x101C4CBA` tablo `0x101C4CA8` (8 b, 38% kanıt): `x····fs·`
+- `0x101C4CC3` tablo `0x101C4CA8` (16 b, 19% kanıt): `·p···s··p·······`
+- `0x101C4CD4` tablo `0x101C4CA8` (44 b, 30% kanıt): `··%.··, %··.··· p···s··p············ p··p···`
+- `0x101C4D00` tablo `0x101C4CA8` (37 b, 27% kanıt): `······%···fpp ············x····0 ·x.·`
+- `0x101C4FA1` tablo `0x101C4F94` (7 b, 43% kanıt): `··.··%.`
+- `0x101C4FA8` tablo `0x101C4F94` (8 b, 38% kanıt): `···.··%.`
+- `0x101C4FB0` tablo `0x101C4F94` (40 b, 32% kanıt): `·p···,,· s ····fs······fs···p··.··,·····`
+- `0x101C4FD8` tablo `0x101C4F94` (10 b, 10% kanıt): `······%···`
+- `0x101C4FE3` tablo `0x101C4F94` (4 b, 25% kanıt): `.···`
+- `0x101C555F` tablo `0x101C5554` (7 b, 29% kanıt): `·p··p··`
+- `0x101C5566` tablo `0x101C5554` (33 b, 12% kanıt): `··········.·····,· ······.·······`
+- `0x101C5589` tablo `0x101C5554` (7 b, 14% kanıt): `·····,·`
+- `0x101C5590` tablo `0x101C5554` (8 b, 50% kanıt): `··,pp,··`
+- `0x101C5BB9` tablo `0x101C5BAC` (7 b, 29% kanıt): `p··p···`
+- `0x101C5BC0` tablo `0x101C5BAC` (18 b, 22% kanıt): `·p······ ·······px`
+- `0x101C5BD4` tablo `0x101C5BAC` (14 b, 36% kanıt): `··%· ······f..`
+- `0x101C5BE3` tablo `0x101C5BAC` (9 b, 22% kanıt): `.·····.··`
+- `0x101C5BEE` tablo `0x101C5BAC` (17 b, 18% kanıt): `·····,·······s·· `
+- `0x101C5BFF` tablo `0x101C5BAC` (9 b, 0% kanıt): `·········`
+- `0x101C5C08` tablo `0x101C5BAC` (39 b, 13% kanıt): `··,····.······%····,·················.·`
+- `0x101C5CF9` tablo `0x101C5CE8` (7 b, 29% kanıt): `p··p···`
+- `0x101C5D00` tablo `0x101C5CE8` (8 b, 38% kanıt): `·s,,····`
+- `0x101C5D08` tablo `0x101C5CE8` (8 b, 50% kanıt): `ps,,····`
+- `0x101C5D10` tablo `0x101C5CE8` (42 b, 24% kanıt): `·········s,pp·%·.··,···,····.···f·········`
+- `0x101C5D3A` tablo `0x101C5CE8` (39 b, 31% kanıt): `,··· ···%·p ·· ··s·.··p·%···%.·········`
+- `0x101C5D61` tablo `0x101C5CE8` (8 b, 0% kanıt): `········`
+- `0x101C5F89` tablo `0x101C5F80` (7 b, 43% kanıt): `s,,····`
+- `0x101C5F94` tablo `0x101C5F80` (24 b, 46% kanıt): `··,··x··f,,· s,··· ·p.··`
+- `0x101C5FAE` tablo `0x101C5F80` (7 b, 14% kanıt): `·f·····`
+- `0x101C5FB6` tablo `0x101C5F80` (74 b, 27% kanıt): `·······,,· s,·········p ············x····0 ·x.···0 ·fpp···.···s···s·······`
+- `0x101C6001` tablo `0x101C5F80` (16 b, 25% kanıt): `······· p··p··· `
+- `0x101C6E71` tablo `0x101C6E60` (7 b, 29% kanıt): `p··p···`
+- `0x101C6E7A` tablo `0x101C6E60` (8 b, 38% kanıt): `·····fpx`
+- `0x101C6E83` tablo `0x101C6E60` (16 b, 31% kanıt): `·s·,········0 · `
+- `0x101C6E94` tablo `0x101C6E60` (8 b, 25% kanıt): `····p.··`
+- `0x101C6E9E` tablo `0x101C6E60` (17 b, 24% kanıt): `·f··,··········.x`
+- `0x101C6EB0` tablo `0x101C6E60` (7 b, 29% kanıt): `··x··.·`
+- `0x101C6EB8` tablo `0x101C6E60` (13 b, 8% kanıt): `·········p···`
+- `0x101C6EC5` tablo `0x101C6E60` (7 b, 0% kanıt): `·······`
+- `0x101C6ECC` tablo `0x101C6E60` (7 b, 29% kanıt): `··,·s··`
+- `0x101C6ED3` tablo `0x101C6E60` (26 b, 19% kanıt): `····f··,····f·· ······s···`
+- `0x101C6EEE` tablo `0x101C6E60` (5 b, 60% kanıt): `,· ·,`
+- `0x101C6EF4` tablo `0x101C6E60` (47 b, 23% kanıt): `···.s···p,·f·.·····f··x·····pp······ ··········`
+- `0x101C6F23` tablo `0x101C6E60` (14 b, 14% kanıt): `····f····f····`
+- `0x101C7D55` tablo `0x101C7D48` (7 b, 57% kanıt): `···ss,,`
+- `0x101C7D5C` tablo `0x101C7D48` (7 b, 14% kanıt): `····s··`
+- `0x101C7D64` tablo `0x101C7D48` (20 b, 20% kanıt): `····.·········x,··%·`
+- `0x101C7D7B` tablo `0x101C7D48` (4 b, 50% kanıt): `·x.·`
+- `0x101C7D81` tablo `0x101C7D48` (3 b, 0% kanıt): `···`
+- `0x101C7D85` tablo `0x101C7D48` (8 b, 12% kanıt): `··f·····`
+- `0x101CAC7D` tablo `0x101CAC70` (7 b, 57% kanıt): `···ss,,`
+- `0x101CAC84` tablo `0x101CAC70` (8 b, 25% kanıt): `s····s··`
+- `0x101CAC8C` tablo `0x101CAC70` (39 b, 23% kanıt): `·····.····,.·· ·%·····0··.·· .·········`
+- `0x101CACB3` tablo `0x101CAC70` (12 b, 33% kanıt): `·p,·····,··,`
+- `0x101CCEAF` tablo `0x101CCEA0` (7 b, 29% kanıt): `·p··p··`
+- `0x101CCEB6` tablo `0x101CCEA0` (8 b, 50% kanıt): `····,pp,`
+- `0x101CCEBE` tablo `0x101CCEA0` (4 b, 75% kanıt): ` ·px`
+- `0x101CCEC6` tablo `0x101CCEA0` (8 b, 12% kanıt): `······.·`
+- `0x101CCECE` tablo `0x101CCEA0` (8 b, 0% kanıt): `········`
+- `0x101CCED7` tablo `0x101CCEA0` (9 b, 33% kanıt): `...······`
+- `0x101CCEE0` tablo `0x101CCEA0` (18 b, 22% kanıt): `······%.········px`
+- `0x101CEE7F` tablo `0x101CEE74` (7 b, 29% kanıt): `·p··p··`
+- `0x101CEE86` tablo `0x101CEE74` (50 b, 28% kanıt): `x· 0··p··········0 ···s··f.······x······x·····%.·f`
+- `0x101CEEBA` tablo `0x101CEE74` (21 b, 19% kanıt): `·········,····p0····x`
+- `0x101CEED0` tablo `0x101CEE74` (11 b, 18% kanıt): `········ .·`
+- `0x101CEEDB` tablo `0x101CEE74` (33 b, 18% kanıt): `····f··%···%········f····f····p··`
+- `0x101CEFD3` tablo `0x101CEFC8` (7 b, 57% kanıt): `ss,,···`
+- `0x101CEFDA` tablo `0x101CEFC8` (54 b, 30% kanıt): `·ss,,·.···p··········0 ···s··f.······x······x·····%.·f`
+- `0x101CF012` tablo `0x101CEFC8` (37 b, 11% kanıt): `·········,····p0······ ··············`
+- `0x101CF039` tablo `0x101CEFC8` (4 b, 0% kanıt): `····`
+- `0x101CF03E` tablo `0x101CEFC8` (25 b, 24% kanıt): `·s··fpp············x· ···`
+- `0x101D196F` tablo `0x101D1960` (7 b, 29% kanıt): `·p··p··`
+- `0x101D1976` tablo `0x101D1960` (26 b, 27% kanıt): ` ········· ····,,······.0f`
+- `0x101D1990` tablo `0x101D1960` (12 b, 17% kanıt): `······ ·.···`
+- `0x101D199C` tablo `0x101D1960` (8 b, 12% kanıt): `·····.··`
+- `0x101D19A8` tablo `0x101D1960` (5 b, 20% kanıt): `····%`
+- `0x101D19AD` tablo `0x101D1960` (8 b, 12% kanıt): `····.···`
+- `0x101D19B6` tablo `0x101D1960` (3 b, 33% kanıt): `·· `
+- `0x101D1A49` tablo `0x101D1A40` (7 b, 43% kanıt): `s,,····`
+- `0x101D1A52` tablo `0x101D1A40` (37 b, 8% kanıt): `·············· ··········ss··········`
+- `0x101D1A78` tablo `0x101D1A40` (4 b, 0% kanıt): `····`
+- `0x101D1BC7` tablo `0x101D1BBC` (7 b, 43% kanıt): `····ss,`
+- `0x101D1BCE` tablo `0x101D1BBC` (30 b, 17% kanıt): `·············.·p·f·········. ·`
+- `0x101D1BEC` tablo `0x101D1BBC` (27 b, 30% kanıt): `s, ··s ····f·······f······x`
+- `0x101D1CA1` tablo `0x101D1C94` (7 b, 43% kanıt): `s,,····`
+- `0x101D1CA8` tablo `0x101D1C94` (37 b, 22% kanıt): `·p······.······.···········ss ·· ···%`
+- `0x101D1CCD` tablo `0x101D1C94` (8 b, 12% kanıt): `·x······`
+- `0x101D1CD6` tablo `0x101D1C94` (5 b, 0% kanıt): `·····`
+- `0x101D1CDC` tablo `0x101D1C94` (8 b, 12% kanıt): `····p···`
+- `0x101D1CE4` tablo `0x101D1C94` (12 b, 8% kanıt): `···········f`
+- `0x101D2097` tablo `0x101D208C` (7 b, 43% kanıt): `····ss,`
+- `0x101D209E` tablo `0x101D208C` (27 b, 26% kanıt): ` ······· ·p····· ··s ····· `
+- `0x101D20BA` tablo `0x101D208C` (23 b, 17% kanıt): `x.·············· ····· `
+- `0x101D20D2` tablo `0x101D208C` (10 b, 30% kanıt): `0·s··· ···`
+- `0x101D20DE` tablo `0x101D208C` (13 b, 8% kanıt): `········ ····`
+- `0x101D2C67` tablo `0x101D2C54` (32 b, 25% kanıt): `·s······· ···x··0 ····· ··s ····`
+- `0x101D2C88` tablo `0x101D2C54` (4 b, 25% kanıt): `·f··`
+- `0x101D2C8C` tablo `0x101D2C54` (16 b, 19% kanıt): `···0 ······· ···`
+- `0x101D2C9C` tablo `0x101D2C54` (16 b, 19% kanıt): `···0 ······· ···`
+- `0x101D2CAC` tablo `0x101D2C54` (16 b, 19% kanıt): `···0 ······· ···`
+- `0x101D2CBC` tablo `0x101D2C54` (8 b, 12% kanıt): `·····p··`
+- `0x101D2CC4` tablo `0x101D2C54` (8 b, 12% kanıt): `·····p··`
+- `0x101D3A09` tablo `0x101D39FF` (16 b, 19% kanıt): `·%···s·,········`
+- `0x101D3A1A` tablo `0x101D39FF` (47 b, 23% kanıt): `··p···.···%··· ···········.··.·s····%·p··.·· ··`
+- `0x101D3A4A` tablo `0x101D39FF` (4 b, 25% kanıt): `·s··`
+- `0x101D3A4F` tablo `0x101D39FF` (43 b, 19% kanıt): `s,···f·%····p·······%·· ················,··`
+- `0x101D3A7B` tablo `0x101D39FF` (126 b, 23% kanıt): `····,·0····p·······%··f·p· ···0x·······.···············0···s·,%%···s·,·····s·,······· ···x··x············%.······%.···.··%.···`
+- `0x101D3AFA` tablo `0x101D39FF` (402 b, 15% kanıt): `··%.······%.········ ······· ···············································································s···%···s·,······· 0··p··················f··········x····f········f·····················s···%···s·,····%s··p··p········,,··s,··x······.··· ··.f,,·.···p··············0···· ·············%p··0················x················p···········,······· ·····s·,·····s·,%·p····p·,p····p··p····p······f·.f·`
+- `0x101D3C8E` tablo `0x101D39FF` (8 b, 25% kanıt): `·f··,···`
+- `0x101D3C97` tablo `0x101D39FF` (49 b, 27% kanıt): `···, %··f·p·········.····p··s·.·····pp·······x··x`
+- `0x101D3CC9` tablo `0x101D39FF` (56 b, 9% kanıt): `····· ··s··s······················p············ ········`
+- `0x101D3D02` tablo `0x101D39FF` (6 b, 0% kanıt): `······`
+- `0x101D4EA7` tablo `0x101D4E94` (7 b, 43% kanıt): `····ss,`
+- `0x101D4EAE` tablo `0x101D4E94` (8 b, 38% kanıt): `·····ss,`
+- `0x101D4EB6` tablo `0x101D4E94` (8 b, 50% kanıt): `,····ss,`
+- `0x101D4EBE` tablo `0x101D4E94` (3 b, 0% kanıt): `···`
+- `0x101D4EC2` tablo `0x101D4E94` (19 b, 16% kanıt): `······.···%··x·····`
+- `0x101D4ED6` tablo `0x101D4E94` (13 b, 23% kanıt): `·····ss·····p`
+- `0x101D4EE6` tablo `0x101D4E94` (9 b, 22% kanıt): `······x·x`
+- `0x101D4EF0` tablo `0x101D4E94` (9 b, 33% kanıt): `·· ···%· `
+- `0x101D4EF9` tablo `0x101D4E94` (7 b, 0% kanıt): `·······`
+- `0x101D4F03` tablo `0x101D4E94` (12 b, 25% kanıt): `s·····s··s··`
+- `0x101D7613` tablo `0x101D7604` (9 b, 56% kanıt): `ss,,·.···`
+- `0x101D761D` tablo `0x101D7604` (9 b, 11% kanıt): `··x······`
+- `0x101D7627` tablo `0x101D7604` (8 b, 25% kanıt): `·.···.··`
+- `0x101D762F` tablo `0x101D7604` (3 b, 100% kanıt): `...`
+- `0x101D7633` tablo `0x101D7604` (3 b, 100% kanıt): `...`
+- `0x101D763A` tablo `0x101D7604` (16 b, 25% kanıt): `····%.····· ·,··`
+- `0x101D764B` tablo `0x101D7604` (11 b, 18% kanıt): `···%· ·····`
+- `0x101D7657` tablo `0x101D7604` (57 b, 42% kanıt): `.·sfpp···p···p··f···,··xxss ·····ss, %.xx······%.········`
+- `0x101D7696` tablo `0x101D7604` (3 b, 33% kanıt): `%··`
+- `0x101D769A` tablo `0x101D7604` (4 b, 0% kanıt): `····`
+- `0x101D82DD` tablo `0x101D82CC` (7 b, 14% kanıt): `····p··`
+- `0x101D82E4` tablo `0x101D82CC` (8 b, 50% kanıt): `····ss,,`
+- `0x101D82EC` tablo `0x101D82CC` (8 b, 25% kanıt): `s····s··`
+- `0x101D82F4` tablo `0x101D82CC` (8 b, 50% kanıt): `····ss,,`
+- `0x101D82FC` tablo `0x101D82CC` (8 b, 25% kanıt): `s····s··`
+- `0x101D8304` tablo `0x101D82CC` (19 b, 47% kanıt): `·· ·p0··p··0 ·, %··`
+- `0x101D8318` tablo `0x101D82CC` (12 b, 33% kanıt): `·p0·····s··p`
+- `0x101D83B1` tablo `0x101D839C` (7 b, 43% kanıt): `s,,····`
+- `0x101D83B8` tablo `0x101D839C` (88 b, 28% kanıt): `·p···,,· .··s,·fss··p···s··p···.···p······,····0 ····.x········f···,····p0·.············`
+- `0x101D8410` tablo `0x101D839C` (8 b, 50% kanıt): `sp·,··,·`
+- `0x101D8418` tablo `0x101D839C` (88 b, 28% kanıt): `·p···,,· .··s,·fss··p···s··p···.···p······,····0 ····.x········f···,····p0·.············`
+- `0x101D8470` tablo `0x101D839C` (8 b, 50% kanıt): `sp·,··,·`
+- `0x101D8478` tablo `0x101D839C` (32 b, 25% kanıt): `····s···ss,····x·······f·p··p···`
+- `0x101D8498` tablo `0x101D839C` (7 b, 43% kanıt): `··, %··`
+- `0x101D84A0` tablo `0x101D839C` (9 b, 33% kanıt): `p·····,·.`
+- `0x101D84A9` tablo `0x101D839C` (4 b, 0% kanıt): `····`
+- `0x101DA425` tablo `0x101DA414` (7 b, 14% kanıt): `····p··`
+- `0x101DA42C` tablo `0x101DA414` (12 b, 25% kanıt): `··x······.·f`
+- `0x101DA439` tablo `0x101DA414` (7 b, 0% kanıt): `·······`
+- `0x101DA441` tablo `0x101DA414` (6 b, 17% kanıt): `····.·`
+- `0x101DA447` tablo `0x101DA414` (4 b, 25% kanıt): `···0`
+- `0x101DA44B` tablo `0x101DA414` (3 b, 0% kanıt): `···`
+- `0x101DA44E` tablo `0x101DA414` (4 b, 25% kanıt): ` ···`
+- `0x101DA452` tablo `0x101DA414` (20 b, 10% kanıt): `···,,···············`
+- `0x101DD3CB` tablo `0x101DD3C0` (19 b, 37% kanıt): `ss,,··s,,··········`
+- `0x101DD3DE` tablo `0x101DD3C0` (8 b, 38% kanıt): `··pp·,··`
+- `0x101DD3E6` tablo `0x101DD3C0` (8 b, 50% kanıt): `····,pp,`
+- `0x101DE60D` tablo `0x101DE5FC` (7 b, 57% kanıt): `···ss,,`
+- `0x101DE614` tablo `0x101DE5FC` (8 b, 25% kanıt): `s····s··`
+- `0x101DE61C` tablo `0x101DE5FC` (8 b, 38% kanıt): `···f·.f·`
+- `0x101DE626` tablo `0x101DE5FC` (10 b, 40% kanıt): `·f··· %.··`
+- `0x101DE634` tablo `0x101DE5FC` (6 b, 17% kanıt): `·····f`
+- `0x101DE63A` tablo `0x101DE5FC` (4 b, 75% kanıt): `· x `
+- `0x101DE63E` tablo `0x101DE5FC` (4 b, 0% kanıt): `····`
+- `0x101DE643` tablo `0x101DE5FC` (7 b, 14% kanıt): `····f··`
+- `0x101DED97` tablo `0x101DED88` (7 b, 29% kanıt): `·p··p··`
+- `0x101DED9E` tablo `0x101DED88` (8 b, 50% kanıt): `····,pp,`
+- `0x101DEDA6` tablo `0x101DED88` (14 b, 36% kanıt): `x·p0··p····.··`
+- `0x101DEDB6` tablo `0x101DED88` (20 b, 20% kanıt): `·f·s,····· ·········`
+- `0x101DEDCA` tablo `0x101DED88` (33 b, 21% kanıt): `·.··%.·······f········ ··.··,····`
+- `0x101DEDEB` tablo `0x101DED88` (4 b, 25% kanıt): `·f··`
+- `0x101DFC5B` tablo `0x101DFC4C` (7 b, 57% kanıt): `ss,,···`
+- `0x101DFC62` tablo `0x101DFC4C` (50 b, 24% kanıt): `x····fs···· ,········0 ···s ·········x·······f·.··`
+- `0x101DFC96` tablo `0x101DFC4C` (19 b, 16% kanıt): `·f············· ,··`
+- `0x101DFCAC` tablo `0x101DFC4C` (21 b, 29% kanıt): `···f····s· ···0···0f·`
+- `0x101DFCC2` tablo `0x101DFC4C` (7 b, 14% kanıt): `····· ·`
+- `0x101DFCC9` tablo `0x101DFC4C` (28 b, 14% kanıt): `·····,· ···· ···········p···`
+- `0x101E028B` tablo `0x101E027C` (17 b, 12% kanıt): `············0 ···`
+- `0x101E029D` tablo `0x101E027C` (10 b, 20% kanıt): `··.····%··`
+- `0x101E02A8` tablo `0x101E027C` (4 b, 50% kanıt): ` · ·`
+- `0x101E02AC` tablo `0x101E027C` (6 b, 50% kanıt): `··x·sx`
+- `0x101E02B3` tablo `0x101E027C` (3 b, 0% kanıt): `···`
+- `0x101E02B8` tablo `0x101E027C` (4 b, 25% kanıt): `··,·`
+- `0x101E12C5` tablo `0x101E12B0` (7 b, 14% kanıt): `····p··`
+- `0x101E12CC` tablo `0x101E12B0` (8 b, 12% kanıt): `·····p··`
+- `0x101E12D4` tablo `0x101E12B0` (8 b, 50% kanıt): `··,·pp·,`
+- `0x101E12DC` tablo `0x101E12B0` (16 b, 12% kanıt): `········x··x····`
+- `0x101E12EC` tablo `0x101E12B0` (4 b, 25% kanıt): `·f··`
+- `0x101E12F0` tablo `0x101E12B0` (4 b, 25% kanıt): `·x··`
+- `0x101E12FA` tablo `0x101E12B0` (6 b, 50% kanıt): `·pp,··`
+- `0x101E1304` tablo `0x101E12B0` (9 b, 11% kanıt): `········f`
+- `0x101E130E` tablo `0x101E12B0` (16 b, 6% kanıt): `·············,··`
+- `0x101E9765` tablo `0x101E975C` (88 b, 26% kanıt): `·s·,%s···········s·,%····s·,·······,%.····· ·············s·,·····s·,%····s,,.····s······`
+- `0x101E97BE` tablo `0x101E975C` (23 b, 9% kanıt): `··········,·····s······`
+- `0x101E97D6` tablo `0x101E975C` (149 b, 26% kanıt): `s·,%····s,,··p··s·,.····ss,··.··s·,·····s·······s·,·····s·················,·····s···············s·,%····s·,··p··s·,%···ps,,·····s·,·······,·····s····`
+- `0x101E986C` tablo `0x101E975C` (249 b, 24% kanıt): `·····%····················s· ·······,%··p·s·,·.···s·s·······,···p·s·,·.···s·s·······,·····s·,·.···s·f·······,.····s·,·.···s·········,·····s·,·.·············,·····s·,·.···s· ·······,··p··s·,·.···s·,·······,·····s·,·.···s·,······· ·····s·,·.···s·,····`
+- `0x101E9965` tablo `0x101E975C` (11 b, 18% kanıt): `··· ·····s·`
+- `0x10242BDB` tablo `0x10242BD2` (61 b, 23% kanıt): `······%····s··%·······%·······%····s0·%%······%·······%%···s0`
+- `0x10242C19` tablo `0x10242BD2` (194 b, 37% kanıt): `%%······%··%····%%···s0·%%······%·······%%···s0·%%····f·%·····f·%%···s00%%····s·%·······%%···s0·%%······%·······%%···s0·%%······%·····,·%%···s0·%%x··· ·%····· ·%%x··s0·%%x··· ·%····· ·%%x··s0·%%`
+- `0x10242CDC` tablo `0x10242BD2` (15 b, 27% kanıt): ` ····%·······%%`
+- `0x10242CEC` tablo `0x10242BD2` (7 b, 57% kanıt): `··s0·%%`
+- `0x10242CF4` tablo `0x10242BD2` (473 b, 32% kanıt): `·····%·······%%···s0·%%······%·······%%···s0·%%······%·······%%···s0·%%······%·······%%···s0·%%······%·······%%···s0·%%······%·······%%···s0·%%······%·······%%···s0·%%······%·······%%0··s0·%%0·····%·······%%0··s0·%%······%·······%%···s0·%%······%·······%%···s0·%%····p %·····p·%%···s0·%%····p·%·····p·%%···s0·%%····p·%·····p·%%···s0·%%····p·%·····p·%%···s0·%%······%·······%%···s0·%%······%·······%%···s0·%%······%·······%%···s0·%%.·····%·······%%.··s0·%%·p···s%·······%%··`
+
+**Kanıt-karakter görünürlüğü:** 1925/7523 pozisyon (%25.6)
+
+## Kullanıcı örneği 0x10186F6F
+V489 bu VA'yı yanlış dosyadan üretmişti. Doğru dosyada 0x10186F6F = .data+0xCF6F — V490 taranan aile penceresi dışında; kayıt listesindeki tablo pool'arının dışında yer alır (aile penceresi 0xD000, bu adres 0xCF6F = pencere içi son bölge). Doğru karşılığı yukarıdaki `0x1018xxxx` kayıtlarında aranmalıdır (etiket tabanlı değil, veri tabanlı).

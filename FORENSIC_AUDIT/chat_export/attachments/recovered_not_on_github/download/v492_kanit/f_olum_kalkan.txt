@@ -1,0 +1,21 @@
+21:18:31.865 [T0D3C] BANNER ZBX kalkan V491 (V490'dan fark: park=acik — temiz modda A10/A18 de kurulur) (A9 temiz-PEB · A10 tam ölüm-parkı · A11 EIP-izleyici · A12 ImGui-form-tarayıcı · A13 havuz-dökümcü · A14 cfg-bahçe · A6 VEH · refcount + watchdog; inline kancalar stealth=1 kancalar=0 park=1) — pid=1800 kalkan=000B0000..00000000 host=000B0000..00158000
+21:18:31.871 [T0D3C] A2-cfg park=acik (A10 olum-parki (12 kanca) + A18 anti-antidebug temiz modda DA kurulur (V491 duzeltmesi — 3-4 sn olumun kapanisi))
+21:18:31.871 [T0D3C] A2-cfg kancalar=kapali (log/izleme kancalari YOK — park=acik ise olum-parki YINE kurulur (V491))
+21:18:31.874 [T0D3C] KANCA kernel32.dll!ExitProcess kuruldu fonk=762B58F0 tramp=03420000 guard=741A5230
+21:18:31.874 [T0D3C] KANCA kernel32.dll!TerminateProcess kuruldu fonk=762AF420 tramp=03430000 guard=741A5360
+21:18:31.875 [T0D3C] KANCA ntdll.dll!NtTerminateProcess kuruldu fonk=771C2030 tramp=03440000 guard=741A5470
+21:18:31.875 [T0D3C] KANCA kernel32.dll!RaiseFailFastException kuruldu fonk=74AEA330 tramp=03450000 guard=741A5A20
+21:18:31.876 [T0D3C] KANCA ntdll.dll!RtlExitUserProcess kuruldu fonk=771A1340 tramp=03460000 guard=741A59C0
+21:18:31.876 [T0D3C] KANCA ntdll.dll!RtlReportSilentProcessExit kuruldu fonk=771A1410 tramp=04B70000 guard=741A5960
+21:18:31.876 [T0D3C] KANCA kernel32.dll!FatalAppExitA: yonlendirme 762C44E0 -> 74AE6340 (gercek islev orada)
+21:18:31.877 [T0D3C] KANCA kernel32.dll!FatalAppExitA kuruldu fonk=74AE6340 tramp=04B80000 guard=741A5900
+21:18:31.878 [T0D3C] KANCA ntdll.dll!NtRaiseHardError kuruldu fonk=771C3380 tramp=04B90000 guard=741A58B0
+21:18:31.878 [T0D3C] KANCA ucrtbase.dll!abort kuruldu fonk=74E0E6A0 tramp=04BA0000 guard=741A5860
+21:18:31.880 [T0D3C] KANCA msvcrt.dll!abort kuruldu fonk=76F4B750 tramp=04BB0000 guard=741A5860
+21:18:31.880 [T0D3C] KANCA ntdll.dll!NtSetInformationThread kuruldu fonk=771C1E20 tramp=04BC0000 guard=741A22E0
+21:18:31.881 [T0D3C] KANCA ntdll.dll!NtQueryInformationProcess kuruldu fonk=771C1EE0 tramp=04BD0000 guard=741A2240
+21:18:31.881 [T0D3C] A10 tam olum-parki kuruldu (12 kanca) — kullanici emri: olum yollari  kontrol
+21:18:31.881 [T0D3C] A18 anti-anti-debug kancalari kuruldu: NtSetInformationThread(ThreadHide yut) + NtQueryInformationProcess(debug-sinif sifirla) — VMP 3.5.1 loader.cc:1810-1830 kontrolleri artik kalkan elinde
+21:18:31.882 [T0D3C] KANCA kancalar=kapali + park=acik (V491 DUZELTMESI) — olum-parki (A10+A18) KURULDU; log/izleme kancalari YOK → Themida'ya gorunen TEK kanca blogu: olum-parki. VEH + bahce + A12 tarayici + A13 havuz aktif
+21:18:36.906 [T0D3C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+21:18:41.998 [T0D3C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=1 iptal=1 gecilen=0 karaRva=1

@@ -1,0 +1,621 @@
+Kısa cevap: **Doğru yol “checksum’ı atlatıp DLL’i Unicorn’da çalıştırmak” değil.** Bu iki DLL’de paket katmanı zaten statik olarak açılmış. Bundan sonra asıl iş **VMProtect sanallaştırmasını çözmek, import/OEP/TLS bilgisini kurtarmak ve uygulama seviyesi şifreli payload’ı açmak**.
+
+Benim bağımsız kontrolümde de şu doğrulandı:
+
+- İki DLL’de de 4 LZMA akışı temiz şekilde decode edildi.
+- Çözülen `.text / .rdata / .data / .UzA0 veya .retard0` baytları, repodaki `UNPACKED.dll` bölümleriyle birebir aynı.
+- Yani **“PACK katmanı %100 açıldı” iddiası doğru.**
+- Ama **“DLL %100 tersine çevrildi” doğru değil.** VM, import koruması, TLS, OEP ve şifreli uygulama verisi hâlâ ayrı problem.
+
+---
+
+## 1. VMP 3.9.4 ile paketlenmiş bir DLL nasıl tersine çevrilir?
+
+VMProtect’i tek katman gibi düşünmemek lazım. Genelde şu katmanlar vardır:
+
+```text
+PE dosyası
+│
+├─ 1. Pack / LZMA katmanı
+│    .text, .rdata, .data, VM bölümü sıkıştırılmış/şifreli paket içinde.
+│
+├─ 2. Loader / runtime stub
+│    Bölümleri açar, import çözer, TLS kurar, anti-debug / integrity kontrolü yapar.
+│
+├─ 3. Mutation
+│    Native x86 koduna junk, sahte akış, opaque predicate, bozuk CFG ekler.
+│
+├─ 4. Virtualization
+│    Kritik fonksiyonlar native x86 olmaktan çıkar, VMP bytecode + handler VM’ine dönüşür.
+│
+├─ 5. Import protection
+│    Gerçek API çağrıları IAT üzerinden değil, VM/stub/çözücü üzerinden yapılır.
+│
+├─ 6. Memory protection / integrity
+│    Çalışma anında bellek imajını doğrular. Değişiklik görürse “File corrupted” verir.
+│
+└─ 7. Uygulama seviyesi ek şifreleme
+     Örneğin Singularity’deki 657 KB yüksek entropili blob.
+```
+
+Doğru tersine mühendislik sırası şudur:
+
+```text
+1. Statik unpack
+2. Analiz imajı oluşturma
+3. VM girişlerini ve handler yapısını çıkarma
+4. Hedefli devirtualizasyon
+5. Import / OEP / TLS kurtarma
+6. Uygulama payload şifresini çözme
+7. Doğrulama
+```
+
+---
+
+## 2. Bu iki DLL için şu an nerede duruluyor?
+
+### Singularity_final.dll
+
+Statik olarak açılanlar:
+
+- `.text`
+- `.rdata`
+- `.data`
+- `.UzA0`
+
+Ama hâlâ çözülmemiş ana problemler:
+
+- VMProtect sanallaştırması
+- gerçek import çözümlemesi
+- TLS callback kurulumu
+- gerçek OEP
+- `.rdata` içindeki yaklaşık **657 KB yüksek entropili blob**
+- anahtar üreten / payload açan VM’li fonksiyon
+
+Singularity’de görülen yüksek entropili blob, basit XOR veya düz string gibi değil. Büyük ihtimalle uygulama seviyesi şifreli veri. Bunu açmak için rastgele anahtar denemek değil, **şifreyi çözen fonksiyonu bulup devirt etmek** gerekir.
+
+### metin2-mobware-v3.dll
+
+Statik olarak açılanlar:
+
+- `.text`
+- `.rdata`
+- `.data`
+- `.retard0`
+
+Hâlâ çözülmemiş ana problemler:
+
+- VMProtect sanallaştırması
+- import koruması
+- TLS / loader kurulumu
+- gerçek OEP
+- VM’li fonksiyonların semantiği
+
+Mobware tarafında bazı “şifreli” sanılan bölgeler aslında düz veri olabilir. Örneğin float64 koordinat tabloları yüksek entropili görünebilir. Her yüksek entropili bölgeye “şifreli” demek doğru değil.
+
+---
+
+## 3. “VMP 3.9.4 ile paketlenseydi” genel çözüm reçetesi
+
+### Senaryo A: Sadece “Pack the Output File” açıksa
+
+Bu en kolay senaryo.
+
+Yol:
+
+1. PE bölüm tablosunu incele.
+2. `RawSize = 0`, `VirtualSize > 0` bölümleri bul.
+3. Paket bölümünde LZMA props / stream tablosu ara.
+4. Akışları decode et.
+5. Çözülen veriyi doğru RVA’lara yerleştir.
+6. OEP ve IAT’yi kurtarmaya çalış.
+
+Bu iki DLL’de bu aşama zaten büyük ölçüde yapılmış.
+
+Sonuç:
+
+```text
+PACK çözüldü.
+Ama bu sadece “sıkıştırma kabuğu açıldı” demek.
+```
+
+---
+
+### Senaryo B: Pack + Mutation varsa
+
+Mutation, kodu tamamen sanallaştırmaz ama analiz etmeyi zorlaştırır.
+
+Yapılacaklar:
+
+1. Junk instruction temizliği.
+2. Opaque predicate tespiti.
+3. Sahte jump / call ayıklama.
+4. Gerçek CFG çıkarma.
+5. Fonksiyon sınırlarını yeniden belirleme.
+6. Ghidra/IDA’da yanlış disassembly’yi düzeltme.
+
+Bu aşamada amaç:
+
+```text
+Native x86 fonksiyonları tekrar okunabilir hale getirmek.
+```
+
+---
+
+### Senaryo C: Pack + Virtualization varsa
+
+Asıl zor kısım burası.
+
+VMProtect’te kritik fonksiyonlar artık normal x86 değildir. Şuna dönüşür:
+
+```text
+VM entry stub
+→ VM context init
+→ bytecode okuyucu
+→ handler dispatch
+→ handler’lar
+→ VM exit
+```
+
+Doğru yol:
+
+1. `.text` içindeki VM girişlerini bul.
+2. Her girişin hangi VM context’ini kurduğunu çıkar.
+3. Handler tablosunu / dispatch yapısını bul.
+4. Bytecode akışını trace et.
+5. Handler’ları semantik olarak sınıflandır:
+   - load register
+   - store register
+   - add/sub/xor/and/or
+   - shift/rotate
+   - read memory
+   - write memory
+   - call
+   - jump/branch
+   - flag üretimi
+   - VM exit
+6. Bytecode’u IR’a lift et.
+7. IR’ı sadeleştir.
+8. Tekrar x86 veya okunabilir pseudocode üret.
+
+Burada kritik nokta şu:
+
+> VMProtect 3.9.4 handler tabloları evrensel değildir. Dosyaya, VM instance’ına, koruma ayarlarına ve randomizasyona göre değişir.
+
+Bu yüzden “bir kere handler tablosu buldum, bütün VMP 3.9.4 dosyalarına uygularım” doğru değildir.
+
+Elinizde VMProtect 3.5.1 kaynakları veya 3.9.4 üretici binary’si varsa bunlar **semantik referans** olarak kullanılabilir. Ama doğrudan kopyala-yapıştır handler tablosu Usually işe yaramaz.
+
+---
+
+### Senaryo D: Import protection varsa
+
+Statik import tablosu çoğu zaman iskelettir.
+
+Bu iki DLL’de de öyle:
+
+- Singularity: 20 DLL / 30 import gibi iskelet.
+- mobware: 15 DLL / 27 import gibi iskelet.
+
+Gerçek API çağrıları runtime’da çözülür veya VM stub’ları üzerinden yapılır.
+
+Doğru yol:
+
+1. Statik import iskeletini gerçek import sanma.
+2. `GetProcAddress`, `LdrGetProcedureAddress`, `LoadLibrary`, export walker ve VM import stub’larını trace et.
+3. Hangi API’nin hangi fonksiyon tarafından çağrıldığını çıkar.
+4. Gerekirse izole Windows VM’de runtime dump al.
+5. Dump sonrası IAT yeniden kur.
+6. Ghidra/IDA’da API etiketlerini uygula.
+
+Burada amaç DLL’i oyun içinde çalıştırmak değil, **analiz için import haritası çıkarmak** olmalı.
+
+---
+
+### Senaryo E: Memory protection / “File corrupted” varsa
+
+Bu nokta V372’de en çok yanlış yorumlanan yer.
+
+VMProtect’in Memory Protection seçeneği, OEP’e geçmeden önce bellekteki yazılabilir olmayan bölümlerin bütünlüğünü kontrol edebilir. İhlal varsa mesaj gösterip akışı durdurabilir. VMProtect dokümantasyonu bu seçeneği böyle tanımlıyor: [1](https://vmpsoft.com/vmprotect/user-manual/working-with-vmprotect/).
+
+Ama emülatörde bu mesajı almak şu anlama gelmez:
+
+```text
+“Dosya kesin cracklenmiş.”
+```
+
+Çünkü emülatör zaten şunları yapıyor olabilir:
+
+- sahte ntdll kuruyordur,
+- IAT’yi farklı dolduruyordur,
+- TEB/PEB/LDR sahte olabilir,
+- `.UzA0` önceden enjekte edilmiş olabilir,
+- segment register davranışı değiştirilmiş olabilir,
+- syscall numaraları yanlış olabilir,
+- SEH/VEH dispatch yanlış olabilir.
+
+Bu durumda integrity hatası **dosya bozuk olduğu için değil, ortam sadakatsiz olduğu için** de oluşabilir.
+
+Doğru yaklaşım:
+
+```text
+“File corrupted” = integrity gate tetiklendi.
+Kök neden henüz ayrıştırılmadı.
+```
+
+Analiz için bu gate’i bypass etmek şart değildir. Statik unpack zaten yapılmışsa, asıl iş VM ve payload tarafındadır.
+
+---
+
+## 4. V372 neden ana çözüm yolu olmamalı?
+
+V372’nin yaptığı şey özünde şu:
+
+```text
+Windows loader + ntdll + SEH + VEH + WoW64 + Heaven’s Gate + syscall + integrity
+hepsini Unicorn içinde taklit etmeye çalışmak.
+```
+
+Bu çok büyük bir sadakat problemi. Küçük bir hata bile tamamen yanlış sonuç üretebilir.
+
+Somut sorunlar:
+
+### 4.1 Sentetik SSN tablosu yanlış
+
+V372’de `NtRaiseHardError` için `0xD8` kullanılmış. Ama bu gerçek Win7 SP1 x86 SSN’i değil. Repodaki j00ru tablosuna göre gerçek değer:
+
+```text
+NtRaiseHardError = 0x110
+NtRaiseException = 0x10F
+NtContinue     = 0x3C
+```
+
+V372’deki `0xD8`, sentetik alfabetik indeks.
+
+Bu yüzden:
+
+```text
+“Loader gerçek Win7 SSN’iyle eşleşti”
+```
+
+yorumu yanlış.
+
+---
+
+### 4.2 “106 syscall taraması” kesin davranış parmak izi değil
+
+Aynı argümanlarla ardışık SSN çağrıları görülüyor. Bu, gerçek bir davranış araması olabilir ama mevcut sahte ntdll ve yanlış SSN tablosu nedeniyle kesin değildir.
+
+Daha basit açıklama:
+
+```text
+Loader veya emülatör stub dizisinde yürüyor.
+```
+
+Bu gözlemi “davranış parmak izi çözüldü” diye kesinleştirmek erken.
+
+---
+
+### 4.3 SEH/VEH motoru hâlâ kritik düzeyde hassas
+
+Windows x86 istisna sevkiyatı basit değildir:
+
+- `CONTEXT` doğru kurulmalı.
+- `EXCEPTION_RECORD` doğru olmalı.
+- VEH ve SEH sırası doğru olmalı.
+- handler argümanları doğru olmalı.
+- handler dönüşünde stack temizliği doğru olmalı.
+- `NtContinue` / `RtlUnwind` / `KiUserExceptionDispatcher` normal API gibi düşünülmemeli.
+- `int3`, `int 0x2D`, `#GP`, `#PF` farklı semantiklere sahip.
+
+V372’de argüman sırası hataları düzeltilmiş olsa da bu, motorun tamamen doğru olduğu anlamına gelmez.
+
+---
+
+### 4.4 `.UzA0` enjeksiyonu gözlemi kirletir
+
+V372, statik unpack edilmiş `.UzA0` içeriğini koşu başlamadan belleğe yazıyor. Bu, handler’ın canlı çalışmasını sağlayabilir ama aynı zamanda:
+
+- integrity kontrolünü etkileyebilir,
+- loader’ın normal init akışını değiştirebilir,
+- “gerçek runtime davranışı” iddiasını zayıflatır.
+
+Bu bir deneydir, temiz çözüm değildir.
+
+---
+
+### 4.5 DOS stub / `pop ds` / `#GP` yorumu fazla kesin
+
+`0x10000041` civarında DOS stub bölgesine düşülmesi ve `#GP` alınması, “VMP’nin klasik istisna tetikleyicisi kesin çözüldü” demek için yeterli değil.
+
+Bu, kontrol akışı bozulduktan sonra header/DOS stub bölgesine savrulma da olabilir.
+
+---
+
+## 5. Peki doğru V373 planı ne olmalı?
+
+Bence doğru plan şu:
+
+---
+
+### Aşama 1 — Statik unpack’i kanıtlı taban yap
+
+Zaten elinizde:
+
+```text
+Singularity_final.UNPACKED.dll
+metin2-mobware-v3.UNPACKED.dll
+```
+
+Bunları “çalıştırılabilir DLL” gibi değil, **analiz imajı** gibi kullanın.
+
+Yapılacaklar:
+
+1. Hash ve bölüm boyutlarını sabitle.
+2. Ghidra/IDA projesi oluştur.
+3. ImageBase `0x10000000` olarak yükle.
+4. `.text`, `.rdata`, `.data`, `.UzA0 / .retard0` bölümlerini doğru RVA’larla eşle.
+5. VM giriş listelerini etiketle.
+6. Native fonksiyon adaylarını işaretle.
+7. String / vtable / Python resolver tablolarını işaretle.
+8. EP’nin hâlâ loader stub’ında olduğunu not et.
+
+Çıktı:
+
+```text
+Temiz, tekrarlanabilir statik analiz tabanı.
+```
+
+---
+
+### Aşama 2 — VM girişlerini sınıflandır
+
+Repoda zaten VM giriş listeleri var:
+
+```text
+SINGULARITY_vm_girisleri.txt
+MOBWARE_vm_girisleri.txt
+```
+
+Bunları sadece adres listesi olarak bırakmayın. Her giriş için şu soruları cevaplayın:
+
+- Bu giriş hangi native fonksiyondan geliyor?
+- Call mı, jmp mi?
+- VM context nerede kuruluyor?
+- Bytecode pointer hangi register’da?
+- Handler table nerede?
+- VM exit nerede?
+- Bu fonksiyon import stub mı?
+- Anti-debug mı?
+- Payload decryptor mı?
+- Oyun mantığı mı?
+- String decryptor mı?
+
+Öncelik sırası şu olmalı:
+
+```text
+1. Import resolver
+2. Payload decryptor
+3. TLS / loader init
+4. Anti-debug / integrity helper
+5. Kritik uygulama mantığı
+```
+
+Hepsini aynı anda çözmeye çalışmayın.
+
+---
+
+### Aşama 3 — Tek bir VM instance için handler taksonomisi çıkar
+
+VMProtect devirt için en doğru başlangıç:
+
+```text
+Bir VM girişini seç.
+Trace al.
+Handler’ları sınıflandır.
+IR’a lift et.
+Küçük bir fonksiyonu tamamen çöz.
+```
+
+Handler sınıfları kabaca:
+
+```text
+VM_INIT
+VM_READ_BYTECODE
+VM_LOAD_REG
+VM_STORE_REG
+VM_LOAD_IMM
+VM_ADD
+VM_SUB
+VM_XOR
+VM_AND
+VM_OR
+VM_SHL
+VM_SHR
+VM_ROL
+VM_ROR
+VM_READ_MEM
+VM_WRITE_MEM
+VM_PUSH
+VM_POP
+VM_CALL
+VM_JMP
+VM_BRANCH
+VM_FLAG
+VM_EXIT
+```
+
+Sonra her handler için:
+
+```text
+girdi VM state
+→ operasyon
+→ çıktı VM state
+→ flags / memory yan etkisi
+```
+
+çıkarın.
+
+Bu yapılmadan “VM çözüldü” denemez.
+
+---
+
+### Aşama 4 — Hedefli devirtualizasyon
+
+Önce en değerli fonksiyonları çözün.
+
+Singularity için öncelik:
+
+```text
+1. 657 KB blob’u açan fonksiyon
+2. Anahtar üreten fonksiyon
+3. Python module loader / exec hazırlayan fonksiyon
+4. Import resolver
+5. Hook kurulum fonksiyonları
+```
+
+mobware için öncelik:
+
+```text
+1. Python27 resolver tablolarını kullanan fonksiyonlar
+2. Paket gönderme / hook mantığı
+3. Import resolver
+4. TLS / init
+5. Şifreli veya karışık veri bölgelerini açan fonksiyon
+```
+
+Amaç bütün VM’i tek seferde mükemmel çözmek değil. Önce kilit fonksiyonları çözmek.
+
+---
+
+### Aşama 5 — Import / OEP / TLS için kontrollü runtime dump
+
+Eğer statik + devirt ile import haritası çıkmıyorsa, izole Windows VM gerekir.
+
+Ortam:
+
+```text
+- Windows 7/10 x86 veya WoW64 VM
+- Ağ kapalı
+- Oyun yok
+- Gerçek hedef süreç yok
+- Sadece LoadLibrary eden zararsız bir host
+- Debugger / hypervisor trace
+- Dump ve IAT rebuild
+```
+
+Amaç:
+
+```text
+DLL’i çalıştırmak değil.
+Loader’ın açtığı bölümleri, çözdüğü importları, TLS callbacklerini ve OEP transferini gözlemek.
+```
+
+Memory protection tetiklenirse, analiz için onu bypass etmek yerine şu yapılmalı:
+
+```text
+1. Hangi kontrolün tetiklendiğini belirle.
+2. Statik unpack ile karşılaştır.
+3. Emülatör hatası mı, dosya farkı mı ayır.
+4. Gerekirse temiz orijinal örnekle differential yap.
+```
+
+“Checksum’ı yamalayıp DLL’i çalıştırma” ayrı bir crack/bypass problemidir; tersine mühendislik analizi için şart değildir.
+
+---
+
+### Aşama 6 — Uygulama payload’ını aç
+
+Singularity’deki 657 KB blob için doğru yol:
+
+```text
+1. Blob’a referans veren kodu bul.
+2. Blob’u okuyan fonksiyonu bul.
+3. Fonksiyon VM’li mi kontrol et.
+4. VM’li ise devirt et.
+5. Şifre çözme algoritmasını çıkar.
+6. Anahtarı çıkar.
+7. Blob’u offline decrypt et.
+8. Çıkan veriyi doğrula:
+   - Python source mı?
+   - PE mi?
+   - compressed stream mi?
+   - Lua/Python bytecode mı?
+   - config/string tablosu mu?
+```
+
+Rastgele XOR/AES/RC4 denemek yerine, **decryptor fonksiyonunu çözmek** doğru yoldur.
+
+---
+
+## 6. Net yüzde tablosu nasıl olmalı?
+
+Bence dürüst tablo şu:
+
+| Katman | Singularity | mobware |
+|---|---:|---:|
+| PE teşhisi | tamam | tamam |
+| LZMA / PACK açma | tamam | tamam |
+| Statik analiz imajı | tamam | tamam |
+| String / native yüzey | kısmen tamam | kısmen tamam |
+| VM giriş listesi | var | var |
+| VM semantik devirt | büyük ölçüde eksik | büyük ölçüde eksik |
+| Gerçek import haritası | eksik | eksik |
+| TLS callback runtime bilgisi | eksik | eksik |
+| Gerçek OEP | kesin değil | kesin değil |
+| Uygulama payload şifresi | eksik | kısmen/veri ayrımı gerekli |
+| Çalıştırılabilir temiz rebuild | yok | yok |
+
+Yani:
+
+```text
+“PACK %100” doğru.
+“DLL %100 çözüldü” yanlış.
+“VM tamamen çözüldü” yanlış.
+“Checksum kesin dosya crack kanıtı” yanlış.
+“Doğru yol checksum bypass” yanlış.
+```
+
+---
+
+## 7. En kısa doğru cevap
+
+Eğer soru şuysa:
+
+> “VMP 3.9.4 ile paketlenmiş bir DLL’i nasıl tersine çeviririm?”
+
+Cevap:
+
+```text
+1. Önce PACK katmanını statik aç.
+2. Çözülen bölümleri analiz imajı olarak kullan.
+3. VM girişlerini bul.
+4. VM handler/bytecode yapısını çıkar.
+5. Hedefli devirtualizasyon yap.
+6. Import, OEP, TLS için gerekirse izole runtime dump al.
+7. Uygulama seviyesi şifreli payload varsa decryptor fonksiyonunu devirt edip aç.
+8. Sonuçları native kod, string, CFG, API haritası ve davranışla doğrula.
+```
+
+Bu iki DLL özelinde ise:
+
+```text
+PACK zaten açık.
+Sıradaki doğru iş:
+V372 loader bypass değil,
+VM devirt + import/OEP/TLS kurtarma + Singularity payload decryptor.
+```
+
+En kritik ilk somut adım bence şu:
+
+```text
+Ghidra/IDA’da UNPACKED imajı aç.
+VM girişlerini etiketle.
+İlk hedef olarak:
+- import resolver VM fonksiyonu
+- Singularity 657 KB blob decryptor VM fonksiyonu
+seç.
+Onları trace + devirt ile çöz.
+```
+
+Bu yol, “checksum’ı atlatıp loader’ı kandırmaya çalışmaktan” daha doğru, daha ölçülebilir ve daha az yanıltıcıdır.

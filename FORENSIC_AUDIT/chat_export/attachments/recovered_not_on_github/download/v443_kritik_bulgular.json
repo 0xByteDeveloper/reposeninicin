@@ -1,0 +1,52 @@
+{
+ "tur": "V443",
+ "b193_komit_oncul": {
+  "konum_ongoru": 119807236,
+  "konum_gercek": 119807236,
+  "crc_ongoru": "0x4478552e",
+  "crc_gercek": "0x4478552e",
+  "sonuc": "BİREBİR — SEKİZİNCİ tur üst üste komit ÖNCÜLÜ (b141→b193 zinciri)",
+  "uc_eksen": "TAM (gövde 29.110 · 465.760 talimat = modelin %33,65i)"
+ },
+ "b194_taban_oncul": {
+  "ongoru": "0x10605e38",
+  "gercek": "0x10605e38",
+  "sonuc": "BİREBİR — SEKİZİNCİ koşu-öncesi TABAN (b148…b194)",
+  "w_b193": "0x44a65ff6 r=7 @119.337.939 — shld kökü Y407 çözümüyle DOĞRUDAN birebir (tümleyen değil)"
+ },
+ "b193_b197_bes_uc_eksen": {
+  "ozet": "b193 (29.110) · b194 (16.308) · b195 (12) · b196 (16.421) · b197 (50) — üç-eksen TAM",
+  "yasa_seri": "197/197 · denklem 117/117 · zincir 90/90 — çatlak yok"
+ },
+ "yuruyus_bolgesi_sonu": {
+  "bulgu": "b197 = bölge sonu — +39.494 zincir kanunu b116dan beri İLK KEZ kırıldı (81 blok kesintisiz)",
+  "gecisler": "6 far-jmp + 6 segment-yükleme · ~2,116M sayılmayan talimat · boşluklar 490K→90K azalan",
+  "faz": "stack-tarama 8.183× (lea eax,[esp+0x60] → cmp esi,eax → push edi/ret) + sabit-kontrol 3.846× (cmp ebp,0x44c220fe) · B=0 sentinel (P=Q=0xFFFFFFFF) · son EIP 0x106c2047 mov [esi],edx",
+  "onem": "bütünlük-yürüyüşü tamamlandı — bütünlük mimarisinin arkasındaki faza İLK kez girildi"
+ },
+ "q_delta_bolusum_yasasi": {
+  "formul": "gövde = Q | δ (bit-bölüşüm — gövde bitleri Q ve δ arasında tükenir)",
+  "kanit": "13/13 (v442u1: b179-b193) + 5/5 (v443u1: b193-b197) = 18/18 — b193 iki izde çapraz doğrulandı",
+  "ornek": "b179: 28.529 = 27.408|1.121 · b193: 29.110 = 8.192|20.918",
+  "onem": "~w = P+Q aritmetik yasasının gövde-yanı muadili — Q ≤ gövde ve δ ⊆ gövde yasalarının üst-yasası"
+ },
+ "delta_enjeksiyon_noktasi": {
+  "bölge": "0x106b7174-87: test cl,bl → not eax → cmp dx,0x7dd6 → cmc → test bp,di → and ecx,eax → mov [ebp+4],ecx",
+  "formul": "in1 = ecx & ~eax_girdisi — ÜÇÜNCÜ De Morgan halkası (w=~(P|q) · Q=gövde&~in1 · in1=ecx&~x)",
+  "boru_hatti": "0x106b7161-6f (ror/add/neg/rol aritmetiği) → 0x106bea8b → Q-bölgesi 0x10be9651-69 — üretim hattı tanımlandı",
+  "seri": "b193-b197nin TÜMÜNDE aynı yazar @0x106b7187 — blok-bağımsız sabit üretim noktası"
+ },
+ "on_yedinci_capa": {
+  "ham_iz_tamband": "18.780.000/18.780.000 satır birebir [101.0M, 119.78M) — önceki izin (v442u1) TAMAMI; on ikinci kez üst üste",
+  "olay_capalari": "4/4 (v443u1↔v442u1 — doğru çift) · iz 21.700.000 satır · Δ≠1 = 12 (6 geçiş boşluğu — bölge-sonu olayı, çapa aralığında 0)"
+ },
+ "a_cizelge_ve_rva": {
+  "a_cizelge": "65/65 (b133-b197) · ÖNCÜL b194 1/1",
+  "rva_cevrim": "b194-b197 = 4/4 · toplam seri 56/56",
+  "b_formul": "15/15 · toplam 215/215"
+ },
+ "v443_ongorusu_v444": {
+  "durum": "blok-zinciri öngörü makinesi DURDU — b198 yok (bölge sonu)",
+  "yeni_hedef": "yeni fazın gelişimi (bütçe 128M+) + stack-tarama döngüsü semantiği + 0x44c220fe sabit-kontrolü"
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Ekran görüntüsü analizi:\n\n## 1) VM Hata Diyaloğu\n**Evet, var.** Ekranda şu hata penceresi açık:\n- **Başlık:** `metin2-mobware-v3-loader.V523.exe`\n- **Hata mesajı:** \"Sorry, this application cannot run under a Virtual Machine.\"\n- Kırmızı X ikonlu klasik Windows hata diyaloğu, **OK** butonu mevcut.\n\n## 2) Başlık Çubuğu Olan Pencereler\n1. **Administrator: C:\\Windows\\system32\\cmd.exe** — arka planda, komut istemi\n2. **C:\\Users\\Admib\\Desktop\\zbx4_yeni_kopru\\zbagent.exe** — siyah konsol penceresi, `[agent] cmd: fs.write (id=...)` satırlarıyla dolu\n3. **Başlıksız siyah konsol penceresi** (kilit simgeli) — önde, büyük, boş siyah ekran\n4. **metin2-mobware-v3-loader.V523.exe** — hata diyaloğu (yukarıda bahsedilen)\n\nAyrıca arka planda kısmen görünen birkaç küçük pencere daha var (kapatma X butonları görünüyor ama başlıkları kısılmış/gizlenmiş).\n\n## 3) ImGui/Oyun Menüsü veya Overlay\n**Hayır.** ImGui tarzı bir oyun menüsü, overlay veya grafik hile arayüzü görünmüyor. Loader'ın VM algılaması nedeniyle çalışamadığı için açılamamış olabilir. Sadece siyah konsol/terminal pencereleri var.\n\n## 4) Masaüstündeki Diğer Öğeler\n- **Simge klasörleri:** Recycle Bin, \"disable defender...\" (Defender'ı kapatma scripti), \"ungoogle...\" (2 adet), \"Microsoft Edge Kald...\" (Edge kaldırıcı), \"zbx4_yeni_...\" (2 adet), \"MobWareF...\", \"mobware_...\", \"deploy480\", \"denemeler\"\n- **Kısayollar:** Microsoft Edge, WinRAR (manken ikonu)\n- **Görev çubuğu:** Başlat, Dosya Gezgini, Store, Mail, konsol pencereleri; saat **3:10 AM, 12/16/2026**\n- **Sağ altta:** \"Activate Windows – Go to Settings to activate Windows\" filigranı (Windows etkin değil)\n\n**Özet:** Bu ekran, bir sanal makinede Metin2 hile/otomasyon araçlarının (MobWare loader, zbagent) kurulduğu/çalıştırıldığı bir ortamı gösteriyor; loader VM tespiti yüzünden hata vermiş durumda.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797379937,
+  "id": "202612160812058d70dec55e7b489b",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202612160812058d70dec55e7b489b",
+  "usage": {
+    "completion_tokens": 642,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2181,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2823
+  }
+}

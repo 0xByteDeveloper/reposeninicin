@@ -1,0 +1,49 @@
+20:24:05.975 [T0C40] BANNER ZBX kalkan V491 (V490'dan fark: park=acik — temiz modda A10/A18 de kurulur) (A9 temiz-PEB · A10 tam ölüm-parkı · A11 EIP-izleyici · A12 ImGui-form-tarayıcı · A13 havuz-dökümcü · A14 cfg-bahçe · A6 VEH · refcount + watchdog; inline kancalar stealth=1 kancalar=0 park=1) — pid=3924 kalkan=00B00000..00000000 host=00B00000..00BCC000
+20:24:05.978 [T0C40] BANNER modul haritasi: 43 kayit — yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+20:24:05.978 [T0C40] STACK A1: INJECT STACK (DllMain cagrisi buradan geliyor) (16 kare):
+20:24:05.978 [T0C40] STACK   #00 74458FB3  kalkan_v491.dll!+008FB3
+20:24:05.981 [T0C40] STACK   #01 74458F2F  kalkan_v491.dll!+008F2F
+20:24:05.984 [T0C40] STACK   #02 771C1D36  ntdll.dll!+071D36
+20:24:05.984 [T0C40] STACK   #03 77185558  ntdll.dll!+035558
+20:24:05.984 [T0C40] STACK   #04 77193EDF  ntdll.dll!+043EDF
+20:24:05.984 [T0C40] STACK   #05 77194786  ntdll.dll!+044786
+20:24:05.986 [T0C40] STACK   #06 771A40C4  ntdll.dll!+0540C4
+20:24:05.986 [T0C40] STACK   #07 77184FDC  ntdll.dll!+034FDC
+20:24:05.986 [T0C40] STACK   #08 77194DEC  ntdll.dll!+044DEC
+20:24:05.986 [T0C40] STACK   #09 77194D13  ntdll.dll!+044D13
+20:24:05.986 [T0C40] STACK   #10 74A30A8F  KERNELBASE.dll!+0F0A8F
+20:24:05.987 [T0C40] STACK   #11 74A2F7A6  KERNELBASE.dll!+0EF7A6
+20:24:05.987 [T0C40] STACK   #12 74A2F652  KERNELBASE.dll!+0EF652
+20:24:05.987 [T0C40] STACK   #13 762A6359  KERNEL32.DLL!+016359
+20:24:05.987 [T0C40] STACK   #14 771B7B74  ntdll.dll!+067B74
+20:24:05.987 [T0C40] STACK   #15 771B7B44  ntdll.dll!+067B44
+20:24:05.989 [T0C40] A2 hedef listesi BOS — kalkan pasif gozlemde kalir
+20:24:05.989 [T0C40] A9 PEB: BeingDebugged=0→0 NtGlobalFlag=00000000→0 ProcessHeap=009B0000 — temiz (VMP loader.cc-1798 doğal geçer)
+20:24:05.989 [T0C40] A14 ilk dikim BAŞARISIZ 00400000 err=487 state=4096 type=262144 protect=00000002 boyut=16384 — kim işgal ediyor?
+20:24:06.006 [T0C40] A14 İMZA-BAHÇE TÜM ARALIĞA DİKİLDİ: 12 blok (279 dolu adrese girilemedi) aralık 00400000..01630000 64K adım, blok=4096 B, ilki=008D0000 — tarayıcı bir sonraki turunda bulacak (menü inşası + havuz çözümü bekle)
+20:24:06.007 [T0C40] A6 crash-guard VEH kuruldu handle=00A33B58 mod=canli kara_esik=3 — hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+20:24:06.008 [T0C40] STEALTH inline kancalar (A3a log + A3c izleme + A4 guard) TOPLUCA ATLANDI — surecte TEK yamali bayt yok; kalan koruma = VEH crash-guard + refcount + watchdog
+20:24:06.008 [T0C40] A15 SSN ŞÜPHELİ: 458796 (>0x4000) — stub baytları B8 2C 00 07 00 — doğrulama için A16 histogramına bakılacak
+20:24:06.026 [T0C40] A15 WOW64 syscall KAPISI kuruldu: SSN(NtTerminateProcess)=458796 orijinal-geçit=77146000 kapı=029A0000 +0 thread — doğrudan-syscall NtTerminateProcess artık PARK EDİLİR + A16 syscall-histogram aktif (ölüm anı izi)
+20:24:06.027 [T0C40] A5 watchdog basladi (500ms dongu)
+20:24:06.296 [T0780] EIP thread 1260 şurada: ntdll.dll!+071D9C
+20:24:06.299 [T0780] EIP thread 4896 şurada: ntdll.dll!+073A4C
+20:24:06.299 [T0780] EIP thread 3124 şurada: ntdll.dll!+073A4C
+20:24:06.299 [T0780] EIP thread 1084 şurada: ntdll.dll!+073A4C
+20:24:06.302 [T0780] EIP thread 3136 şurada: ntdll.dll!+0720BC
+20:24:06.303 [T0780] EIP thread 880 şurada: ntdll.dll!+0720BC
+20:24:06.305 [T0780] EIP thread 3616 şurada: ntdll.dll!+0720BC
+20:24:06.305 [T0780] EIP thread 3560 şurada: ntdll.dll!+0720BC
+20:24:06.306 [T0780] EIP thread 1676 şurada: ntdll.dll!+0720BC
+20:24:07.925 [T0780] EIP thread 1260 şurada: ntdll.dll!+0720BC
+20:24:09.030 [T0E20] A16 tur 1: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:24:10.868 [T0780] EIP thread 1260 şurada: ntdll.dll!+071D9C
+20:24:11.034 [T0C40] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+20:24:12.033 [T0E20] A16 tur 2: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:24:12.783 [T0780] EIP thread 4140 şurada: ?bellek!+73E31E7A
+20:24:13.085 [T0780] EIP thread 1260 şurada: ntdll.dll!+073A1C
+20:24:14.347 [T0780] EIP thread 4140 şurada: ?bellek!+73F46702
+20:24:15.035 [T0E20] A16 tur 3: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:24:15.870 [T0780] EIP thread 4140 şurada: ?bellek!+73FBF54C
+20:24:16.125 [T0C40] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+20:24:16.719 [T0FDC] GEC kod=C0000005 eip=00000000 (?bellek!+000000) — kapsam dışı (hedef kayıtlı değil, genel_koruma kapalı) — sonraki handlere

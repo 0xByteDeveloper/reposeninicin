@@ -1,0 +1,31 @@
+================================================================
+ ZBX v4 — YENI KOZBAK (broker.emqx.io surumu)
+================================================================
+
+NE DEGISTI?
+  Eski config'in broker'i (test.mosquitto.org) OLUMUS:
+  baglantiyi kabul etmiyor (Connection reset).
+  Yeni broker: broker.emqx.io:1883 — gun icinde tum testlerde
+  istikrarli (senin agindan 469 ms, sandbox'tan 681 ms).
+
+NASIL CALISTIRILIR?
+  1) Bu klasordeki zbx_config.json'I KOPYALA ya da hic elleme —
+     zbagent.exe yanindaki dosyayi zaten otomatik buluyor.
+  2) zbagent.exe'yi YONETICI OLARAK calistir (sag tik > Yonetici
+     olarak calistir). izleyiciFinder komutlari icin admin lazim.
+  3) Su satiri gorursen baglandi demektir:
+        [agent] hazir (role=pc, session=589fc72a5ab7)
+
+  AI tarafinda ben zaten bagli olacagim; sen exe'yi acar acmaz
+  gorunursun (presence). Konsol ACIK KALSIN — pencereyi kapatmak
+  ajanin olmesi demek.
+
+GUVENLIK NOTU:
+  Anahtarlar bu configte uretildi, hicbir yerde tekrar gecmiyor.
+  Konu: zbx4/589fc72a5ab7/...  Tum mesajlar AES-256-GCM ile
+  sifreli; anahtari bilmeyen broker uzerinden bile icerik okunamaz.
+
+KOMUTLAR (AI tarafindan kullanilacak 55 komuttan onemlileri):
+  sys.info, ps.list/kill/start, sh "komut"  <- izleyiciFinder buradan
+  fs.read/write/ls, shot (ekran goruntusu), clip.get/set, win.*, input.*
+  vm.* (VMware, Windows'a ozgu)

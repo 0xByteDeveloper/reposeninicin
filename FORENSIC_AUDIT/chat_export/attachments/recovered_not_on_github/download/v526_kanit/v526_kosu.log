@@ -1,0 +1,26 @@
+[   0.00] v526 KOZFULL-32: C:\Users\Admib\Desktop\mobware_mt2\metin2-mobware-v3-loader.V525.exe  (fw=DR0, QIP=DR1, SIT=DR2, QSI=DR3)
+[   0.00] pid=728 (ayrilista YASASIN)
+[   0.00] EVT#0 kod=3 tid=4180
+[   0.00] EVT#1 kod=6 tid=4180
+[   0.00] EVT#2 kod=6 tid=4180
+[   0.00] EVT#3 kod=6 tid=4180
+[   0.00] EVT#4 kod=6 tid=4180
+[   0.00] EVT#5 kod=1 tid=4180
+[   0.00] BP-64 (Ldr=0 henuz) - 32-bit baslangic BP bekleniyor...
+[   0.02] 32-BIT BASLANGIC BP (Ldr=0x7702dca0) - KURULUM
+[   0.02] WOW64 PEB @250000 gizlendi (BeingDebugged=0, NtGlobalFlag=0)
+[   0.02] [diag] RP(0x400000)=True = 4D-5A-90-00-03-00-00-00 | RP(peb@0x250000)=True
+[   0.02] [diag] PEB ilk 0x40: 00-00-00-00-FF-FF-FF-FF-00-00-40-00-A0-DC-02-77-20-0B-F0-00-00-00-00-00-00-00-F0-00-60-DA-02-77-00-00-00-00-00-00-00-00-02-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-04-00-00-00-00-00
+[   0.02] [diag] ldr=0x7702dca0
+[   0.02] [diag] LDR#0 base=0x400000 len=66 buf=0xf0102a nm=metin2-mobware-v3-loader.V525.exe
+[   0.02] [diag] LDR#1 base=0x76f10000 len=18 buf=0x76f19270 nm=ntdll.dll
+[   0.02] [diag] LDR#2 base=0x74bb0000 len=24 buf=0xf018e0 nm=KERNEL32.DLL
+[   0.02] [diag] LDR#3 base=0x76210000 len=28 buf=0xf01c40 nm=KERNELBASE.dll
+[   0.02] [diag] LDR#4 base=0x758e0000 len=20 buf=0xf028d0 nm=USER32.dll
+[   0.02] [diag] LDR#5 base=0x76bf0000 len=20 buf=0xf02b48 nm=win32u.dll
+[   0.03] [diag] LDR#6 base=0x76bc0000 len=18 buf=0xf02f58 nm=GDI32.dll
+[   0.03] [diag] LDR#7 base=0x74db0000 len=26 buf=0xf03598 nm=gdi32full.dll
+[   0.03] koruma adresleri: fw=0x74be2600 qip=0x76f81ee0 sit=0x76f81e20 qsi=0x76f820d0 (k32=0x74bb0000 ntd=0x76f10000)
+[   0.03] kurulum tamam - DR kurulumu sonraki olaya ertelendi
+[   0.03] [ertelenmis DR kurulumu] tid=4180
+[   0.03] [ertelenmis DR kurulumu BITTI]

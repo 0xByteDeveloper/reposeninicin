@@ -1,0 +1,7 @@
+At line:1 char:70
++ ... Path 'C:\Users\Admib\Desktop\mwh492\v492_log.txt' {} else {}; if (Tes ...
++                                                                 ~
+Missing closing ')' after expression in 'if' statement.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MissingEndParenthesisAfterStatement
+ 

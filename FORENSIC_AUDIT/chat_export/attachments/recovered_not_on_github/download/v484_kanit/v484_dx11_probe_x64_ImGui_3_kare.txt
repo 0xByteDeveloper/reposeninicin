@@ -1,0 +1,1 @@
+DX11_RENDERED_3_FRAMES fov=90.0 chk=1

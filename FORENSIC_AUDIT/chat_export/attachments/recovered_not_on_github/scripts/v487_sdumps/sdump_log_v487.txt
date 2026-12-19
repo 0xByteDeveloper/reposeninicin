@@ -1,0 +1,12 @@
+izleyici pid=2916 hedef=d3dx_host.exe dll=Singularity etiket=v487
+modul tabani=0x724c0000
+anlık 1: okundu=53248 (OK) fark_onceki=-1 ilk16=e0940c10da940c10ec940c103a950c10
+anlık 2: okundu=53248 (OK) fark_onceki=0 ilk16=e0940c10da940c10ec940c103a950c10
+anlık 3: okundu=53248 (OK) fark_onceki=0 ilk16=e0940c10da940c10ec940c103a950c10
+anlık 4: okundu=53248 (OK) fark_onceki=396 ilk16=e0945872da945872ec9458723a955872
+anlık 5: okundu=53248 (OK) fark_onceki=0 ilk16=e0945872da945872ec9458723a955872
+anlık 6: okundu=53248 (OK) fark_onceki=0 ilk16=e0945872da945872ec9458723a955872
+anlık 7: okundu=53248 (OK) fark_onceki=0 ilk16=e0945872da945872ec9458723a955872
+anlık 8: okundu=53248 (OK) fark_onceki=0 ilk16=e0945872da945872ec9458723a955872
+anlık 9: okundu=53248 (OK) fark_onceki=0 ilk16=e0945872da945872ec9458723a955872
+BITTI

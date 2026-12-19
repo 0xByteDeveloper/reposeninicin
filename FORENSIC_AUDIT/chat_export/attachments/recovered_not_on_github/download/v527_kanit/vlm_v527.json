@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Analiz:\n\n**1) Hata diyalogu:**\nEvet var. Başlık: `metin2-mobware-v3-loader.V525.exe`\nMetin (aynen):\n> \"A debugger has been found running in your system.\n> Please, unload it from memory and restart your program.\"\n\nTamam düğmesi (OK) mevcut.\n\n**2) Görünen pencere başlıkları:**\n- `C:\\Users\\Admb\\Desktop\\zbx4_yeni_kopru\\zbagent.exe` (konsol penceresi)\n- `metin2-mobware-v3-loader.V525.exe` (hata diyalogu)\n\n**3) ImGui tarzı hile menüsü:**\nHayır, görünür bir ImGui paneli yok. Sadece konsol çıktısı (`[agent] cmd: fs.write`, `sh`, `shot`, `win.list` gibi satırlar) ve hata diyalogu var. Masaüstünde ImGui ile ilgili klasörler (ImguiIMDe..., mwh482, dx) bulunuyor, ancak menü ekranda açık değil — muhtemelen loader hata nedeniyle açılamadı.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797408168,
+  "id": "202612161602412476b0c75f8c4f3f",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202612161602412476b0c75f8c4f3f",
+  "usage": {
+    "completion_tokens": 265,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2132,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2397
+  }
+}

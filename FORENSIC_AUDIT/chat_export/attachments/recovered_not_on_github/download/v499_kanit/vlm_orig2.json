@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Yes, that exact message is present. All readable text in the screenshot:\n\n**Dialog message:** \"Sorry, this application cannot run under a Virtual Machine.\"\n\n**Button label:** \"OK\"\n\nThere is no visible window title bar in this image — only the error dialog with a blue X error icon, the message text above, and the OK button below.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797284653,
+  "id": "202612150544113f3757ed41cf49ba",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202612150544113f3757ed41cf49ba",
+  "usage": {
+    "completion_tokens": 73,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 979,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 1052
+  }
+}

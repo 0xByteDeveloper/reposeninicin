@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Dialog mesajı **\"Initialization error 2\"** — yani ilk seçenek doğru.\n\nEkranda açık olan pencereler:\n\n1. **metin2-mobware-v3-loader.exe** hata diyalogu — \"Initialization error 2\" mesajı ve \"OK\" butonu (kırmızı X hata simgesi)\n2. **Administrator: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe** — başlıklı bir PowerShell penceresi (büyük, mavi arka planlı konsol). İçinde tekrar eden \"[agent...\" satırları ve \"[disable...\" gibi çıktılar görünüyor.\n3. PowerShell penceresinin arkasında kısmen görünen başka bir **C:\\...** başlıklı bir konsol penceresi daha var (tam başlığı görülmüyor).\n\nAyrıca sağ altta \"Activate Windows / Go to Settings to activate Windows\" filigranı var; bu bir pencere değil, masaüstü uyarısı.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797365650,
+  "id": "20261216041405a88f0f9838574e56",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261216041405a88f0f9838574e56",
+  "usage": {
+    "completion_tokens": 225,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2143,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2368
+  }
+}

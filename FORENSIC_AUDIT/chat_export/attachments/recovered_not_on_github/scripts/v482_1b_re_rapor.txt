@@ -1,0 +1,208 @@
+ImageBase=0x140000000  disasm=332280 satir
+
+########## "/pc_cmd" RVA=0x13ce7a mutlak=0x14013ce7a xref=3
+  ---- xref @ satir 65602 ----
+        14004e480:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        14004e485:	movabs rax,0x3fffffffffffffff
+        14004e48f:	sub    rax,QWORD PTR [rsp+0x158]
+        14004e497:	cmp    rax,0x6
+        14004e49b:	jbe    14004f845 <_ZN2zb5Agent3runEv+0x1b05>
+        14004e4a1:	mov    r8d,0x7
+        14004e4a7:	lea    rdx,[rip+0xee9cc]        # 14013ce7a <.rdata+0x27a>
+        14004e4ae:	mov    rcx,rbx
+        14004e4b1:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        14004e4b6:	mov    QWORD PTR [rsp+0xf0],r13
+        14004e4be:	mov    rdx,QWORD PTR [rax]
+        14004e4c1:	lea    rcx,[rax+0x10]
+  [cevre stringleri]: /pc_cmd | zbx4/
+  ---- xref @ satir 69934 ----
+        1400537b4:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        1400537b9:	movabs rax,0x3fffffffffffffff
+        1400537c3:	sub    rax,QWORD PTR [rsp+0xf8]
+        1400537cb:	cmp    rax,0x6
+        1400537cf:	jbe    140053f82 <_ZN2zb8Protocol7rpcCallERNS_10MqttClientERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERKNS_4JsonERSB_RS8_i+0xea2>
+        1400537d5:	mov    r8d,0x7
+        1400537db:	lea    rdx,[rip+0xe9698]        # 14013ce7a <.rdata+0x27a>
+        1400537e2:	mov    rcx,rbp
+        1400537e5:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        1400537ea:	lea    rbp,[rsp+0xe0]
+        1400537f2:	lea    rcx,[rax+0x10]
+        1400537f6:	mov    QWORD PTR [rsp+0xd0],rbp
+  [cevre stringleri]: /pc_cmd | zbx4/
+  ---- xref @ satir 72285 ----
+        1400567fd:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        140056802:	movabs rax,0x3fffffffffffffff
+        14005680c:	sub    rax,QWORD PTR [rsp+0x1f8]
+        140056814:	cmp    rax,0x6
+        140056818:	jbe    140057841 <_ZN2zb5Agent10handleMqttERKNS_11MqttMessageE+0x10f1>
+        14005681e:	mov    r8d,0x7
+        140056824:	lea    rdx,[rip+0xe664f]        # 14013ce7a <.rdata+0x27a>
+        14005682b:	mov    rcx,rbx
+        14005682e:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        140056833:	lea    rbp,[rsp+0x70]
+        140056838:	lea    rcx,[rax+0x10]
+        14005683c:	mov    QWORD PTR [rsp+0x60],rbp
+  [cevre stringleri]: /pc_cmd | zbx4/
+
+########## "/pc_evt" RVA=0x13d0d0 mutlak=0x14013d0d0 xref=2
+  ---- xref @ satir 69231 ----
+        14005299d:	movabs rax,0x3fffffffffffffff
+        1400529a7:	sub    rax,QWORD PTR [rsp+0xa8]
+        1400529af:	cmp    rax,0x6
+        1400529b3:	jbe    140052bb1 <_ZN2zb5Agent10publishRetERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERKNS_4JsonES8_+0x6b1>
+        1400529b9:	mov    rcx,QWORD PTR [rsp+0x38]
+        1400529be:	mov    r8d,0x7
+        1400529c4:	lea    rdx,[rip+0xea705]        # 14013d0d0 <.rdata+0x4d0>
+        1400529cb:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        1400529d0:	lea    rsi,[rsp+0x90]
+        1400529d8:	lea    rcx,[rax+0x10]
+        1400529dc:	mov    QWORD PTR [rsp+0x80],rsi
+        1400529e4:	mov    rdx,QWORD PTR [rax]
+  [cevre stringleri]: /pc_evt | zbx4/
+  ---- xref @ satir 71934 ----
+        1400560fb:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        140056100:	movabs rax,0x3fffffffffffffff
+        14005610a:	sub    rax,QWORD PTR [rsp+0x58]
+        14005610f:	cmp    rax,0x6
+        140056113:	jbe    140056729 <_ZZN2zb8Protocol7rpcCallERNS_10MqttClientERKNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEERKNS_4JsonERSB_RS8_iENKUlRKNS_11
+        140056119:	mov    r8d,0x7
+        14005611f:	lea    rdx,[rip+0xe6faa]        # 14013d0d0 <.rdata+0x4d0>
+        140056126:	mov    rcx,rbx
+        140056129:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        14005612e:	lea    rbp,[rsp+0x40]
+        140056133:	lea    rcx,[rax+0x10]
+        140056137:	mov    QWORD PTR [rsp+0x30],rbp
+  [cevre stringleri]: /pc_evt | zbx4/
+
+########## "/presence" RVA=0x13ce3f mutlak=0x14013ce3f xref=2
+  ---- xref @ satir 65516 ----
+        14004e2b6:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        14004e2bb:	movabs rax,0x3fffffffffffffff
+        14004e2c5:	sub    rax,QWORD PTR [rsp+0x158]
+        14004e2cd:	cmp    rax,0x8
+        14004e2d1:	jbe    14004f6ad <_ZN2zb5Agent3runEv+0x196d>
+        14004e2d7:	mov    r8d,0x9
+        14004e2dd:	lea    rdx,[rip+0xeeb5b]        # 14013ce3f <.rdata+0x23f>
+        14004e2e4:	mov    rcx,rbx
+        14004e2e7:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        14004e2ec:	mov    QWORD PTR [rsp+0xf0],r13
+        14004e2f4:	mov    rdx,QWORD PTR [rax]
+        14004e2f7:	lea    rcx,[rax+0x10]
+  [cevre stringleri]: /presence | zbx4/
+  ---- xref @ satir 66053 ----
+        14004ee92:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        14004ee97:	movabs rax,0x3fffffffffffffff
+        14004eea1:	sub    rax,QWORD PTR [rsp+0x158]
+        14004eea9:	cmp    rax,0x8
+        14004eead:	jbe    14004f81a <_ZN2zb5Agent3runEv+0x1ada>
+        14004eeb3:	mov    r8d,0x9
+        14004eeb9:	lea    rdx,[rip+0xedf7f]        # 14013ce3f <.rdata+0x23f>
+        14004eec0:	mov    rcx,rbx
+        14004eec3:	call   14011fae0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE9_M_appendEPKcy>
+        14004eec8:	mov    rdx,QWORD PTR [rsp+0x60]
+        14004eecd:	mov    QWORD PTR [rsp+0xb0],rdx
+        14004eed5:	mov    rcx,QWORD PTR [rax]
+  [cevre stringleri]: /presence | zbx4/
+
+########## "ZBX4." RVA=0x13d0c6 mutlak=0x14013d0c6 xref=1
+  ---- xref @ satir 68204 ----
+        14005186a:	ret
+        14005186b:	nop    DWORD PTR [rax+rax*1+0x0]
+        140051870:	mov    r8,QWORD PTR [rsp+0x48]
+        140051875:	mov    rdx,QWORD PTR [rsp+0x40]
+        14005187a:	mov    rcx,rbx
+        14005187d:	call   140070f90 <_ZN2zb10b64_encodeB5cxx11EPKhy>
+        140051882:	lea    r9,[rip+0xeb83d]        # 14013d0c6 <.rdata+0x4c6>
+        140051889:	xor    r8d,r8d
+        14005188c:	xor    edx,edx
+        14005188e:	mov    rcx,rbx
+        140051891:	mov    QWORD PTR [rsp+0x20],0x5
+        14005189a:	call   14011d3e0 <_ZNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEE10_M_replaceEyyPKcy>
+  [cevre stringleri]: ZBX4.
+
+########## "args" RVA=0x118cc mutlak=0x1400118cc xref=0
+
+=== cmd/token iceren stringler ===
+  @0x2ab2b: 'D$Pcmd_f'
+  @0x4e325: 'cmdsH'
+  @0x132793: 'cmds'
+  @0x137d36: '--list-cmds'
+  @0x137e49: '  --list-cmds      kayitli komutlar'
+  @0x13b820: '","ts":'
+  @0x13b87a: '/pc_cmd'
+  @0x13ba38: 'config alanlari eksik/gecersiz (session_id, encryption_key[64hex], auth_token)'
+  @0x13bbab: '[agent] cmd: %s (id=%s)'
+  @0x13cd50: 'random_device::random_device(const std::string&): unsupported token'
+  @0x238602: '_ZN2zbL8cmdShellERKNS_4JsonERNSt7__cxx1112basic_stringIcSt11char_traitsIcESaIcEEE'
+
+=== "/pc_cmd" havuz cevresi ===
+   | g::substr
+   | %s: __pos (which is %zu) > this->size() (which is %zu)
+   | baglaniyor: 
+   | TCP baglanti hatasi
+   | MQTT
+   | CONNACK red, kod=
+   | basic_string::append
+   | basic_string: construction from null is not valid
+   | [mqtt] %s
+   | \u%04x
+   | true
+   | false
+   | null
+   | %lld
+   | %.17g
+   | string expected
+   | bad escape
+   | bad \u
+   | bad \u digit
+   | bad escape char
+   | unterminated string
+   | test.mosquitto.org
+   | zbx-
+   | vector::_M_realloc_append
+   | {"online":false,"role":"
+   | ","ts":
+   | ,"proto":"zbx4"}
+   | zbx4/
+   | /presence
+   | [agent] broker hatasi, 5 sn sonra tekrar
+   | /pc_cmd
+   | [agent] subscribe hatasi
+   | [agent] hazir (role=%s, session=%s)
+   | [agent] baglanti koptu, 3 sn sonra tekrar
+   | [agent] kapatildi
+   | too deep
+   | unexpected end
+   | ':' expected
+   | ',' or '}' expected
+   | ',' or ']' expected
+   | bad literal
+   | value expected
+   | config okunamadi: 
+   | trailing garbage
+   | config JSON hatasi: 
+   | config alanlari eksik/gecersiz (session_id, encryption_key[64hex], auth_token)
+   | encryption_key gecersiz hex(64)
+   | broker
+   | broker.hivemq.com
+   | port
+   | ZBX4.
+   | /pc_evt
+   | bilinmeyen komut: 
+   | istisna: 
+   | bilinmeyen istisna
+   | encode hatasi
+   | publish hatasi (baglanti?)
+   | zaman asimi: PC agent cevap vermedi (bagli mi? zbx status)
+   | [agent] decode/auth hatasi (konu: 
+
+=== "args" havuz cevresi ===
+   | L$XH
+   | L$XH
+   | AWAVAUATUWVSH
+   | argsH
+   | D$XH
+   | D$PH
+   | L$PM
+   | D$hH
+   | D$hH+

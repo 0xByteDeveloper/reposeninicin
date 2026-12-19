@@ -1,0 +1,20 @@
+{
+ "tur": "V451",
+ "zaman": "2026-12-09 13:50:00",
+ "ikili_fazli_ikame_mimarisi": {
+  "olay": "char[t] = yığın-tablosu araması — SABİT indeks, TUR-DEĞİŞKEN tablo",
+  "kanit": "tur-1 üretim penceresi (talimat çözümlemesi): movzx eax,byte [edi] (image baytı, EDI imleç +1) → xor al,bl → ror al,1 → xor al,0xee → inc al → xor al,0xb8 → neg al → rol al,1 → add dx,0x5ff → mov edx,[esp+eax] @0x1061a460 → EDX=0x69='i'=char[1] ✓ → mov [ebp],edx @0x1056cd87 sahneleme · tur-0 eşdeğeri: mov eax,[esp+ecx] @0x105567dd/0x105e8a68 → EAX=0x46='F' ✓",
+  "onem": "t-kanalı TABLO İÇERİĞİNDEN akıyor (indeks değil!): indeks = f(image_bayt, EBX anahtarı) turlar arası sabit; tablo hücreleri (0x2f7080, 0x2f708c — 126 tekil tur-sonu değer) veri-düzlemi yazımlarıyla tur başına değişiyor"
+ },
+ "tablo_doldurma_fazi": {
+  "olay": "imleç 0x2f7f00+t sbb ile veri-düzlemi durumuna karışıp tablo hücrelerine yazılıyor",
+  "kanit": "V450: sbb edx,ecx @0x105e464e (ECX=0x2f7f00+t) — doldurma round'larında · 33 veri-düzlemi hücresi (V449-2b) tur başına yeniden dolduruluyor (1.423 yazım/tur) · 0x2f7080/0x2f708c tur-sonu değerleri 126 tekil",
+  "onem": "V448'in iki-düzlem modelinin İŞLEVSEL rolü: anahtar düzlemi = indeks üretimi (sabit), veri düzlemi = tablo beslemesi (sayaç-bağımlı)"
+ },
+ "hesaplanmis_dispatch_rolü": {
+  "olay": "add edi,edx → jmp edi — kod akışı veriden türetiliyor; farklı round'lar farklı talimat kümeleriyle çalışıyor",
+  "kanit": "tur-0 pencere: add edi,edx (edi 105f2de9→105e4647) → jmp edi · tur-0↔tur-1 tur-diff %83,6 (3.439 EIP farkı — V448-1b): dispatch hedefleri veri-bağımlı kayıyor",
+  "onem": "yürütülen YOL turdan tura değişebiliyor ama üretim anının semantiği aynı: index-image-key → tablo → sahnele"
+ },
+ "yontem": "iz penceresi + runtime döküm çözümlemesi + 6-tur çapraz doğrulama (tur-0 yolu EAX=char 3 an; tur-1+ yolu EDX=char 83/83 V450'den)"
+}

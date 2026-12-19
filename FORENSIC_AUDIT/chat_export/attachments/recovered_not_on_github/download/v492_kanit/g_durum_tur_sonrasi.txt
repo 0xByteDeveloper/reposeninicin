@@ -1,0 +1,48 @@
+21:23:37.558 [T1120] BANNER ZBX kalkan V491 (V490'dan fark: park=acik — temiz modda A10/A18 de kurulur) (A9 temiz-PEB · A10 tam ölüm-parkı · A11 EIP-izleyici · A12 ImGui-form-tarayıcı · A13 havuz-dökümcü · A14 cfg-bahçe · A6 VEH · refcount + watchdog; inline kancalar stealth=1 kancalar=0 park=1) — pid=4288 kalkan=000B0000..00000000 host=000B0000..00158000
+21:23:37.570 [T1120] A6 crash-guard VEH kuruldu handle=00775898 mod=canli kara_esik=3 — hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+21:23:37.572 [T1120] KANCA ntdll.dll!RtlExitUserProcess kuruldu fonk=771A1340 tramp=04050000 guard=741A7E30
+21:23:37.578 [T1120] KANCA kancalar=kapali + park=acik (V491 DUZELTMESI) — olum-parki (A10+A18) KURULDU; log/izleme kancalari YOK → Themida'ya gorunen TEK kanca blogu: olum-parki. VEH + bahce + A12 tarayici + A13 havuz aktif
+21:23:42.602 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+21:23:47.684 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+21:23:49.170 [T0C54] KARA ?bellek!+000000 kara listeye alindi (3 kez crash) — iptal modu surekli
+21:23:51.544 [T0C54] IPTAL-SINIR aynı thread'de 127 İPTAL (127. toplam) — thread temiz çıkıyor, süreç YAŞAR
+21:23:52.723 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:23:57.737 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:02.750 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:07.764 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:12.788 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:17.800 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:22.814 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:27.826 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:32.837 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:37.850 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:42.863 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:47.875 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:52.888 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:24:57.900 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:02.912 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:07.926 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:12.938 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:17.951 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:22.962 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:27.974 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:32.988 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:38.001 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:43.011 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:48.024 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:53.039 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:25:58.052 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:03.064 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:08.076 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:13.087 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:18.096 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:23.109 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:28.117 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:33.136 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:38.148 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:43.162 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:48.174 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:53.186 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:26:58.194 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:27:03.206 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3
+21:27:08.219 [T1120] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=127 iptal=126 gecilen=0 karaRva=3

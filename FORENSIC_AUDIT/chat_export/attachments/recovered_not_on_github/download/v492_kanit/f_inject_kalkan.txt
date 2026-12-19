@@ -1,0 +1,9 @@
+21:18:31.831 [T020C] ZBX zbx_inject V482-a — asama-loglu enjektor
+21:18:31.835 [T020C] S1 OK pid=1800
+21:18:31.835 [T020C] S2 OK OpenProcess handle=000000F4 hedef pid=1800
+21:18:31.836 [T020C] S3 OK [1/1] C:\Users\Admib\Desktop\mwh492\kalkan_v492.dll boyut=285584 bayt
+21:18:31.857 [T020C] S4 OK uzakTampon=03420000 yaz=46 oku=46 dogrulama=TAM
+21:18:31.857 [T020C] S5 OK kernel32=76290000 LoadLibraryA=762B2990
+21:18:31.862 [T020C] S6 OK bekleme=0 LoadLibrary donusu=0x741A0000 (modul tabani) sure=26.8ms
+21:18:31.865 [T020C] S7 OK modul listesinde: kalkan_v492.dll taban=0x741A0000 eslesme=TAM
+21:18:31.867 [T020C] OZET dll=1 hepsi=1 — enjektor bitiriyor

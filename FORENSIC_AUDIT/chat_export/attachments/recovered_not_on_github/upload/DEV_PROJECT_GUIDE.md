@@ -1,0 +1,352 @@
+# DEV PROJECT GUIDE — vmp394 Monorepo Ana Rehber
+
+**Sürüm:** 1.0 (V468, 2026-12-10) · **Sahip:** Yönetim → araç ekibi (ben) · **Dil:** Türkçe
+**Kapsam:** MOB + SING çift-hedefinin %100 çözümünden çıkan 467 sürümlük bilgiyi,
+hiçbir boşluk bırakmadan, katmanlı ve makine-denetlenebilir bir projeye dönüştürmek.
+
+> **İlke 1 — Kayıp yok:** Her formül, kanıt ve yöntem ya `doc/` (insan-okur), ya
+> `knowledge/` (makine-okur), ya `vmp394/` (çalışan kod) içinde yaşar. Üçü
+> çapraz-denetlenir; tek gerçeğin üç yüzü.
+> **İlke 2 — Kanıt izi:** Araç hiçbir sayıyı "inanıyorum" diye yazmaz; her çıktı
+> alanı `kanit:` referansı taşır (Y-numarası + V-raporu + ham ofset).
+> **İlke 3 — Salt-okur:** Girdi dosyasına tek bayt dokunulmaz; her çıktı
+> `out/<sha256>/` kum havuzına yazılır.
+> **İlke 4 — Altın standart:** Her aşamanın kabul testi, gerçek ikililer üzerinde
+> bayt-özdeşlik (sha256) veya tam-sayı eşitliğidir.
+
+---
+
+## 1. PROJE ÖZETİ — NEDEN BURADAYIZ
+
+**Hedef ailesi:** VMProtect 3.9.4 (motor 3.5.1 kaynağından türetilmiş), 32-bit DLL,
+yapılandırma profilleri: MOB (.retard* bölümleri, çağrı-başına IAT) ve SING
+(.UzA* bölümleri, .UzA1 IAT + isim-KDF SEED).
+
+**Çözülmüş 12 bileşen** (KAPASITE_ENVANTERI.md A-tablosu): packer kimliği · LZMA ·
+import/IAT · OEP · section mimarisi · virtualization · mutation · ULTRA (V+M) ·
+mesaj makinesi · bütünlük kapıları · isim-KDF · kapalı döngü. **Kalan bilinmeyen
+yok** (seriler: yasa 197/197, denklem 117/117, oracle 5.901/5.901, kanal 17/17).
+
+**Bu projenin işi:** Bu bilgiyi (a) arşivlemek değil — (b) **çalışan, testli,
+kanıt-izli tek-komut araca** dönüştürmek ve (c) yeni dosyalar için katmanlı
+çözüm hattı (saniyeler: teşhis → dakikalar: statik unpack → saatler: VM devirt
+tohumu) kurmak.
+
+**V468 bugünkü canlı doğrulama (yeni ölçümler, bu rehberin teknik çekirdeği):**
+
+| # | Ölçüm | Sonuç | Kaynak |
+|---|-------|-------|--------|
+| Ö1 | Tespitçi S1-S5, 4 ikili + 3 negatif | 7/7 (2 TP 5/5, 2 ACILMIS, 3 negatif) | V467, bugün tekrar |
+| Ö2 | PACKER_INFO tablo keşfi: `<props_RVA><00000005>` deseni | MOB tablo@0x22f86c · SING@0x255789 — **Src alanı RVA uzayında** | V468-0b |
+| Ö3 | Tablo yapısı | 5 girdi: [0]=props(Dst=5) + 4 akış; sonrası rastgele (şifreli bölge) → girdi dizisi ilk geçersiz src'de biter | V468-0b |
+| Ö4 | LZMA FORMAT_RAW decode | MOB 4 akış: .text 1.088.512 · .rdata 161.792 · .data 125.440 · .retard0 4.177.920 B — dördü de altın bölüm RSZ ile tam eş | V468-0b |
+| Ö5 | SING decode | .text 544.768 · .rdata 862.720 · .data 375.296 · .UzA0 3.467.776 B — dördü tam eş | V468-0b |
+| Ö6 | Tam akış eşitliği (bayt-bayt, tüm uzunluk) | **8/8 TRUE** (kod: v468_0d) | V468-0d |
+| Ö7 | Başlık difi (packed→altın) | YALNIZCA 8 alan: 4 bölümün RSZ+PointerToRawData — EP ve diğer tüm başlıklar değişmez | V468-0d |
+| Ö8 | Malzemeleştirme kuralı | RSZ=len(akış) (0x200 hizalı) · ham ofset = son mevcut ham uçtan sıralı append | V468-0d |
+| Ö9 | OEP 32/32 | MOB @RVA 0x9EB0 · SING @0x5F070 — decoded vs altın birebir; **maskeli prolog imzası `55 8B EC 83 ?? 0C 01 75`** (DllMain: push ebp; mov ebp,esp; sub\|cmp [ebp+0Ch],1; jne — 6D/7D iki varyant, bkz. Ö13) | V468-0c |
+| Ö10 | Import dizilimi | Akış-içi DÜZMETİN (MOB .rdata: ntdll/python27/shcore/user32/xinput×6 · .retard0: sbiedll!) — Y17 rotl32 şifresi bu iki dosyada KAPALI, fallback olarak kalır | V468-0c |
+| Ö11 | SING .UzA1 = IAT işaretçi tablosu | ham 0x400, 0x800 B, 89 sıfır-olmayan bayt; dword'lar geçerli RVA'lar (0x569c48, 0x764700...) | V468-0c |
+| Ö12 | OEP dword packed içinde | YOK (ne VA ne RVA biçiminde) → OEP keşfi prolog-taraması + aile-bilinen-değer + 32/32 doğrulama ile | V468-0b |
+| Ö13 | DllMain prolog İKİ varyant | MOB `83 6D` (sub) · SING `83 7D` (cmp) → desen MASKELİ: `55 8B EC 83 ?? 0C 01 75`; MOB taramasında 2 aday çıkar (0x9EB0✓ + 0xCF901) → çoklu-aday protokolü gerekli ve çalışıyor | V468-A6 |
+| Ö14 | Y17 çapa dersi | şifreli metin düz-metin baytıyla ÇAPALANAMAZ (enc[0]=pt[0]^key[0]) — tam ofset taraması zorunlu; pt[0]-çapalı ilk tarama yanlış negatif üretti (keşif turundaki 'ham dosyada bulunamadı' sonucunun gerçek nedeni) | V468-A6 |
+| Ö15 | Y17 kısa-kayıt belirsizliği | tüm kayıtlar <24 B ise key[1] altı biti YAPISAL OLARAK belirsiz (rotl32 LSB penceresi j=24'e ulaşamaz) — eşdeğer key sınıfı tabloyu özdeş çözer; ≥25 B tek kayıt belirsizliği kaldırır; zincir-filtre (V334) 3-dilimde ZORUNLU | V468-A6 testi |
+| Ö16 | Tohum site envanteri (statik, izsiz) | MOB .retard1 **2.970** (+%5,2 / hedef 2.822) · SING .UzA0 **1.997** (−%5,2 / hedef 2.106) — kilitlenen kurallar: ret-C2/C3 geçiş + lodsd aday + lods-evrim-eax akış filtresi + evrim-pencere 6 + jcc yalnız işaretsiz (ja/jae/jb/jbe) | V469-0a..0d |
+| Ö17 | Tramplen kataloğu (statik keşif) | MOB 4 tramplen: 0x70aab2·0xbc5cd8 (Y161 bilinen ✓) + 0x6db84c·0x613cd9 (yeni) · SING 0x45dd13 (Y167 bilinen ✓) + 2 yeni — yakınsama ~320/site dengeli | V469 canlı |
+| Ö18 | x86mini ↔ capstone paritesi | küme-paritesi **%99,3 (MOB) / %99,5 (SING)** — 4,1 M talimat; farklar birkaç baytta iyileşen desync; capstone'dan türetilen gömülü tablolar: FPU mod=3 (364/512), FPU-bellek geçersiz (4 satır), grup /reg, 67-öneki | V469-1..2 |
+| Ö19 | Y158 süpürme alfabesi dersi | lodsd aday kümede DEĞİLSE SING −%8'de takılır (Y167'nin 'TÜM [esi/edi] yükleme' sözcüğü harfiyen doğru) · ret-iptal katı kuralı −%16 maliyetler (junk-ret geçişi doğru) | V469-0 |
+| Ö20 | Yükleme-sınır dersi (test) | yürüyüş sınırı son_rva HARİÇ tutar — tramplen bölüm son hizada olursa site kaybolur (sentetik fikstürde yakalandı: 2≠3 → tramplen +2 bayt kuyrukla çözüldü) | V469 test |
+
+---
+
+## 2. KİLİTLİ MİMARİ KARARLAR (15/15 — yönetim devri, 2026-12-10)
+
+| # | Karar | Seçim | Gerekçe |
+|---|-------|-------|---------|
+| K1 | Repo şekli | **Monorepo** — tek kök: `doc/ knowledge/ vmp394/ tests/` + mevcut `download/` (V-rapor arşivi), `scripts/` (V-betikleri), `work/` (ikili+kum havuzu) | Tek git deposu, tek doğruluk kaynağı; 402MB work/ taşınmaz |
+| K2 | Rehber yapısı | **Ana+detay** — bu dosya (mimari+yol haritası) + `doc/BL_01..BL_12` bileşen dosyaları | 12 bileşenin her biri kendi dosyasında derinleşir; ana rehber okunabilir kalır |
+| K3 | Bilgi tabanı | **MD+YAML** — `knowledge/*.yaml` makine-okur (mini-ayrıştırıcı, sıfır bağımlılık) + MD insan-okur; `tests/test_kb.py` çapraz-tutarlılık denetler | Drift imkânsız: test YAML↔MD↔kod üçlüsünü bağlar |
+| K4 | V468 kapsamı | **Tohumlu** — D-2 çekirdeği (teşhis→LZMA→bölüm→import→OEP→PE) + unpack sonrası handler/dispatch taraması ve DFG tohum raporu | "Dakikalar" katmanı eksiksiz + "saatler" katmanına köprü |
+| K5 | CLI | **Tek komut** — `python3 -m vmp394 unpack <dosya> [--stage ...] [--json]` | Tek giriş noktası; aşamalar `--stage` ile seçilir |
+| K6 | Güvenlik | **Salt-okur** — girdi asla yazılmaz; çıktılar `out/<sha256>/` | Sistem zarar görmesin (kullanıcı şartı) |
+| K7 | Testler | **Hepsi** — altın sha256 + aşama fikstürleri + 7/7 tespit paketi | Gerçek dosya regresyonu + izole birim testi |
+| K8 | Kanıt izi | **Zincirli** — manifest.json her alanda `kanit:` referansı | "Herhangi bir hata veya boşluğa yer olmamalı" şartı |
+| K9 | İzleme-6 | **Ayrı aksın** — kampanya mevcut planlı görev; araç yalnız tespit kütüphanesini paylaşır | Kampanya 402MB work/ bağımlı; araç saf |
+| K10 | λ tetikleme | **Yarı-oto** — hit raporu + hazır komut satırı; tek insan onayı | Yanlış tetikleme riski sıfır |
+| K11 | Dil/bağımlılık | **Stdlib saf** — Python 3, dış paket YOK | Offline/her makine; lzma+struct+hashlib yeter |
+| K12 | Sürümleme | **Semver+V** — araç `v0.x.y` (CHANGELOG.md), raporlar V468+ akar | İki zaman çizgisi ayrık ve bağlanmış |
+| K13 | Hata modu | **Karma** — teşhis yumuşak (parçalı parmak izi dökülür), unpack katı (dur + "ne aradım, nerede baktım, neden yok") | K8 ile uyumlu |
+| K14 | Çıktı PE | **İkisi de** — koşulabilir `unpacked.exe` (altın-düzen malzemeleştirme) + `manifest.json` (tüm haritalar) | Altın bayt-özdeşlik testi + denetlenebilirlik |
+| K15 | Teslim ritmi | **Aşamalı** — her aşama ayrı commit + kısa durum notu | Her durakta dur/devam denetlenebilir |
+
+---
+
+## 3. DEPO MİMARİSİ
+
+```
+/home/z/my-project/              ← monorepo kökü (git: main)
+├── DEV_PROJECT_GUIDE.md         ← BU DOSYA (mimari + yol haritası + kararlar)
+├── CHANGELOG.md                 ← araç semver günlüğü (v0.1.0'dan)
+├── doc/                         ← insan-okur bileşen belgeleri (BL = Bileşen)
+│   ├── BL_01_LZMA.md            ← 5-adım reçete + canlı ölçümler (V468)
+│   ├── BL_02_Bolumler.md        ← RSZ=0 mimarisi + malzemeleştirme kuralı
+│   ├── BL_03_Import_IAT.md      ← düzmetin mod + Y17 şifre kırma + IAT düzenleri
+│   ├── BL_04_OEP.md             ← prolog imzası + 32/32 protokol + aile değerleri
+│   ├── BL_05_Tespit.md          ← S1-S5 imzaları + parmak izi şeması
+│   └── BL_06..BL_12             ← (yol haritası Aşama H: devirt/ULTRA/mesaj/...)
+├── knowledge/                   ← makine-okur bilgi tabanı (mini-YAML)
+│   ├── imzalar.yaml             ← S1-S5 eşikleri
+│   ├── lzma.yaml                ← props, filtreler, PACKER_INFO yapısı
+│   ├── bolumler.yaml            ← malzemeleştirme kuralı + aile profilleri
+│   ├── import.yaml              ← çift-mod + Y17 formülü + bilinen-metin listesi
+│   ├── oep.yaml                 ← prolog imzası + bilinen OEP değerleri
+│   └── altin.yaml               ← altın sha256 matrisi + akış→bölüm eşlemesi
+├── vmp394/                      ← ÇALIŞAN ARAÇ (paket; python3 -m vmp394)
+│   ├── __init__.py __main__.py
+│   ├── pe32.py                  ← PE32 ayrıştırıcı (bölüm/EP/RVA↔ham)
+│   ├── kb.py                    ← bilgi tabanı yükleme + doğrulama
+│   ├── asama_tespit.py          ← Aşama 1: teşhis + parmak izi
+│   ├── asama_lzma.py            ← Aşama 2: PACKER_INFO + decode
+│   ├── asama_bolum.py           ← Aşama 3: malzemeleştirme + PE yeniden-inşa
+│   ├── asama_import.py          ← Aşama 4: import/IAT raporu
+│   ├── asama_oep.py             ← Aşama 5: OEP adayları + 32/32
+│   └── manifest.py              ← kanıt-izli çıktı birleştirici
+├── tests/                       ← pytest-ssız saf testler (unittest)
+│   ├── test_altin.py            ← sha256 bayt-özdeşlik (2 dosya × yeniden-inşa)
+│   ├── test_tespit.py           ← 7/7 tespit paketi (V467 devamlılığı)
+│   ├── test_fikstur.py          ← sentetik PE roundtrip (LZMA+malzemeleştirme)
+│   └── test_kb.py               ← YAML↔MD↔kod çapraz-tutarlılık
+├── download/                    ← V-rapor arşivi + kullanıcı teslimatları (DURUM_RAPORU_*.md, Yontemler.md, TotalGuided.md, KAPASITE_ENVANTERI.md, vmp394_tespitci.py, vmp394_aile.yar)
+├── scripts/                     ← V-betikleri (v430..v468; idempotent, arşiv)
+├── upload/                      ← kullanıcı girdileri (salt-okur)
+└── work/                        ← ikililer + kum havuzu (binaries/, v393/, orijinal/)
+```
+
+**Altın ikililer** (`work/binaries/`, test girdileri — ASLA değiştirilmez):
+
+| Dosya | sha256 | Rol |
+|-------|--------|-----|
+| metin2-mobware-v3.dll | 60e54e0b…77e1aadd | TP girdi (MOB packed) |
+| Singularity_final.dll | b978bcb6…95ace050 | TP girdi (SING packed) |
+| metin2-mobware-v3.UNPACKED.dll | 4bbc8e5c…2169e7b8 | Altın çıktı (MOB) |
+| Singularity_final.UNPACKED.dll | a5f7a7bf…1732a05f | Altın çıktı (SING) |
+
+---
+
+## 4. KANIT ZİNCİRİ HARİTASI — 12 BİLEŞEN → NEREDE YAŞAR
+
+| BL | Bileşen | Durum | KB | doc/ | Birincil kanıt |
+|----|---------|-------|-----|------|----------------|
+| 01 | LZMA statik unpack | **araçta (V468)** | lzma.yaml | BL_01 | Y16, Y22, V468-0b/0d canlı |
+| 02 | Section mimarisi | **araçta (V468)** | bolumler.yaml | BL_02 | Y32-Y33, V365-V366, V468-0d |
+| 03 | Import/IAT | **araçta (V468)** | import.yaml | BL_03 | Y17, V333, V400, V468-0c |
+| 04 | OEP | **araçta (V468)** | oep.yaml | BL_04 | Y18, Y60, Y63, B6 |
+| 05 | Tespit + parmak izi | **araçta (V468)** | imzalar.yaml | BL_05 | V466-1, V467 (7/7) |
+| 06 | Virtualization (devirt tohum) | **tohum raporu araçta (V469)** | tohum.yaml | BL_06 | Y158-Y161, Y167, V469-0a..0d canlı |
+| 07 | Mutation (statik devirt) | yöntem-kataloğu → Aşama H | (BL_07 plan) | — | Y13-Y15, Y73, V391 |
+| 08 | ULTRA (V+M) | yöntem-kataloğu → Aşama H | (BL_08 plan) | — | Y15, Y31, V325-V327, V393 |
+| 09 | Mesaj makinesi | arşiv+takip (V449-V465 kapalı) | — | — | Y454, V457-V465 |
+| 10 | Bütünlük kapıları | arşiv (6 gate envanteri) | — | — | Y37-Y39, V369-V374 |
+| 11 | İsim-KDF | arşiv (tek tablo, SEED) | — | — | Y166, V393-x1 |
+| 12 | Kapalı döngü | arşiv + fikstür üreticisi → Aşama I | — | — | Y24, Y25, Y28-Y29 |
+
+Kaynak kataloğu: `download/Yontemler.md` (Y1-Y454+), `download/TotalGuided.md`
+(FAZ 0-11), `download/KAPASITE_ENVANTERI.md`, `download/DURUM_RAPORU_V*.md` (436-467).
+
+---
+
+## 5. DOĞRULANMIŞ TEKNİK ÇEKİRDEK (araç kodunun okuduğu formüller)
+
+### 5.1 Tespit imzaları (Aşama 1; V466-1 ölçümü, V467 7/7)
+
+```
+S1  ≥3 bölüm vsz>0 & rsz=0            → içerik paketlenmiş (yapısal, içeriğe dirençli)
+S2  LZMA props 5D 00 00 00 01 tek konum → başlıksız LZMA ailesi
+S3  EP, dev ham-veri bölümü içinde      → VM girişi (.retard1/.UzA2)
+S4  bölüm adı .retard*/.UzA*/.vmp*      → ad ailesi (derleme-başı rastgele ad)
+S5  32-bit + IMAGE_FILE_DLL             → aile hedef sınıfı
+skor≥4 & S1 → PACKED; skor≥3 & S1 → muhtemel; !S1 & S2 & VM&ad → ACILMIS
+```
+Stub baytları dosyadan dosyaya değişir (3/4033 ortak) → imza BAYT değil YAPI
+üzerine. Yanlış-pozitif: sentetik temiz PE 1/5, ELF 0, rastgele bayt 0.
+
+### 5.2 PACKER_INFO + LZMA (Aşama 2; Y16 + V468-0b düzeltmesi)
+
+```
+props            = 5D 00 00 00 01   (dosyada TEK aday; MOB@0x1978c3, SING@0x202ed9 ham)
+props_RVA        = ham→RVA dönüşümü (bölüm tablosuyla)
+tablo keşfi      = dosyada <uint32 props_RVA><uint32 0x00000005> 8-bayt desenini ara
+                   (MOB: tablo ham 0x22f86c · SING: 0x255789)
+girdi            = 8 bayt {uint32 Src; uint32 Dst}  — Src: RVA! (canlı ölçüm Ö2; Y16'daki
+                   "Src" tanımı RVA uzayı olarak netleştirildi)
+girdi[0]         = {props_RVA, 5}   (Dst=5 = props bayt sayısı)
+girdi[1..N]      = {akış_src_RVA, hedef_RVA}; N=4 bu ailede (MOB: .text/.rdata/.data/.retard0
+                   · SING: .text/.rdata/.data/.UzA0)
+sonlandırma      = ilk src'si ham uzaya eşlenmeyen girdide dizinin sonu
+                   (sonrası şifreli/rastgele bölge — Ö3)
+decode           = lzma.LZMADecompressor(format=FORMAT_RAW,
+                   filters=[{FILTER_LZMA1, dict_size=1<<24, lc=3, lp=0, pb=2}])
+                   — başlıksız + boyutsuz (end-marker'lı); akış kaynağı = RVA→ham
+                   dönüştürülmüş ofsetten dosya-sonuna (decompressor end-marker'da durur)
+```
+**img/ham dersi (V335):** akışlar ve tablolar HAM ofsette okunur; RVA-uzayı
+görüntüsünden okursa sıfır döner ve hata SESSİZ olur → aşama, dönüşümü açık
+yapar ve boş çıktıyı hata sayar (katı mod).
+
+### 5.3 Malzemeleştirme + PE yeniden-inşa (Aşama 3; V468-0d kuralı)
+
+```
+for bölüm in rsz==0 bölümleri (tablo sırasıyla):
+    akış = decode[hedef_RVA == bölüm.va]        # eşleşme yoksa bölüm dokunulmaz kalır
+    yeni_rsz = len(akış)                        # zaten 0x200 hizalı (aile ölçümü);
+                                                 # değilse hizaya yuvarla + sıfır-dolgu
+    yeni_ham  = son_ham_uc;  son_ham_uc += yeni_rsz   # sıralı append (altın düzen)
+pe yeniden-inşa:
+    1. packed dosyanın TAMAMI kopyalanır (başlıklar dahil — yalnız 8 alan değişir)
+    2. bölüm tablosunda rsz==0 olan 4 bölüme yeni rsz/ham yazılır
+    3. akış içerikleri yeni ham ofsetlere yazılır
+    4. EP DEĞİŞTİRİLMEZ (altın düzen; --oep-düzelt ile Aşama 5 değeri yazılabilir)
+kabul: sha256(çıktı) == altin.yaml'daki değer   ← en güçlü regresyon testi
+```
+
+### 5.4 Import/IAT (Aşama 4; çift-mod — V468-0c + Y17)
+
+```
+MOD A (bu aile — MOB/SING canlı): çözülen akışlarda DÜZMETİN tarama
+    DLL adı: [\w\-\.]{4,60}\.dll (büyük/küçük duyarsız)
+    kanıt: MOB .rdata → ntdll, python27, shcore, user32, xinput1_1..1_4, xinput9_1_0
+           MOB .data → imagehlp · MOB .retard0/SING .UzA0 → USER32, sbiedll (Sandboxie!)
+MOD B (import koruması AÇIK yapılandırma — Y17 fallback):
+    enc[i] = pt[i] XOR uint8(rotl32(key,i) + i);  key = rand32() dosya-başına
+    4-dilim saldırı (bilinen metin ≥25 B, örn. api-ms-win-crt-runtime-l1-1-0.dll):
+      b0=enc[0]^pt[0]; b8=(enc[8]^pt[8])-8; b16=(enc[16]^pt[16])-16; b24=(enc[24]^pt[24])-24
+      key = b0 | b24<<8 | b16<<16 | b8<<24        (matematik: rotl32(key,8k) LSB = key bayt (4-k))
+    doğrulama: kullanılmayan ≥25 bağımsız bayt + zincir-filtre (≥3 ardışık geçerli
+    kayıt, min uzunluk 6 — V334 dersi)
+    3-dilim + brute-force varyantı: bilinen metin ≥17 B → key[1] 256 adayla taranır
+IAT düzeni teşhisi:
+    SING tipi → küçük ham-verili bölüm (.UzA1: 0x800 ham, dword'lar geçerli RVA)
+    MOB tipi  → kalıcı IAT YOK (çağrı-başına çözümleme; IAT deliği 168B/27 slot)
+```
+
+### 5.5 OEP (Aşama 5; Ö9/Ö12 + Y60/Y63/B6)
+
+```
+aday üretimi : çözülen .text içinde DllMain prolog imzası ara:
+               55 8B EC 83 7D 0C 01 75   (push ebp; mov ebp,esp; cmp [ebp+0Ch],1; jne)
+               → RVA listesi (MOB: 0x9EB0 tek güçlü aday; SING: 0x5F070)
+aile-bilinen : knowledge/oep.yaml — MOB 0x9EB0 (Y60 çağıran-zinciri), SING 0x5F070
+               (Y63 TLS-VA) → doğrudan karşılaştırma
+32/32 doğrulama (B6): aday RVA'daki 32 bayt, altın/orijinal referansla birebir
+               olmalı; referans yoksa prolog+bağlam analiziyle "güçlü aday" raporu
+EP yazımı    : yalnız --oep-duzurt bayrağıyla; varsayılan altın düzen (EP dokunmaz)
+not          : OEP dword packed dosyada düz biçimde YOK (Ö12) — aile dışı yeni
+               dosyada aday listesi + insan onayı protokolü uygulanır
+```
+
+### 5.6 Kanıt-izli manifest (her çıktı alanında)
+
+```json
+{"lzma": {"akislar": [{"dst": "0x1000", "uzunluk": 1088512,
+   "kanit": "V468-0b ölçüm; Y22 reçete; tablo ham 0x22f86c girdi 1"}]}}
+```
+
+---
+
+## 6. V468 YOL HARİTASI — AŞAMALI İCRA PLANI
+
+| Aşama | İçerik | Çıkış | Kabul kriteri | Durum |
+|-------|--------|-------|---------------|-------|
+| **A0** | Bu rehber + karar kilidi + repo yapısı | DEV_PROJECT_GUIDE.md, dizinler | Kullanıcı onayı (verildi: "sana bırakıyorum") | ✅ bu tur |
+| **A1** | Bilgi tabanı (6 YAML) + BL_01-05 belgeleri | knowledge/, doc/ | test_kb geçer | ✅ bu tur |
+| **A2** | Çekirdek modüller: pe32 + kb + CLI iskelet | vmp394/ paketi | `python3 -m vmp394 --yardim` çalışır | ✅ bu tur |
+| **A3** | Tespit aşaması (V467 devamlılığı) | asama_tespit.py | test_tespit 7/7 | ✅ bu tur |
+| **A4** | LZMA aşaması | asama_lzma.py | 2 dosya × 4 akış; uzunluklar altınla tam eş | ✅ bu tur |
+| **A5** | Malzemeleştirme + PE inşası | asama_bolum.py | **sha256 == altın (2/2)** | ✅ bu tur |
+| **A6** | Import + OEP aşamaları | asama_import/oep.py | OEP 32/32 ×2; sbiedll tespiti; .UzA1 dword raporu | ✅ bu tur |
+| **A7** | Altın + fikstür test paketi | tests/ | TÜM testler yeşil | ✅ bu tur |
+| **A8** | V468 raporu + commit + CHANGELOG v0.1.0 | DURUM_RAPORU_V468.md | kullanıcı teslimi | ✅ bu tur |
+| **B (V469)** | Devirt TOHUM raporu: dispatch-site taraması (Y158 süpürme+yürüyüş, x86mini sıfır-bağımlılık çözücüyle), tramplen kataloğu, L1/L2 adayları, VIP kanunu → "saatler" katmanına girdi listesi | asama_tohum.py + x86mini.py + BL_06 + tohum.yaml | MOB 2.970 (+%5,2) / SING 1.997 (−%5,2) — bant ±%6 (gerekçeli) · Y161/Y167 tramplen + L1/L2 üyelik doğrulandı | ✅ tamamlandı |
+| **C (V470)** | Karşı-üretim kapsülü: yamalı motorla bilinen-ayarlı test dosyaları → tespitçi/unpacker regresyon havuzu (kapalı döngü Y25) | fixtures-uretici | yeni dosya × 5 ayar: teşhis doğru + unpack tam | ⬜ |
+| **D (V471)** | Sürüm matrisi: 3.5.1-3.9.4 arası imza dayanıklılığı (universalAllver 12 örnek) | imzalar-v2 | sürüm-başına tespit tablosu | ⬜ |
+| **E (V472)** | BL_06-08 belgeleri (devirt/mutation/ULTRA yöntem kataloğunun araç-laştırılabilir özetleri) | doc/ | her Y-yöntem için girdi/çıktı/algoritma üçlüsü | ⬜ |
+| **İ6** | İzleme-6: kampanya s0 ağır-birim bitişi + s1 dağılım; λ=0,50 sürer | izleme betiği (mevcut akış) | kapsam ≥%40 kontrol noktası | ⬜ paralel |
+| **λ** | Hit gelirse: yarı-oto λ=3,0 (rapor + hazır komut + tek onay) | protokol dokümanı | — | ⬜ tetik-bekler |
+
+**Aşama bağımlılıkları:** A0→A1→A2→(A3‖A4)→A5→A6→A7→A8; B, A8 sonrası;
+C, B sonrası (tohum taraması üretilen dosyalarda da koşmalı); D bağımsız; E paralel.
+
+## 7. TEST STRATEJİSİ (A7 detayı)
+
+1. **Altın (test_altin.py):** packed → araç → unpacked.exe; `sha256 == altin.yaml`
+   değeri. MOB ve SING için ayrı ayrı. Bu test geçerse statik unpack "dakikalar"
+   katmanı KANITLANMIŞTIR (bayt-düzeyinde).
+2. **Tespit (test_tespit.py):** V467'nin 7 senaryosu (2 TP + 2 ACILMIS + temiz
+   PE + ELF + rastgele bayt). Prototip davranış kayması = hata.
+3. **Fikstür (test_fikstur.py):** sentetik mini-PE üret (4 rsz0 bölüm + gerçek
+   LZMA akışı + props + PACKER_INFO) → unpack → içerik eşitliği. Amaç: aile
+   dışına genelleme kabiliyeti +Offline hızlı test.
+4. **KB (test_kb.py):** her YAML alanı MD'deki karşılığıyla eşit; imza eşikleri
+   koddaki sabitlerle eşit; altın sha256'ler work/binaries gerçek dosyalarıyla
+   eşit (dosya bozulması/swap tespiti).
+
+**Test matematiği:** 4-dilim key türetmesinin yanlış-pozitif olasılığı =
+256^(-25) < 10^-60 (25 bağımsız doğrulama baytı); 3-dilim = 256^(-14)×256^-1…
+brute-force dahil < 10^-36. Zincir-filtre (≥3 ardışık, min 6 uzunluk) üstüne
+binince pratikte sıfır.
+
+## 8. HATA MODU VE GÜVENLİK POLİTİKALARI
+
+- **Teşhis yumuşak:** imza puanı kaç olursa olsun parmak izi dökülür; yanlış
+  teşhis engellenmez ama `guven` skoruyla işaretlenir.
+- **Unpack katı:** props bulunamazsa / tablo deseni yoksa / decode boşsa / akış
+  hedefi bölüm tablosuna eşlenmezse → DUR + `hata_raporu`: aranan desen, bakılan
+  aralık, bulunan aday sayısı, neden reddedildiği (K8 kanıt iziyle).
+- **Salt-okur:** girdi `open(rb)` dışında hiçbir modda açılmaz; çıktı dizini
+  `out/<girdi-sha256>/`; `--force` YOKtur (orijinal üstüne yazma seçeneği bilinçli
+  olarak var edilmedi).
+- **Bellek güvenliği:** decode üst sınırı 512MB (max_length) — bozuk akışta RAM
+  patlaması engellenir; tüm struct erişimleri uzunluk denetimli.
+
+## 9. RİSK KAYDI
+
+| Risk | Olasılık | Etki | Azaltıcı |
+|------|----------|------|----------|
+| Aile dışı dosyada Src=ham ofset çıkar (yapı varyasyonu) | orta | Aşama 2 durur | keşif deseni İKİ yorumu da dener (RVA önce, ham yedek); kanıt: Ö2 |
+| Akış uzunluğu 0x200 hizasız | düşük | PE inşası sapar | yuvarla+sıfır-dolgu; altın test hemen yakalar |
+| Yeni dosyada düzmetin import YOK (Mod B gerekir) | orta | Aşama 4 zayıflar | Y17 fallback hazır; bilinen-metin listesi genişletilebilir (KB) |
+| OEP aile dışı dosyada çok-adaylı | yüksek | EP yazımı gecikir | aday listesi + insan onayı; aile-bilinen değerler KB'de |
+| work/ recycle kaybı | orta | testler koşamaz | Y24 idempotent kural; altın sha256'ler KB+repo'da; ikililer git-LFS dışı ama raporlarda parmak izi var |
+| Kampanya kaynak çakışması | düşük | yavaşlama | K9: ayrı aksın; araç CPU'suz saniyeler |
+| Yanlış-pozitif tespit (yeni packer varyantı) | düşük | yanlış teşhis | yapısal imza + skor; ACILMIS/TEMIZ ayrımı; D aşamasında sürüm matrisi |
+
+## 10. İZLEME-6 + λ PROTOKOLÜ (K9/K10)
+
+- Kampanya mevcut betiklerle akar (s0 427/1303 birim tamam @V464; ETA 2,2-5,2
+  gün; λ=0,50; P(0)=%60,5). Araç tespit kütüphanesini paylaşır, başka müdahale
+  etmez. İzleme-6 raporu: s0 ağır birim bitince + s1 dağılım netleşince.
+- **Hit gelirse (yarı-oto):** rapor → hazır komut (λ=3,0 restart satırı) → tek
+  insan onayı → çalıştır. Otomatik restart YOKTUR.
+
+## 11. SÜRÜMLEME VE TESLİM RİTMİ (K12/K15)
+
+- Araç: `v0.1.0` (V468 = A0-A8) → `v0.2.0` (V469 tohum) → … CHANGELOG.md'de
+  her sürüm: eklenen aşama + test sayısı + kanıt referansları.
+- Her aşama ayrı commit; commit mesajı `V468-A5: malzemeleştirme + altın sha256 2/2`.
+- Rapor akışı V468, V469… download/DURUM_RAPORU_*.md olarak sürer.
+
+## 12. "HER ŞEYİ ÇÖZEBİLEN SİSTEM" VİZYONU — KATMAN MATRİSİ
+
+| Katman | Soru | Süre (yeni dosya) | Araç durumu |
+|--------|------|-------------------|-------------|
+| L0 tespit | aynı aile mi? | saniyeler | ✅ araçta |
+| L1 parmak izi | hangi özelliklerle? | saniyeler | ✅ araçta (yapısal) |
+| L2 statik unpack | orijinal kod/veri geri gelir mi? | dakikalar | ✅ araçta (bayt-özdeş kanıtlı) |
+| L3 devirt tohum | VM katmanı girdileri listelenir | dakikalar→saatler | ⬜ V469 (yöntem transferi kanıtlı: Y167) |
+| L4 tam devirt | orijinal kaynak mantık | saatler | yöntem kataloğu hazır (629 yöntem), araç-dışı |
+| L5 karşı-üretim | kapalı döngü test kapsülü | — | ⬜ V470 (Y25 kanıtlı) |
+
+---
+*Bu rehber V468'de yazıldı; her V-raporu yeni bulguyu ilgili BL/KB dosyasına
+işler ve rehberin aşama tablosunu günceller. Tek gerçeğin üç yüzü: doc/ (neden),
+knowledge/ (ne), vmp394/ (nasıl).*

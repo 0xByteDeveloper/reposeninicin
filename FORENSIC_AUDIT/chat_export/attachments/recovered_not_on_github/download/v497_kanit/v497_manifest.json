@@ -1,0 +1,958 @@
+{
+ "arac": "vmp394 v0.8.0",
+ "girdi": {
+  "yol": "/home/z/my-project/work/mob497/mobware-external/metin2-mobware-v3-loader.exe",
+  "sha256": "9177cf61e20d5b4476dd7139ce14c32312a13331b6df37673eb913c91e18f475",
+  "boyut": 5155840
+ },
+ "asamalar": {
+  "tespit": {
+   "teshis": "PACKED — VMProtect ailesi (muhtemel)",
+   "guven": "3/5",
+   "imzalar": {
+    "S1_rsz0_deseni": true,
+    "S2_lzma_props": true,
+    "S3_ep_vm_akisinda": true,
+    "S4_ad_ailesi": false,
+    "S5_32bit_dll": false
+   },
+   "parmak_izi": {
+    "ep_rva": "0x7bf6f1",
+    "ep_bolumu": ".dumbass",
+    "bolumler": [
+     {
+      "ad": ".text",
+      "vsz": "0x8dbf1",
+      "rsz": "0x0"
+     },
+     {
+      "ad": ".rdata",
+      "vsz": "0x27854",
+      "rsz": "0x0"
+     },
+     {
+      "ad": ".data",
+      "vsz": "0x1344",
+      "rsz": "0x0"
+     },
+     {
+      "ad": ".dumbass",
+      "vsz": "0x3005a1",
+      "rsz": "0x0"
+     },
+     {
+      "ad": ".dumbass",
+      "vsz": "0x4ea500",
+      "rsz": "0x4ea600"
+     },
+     {
+      "ad": ".rsrc",
+      "vsz": "0x1d5",
+      "rsz": "0x200"
+     }
+    ],
+    "lzma_props_konum": [
+     "0x4ea19f"
+    ],
+    "rsz0_bolumler": [
+     ".text",
+     ".rdata",
+     ".data",
+     ".dumbass"
+    ],
+    "vm_akis_bolumu": {
+     "ad": ".dumbass",
+     "rsz": "0x4ea600"
+    },
+    "ad_ailesi_eslesme": [],
+    "iat_ipucu": null,
+    "not": "dispatch profili / mutasyon sitesi / complexity katmanı statik taramayla ÇIKMAZ — devirt hattı (BL_06+, V469) gerekir; bu çıktı YAPISAL parmak izidir"
+   },
+   "kanit": "imzalar S1-S5: V466-1 ölçümü + V467 7/7 test · doc/BL_05_Tespit.md"
+  },
+  "lzma": {
+   "props_ham": [
+    "0x4ea19f"
+   ],
+   "tablo_ham": "0x35323a",
+   "src_yorumu": "rva",
+   "akis_sayisi": 4,
+   "akislar": [
+    {
+     "girdi": 1,
+     "src_rva": "0x3e8afd",
+     "src_ham": "0x2eefd",
+     "dst_rva": "0x1000",
+     "uzunluk": 580608
+    },
+    {
+     "girdi": 2,
+     "src_rva": "0x792880",
+     "src_ham": "0x3d8c80",
+     "dst_rva": "0x8f000",
+     "uzunluk": 162304
+    },
+    {
+     "girdi": 3,
+     "src_rva": "0x4304fe",
+     "src_ham": "0x768fe",
+     "dst_rva": "0xb7000",
+     "uzunluk": 3584
+    },
+    {
+     "girdi": 4,
+     "src_rva": "0x446a6e",
+     "src_ham": "0x8ce6e",
+     "dst_rva": "0xb9000",
+     "uzunluk": 3147264
+    }
+   ],
+   "reddedilen_adaylar": [],
+   "kanit": "Y22 reçete + V468-0b canlı ölçüm (Src=RVA) · tablo ham 0x35323a (rva yorumu) · props ham 0x4ea19f"
+  },
+  "surum": {
+   "parmak_izi": {
+    "dll_bayragi": 0,
+    "akis_sayisi": 4,
+    "rsz0_bolum_sayisi": 4,
+    "ad_ailesi": "yok",
+    "kalici_iat_bolumu": 0,
+    "kalici_iat_bolum_adi": null,
+    "idata_bolumu": 0,
+    "reloc_bolumu": 0,
+    "rsrc_bolumu": 1,
+    "vm_akisli_bolum_sayisi": 1,
+    "ep_bolumu_ham_rsz": "0x4ea600"
+   },
+   "profil": null,
+   "not": "bilinen profillerle birebir eşleşmedi — yeni profil adayı; universalAllver ekseni doldurulduğunda sınıflama güncellenir",
+   "kanit": "V471-0a/0b/0c (Ö27-Ö43) · knowledge/imzalar_v2.yaml · BL_05"
+  },
+  "bolum": {
+   "malzelesenler": [
+    {
+     "bolum": ".text",
+     "va": "0x1000",
+     "yeni_rsz": "0x8dc00",
+     "yeni_ham": "0x4eac00",
+     "akis_uzunlugu": 580608
+    },
+    {
+     "bolum": ".rdata",
+     "va": "0x8f000",
+     "yeni_rsz": "0x27a00",
+     "yeni_ham": "0x578800",
+     "akis_uzunlugu": 162304
+    },
+    {
+     "bolum": ".data",
+     "va": "0xb7000",
+     "yeni_rsz": "0xe00",
+     "yeni_ham": "0x5a0200",
+     "akis_uzunlugu": 3584
+    },
+    {
+     "bolum": ".dumbass",
+     "va": "0xb9000",
+     "yeni_rsz": "0x300600",
+     "yeni_ham": "0x5a1000",
+     "akis_uzunlugu": 3147264
+    }
+   ],
+   "cikti": "unpacked.exe",
+   "sha256": "7b28315765dcb0773cae20e79e6c1f696f311df4c7f52ea345da928a0bbdacb3",
+   "sha256_altin_esit": null,
+   "kanit": "V468-0d malzemeleştirme kuralı · doc/BL_02"
+  },
+  "import": {
+   "mod": "A — akış-içi düzmetin",
+   "duzmetin_dll": {
+    "0x8f000": [
+     "Kernel32.dll",
+     "metin2-mobware-v3.dll",
+     "xinput1_1.dll",
+     "xinput1_2.dll",
+     "xinput1_3.dll",
+     "xinput1_4.dll",
+     "xinput9_1_0.dll"
+    ],
+    "0xb9000": [
+     "USER32.DLL",
+     "sbiedll.dll"
+    ]
+   },
+   "y17_saldırı": [],
+   "iat": {
+    "bolum": ".data",
+    "boyut": "0xe00",
+    "duzen": "SING tipi — kalıcı IAT işaretçi tablosu",
+    "gecerli_rva_dword": 109,
+    "kanit": "V468-0c Ö11 (.UzA1 dword'ları RVA uzayında)"
+   },
+   "kanit": "V468-0c (Mod A canlı) · Y17/V333 (Mod B) · doc/BL_03"
+  },
+  "oep": {
+   "profil": null,
+   "giris_turu": "exe-crt (MSVC CRT kuyruk-zincir girişi — V471-0c Ö41)",
+   "adaylar": [],
+   "aile_bilinen_oep": null,
+   "bilinen_adayda": null,
+   "bilinen_dosya": null,
+   "dogrulama_32": null,
+   "durum": "adaya rastlanmadı — .text içinde CRT kuyruk-zinciri yok",
+   "ep_yazimi": "yalnız --oep-duzurt bayrağıyla, doğrulanmış adayla; varsayılan altın düzen EP dokunmaz (V468-0d Ö7)",
+   "kanit": "Y18/Y60/Y63/B6 + V468-0c Ö9 + V471-0c Ö31/Ö41 · doc/BL_04_OEP.md"
+  },
+  "tohum": {
+   "durum": ".dumbass üzerinde 2,038 dispatch site",
+   "vm_bolumu": ".dumbass",
+   "bolum_secimi": "otomatik",
+   "profil": null,
+   "bolum_raporlari": [
+    {
+     "bolum": ".rdata",
+     "aday": 112,
+     "site": 2
+    },
+    {
+     "bolum": ".dumbass",
+     "aday": 15006,
+     "site": 2038
+    },
+    {
+     "bolum": ".dumbass",
+     "aday": 19367,
+     "site": 2021
+    }
+   ],
+   "site_sayisi": 2038,
+   "sinif_dagilimi": {
+    "push-ebp-ret": 537,
+    "jmp-ebp": 1166,
+    "uzak-zincir": 335
+   },
+   "tramplenler": {
+    "0x26d2cf": 335
+   },
+   "bilinen_tramplen_dogrulama": null,
+   "l1l2": {
+    "l1_aday_sayisi": 190,
+    "l2_aday_sayisi": 946,
+    "l1_ornek": [
+     "0xc17de",
+     "0xc4555",
+     "0xc4636",
+     "0xc9690",
+     "0xca4ee"
+    ],
+    "l2_ornek": [
+     "0xb9181",
+     "0xb9492",
+     "0xb9799",
+     "0xb9d2f",
+     "0xb9faf"
+    ],
+    "not": "girişler çalışma-zamanı dolaylı geçişlerle ulaşılır — aday listesi; iz-dönemi bilinenler KB tohum.yaml"
+   },
+   "vip_kanunu": "VIP = RETADDR+1 (Y34-Y35; V452-V454)",
+   "kaynak_yontemler": "Y158 · Y161 · Y167 (V389-V391)",
+   "kalibrasyon_surumu": "V469-0 (capstone kalibrasyonu: MOB +%5,6 / SING -%4,7)",
+   "kb_karsilastirma": null,
+   "kanit": "BL_06, V469",
+   "tam_liste": "tohum_siteleri.json"
+  },
+  "devirt": {
+   "mod": "referanssız (Aşama H adım-3 ilk dilim)",
+   "envanter_ozet": {
+    "aday_giris": 845,
+    "benzersiz_hedef": 845,
+    "kocan_tarzi_push_e8": 485,
+    "duz_e8": 360,
+    "vm_bolumu": ".dumbass",
+    "not": "aday-operand filtresi her-hiza doğrulaması ister; IMGUIM ölçümünde 26/437 aday-operand çıktı (Ö58) — gerçek oran referansla doğrulanabilir",
+    "kanit": "V474-1 · Ö58 · doc/BL_07 §4c"
+   },
+   "stub_anatomi": {
+    "prolog_dagilimi": {
+     "nop_jmp": 339,
+     "nop_diger": 491,
+     "diger": 12,
+     "push_pop_dizisi": 3
+    },
+    "vip_retaddr_giris": 8,
+    "ascii_ad_sayisi": 2,
+    "decoy_yamali_giris": 0,
+    "derin_imm_olculen": 412,
+    "derin_imm_benzersiz": 404,
+    "derin_imm_benzersiz_orani": 0.981,
+    "ornekler": [
+     {
+      "vm_rva": "0x1a1316",
+      "sev1": "0x207b1b",
+      "sev2": "0x2e60fc",
+      "decoy_yama": false,
+      "derin_imm": "0xa9d4382d",
+      "imm_reg": "edx"
+     },
+     {
+      "vm_rva": "0x27bfed",
+      "sev1": "0x19fb71",
+      "sev2": "0x380ef5",
+      "decoy_yama": false,
+      "derin_imm": "0x4bc7087f",
+      "imm_reg": "esi"
+     },
+     {
+      "vm_rva": "0x2d5543",
+      "sev1": "0x2edbe6",
+      "sev2": "0x23ef37",
+      "decoy_yama": false,
+      "derin_imm": "0x42d8d4",
+      "imm_reg": "ebx"
+     },
+     {
+      "vm_rva": "0x27ae69",
+      "sev1": "0xf72b4",
+      "sev2": "0x377283",
+      "decoy_yama": false,
+      "derin_imm": "0x449f74",
+      "imm_reg": "ecx"
+     },
+     {
+      "vm_rva": "0x225100",
+      "sev1": "0x17fc10",
+      "sev2": "0x306509",
+      "decoy_yama": false,
+      "derin_imm": "0x427018",
+      "imm_reg": "edx"
+     },
+     {
+      "vm_rva": "0x344da1",
+      "sev1": "0x26ded8",
+      "sev2": "0x2bef97",
+      "decoy_yama": false,
+      "derin_imm": "0x232db25b",
+      "imm_reg": "edx"
+     },
+     {
+      "vm_rva": "0x235469",
+      "sev1": "0x2a0a31",
+      "sev2": "0x2c46e1",
+      "decoy_yama": false,
+      "derin_imm": "0x192ffec",
+      "imm_reg": "edi"
+     },
+     {
+      "vm_rva": "0x11b976",
+      "sev1": "0x3b11a6",
+      "sev2": "0x3957f3",
+      "decoy_yama": false,
+      "derin_imm": "0x6ec5143d",
+      "imm_reg": "ecx"
+     },
+     {
+      "vm_rva": "0x3815b3",
+      "sev1": "0x2dfe12",
+      "sev2": "0xb9dab",
+      "decoy_yama": false,
+      "derin_imm": "0x4029a8",
+      "imm_reg": "eax"
+     },
+     {
+      "vm_rva": "0x22e5e9",
+      "sev1": "0x3985d6",
+      "sev2": "0x3b5bb6",
+      "decoy_yama": false,
+      "derin_imm": "0x97ac2d61",
+      "imm_reg": "edx"
+     },
+     {
+      "vm_rva": "0x15759d",
+      "sev1": "0x1420eb",
+      "sev2": "0x19654e",
+      "decoy_yama": false,
+      "derin_imm": "0x439b59",
+      "imm_reg": "ecx"
+     },
+     {
+      "vm_rva": "0x37b006",
+      "sev1": "0x2a06f7",
+      "sev2": "0x10ea9b",
+      "decoy_yama": false,
+      "derin_imm": "0x448dd3",
+      "imm_reg": "ecx"
+     }
+    ],
+    "ders": "derin imm32 kopya-başına benzersiz → kimlik aritmetik zincirle üretiliyor; çözüm emülatör (Y73 handler çözümü, sonraki halka) — hash doğrudan gömülmez (Ö59)",
+    "kanit": "V474-1/2/3 · Ö56-Ö60 · doc/BL_07 §4c"
+   },
+   "dinamik_isim_kayitlari": {
+    "hint_name_kayit_sayisi": 38,
+    "hint_name_ornekler": [
+     {
+      "bolum": ".dumbass",
+      "rva": "0x3be7ec",
+      "ad": "LocalAlloc"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x3e72aa",
+      "ad": "VirtualQuery"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x428b5e",
+      "ad": "_lock_file"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x729804",
+      "ad": "_libm_sse2_acos_precise"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x732b6c",
+      "ad": "fyw"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x7344a4",
+      "ad": "abort"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x737dbe",
+      "ad": "Sleep"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x746332",
+      "ad": "LocalFree"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x759756",
+      "ad": "D3DX11CreateShaderResourceViewFromFileA"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x75e95a",
+      "ad": "ImmReleaseContext"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x762496",
+      "ad": "free"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x76709e",
+      "ad": "strncmp"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x775cce",
+      "ad": "fputc"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x775e82",
+      "ad": "GetModuleHandleA"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x777968",
+      "ad": "___lc_codepage_func"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x781292",
+      "ad": "GetUserObjectInformationW"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x7b23a8",
+      "ad": "qsort"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x7bc0ce",
+      "ad": "D3D11CreateDeviceAndSwapChain"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x7bec3c",
+      "ad": "GetModuleFileNameW"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x7c22ae",
+      "ad": "SetProcessAffinityMask"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x7e3bc2",
+      "ad": "DwmExtendFrameIntoClientArea"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x7ed5f6",
+      "ad": "SetThreadAffinityMask"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x7f9bdc",
+      "ad": "GetProcAddress"
+     },
+     {
+      "bolum": ".dumbass",
+      "rva": "0x7ff2a4",
+      "ad": "GetProcessWindowStation"
+     }
+    ],
+    "dll_adlari_benzersiz": [
+     "D3DCOMPILER_43.dll",
+     "IMM32.dll",
+     "KERNEL32.dll",
+     "MSVCP140.dll",
+     "USER32.dll",
+     "VCRUNTIME140.dll",
+     "WS2_32.dll",
+     "WTSAPI32.dll",
+     "api-ms-win-crt-convert-l1-1-0.dll",
+     "api-ms-win-crt-filesystem-l1-1-0.dll",
+     "api-ms-win-crt-heap-l1-1-0.dll",
+     "api-ms-win-crt-locale-l1-1-0.dll",
+     "api-ms-win-crt-math-l1-1-0.dll",
+     "api-ms-win-crt-runtime-l1-1-0.dll",
+     "api-ms-win-crt-stdio-l1-1-0.dll",
+     "api-ms-win-crt-string-l1-1-0.dll",
+     "api-ms-win-crt-utility-l1-1-0.dll",
+     "d3d11.dll",
+     "d3dx11_43.dll",
+     "dwmapi.dll"
+    ],
+    "dll_ad_sayisi": 20,
+    "ders": "dinamik çözüm kümesi İSİMLİ (LoadLibrary+GetProcAddress yolu); statik import kümesi isimsiz → hash-çözücü (Ö57); decode .idata çalışma-alanı — orijinal ad/descriptor YOK",
+    "kanit": "V474 · Ö57 · .x' kalıcı-IAT 19 girdisi bu kayıtlara işaret ediyor (IMGUIM, V471-0c paraleli)"
+   },
+   "emulator": {
+    "kosulan_stub": 40,
+    "durum_dagilimi": {
+     "ret": 40
+    },
+    "deterministik_terminal": 0,
+    "deterministik_oran": 0.0,
+    "ortalama_catal": 0.0,
+    "terminal_ornekleri": [],
+    "kalan_halka": "H4 adım-2: deterministik kimlik değerleri koçan-başına tekil (Ö63: 14/14 ayrışma) — API ADI bağlanması için çalışma-zamanı tablosunun (decode .idata 16-bayt şifreli kümeler, Ö57) statik çözümü ve Y73 VIP seriminin tablo-yürüyüşü gerekiyor",
+    "kanit": "V475-2..4 · Ö61-Ö64 · vmp394/emulatu.py (24 birim testi) · doc/BL_07 §4d"
+   },
+   "kalan_halka": "H4 adım-1 kapandı (emülatör + çoklu-yol izleme araçta); kalan: kimlik→API ADI bağlama = çalışma-zamanı tablo çözümü (H4 adım-2); referanslı mod (--referans) .text geri-yazımını zaten kapatıyor (Ö54)",
+   "kanit": "V474 · Ö56-Ö60 · doc/BL_07 §4c · scripts/v474_1..4"
+  },
+  "okv": {
+   "durum": "tamam",
+   "kanit": "Y462 · V477-10 · doc/BL_03 §5",
+   "ep_bolumu": ".dumbass",
+   "vm_bolumu": ".dumbass",
+   "ep_aralik": [
+    "0x3ba000",
+    "0x8a4600"
+   ],
+   "vm_aralik": [
+    "0xb9000",
+    "0x3b95a1"
+   ],
+   "k_onyukleme": {
+    "duzmetin_isim": 89,
+    "dll_adi": 20,
+    "capraz_destekli_aday": 235,
+    "en_iyi_temiz_cozum": 819,
+    "k_capa_oylamasi_boyut": 36,
+    "k_boyut": 37,
+    "kanit": "Y463/Y464/Y465 · V477-13"
+   },
+   "kayit_sayisi": 470,
+   "tekil_T": 394,
+   "K": "b66ddab365c88c14223d72dbac4e91151c294273d496191e2738589817130bfad68dfad385",
+   "K_boyut": 37,
+   "referanssiz_import": {
+    "0x1d27c1": "d3d11.dll!D3D11CreateDeviceAndSwapChain",
+    "0x2eb6f8": "D3DCOMPILER_43.dll!D3DCompile",
+    "0x102e3f": "D3DCOMPILER_43.dll!GetLocaleInfoA",
+    "0x30d9d1": "D3DCOMPILER_43.dll!LoadLibraryA",
+    "0x12dbee": "D3DCOMPILER_43.dll!QueryPerformanceFrequency",
+    "0x1e3d92": "D3DCOMPILER_43.dll!GetProcAddress",
+    "0x292260": "D3DCOMPILER_43.dll!FindFirstFileA",
+    "0x3759e9": "D3DCOMPILER_43.dll!FindNextFileA",
+    "0x14d39a": "D3DCOMPILER_43.dll!FindClose",
+    "0x3029d8": "D3DCOMPILER_43.dll!CreateToolhelp32Snapshot",
+    "0x306606": "D3DCOMPILER_43.dll!Process32NextW",
+    "0x2dfd7f": "D3DCOMPILER_43.dll!Process32FirstW",
+    "0x315f1e": "D3DCOMPILER_43.dll!CloseHandle",
+    "0x27a7d4": "D3DCOMPILER_43.dll!LoadLibraryW",
+    "0x2183cf": "D3DCOMPILER_43.dll!VirtualFree",
+    "0x179dfa": "D3DCOMPILER_43.dll!GetConsoleWindow",
+    "0x317d56": "D3DCOMPILER_43.dll!FormatMessageA",
+    "0x38ef75": "D3DCOMPILER_43.dll!GetLocaleInfoEx",
+    "0x310386": "D3DCOMPILER_43.dll!CreateDirectoryW",
+    "0x1900e7": "D3DCOMPILER_43.dll!CreateFileW",
+    "0x157780": "D3DCOMPILER_43.dll!FindFirstFileW",
+    "0x1ab7de": "D3DCOMPILER_43.dll!GetFileAttributesExW",
+    "0x26e118": "D3DCOMPILER_43.dll!AreFileApisANSI",
+    "0xc748d": "D3DCOMPILER_43.dll!GetLastError",
+    "0x3ae264": "D3DCOMPILER_43.dll!GetModuleHandleW",
+    "0x3188a9": "D3DCOMPILER_43.dll!GetFileInformationByHandleEx",
+    "0x1fe2a7": "D3DCOMPILER_43.dll!InitOnceComplete",
+    "0x290e72": "D3DCOMPILER_43.dll!InitOnceBeginInitialize",
+    "0x1ea950": "D3DCOMPILER_43.dll!InitializeSListHead",
+    "0x3b829c": "D3DCOMPILER_43.dll!UnhandledExceptionFilter",
+    "0x24a7d2": "D3DCOMPILER_43.dll!SetUnhandledExceptionFilter",
+    "0xbaf77": "D3DCOMPILER_43.dll!GetCurrentProcess",
+    "0x299a6d": "D3DCOMPILER_43.dll!TerminateProcess",
+    "0x17a46f": "D3DCOMPILER_43.dll!IsProcessorFeaturePresent",
+    "0x228d75": "D3DCOMPILER_43.dll!EnterCriticalSection",
+    "0x2c5f6e": "D3DCOMPILER_43.dll!LeaveCriticalSection",
+    "0x3357f7": "D3DCOMPILER_43.dll!DeleteCriticalSection",
+    "0x23d341": "D3DCOMPILER_43.dll!SetEvent",
+    "0x130e22": "D3DCOMPILER_43.dll!ResetEvent",
+    "0x2aea4e": "D3DCOMPILER_43.dll!WaitForSingleObjectEx",
+    "0xb9785": "D3DCOMPILER_43.dll!CreateEventW",
+    "0x19df53": "D3DCOMPILER_43.dll!IsDebuggerPresent",
+    "0x10ea7b": "D3DCOMPILER_43.dll!WideCharToMultiByte",
+    "0x10efcf": "D3DCOMPILER_43.dll!GlobalLock",
+    "0x17cd1d": "D3DCOMPILER_43.dll!GlobalFree",
+    "0x147f41": "D3DCOMPILER_43.dll!GlobalAlloc",
+    "0x38ce50": "D3DCOMPILER_43.dll!GetCurrentProcessId",
+    "0x2680c8": "D3DCOMPILER_43.dll!GetCurrentThreadId",
+    "0x250793": "D3DCOMPILER_43.dll!GetSystemTimeAsFileTime",
+    "0x15b7c4": "D3DCOMPILER_43.dll!GlobalUnlock",
+    "0x16ed1d": "D3DCOMPILER_43.dll!LocalFree",
+    "0x1e46d3": "D3DCOMPILER_43.dll!MultiByteToWideChar",
+    "0x371189": "USER32.dll!GetMessageExtraInfo",
+    "0x134b8e": "USER32.dll!UpdateWindow",
+    "0x2da843": "USER32.dll!PostQuitMessage",
+    "0x259420": "USER32.dll!LoadIconW",
+    "0x3905c3": "USER32.dll!GetCapture",
+    "0x23e188": "USER32.dll!SetLayeredWindowAttributes",
+    "0x146da3": "USER32.dll!DefWindowProcW",
+    "0x34caf8": "USER32.dll!ShowWindow",
+    "0x2b5a0c": "USER32.dll!PeekMessageW",
+    "0x27564c": "USER32.dll!SetClipboardData",
+    "0x2819f4": "USER32.dll!GetClipboardData",
+    "0x14e899": "USER32.dll!EmptyClipboard",
+    "0x3140ee": "USER32.dll!CloseClipboard",
+    "0x1a3563": "USER32.dll!OpenClipboard",
+    "0x3b0785": "USER32.dll!SetWindowLongA",
+    "0x17df9c": "USER32.dll!RegisterClassExW",
+    "0x110f0c": "USER32.dll!UnregisterClassW",
+    "0x2d53b0": "USER32.dll!GetSystemMetrics",
+    "0x2c76e7": "USER32.dll!CreateWindowExW",
+    "0x345412": "USER32.dll!DestroyWindow",
+    "0x3040da": "USER32.dll!GetWindowRect",
+    "0x37da72": "USER32.dll!GetWindowLongW",
+    "0x2ed18e": "USER32.dll!TrackMouseEvent",
+    "0x264f55": "USER32.dll!GetKeyboardLayout",
+    "0x119893": "USER32.dll!LoadCursorW",
+    "0x257e31": "USER32.dll!ReleaseCapture",
+    "0x34f1ac": "USER32.dll!IsWindowUnicode",
+    "0x21caf5": "USER32.dll!SetCapture",
+    "0x157063": "USER32.dll!SetCursor",
+    "0x1fea12": "USER32.dll!?_Xbad_alloc@std@@YAXXZ",
+    "0x20953f": "USER32.dll!?_Xout_of_range@std@@YAXPBD@Z",
+    "0x180fdd": "USER32.dll!?_Throw_C_error@std@@YAXH@Z",
+    "0x1036ba": "USER32.dll!?_Xlength_error@std@@YAXPBD@Z",
+    "0x38f9d8": "USER32.dll!_Mtx_destroy_in_situ",
+    "0x11039d": "USER32.dll!_Mtx_init_in_situ",
+    "0x30e2d7": "USER32.dll!_Cnd_do_broadcast_at_thread_exit",
+    "0x37a7e9": "USER32.dll!_Thrd_detach",
+    "0x30160a": "USER32.dll!?_Throw_Cpp_error@std@@YAXH@Z",
+    "0x278c2e": "USER32.dll!??1_Lockit@std@@QAE@XZ",
+    "0x34e958": "USER32.dll!??0_Lockit@std@@QAE@H@Z",
+    "0x34c7f1": "USER32.dll!?_Xinvalid_argument@std@@YAXPBD@Z",
+    "0x2142bc": "USER32.dll!?_Winerror_map@std@@YAHH@Z",
+    "0x1a0694": "USER32.dll!?_Xbad_function_call@std@@YAXXZ",
+    "0x2ff442": "USER32.dll!?setw@std@@YA?AU?$_Smanip@_J@1@_J@Z",
+    "0x2b5951": "USER32.dll!?_Syserror_map@std@@YAPBDH@Z",
+    "0x278502": "USER32.dll!??Bid@locale@std@@QAEIXZ",
+    "0x1c365d": "USER32.dll!_Tolower",
+    "0x22ba05": "USER32.dll!_Toupper",
+    "0x26ee4c": "USER32.dll!??4?$_Yarn@D@std@@QAEAAV01@PBD@Z",
+    "0x23f3d8": "USER32.dll!??1ctype_base@std@@UAE@XZ",
+    "0x177273": "USER32.dll!??0ctype_base@std@@QAE@I@Z",
+    "0x3741d2": "USER32.dll!?uncaught_exceptions@std@@YAHXZ",
+    "0x14ef68": "USER32.dll!??1codecvt_base@std@@UAE@XZ",
+    "0x344a16": "USER32.dll!??0codecvt_base@std@@QAE@I@Z",
+    "0x279043": "USER32.dll!?_Incref@facet@locale@std@@UAEXXZ",
+    "0x1cfd3b": "USER32.dll!??1_Locinfo@std@@QAE@XZ",
+    "0x32d767": "USER32.dll!??0_Locinfo@std@@QAE@PBD@Z",
+    "0x30ab79": "USER32.dll!_Query_perf_frequency",
+    "0x329b7e": "USER32.dll!_Thrd_sleep",
+    "0x27c638": "USER32.dll!_Query_perf_counter",
+    "0xc13a6": "USER32.dll!_Xtime_get_ticks",
+    "0x23e05c": "IMM32.dll!ImmReleaseContext",
+    "0x305a0c": "IMM32.dll!ImmGetContext",
+    "0xbf8b7": "IMM32.dll!ImmSetCompositionWindow",
+    "0x246e43": "IMM32.dll!ImmSetCandidateWindow",
+    "0x30e2fa": "dwmapi.dll!DwmExtendFrameIntoClientArea",
+    "0xb9949": "VCRUNTIME140.dll!memchr",
+    "0x12502d": "VCRUNTIME140.dll!__CxxFrameHandler3",
+    "0x1c0631": "VCRUNTIME140.dll!memcpy",
+    "0x1fb50f": "VCRUNTIME140.dll!__std_exception_destroy",
+    "0x34e742": "VCRUNTIME140.dll!_except_handler4_common",
+    "0xb92c9": "VCRUNTIME140.dll!__std_exception_copy",
+    "0x248274": "VCRUNTIME140.dll!__std_terminate",
+    "0x113d0f": "VCRUNTIME140.dll!memset",
+    "0x315d70": "VCRUNTIME140.dll!_CxxThrowException",
+    "0xc83e7": "VCRUNTIME140.dll!__current_exception_context",
+    "0x2b304c": "VCRUNTIME140.dll!memmove",
+    "0x33bcc4": "VCRUNTIME140.dll!__current_exception",
+    "0x156522": "VCRUNTIME140.dll!strstr",
+    "0x32335b": "VCRUNTIME140.dll!__std_type_info_name",
+    "0x2907b3": "VCRUNTIME140.dll!malloc",
+    "0x37f5ca": "VCRUNTIME140.dll!_set_new_mode",
+    "0x305a10": "VCRUNTIME140.dll!_callnewh",
+    "0x21c9cd": "VCRUNTIME140.dll!abort",
+    "0x14d8ec": "VCRUNTIME140.dll!_beginthreadex",
+    "0x385841": "VCRUNTIME140.dll!terminate",
+    "0x1534fa": "VCRUNTIME140.dll!_controlfp_s",
+    "0x32a5a4": "VCRUNTIME140.dll!_c_exit",
+    "0xb9b91": "VCRUNTIME140.dll!__p___argv",
+    "0x120ea2": "VCRUNTIME140.dll!__p___argc",
+    "0x109cb6": "VCRUNTIME140.dll!_configure_narrow_argv",
+    "0x1353c8": "VCRUNTIME140.dll!_exit",
+    "0x1e7540": "VCRUNTIME140.dll!exit",
+    "0x2391cc": "VCRUNTIME140.dll!_initterm_e",
+    "0xbc421": "VCRUNTIME140.dll!_initterm",
+    "0x2c27d2": "VCRUNTIME140.dll!_get_initial_narrow_environment",
+    "0x3458ea": "VCRUNTIME140.dll!_set_app_type",
+    "0x179da8": "VCRUNTIME140.dll!_seh_filter_exe",
+    "0x18609c": "VCRUNTIME140.dll!_cexit",
+    "0x143ec1": "VCRUNTIME140.dll!_crt_atexit",
+    "0x218633": "VCRUNTIME140.dll!_register_onexit_function",
+    "0xbabb6": "VCRUNTIME140.dll!_initialize_onexit_table",
+    "0xfba66": "VCRUNTIME140.dll!_initialize_narrow_environment",
+    "0x3a6d4c": "VCRUNTIME140.dll!_invalid_parameter_noinfo_noreturn",
+    "0x2b4be0": "api-ms-win-crt-stdio-l1-1-0.dll!fputc",
+    "0x175167": "api-ms-win-crt-stdio-l1-1-0.dll!fgetc",
+    "0x37cfd3": "api-ms-win-crt-stdio-l1-1-0.dll!fwrite",
+    "0x3771e8": "api-ms-win-crt-stdio-l1-1-0.dll!fclose",
+    "0x29cc35": "api-ms-win-crt-stdio-l1-1-0.dll!fflush",
+    "0x1947f9": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsprintf",
+    "0x3a0eff": "api-ms-win-crt-stdio-l1-1-0.dll!fgetpos",
+    "0x33f5eb": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vsscanf",
+    "0x164348": "api-ms-win-crt-stdio-l1-1-0.dll!_wfopen",
+    "0x38ccf8": "api-ms-win-crt-stdio-l1-1-0.dll!setvbuf",
+    "0xc73af": "api-ms-win-crt-stdio-l1-1-0.dll!_set_fmode",
+    "0x2cef5b": "api-ms-win-crt-stdio-l1-1-0.dll!__stdio_common_vfprintf",
+    "0x311e36": "api-ms-win-crt-stdio-l1-1-0.dll!fseek",
+    "0x2ea16c": "api-ms-win-crt-stdio-l1-1-0.dll!__acrt_iob_func",
+    "0x1a699d": "api-ms-win-crt-stdio-l1-1-0.dll!ftell",
+    "0x354d1e": "api-ms-win-crt-stdio-l1-1-0.dll!_get_stream_buffer_pointers",
+    "0x31fd4f": "api-ms-win-crt-stdio-l1-1-0.dll!_fseeki64",
+    "0xfc4eb": "api-ms-win-crt-stdio-l1-1-0.dll!fread",
+    "0x327ead": "api-ms-win-crt-stdio-l1-1-0.dll!fsetpos",
+    "0x1e2989": "api-ms-win-crt-stdio-l1-1-0.dll!ungetc",
+    "0x33e548": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_acos_precise",
+    "0x39b084": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_pow_precise",
+    "0x378c97": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_sin_precise",
+    "0x32f4b6": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_sqrt_precise",
+    "0x2e8951": "api-ms-win-crt-math-l1-1-0.dll!_dclass",
+    "0x10c56d": "api-ms-win-crt-math-l1-1-0.dll!_CIfmod",
+    "0x2066b4": "api-ms-win-crt-math-l1-1-0.dll!__setusermatherr",
+    "0xfe3b9": "api-ms-win-crt-math-l1-1-0.dll!ceil",
+    "0x110aef": "api-ms-win-crt-math-l1-1-0.dll!_CIatan2",
+    "0x335249": "api-ms-win-crt-math-l1-1-0.dll!_libm_sse2_cos_precise",
+    "0x17b4fd": "api-ms-win-crt-math-l1-1-0.dll!_dsign",
+    "0x124fbb": "api-ms-win-crt-math-l1-1-0.dll!atof",
+    "0x241c27": "api-ms-win-crt-math-l1-1-0.dll!strtoull",
+    "0x344a22": "api-ms-win-crt-math-l1-1-0.dll!strtod",
+    "0x12e236": "api-ms-win-crt-math-l1-1-0.dll!strtoll",
+    "0x334679": "api-ms-win-crt-math-l1-1-0.dll!strtoul",
+    "0x2df1e8": "api-ms-win-crt-math-l1-1-0.dll!_lock_file",
+    "0xc082a": "api-ms-win-crt-math-l1-1-0.dll!_unlock_file",
+    "0x15c88a": "api-ms-win-crt-math-l1-1-0.dll!___lc_codepage_func",
+    "0x1f8d96": "api-ms-win-crt-math-l1-1-0.dll!_configthreadlocale",
+    "0xc1967": "api-ms-win-crt-math-l1-1-0.dll!localeconv",
+    "0x23378a": "api-ms-win-crt-math-l1-1-0.dll!qsort",
+    "0x26ff95": "api-ms-win-crt-math-l1-1-0.dll!strncmp",
+    "0x142b58": "api-ms-win-crt-math-l1-1-0.dll!towlower",
+    "0x153683": "api-ms-win-crt-math-l1-1-0.dll!tolower",
+    "0x22fbf0": "api-ms-win-crt-math-l1-1-0.dll!_stricmp",
+    "0x2d506e": "api-ms-win-crt-math-l1-1-0.dll!strcpy_s",
+    "0x27544f": "WTSAPI32.dll!WTSSendMessageW",
+    "0x139bf9": "KERNEL32.dll!VirtualQuery",
+    "0x347c6c": "KERNEL32.dll!GetSystemTimeAsFileTime",
+    "0x3b1bfe": "KERNEL32.dll!GetModuleHandleA",
+    "0x3b14ae": "KERNEL32.dll!CreateEventA",
+    "0x27bafc": "KERNEL32.dll!GetModuleFileNameW",
+    "0x32f656": "KERNEL32.dll!LoadLibraryA",
+    "0x308064": "KERNEL32.dll!TerminateProcess",
+    "0x11e1d5": "KERNEL32.dll!GetCurrentProcess",
+    "0x26c9fc": "KERNEL32.dll!CreateToolhelp32Snapshot",
+    "0x1df4c1": "KERNEL32.dll!Thread32First",
+    "0x38ce23": "KERNEL32.dll!GetCurrentProcessId",
+    "0x2f17ca": "KERNEL32.dll!GetCurrentThreadId",
+    "0x25036d": "KERNEL32.dll!OpenThread",
+    "0x2647f7": "KERNEL32.dll!Thread32Next",
+    "0xb9d31": "KERNEL32.dll!CloseHandle",
+    "0x1005c5": "KERNEL32.dll!SuspendThread",
+    "0x2730d2": "KERNEL32.dll!ResumeThread",
+    "0x37e0ac": "KERNEL32.dll!WriteProcessMemory",
+    "0x24eaa2": "KERNEL32.dll!GetSystemInfo",
+    "0xc8df0": "KERNEL32.dll!VirtualAlloc",
+    "0x2b89de": "KERNEL32.dll!VirtualProtect",
+    "0x211cb5": "KERNEL32.dll!VirtualFree",
+    "0x1b32fa": "KERNEL32.dll!GetProcessAffinityMask",
+    "0x11d393": "KERNEL32.dll!SetProcessAffinityMask",
+    "0x2f3b47": "KERNEL32.dll!GetCurrentThread",
+    "0x2f9ab4": "KERNEL32.dll!SetThreadAffinityMask",
+    "0x37a677": "KERNEL32.dll!Sleep",
+    "0x127b41": "KERNEL32.dll!FreeLibrary",
+    "0x2cbb86": "KERNEL32.dll!GetTickCount",
+    "0x17f372": "KERNEL32.dll!SystemTimeToFileTime",
+    "0x14c062": "KERNEL32.dll!FileTimeToSystemTime",
+    "0x10f554": "KERNEL32.dll!GlobalFree",
+    "0x2a6af3": "KERNEL32.dll!LocalAlloc",
+    "0x2e98dc": "KERNEL32.dll!LocalFree",
+    "0x2f4446": "KERNEL32.dll!GetProcAddress",
+    "0x3a0f03": "KERNEL32.dll!ExitProcess",
+    "0x33956e": "KERNEL32.dll!EnterCriticalSection",
+    "0x38b5de": "KERNEL32.dll!LeaveCriticalSection",
+    "0x397800": "KERNEL32.dll!InitializeCriticalSection",
+    "0x177dc7": "KERNEL32.dll!DeleteCriticalSection",
+    "0x3960cb": "KERNEL32.dll!GetModuleHandleW",
+    "0x1dc865": "KERNEL32.dll!LoadResource",
+    "0xd90a8": "KERNEL32.dll!MultiByteToWideChar",
+    "0x370b64": "KERNEL32.dll!FindResourceExW",
+    "0x311733": "KERNEL32.dll!FindResourceExA",
+    "0x2fec04": "KERNEL32.dll!WideCharToMultiByte",
+    "0x25e8dd": "KERNEL32.dll!GetThreadLocale",
+    "0x15177a": "KERNEL32.dll!GetUserDefaultLCID",
+    "0x11eaf9": "KERNEL32.dll!GetSystemDefaultLCID",
+    "0x37d556": "KERNEL32.dll!EnumResourceNamesA",
+    "0x2cef57": "KERNEL32.dll!EnumResourceNamesW",
+    "0x3228d1": "KERNEL32.dll!EnumResourceLanguagesA",
+    "0x1a4a1a": "KERNEL32.dll!EnumResourceLanguagesW",
+    "0x3318b1": "KERNEL32.dll!EnumResourceTypesA",
+    "0x3a8d61": "KERNEL32.dll!EnumResourceTypesW",
+    "0x3254be": "KERNEL32.dll!CreateFileW",
+    "0xc8f6d": "KERNEL32.dll!LoadLibraryW",
+    "0x30cdb9": "KERNEL32.dll!GetLastError",
+    "0x2cb286": "KERNEL32.dll!FlushFileBuffers",
+    "0x355c73": "KERNEL32.dll!CreateFileA",
+    "0x1f83d1": "KERNEL32.dll!WriteConsoleW",
+    "0xcaac3": "KERNEL32.dll!GetConsoleOutputCP",
+    "0x29b3b4": "KERNEL32.dll!WriteConsoleA",
+    "0x22fb4a": "KERNEL32.dll!GetCommandLineA",
+    "0x383076": "KERNEL32.dll!RaiseException",
+    "0x14f2ae": "KERNEL32.dll!RtlUnwind",
+    "0xd9108": "KERNEL32.dll!HeapFree",
+    "0x30b943": "KERNEL32.dll!GetCPInfo",
+    "0x1a9c90": "KERNEL32.dll!InterlockedIncrement",
+    "0x2e4641": "KERNEL32.dll!InterlockedDecrement",
+    "0x187543": "KERNEL32.dll!GetACP",
+    "0x36eca1": "KERNEL32.dll!GetOEMCP",
+    "0x2362ad": "KERNEL32.dll!IsValidCodePage",
+    "0xd9124": "KERNEL32.dll!TlsGetValue",
+    "0x2b8a0a": "KERNEL32.dll!TlsAlloc",
+    "0xd912c": "KERNEL32.dll!TlsSetValue",
+    "0xd9130": "KERNEL32.dll!TlsFree",
+    "0x2190a0": "KERNEL32.dll!SetLastError",
+    "0x23b60f": "KERNEL32.dll!UnhandledExceptionFilter",
+    "0x27f4d8": "KERNEL32.dll!SetUnhandledExceptionFilter",
+    "0xc492d": "KERNEL32.dll!IsDebuggerPresent",
+    "0xd9144": "KERNEL32.dll!HeapAlloc",
+    "0x25d608": "KERNEL32.dll!LCMapStringA",
+    "0x1c7696": "KERNEL32.dll!LCMapStringW",
+    "0x2d7638": "KERNEL32.dll!SetHandleCount",
+    "0x21029e": "KERNEL32.dll!GetStdHandle",
+    "0x29ea68": "KERNEL32.dll!GetFileType",
+    "0x125957": "KERNEL32.dll!GetStartupInfoA",
+    "0x1c96f2": "KERNEL32.dll!GetModuleFileNameA",
+    "0x29c7eb": "KERNEL32.dll!FreeEnvironmentStringsA",
+    "0x373002": "KERNEL32.dll!GetEnvironmentStrings",
+    "0x2da390": "KERNEL32.dll!FreeEnvironmentStringsW",
+    "0x1789df": "KERNEL32.dll!GetEnvironmentStringsW",
+    "0x1a9c98": "KERNEL32.dll!HeapCreate",
+    "0x38c9b4": "KERNEL32.dll!HeapDestroy",
+    "0x1da47f": "KERNEL32.dll!QueryPerformanceCounter",
+    "0x23a2cd": "KERNEL32.dll!HeapReAlloc",
+    "0x151cb1": "KERNEL32.dll!GetStringTypeA",
+    "0x25940e": "KERNEL32.dll!GetStringTypeW",
+    "0x223e50": "KERNEL32.dll!GetLocaleInfoA",
+    "0x184720": "KERNEL32.dll!HeapSize",
+    "0x13b624": "KERNEL32.dll!WriteFile",
+    "0x323357": "KERNEL32.dll!SetFilePointer",
+    "0x1e5ea3": "KERNEL32.dll!GetConsoleCP",
+    "0x1505cb": "KERNEL32.dll!GetConsoleMode",
+    "0x139c33": "KERNEL32.dll!SetStdHandle",
+    "0x1a6a5b": "USER32.dll!GetProcessWindowStation",
+    "0x34ffb2": "USER32.dll!GetUserObjectInformationW",
+    "0x3a132f": "USER32.dll!CharUpperBuffW",
+    "0x19aa6d": "USER32.dll!MessageBoxW"
+   },
+   "import_girdi_sayisi": 314,
+   "dll_grup_sayisi": 12,
+   "fullunpack": {
+    "oep_secilen": null,
+    "oep_secim_modu": null,
+    "ep_yazildi": false,
+    "kanit": "Y456 · Y458 · V476-4",
+    "sha256": "7b28315765dcb0773cae20e79e6c1f696f311df4c7f52ea345da928a0bbdacb3"
+   }
+  },
+  "strings": {
+   "durum": "yok",
+   "model": "S(P) ⊕ CYCLE[(i+φ)%8]",
+   "cycle": "3216140622263436",
+   "s_giris_sayisi": 20,
+   "neden": ".data bölümü çok küçük"
+  },
+  "idata": {
+   "durum": "yok",
+   "kanit": "V479 · Y467-Y473 · H4-2c",
+   "k_kuyruk_duzeltme": {
+    "duzeltmeler": [],
+    "uzatma": [
+     {
+      "konum": 37,
+      "deger": 232,
+      "oy": 3
+     },
+     {
+      "konum": 38,
+      "deger": 172,
+      "oy": 1
+     },
+     {
+      "konum": 39,
+      "deger": 52,
+      "oy": 1
+     },
+     {
+      "konum": 40,
+      "deger": 66,
+      "oy": 1
+     },
+     {
+      "konum": 41,
+      "deger": 93,
+      "oy": 1
+     },
+     {
+      "konum": 42,
+      "deger": 146,
+      "oy": 1
+     }
+    ],
+    "K_boyut_once": 37,
+    "K_boyut_sonra": 43,
+    "kanit": "Y467 · V479"
+   },
+   "K_boyut": 43,
+   "neden": ".idata bölümü yok"
+  }
+ }
+}

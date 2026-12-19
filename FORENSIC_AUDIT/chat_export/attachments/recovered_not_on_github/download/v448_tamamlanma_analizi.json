@@ -1,0 +1,33 @@
+{
+ "tur": "V448",
+ "katman1_durum": "MOB 100,0 · SING 96,0 · GENEL %98,4 (V447)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu)",
+  "SING": "96,0 → 96,5 (+0,5 — iki-düzlemli tur yapısı + DEREF yalanlaması + yürüyüş dispatch mimarisi)",
+  "GENEL": "98,4 → %98,6"
+ },
+ "seriler": {
+  "yasa": "197/197",
+  "denklem": "117/117",
+  "zincir": "90/90",
+  "a_cizelge": "65/65",
+  "tur_yapisi": "126 tur · 33.488 talimat · %83,6 sabit + veri düzlemi",
+  "yuruyus_patlama": "78/78 patlama (ilk-8 birebir) · +18.496 hizası"
+ },
+ "canli": {
+  "sing_shard0": "386+/1303 birim · hit 0 · sürüyor",
+  "indirme": "27. tur sürüyor (deneme 3+; 429 deseni)"
+ },
+ "kalan_basliklar": [
+  "SING hedef k isabeti — kampanya ~%30",
+  "orijinal dosya indirmesi — 429 sürüyor",
+  "geniş-pencere tur-okuma testi (v448s2 — sürüyor): turların imaj okuma bölgesi nerede? (erken tarama + yürüyüş-sonu taramasının kapsamı)",
+  "tur veri düzleminin hedefi: sayaç tnin digeste nasıl katkısı birikiyor (bellek yazımları tur bazında)"
+ ],
+ "v449_onerisi": [
+  "v448s2 geniş-pencere sonucu: tur-okuma bölgesinin tam kapsamı + okuma hacmi tur başına; erken-evre tam taramanın bölge sınırı (pencereyi büyüt: tüm .text);",
+  "tur veri çıkışı: tur başına bellek YAZIMLARI (yazma olayları tur pencerelerinde) — digest birikim hücresi kimliği;",
+  "yürüyüş-sonu 1B/4B tarama zincirinin tam uzunluğu ve okuduğu bölge (b197 sonrası 120,52M) — bölge-sonu geçişinin veri kaynağı;",
+  "seans kapanışı: V446+V447+V448+V449 dört-tur özeti."
+ ]
+}

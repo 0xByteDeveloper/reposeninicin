@@ -1,0 +1,66 @@
+0150:Ret  ntdll.RtlAnsiStringToUnicodeString() retval=00000000 ret=7b673f2e
+0150:Call ntdll.RtlInitUnicodeString(0031f8e4,3fce2c00 L"NTDLL") ret=7b626f49
+0150:Ret  ntdll.RtlInitUnicodeString() retval=0000000c ret=7b626f49
+0150:Call ntdll.LdrGetDllHandleEx(00000001,00000000,00000000,0031f8e4,0031f8e0) ret=7b626f70
+0150:Ret  ntdll.LdrGetDllHandleEx() retval=00000000 ret=7b626f70
+0150:Ret  KERNEL32.GetModuleHandleA() retval=7bcf0000 ret=00ca179a
+0150:Call KERNEL32.GetModuleHandleA(0031f960 "NTDLL") ret=00ca179a
+0150:Call ntdll.RtlInitAnsiString(0031f8dc,0031f960 "NTDLL") ret=7b673ee2
+0150:Ret  ntdll.RtlInitAnsiString() retval=00000006 ret=7b673ee2
+0150:Call ntdll.RtlAnsiStringToUnicodeString(3fce2bf8,0031f8dc,00000000) ret=7b673f2e
+0150:Ret  ntdll.RtlAnsiStringToUnicodeString() retval=00000000 ret=7b673f2e
+0150:Call ntdll.RtlInitUnicodeString(0031f8e4,3fce2c00 L"NTDLL") ret=7b626f49
+0150:Ret  ntdll.RtlInitUnicodeString() retval=0000000c ret=7b626f49
+0150:Call ntdll.LdrGetDllHandleEx(00000001,00000000,00000000,0031f8e4,0031f8e0) ret=7b626f70
+0150:Ret  ntdll.LdrGetDllHandleEx() retval=00000000 ret=7b626f70
+0150:Ret  KERNEL32.GetModuleHandleA() retval=7bcf0000 ret=00ca179a
+0150:Call KERNEL32.GetModuleHandleA(0031f97c "USER32.dll") ret=00bb4997
+0150:Call ntdll.RtlInitAnsiString(0031f8fc,0031f97c "USER32.dll") ret=7b673ee2
+0150:Ret  ntdll.RtlInitAnsiString() retval=0000000b ret=7b673ee2
+0150:Call ntdll.RtlAnsiStringToUnicodeString(3fce2bf8,0031f8fc,00000000) ret=7b673f2e
+0150:Ret  ntdll.RtlAnsiStringToUnicodeString() retval=00000000 ret=7b673f2e
+0150:Call ntdll.RtlInitUnicodeString(0031f904,3fce2c00 L"USER32.dll") ret=7b626f49
+0150:Ret  ntdll.RtlInitUnicodeString() retval=00000016 ret=7b626f49
+0150:Call ntdll.LdrGetDllHandleEx(00000001,00000000,00000000,0031f904,0031f900) ret=7b626f70
+0150:Ret  ntdll.LdrGetDllHandleEx() retval=00000000 ret=7b626f70
+0150:Ret  KERNEL32.GetModuleHandleA() retval=7a1d0000 ret=00bb4997
+0150:Call KERNEL32.CloseHandle(deadc0de) ret=00b327ba
+0150:Call ntdll.NtClose(deadc0de) ret=7b60e2d4
+0150:Ret  ntdll.NtClose() retval=c0000008 ret=7b60e2d4
+0150:Call ntdll.RtlNtStatusToDosError(c0000008) ret=7b60e2f9
+0150:Ret  ntdll.RtlNtStatusToDosError() retval=00000006 ret=7b60e2f9
+0150:Ret  KERNEL32.CloseHandle() retval=00000000 ret=00b327ba
+0150:Call KERNEL32.VirtualQuery(00bf658c,0031f3ac,0000001c) ret=004d79a8
+0150:Call ntdll.NtQueryVirtualMemory(ffffffff,00bf658c,00000000,0031f3ac,0000001c,0031f354) ret=7b66bc89
+0150:Ret  ntdll.NtQueryVirtualMemory() retval=00000000 ret=7b66bc89
+0150:Ret  KERNEL32.VirtualQuery() retval=0000001c ret=004d79a8
+0150:Call KERNEL32.GetModuleFileNameW(00400000,0031f848,00000104) ret=00c1ad75
+0150:Call ntdll.LdrGetDllFullName(00400000,0031ef24) ret=7b626c3b
+0150:Ret  ntdll.LdrGetDllFullName() retval=00000000 ret=7b626c3b
+0150:Call ntdll.RtlNtStatusToDosError(00000000) ret=7b626c54
+0150:Ret  ntdll.RtlNtStatusToDosError() retval=00000000 ret=7b626c54
+0150:Ret  KERNEL32.GetModuleFileNameW() retval=00000027 ret=00c1ad75
+0150:Call user32.GetProcessWindowStation() ret=00c71407
+0150:Ret  user32.GetProcessWindowStation() retval=00000054 ret=00c71407
+0150:Call user32.GetUserObjectInformationW(00000054,00000001,0031fa58,0000000c,0031fa68) ret=00c693e6
+0150:Ret  user32.GetUserObjectInformationW() retval=00000001 ret=00c693e6
+0150:Call KERNEL32.LoadLibraryA(0031ef30 "user32.dll") ret=00c6261e
+0150:Call ntdll.RtlInitAnsiString(0031eeb8,0031ef30 "user32.dll") ret=7b673ee2
+0150:Ret  ntdll.RtlInitAnsiString() retval=0000000b ret=7b673ee2
+0150:Call ntdll.RtlAnsiStringToUnicodeString(3fce2bf8,0031eeb8,00000000) ret=7b673f2e
+0150:Ret  ntdll.RtlAnsiStringToUnicodeString() retval=00000000 ret=7b673f2e
+0150:Call ntdll.RtlInitUnicodeString(0031eec4,3fce2c00 L"user32.dll") ret=7b634715
+0150:Ret  ntdll.RtlInitUnicodeString() retval=00000016 ret=7b634715
+0150:Call ntdll.LdrGetDllPath(3fce2c00 L"user32.dll",00000000,0031eea0,0031eea4) ret=7b67d440
+0150:Ret  ntdll.LdrGetDllPath() retval=00000000 ret=7b67d440
+0150:Call ntdll.LdrLoadDll(00da28c8 L"C:\\mobware;C:\\windows\\system32;C:\\windows\\system;C:\\windows;.;C:windows\\system32;C:windows;C:windows\\system32\\wbem;C:windows\\system32\\WindowsPowershell\\v1.0;C:windowssystem32;C:windows;C:",00000000,0031eec4,0031ee9c) ret=7b67d46b
+0150:Ret  ntdll.LdrLoadDll() retval=00000000 ret=7b67d46b
+0150:Call ntdll.RtlReleasePath(00da28c8) ret=7b67d484
+0150:Ret  ntdll.RtlReleasePath() retval=00000001 ret=7b67d484
+0150:Ret  KERNEL32.LoadLibraryA() retval=7a1d0000 ret=00c6261e
+0150:Call user32.MessageBoxW(00000000,0031f048 L"Sorry, this application cannot run under a Virtual Machine.",0031f85e L"metin2-mobware-v3-loader.exe",00000010) ret=00bd9bcb
+0150:Call ntdll.RtlCreateUnicodeString(0031ee04,7a26bd5e L"MSGBOX") ret=7b67a487
+0150:Ret  ntdll.RtlCreateUnicodeString() retval=00000001 ret=7b67a487
+0150:Call ntdll.RtlUpcaseUnicodeString(0031ee04,0031ee04,00000000) ret=7b67a49e
+0150:Ret  ntdll.RtlUpcaseUnicodeString() retval=00000000 ret=7b67a49e
+0150:Call ntdll.LdrFindResource_U(7a1d0000,0031ee14,00000003,0031ee00) ret=7b61bb3b

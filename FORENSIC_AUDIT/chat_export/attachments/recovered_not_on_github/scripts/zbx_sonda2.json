@@ -1,0 +1,209 @@
+{
+ "rapor": {
+  "sure_sn": 75,
+  "ajan_canli": true,
+  "en_taze_presence_ts": 1797071562.1267252,
+  "guncel_fark_sn": -63.4,
+  "presence_sayisi": 12,
+  "ret_geldi": false,
+  "dis_kaynak_sayisi": 0,
+  "karar": "AJAN CANLI AMA KOMUTA YANIT YOK \u2014 protokol/tip sorunu"
+ },
+ "kayitlar": [
+  {
+   "tur": "presence",
+   "konu": "zbx4/170c6da8cf28/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "c-6b1d1da5-1463cd94-ea04e15370de",
+    "ts": 1797071418.9607978,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071423.9836514
+  },
+  {
+   "tur": "presence",
+   "konu": "zbx4/589fc72a5ab7/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "DESKTOP-DL9HKLV",
+    "ts": 1797071485.478452,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071423.9837525
+  },
+  {
+   "tur": "benim_kendi",
+   "konu": "zbx4/589fc72a5ab7/pc_cmd",
+   "tip": "cmd",
+   "kimden": "ai",
+   "cmd": "sys.info",
+   "ret": null,
+   "obj": null
+  },
+  {
+   "tur": "presence",
+   "konu": "zbx4/170c6da8cf28/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "c-6b1d1da5-1463cd94-ea04e15370de",
+    "ts": 1797071434.3133254,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071434.7335732
+  },
+  {
+   "tur": "presence",
+   "konu": "zbx4/589fc72a5ab7/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "DESKTOP-DL9HKLV",
+    "ts": 1797071501.458328,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071434.865359
+  },
+  {
+   "tur": "presence",
+   "konu": "zbx4/170c6da8cf28/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "c-6b1d1da5-1463cd94-ea04e15370de",
+    "ts": 1797071449.6416357,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071449.9847999
+  },
+  {
+   "tur": "presence",
+   "konu": "zbx4/589fc72a5ab7/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "DESKTOP-DL9HKLV",
+    "ts": 1797071516.618325,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071450.011156
+  },
+  {
+   "tur": "sifreli_cozulemedi",
+   "konu": "zbx4/170c6da8cf28/pc_cmd",
+   "uzunluk": 245
+  },
+  {
+   "tur": "sifreli_cozulemedi",
+   "konu": "zbx4/170c6da8cf28/pc_evt",
+   "uzunluk": 389
+  },
+  {
+   "tur": "presence",
+   "konu": "zbx4/589fc72a5ab7/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "DESKTOP-DL9HKLV",
+    "ts": 1797071531.777139,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071465.2862642
+  },
+  {
+   "tur": "presence",
+   "konu": "zbx4/170c6da8cf28/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "c-6b1d1da5-1463cd94-ea04e15370de",
+    "ts": 1797071465.1725705,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071465.615763
+  },
+  {
+   "tur": "sifreli_cozulemedi",
+   "konu": "zbx4/170c6da8cf28/pc_cmd",
+   "uzunluk": 245
+  },
+  {
+   "tur": "sifreli_cozulemedi",
+   "konu": "zbx4/170c6da8cf28/pc_evt",
+   "uzunluk": 377
+  },
+  {
+   "tur": "presence",
+   "konu": "zbx4/589fc72a5ab7/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "DESKTOP-DL9HKLV",
+    "ts": 1797071546.952982,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071480.34857
+  },
+  {
+   "tur": "presence",
+   "konu": "zbx4/170c6da8cf28/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "c-6b1d1da5-1463cd94-ea04e15370de",
+    "ts": 1797071480.282061,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071480.6452515
+  },
+  {
+   "tur": "sifreli_cozulemedi",
+   "konu": "zbx4/170c6da8cf28/pc_cmd",
+   "uzunluk": 245
+  },
+  {
+   "tur": "sifreli_cozulemedi",
+   "konu": "zbx4/170c6da8cf28/pc_evt",
+   "uzunluk": 377
+  },
+  {
+   "tur": "presence",
+   "konu": "zbx4/589fc72a5ab7/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "DESKTOP-DL9HKLV",
+    "ts": 1797071562.1267252,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071495.5757232
+  },
+  {
+   "tur": "presence",
+   "konu": "zbx4/170c6da8cf28/presence",
+   "govde": {
+    "online": true,
+    "role": "pc",
+    "host": "c-6b1d1da5-1463cd94-ea04e15370de",
+    "ts": 1797071495.3276956,
+    "proto": "zbx4",
+    "cmds": 55
+   },
+   "yerel_ts": 1797071495.7066963
+  }
+ ]
+}

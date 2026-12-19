@@ -1,0 +1,14 @@
+{
+ "fs_read_deneme": {},
+ "md_tools": {
+  "exit": 0,
+  "out": "bat\r\nbin\r\ndlls\r\nlogs\r\n",
+  "timeout": false,
+  "truncated": false
+ },
+ "fs_write_100k": {},
+ "roundtrip_100k": {
+  "hata": "anahtar yok",
+  "ham": {}
+ }
+}

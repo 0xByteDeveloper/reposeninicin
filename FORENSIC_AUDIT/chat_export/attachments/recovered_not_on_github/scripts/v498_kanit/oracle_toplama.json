@@ -1,0 +1,339 @@
+{
+ "pid": 4764,
+ "moduller": [
+  {
+   "base": "0x400000",
+   "size": 9068544,
+   "name": "metin2-mobware-v3-loader.exe",
+   "path": "C:\\v498\\metin2-mobware-v3-loader.exe"
+  },
+  {
+   "base": "0x7FFAE1760000",
+   "size": 2031616,
+   "name": "ntdll.dll",
+   "path": "C:\\Windows\\SYSTEM32\\ntdll.dll"
+  },
+  {
+   "base": "0x7FFAE0770000",
+   "size": 348160,
+   "name": "wow64.dll",
+   "path": "C:\\Windows\\System32\\wow64.dll"
+  },
+  {
+   "base": "0x7FFAE0A40000",
+   "size": 512000,
+   "name": "wow64win.dll",
+   "path": "C:\\Windows\\System32\\wow64win.dll"
+  },
+  {
+   "base": "0x77140000",
+   "size": 36864,
+   "name": "wow64cpu.dll",
+   "path": "C:\\Windows\\System32\\wow64cpu.dll"
+  },
+  {
+   "base": "0x400000",
+   "size": 9068544,
+   "name": "metin2-mobware-v3-loader.exe",
+   "path": "C:\\v498\\metin2-mobware-v3-loader.exe"
+  },
+  {
+   "base": "0x77150000",
+   "size": 1679360,
+   "name": "ntdll.dll",
+   "path": "C:\\Windows\\SysWOW64\\ntdll.dll"
+  },
+  {
+   "base": "0x76290000",
+   "size": 917504,
+   "name": "KERNEL32.DLL",
+   "path": "C:\\Windows\\SysWOW64\\KERNEL32.DLL"
+  },
+  {
+   "base": "0x74940000",
+   "size": 2080768,
+   "name": "KERNELBASE.dll",
+   "path": "C:\\Windows\\SysWOW64\\KERNELBASE.dll"
+  },
+  {
+   "base": "0x74870000",
+   "size": 651264,
+   "name": "apphelp.dll",
+   "path": "C:\\Windows\\SysWOW64\\apphelp.dll"
+  },
+  {
+   "base": "0x74BD0000",
+   "size": 1667072,
+   "name": "USER32.dll",
+   "path": "C:\\Windows\\SysWOW64\\USER32.dll"
+  },
+  {
+   "base": "0x76220000",
+   "size": 94208,
+   "name": "win32u.dll",
+   "path": "C:\\Windows\\SysWOW64\\win32u.dll"
+  },
+  {
+   "base": "0x752E0000",
+   "size": 135168,
+   "name": "GDI32.dll",
+   "path": "C:\\Windows\\SysWOW64\\GDI32.dll"
+  },
+  {
+   "base": "0x74690000",
+   "size": 1957888,
+   "name": "d3d11.dll",
+   "path": "C:\\Windows\\SysWOW64\\d3d11.dll"
+  },
+  {
+   "base": "0x75390000",
+   "size": 1417216,
+   "name": "gdi32full.dll",
+   "path": "C:\\Windows\\SysWOW64\\gdi32full.dll"
+  },
+  {
+   "base": "0x76EF0000",
+   "size": 782336,
+   "name": "msvcrt.dll",
+   "path": "C:\\Windows\\SysWOW64\\msvcrt.dll"
+  },
+  {
+   "base": "0x75310000",
+   "size": 507904,
+   "name": "msvcp_win.dll",
+   "path": "C:\\Windows\\SysWOW64\\msvcp_win.dll"
+  },
+  {
+   "base": "0x76B80000",
+   "size": 61440,
+   "name": "kernel.appcore.dll",
+   "path": "C:\\Windows\\SysWOW64\\kernel.appcore.dll"
+  },
+  {
+   "base": "0x74D70000",
+   "size": 1175552,
+   "name": "ucrtbase.dll",
+   "path": "C:\\Windows\\SysWOW64\\ucrtbase.dll"
+  },
+  {
+   "base": "0x764F0000",
+   "size": 765952,
+   "name": "RPCRT4.dll",
+   "path": "C:\\Windows\\SysWOW64\\RPCRT4.dll"
+  },
+  {
+   "base": "0x770B0000",
+   "size": 385024,
+   "name": "WS2_32.dll",
+   "path": "C:\\Windows\\SysWOW64\\WS2_32.dll"
+  },
+  {
+   "base": "0x77110000",
+   "size": 151552,
+   "name": "IMM32.dll",
+   "path": "C:\\Windows\\SysWOW64\\IMM32.dll"
+  },
+  {
+   "base": "0x743B0000",
+   "size": 790528,
+   "name": "dxgi.dll",
+   "path": "C:\\Windows\\SysWOW64\\dxgi.dll"
+  },
+  {
+   "base": "0x74920000",
+   "size": 131072,
+   "name": "SspiCli.dll",
+   "path": "C:\\Windows\\SysWOW64\\SspiCli.dll"
+  },
+  {
+   "base": "0x74910000",
+   "size": 40960,
+   "name": "CRYPTBASE.dll",
+   "path": "C:\\Windows\\SysWOW64\\CRYPTBASE.dll"
+  },
+  {
+   "base": "0x76400000",
+   "size": 389120,
+   "name": "bcryptPrimitives.dll",
+   "path": "C:\\Windows\\SysWOW64\\bcryptPrimitives.dll"
+  },
+  {
+   "base": "0x76E70000",
+   "size": 483328,
+   "name": "sechost.dll",
+   "path": "C:\\Windows\\SysWOW64\\sechost.dll"
+  },
+  {
+   "base": "0x74340000",
+   "size": 446464,
+   "name": "MSVCP140.dll",
+   "path": "C:\\Windows\\SysWOW64\\MSVCP140.dll"
+  },
+  {
+   "base": "0x74310000",
+   "size": 151552,
+   "name": "dwmapi.dll",
+   "path": "C:\\Windows\\SysWOW64\\dwmapi.dll"
+  },
+  {
+   "base": "0x76BF0000",
+   "size": 2580480,
+   "name": "combase.dll",
+   "path": "C:\\Windows\\SysWOW64\\combase.dll"
+  },
+  {
+   "base": "0x742B0000",
+   "size": 86016,
+   "name": "VCRUNTIME140.dll",
+   "path": "C:\\Windows\\SysWOW64\\VCRUNTIME140.dll"
+  },
+  {
+   "base": "0x742A0000",
+   "size": 61440,
+   "name": "WTSAPI32.dll",
+   "path": "C:\\Windows\\SysWOW64\\WTSAPI32.dll"
+  },
+  {
+   "base": "0x742D0000",
+   "size": 258048,
+   "name": "d3dx11_43.dll",
+   "path": "C:\\Windows\\SysWOW64\\d3dx11_43.dll"
+  },
+  {
+   "base": "0x74280000",
+   "size": 102400,
+   "name": "dxcore.dll",
+   "path": "C:\\Windows\\SysWOW64\\dxcore.dll"
+  },
+  {
+   "base": "0x74FB0000",
+   "size": 1011712,
+   "name": "ole32.dll",
+   "path": "C:\\Windows\\SysWOW64\\ole32.dll"
+  },
+  {
+   "base": "0x76FF0000",
+   "size": 241664,
+   "name": "cfgmgr32.dll",
+   "path": "C:\\Windows\\SysWOW64\\cfgmgr32.dll"
+  },
+  {
+   "base": "0x77030000",
+   "size": 495616,
+   "name": "advapi32.dll",
+   "path": "C:\\Windows\\SysWOW64\\advapi32.dll"
+  },
+  {
+   "base": "0x74480000",
+   "size": 2125824,
+   "name": "D3DCOMPILER_43.dll",
+   "path": "C:\\Windows\\SysWOW64\\D3DCOMPILER_43.dll"
+  },
+  {
+   "base": "0x74200000",
+   "size": 499712,
+   "name": "uxtheme.dll",
+   "path": "C:\\Windows\\SysWOW64\\uxtheme.dll"
+  },
+  {
+   "base": "0x76110000",
+   "size": 1060864,
+   "name": "MSCTF.dll",
+   "path": "C:\\Windows\\SysWOW64\\MSCTF.dll"
+  },
+  {
+   "base": "0x74F10000",
+   "size": 598016,
+   "name": "OLEAUT32.dll",
+   "path": "C:\\Windows\\SysWOW64\\OLEAUT32.dll"
+  },
+  {
+   "base": "0x74170000",
+   "size": 540672,
+   "name": "TextInputFramework.dll",
+   "path": "C:\\Windows\\SysWOW64\\TextInputFramework.dll"
+  },
+  {
+   "base": "0x73E80000",
+   "size": 561152,
+   "name": "CoreMessaging.dll",
+   "path": "C:\\Windows\\SysWOW64\\CoreMessaging.dll"
+  },
+  {
+   "base": "0x73F10000",
+   "size": 2482176,
+   "name": "CoreUIComponents.dll",
+   "path": "C:\\Windows\\SysWOW64\\CoreUIComponents.dll"
+  },
+  {
+   "base": "0x74B40000",
+   "size": 540672,
+   "name": "SHCORE.dll",
+   "path": "C:\\Windows\\SysWOW64\\SHCORE.dll"
+  },
+  {
+   "base": "0x73E50000",
+   "size": 167936,
+   "name": "ntmarta.dll",
+   "path": "C:\\Windows\\SysWOW64\\ntmarta.dll"
+  },
+  {
+   "base": "0x73D70000",
+   "size": 892928,
+   "name": "wintypes.dll",
+   "path": "C:\\Windows\\SysWOW64\\wintypes.dll"
+  }
+ ],
+ "slotlar": {
+  "rdata_iat": {
+   "va": "0x48f000",
+   "boyut": 1536,
+   "b64": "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"
+  },
+  "dumbass_iat1": {
+   "va": "0x4d9000",
+   "boyut": 1536,
+   "b64": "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"
+  },
+  "dumbass_iat2": {
+   "va": "0x4e3100",
+   "boyut": 64,
+   "b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+  },
+  "tek_6524b0": {
+   "va": "0x6524b0",
+   "boyut": 16,
+   "b64": "mW4p9hpVwGf4XdADmdIRcQ=="
+  },
+  "tek_655e80": {
+   "va": "0x655e80",
+   "boyut": 16,
+   "b64": "aJII/IeVbWel2GeSAsS6pg=="
+  },
+  "tek_aa2bf0": {
+   "va": "0xaa2bf0",
+   "boyut": 32,
+   "b64": "s2P7joaQdgj2vARemnrgsE1rijsIDnvdvHwUCJ2y9Zs="
+  },
+  "tek_b91100": {
+   "va": "0xb91100",
+   "boyut": 16,
+   "b64": "AADYvkTpJe1iUWsU2gCsww=="
+  },
+  "impdir_7328f0": {
+   "va": "0x7328f0",
+   "boyut": 544,
+   "b64": "M9n198GNe8lq6RTa4f+3L4wmX6yRy4kuxLzNiQJheDv2EoOx3ImXjHnCiS3a6C52IomFO/aWqBDyiVc0BfQJYJy6B3ZFRjwOdp2VdEhM8ltgCKqhcgz0uT77ckYcVIYA99vwiUfKfyJbyQUC9rRBaaiDBkdwJ4tdfIwQLc79ZcmP4YmQ9VZN2k6NAnZClFob9thBf2hm77cPvd1/k7PkN8VHzdfZKD/Nf3t2XExxm+Gk8se27NqycSu/qvOyJlg5zTJ0oUwMFbB8xbLyAATn7x39L3b4epA69n5nBfOJguMQ9Qm3S68GdpYORBx2BeEUAHZloTkGdnw4/fAJQcI0F3bQHzYEduX6gkgcWky/cVzse7LP0PK1O1i+7vYZTi8VAkWuuFga7PX+V4cUCUxGqt92+IQHrUxNSAMAcolv7EzJkOAaCdIdrev2hEN2V4F5WM8t+1v/HTva7faLEUbSmTNhXE+eTIY0iygsTlrPOBOLqES+Hj/4TP1JgeGOXIlc4+Q9tRWktnbRv5z3VLFYQAkMftSldkifD0rajIZWv79UzuS0dt0iPrL2lY9u2Q2ja1bZjD5KVIaeaeK6dpYiOrL2rKlLxwzIHNIqstxDZ6TGEfWs9mJj1tLMYamvlUEQy1mJ9M1Vz0wxyN1Lsh+s0y4zYT6RgnsOL4f2qq2N1ahI836JE6GbFbZZvWKJ0z2JbYk4muaNTSTUFtfbYThf+Q=="
+  },
+  "iat_88d000": {
+   "va": "0x88d000",
+   "boyut": 256,
+   "b64": "fYQi+cLMnoFivcHOE9kcM25BNBUhVU1todQTLaQvIR84jQ0GDZ8uOqUAn6JEgqHaNI4vGBJoQkHjl2eANs1/+PbR1GKr05gj/g6QLnaPINF/VV2alI0sAwBBQ/+/vTmh1oviuyho1s6tIfPI2Gt4S4twZqyul1tl9KpasIh4iUJFPKiYVGy8zH71pYz11lZwihf0z6YsvhJglj+PGxA7+RZrRmM2vsbE0RmBD7sErsCdGH3Um0oyrI1S4gCSTZaX9z/BXTdjqXhoTW03vY9NgY8lrr2aJUFEzAfgbNPh/4CpCghjmziuGYLSvVJKfgtVumAz64gl23PKGVAxJzeEzQ=="
+  }
+ },
+ "text_ornek": null,
+ "stack": {},
+ "text_bas": "aIgEAADozooIAGiw6UgAiQCJQASJQAhmx0AMAQGjIINLAOgdjQgAg8QIw8zMzMzMagJo6IJLAOh4DTUAw2jA6UgA6P2MCACDxAzDzMzMzMxo0OlIAOjqjAgAWcPMzMzMaODpSADo2owIAFnDzMzMzGjw6UgA6MqMCABZw8zMzMxVi+xq/2jgtkgAZKEAAAAAUKEIcEsAM8VQjUX0ZKMAAAAAagC5oIFLAMdF/AAAAADo+2gBAGhQ6kgA6IWMCACDxASLTfRkiQ0AAAAAWYvlXcPMzMzMzMzMzMzMzMzMzMxooOpIAOhajAgAWcPMzMzMakzo4YkIAGjA6kgAiQCJQASJQAhmx0AMAQGjMINLAOgwjAgAg8QIw8zMzMzMzMzMaiDosYkIAGjQ6kgAiQCJQASJQAhmx0AMAQGjsIFLAOgAjAgAg8QIw8zMzMzMzMzMaiDogYkIAGgA60gAiQCJQASJQAhmx0AMAQGjqIFLAOjQiwgAg8QIw8zMzMzMzMzMaDDrSADouosIAFnDzMzMzGiQ60gA6KqLCABZw2jn60gA6J6LCABZw8zMzMzMzMzMVYvsVovxD1fAjUYEUMcGmPdIAGYP1gCLRQiDwARQ6Hm0JwDDg8QIi8ZeXcIEAMzMi0kEuMj3SACFyQ9FwcPMzFWL7FaL8Y1GBMcGmPdIAFA=",
+ "text_str": "/4PEBITAD4TqAwAAaAQBAACNhdD+//9QagD/lSz8//+FwA+ESQcAAA9XwMeFfP7//wAAAACNjdD+///HhYD+//8AAAAADxGFbP7//41RAZCKAUGEwHX5K8qNhdD+//9RUI2NbP7//+iEgPj/xkX8DI21bP7//4O9gP7//xCLvXz+//8PQ7Vs/v//D5OFT/z//4X/dGNoAAEAAI2F2Pz//2oAUOhZyAAAg8QMufThSgAPtgFBxoQF2Pz//wGB+fbhSgB17IPJ/41H/zvBD0LID7YEMQPOioQF2Pz//4TAdRQ7znQUD7ZB/0mKhAXY/P//hMB07CvO6wODyf+D+f8PhK0AAAA7+ceF+Pv//wAAAACNhWz+///Hhfz7//8AAAAAD0LPD1fAgL1P/P//AFEPRYVs/v//jY3o+///UA8Rhej7///oqH/4/4u1PPz//4uNgP7//4POQIP5EHIvi5Vs/v//QYvCgfkAEAAAchSLUPyDwSMrwoPA/IP4Hw+HTggAAFFS6Na6AACDxAgPEIXo+///DxGFbP7///MPfoX4+///Zg/WhXz+//+LvXz+///rBou1PPz//7j///9/K8eD+BYPgrgKAACDvYD+//8QjYVs/v//ahYPQ4Vs/v//aPjhSgBXUFH/tSz8//+NjYT+///oahz6/4POIIm1PPz//8Y=",
+ "bolgeler": "{'pid': 4764, 'count': 258, 'total_mb': 67.27734375, 'regions': [{'base': '0x10000', 'size': 65536, 'prot': 'RW'}, {'base': '0x20000', 'size': 4096, 'prot': 'RW'}, {'base': '0x30000', 'size': 16384, 'prot': 'R-'}, {'base': '0x40000', 'size': 110592, 'prot': 'R-'}, {'base': '0x98000', 'size': 32768, 'prot': 'RW'}, {'base': '0x19B000', 'size': 20480, 'prot': 'RW'}, {'base': '0x1A0000', 'size': 16384"
+}

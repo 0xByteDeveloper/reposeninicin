@@ -1,0 +1,74 @@
+[
+ {
+  "topic": "zbx4/589fc72a5ab7/pc_cmd",
+  "govde": "{'type': 'cmd', 'id': '32d4f73b8dc7', 'ts': 1797069095.254002, 'from': 'ai', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/pc_cmd",
+  "govde": "{'type': 'cmd', 'id': '885848867c15', 'ts': 1797069095.9556422, 'from': 'pc', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/pc_cmd",
+  "govde": "{'type': 'cmd', 'id': '14a34a56f12d', 'ts': 1797069096.6561227, 'from': 'user', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/pc/pc_cmd",
+  "govde": "{'type': 'cmd', 'id': 'a00571e8cf86', 'ts': 1797069097.3565884, 'from': 'ai', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/pc/pc_cmd",
+  "govde": "{'type': 'cmd', 'id': 'ba144b6ead4d', 'ts': 1797069098.0570354, 'from': 'pc', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/pc/pc_cmd",
+  "govde": "{'type': 'cmd', 'id': '2986a1e57ded', 'ts': 1797069098.7575164, 'from': 'user', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/cmd",
+  "govde": "{'type': 'cmd', 'id': '152f15ce89b2', 'ts': 1797069099.4579897, 'from': 'ai', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/cmd",
+  "govde": "{'type': 'cmd', 'id': '4522b6c4f9b2', 'ts': 1797069100.1584601, 'from': 'pc', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/cmd",
+  "govde": "{'type': 'cmd', 'id': 'aca8d0995520', 'ts': 1797069100.8589547, 'from': 'user', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/pc/pc_cmd",
+  "govde": "{'type': 'cmd', 'id': 'f4481aa20771', 'ts': 1797069101.5594125, 'from': 'ai', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/pc/pc_cmd",
+  "govde": "{'type': 'cmd', 'id': '05d6177777f7', 'ts': 1797069102.2598722, 'from': 'pc', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/pc/pc_cmd",
+  "govde": "{'type': 'cmd', 'id': '8e0294c867e4', 'ts': 1797069102.960312, 'from': 'user', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/ai_cmd",
+  "govde": "{'type': 'cmd', 'id': 'e8dbc85341b1', 'ts': 1797069103.660782, 'from': 'ai', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/ai_cmd",
+  "govde": "{'type': 'cmd', 'id': 'f927dbd5ef86', 'ts': 1797069104.361231, 'from': 'pc', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/ai_cmd",
+  "govde": "{'type': 'cmd', 'id': '86b2c9c4699e', 'ts': 1797069105.0616977, 'from': 'user', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/pc_cmd/",
+  "govde": "{'type': 'cmd', 'id': '7824cd88f247', 'ts': 1797069105.7621865, 'from': 'ai', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/pc_cmd/",
+  "govde": "{'type': 'cmd', 'id': '7de2ae2e8e4b', 'ts': 1797069106.4626946, 'from': 'pc', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ },
+ {
+  "topic": "zbx4/589fc72a5ab7/pc_cmd/",
+  "govde": "{'type': 'cmd', 'id': '480447d4893f', 'ts': 1797069107.1631682, 'from': 'user', 'token': '50651b2196c143223a126d99691e6c84', 'cmd': 'sys.info', 'args': {}}"
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "tur": "V441 tamamlanma analizi (Katman 2 — Y375 etiketi) — dört-tur seans kapanışı",
+ "katman_2": {
+  "MOB": {
+   "V440": 100.0,
+   "V441": 100.0,
+   "kazanim": "b173-b178 ALTI üç-eksen (yasa 178/178 · denklem 98/98 · zincir 70/70) + b179 zinciri · ON BEŞİNCİ tam-band çapa 14.766.026/14.766.026 (onuncu kez) · b173 YÜRÜYÜŞ ÖNCÜLÜ birebir (115.785.587 — önceki bütçenin 19.561 komut ÖTESİNDEN öngörüldü: Y405 yeni ufuk tipi) · b173 TABAN ÖNCÜL BİREBİR (0x106ba7dc — ALTINCI koşu-öncesi taban) · A-çizelge 47/47 + ÖNCÜL 7/7 · RVA çevrimi 7/7 (seri 38/38)"
+  },
+  "SING": {
+   "V440": 92.0,
+   "V441": 92.5,
+   "kazanim": "p/q yasaları 23/23 (b155-b179, dört izde): P⊥Q · ~w=P+Q · sahneleme=yürüyüş−4590 · Q≤gövde — TÜMÜ evrensel · Q-üretim bölgesi tanımlandı (0x10be9651-69: mov ecx,[ebp] → xor/shr/sar zinciri) · yürüyüş 16-komut şablonu EIP-düzeyinde tek düze (Q mikroyol sayacı değil — kanıtlandı)"
+  },
+  "GENEL": {
+   "V440": 96.8,
+   "V441": 97.0,
+   "formul": "MOB×0.6 + SING×0.4",
+   "seans_ozeti": "V438-V441 dört tur: yasa 158→178 · denklem 78→98 · zincir 48→70 · A-çizelge 27→47 · GENEL 96.4→97.0 · çatlak yok"
+  }
+ },
+ "kalan_basliklar": [
+  "payload (post-OEP, host EXE) — indirme 22-25. turlar (429 deseni sürüyor)",
+  "Q kökeninin tam formülü: 23/23 kısıtlar (Q≤gövde, P⊥Q, ~w=P+Q) + üretim bölgesi biliniyor; kapalı formül için 0x10be9651-69 girdi izlenebilirliliği (V442 hedefi)",
+  "kampanya SING shard-0 sürüyor (hit 0 — desen beklenen aralıkta)"
+ ],
+ "v442_onerisi": [
+  "b179 komit testi (denklem 117.628.586 · gövde 28.529)",
+  "b180 TABAN ÖNCÜL testi (A_b180=0x93c255c0 ⊕ B_b180=0x937b73ea — v441u1 izinden @117.171.010 → 0x10b9262a — YEDİNCİ koşu-öncesi)",
+  "Q kökeni: 0x10be9651-69 girdi zinciri (eax=0x28/ecx=0x49e50a sınıfı değerlerin izlenebilirliliği)",
+  "ON ALTINCI tam-band çapası (v442u1 ⊇ v441u1 tamamı — 16.219.784 satır)"
+ ]
+}

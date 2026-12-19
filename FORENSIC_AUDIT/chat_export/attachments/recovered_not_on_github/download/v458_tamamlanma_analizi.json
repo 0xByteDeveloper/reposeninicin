@@ -1,0 +1,35 @@
+{
+ "tur": "V458",
+ "katman1_durum": "MOB 100,0 · SING 100,0 · GENEL %99,3 (V457)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu — mesaj makinesi son halkası: çıktı tamponu çözüldü)",
+  "SING": "100,0 → 100,0 (korundu)",
+  "GENEL": "99,3 → %99,3 (korundu)"
+ },
+ "seriler": {
+  "yasa": "197/197",
+  "denklem": "117/117",
+  "zincir": "90/90",
+  "a_cizelge": "65/65",
+  "dfg_l1": "75/75",
+  "dfg_l2": "40/41 (fringe=kimlik: tur-geçiş işleyicisi)",
+  "karakter_kanali": "126/126",
+  "cikti_izgarasi": "126/126 (YENİ)",
+  "takas": "126/126 +1/−1 (YENİ)"
+ },
+ "canli": {
+  "sing_shard0": "426/1303 birim · ağır birimde (85+ dk) · hit 0",
+  "sing_shard1": "5/1303 birim · hit 0",
+  "not": "çekirdek sabitleme (taskset) uygulandı — temiz ölçüm bundan sonra",
+  "indirme": "29. tur · watcher açık"
+ },
+ "kalan_basliklar": [
+  "KAMPANYA: tam uzay ~2-4 gün (temiz hız ölçümü sonrası netleşecek); λ=3,0 sınaması bitişte",
+  "ORİJİNAL DOSYA: 429 (sandbox egress) — watcher açık",
+  "AÇIK KANALLAR: 0x2f705c #1 (2/6) ve #11 (4-değer) — sonraki oturum"
+ ],
+ "v459_onerisi": [
+  "oturum kapanışı: dört-tur özeti (V456-V459) + kampanya projeksiyonu + push;",
+  "izleme-3: sabitleme sonrası temiz hız ölçümü."
+ ]
+}

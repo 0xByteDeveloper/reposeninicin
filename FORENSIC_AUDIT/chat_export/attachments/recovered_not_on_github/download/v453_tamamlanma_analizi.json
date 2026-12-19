@@ -1,0 +1,36 @@
+{
+ "tur": "V453",
+ "katman1_durum": "MOB 100,0 · SING 99,0 · GENEL %99,1 (V452)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu)",
+  "SING": "99,0 → 99,5 (+0,5 — pay mimarisi + t-sayacı hücresi + sabit anahtar malzemesi + t-rotasyon şifresi tespiti)",
+  "GENEL": "99,1 → %99,2"
+ },
+ "seriler": {
+  "yasa": "197/197",
+  "denklem": "117/117",
+  "zincir": "90/90",
+  "a_cizelge": "65/65",
+  "pay_birlesimi": "126/126 ((~A)|(~B) · ayrık paylar 126/126)",
+  "pay_yazici_profili": "2 × 126/126 (A:+5789 · B:+4709)",
+  "t_bayt": "126/126 ([0x2f705c]=t · slot tekil)",
+  "anahtar_tekilligi": "EBX/EBP/EIP-dizisi: 126 turda tekil",
+  "uretim_okumalari": "126/126 (V452'den)",
+  "role_kontrol_noktalari": "6 × 126/126 (V452'den)"
+ },
+ "canli": {
+  "sing_shard0": "ckpt 387 — yeniden başlatma bekliyor",
+  "indirme": "28. tur düzeni — yeniden başlatma bekliyor"
+ },
+ "kalan_basliklar": [
+  "pay türetme KAPALI FORMU: f_A(t), f_B(t) — +222..+5901 arasındaki ~5.700 talimatın cebirsel indirgenmesi (sabit anahtar + t-rotasyonu → A/B payları; sembolik yürütme ile)",
+  "0x10702f1f image anahtar bölgesinin kopyası: dökümdeki baytların pay üretimine girdi haritası",
+  "Y-tablosu b198-b419 girişleri (ikinci bölge koşulu)",
+  "verdikt anahtar soyu (21.304 tekil) · handler gövde semantiği"
+ ],
+ "v454_onerisi": [
+  "A-çizelge bölge-2: b198+ yürüyüş taraması — +39.494 zincir yasasının b197'de kırılmasından sonraki yeni faz koşulu;",
+  "alternatif: pay kapalı formuna sembolik yürütme yaklaşımı.",
+  "SING shard-0 + indirme yeniden başlatma."
+ ]
+}

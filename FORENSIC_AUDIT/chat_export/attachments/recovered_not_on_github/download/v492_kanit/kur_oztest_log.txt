@@ -1,0 +1,24 @@
+[HOST] =================================================
+[HOST]   MobWare D3D9 Host v1.0.1
+[HOST]   ImGui Menu Viewer / Render Capture Tool
+[HOST] =================================================
+[HOST] Config yuklendi. Pencere: 'Metin2' 1280x720
+[HOST] Bitis: 32-bit (x86) - Metin2/MobWare ile uyumlu
+[HOST] Pencere olusturuldu: 'Metin2' (class: 'Metin2Window') boyut: 1280x720
+[HOST] D3D9 cihaz olusturuldu. Device ptr: 0x0143B4A0
+[HOST] Vtable kaydedildi. Adres: 0x0143E42C
+[HOST]   - Present  (index 17): 0x747363E0
+[HOST]   - EndScene (index 42): 0x746B46A0
+[HOST]   - BeginScene (index 41): 0x746B45A0
+[HOST]   - Reset (index 16): 0x748E4FA0
+[HOST] Baz moduller kaydedildi (43 modul).
+[HOST] --shot OZ-TEST MODU: D3D9 render boru hatti test ediliyor.
+[HOST]   DLL gerekmez - renk bantalari cizilir, ~1.5 sn sonra screenshot.bmp kaydedilir.
+[HOST] config/komut satiri DLL belirtmis:
+[HOST] Yuklenecek DLL: C:\Users\Admib\Desktop\deploy491\dlls\metin2-mobware-v3.dll
+[HOST] =========== DLL PE ANALIZI ===========
+[HOST] Render yontemi tahmini: bilinmiyor
+[HOST] ======================================
+[HOST] LoadLibraryW cagriliyor...
+[HOST] DLL basariyla yuklendi! Handle: 0x73840000
+[HOST] DllMain calisti. Hook kurulumu icin 2 saniye bekleniyor...

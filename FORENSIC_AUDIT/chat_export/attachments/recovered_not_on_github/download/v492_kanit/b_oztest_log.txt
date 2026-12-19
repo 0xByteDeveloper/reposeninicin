@@ -1,0 +1,33 @@
+Test-Path : A positional parameter cannot be found that accepts argument ''.
+At line:1 char:5
++ if (Test-Path 'C:\Users\Admib\Desktop\mwh492\oztest_log.txt' {} ) {}  ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Test-Path], ParameterBindingException
+    + FullyQualifiedErrorId : PositionalParameterNotFound,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[HOST] =================================================
+[HOST]   MobWare D3D9 Host v1.0.1
+[HOST]   ImGui Menu Viewer / Render Capture Tool
+[HOST] =================================================
+[HOST] Config yuklendi. Pencere: 'Metin2' 1280x720
+[HOST] Bitis: 32-bit (x86) - Metin2/MobWare ile uyumlu
+[HOST] Pencere olusturuldu: 'Metin2' (class: 'Metin2Window') boyut: 1280x720
+[HOST] D3D9 cihaz olusturuldu. Device ptr: 0x010EF320
+[HOST] Vtable kaydedildi. Adres: 0x010F22AC
+[HOST]   - Present  (index 17): 0x747D63E0
+[HOST]   - EndScene (index 42): 0x747546A0
+[HOST]   - BeginScene (index 41): 0x747545A0
+[HOST]   - Reset (index 16): 0x747D67C0
+[HOST] Baz moduller kaydedildi (42 modul).
+[HOST] --shot OZ-TEST MODU: D3D9 render boru hatti test ediliyor.
+[HOST]   DLL gerekmez - renk bantalari cizilir, ~1.5 sn sonra screenshot.bmp kaydedilir.
+[HOST] BEKLEME MODU: Dosya dialogu acilmayacak.
+[HOST] MobWare loader'i calistir - DLL enjeksiyonu otomatik tespit edilecek.
+[HOST] (F10 ile istersen manuel DLL secabilirsin)
+[HOST] Render dongusu basladi. [F2=HookTara] [F10=DLL Yukle] [F11=Analiz] [F12=SS] [ESC=Cikis]
+[HOST] DLL enjeksiyon izleyici aktif - loader EXE kullanilirsa otomatik tespit edilir.
+[HOST] --shot: otomatik screenshot aliniyor (render boru hatti testi)...
+[HOST] Screenshot: SYSTEMMEM fallback kullanildi (backbuffer lock engelli).
+[HOST] Screenshot kaydedildi: screenshot_1213_202333.bmp
+[HOST] FPS: 31.5  (158 frame / 5016 ms)
+[HOST] FPS: 31.9  (160 frame / 5016 ms)

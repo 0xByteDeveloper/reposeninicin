@@ -1,0 +1,72 @@
+11_kare=0(OK)
+17:19:56.724 [T1128] KALP kare=2202 fps~23 d3d9_kare=2202(OK) d3d11_kare=0(OK)
+17:19:58.741 [T1128] KALP kare=2247 fps~22 d3d9_kare=2247(OK) d3d11_kare=0(OK)
+17:20:00.742 [T1128] KALP kare=2285 fps~19 d3d9_kare=2285(OK) d3d11_kare=0(OK)
+17:20:02.756 [T1128] KALP kare=2327 fps~20 d3d9_kare=2327(OK) d3d11_kare=0(OK)
+17:20:04.771 [T1128] KALP kare=2377 fps~24 d3d9_kare=2377(OK) d3d11_kare=0(OK)
+17:20:06.849 [T1128] KALP kare=2414 fps~17 d3d9_kare=2414(OK) d3d11_kare=0(OK)
+17:20:07.381 [T1128] TUS vk=0x2D (INSERT) hwnd=005402B0 ? host'a ulasti
+17:20:08.849 [T1128] KALP kare=2446 fps~16 d3d9_kare=2446(OK) d3d11_kare=0(OK)
+17:20:10.864 [T1128] KALP kare=2488 fps~20 d3d9_kare=2488(OK) d3d11_kare=0(OK)
+17:20:10.959 [T1128] SS KAYDI #11: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172010_oto9.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:20:11.040 [T1128] SS KAYDI #12: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172011_oto11.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:20:12.896 [T1128] KALP kare=2525 fps~18 d3d9_kare=2525(OK) d3d11_kare=0(OK)
+17:20:56.783 [T1128] KALP kare=2532 fps~0 d3d9_kare=2532(OK) d3d11_kare=0(OK)
+17:20:56.911 [T1128] SS KAYDI #13: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172056_oto9.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:20:57.017 [T1128] SS KAYDI #14: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172057_oto11.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:20:58.816 [T1128] KALP kare=2562 fps~14 d3d9_kare=2562(OK) d3d11_kare=0(OK)
+17:21:00.814 [T1128] KALP kare=2604 fps~21 d3d9_kare=2604(OK) d3d11_kare=0(OK)
+17:21:02.861 [T1128] KALP kare=2646 fps~20 d3d9_kare=2646(OK) d3d11_kare=0(OK)
+17:21:04.876 [T1128] KALP kare=2687 fps~20 d3d9_kare=2687(OK) d3d11_kare=0(OK)
+17:21:06.895 [T1128] KALP kare=2731 fps~21 d3d9_kare=2731(OK) d3d11_kare=0(OK)
+17:21:08.893 [T1128] KALP kare=2781 fps~25 d3d9_kare=2781(OK) d3d11_kare=0(OK)
+17:21:10.908 [T1128] KALP kare=2836 fps~27 d3d9_kare=2836(OK) d3d11_kare=0(OK)
+17:21:12.908 [T1128] KALP kare=2888 fps~26 d3d9_kare=2888(OK) d3d11_kare=0(OK)
+17:21:14.908 [T1128] KALP kare=2945 fps~28 d3d9_kare=2945(OK) d3d11_kare=0(OK)
+17:21:16.908 [T1128] KALP kare=2995 fps~25 d3d9_kare=2995(OK) d3d11_kare=0(OK)
+17:21:17.017 [T1128] SS KAYDI #15: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172117_oto9.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:21:17.112 [T1128] SS KAYDI #16: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172117_oto11.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:21:18.923 [T1128] KALP kare=3036 fps~20 d3d9_kare=3036(OK) d3d11_kare=0(OK)
+17:21:20.986 [T1128] KALP kare=3073 fps~17 d3d9_kare=3073(OK) d3d11_kare=0(OK)
+17:21:22.986 [T1128] KALP kare=3122 fps~24 d3d9_kare=3122(OK) d3d11_kare=0(OK)
+17:21:25.002 [T1128] KALP kare=3181 fps~29 d3d9_kare=3181(OK) d3d11_kare=0(OK)
+17:21:27.017 [T1128] KALP kare=3228 fps~23 d3d9_kare=3228(OK) d3d11_kare=0(OK)
+17:21:29.017 [T1128] KALP kare=3275 fps~23 d3d9_kare=3275(OK) d3d11_kare=0(OK)
+17:21:31.018 [T1128] KALP kare=3322 fps~23 d3d9_kare=3322(OK) d3d11_kare=0(OK)
+17:21:33.048 [T1128] KALP kare=3365 fps~21 d3d9_kare=3365(OK) d3d11_kare=0(OK)
+17:21:33.721 [T1128] TUS vk=0x2D (INSERT) hwnd=005402B0 ? host'a ulasti
+17:21:35.064 [T1128] KALP kare=3403 fps~18 d3d9_kare=3403(OK) d3d11_kare=0(OK)
+17:21:37.065 [T1128] KALP kare=3453 fps~25 d3d9_kare=3453(OK) d3d11_kare=0(OK)
+17:21:37.127 [T1128] SS KAYDI #17: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172137_oto9.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:21:37.251 [T1128] SS KAYDI #18: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172137_oto11.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:21:39.079 [T1128] KALP kare=3505 fps~25 d3d9_kare=3505(OK) d3d11_kare=0(OK)
+17:22:22.986 [T1128] KALP kare=3525 fps~0 d3d9_kare=3525(OK) d3d11_kare=0(OK)
+17:22:23.079 [T1128] SS KAYDI #19: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172223_oto9.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:22:23.111 [T1128] SS KAYDI #20: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172223_oto11.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:22:25.001 [T1128] KALP kare=3584 fps~29 d3d9_kare=3584(OK) d3d11_kare=0(OK)
+17:22:27.002 [T1128] KALP kare=3662 fps~39 d3d9_kare=3662(OK) d3d11_kare=0(OK)
+17:22:29.040 [T1128] KALP kare=3725 fps~31 d3d9_kare=3725(OK) d3d11_kare=0(OK)
+17:22:31.056 [T1128] KALP kare=3797 fps~35 d3d9_kare=3797(OK) d3d11_kare=0(OK)
+17:22:33.073 [T1128] KALP kare=3866 fps~34 d3d9_kare=3866(OK) d3d11_kare=0(OK)
+17:22:35.071 [T1128] KALP kare=3936 fps~35 d3d9_kare=3936(OK) d3d11_kare=0(OK)
+17:22:37.071 [T1128] KALP kare=4004 fps~34 d3d9_kare=4004(OK) d3d11_kare=0(OK)
+17:22:39.071 [T1128] KALP kare=4073 fps~34 d3d9_kare=4073(OK) d3d11_kare=0(OK)
+17:22:41.089 [T1128] KALP kare=4145 fps~35 d3d9_kare=4145(OK) d3d11_kare=0(OK)
+17:22:43.088 [T1128] KALP kare=4211 fps~33 d3d9_kare=4211(OK) d3d11_kare=0(OK)
+17:22:43.149 [T1128] SS KAYDI #21: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172243_oto9.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:22:43.181 [T1128] SS KAYDI #22: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172243_oto11.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:22:45.089 [T1128] KALP kare=4273 fps~31 d3d9_kare=4273(OK) d3d11_kare=0(OK)
+17:22:47.103 [T1128] KALP kare=4340 fps~33 d3d9_kare=4340(OK) d3d11_kare=0(OK)
+17:22:49.103 [T1128] KALP kare=4409 fps~34 d3d9_kare=4409(OK) d3d11_kare=0(OK)
+17:22:51.118 [T1128] KALP kare=4475 fps~32 d3d9_kare=4475(OK) d3d11_kare=0(OK)
+17:22:53.118 [T1128] KALP kare=4549 fps~37 d3d9_kare=4549(OK) d3d11_kare=0(OK)
+17:22:55.118 [T1128] KALP kare=4613 fps~32 d3d9_kare=4613(OK) d3d11_kare=0(OK)
+17:22:57.118 [T1128] KALP kare=4681 fps~34 d3d9_kare=4681(OK) d3d11_kare=0(OK)
+17:22:59.134 [T1128] KALP kare=4747 fps~32 d3d9_kare=4747(OK) d3d11_kare=0(OK)
+17:23:01.149 [T1128] KALP kare=4820 fps~36 d3d9_kare=4820(OK) d3d11_kare=0(OK)
+17:23:03.196 [T1128] KALP kare=4892 fps~35 d3d9_kare=4892(OK) d3d11_kare=0(OK)
+17:23:03.275 [T1128] SS KAYDI #23: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172303_oto9.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:23:03.337 [T1128] SS KAYDI #24: C:\Users\Admib\Desktop\deploy491\ss_host_1213_172303_oto11.bmp (640x480, PrintWindow) ? panel g?r?nt?s? diske d??t?
+17:23:05.200 [T1128] KALP kare=4946 fps~26 d3d9_kare=4946(OK) d3d11_kare=0(OK)
+17:23:07.212 [T1128] KALP kare=5015 fps~34 d3d9_kare=5015(OK) d3d11_kare=0(OK)
+

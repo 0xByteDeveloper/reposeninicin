@@ -1,0 +1,122 @@
+[   0.00] v527 KOZFULL-32v2 (native-ctx): C:\Users\Admib\Desktop\mobware_mt2\metin2-mobware-v3-loader.V525.exe
+[   0.02] pid=4692
+[   0.02] EVT#0 kod=3 tid=924
+[   0.02] EVT#1 kod=6 tid=924
+[   0.02] EVT#2 kod=6 tid=924
+[   0.02] EVT#3 kod=6 tid=924
+[   0.02] EVT#4 kod=6 tid=924
+[   0.02] EVT#5 kod=1 tid=924
+[   0.02] BP-64 (Ldr=0) - 32-bit BP bekleniyor...
+[   0.03] 32-BIT BASLANGIC BP - KURULUM
+[   0.03] WOW64 PEB @2FC000 gizlendi
+[   0.03] koruma: qip64=0x7ffce9a1c3d0 fw=0x74be2600 sit=0x76f81e20 qsi=0x76f820d0
+[   0.03] [stub] NtQueryInformationProcess @0x76f81ee0: B819000000E8000000005A807A144B750E64FF15C0000000
+[   0.03] [stub] NtSetInformationThread @0x76f81e20: B80D000000BA308DF976FFD2C2100090B80E000700BA308D
+[   0.03] [stub] NtQuerySystemInformation @0x76f820d0: B836000000BA308DF976FFD2C2100090B837000000BA308D
+[   0.03] [stub] NtQueryInformationThread @0x76f81fc0: B825000000BA308DF976FFD2C2140090B826000000BA308D
+[   0.03] kurulum tamam - DR ertelendi
+[   0.05] [ertelenmis DR kurulumu] tid=924
+[   0.05] [ertelenmis DR kurulumu BITTI]
+[   6.10] [izle t+6s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=52 sonKod=6
+[  12.14] [izle t+12s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=52 sonKod=6
+[  18.16] [izle t+18s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=52 sonKod=6
+[  24.22] [izle t+24s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=52 sonKod=6
+[  32.09] [izle t+32s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=54 sonKod=2
+[  38.12] [izle t+38s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=54 sonKod=2
+[  44.14] [izle t+44s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=54 sonKod=2
+[  50.17] [izle t+50s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=54 sonKod=2
+[  56.20] [izle t+56s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=54 sonKod=2
+[  62.24] [izle t+62s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=54 sonKod=2
+[  68.27] [izle t+68s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=54 sonKod=2
+[  74.33] [izle t+74s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=54 sonKod=2
+[  80.34] [izle t+80s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=54 sonKod=2
+[  86.36] [izle t+86s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=54 sonKod=2
+[  92.05] [izle t+92s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[  98.08] [izle t+98s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 104.10] [izle t+104s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 110.12] [izle t+110s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 116.16] [izle t+116s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 122.18] [izle t+122s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 128.21] [izle t+128s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 134.22] [izle t+134s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 140.25] [izle t+140s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 146.27] [izle t+146s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 152.29] [izle t+152s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 158.29] [izle t+158s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 164.31] [izle t+164s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 170.34] [izle t+170s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 176.36] [izle t+176s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 182.38] [izle t+182s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 188.42] [izle t+188s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 194.45] [izle t+194s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 200.49] [izle t+200s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=57 sonKod=4
+[ 207.13] [izle t+207s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 213.16] [izle t+213s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 219.17] [izle t+219s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 225.19] [izle t+225s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 231.23] [izle t+231s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 237.27] [izle t+237s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 243.28] [izle t+243s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 249.31] [izle t+249s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 255.35] [izle t+255s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 261.38] [izle t+261s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 267.41] [izle t+267s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 273.45] [izle t+273s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 279.48] [izle t+279s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 285.53] [izle t+285s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 291.56] [izle t+291s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 297.58] [izle t+297s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=59 sonKod=4
+[ 304.10] [izle t+304s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 310.13] [izle t+310s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 316.16] [izle t+316s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 322.20] [izle t+322s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 328.22] [izle t+328s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 334.24] [izle t+334s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 340.26] [izle t+340s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 346.31] [izle t+346s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 352.34] [izle t+352s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 358.39] [izle t+358s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 364.42] [izle t+364s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 370.45] [izle t+370s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 376.49] [izle t+376s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 382.52] [izle t+382s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 388.54] [izle t+388s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 394.56] [izle t+394s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 400.60] [izle t+400s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=60 sonKod=2
+[ 406.06] [izle t+406s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 412.08] [izle t+412s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 418.12] [izle t+418s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 424.17] [izle t+424s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 430.22] [izle t+430s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 436.24] [izle t+436s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 442.27] [izle t+442s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 448.32] [izle t+448s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 454.36] [izle t+454s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 460.39] [izle t+460s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 466.41] [izle t+466s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 472.42] [izle t+472s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 478.43] [izle t+478s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 484.45] [izle t+484s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 490.50] [izle t+490s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 496.51] [izle t+496s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 502.57] [izle t+502s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 508.59] [izle t+508s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 514.61] [izle t+514s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 520.65] [izle t+520s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 526.68] [izle t+526s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 532.70] [izle t+532s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 538.73] [izle t+538s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 544.76] [izle t+544s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 550.78] [izle t+550s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 556.80] [izle t+556s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 562.84] [izle t+562s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 568.85] [izle t+568s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 574.88] [izle t+574s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 580.90] [izle t+580s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 586.93] [izle t+586s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 592.96] [izle t+592s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 599.72] [izle t+599s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0 evtN=61 sonKod=4
+[ 602.08] sure bitti - ayrlma
+[ 602.08] DR'ler temizlendi (8 thread)
+[ 602.08] debugger ayirildi - surec yasiyor (pid=4692)
+[ 602.08] OZET: unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0

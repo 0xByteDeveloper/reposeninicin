@@ -1,0 +1,32 @@
+{
+ "tur": "V440 tamamlanma analizi (Katman 2 — Y375 etiketi)",
+ "katman_2": {
+  "MOB": {
+   "V439": 100.0,
+   "V440": 100.0,
+   "kazanim": "b162-b172 ON BİR üç-eksen TEK KOŞUDA (yasa 172/172 · denklem 92/92 · zincir 63/63) — seans rekoru · ON DÖRDÜNCÜ tam-band çapa 12.420.000/12.420.000 (dokuzuncu kez) · b162 komit ÖNCÜL birebir (konum 114.292.335 + crc 0x83fd827e — ÜST ÜSTE ALTINCI tur) · b163 TABAN ÖNCÜL BİREBİR (0x10bdf3a0 — BEŞİNCİ koşu-öncesi taban) · A-çizelge 40/40 + ÖNCÜL 8/10 (b171/b172 için öngörü yapılmamıştı — çizelge b170 dek okunmuştu) · RVA çevrimi 10/10 (seri 31/31)"
+  },
+  "SING": {
+   "V439": 91.5,
+   "V440": 92.0,
+   "kazanim": "p/q yasaları 17/17 (b155-b172, üç izde): P⊥Q · ~w=P+Q · sahneleme=yürüyüş−4590 (17/17) · YENİ KISIT: Q ≤ gövde (17/17 — rastlantı olasılığı ~10⁻⁴¹) · marker ve geçiş-sayımı hipotezleri ÇÜRÜTÜLDÜ (b158/b164 farklı işaretçiler; geçiş sayıları uymuyor) — Q kökeni VM-iç sayaç"
+  },
+  "GENEL": {
+   "V439": 96.6,
+   "V440": 96.8,
+   "formul": "MOB×0.6 + SING×0.4"
+  }
+ },
+ "kalan_basliklar": [
+  "payload (post-OEP, host EXE) — indirme 22. tur sürüyor, 23-24 kuyrukta",
+  "Q kökeninin tam formülü: Q ≤ gövde her zaman; tek-bayt-uniform gövdeler Q=0 (b158: 0x00×4, b164: 0xFF×4); b157/b170 Q=gövde — blok başına değişen bayt-sınıfı/sayaç hipotezi (V441-2: b173+ örnekleri + 16-komut şablonunun bayt-değerine göre mikro-yol varyasyonu)",
+  "kampanya SING shard-0 sürüyor"
+ ],
+ "v441_onerisi": [
+  "b173+ komit zinciri (b173 yürüyüş @115.785.587 · A=0x3d389b49 · B_b173=0x3d533c95 @115.743.333 → TABAN öngörüsü 0x106ba7dc)",
+  "b173 TABAN ÖNCÜL testi (ALTINCI koşu-öncesi taban)",
+  "p/q: b173-b177 örnekleri + 16-komut şablon varyasyon analizi (Q kökeni)",
+  "ON BEŞİNCİ tam-band çapası (v441u1 ⊇ v440u1 tamamı — 14.766.026 satır)",
+  "kampanya sürdürme · indirme 25. tur"
+ ]
+}

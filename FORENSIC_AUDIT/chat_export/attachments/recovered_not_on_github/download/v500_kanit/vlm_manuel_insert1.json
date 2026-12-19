@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# Ekran Görüntüsü Analizi\n\n## Açık Pencereler\n\n**1. \"Metin2\" penceresi (öne planda, büyük)**\n- Başlık çubuğunda \"Metin2\" yazıyor\n- İçeriği tamamen **siyah** — oyun yüklenmemiş veya pencere boş görünüyor\n\n**2. \"test 1\" hata mesaj kutusu (en önde)**\n- Küçük bir diyalog penceresi, başlığı \"test 1\"\n- Kırmızı X hata ikonu ve **\"test crash\"** yazısı\n- \"OK\" butonu var\n- Bu, bir çökme/hata testi sonucu gösteren klasik Win32 mesaj kutusu (ImGui paneli değil, native dialog)\n\n**3. Dosya Gezgini penceresi (sağda)**\n- Klasör: **\"mobware_mt2\"**\n- Ribbon menü: File / Home / Share / View / Manage / Application Tools\n- Sağ panelde dosya listesi görünüyor (\"PowerS...\" ile başlayan birçok dosya, \"disable defender\", \"un...\" uzantılı dosyalar gibi) — liste kesik olarak görünüyor\n\n**4. Arka planda kısmen görünen pencereler**\n- Metin2 penceresinin arkasında birkaç küçük başlık çubuğu görünüyor (başlıkları okunamıyor)\n\n## Masaüstü Simgeleri (dikkat çekenler)\n- `deploy491`, `deploy493`, `deploy495`, `deploy480`\n- `disable defender (1)` — Defender'ı kapatma aracı olabilir\n- `kalkan.cfg`\n- `ungoogled...` (Chromium tarayıcı sürümleri)\n- `mwhd32`, `logs`\n- `zbk4_yeni_...`, `MobWareFl...`, `mobware_...`\n- `ImguiDe...` (muhtemelen \"ImGui Develop\" klasörü — ImGui kaynakları?)\n- `Microsoft Edge`, `Microsoft Edge Kaldır`\n\n## Cheat Menüsü / ImGui Paneli Var mı?\n**Ekranda görünür bir ImGui / cheat paneli YOK.** Açık bir overlay, menü, checkbox'lı panel vs. bulunmuyor. \"test crash\" kutusu ImGui değil, standart bir Windows hata diyalogu.\n\nAncak dolaylı işaretler var:\n- `ImguiDe...` adlı klasör → ImGui geliştirme ortamı olduğuna işaret ediyor\n- Metin2 penceresi siyah → cheat enjekte edilememiş veya \"test crash\" hatası oyunu çökertmiş olabilir\n- `disable defender`, `deploy*` klasörleri → anti-cheat bypass / deployment test senaryosuyla uyumlu\n\n**Özet:** Bu, bir Metin2 cheat/sourcemod geliştirme testi gibi görünüyor; ImGui menü henüz render olmamış, oyun siyah ekranda kalmış ve \"test crash\" hata kutusu açılmış durumda.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797357700,
+  "id": "2026121602012703ba7751991148ab",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "2026121602012703ba7751991148ab",
+  "usage": {
+    "completion_tokens": 697,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2111,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2808
+  }
+}

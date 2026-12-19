@@ -1,0 +1,25 @@
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] !!! YENI MODUL ENJEKTE EDILDI: dxgi.dll
+[HOST] Enjekte DLL'in hook kurmasi bekleniyor...
+[HOST] =========== HOOK TARAMASI (VTable) ===========
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] FPS: 2.6  (69 frame / 26250 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.5  (158 frame / 5015 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.5  (158 frame / 5016 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.5  (158 frame / 5015 ms)
+[HOST] FPS: 32.2  (161 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 32.0  (160 frame / 5000 ms)
+[HOST] FPS: 31.9  (160 frame / 5016 ms)
+[HOST] FPS: 32.0  (160 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)

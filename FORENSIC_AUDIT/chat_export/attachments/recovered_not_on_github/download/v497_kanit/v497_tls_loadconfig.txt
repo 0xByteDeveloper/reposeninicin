@@ -1,0 +1,9 @@
+StartRawData     VA=0x00c34380  RVA=0x00834380
+EndRawData       VA=0x00c34388  RVA=0x00834388
+AddrIndex        VA=0x004b8160  RVA=0x000b8160
+AddrCallBacks    VA=0x00000000  RVA=0x-0400000
+SizeOfZeroFill   VA=0x00000000  RVA=0x-0400000
+Characteristics  VA=0x00300000  RVA=0x-0100000
+
+LoadConfig ilk 8 dword: ['0xc0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0', '0x0']
+SecurityCookie VA = 0x00000000 (RVA 0x-0400000) → .data?

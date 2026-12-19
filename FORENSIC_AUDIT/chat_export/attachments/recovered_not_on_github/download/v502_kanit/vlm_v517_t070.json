@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Cevaplar:\n\n1) **Evet, dialog var.**\n   - Başlık: `metin2-mobware-v3-loader.exe`\n   - Mesaj metni (tam olarak): **\"Initialization error 2\"**\n   - Kırmızı X (hata) ikonu ve **OK** butonu mevcut.\n\n2) **Hayır**, grafik menü (GUI menü) görünmüyor. Loader bir menü açmak yerine doğrudan bu hata dialogunu göstermiş.\n\n3) **Ekranın genel durumu:**\n   - Windows 10 masaüstü (etkinleştirilmemiş — sağ altta \"Activate Windows\" yazısı var).\n   - İki terminal penceresi açık: bir **cmd.exe** (Administrator) ve bir **PowerShell** (Administrator, büyük mavi pencere, önde).\n   - PowerShell penceresi içinde dialog görünüyor.\n   - Masaüstünde kısayollar: `disable_defender`, `ungoogled`, `zb4x_yeni`, `MobWareFl...`, `mobware_...`, `deploy480`, `denemeler` vb.\n   - Saat 12:06 AM, tarih 12/16/2026.\n\nÖzet: Loader \"Initialization error 2\" ile başlatılamamış — grafik menü hiç açılmadan hata dialogu çıkmış.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797368711,
+  "id": "202612160505055de010d52aa14438",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202612160505055de010d52aa14438",
+  "usage": {
+    "completion_tokens": 304,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2114,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2418
+  }
+}

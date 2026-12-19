@@ -1,0 +1,9 @@
+17:17:51.241 [T067C] ZBX zbx_inject V482-a — asama-loglu enjektor
+17:17:51.241 [T067C] S1 OK pid=2152
+17:17:51.241 [T067C] S2 OK OpenProcess handle=000000F4 hedef pid=2152
+17:17:51.241 [T067C] S3 OK [1/1] C:\Users\Admib\Desktop\deploy491\bin\kalkan_v491.dll boyut=268800 bayt
+17:17:51.241 [T067C] S4 OK uzakTampon=08160000 yaz=53 oku=53 dogrulama=TAM
+17:17:51.255 [T067C] S5 OK kernel32=76290000 LoadLibraryA=762B2990
+17:17:51.255 [T067C] S6 OK bekleme=0 LoadLibrary donusu=0x73000000 (modul tabani) sure=6.2ms
+17:17:51.255 [T067C] S7 OK modul listesinde: kalkan_v491.dll taban=0x73000000 eslesme=TAM
+17:17:51.255 [T067C] OZET dll=1 hepsi=1 — enjektor bitiriyor

@@ -1,0 +1,44 @@
+{
+ "zip": 39777671,
+ "parca": 131072,
+ "parca_sayisi": 304,
+ "zip_sha_eslesti": true,
+ "dosya_sha": {
+  "bin/d3dx_host.exe": {
+   "vm": "672138E665BE5D4DD281363D",
+   "eslesti": true
+  },
+  "bin/zbx_inject.exe": {
+   "vm": "D83DBC22F37CF0B44B35D89D",
+   "eslesti": true
+  },
+  "bin/kalkan.dll": {
+   "vm": "3EA475C8AD02EF698ED10306",
+   "eslesti": false
+  },
+  "dlls/Singularity_final.UNPACKED.dll": {
+   "vm": "A5F7A7BF8E3CFC741AC06B88",
+   "eslesti": true
+  },
+  "dlls/metin2-mobware-v3.UNPACKED.dll": {
+   "vm": "4BBC8E5C0EAF4D2FB1698525",
+   "eslesti": true
+  },
+  "dlls/Singularity.vmp.dll": {
+   "vm": "EC54B642CBF5D166210A8523",
+   "eslesti": true
+  },
+  "dlls/metin2-mobware-v3.dll": {
+   "vm": "60E54E0BDEC01C4F58FEFD56",
+   "eslesti": true
+  },
+  "bat/kosu_yalin.bat": {
+   "vm": "6B276093162014C01FEC723E",
+   "eslesti": true
+  },
+  "bat/kosu_tam.bat": {
+   "vm": "BB22FA88EF6407F15BDF8CC4",
+   "eslesti": true
+  }
+ }
+}

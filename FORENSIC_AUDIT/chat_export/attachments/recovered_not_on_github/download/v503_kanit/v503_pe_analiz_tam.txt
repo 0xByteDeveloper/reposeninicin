@@ -1,0 +1,802 @@
+==========================================================================================
+### LOADER_UNPACKED  —  /home/z/my-project/download/metin2-mobware-v3-loader.UNPACKED.exe
+boyut=9049600  sha256=7b28315765dcb077
+.NET/CLR: dir_rva=0x0 dir_boyut=0  BSJB=YOK
+bolumler: .text(vsz=0x8dbf1,rsz=0x8dc00), .rdata(vsz=0x27854,rsz=0x27a00), .data(vsz=0x1344,rsz=0xe00), .dumbass(vsz=0x3005a1,rsz=0x300600), .dumbass(vsz=0x4ea500,rsz=0x4ea600), .rsrc(vsz=0x1d5,rsz=0x200)
+
+-- IMPORT TABLOSU (fonksiyon adlarıyla) --
+d3d11.dll: D3D11CreateDeviceAndSwapChain
+D3DCOMPILER_43.dll: D3DCompile
+KERNEL32.dll: GetModuleHandleA, VirtualQuery, LocalAlloc, LocalFree, GetModuleFileNameW, GetProcessAffinityMask, SetProcessAffinityMask, SetThreadAffinityMask, Sleep, ExitProcess, FreeLibrary, LoadLibraryA, GetModuleHandleA, GetProcAddress
+USER32.dll: GetMessageExtraInfo, GetProcessWindowStation, GetProcessWindowStation, GetUserObjectInformationW
+MSVCP140.dll: ?cout@std@@3V?$basic_ostream@DU?$char_traits@D@std@@@1@A
+WS2_32.dll: WSAGetLastError
+IMM32.dll: ImmReleaseContext
+dwmapi.dll: DwmExtendFrameIntoClientArea
+d3dx11_43.dll: D3DX11CreateShaderResourceViewFromFileA
+VCRUNTIME140.dll: memchr
+api-ms-win-crt-heap-l1-1-0.dll: free
+api-ms-win-crt-runtime-l1-1-0.dll: abort
+api-ms-win-crt-stdio-l1-1-0.dll: fputc
+api-ms-win-crt-math-l1-1-0.dll: _libm_sse2_acos_precise
+api-ms-win-crt-convert-l1-1-0.dll: atof
+api-ms-win-crt-filesystem-l1-1-0.dll: _lock_file
+api-ms-win-crt-locale-l1-1-0.dll: ___lc_codepage_func
+api-ms-win-crt-utility-l1-1-0.dll: qsort
+api-ms-win-crt-string-l1-1-0.dll: strncmp
+WTSAPI32.dll: WTSSendMessageW
+
+-- EXPORT TABLOSU --
+
+TLS callback dizini: rva=0x834368 boyut=32
+-- KAYNAKLAR (dialog/menü/stringtable özellikle) --
+  RT: RT_MANIFEST
+
+-- STRING ANAHTAR TARAMASI --
+  [PIPE (boru haberlesmesi)] — TEMİZ
+  [PENCERE YARATMA (kendi UI'si)] — TEMİZ
+  [INJECTOR API'leri] — TEMİZ
+  [D3D/DXGI (oyun içi render)]
+    d3d11: 2 eşsiz -> ['D3D11CreateDeviceAndSwapChain', 'd3d11.dll']
+    D3D11CreateDevice: 1 eşsiz -> ['D3D11CreateDeviceAndSwapChain']
+  [IMGUI izleri]
+    imgui: 6 eşsiz -> ['(Auto-disabled ImGuiDebugLogFlags_EventClipper to avoid spamming)', 'Dear ImGui 1.90.0 (19000)', 'iimgui_impl_win32', 'imgui.ini', 'imgui_impl_dx11']
+    ImGui: 6 eşsiz -> ['(Auto-disabled ImGuiDebugLogFlags_EventClipper to avoid spamming)', 'Dear ImGui 1.90.0 (19000)', 'iimgui_impl_win32', 'imgui.ini', 'imgui_impl_dx11']
+    Dear ImGui: 1 eşsiz -> ['Dear ImGui 1.90.0 (19000)']
+  [HOTKEY / menü açma]
+    VK_INSERT: 1 eşsiz -> ['VK_INSERT']
+    INSERT: 2 eşsiz -> ['Insert', 'VK_INSERT']
+    F12: 2 eşsiz -> ['VK_F12', 'f12oQ4']
+    VK_F1: 11 eşsiz -> ['VK_F1', 'VK_F10', 'VK_F11', 'VK_F12', 'VK_F13']
+  [METIN/MOBWARE kimligi]
+    metin2: 7 eşsiz -> [' metin2client.exe', '\\metin2-mobware-v3.dll', 'metin2_map_BayBlackSand', 'metin2_map_Mt_Thunder', 'metin2_map_c1']
+    Metin2: 7 eşsiz -> [' metin2client.exe', '\\metin2-mobware-v3.dll', 'metin2_map_BayBlackSand', 'metin2_map_Mt_Thunder', 'metin2_map_c1']
+    METIN2: 7 eşsiz -> [' metin2client.exe', '\\metin2-mobware-v3.dll', 'metin2_map_BayBlackSand', 'metin2_map_Mt_Thunder', 'metin2_map_c1']
+    mobware: 3 eşsiz -> ['C:\\mobware_mt2', '\\metin2-mobware-v3.dll', 'c:\\mobware_mt2\\item_protos.txt']
+    MobWare: 3 eşsiz -> ['C:\\mobware_mt2', '\\metin2-mobware-v3.dll', 'c:\\mobware_mt2\\item_protos.txt']
+    mobware_mt2: 2 eşsiz -> ['C:\\mobware_mt2', 'c:\\mobware_mt2\\item_protos.txt']
+    metin2client: 2 eşsiz -> [' metin2client.exe', 'metin2client.bin']
+  [LOADER UI metinleri (Form/combo)]
+    Button: 9 eşsiz -> ['##ColorButton', 'Click %s Button to break in debugger! (remap w/ Ctrl+Shift)', 'Remap w/ Ctrl+Shift: click anywhere to select new mouse button.', 'VK_LBUTTON', 'VK_MBUTTON']
+    mscoree: 1 eşsiz -> ['mscoree.dll']
+  [TRAY / bildirim] — TEMİZ
+  [IPC (loader<->DLL haberlesme)] — TEMİZ
+  [HOOK motoru]
+    hook: 1 eşsiz -> ['Error at hooking API "%S"']
+
+-- IMPORTLARDA KRİTİK API ARAMA --
+==========================================================================================
+### DLL_UNPACKED  —  /home/z/my-project/download/metin2-mobware-v3.dll.UNPACKED.dll
+boyut=5741568  sha256=d8b04baefde8947c
+.NET/CLR: dir_rva=0x0 dir_boyut=0  BSJB=YOK
+bolumler: .text(vsz=0x6cd81,rsz=0x6ce00), .rdata(vsz=0x167a0,rsz=0x16800), .data(vsz=0x2cd0,rsz=0x1a00), .fptable(vsz=0x80,rsz=0x200), .kys0(vsz=0x18c940,rsz=0x18ca00), .kys1(vsz=0x3673b0,rsz=0x367400), .reloc(vsz=0x5a8,rsz=0x600), .rsrc(vsz=0xe9,rsz=0x200)
+
+-- IMPORT TABLOSU (fonksiyon adlarıyla) --
+SHLWAPI.dll: PathStripPathA
+KERNEL32.dll: FlsSetValue, LocalAlloc, LocalFree, GetModuleFileNameW, GetProcessAffinityMask, SetProcessAffinityMask, SetThreadAffinityMask, Sleep, ExitProcess, FreeLibrary, LoadLibraryA, GetModuleHandleA, GetProcAddress
+USER32.dll: GetAsyncKeyState, GetProcessWindowStation, GetUserObjectInformationW
+SHELL32.dll: Shell_NotifyIconA
+WS2_32.dll: WSAStartup
+
+-- EXPORT TABLOSU --
+  export YOK (yalnız DllMain girişli DLL)
+
+TLS callback dizini: rva=0x4ebea0 boyut=32
+-- KAYNAKLAR (dialog/menü/stringtable özellikle) --
+  RT: RT_MANIFEST
+
+-- STRING ANAHTAR TARAMASI --
+  [PIPE (boru haberlesmesi)]
+    pipe: 1 eşsiz -> ['broken pipe']
+  [PENCERE YARATMA (kendi UI'si)]
+    DialogBox: 1 eşsiz -> ['ext-ms-win-ntuser-dialogbox-l1-1-0']
+  [INJECTOR API'leri] — TEMİZ
+  [D3D/DXGI (oyun içi render)] — TEMİZ
+  [IMGUI izleri] — TEMİZ
+  [HOTKEY / menü açma]
+    GetAsyncKeyState: 1 eşsiz -> ['GetAsyncKeyState']
+  [METIN/MOBWARE kimligi]
+    mobware: 3 eşsiz -> ['C:\\mobware_mt2\\mapsinfo', 'c:\\mobware_mt2\\item_protos.txt', 'with open("C:\\mobware_mt2\\dumped_ip.ini", "w") as file:']
+    MobWare: 3 eşsiz -> ['C:\\mobware_mt2\\mapsinfo', 'c:\\mobware_mt2\\item_protos.txt', 'with open("C:\\mobware_mt2\\dumped_ip.ini", "w") as file:']
+    mobware_mt2: 3 eşsiz -> ['C:\\mobware_mt2\\mapsinfo', 'c:\\mobware_mt2\\item_protos.txt', 'with open("C:\\mobware_mt2\\dumped_ip.ini", "w") as file:']
+  [LOADER UI metinleri (Form/combo)]
+    mscoree: 1 eşsiz -> ['mscoree.dll']
+  [TRAY / bildirim]
+    Shell_NotifyIcon: 1 eşsiz -> ['Shell_NotifyIconA']
+    NOTIFYICON: 1 eşsiz -> ['Shell_NotifyIconA']
+  [IPC (loader<->DLL haberlesme)]
+    socket: 1 eşsiz -> ['not a socket']
+    connect: 9 eşsiz -> ['NetworkStreamConnect_FUNCTION', 'PythonNetworkStreamConnectGameServer_FUNCTION', 'PythonNetworkStreamConnectLoginServer_FUNCTION', 'already connected', 'connection aborted']
+  [HOOK motoru]
+    imagehlp: 2 eşsiz -> ['ImagehlpApiVersionEx', 'imagehlp.dll']
+    SymInitialize: 1 eşsiz -> ['SymInitialize']
+    detour: 1 eşsiz -> ['.detour']
+    Detour: 1 eşsiz -> ['.detour']
+    hook: 1 eşsiz -> ['[ HOOKS ]']
+
+-- IMPORTLARDA KRİTİK API ARAMA --
+    USER32.dll!GetAsyncKeyState
+    SHELL32.dll!Shell_NotifyIconA
+==========================================================================================
+### LOADER_ORIG  —  /home/z/my-project/download/metin2-mobware-v3-loader.ORIGINAL.exe
+boyut=5155840  sha256=9177cf61e20d5b44
+.NET/CLR: dir_rva=0x0 dir_boyut=0  BSJB=YOK
+bolumler: .text(vsz=0x8dbf1,rsz=0x0), .rdata(vsz=0x27854,rsz=0x0), .data(vsz=0x1344,rsz=0x0), .dumbass(vsz=0x3005a1,rsz=0x0), .dumbass(vsz=0x4ea500,rsz=0x4ea600), .rsrc(vsz=0x1d5,rsz=0x200)
+
+-- IMPORT TABLOSU (fonksiyon adlarıyla) --
+d3d11.dll: D3D11CreateDeviceAndSwapChain
+D3DCOMPILER_43.dll: D3DCompile
+KERNEL32.dll: GetModuleHandleA, VirtualQuery, LocalAlloc, LocalFree, GetModuleFileNameW, GetProcessAffinityMask, SetProcessAffinityMask, SetThreadAffinityMask, Sleep, ExitProcess, FreeLibrary, LoadLibraryA, GetModuleHandleA, GetProcAddress
+USER32.dll: GetMessageExtraInfo, GetProcessWindowStation, GetProcessWindowStation, GetUserObjectInformationW
+MSVCP140.dll: ?cout@std@@3V?$basic_ostream@DU?$char_traits@D@std@@@1@A
+WS2_32.dll: WSAGetLastError
+IMM32.dll: ImmReleaseContext
+dwmapi.dll: DwmExtendFrameIntoClientArea
+d3dx11_43.dll: D3DX11CreateShaderResourceViewFromFileA
+VCRUNTIME140.dll: memchr
+api-ms-win-crt-heap-l1-1-0.dll: free
+api-ms-win-crt-runtime-l1-1-0.dll: abort
+api-ms-win-crt-stdio-l1-1-0.dll: fputc
+api-ms-win-crt-math-l1-1-0.dll: _libm_sse2_acos_precise
+api-ms-win-crt-convert-l1-1-0.dll: atof
+api-ms-win-crt-filesystem-l1-1-0.dll: _lock_file
+api-ms-win-crt-locale-l1-1-0.dll: ___lc_codepage_func
+api-ms-win-crt-utility-l1-1-0.dll: qsort
+api-ms-win-crt-string-l1-1-0.dll: strncmp
+WTSAPI32.dll: WTSSendMessageW
+
+-- EXPORT TABLOSU --
+
+TLS callback dizini: rva=0x834368 boyut=32
+-- KAYNAKLAR (dialog/menü/stringtable özellikle) --
+  RT: RT_MANIFEST
+
+-- STRING ANAHTAR TARAMASI --
+  [PIPE (boru haberlesmesi)] — TEMİZ
+  [PENCERE YARATMA (kendi UI'si)] — TEMİZ
+  [INJECTOR API'leri] — TEMİZ
+  [D3D/DXGI (oyun içi render)]
+    d3d11: 2 eşsiz -> ['D3D11CreateDeviceAndSwapChain', 'd3d11.dll']
+    D3D11CreateDevice: 1 eşsiz -> ['D3D11CreateDeviceAndSwapChain']
+  [IMGUI izleri] — TEMİZ
+  [HOTKEY / menü açma]
+    F12: 1 eşsiz -> ['f12oQ4']
+  [METIN/MOBWARE kimligi] — TEMİZ
+  [LOADER UI metinleri (Form/combo)] — TEMİZ
+  [TRAY / bildirim] — TEMİZ
+  [IPC (loader<->DLL haberlesme)] — TEMİZ
+  [HOOK motoru] — TEMİZ
+
+-- IMPORTLARDA KRİTİK API ARAMA --
+
+##########################################################################################
+### LOADER_UNPACKED .rdata ANLAMLI STRING DÖKÜMÜ
+
+--- bölüm .rdata (RVA 0x8f000) ---
+  0x08f0d1: J8CN
+  0x08f35c: =f/y`K
+  0x08f451: gHTn`
+  0x08f45c: s`kB
+  0x08f75c: SleepConditionVariableCS
+  0x08f778: WakeAllConditionVariable
+  0x08f7ac: bad allocation
+  0x08f7c8: Unknown exception
+  0x08f7dc: bad array new length
+  0x08f7f4: string too long
+  0x08f808: map/set too long
+  0x08f81c: vector too long
+  0x08f82c: invalid string position
+  0x08f980: mSx@
+  0x08fdb3: z^KD
+  0x090018: unknown error
+  0x090054: generic
+  0x09005c: system
+  0x090064: bad cast
+  0x09007c: false
+  0x090084: true
+  0x09008c: invalid stoi argument
+  0x0900a4: stoi argument out of range
+  0x0900cc: [json.exception.
+  0x0900e0: , column 
+  0x0900ec:  at line 
+  0x090104: exists
+  0x09010c: create_directory
+  0x090120: create_directories
+  0x090144: name
+  0x09014c: price
+  0x090168: C:\mobware_mt2
+  0x090178: .ini
+  0x090184: .items
+  0x09018c: saved_items
+  0x090198: .route
+  0x0901bc: "bytes": [
+  0x0901d0: "subtype": 
+  0x0901dc: null
+  0x0901f0: ],"subtype":
+  0x090200: null}
+  0x090208: <discarded>
+  0x090214: value
+  0x09024c: cannot use operator[] with a numeric argument with 
+  0x090288: : 0x
+  0x090290: invalid UTF-8 byte at index 
+  0x0902b0: incomplete UTF-8 string; last byte: 0x
+  0x0902dc: syntax error 
+  0x0902ec: while parsing 
+  0x090300: ; last read: '
+  0x090310: unexpected 
+  0x09031c: ; expected 
+  0x090334: object
+  0x09033c: array
+  0x090344: string
+  0x09034c: boolean
+  0x090354: binary
+  0x09035c: discarded
+  0x090368: number
+  0x090374: invalid BOM; must be 0xEF 0xBB 0xBF if given
+  0x0903a4: invalid literal
+  0x0903b4: <uninitialized>
+  0x0903c4: true literal
+  0x0903d4: false literal
+  0x0903e4: null literal
+  0x0903f4: string literal
+  0x090404: number literal
+  0x09042c: <parse error>
+  0x09043c: end of input
+  0x09044c: '[', '{', or a literal
+  0x090464: unknown token
+  0x090474: invalid number; expected digit after '-'
+  0x0904a0: invalid number; expected digit after '.'
+  0x0904cc: invalid number; expected '+', '-', or digit after exponent
+  0x090508: invalid number; expected digit after exponent sign
+  0x09053c: invalid comment; missing closing '*/'
+  0x090564: invalid comment; expecting '/' or '*' after '/'
+  0x090594: invalid string: missing closing quote
+  0x0905bc: invalid string: '\u' must be followed by 4 hex digits
+  0x0905f8: invalid string: surrogate U+D800..U+DBFF must be followed by U+DC00..U+DFFF
+  0x090648: invalid string: surrogate U+DC00..U+DFFF must follow U+D800..U+DBFF
+  0x09068c: invalid string: forbidden character after backslash
+  0x0906c0: invalid string: control character U+0000 (NUL) must be escaped to \u0000
+  0x090710: invalid string: control character U+0001 (SOH) must be escaped to \u0001
+  0x090760: invalid string: control character U+0002 (STX) must be escaped to \u0002
+  0x0907b0: invalid string: control character U+0003 (ETX) must be escaped to \u0003
+  0x090800: invalid string: control character U+0004 (EOT) must be escaped to \u0004
+  0x090850: invalid string: control character U+0005 (ENQ) must be escaped to \u0005
+  0x0908a0: invalid string: control character U+0006 (ACK) must be escaped to \u0006
+  0x0908f0: invalid string: control character U+0007 (BEL) must be escaped to \u0007
+  0x090940: invalid string: control character U+0008 (BS) must be escaped to \u0008 or \b
+  0x090990: invalid string: control character U+0009 (HT) must be escaped to \u0009 or \t
+  0x0909e0: invalid string: control character U+000A (LF) must be escaped to \u000A or \n
+  0x090a30: invalid string: control character U+000B (VT) must be escaped to \u000B
+  0x090a78: invalid string: control character U+000C (FF) must be escaped to \u000C or \f
+  0x090ac8: invalid string: control character U+000D (CR) must be escaped to \u000D or \r
+  0x090b18: invalid string: control character U+000E (SO) must be escaped to \u000E
+  0x090b60: invalid string: control character U+000F (SI) must be escaped to \u000F
+  0x090ba8: invalid string: control character U+0010 (DLE) must be escaped to \u0010
+  0x090bf8: invalid string: control character U+0011 (DC1) must be escaped to \u0011
+  0x090c48: invalid string: control character U+0012 (DC2) must be escaped to \u0012
+  0x090c98: invalid string: control character U+0013 (DC3) must be escaped to \u0013
+  0x090ce8: invalid string: control character U+0014 (DC4) must be escaped to \u0014
+  0x090d38: invalid string: control character U+0015 (NAK) must be escaped to \u0015
+  0x090d88: invalid string: control character U+0016 (SYN) must be escaped to \u0016
+  0x090dd8: invalid string: control character U+0017 (ETB) must be escaped to \u0017
+  0x090e28: invalid string: control character U+0018 (CAN) must be escaped to \u0018
+  0x090e78: invalid string: control character U+0019 (EM) must be escaped to \u0019
+  0x090ec0: invalid string: control character U+001A (SUB) must be escaped to \u001A
+  0x090f10: invalid string: control character U+001B (ESC) must be escaped to \u001B
+  0x090f60: invalid string: control character U+001C (FS) must be escaped to \u001C
+  0x090fa8: invalid string: control character U+001D (GS) must be escaped to \u001D
+  0x090ff0: invalid string: control character U+001E (RS) must be escaped to \u001E
+  0x091038: invalid string: control character U+001F (US) must be escaped to \u001F
+  0x091080: invalid string: ill-formed UTF-8 byte
+  0x0910a8: vector<bool> too long
+  0x0910c0: cannot use at() with 
+  0x0910d8: ' not found
+  0x0910e4: key '
+  0x0910ec: type_error
+  0x0910f8: object key
+  0x091104: object separator
+  0x091118: number overflow parsing '
+  0x091134: parse error
+  0x091140: parse_error
+  0x09114c: other_error
+  0x091158: cannot use operator[] with a string argument with 
+  0x09118c: cannot get value
+  0x0911a0: out_of_range
+  0x0911b0: iterator does not fit current value
+  0x0911d4: iterator out of range
+  0x0911ec: cannot use erase() with 
+  0x091208: invalid_iterator
+  0x09121c: cannot compare iterators of different containers
+  0x091250: type must be number, but is 
+  0x091270: type must be string, but is 
+  0x091290: type must be boolean, but is 
+  0x0912b0: type must be array, but is 
+  0x09136c: *Missing Text*
+  0x09137c: imgui.ini
+  0x091388: imgui_log.txt
+  0x09139c: Unknown
+  0x0913c0: Size column to fit###SizeOne
+  0x0913e0: Size all columns to fit###SizeAll
+  0x091404: Size all columns to default###SizeAll
+  0x09142c: Reset order###ResetOrder
+  0x091448: (Main menu bar)
+  0x091458: (Popup)
+  0x091460: (Untitled)
+  0x09146c: Window
+  0x091474: #MOVE
+  0x09147c: SetActiveID() cancel MovingWindow
+  0x0914a0: SetActiveID() old:0x%08X (window "%s") -> new:0x%08X (window "%s")
+  0x0914e4: ##Background
+  0x0914f4: ##Foreground
+  0x091508: NewFrame(): ClearActiveID() because it isn't marked alive anymore!
+  0x091550: (Auto-disabled ImGuiDebugLogFlags_EventClipper to avoid spamming)
+  0x091594: Debug##Default
+  0x0915a8: [io] Calling io.SetPlatformImeDataFn(): WantVisible: %d, InputPos (%.2f,%.2f)
+  0x091610: ##Child
+  0x091618: #RESIZE
+  0x091620: #COLLAPSE
+  0x09162c: #CLOSE
+  0x091634: <NULL>
+  0x091640: [focus] FocusWindow("%s", UnlessBelowModal): prevented by "%s".
+  0x091684: LeftArrow
+  0x091690: RightArrow
+  0x09169c: UpArrow
+  0x0916a4: DownArrow
+  0x0916b0: PageUp
+  0x0916b8: PageDown
+  0x0916c4: Home
+  0x0916d0: Insert
+  0x0916d8: Delete
+  0x0916e0: Backspace
+  0x0916ec: Space
+  0x0916f4: Enter
+  0x0916fc: Escape
+  0x091704: LeftCtrl
+  0x091710: LeftShift
+  0x09171c: LeftAlt
+  0x091724: LeftSuper
+  0x091730: RightCtrl
+  0x09173c: RightShift
+  0x091748: RightAlt
+  0x091754: RightSuper
+  0x091760: Menu
+  0x091858: Apostrophe
+  0x091864: Comma
+  0x09186c: Minus
+  0x091874: Period
+  0x09187c: Slash
+  0x091884: Semicolon
+  0x091890: Equal
+  0x091898: LeftBracket
+  0x0918a4: Backslash
+  0x0918b0: RightBracket
+  0x0918c0: GraveAccent
+  0x0918cc: CapsLock
+  0x0918d8: ScrollLock
+  0x0918e4: NumLock
+  0x0918ec: PrintScreen
+  0x0918f8: Pause
+  0x091900: Keypad0
+  0x091908: Keypad1
+  0x091910: Keypad2
+  0x091918: Keypad3
+  0x091920: Keypad4
+  0x091928: Keypad5
+  0x091930: Keypad6
+  0x091938: Keypad7
+  0x091940: Keypad8
+  0x091948: Keypad9
+  0x091950: KeypadDecimal
+  0x091960: KeypadDivide
+  0x091970: KeypadMultiply
+  0x091980: KeypadSubtract
+  0x091990: KeypadAdd
+  0x09199c: KeypadEnter
+  0x0919a8: KeypadEqual
+  0x0919b4: AppBack
+  0x0919bc: AppForward
+  0x0919c8: GamepadStart
+  0x0919d8: GamepadBack
+  0x0919e4: GamepadFaceLeft
+  0x0919f4: GamepadFaceRight
+  0x091a08: GamepadFaceUp
+  0x091a18: GamepadFaceDown
+  0x091a28: GamepadDpadLeft
+  0x091a38: GamepadDpadRight
+  0x091a4c: GamepadDpadUp
+  0x091a5c: GamepadDpadDown
+  0x091a6c: GamepadL1
+  0x091a78: GamepadR1
+  0x091a84: GamepadL2
+  0x091a90: GamepadR2
+  0x091a9c: GamepadL3
+  0x091aa8: GamepadR3
+  0x091ab4: GamepadLStickLeft
+  0x091ac8: GamepadLStickRight
+  0x091adc: GamepadLStickUp
+  0x091aec: GamepadLStickDown
+  0x091b00: GamepadRStickLeft
+  0x091b14: GamepadRStickRight
+  0x091b28: GamepadRStickUp
+  0x091b38: GamepadRStickDown
+  0x091b4c: MouseLeft
+  0x091b58: MouseRight
+  0x091b64: MouseMiddle
+  0x091b70: MouseX1
+  ... (kesildi)
+
+--- bölüm .data (RVA 0xb7000) ---
+  0x0b7120: empty
+  0x0b72d0: .?AVexception@std@@
+  0x0b72ec: .?AVbad_array_new_length@std@@
+  0x0b7314: .?AVbad_alloc@std@@
+  0x0b7330: .?AVbad_cast@std@@
+  0x0b734c: .?AVother_error@detail@json_abi_v3_11_2@nlohmann@@
+  0x0b7388: .?AVout_of_range@detail@json_abi_v3_11_2@nlohmann@@
+  0x0b73c4: .?AVfilesystem_error@filesystem@std@@
+  0x0b73f4: .?AV_System_error@std@@
+  0x0b7414: .?AVtype_error@detail@json_abi_v3_11_2@nlohmann@@
+  0x0b7450: .?AVexception@detail@json_abi_v3_11_2@nlohmann@@
+  0x0b7498: .?AVruntime_error@std@@
+  0x0b74b8: .?AVinvalid_iterator@detail@json_abi_v3_11_2@nlohmann@@
+  0x0b74f8: .?AVsystem_error@std@@
+  0x0b7524: .?AVparse_error@detail@json_abi_v3_11_2@nlohmann@@
+  0x0b7560: .?AVrange_error@std@@
+  0x0b7580: .?AVtype_info@@
+  0x0b7598: .?AV_Generic_error_category@std@@
+  0x0b75c4: .?AV?$_Iosb@H@std@@
+  0x0b75e0: .?AV?$basic_ofstream@DU?$char_traits@D@std@@@std@@
+  0x0b761c: .?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@
+  0x0b7658: .?AV?$basic_istream@DU?$char_traits@D@std@@@std@@
+  0x0b7694: .?AV?$basic_ios@DU?$char_traits@D@std@@@std@@
+  0x0b76d0: .?AV?$_Ref_count_obj2@V?$output_stream_adapter@D@detail@json_abi_v3_11_2@nlohmann@@@std@@
+  0x0b7734: .?AV_Ref_count_base@std@@
+  0x0b7758: .?AV?$_Ref_count_obj2@V?$output_string_adapter@DV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+  0x0b77f8: .?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@
+  0x0b7838: .?AU?$output_adapter_protocol@D@detail@json_abi_v3_11_2@nlohmann@@
+  0x0b7888: .?AV?$output_stream_adapter@D@detail@json_abi_v3_11_2@nlohmann@@
+  0x0b78d4: .?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@
+  0x0b7910: .?AV?$output_string_adapter@DV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@detail@json_abi_v3
+  0x0b7998: .?AV?$basic_ifstream@DU?$char_traits@D@std@@@std@@
+  0x0b79d4: .?AVios_base@std@@
+  0x0b79f0: .?AVerror_category@std@@
+  0x0b7a14: .?AV_System_error_category@std@@
+  0x0b7a40: .?AV?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+  0x0b7a90: .?AV?$wstring_convert@V?$codecvt_utf8@H$0BAPPPP@$0A@@std@@HV?$allocator@H@2@V?$allocator@D@2@@std@@
+  0x0b7b00: .?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+  0x0b7b50: .?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@
+  0x0b7b8c: .?AVcodecvt_base@std@@
+  0x0b7bac: .?AV_Facet_base@std@@
+  0x0b7bcc: .?AU_Crt_new_delete@std@@
+  0x0b7bf0: .?AV?$codecvt_utf8_utf16@_W$0BAPPPP@$0A@@std@@
+  0x0b7c28: .?AV?$codecvt@HDU_Mbstatet@@@std@@
+  0x0b7c54: .?AUctype_base@std@@
+  0x0b7c78: .?AV?$wstring_convert@V?$codecvt_utf8_utf16@_W$0BAPPPP@$0A@@std@@_WV?$allocator@_W@2@V?$allocator@D@2@@std@@
+  0x0b7cf0: .?AV?$basic_istringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+  0x0b7d44: .?AVfacet@locale@std@@
+  0x0b7d64: .?AV?$codecvt@_WDU_Mbstatet@@@std@@
+  0x0b7d90: .?AV?$codecvt_utf8@H$0BAPPPP@$0A@@std@@
+  0x0b7dc0: .?AV?$ctype@_U@std@@
+
+##########################################################################################
+### DLL_UNPACKED .rdata ANLAMLI STRING DÖKÜMÜ
+
+--- bölüm .rdata (RVA 0x6e000) ---
+  0x06e001: twXh
+  0x06f448: bad allocation
+  0x06fb18: success
+  0x06fb20: address family not supported
+  0x06fb40: address in use
+  0x06fb50: address not available
+  0x06fb68: already connected
+  0x06fb7c: argument list too long
+  0x06fb94: argument out of domain
+  0x06fbac: bad address
+  0x06fbb8: bad file descriptor
+  0x06fbcc: bad message
+  0x06fbd8: broken pipe
+  0x06fbe4: connection aborted
+  0x06fbf8: connection already in progress
+  0x06fc18: connection refused
+  0x06fc2c: connection reset
+  0x06fc40: cross device link
+  0x06fc54: destination address required
+  0x06fc74: device or resource busy
+  0x06fc8c: directory not empty
+  0x06fca0: executable format error
+  0x06fcb8: file exists
+  0x06fcc4: file too large
+  0x06fcd4: filename too long
+  0x06fce8: function not supported
+  0x06fd00: host unreachable
+  0x06fd14: identifier removed
+  0x06fd28: illegal byte sequence
+  0x06fd40: inappropriate io control operation
+  0x06fd64: interrupted
+  0x06fd70: invalid argument
+  0x06fd84: invalid seek
+  0x06fd94: io error
+  0x06fda0: is a directory
+  0x06fdb0: message size
+  0x06fdc0: network down
+  0x06fdd0: network reset
+  0x06fde0: network unreachable
+  0x06fdf4: no buffer space
+  0x06fe04: no child process
+  0x06fe18: no link
+  0x06fe20: no lock available
+  0x06fe34: no message available
+  0x06fe4c: no message
+  0x06fe58: no protocol option
+  0x06fe6c: no space on device
+  0x06fe80: no stream resources
+  0x06fe94: no such device or address
+  0x06feb0: no such device
+  0x06fec0: no such file or directory
+  0x06fedc: no such process
+  0x06feec: not a directory
+  0x06fefc: not a socket
+  0x06ff0c: not a stream
+  0x06ff1c: not connected
+  0x06ff2c: not enough memory
+  0x06ff40: not supported
+  0x06ff50: operation canceled
+  0x06ff64: operation in progress
+  0x06ff7c: operation not permitted
+  0x06ff94: operation not supported
+  0x06ffac: operation would block
+  0x06ffc4: owner dead
+  0x06ffd0: permission denied
+  0x06ffe4: protocol error
+  0x06fff4: protocol not supported
+  0x07000c: read only file system
+  0x070024: resource deadlock would occur
+  0x070044: resource unavailable try again
+  0x070064: result out of range
+  0x070078: state not recoverable
+  0x070090: stream timeout
+  0x0700a0: text file busy
+  0x0700b0: timed out
+  0x0700bc: too many files open in system
+  0x0700dc: too many files open
+  0x0700f0: too many links
+  0x070100: too many symbolic link levels
+  0x070120: value too large
+  0x070130: wrong protocol type
+  0x070144: unknown error
+  0x070160: invalid random_device value
+  0x0702c8: GetTempPath2W
+  0x070360: 0123456789abcdefghijklmnopqrstuvwxyz
+  0x0703b0: 0123456789abcdefghijklmnopqrstuvwxyz
+  0x070498: GetCurrentPackageId
+  0x0704ac: GetSystemTimePreciseAsFileTime
+  0x07053c: SleepConditionVariableCS
+  0x070558: WakeAllConditionVariable
+  0x070590: bad exception
+  0x070928: __based(
+  0x070934: __cdecl
+  0x07093c: __pascal
+  0x070948: __stdcall
+  0x070954: __thiscall
+  0x070960: __fastcall
+  0x07096c: __vectorcall
+  0x07097c: __clrcall
+  0x070988: __eabi
+  0x070990: __swift_1
+  0x07099c: __swift_2
+  0x0709a8: __swift_3
+  0x0709b4: __ptr64
+  0x0709bc: __restrict
+  0x0709c8: __unaligned
+  0x0709d4: restrict(
+  0x0709e0:  new
+  0x0709e8:  delete
+  0x070a0c: operator
+  0x070a88: `vftable'
+  0x070a94: `vbtable'
+  0x070aa0: `vcall'
+  0x070aa8: `typeof'
+  0x070ab4: `local static guard'
+  0x070acc: `string'
+  0x070ad8: `vbase destructor'
+  0x070aec: `vector deleting destructor'
+  0x070b0c: `default constructor closure'
+  0x070b2c: `scalar deleting destructor'
+  0x070b4c: `vector constructor iterator'
+  0x070b6c: `vector destructor iterator'
+  0x070b8c: `vector vbase constructor iterator'
+  0x070bb0: `virtual displacement map'
+  0x070bcc: `eh vector constructor iterator'
+  0x070bf0: `eh vector destructor iterator'
+  0x070c10: `eh vector vbase constructor iterator'
+  0x070c38: `copy constructor closure'
+  0x070c54: `udt returning'
+  0x070c68: `RTTI
+  0x070c70: `local vftable'
+  0x070c80: `local vftable constructor closure'
+  0x070ca4:  new[]
+  0x070cac:  delete[]
+  0x070cb8: `omni callsig'
+  0x070cc8: `placement delete closure'
+  0x070ce4: `placement delete[] closure'
+  0x070d04: `managed vector constructor iterator'
+  0x070d2c: `managed vector destructor iterator'
+  0x070d54: `eh vector copy constructor iterator'
+  0x070d7c: `eh vector vbase copy constructor iterator'
+  0x070da8: `dynamic initializer for '
+  0x070dc4: `dynamic atexit destructor for '
+  0x070de8: `vector copy constructor iterator'
+  0x070e0c: `vector vbase copy constructor iterator'
+  0x070e38: `managed vector copy constructor iterator'
+  0x070e64: `local static thread guard'
+  0x070e80: operator "" 
+  0x070e90: operator co_await
+  0x070ea4: operator<=>
+  0x070eb0:  Type Descriptor'
+  0x070ec4:  Base Class Descriptor at (
+  0x070ee0:  Base Class Array'
+  0x070ef4:  Class Hierarchy Descriptor'
+  0x070f14:  Complete Object Locator'
+  0x070f30: `anonymous namespace'
+  0x070ff8: FlsAlloc
+  0x07100c: FlsFree
+  0x07101c: FlsGetValue
+  0x071030: FlsSetValue
+  0x071044: InitializeCriticalSectionEx
+  0x071270: (null)
+  0x0712b0: CorExitProcess
+  0x07164b: eLK(w
+  0x0716b8: FEMh
+  0x071718: owM&
+  0x0718e2: \lo}
+  0x0718ed: obwQ4
+  0x071907: &Sgw
+  0x071bc1: X/4B
+  0x071c5f: k=yI
+  0x071f4c: INITY
+  0x071f54: inity
+  0x071f64: SNAN)
+  0x071f6c: snan)
+  0x071f74: IND)ind)COMSPEC
+  0x071f84: cmd.exe
+  0x072010: INITY
+  0x072018: inity
+  0x072028: SNAN)
+  0x072030: snan)
+  0x072038: IND)ind)
+  0x0723e0:  !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+  0x072560:  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+  0x0729cf:  !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+  0x072ca0: Sunday
+  0x072ca8: Monday
+  0x072cb0: Tuesday
+  0x072cb8: Wednesday
+  0x072cc4: Thursday
+  0x072cd0: Friday
+  0x072cd8: Saturday
+  0x072d14: January
+  0x072d1c: February
+  0x072d28: March
+  0x072d30: April
+  0x072d38: June
+  0x072d40: July
+  0x072d48: August
+  0x072d50: September
+  0x072d5c: October
+  0x072d64: November
+  0x072d70: December
+  0x072d84: MM/dd/yy
+  0x072d90: dddd, MMMM dd, yyyy
+  0x072da4: HH:mm:ss
+  0x073030: NAN(SNAN)
+  0x07303c: nan(snan)
+  0x073048: NAN(IND)
+  0x073054: nan(ind)
+  0x073164: sinh
+  0x07316c: cosh
+  0x073174: tanh
+  0x07317c: asin
+  0x073184: acos
+  0x07318c: atan
+  0x073194: atan2
+  0x07319c: sqrt
+  0x0731b0: ceil
+  0x0731b8: floor
+  0x0731c0: fabs
+  0x0731c8: modf
+  0x0731d0: ldexp
+  0x0731d8: _cabs
+  0x0731e0: _hypot
+  0x0731e8: fmod
+  0x0731f0: frexp
+  0x073204: _logb
+  0x07320c: _nextafter
+  0x07379c: AreFileApisANSI
+  0x0737b4: CompareStringEx
+  0x0737cc: EnumSystemLocalesEx
+  0x0737e8: FlsGetValue2
+  0x073800: GetDateFormatEx
+  0x073818: GetLocaleInfoEx
+  0x073830: GetTimeFormatEx
+  0x073848: GetUserDefaultLocaleName
+  0x07386c: IsValidLocaleName
+  0x073888: LCMapStringEx
+  0x0738a0: LCIDToLocaleName
+  0x0738bc: LocaleNameToLCID
+  0x0738d4: AppPolicyGetProcessTerminationMethod
+  0x073904: SystemFunction036
+  0x073984: .com
+  0x073989: .exe
+  0x07398e: .bat
+  0x073993: .cmd
+  0x0739a4: UTF-16LEUNICODE
+  0x074994: 1#QNAN
+  0x07499c: 1#SNAN
+  ... (kesildi)
+
+--- bölüm .data (RVA 0x85000) ---
+  0x085000: imagehlp.dll
+  0x085010: ImagehlpApiVersionEx
+  0x085028: SymInitialize
+  0x085038: SymSetOptions
+  0x085048: SymGetOptions
+  0x085058: SymLoadModule
+  0x085068: SymGetModuleInfo
+  0x08507c: SymGetSymFromName
+  0x085090: BindImage
+  0x0850a0: .detour
+  0x0856b2:                           
+  0x085792: abcdefghijklmnopqrstuvwxyz
+  0x0857b2: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  0x0858ba:                           
+  0x0859a1: abcdefghijklmnopqrstuvwxyz
+  0x0859c1: ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  0x086018: .?AVlogic_error@std@@
+  0x086038: .?AVlength_error@std@@
+  0x086058: .?AVout_of_range@std@@
+  0x086078: .?AVbad_exception@std@@
+  0x086098: .?AVfailure@ios_base@std@@
+  0x0860bc: .?AVruntime_error@std@@
+  0x0860dc: .?AVbad_alloc@std@@
+  0x0860f8: .?AVsystem_error@std@@
+  0x086118: .?AVbad_cast@std@@
+  0x086134: .?AV_System_error@std@@
+  0x086154: .?AVexception@std@@
+  0x086170: .?AVbad_array_new_length@std@@
+  0x086198: .?AVfilesystem_error@filesystem@std@@
+  0x0861c8: .?AV_Locimp@locale@std@@
+  0x0861ec: .?AVtype_info@@
+  0x086204: .?AVerror_category@std@@
+  0x086228: .?AV?$ctype@D@std@@
+  0x086244: .?AV_Facet_base@std@@
+  0x086264: .?AU_Crt_new_delete@std@@
+  0x086288: .?AV_Iostream_error_category2@std@@
+  0x0862b4: .?AV?$numpunct@D@std@@
+  0x0862d4: .?AUctype_base@std@@
+  0x0862f4: .?AVfacet@locale@std@@
+  0x086318: .?AV?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@
+  0x086370: .?AV?$basic_stringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+  0x0863c0: .?AV?$time_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@
+  0x086418: .?AV?$basic_stringbuf@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+  0x086468: .?AVios_base@std@@
+  0x086484: .?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@
+  0x0864c0: .?AV?$_Iosb@H@std@@
+  0x0864dc: .?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@
+  0x086518: .?AV?$basic_istream@DU?$char_traits@D@std@@@std@@
+  0x086554: .?AV?$basic_ios@DU?$char_traits@D@std@@@std@@
+  0x08658c: .?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@
+  0x0865c8: .?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@
+  0x086604: .?AV?$codecvt@DDU_Mbstatet@@@std@@
+  0x086630: .?AV_System_error_category@std@@
+  0x08665c: .?AVcodecvt_base@std@@
+  0x08667c: .?AV_Generic_error_category@std@@
+  0x0866a8: .?AV?$basic_ofstream@DU?$char_traits@D@std@@@std@@
+  0x0866e4: .?AV_Ref_count_base@std@@
+  0x086708: .?AV?$_Ref_count_obj2@Vc_timerz@@@std@@
+  0x086738: .?AV?$basic_ifstream@DU?$char_traits@D@std@@@std@@
+  0x086778: .?AV?$basic_ostringstream@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@
+  0x0867d0: .?AV?$num_get@DV?$istreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@
+  0x086824: .?AVAnyAngleAlgorithm@@
+  0x086844: .?AVANYA@@
+
+BITTI

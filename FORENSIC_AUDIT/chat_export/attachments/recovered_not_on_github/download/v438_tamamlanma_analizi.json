@@ -1,0 +1,32 @@
+{
+ "tur": "V438 tamamlanma analizi (Katman 2 — Y375 etiketi)",
+ "katman_2": {
+  "MOB": {
+   "V437": 100.0,
+   "V438": 100.0,
+   "kazanim": "b155-b158 DÖRT üç-eksen (yasa 158/158 · denklem 78/78 · zincir 48/48) + b159 zinciri (yeni rekor gövde 75.852) · ON İKİNCİ tam-band çapa 8.860.000/8.860.000 (yedinci kez önceki izin tamamı) · b155 komit ÖNCÜL birebir (konum 110.082.162 + crc 0xb6985e30 — ÜST ÜSTE DÖRDÜNCÜ tur) · b156 TABAN ÖNCÜL BİREBİR (0x105a7866 — üçüncü koşu-öncesi taban) · A-çizelge 27/27 + ÖNCÜL 4/4 · RVA çevrimi 4/4 (seri 18/18)"
+  },
+  "SING": {
+   "V437": 90.5,
+   "V438": 91.0,
+   "kazanim": "p/q soy ağacı çözüldü: P⊥Q (bit-ayrık, 5/5) · ~w = P + Q (ARİTMETİK bölüşüm — De Morgan üretimi toplama formunda) · w-sahneleme = yürüyüş−4.590 (sabit) · P yalnız 0x1057cd42, Q yalnız 0x10b44d93 rölesinden (dedicated) · Q_b157 = gövde_b157 · P_b158 = Y_b158 (Q=0 dejenere durumunda w = ~Y)"
+  },
+  "GENEL": {
+   "V437": 96.2,
+   "V438": 96.4,
+   "formul": "MOB×0.6 + SING×0.4"
+  }
+ },
+ "kalan_basliklar": [
+  "payload (post-OEP, host EXE) — indirme 22. tur sürüyor (429 deseni)",
+  "P/Q köklerinin TAM kapalı formu (b155-b159 serisi: P bazen Y, Q bazen gövde — b160-b163 örnekleriyle sınırlandırılacak)",
+  "kampanya SING shard-0 sürüyor"
+ ],
+ "v439_onerisi": [
+  "b159 komit testi (denklem 112.110.862 — rekor gövde 75.852)",
+  "b160 TABAN ÖNCÜL testi (A_b160=0x3d2ce396 ⊕ B_b160=0x3d47ea2b — v438u1 izinden üretildi @110.896.118 → 0x106b09bd)",
+  "p/q soy ağacı devamı: b160-b163 P/Q çiftleri + P=Y/Q=gövde koşullarının sınıflandırması",
+  "ON ÜÇÜNCÜ tam-band çapası (v439u1 ⊇ v438u1 tamamı — 10.130.000 satır)",
+  "kampanya sürdürme · indirme 23. tur"
+ ]
+}

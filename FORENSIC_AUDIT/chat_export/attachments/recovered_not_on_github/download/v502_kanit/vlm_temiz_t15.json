@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Ekran görüntüsünün detaylı analizi:\n\n## 1) Açık pencereler\n\n- **İki konsol/terminal penceresi** (komut istemi): Ön plandaki siyah pencerenin alt kısmında `[agent] cmd: shot (id=0d63bee1f4c5ae0c)` gibi bir log satırı görünüyor. İkincisi arkada, kısmen görünüyor (başlıkları kesilmiş/okunamıyor).\n- **Hata diyalogu**: Başlığı **\"metin2-mobware-v3-loader.exe\"**.\n\n## 2) Hata diyalogu var mı?\n\nEvet — \"Initialization error\" değil ama bir hata mesajı var:\n\n> ❌ **\"Sorry, this application cannot run under a Virtual Machine.\"**\n> (OK butonu)\n\nYani loader, sanal makinede çalıştığını algılayıp kendini kapatmış. Bu tipik olarak anti-VM/anti-cheat korumasıdır.\n\n## 3) ImGui tarzı koyu grafiksel menü var mı?\n\n**Hayır.** Ekranda sekmeli, kombo/düğmeli, \"Client / inject / process\" ifadeleri içeren veya harita görseli olan bir menü paneli görünmüyor. Sadece siyah konsol pencereleri var. Loader menüsü muhtemelen VM kontrolünü geçemediği için hiç açılmadı.\n\n## 4) Menü hangi programa ait görünüyor?\n\nAçık menü yok, ancak ortamdan anlaşılan: **Metin2** oyunu için hazırlanmış **\"MobWare v3\"** adlı bir hile/araç loader'ı (`metin2-mobware-v3-loader.exe`). Masaüstünde de `MobWareF...`, `mobware_...`, `zb4x_yeni...`, `denemeler`, `deploy490` gibi klasörler bunu destekliyor. Ekran ayrıca bir VM'de alınıyor (Windows 10, \"Activate Windows\" filigranı) ve loader VM tespiti nedeniyle çalışmayı reddediyor.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797365307,
+  "id": "202612160408187837bbb9d1604b9d",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202612160408187837bbb9d1604b9d",
+  "usage": {
+    "completion_tokens": 491,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2222,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2713
+  }
+}

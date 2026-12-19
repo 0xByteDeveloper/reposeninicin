@@ -1,0 +1,26 @@
+[A] V525 PC uretimi
+V525 PC uretildi: sha ... / yerel 9a301b1d9c9ca730...
+V525 SHA uyusmadi — uyari, yine de devam
+[B] kontrol: V524 koususu
+--- v524_kontrol koususu (metin2-mobware-v3-loader.V524.exe) ---
+  [t+20] surec: PID:          2640 | Mem Usage:    17,864 K
+[kanit] /home/z/my-project/download/v525_kanit/v524_kontrol_t20.png (331,106 B)
+  [t+45] surec: PID:          2640 | Mem Usage:    17,916 K
+[kanit] /home/z/my-project/download/v525_kanit/v524_kontrol_t45.png (328,958 B)
+  [t+75] surec: PID:          2640 | Mem Usage:    17,832 K
+[kanit] /home/z/my-project/download/v525_kanit/v524_kontrol_t75.png (328,445 B)
+  [pencereler]
+[kanit] /home/z/my-project/download/v525_kanit/v524_kontrol_insert_1.png (326,310 B)
+[kanit] /home/z/my-project/download/v525_kanit/v524_kontrol_insert_2.png (327,681 B)
+[C] asil: V525 koususu
+--- v525_duzeltilmis koususu (metin2-mobware-v3-loader.V525.exe) ---
+  [t+20] surec: PID:          4076 | Mem Usage:    17,844 K
+[kanit] /home/z/my-project/download/v525_kanit/v525_duzeltilmis_t20.png (335,680 B)
+  [t+45] surec: PID:          4076 | Mem Usage:    17,896 K
+[kanit] /home/z/my-project/download/v525_kanit/v525_duzeltilmis_t45.png (335,219 B)
+  [t+75] surec: PID:          4076 | Mem Usage:    17,808 K
+[kanit] /home/z/my-project/download/v525_kanit/v525_duzeltilmis_t75.png (334,215 B)
+  [pencereler]
+[kanit] /home/z/my-project/download/v525_kanit/v525_duzeltilmis_insert_1.png (333,133 B)
+[kanit] /home/z/my-project/download/v525_kanit/v525_duzeltilmis_insert_2.png (333,286 B)
+TAMAM

@@ -1,0 +1,32 @@
+{
+ "tur": "V439 tamamlanma analizi (Katman 2 — Y375 etiketi)",
+ "katman_2": {
+  "MOB": {
+   "V438": 100.0,
+   "V439": 100.0,
+   "kazanim": "b159-b161 ÜÇ üç-eksen (yasa 161/161 · denklem 81/81 · zincir 52/52) + b162 zinciri (gövde 86.512 = İKİNCİ kez yeni rekor bu seansta) · ON ÜÇÜNCÜ tam-band çapa 10.130.000/10.130.000 (sekizinci kez) · b159 komit ÖNCÜL birebir (konum 112.110.862 + crc 0x06b4bc93 — ÜST ÜSTE BEŞİNCİ tur) · b160 TABAN ÖNCÜL BİREBİR (0x106b09bd — DÖRDÜNCÜ koşu-öncesi taban) · A-çizelge 30/30 + ÖNCÜL 3/3 · RVA çevrimi 3/3 (seri 21/21)"
+  },
+  "SING": {
+   "V438": 91.0,
+   "V439": 91.5,
+   "kazanim": "p/q yasaları SERİLENDİ: P⊥Q ∧ ~w=P+Q 8/8 (b155-b161) · w-sahneleme = yürüyüş−4.590 7/7 · Q kökeni gövde ile birebir yalnız b157 (1/7) — karmaşık köken ipucu · P=Y yalnız Q=0 dejenere durumunda (b158)"
+  },
+  "GENEL": {
+   "V438": 96.4,
+   "V439": 96.6,
+   "formul": "MOB×0.6 + SING×0.4"
+  }
+ },
+ "kalan_basliklar": [
+  "payload (post-OEP, host EXE) — indirme 23. tur kuyrukta (22. tur sürüyor)",
+  "Q kökeninin tam formülü (gövde ile 1/7 birebir — blok gövdesinin iç yapısına inilmesi gerekiyor)",
+  "kampanya SING shard-0 sürüyor"
+ ],
+ "v440_onerisi": [
+  "b162 komit testi (denklem 114.292.335 — rekor gövde 86.512)",
+  "b163 TABAN ÖNCÜL testi (A_b163=0x11918758 ⊕ B_b163=0x112c74f8 — v439u1 izinden üretildi @112.907.031 → 0x10bdf3a0)",
+  "p/q soy ağacı: Q kökeni için blok gövdesi iç-yapı analizi (opcode sayımı hipotezi) + b163-b165 örnekleri",
+  "ON DÖRDÜNCÜ tam-band çapası (v440u1 ⊇ v439u1 tamamı — 12.420.000 satır)",
+  "kampanya sürdürme · indirme 24. tur"
+ ]
+}

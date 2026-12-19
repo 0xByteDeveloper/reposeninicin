@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Görüntüye dayanarak:\n\n1) **Açık pencereler:**\n   - \"Administrator: C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe\" (mavi PowerShell konsolu, ekranın çoğunu kaplıyor)\n   - \"metin2-mobware-v3-loader.exe\" (hata iletişim kutusu)\n\n2) **Evet, hata dialogu var:** Başlığı \"metin2-mobware-v3-loader.exe\", içeriği: **\"Initialization error 2\"** (kırmızı X hata ikonu ve OK butonuyla).\n\n3) **Hayır**, ImGui tarzı koyu grafiksel bir menü yok. \"Client\", \"inject\", \"process\" gibi ifadeler içeren sekme/düğme/ açılır liste barındıran bir arayüz görülmüyor.\n\n4) Dialog var olduğundan (madde 4 koşulu geçerli değil), masaüstünde ayrıca şunlar görünüyor:\n   - Windows 10 varsayılan mavi duvar kağıdı; sağ altta \"Activate Windows – Go to Settings to activate Windows\" filigranı\n   - Solda masaüstü kısayolları (kısmen PowerShell penceresi altında kalmış: \"Recy...\", \"Micro...\", \"ds_\", \"defen...\", \"ungo...\", \"Mic... Edge\", \"zbx4_\", \"dep...\" gibi klasör/kısayol ikonları)\n   - Görev çubuğu: Başlat, Dosya Gezgini, Store, Mail vb. simgeler; sağ altta saat **11:06 PM, 12/15/2026**, ses/güç ikonları",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797365165,
+  "id": "20261216040558f6627d85a6ca4dd4",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261216040558f6627d85a6ca4dd4",
+  "usage": {
+    "completion_tokens": 383,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2202,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2585
+  }
+}

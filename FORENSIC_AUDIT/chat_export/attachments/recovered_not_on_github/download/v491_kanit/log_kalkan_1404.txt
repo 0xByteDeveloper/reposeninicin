@@ -1,0 +1,69 @@
+mp=07C40000 guard=73007FA0
+17:05:35.710 [T1140] KANCA ntdll.dll!NtRaiseHardError kuruldu fonk=771C3380 tramp=07C50000 guard=73008060
+17:05:35.710 [T1140] KANCA ucrtbase.dll!abort kuruldu fonk=74E0E6A0 tramp=07CE0000 guard=73008110
+17:05:35.710 [T1140] KANCA msvcrt.dll!abort kuruldu fonk=76F4B750 tramp=07CF0000 guard=73008110
+17:05:35.710 [T1140] KANCA ntdll.dll!NtSetInformationThread kuruldu fonk=771C1E20 tramp=07D00000 guard=730081C0
+17:05:35.727 [T1140] KANCA ntdll.dll!NtQueryInformationProcess kuruldu fonk=771C1EE0 tramp=07D10000 guard=73008200
+17:05:35.757 [T1140] A10 tam olum-parki kuruldu (12 kanca) ? kullanici emri: olum yollari  kontrol
+17:05:35.757 [T1140] A18 anti-anti-debug kancalari kuruldu: NtSetInformationThread(ThreadHide yut) + NtQueryInformationProcess(debug-sinif sifirla) ? VMP 3.5.1 loader.cc:1810-1830 kontrolleri artik kalkan elinde
+17:05:35.757 [T1140] STEALTH+ cikis_guard=acik (V487 d?zeltmesi ? eskiden bu dal bo?tu): SADECE ??k??-guard kuruldu (ExitProcess/TerminateProcess/NtTerminateProcess park) ? LoadLibrary/GPA kancalar? YOK (VMP y?klemesi temiz)
+17:05:35.757 [T1140] A3b hedef_yukle=kapali ? y?kleme atland?; 1 hedef ad? VEH isim-korumas?nda
+17:05:35.757 [T1140] A15 SSN ??PHELI: 458796 (>0x4000) ? stub baytlar? E9 4B 42 E4 FB ? do?rulama i?in A16 histogram?na bak?lacak
+17:05:35.789 [T1140] A15 WOW64 syscall KAPISI kuruldu: SSN(NtTerminateProcess)=458796 orijinal-ge?it=77146000 kap?=07D20000 +0 thread ? do?rudan-syscall NtTerminateProcess art?k PARK EDILIR + A16 syscall-histogram aktif (?l?m an? izi)
+17:05:35.789 [T1140] A5 watchdog basladi (500ms dongu)
+17:05:36.058 [T0298] EIP thread 3924 ?urada: win32u.dll!+004D0C
+17:05:36.058 [T0298] EIP thread 3492 ?urada: ntdll.dll!+073A4C
+17:05:36.070 [T0298] EIP thread 1188 ?urada: ntdll.dll!+073A4C
+17:05:36.070 [T0298] EIP thread 444 ?urada: ntdll.dll!+073A4C
+17:05:36.070 [T0298] EIP thread 4416 ?urada: ntdll.dll!+0720BC
+17:05:36.070 [T0298] EIP thread 3052 ?urada: ntdll.dll!+0720BC
+17:05:36.070 [T0298] EIP thread 2084 ?urada: ntdll.dll!+0720BC
+17:05:36.070 [T0298] EIP thread 2676 ?urada: ntdll.dll!+0720BC
+17:05:36.070 [T0298] EIP thread 920 ?urada: ntdll.dll!+0720BC
+17:05:38.344 [T0298] EIP thread 3924 ?urada: ntdll.dll!+071D9C
+17:05:38.796 [T0824] A16 tur 1: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:05:40.078 [T0298] EIP thread 3924 ?urada: win32u.dll!+004D0C
+17:05:40.939 [T1140] DURUM Singularity.vmp.dll:YOK  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:05:41.798 [T0824] A16 tur 2: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:05:42.094 [T0298] EIP thread 3924 ?urada: win32u.dll!+004D0C
+17:05:44.155 [T0298] EIP thread 3924 ?urada: win32u.dll!+004D0C
+17:05:44.312 [T0398] A13 havuz S0 al?nd?: Singularity.vmp.dll!0017A000..00766000 (6209536 B tampon OK) ? men? in?as? sonras? farklar havuz_delta'ya akacak
+17:05:44.594 [T0398] A13 S0 TAM D?K?M ANINDA yaz?ld?: C:\Users\Admib\Desktop\deploy491\havuz_tam_1404.bin ? y?klenme-zaman? ??z?lm?? havuz kan?t?
+17:05:44.640 [T0298] EIP thread 3792 ?urada: ?bellek!+72FCE4C6
+17:05:44.829 [T0824] A16 tur 3: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:05:44.829 [T0A74] A18 NtQueryInformationProcess(sinif=7) cikisi SIFIRLANDI ? VMP loader.cc:1810-1830 debug-kontrolu temiz gecer
+17:05:44.829 [T0A74] A18 NtQueryInformationProcess(sinif=7) cikisi SIFIRLANDI ? VMP loader.cc:1810-1830 debug-kontrolu temiz gecer
+17:05:45.515 [T0A74] GUARD NtTerminateProcess(ENGELLENDI (kendi) kod=0x80000001) cagiran=kalkan_v491.dll!+0062D7 (SISTEM) ? surec park ediliyor, DLL kalir
+17:05:45.515 [T0A74] STACK NtTerminateProcess cagri stack'i (kim olduruyor?) (4 kare):
+17:05:45.515 [T0A74] STACK   #00 73007C1B  kalkan_v491.dll!+007C1B
+17:05:45.515 [T0A74] STACK   #01 730062FF  kalkan_v491.dll!+0062FF
+17:05:45.531 [T0A74] STACK   #02 771F2911  ntdll.dll!+0A2911
+17:05:45.531 [T0A74] STACK   #03 771B7B44  ntdll.dll!+067B44
+17:05:45.890 [T0298] EIP thread 3924 ?urada: ntdll.dll!+0720BC
+17:05:45.987 [T1140] DURUM Singularity.vmp.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+17:05:46.202 [T0298] EIP thread 3792 ?urada: ?bellek!+72FACC54
+17:05:47.530 [T0298] EIP thread 3924 ?urada: ntdll.dll!+0720BC
+17:05:47.703 [T0398] A13 tur 1: 1512 sayfa DE?I?TI (toplam 1512) ? DECRYPTOR ?ALI?IYOR, havuz_delta'ya yaz?ld?
+17:05:47.858 [T0824] A16 tur 4: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+17:05:47.890 [T0298] EIP thread 3792 ?urada: ?bellek!+72FE1F9B
+17:05:49.202 [T0298] EIP thread 3924 ?urada: win32u.dll!+004D0C
+17:05:49.546 [T0298] EIP thread 3792 ?urada: ?bellek!+726A56F9
+17:05:50.093 [T07F0] CRASH kod=C0000005 OKUMA eip=Singularity.vmp.dll!+075364 hedefAdres=00000000 (NULL/bozuk POINTER ? oyun baglami yok) [1. kez]
+17:05:50.093 [T07F0] CRASH kayitlar: EAX=00000000 EBX=71BF0000 ECX=07ADE1D0 EDX=006B0000 ESI=00BD0000 EDI=762AF2F0 EBP=1005F8B4 ESP=1005F858
+17:05:50.093 [T07F0] CRASH   [ECX]=07ADE1D0 bellek: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+17:05:50.093 [T07F0] CRASH   [EBX]=71BF0000 bellek: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+17:05:50.093 [T07F0] CRASH   [ESI]=00BD0000 bellek: 00785A4D 00000001 00000004 00000000 00000000 00000000 00000040 00000000
+17:05:50.093 [T07F0] STACK crash aninda stack (fonksiyon nereden cagrildi) (8 kare):
+17:05:50.093 [T07F0] STACK   #00 73007C1B  kalkan_v491.dll!+007C1B
+17:05:50.093 [T07F0] STACK   #01 73003FE1  kalkan_v491.dll!+003FE1
+17:05:50.093 [T07F0] STACK   #02 771BBBA6  ntdll.dll!+06BBA6
+17:05:50.093 [T07F0] STACK   #03 771B808B  ntdll.dll!+06808B
+17:05:50.093 [T07F0] STACK   #04 771C4216  ntdll.dll!+074216
+17:05:50.093 [T07F0] STACK   #05 71C59DAB  Singularity.vmp.dll!+069DAB
+17:05:50.093 [T07F0] STACK   #06 771B7B74  ntdll.dll!+067B74
+17:05:50.093 [T07F0] STACK   #07 771B7B44  ntdll.dll!+067B44
+17:05:50.093 [T07F0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+17:05:50.093 [T07F0] CRASH kurtarma yok (donus adresi taninmadi, mod=teshis) ? sonraki handlere birakildi
+17:05:50.093 [T07F0] A18 NtQueryInformationProcess(sinif=7) cikisi SIFIRLANDI ? VMP loader.cc:1810-1830 debug-kontrolu temiz gecer
+17:05:50.093 [T07F0] A18 NtQueryInformationProcess(sinif=7) cikisi SIFIRLANDI ? VMP loader.cc:1810-1830 debug-kontrolu temiz gecer
+

@@ -1,0 +1,676 @@
+{
+ "arac": "vmp394 v0.8.0",
+ "girdi": {
+  "yol": "/home/z/my-project/work/mob497/mobware-external/metin2-mobware-v3.dll",
+  "sha256": "468d51a2f1c949198e96ad135844a8c1cdf58e467c72afaeb24f2e52b66d67bc",
+  "boyut": 3571712
+ },
+ "asamalar": {
+  "tespit": {
+   "teshis": "PACKED — VMProtect 3.9.4 AİLESİ",
+   "guven": "4/5",
+   "imzalar": {
+    "S1_rsz0_deseni": true,
+    "S2_lzma_props": true,
+    "S3_ep_vm_akisinda": true,
+    "S4_ad_ailesi": false,
+    "S5_32bit_dll": true
+   },
+   "parmak_izi": {
+    "ep_rva": "0x3d3a83",
+    "ep_bolumu": ".kys1",
+    "bolumler": [
+     {
+      "ad": ".text",
+      "vsz": "0x6cd81",
+      "rsz": "0x0"
+     },
+     {
+      "ad": ".rdata",
+      "vsz": "0x167a0",
+      "rsz": "0x0"
+     },
+     {
+      "ad": ".data",
+      "vsz": "0x2cd0",
+      "rsz": "0x0"
+     },
+     {
+      "ad": ".fptable",
+      "vsz": "0x80",
+      "rsz": "0x0"
+     },
+     {
+      "ad": ".kys0",
+      "vsz": "0x18c940",
+      "rsz": "0x0"
+     },
+     {
+      "ad": ".kys1",
+      "vsz": "0x3673b0",
+      "rsz": "0x367400"
+     },
+     {
+      "ad": ".reloc",
+      "vsz": "0x5a8",
+      "rsz": "0x600"
+     },
+     {
+      "ad": ".rsrc",
+      "vsz": "0xe9",
+      "rsz": "0x200"
+     }
+    ],
+    "lzma_props_konum": [
+     "0x26ffcc"
+    ],
+    "rsz0_bolumler": [
+     ".text",
+     ".rdata",
+     ".data",
+     ".fptable",
+     ".kys0"
+    ],
+    "vm_akis_bolumu": {
+     "ad": ".kys1",
+     "rsz": "0x367400"
+    },
+    "ad_ailesi_eslesme": [],
+    "iat_ipucu": null,
+    "not": "dispatch profili / mutasyon sitesi / complexity katmanı statik taramayla ÇIKMAZ — devirt hattı (BL_06+, V469) gerekir; bu çıktı YAPISAL parmak izidir"
+   },
+   "kanit": "imzalar S1-S5: V466-1 ölçümü + V467 7/7 test · doc/BL_05_Tespit.md"
+  },
+  "lzma": {
+   "props_ham": [
+    "0x26ffcc"
+   ],
+   "tablo_ham": "0x2e998a",
+   "src_yorumu": "rva",
+   "akis_sayisi": 5,
+   "akislar": [
+    {
+     "girdi": 1,
+     "src_rva": "0x500b44",
+     "src_ham": "0x2eaf44",
+     "dst_rva": "0x1000",
+     "uzunluk": 445952
+    },
+    {
+     "girdi": 2,
+     "src_rva": "0x54c5e4",
+     "src_ham": "0x3369e4",
+     "dst_rva": "0x6e000",
+     "uzunluk": 92160
+    },
+    {
+     "girdi": 3,
+     "src_rva": "0x4b88e1",
+     "src_ham": "0x2a2ce1",
+     "dst_rva": "0x85000",
+     "uzunluk": 6656
+    },
+    {
+     "girdi": 4,
+     "src_rva": "0x4b8e13",
+     "src_ham": "0x2a3213",
+     "dst_rva": "0x88000",
+     "uzunluk": 512
+    },
+    {
+     "girdi": 5,
+     "src_rva": "0x27641a",
+     "src_ham": "0x6081a",
+     "dst_rva": "0x89000",
+     "uzunluk": 1624576
+    }
+   ],
+   "reddedilen_adaylar": [],
+   "kanit": "Y22 reçete + V468-0b canlı ölçüm (Src=RVA) · tablo ham 0x2e998a (rva yorumu) · props ham 0x26ffcc"
+  },
+  "surum": {
+   "parmak_izi": {
+    "dll_bayragi": 1,
+    "akis_sayisi": 5,
+    "rsz0_bolum_sayisi": 5,
+    "ad_ailesi": "yok",
+    "kalici_iat_bolumu": 0,
+    "kalici_iat_bolum_adi": null,
+    "idata_bolumu": 0,
+    "reloc_bolumu": 1,
+    "rsrc_bolumu": 1,
+    "vm_akisli_bolum_sayisi": 1,
+    "ep_bolumu_ham_rsz": "0x367400"
+   },
+   "profil": null,
+   "not": "bilinen profillerle birebir eşleşmedi — yeni profil adayı; universalAllver ekseni doldurulduğunda sınıflama güncellenir",
+   "kanit": "V471-0a/0b/0c (Ö27-Ö43) · knowledge/imzalar_v2.yaml · BL_05"
+  },
+  "bolum": {
+   "malzelesenler": [
+    {
+     "bolum": ".text",
+     "va": "0x1000",
+     "yeni_rsz": "0x6ce00",
+     "yeni_ham": "0x368000",
+     "akis_uzunlugu": 445952
+    },
+    {
+     "bolum": ".rdata",
+     "va": "0x6e000",
+     "yeni_rsz": "0x16800",
+     "yeni_ham": "0x3d4e00",
+     "akis_uzunlugu": 92160
+    },
+    {
+     "bolum": ".data",
+     "va": "0x85000",
+     "yeni_rsz": "0x1a00",
+     "yeni_ham": "0x3eb600",
+     "akis_uzunlugu": 6656
+    },
+    {
+     "bolum": ".fptable",
+     "va": "0x88000",
+     "yeni_rsz": "0x200",
+     "yeni_ham": "0x3ed000",
+     "akis_uzunlugu": 512
+    },
+    {
+     "bolum": ".kys0",
+     "va": "0x89000",
+     "yeni_rsz": "0x18ca00",
+     "yeni_ham": "0x3ed200",
+     "akis_uzunlugu": 1624576
+    }
+   ],
+   "cikti": "unpacked.exe",
+   "sha256": "d8b04baefde8947c58e6d952191d4184910e5dc423e331570bd0d1e5c59359f4",
+   "sha256_altin_esit": null,
+   "kanit": "V468-0d malzemeleştirme kuralı · doc/BL_02"
+  },
+  "import": {
+   "mod": "A — akış-içi düzmetin",
+   "duzmetin_dll": {
+    "0x85000": [
+     "imagehlp.dll"
+    ]
+   },
+   "y17_saldırı": [],
+   "iat": {
+    "duzen": "MOB tipi — kalıcı IAT yok, çağrı-başına çözümleme (tam inşa devirt hattı ister — V469+)",
+    "kanit": "Y17/V400 çağrı-başına analiz"
+   },
+   "kanit": "V468-0c (Mod A canlı) · Y17/V333 (Mod B) · doc/BL_03"
+  },
+  "oep": {
+   "profil": null,
+   "giris_turu": "dllmain (DLL_PROCESS_ATTACH prologu — V468-0c Ö9)",
+   "adaylar": [
+    "0x3fb30"
+   ],
+   "aile_bilinen_oep": null,
+   "bilinen_adayda": null,
+   "bilinen_dosya": null,
+   "dogrulama_32": null,
+   "durum": "1 aday — aile-bilinen değerle eşleşme YOK; EP yazımı için insan onayı gerekir (B6 adım 4)",
+   "ep_yazimi": "yalnız --oep-duzurt bayrağıyla, doğrulanmış adayla; varsayılan altın düzen EP dokunmaz (V468-0d Ö7)",
+   "kanit": "Y18/Y60/Y63/B6 + V468-0c Ö9 + V471-0c Ö31/Ö41 · doc/BL_04_OEP.md"
+  },
+  "tohum": {
+   "durum": ".kys1 üzerinde 19 dispatch site",
+   "vm_bolumu": ".kys1",
+   "bolum_secimi": "otomatik",
+   "profil": null,
+   "bolum_raporlari": [
+    {
+     "bolum": ".kys0",
+     "aday": 9596,
+     "site": 1
+    },
+    {
+     "bolum": ".kys1",
+     "aday": 13774,
+     "site": 19
+    }
+   ],
+   "site_sayisi": 19,
+   "sinif_dagilimi": {
+    "jmp-ebp": 7,
+    "push-ebp-ret": 12
+   },
+   "tramplenler": {},
+   "bilinen_tramplen_dogrulama": null,
+   "l1l2": {
+    "l1_aday_sayisi": 924,
+    "l2_aday_sayisi": 736,
+    "l1_ornek": [
+     "0x21747f",
+     "0x218a0a",
+     "0x218db5",
+     "0x218f73",
+     "0x219265"
+    ],
+    "l2_ornek": [
+     "0x217239",
+     "0x2174ce",
+     "0x21795c",
+     "0x21b3a1",
+     "0x21bad7"
+    ],
+    "not": "girişler çalışma-zamanı dolaylı geçişlerle ulaşılır — aday listesi; iz-dönemi bilinenler KB tohum.yaml"
+   },
+   "vip_kanunu": "VIP = RETADDR+1 (Y34-Y35; V452-V454)",
+   "kaynak_yontemler": "Y158 · Y161 · Y167 (V389-V391)",
+   "kalibrasyon_surumu": "V469-0 (capstone kalibrasyonu: MOB +%5,6 / SING -%4,7)",
+   "kb_karsilastirma": null,
+   "kanit": "BL_06, V469",
+   "tam_liste": "tohum_siteleri.json"
+  },
+  "devirt": {
+   "mod": "referanssız (Aşama H adım-3 ilk dilim)",
+   "envanter_ozet": {
+    "aday_giris": 360,
+    "benzersiz_hedef": 360,
+    "kocan_tarzi_push_e8": 240,
+    "duz_e8": 120,
+    "vm_bolumu": ".kys0",
+    "not": "aday-operand filtresi her-hiza doğrulaması ister; IMGUIM ölçümünde 26/437 aday-operand çıktı (Ö58) — gerçek oran referansla doğrulanabilir",
+    "kanit": "V474-1 · Ö58 · doc/BL_07 §4c"
+   },
+   "stub_anatomi": {
+    "prolog_dagilimi": {
+     "nop_diger": 226,
+     "nop_jmp": 122,
+     "diger": 12
+    },
+    "vip_retaddr_giris": 6,
+    "ascii_ad_sayisi": 0,
+    "decoy_yamali_giris": 0,
+    "derin_imm_olculen": 169,
+    "derin_imm_benzersiz": 169,
+    "derin_imm_benzersiz_orani": 1.0,
+    "ornekler": [
+     {
+      "vm_rva": "0x148a53",
+      "sev1": "0x1ccd94",
+      "sev2": "0x167a11",
+      "decoy_yama": false,
+      "derin_imm": "0x10015aa8",
+      "imm_reg": "eax"
+     },
+     {
+      "vm_rva": "0x209602",
+      "sev1": "0x20f7a6",
+      "sev2": "0x15665a",
+      "decoy_yama": false,
+      "derin_imm": "0x1005b505",
+      "imm_reg": "edx"
+     },
+     {
+      "vm_rva": "0xf03ad",
+      "sev1": "0x1cff7f",
+      "sev2": "0x1b44df",
+      "decoy_yama": false,
+      "derin_imm": "0x10008127",
+      "imm_reg": "eax"
+     },
+     {
+      "vm_rva": "0x1dc32a",
+      "sev1": "0x144d88",
+      "sev2": "0x16bfca",
+      "decoy_yama": false,
+      "derin_imm": "0x10052f5f",
+      "imm_reg": "esi"
+     },
+     {
+      "vm_rva": "0x119300",
+      "sev1": "0x1ca2e1",
+      "sev2": "0x1fa928",
+      "decoy_yama": false,
+      "derin_imm": "0x10043b3e",
+      "imm_reg": "eax"
+     },
+     {
+      "vm_rva": "0x18a9fa",
+      "sev1": "0xe21da",
+      "sev2": "0xe0ef4",
+      "decoy_yama": false,
+      "derin_imm": "0x100376ab",
+      "imm_reg": "edx"
+     },
+     {
+      "vm_rva": "0x1dd4a9",
+      "sev1": "0x1c391c",
+      "sev2": "0x1e07af",
+      "decoy_yama": false,
+      "derin_imm": "0x100561d6",
+      "imm_reg": "ecx"
+     },
+     {
+      "vm_rva": "0xb57ba",
+      "sev1": "0x15e656",
+      "sev2": "0x149c4c",
+      "decoy_yama": false,
+      "derin_imm": "0x1000ae2e",
+      "imm_reg": "ebx"
+     },
+     {
+      "vm_rva": "0xe1a56",
+      "sev1": "0x1002e2",
+      "sev2": "0xc47de",
+      "decoy_yama": false,
+      "derin_imm": "0x1000c65b",
+      "imm_reg": "eax"
+     },
+     {
+      "vm_rva": "0x1d05e5",
+      "sev1": "0x159d39",
+      "sev2": "0x162a1b",
+      "decoy_yama": false,
+      "derin_imm": "0x100335a6",
+      "imm_reg": "ebx"
+     },
+     {
+      "vm_rva": "0x11cfc6",
+      "sev1": "0xdb46d",
+      "sev2": "0xaf9b5",
+      "decoy_yama": false,
+      "derin_imm": "0x1000aaf7",
+      "imm_reg": "ebx"
+     },
+     {
+      "vm_rva": "0x9a3a6",
+      "sev1": "0x895d6",
+      "sev2": "0x11309e",
+      "decoy_yama": false,
+      "derin_imm": "0x1004f2bc",
+      "imm_reg": "ecx"
+     }
+    ],
+    "ders": "derin imm32 kopya-başına benzersiz → kimlik aritmetik zincirle üretiliyor; çözüm emülatör (Y73 handler çözümü, sonraki halka) — hash doğrudan gömülmez (Ö59)",
+    "kanit": "V474-1/2/3 · Ö56-Ö60 · doc/BL_07 §4c"
+   },
+   "dinamik_isim_kayitlari": {
+    "hint_name_kayit_sayisi": 23,
+    "hint_name_ornekler": [
+     {
+      "bolum": ".kys1",
+      "rva": "0x21744e",
+      "ad": "LoadLibraryA"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x24bbf8",
+      "ad": "FreeLibrary"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x25410a",
+      "ad": "GetProcessAffinityMask"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x25892e",
+      "ad": "Sleep"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x3dde42",
+      "ad": "SetProcessAffinityMask"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x3ea8ba",
+      "ad": "GetModuleHandleA"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x3f5158",
+      "ad": "LocalFree"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x408b5c",
+      "ad": "FlsSetValue"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x43b4fe",
+      "ad": "ExitProcess"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x43fd68",
+      "ad": "GetProcessWindowStation"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x44d674",
+      "ad": "Shell_NotifyIconA"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x459ef6",
+      "ad": "SetThreadAffinityMask"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x477ef4",
+      "ad": "H<I"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x477f44",
+      "ad": "H<I"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x49758c",
+      "ad": "PathStripPathA"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x49a290",
+      "ad": "GetProcAddress"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x49c448",
+      "ad": "GetUserObjectInformationW"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x543f26",
+      "ad": "GetModuleFileNameW"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x5444d0",
+      "ad": "GetAsyncKeyState"
+     },
+     {
+      "bolum": ".kys1",
+      "rva": "0x57d1de",
+      "ad": "LocalAlloc"
+     },
+     {
+      "bolum": ".reloc",
+      "rva": "0x57e0e8",
+      "ad": "Z7g7"
+     },
+     {
+      "bolum": ".reloc",
+      "rva": "0x57e19c",
+      "ad": "t2Z<"
+     },
+     {
+      "bolum": ".reloc",
+      "rva": "0x57e454",
+      "ad": "_3d3"
+     }
+    ],
+    "dll_adlari_benzersiz": [
+     "KERNEL32.dll",
+     "SHELL32.dll",
+     "SHLWAPI.dll",
+     "USER32.dll",
+     "WS2_32.dll"
+    ],
+    "dll_ad_sayisi": 5,
+    "ders": "dinamik çözüm kümesi İSİMLİ (LoadLibrary+GetProcAddress yolu); statik import kümesi isimsiz → hash-çözücü (Ö57); decode .idata çalışma-alanı — orijinal ad/descriptor YOK",
+    "kanit": "V474 · Ö57 · .x' kalıcı-IAT 19 girdisi bu kayıtlara işaret ediyor (IMGUIM, V471-0c paraleli)"
+   },
+   "emulator": {
+    "kosulan_stub": 40,
+    "durum_dagilimi": {
+     "ret": 40
+    },
+    "deterministik_terminal": 0,
+    "deterministik_oran": 0.0,
+    "ortalama_catal": 0.0,
+    "terminal_ornekleri": [],
+    "kalan_halka": "H4 adım-2: deterministik kimlik değerleri koçan-başına tekil (Ö63: 14/14 ayrışma) — API ADI bağlanması için çalışma-zamanı tablosunun (decode .idata 16-bayt şifreli kümeler, Ö57) statik çözümü ve Y73 VIP seriminin tablo-yürüyüşü gerekiyor",
+    "kanit": "V475-2..4 · Ö61-Ö64 · vmp394/emulatu.py (24 birim testi) · doc/BL_07 §4d"
+   },
+   "kalan_halka": "H4 adım-1 kapandı (emülatör + çoklu-yol izleme araçta); kalan: kimlik→API ADI bağlama = çalışma-zamanı tablo çözümü (H4 adım-2); referanslı mod (--referans) .text geri-yazımını zaten kapatıyor (Ö54)",
+   "kanit": "V474 · Ö56-Ö60 · doc/BL_07 §4c · scripts/v474_1..4"
+  },
+  "okv": {
+   "durum": "tamam",
+   "kanit": "Y462 · V477-10 · doc/BL_03 §5",
+   "ep_bolumu": ".kys1",
+   "vm_bolumu": ".kys0",
+   "ep_aralik": [
+    "0x216000",
+    "0x57d400"
+   ],
+   "vm_aralik": [
+    "0x89000",
+    "0x215940"
+   ],
+   "k_onyukleme": {
+    "duzmetin_isim": 19,
+    "dll_adi": 5,
+    "capraz_destekli_aday": 29,
+    "en_iyi_temiz_cozum": 271,
+    "k_capa_oylamasi_boyut": 17,
+    "k_boyut": 17,
+    "kanit": "Y463/Y464/Y465 · V477-13"
+   },
+   "kayit_sayisi": 132,
+   "tekil_T": 132,
+   "K": "9c3972e4c78c1526468503fef2daa9457d",
+   "K_boyut": 17,
+   "referanssiz_import": {
+    "0x1bbc6c": "SHLWAPI.dll!PathStripPathA",
+    "0xccf93": "KERNEL32.dll!FlsSetValue",
+    "0x10b1d8": "KERNEL32.dll!SetEndOfFile",
+    "0x1dc9c6": "KERNEL32.dll!GetModuleHandleA",
+    "0x19c229": "KERNEL32.dll!CreateThread",
+    "0x15d518": "KERNEL32.dll!GetProcAddress",
+    "0x2147dd": "KERNEL32.dll!GetTickCount",
+    "0x135383": "KERNEL32.dll!GetLastError",
+    "0x1b3eba": "KERNEL32.dll!VirtualQuery",
+    "0x175578": "KERNEL32.dll!SetConsoleTitleA",
+    "0x1742b1": "KERNEL32.dll!GetStdHandle",
+    "0x11d3ca": "KERNEL32.dll!GetConsoleWindow",
+    "0x133794": "KERNEL32.dll!AllocConsole",
+    "0x1128ad": "KERNEL32.dll!WriteConsoleW",
+    "0xda5ac": "KERNEL32.dll!HeapSize",
+    "0x1de34b": "KERNEL32.dll!SetStdHandle",
+    "0x1bbf17": "KERNEL32.dll!GetProcessHeap",
+    "0xaad16": "KERNEL32.dll!GetCommandLineW",
+    "0xc0798": "KERNEL32.dll!GetCommandLineA",
+    "0x1d7300": "KERNEL32.dll!GetOEMCP",
+    "0xca8ed": "KERNEL32.dll!GetACP",
+    "0x163680": "KERNEL32.dll!IsValidCodePage",
+    "0x89cc1": "KERNEL32.dll!CreateProcessW",
+    "0x1ae156": "KERNEL32.dll!HeapReAlloc",
+    "0x1902aa": "KERNEL32.dll!ReadConsoleW",
+    "0x8919b": "KERNEL32.dll!ReadFile",
+    "0xefacb": "KERNEL32.dll!SetFilePointerEx",
+    "0x14586e": "KERNEL32.dll!GetFileSizeEx",
+    "0x1ce05a": "KERNEL32.dll!GetConsoleMode",
+    "0x14f23a": "KERNEL32.dll!SetLastError",
+    "0x18b128": "KERNEL32.dll!VirtualProtect",
+    "0xfc3bf": "KERNEL32.dll!FreeLibrary",
+    "0x20a1d6": "KERNEL32.dll!FormatMessageA",
+    "0x1c1dc7": "KERNEL32.dll!LocalFree",
+    "0x189023": "KERNEL32.dll!GetLocaleInfoEx",
+    "0x924e1": "KERNEL32.dll!CreateFileW",
+    "0x11309a": "KERNEL32.dll!FindClose",
+    "0x116a52": "KERNEL32.dll!FindFirstFileW",
+    "0x8f14a": "KERNEL32.dll!FindFirstFileExW",
+    "0x185adb": "KERNEL32.dll!FindNextFileW",
+    "0xbc43e": "KERNEL32.dll!AreFileApisANSI",
+    "0x159492": "KERNEL32.dll!CloseHandle",
+    "0x191164": "KERNEL32.dll!GetModuleHandleW",
+    "0x152310": "KERNEL32.dll!InitOnceComplete",
+    "0x1f2b11": "KERNEL32.dll!EncodePointer",
+    "0x1486b7": "KERNEL32.dll!DecodePointer",
+    "0x1c0b7a": "KERNEL32.dll!LCMapStringEx",
+    "0xdc713": "KERNEL32.dll!FlsAlloc",
+    "0x176f79": "KERNEL32.dll!FlsGetValue",
+    "0xdb2a2": "KERNEL32.dll!FlsFree",
+    "0x8b8bf": "KERNEL32.dll!GetStringTypeW",
+    "0xafa21": "KERNEL32.dll!GetCPInfo",
+    "0x16bd28": "KERNEL32.dll!SetEvent",
+    "0xba1c1": "KERNEL32.dll!ResetEvent",
+    "0x9c2d6": "KERNEL32.dll!CreateEventW",
+    "0xcbf4f": "KERNEL32.dll!TerminateProcess",
+    "0x1e5499": "KERNEL32.dll!GetStartupInfoW",
+    "0x21340b": "KERNEL32.dll!RtlUnwind",
+    "0x197b06": "KERNEL32.dll!RaiseException",
+    "0x1f834b": "KERNEL32.dll!TlsAlloc",
+    "0x9867f": "KERNEL32.dll!TlsGetValue",
+    "0x10d4ad": "KERNEL32.dll!TlsSetValue",
+    "0xd4f78": "KERNEL32.dll!TlsFree",
+    "0x92014": "KERNEL32.dll!LoadLibraryExW",
+    "0xc7cd8": "KERNEL32.dll!ExitProcess",
+    "0x1ffaed": "KERNEL32.dll!HeapAlloc",
+    "0x20b7c1": "KERNEL32.dll!HeapFree",
+    "0x1de20a": "KERNEL32.dll!GetFileType",
+    "0x1078c2": "KERNEL32.dll!GetDateFormatW",
+    "0x1e6ce8": "KERNEL32.dll!GetTimeFormatW",
+    "0x1909c5": "KERNEL32.dll!CompareStringW",
+    "0x1f515d": "KERNEL32.dll!LCMapStringW",
+    "0x8cbba": "KERNEL32.dll!GetLocaleInfoW",
+    "0x954df": "KERNEL32.dll!IsValidLocale",
+    "0xbc466": "KERNEL32.dll!FlushFileBuffers",
+    "0x1f1fab": "KERNEL32.dll!WriteFile",
+    "0xe6997": "USER32.dll!GetAsyncKeyState",
+    "0xbd2f3": "USER32.dll!MoveWindow",
+    "0x1c6dca": "USER32.dll!GetWindowLongA",
+    "0x1f5bbf": "USER32.dll!SetWindowLongA",
+    "0x8ae53": "USER32.dll!GetWindowRect",
+    "0xb8958": "USER32.dll!MessageBoxA"
+   },
+   "import_girdi_sayisi": 82,
+   "dll_grup_sayisi": 4,
+   "fullunpack": {
+    "oep_secilen": "0x3fb30",
+    "oep_secim_modu": "yapısal ayırtıcı (Y456)",
+    "ep_yazildi": true,
+    "kanit": "Y456 · Y458 · V476-4",
+    "sha256": "82a323d4a803f8f9b9ed0f45e903018a37bf365956136961bb44be5f181929e3"
+   }
+  },
+  "strings": {
+   "durum": "yok",
+   "model": "S(P) ⊕ CYCLE[(i+φ)%8]",
+   "cycle": "3216140622263436",
+   "s_giris_sayisi": 20,
+   "neden": ".data bölümü çok küçük"
+  },
+  "idata": {
+   "durum": "yok",
+   "kanit": "V479 · Y467-Y473 · H4-2c",
+   "k_kuyruk_duzeltme": {
+    "neden": "K kısa (17 < 33)"
+   },
+   "K_boyut": 17,
+   "neden": ".idata bölümü yok"
+  }
+ }
+}

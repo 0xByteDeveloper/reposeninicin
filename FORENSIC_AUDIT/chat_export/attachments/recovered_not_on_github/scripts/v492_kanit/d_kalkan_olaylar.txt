@@ -1,0 +1,154 @@
+20:49:39.061 [T0B4C] BANNER ZBX kalkan V491 (V490'dan fark: park=acik — temiz modda A10/A18 de kurulur) (A9 temiz-PEB · A10 tam ölüm-parkı · A11 EIP-izleyici · A12 ImGui-form-tarayıcı · A13 havuz-dökümcü · A14 cfg-bahçe · A6 VEH · refcount + watchdog; inline kancalar stealth=1 kancalar=0 park=1) — pid=2524 kalkan=00860000..00000000 host=00860000..0092C000
+20:49:39.064 [T0B4C] BANNER modul haritasi: 44 kayit — yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+20:49:39.073 [T0B4C] A2-cfg mod=canli (crash-guard: canli — crash veren fonksiyon IPTAL)
+20:49:39.074 [T0B4C] A2-cfg imgui_tara=acik
+20:49:39.075 [T0B4C] A2-cfg imgui_ms=3000
+20:49:39.075 [T0B4C] A2-cfg havuz_ms=3000 (0=kapali)
+20:49:39.077 [T0B4C] A14 İMZA-BAHÇE TÜM ARALIĞA DİKİLDİ: 142 blok (149 dolu adrese girilemedi) aralık 00400000..01630000 64K adım, blok=4096 B, ilki=00400000 — tarayıcı bir sonraki turunda bulacak (menü inşası + havuz çözümü bekle)
+20:49:39.077 [T0B4C] A6 crash-guard VEH kuruldu handle=01529850 mod=canli kara_esik=3 — hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+20:49:39.079 [T0B4C] KANCA kernel32.dll!ExitProcess kuruldu fonk=762B58F0 tramp=01BB0000 guard=743B6130
+20:49:39.079 [T0B4C] KANCA kernel32.dll!TerminateProcess kuruldu fonk=762AF420 tramp=01BC0000 guard=743B61D0
+20:49:39.079 [T0B4C] KANCA ntdll.dll!NtTerminateProcess kuruldu fonk=771C2030 tramp=01BD0000 guard=743B6280
+20:49:39.079 [T0B4C] KANCA kernel32.dll!RaiseFailFastException kuruldu fonk=74AEA330 tramp=01BE0000 guard=743B7D80
+20:49:39.080 [T0B4C] KANCA ntdll.dll!RtlExitUserProcess kuruldu fonk=771A1340 tramp=01BF0000 guard=743B7E30
+20:49:39.080 [T0B4C] KANCA ntdll.dll!RtlReportSilentProcessExit kuruldu fonk=771A1410 tramp=034E0000 guard=743B7EE0
+20:49:39.080 [T0B4C] KANCA kernel32.dll!FatalAppExitA kuruldu fonk=74AE6340 tramp=034F0000 guard=743B7FA0
+20:49:39.080 [T0B4C] KANCA ntdll.dll!NtRaiseHardError kuruldu fonk=771C3380 tramp=03500000 guard=743B8060
+20:49:39.081 [T0B4C] KANCA ucrtbase.dll!abort kuruldu fonk=74E0E6A0 tramp=03560000 guard=743B8110
+20:49:39.081 [T0B4C] KANCA msvcrt.dll!abort kuruldu fonk=76F4B750 tramp=03570000 guard=743B8110
+20:49:39.081 [T0B4C] KANCA ntdll.dll!NtSetInformationThread kuruldu fonk=771C1E20 tramp=03580000 guard=743B81C0
+20:49:39.082 [T0B4C] KANCA ntdll.dll!NtQueryInformationProcess kuruldu fonk=771C1EE0 tramp=03590000 guard=743B8200
+20:49:39.082 [T0B4C] KANCA kancalar=kapali + park=acik (V491 DUZELTMESI) — olum-parki (A10+A18) KURULDU; log/izleme kancalari YOK → Themida'ya gorunen TEK kanca blogu: olum-parki. VEH + bahce + A12 tarayici + A13 havuz aktif
+20:49:42.109 [T0DCC] A16 tur 1: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:49:44.119 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+20:49:45.110 [T0DCC] A16 tur 2: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:49:48.112 [T0DCC] A16 tur 3: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:49:49.131 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+20:49:50.123 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+20:49:50.129 [T11E0] CRASH kayitlar: EAX=0624EFA0 EBX=0624FBB4 ECX=00000000 EDX=01470000 ESI=738C31D0 EDI=0624FB50 EBP=0624FBA0 ESP=0624EF70
+20:49:50.134 [T11E0] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+20:49:50.189 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:50.791 [T11E0] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+0A2963 hedefAdres=00000002 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+20:49:50.795 [T11E0] CRASH kayitlar: EAX=00000000 EBX=0624FBB0 ECX=00000000 EDX=00000000 ESI=00000000 EDI=00000000 EBP=0624FBA0 ESP=0624DCD8
+20:49:50.803 [T11E0] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+20:49:50.844 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:50.846 [T11E0] IPTAL metin2-mobware-v3.dll!+0A2963 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:50.856 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [2. kez]
+20:49:50.860 [T11E0] CRASH kayitlar: EAX=0624CD80 EBX=0624D994 ECX=00000000 EDX=01470000 ESI=738C31D0 EDI=0624D930 EBP=0624D980 ESP=0624CD50
+20:49:50.863 [T11E0] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+20:49:50.904 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.114 [T0DCC] A16 tur 4: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:49:51.493 [T11E0] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+0A2963 hedefAdres=00000002 (NULL/bozuk POINTER — oyun baglami yok) [2. kez]
+20:49:51.496 [T11E0] CRASH kayitlar: EAX=00000000 EBX=0624D990 ECX=00000000 EDX=00000000 ESI=00000000 EDI=00000000 EBP=0624D980 ESP=0624BAB8
+20:49:51.503 [T11E0] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+20:49:51.539 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.543 [T11E0] IPTAL metin2-mobware-v3.dll!+0A2963 calismadan sonlandirildi — cagiran KERNELBASE.dll!+0F07D8'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.546 [T11E0] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+20:49:51.554 [T11E0] CRASH kayitlar: EAX=00000000 EBX=0624D994 ECX=00000000 EDX=00000000 ESI=00000000 EDI=00000000 EBP=0624D86C ESP=0624D818
+20:49:51.555 [T11E0] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+20:49:51.597 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.606 [T11E0] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+001140'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.611 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [3. kez]
+20:49:51.618 [T11E0] CRASH kayitlar: EAX=00000000 EBX=0624D994 ECX=0624D874 EDX=00000000 ESI=00000000 EDI=00000000 EBP=0624D874 ESP=0624D87C
+20:49:51.625 [T11E0] STACK crash aninda stack (fonksiyon nereden cagrildi) (6 kare):
+20:49:51.662 [T11E0] KARA ?bellek!+000000 kara listeye alindi (3 kez crash) — iptal modu surekli
+20:49:51.678 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.688 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+0B38BC'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.692 [T11E0] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [2. kez]
+20:49:51.695 [T11E0] CRASH kayitlar: EAX=00000000 EBX=0624D994 ECX=00000000 EDX=00000000 ESI=00000000 EDI=00000000 EBP=0624D864 ESP=0624D810
+20:49:51.700 [T11E0] STACK crash aninda stack (fonksiyon nereden cagrildi) (7 kare):
+20:49:51.745 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.755 [T11E0] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+001140'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.759 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [4. kez]
+20:49:51.772 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.777 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.784 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [5. kez]
+20:49:51.800 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.807 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.837 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [6. kez]
+20:49:51.851 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.857 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.861 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [7. kez]
+20:49:51.875 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.883 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.889 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [8. kez]
+20:49:51.903 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.907 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.911 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [9. kez]
+20:49:51.924 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.929 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.936 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [10. kez]
+20:49:51.947 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.954 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.957 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [11. kez]
+20:49:51.969 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.975 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:51.979 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [12. kez]
+20:49:51.993 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:51.997 [T11E0] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:49:52.005 [T11E0] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [13. kez]
+20:49:52.019 [T11E0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:49:52.024 [T11E0] IPTAL-SINIR aynı thread'de 17 İPTAL (17. toplam) — thread temiz çıkıyor, süreç YAŞAR
+20:49:54.126 [T0DCC] A16 tur 5: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:49:54.237 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:49:57.131 [T0DCC] A16 tur 6: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:49:59.248 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:00.141 [T0DCC] A16 tur 7: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:03.144 [T0DCC] A16 tur 8: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:04.265 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:06.151 [T0DCC] A16 tur 9: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:09.156 [T0DCC] A16 tur 10: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:09.277 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:12.161 [T0DCC] A16 tur 11: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:14.296 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:15.169 [T0DCC] A16 tur 12: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:18.174 [T0DCC] A16 tur 13: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:19.308 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:21.183 [T0DCC] A16 tur 14: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:24.187 [T0DCC] A16 tur 15: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:24.324 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:27.191 [T0DCC] A16 tur 16: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:29.344 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:30.199 [T0DCC] A16 tur 17: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:33.203 [T0DCC] A16 tur 18: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:34.357 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:36.206 [T0DCC] A16 tur 19: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:39.213 [T0DCC] A16 tur 20: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:39.373 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:42.218 [T0DCC] A16 tur 21: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:44.388 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:45.224 [T0DCC] A16 tur 22: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:48.231 [T0DCC] A16 tur 23: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:49.404 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:51.236 [T0DCC] A16 tur 24: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:54.240 [T0DCC] A16 tur 25: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:54.418 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:50:57.276 [T0DCC] A16 tur 26: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:50:59.433 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:51:00.284 [T0DCC] A16 tur 27: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:03.288 [T0DCC] A16 tur 28: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:04.446 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:51:06.297 [T0DCC] A16 tur 29: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:09.301 [T0DCC] A16 tur 30: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:09.459 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:51:12.307 [T0DCC] A16 tur 31: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:14.467 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:51:15.312 [T0DCC] A16 tur 32: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:18.315 [T0DCC] A16 tur 33: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:19.483 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:51:21.319 [T0DCC] A16 tur 34: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:24.326 [T0DCC] A16 tur 35: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:24.496 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:51:27.329 [T0DCC] A16 tur 36: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:29.508 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:51:30.333 [T0DCC] A16 tur 37: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:33.339 [T0DCC] A16 tur 38: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:34.522 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:51:36.344 [T0DCC] A16 tur 39: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:39.349 [T0DCC] A16 tur 40: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:39.534 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:51:42.358 [T0DCC] A16 tur 41: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:44.548 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:51:45.362 [T0DCC] A16 tur 42: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:48.367 [T0DCC] A16 tur 43: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+20:51:49.565 [T0B4C] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3

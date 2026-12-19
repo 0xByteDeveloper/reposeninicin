@@ -1,0 +1,124 @@
+20:37:18.816 [T0C60] BANNER ZBX kalkan V491 (V490'dan fark: park=acik — temiz modda A10/A18 de kurulur) (A9 temiz-PEB · A10 tam ölüm-parkı · A11 EIP-izleyici · A12 ImGui-form-tarayıcı · A13 havuz-dökümcü · A14 cfg-bahçe · A6 VEH · refcount + watchdog; inline kancalar stealth=1 kancalar=0 park=1) — pid=4460 kalkan=00B00000..00000000 host=00B00000..00BCC000
+20:37:18.820 [T0C60] BANNER modul haritasi: 43 kayit — yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+20:37:18.825 [T0C60] A2-cfg mod=canli (crash-guard: canli — crash veren fonksiyon IPTAL)
+20:37:18.826 [T0C60] A2-cfg park=acik (A10 olum-parki (12 kanca) + A18 anti-antidebug temiz modda DA kurulur (V491 duzeltmesi — 3-4 sn olumun kapanisi))
+20:37:18.826 [T0C60] A2-cfg kancalar=kapali (log/izleme kancalari YOK — park=acik ise olum-parki YINE kurulur (V491))
+20:37:18.832 [T0C60] A2 gecerli hedef sayisi: 0
+20:37:18.835 [T0C60] A6 crash-guard VEH kuruldu handle=00DE4C48 mod=canli kara_esik=3 — hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+20:37:18.835 [T0C60] KANCA kernel32.dll!ExitProcess kuruldu fonk=762B58F0 tramp=02A10000 guard=74456130
+20:37:18.836 [T0C60] KANCA kernel32.dll!TerminateProcess kuruldu fonk=762AF420 tramp=02A20000 guard=744561D0
+20:37:18.837 [T0C60] KANCA ntdll.dll!NtTerminateProcess kuruldu fonk=771C2030 tramp=02A30000 guard=74456280
+20:37:18.837 [T0C60] KANCA kernel32.dll!RaiseFailFastException kuruldu fonk=74AEA330 tramp=02A40000 guard=74457D80
+20:37:18.837 [T0C60] KANCA ntdll.dll!RtlExitUserProcess kuruldu fonk=771A1340 tramp=02A50000 guard=74457E30
+20:37:18.838 [T0C60] KANCA ntdll.dll!RtlReportSilentProcessExit kuruldu fonk=771A1410 tramp=02AE0000 guard=74457EE0
+20:37:18.838 [T0C60] KANCA kernel32.dll!FatalAppExitA: yonlendirme 762C44E0 -> 74AE6340 (gercek islev orada)
+20:37:18.838 [T0C60] KANCA kernel32.dll!FatalAppExitA kuruldu fonk=74AE6340 tramp=02AF0000 guard=74457FA0
+20:37:18.839 [T0C60] KANCA ntdll.dll!NtRaiseHardError kuruldu fonk=771C3380 tramp=02B00000 guard=74458060
+20:37:18.839 [T0C60] KANCA ucrtbase.dll!abort kuruldu fonk=74E0E6A0 tramp=02B10000 guard=74458110
+20:37:18.839 [T0C60] KANCA msvcrt.dll!abort kuruldu fonk=76F4B750 tramp=02B20000 guard=74458110
+20:37:18.839 [T0C60] KANCA ntdll.dll!NtSetInformationThread kuruldu fonk=771C1E20 tramp=02B30000 guard=744581C0
+20:37:18.840 [T0C60] KANCA ntdll.dll!NtQueryInformationProcess kuruldu fonk=771C1EE0 tramp=02B40000 guard=74458200
+20:37:18.840 [T0C60] A10 tam olum-parki kuruldu (12 kanca) — kullanici emri: olum yollari  kontrol
+20:37:18.840 [T0C60] A18 anti-anti-debug kancalari kuruldu: NtSetInformationThread(ThreadHide yut) + NtQueryInformationProcess(debug-sinif sifirla) — VMP 3.5.1 loader.cc:1810-1830 kontrolleri artik kalkan elinde
+20:37:18.841 [T0C60] KANCA kancalar=kapali + park=acik (V491 DUZELTMESI) — olum-parki (A10+A18) KURULDU; log/izleme kancalari YOK → Themida'ya gorunen TEK kanca blogu: olum-parki. VEH + bahce + A12 tarayici + A13 havuz aktif
+20:37:23.875 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+20:37:28.883 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+20:37:33.979 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+20:37:34.684 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+20:37:34.688 [T11D4] CRASH kayitlar: EAX=057FEBA0 EBX=057FF7B4 ECX=00000000 EDX=00D60000 ESI=739631D0 EDI=057FF750 EBP=057FF7A0 ESP=057FEB70
+20:37:34.696 [T11D4] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+20:37:34.743 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:35.430 [T11D4] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+0A2963 hedefAdres=00000002 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+20:37:35.435 [T11D4] CRASH kayitlar: EAX=00000000 EBX=057FF7B0 ECX=00000000 EDX=00000000 ESI=00000000 EDI=00000000 EBP=057FF7A0 ESP=057FD8D8
+20:37:35.438 [T11D4] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+20:37:35.502 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:35.506 [T11D4] IPTAL metin2-mobware-v3.dll!+0A2963 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:35.514 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [2. kez]
+20:37:35.517 [T11D4] CRASH kayitlar: EAX=057FC980 EBX=057FD594 ECX=00000000 EDX=00D60000 ESI=739631D0 EDI=057FD530 EBP=057FD580 ESP=057FC950
+20:37:35.520 [T11D4] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+20:37:35.565 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.233 [T11D4] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+0A2963 hedefAdres=00000002 (NULL/bozuk POINTER — oyun baglami yok) [2. kez]
+20:37:36.238 [T11D4] CRASH kayitlar: EAX=00000000 EBX=057FD590 ECX=00000000 EDX=00000000 ESI=00000000 EDI=00000000 EBP=057FD580 ESP=057FB6B8
+20:37:36.241 [T11D4] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+20:37:36.304 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.308 [T11D4] IPTAL metin2-mobware-v3.dll!+0A2963 calismadan sonlandirildi — cagiran KERNELBASE.dll!+0F07D8'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.316 [T11D4] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+20:37:36.321 [T11D4] CRASH kayitlar: EAX=00000000 EBX=057FD594 ECX=00000000 EDX=00000000 ESI=00000000 EDI=00000000 EBP=057FD46C ESP=057FD418
+20:37:36.325 [T11D4] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+20:37:36.388 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.398 [T11D4] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+001140'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.402 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [3. kez]
+20:37:36.406 [T11D4] CRASH kayitlar: EAX=00000000 EBX=057FD594 ECX=057FD474 EDX=00000000 ESI=00000000 EDI=00000000 EBP=057FD474 ESP=057FD47C
+20:37:36.414 [T11D4] STACK crash aninda stack (fonksiyon nereden cagrildi) (6 kare):
+20:37:36.468 [T11D4] KARA ?bellek!+000000 kara listeye alindi (3 kez crash) — iptal modu surekli
+20:37:36.481 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.486 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+0B38BC'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.489 [T11D4] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+001196 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [2. kez]
+20:37:36.498 [T11D4] CRASH kayitlar: EAX=00000000 EBX=057FD594 ECX=00000000 EDX=00000000 ESI=00000000 EDI=00000000 EBP=057FD464 ESP=057FD410
+20:37:36.515 [T11D4] STACK crash aninda stack (fonksiyon nereden cagrildi) (7 kare):
+20:37:36.573 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.583 [T11D4] IPTAL metin2-mobware-v3.dll!+001196 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+001140'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.587 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [4. kez]
+20:37:36.601 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.605 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.614 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [5. kez]
+20:37:36.631 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.636 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.640 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [6. kez]
+20:37:36.655 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.666 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.718 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [7. kez]
+20:37:36.732 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.736 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.740 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [8. kez]
+20:37:36.756 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.765 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.769 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [9. kez]
+20:37:36.780 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.784 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.787 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [10. kez]
+20:37:36.796 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.800 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.803 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [11. kez]
+20:37:36.816 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.819 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.822 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [12. kez]
+20:37:36.834 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.837 [T11D4] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00115B'e 0 dondu (crash veren fonksiyon calismaz)
+20:37:36.840 [T11D4] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [13. kez]
+20:37:36.856 [T11D4] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+20:37:36.862 [T11D4] IPTAL-SINIR aynı thread'de 17 İPTAL (17. toplam) — thread temiz çıkıyor, süreç YAŞAR
+20:37:39.016 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:37:44.029 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:37:49.041 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:37:54.054 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:37:59.072 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:04.087 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:09.101 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:14.117 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:19.134 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:24.149 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:29.165 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:34.180 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:39.194 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:44.207 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:49.220 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:54.233 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:38:59.248 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:04.263 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:09.279 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:14.293 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:19.306 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:24.318 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:29.332 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:34.345 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:39.373 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:44.390 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:49.408 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:54.421 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:39:59.436 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:40:04.450 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:40:09.465 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:40:14.475 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:40:19.489 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3
+20:40:24.502 [T0C60] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=17 iptal=16 gecilen=0 karaRva=3

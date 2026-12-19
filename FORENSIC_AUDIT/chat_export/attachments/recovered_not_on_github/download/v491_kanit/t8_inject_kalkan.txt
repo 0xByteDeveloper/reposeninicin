@@ -1,0 +1,2 @@
+17:34:54.505 [T0DC8] ZBX zbx_inject V482-a — asama-loglu enjektor
+17:34:54.519 [T0DC8] S1 HATA hedef bulunamadi

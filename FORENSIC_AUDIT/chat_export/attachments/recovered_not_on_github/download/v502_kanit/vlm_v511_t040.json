@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "1) **Evet**, \"metin2-mobware-v3-loader.exe\" başlıklı bir hata diyalogu var. Mesaj metni:\n> \"Sorry, this application cannot run under a Virtual Machine.\"\n\n(Kırmızı X hata ikonu ve OK düğmesi ile birlikte.)\n\n2) **Hayır**, koyu temalı grafik menü (sekmeler/kombo/düğme/harita) görünmüyor. Program sanal makine algılaması nedeniyle açılmadan hata vermiş.\n\n3) **Ekranın genel durumu:**\n- Windows 10 masaüstü (mavi duvar kağıdı), sağ altta \"Activate Windows\" filigranı var.\n- Ön planda Administrator olarak çalıştırılmış bir PowerShell penceresi açık (boş/koyu mavi konsol).\n- PowerShell'in üzerinde hata diyalogu görünüyor.\n- Masaüstünde solda kısmen görünen çeşitli klasör/kısayollar var (Recycle Bin, Micro... Edge, ds..., defen..., ungo..., zbx4_... vb.).\n- Görev çubuğunda normal simgeler, saat 11:39 PM, tarih 12/15/2026.\n\nÖzet: Loader, VM içinde çalışmayı reddedip hata mesajı gösterdi; koyu temalı menü hiç yüklenmedi.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797367130,
+  "id": "20261216043844b44fe44a071748fd",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261216043844b44fe44a071748fd",
+  "usage": {
+    "completion_tokens": 308,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2132,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2440
+  }
+}

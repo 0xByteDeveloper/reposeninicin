@@ -1,0 +1,5 @@
+# BİR SONRAKİ TUR — öncelik sırası
+1. Kullanıcı Yol-1'i uyguladıysa (vmx: cpuid.1.ecx mask + restrict_backdoor): PC'de v509_kosu.ps1 koştur → loader penceresi → shot → VLM → MENÜ KANITI. Muhtemelen başka yamaya GEREK YOK (bit kaynağında 0).
+2. Yol-2 (tezgah bitirme): qemu-user 10.0.13'e execve chain-load yaması (linux-user/syscall.c do_execve: hedef ELF32-i386 ise execve(self_cmdline + hedef + args)). Sonra: R=/home/z/my-project/work/w32root, P=w32prefix3 (809 builtin + zlib1.dll + registry hazır), wineserver: nohup qemu -L R wineserver -d &  sonra: cd mobware && qemu -cpu qemu32,-hypervisor -R 0xC0000000 -L R R/usr/lib/wine/wine.real metin2-mobware-v3-loader.exe → Xvfb :99'da ImGui pencere → scripts/x11_ss.py (auth sorunu: Xauthority — Xvfb -auth ekle ya da xvfb_fb_ss.py /proc/mem yolu).
+3. Loader koştu=136 DLL yüklendi (v524 log) — çocuk-doğurma exec'i dışında her şey ÇALIŞIYOR. wq64.S kapısı çekirdek-32bit'siz işe yaramaz (ELIBBAD) — qemu yaması şart.
+4. PC sahnesi: orijinal loader + VM499 DLL + v502-v521 motorları duruyor; ajan=589fc72a5ab7 canlı; DURUM_RAPORU_V522.md oku.

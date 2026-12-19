@@ -1,0 +1,65 @@
+17:48:16 === V500 TUR — ajan canliligi bekleniyor ===
+17:48:17   ajan CANLI — V500 zinciri basliyor
+17:48:18 FAZ B: yamali DLL yukleniyor (16KB nazik parcalar)
+17:48:18 DLL: 3571712 B → 291 parca (16KB)
+17:48:20 resume: 0/291 parca hazir
+17:48:50 === V500 TUR — ajan canliligi bekleniyor ===
+17:48:51   ajan CANLI — V500 zinciri basliyor
+17:48:52 FAZ B: yamali DLL yukleniyor (16KB nazik parcalar)
+17:48:52 DLL: 3571712 B → 291 parca (16KB)
+17:48:54 resume: 0/291 parca hazir
+17:49:37   32/291 (77s)
+17:50:26   64/291 (126s)
+17:51:15   96/291 (175s)
+17:52:05   128/291 (225s)
+17:52:56   160/291 (276s)
+17:54:08   192/291 (348s)
+17:54:54   224/291 (393s)
+17:55:41   256/291 (441s)
+17:56:59   288/291 (519s)
+17:57:04 parcalar bitti (524s, hata 0)
+17:57:07 SHA DOGRULANDI: 369d86ba8faf89c2…
+17:57:09 FAZ C: host kurulumu + baslatma
+17:57:16 host kurulum ciktisi: === metin2client sureci ===
+pid=3992 baslik=test 1
+=== KURULUM TAMAM ===
+
+17:57:16 host pid: 3992
+17:57:16 FAZ D: izleme (5 dk) — INSERT t+60 ve t+240 (VMP unpack yavas olabilir)
+17:57:17 [log] son: [HOST] LoadLibraryW cagriliyor...
+17:57:32 [t+15s] shot: v500_t15
+17:57:45   [png] /home/z/my-project/download/v500_kanit/v500_t15.png (1714x924)
+17:58:32 [t+75s] shot: v500_t75
+17:58:40   [png] /home/z/my-project/download/v500_kanit/v500_t75.png (1714x924)
+18:01:17 [t+240s] tus: ['INSERT']
+18:01:18   input.keys: {"sent": 0}
+18:01:26   [png] /home/z/my-project/download/v500_kanit/v500_k_240.png (1714x924)
+18:02:29 TUR BITTI — nihai host log:
+18:02:29 ST] Bitis: 32-bit (x86) - Metin2/MobWare ile uyumlu
+[HOST] Pencere olusturuldu: 'Metin2' (class: 'Metin2Window') boyut: 1280x720
+[HOST] D3D9 cihaz olusturuldu. Device ptr: 0x0072BE00
+[HOST] Vtable kaydedildi. Adres: 0x0072ED8C
+[HOST]   - Present  (index 17): 0x744F63E0
+[HOST]   - EndScene (index 42): 0x744746A0
+[HOST]   - BeginScene (index 41): 0x744745A0
+[HOST]   - Reset (index 16): 0x746A4FA0
+[HOST] Baz moduller kaydedildi (49 modul).
+[HOST] config/komut satiri DLL belirtmis:
+[HOST] Yuklenecek DLL: C:\Users\Admib\Desktop\mobware_mt2\metin2-mobware-v3.dll
+[HOST] =========== DLL PE ANALIZI ===========
+[HOST] Mimari: 32-bit (x86) - host ile uyumlu
+[HOST] Bolumler: .text  .rdata  .data  .fptable  .kys0  .kys1  .reloc  .rsrc  
+[HOST] PAKETLEYICI BULGUSU: VMProtect/packer bolumu tespit edildi.
+[HOST] Import tablosu (7 DLL):
+[HOST]   - SHLWAPI.dll (1 fonk) PathStripPathA
+[HOST]   - KERNEL32.dll (1 fonk) FlsSetValue
+[HOST]   - USER32.dll (1 fonk) GetAsyncKeyState
+[HOST]   - SHELL32.dll (1 fonk) Shell_NotifyIconA
+[HOST]   - WS2_32.dll (1 fonk) 
+[HOST]   - KERNEL32.dll (12 fonk) LocalAlloc, LocalFree, GetModuleFileNameW
+[HOST]   - USER32.dll (2 fonk) GetProcessWindowStation, GetUserObjectInformationW
+[HOST] Export tablosu YOK (DLL, loader'dan cagri bekliyor olabilir).
+[HOST] Render yontemi tahmini: bilinmiyor (import tablosu stub - gercek cozumleme runtime'da: VMProtect ailesi)
+[HOST] ======================================
+[HOST] LoadLibraryW cagriliyor...
+

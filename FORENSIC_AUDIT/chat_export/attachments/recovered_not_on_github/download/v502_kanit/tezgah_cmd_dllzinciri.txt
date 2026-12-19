@@ -1,0 +1,657 @@
+0024:err:environ:run_wineboot failed to start wineboot 1
+0024:trace:module:get_load_order looking for L"unix\\home\\z\\my-project\\work\\cmd"
+0024:trace:module:get_load_order got main exe default n,b for L"unix\\home\\z\\my-project\\work\\cmd"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\start.exe" at 0x110000-0x14b000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section .text at 0x111000 off 1000 size 3000 virt 2970 flags 60000020
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section .data at 0x114000 off 4000 size 1000 virt 38 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section .rodata at 0x115000 off 5000 size 1000 virt c0 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section .rdata at 0x116000 off 6000 size 1000 virt 488 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section /4 at 0x117000 off 7000 size 1000 virt 484 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section .bss at 0x118000 off 0 size 0 virt 100 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section .idata at 0x119000 off 8000 size 1000 virt 824 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section .rsrc at 0x11a000 off 9000 size 1a000 virt 19144 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section .reloc at 0x134000 off 23000 size 1000 virt 2b8 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section /14 at 0x135000 off 24000 size 1000 virt 110 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section /29 at 0x136000 off 25000 size b000 virt af02 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section /41 at 0x141000 off 30000 size 1000 virt eea flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section /55 at 0x142000 off 31000 size 3000 virt 2c96 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section /67 at 0x145000 off 34000 size 1000 virt 13e flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section /78 at 0x146000 off 35000 size 4000 virt 3bf7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\start.exe" section /89 at 0x14a000 off 39000 size 1000 virt 7a8 flags 42000040
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\ntdll.dll" at 0x7bcf0000-0x7bfee000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section .text at 0x7bcf1000 off 1000 size 6e000 virt 6d6d0 flags 60000020
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section .data at 0x7bd5f000 off 6f000 size 1000 virt 9e0 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section .rodata at 0x7bd60000 off 70000 size 3000 virt 2204 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section .rdata at 0x7bd63000 off 73000 size 14000 virt 130a4 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section /4 at 0x7bd77000 off 87000 size 19000 virt 189f8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section .bss at 0x7bd90000 off 0 size 0 virt 27a4 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section .edata at 0x7bd93000 off a0000 size b000 virt a5c8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section .idata at 0x7bd9e000 off ab000 size 1000 virt 14 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section .rsrc at 0x7bd9f000 off ac000 size 1000 virt 3ac flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section .reloc at 0x7bda0000 off ad000 size 5000 virt 4094 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section /14 at 0x7bda5000 off b2000 size 3000 virt 2ad0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section /29 at 0x7bda8000 off b5000 size 11c000 virt 11b3da flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section /41 at 0x7bec4000 off 1d1000 size 10000 virt ffb8 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section /55 at 0x7bed4000 off 1e1000 size 63000 virt 629d7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section /67 at 0x7bf37000 off 244000 size 6000 virt 56a4 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section /78 at 0x7bf3d000 off 24a000 size 9a000 virt 99c27 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ntdll.dll" section /89 at 0x7bfd7000 off 2e4000 size 17000 virt 16168 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\ntdll.dll" dynamic base 7bc00000 -> 7bcf0000 mapped at 0x7bcf0000
+0024:trace:module:load_apiset_dll loaded L"\\??\\C:\\windows\\system32\\apisetschema.dll" apiset at 0x261000
+0024:trace:module:perform_relocations relocating from 00400000-0043B000 to 00110000-0014B000
+0024:trace:module:build_module loaded L"\\??\\C:\\windows\\system32\\start.exe" 00281A90 00110000
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\kernel32.dll"
+0024:trace:module:get_load_order got hardcoded default for L"kernel32.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\kernel32.dll" at 0x7bb70000-0x7bcdf000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section .text at 0x7bb71000 off 1000 size 2e000 virt 2d10c flags 60000020
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section .data at 0x7bb9f000 off 2f000 size 1000 virt 1c0 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section .rodata at 0x7bba0000 off 30000 size 3000 virt 21c0 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section .rdata at 0x7bba3000 off 33000 size 3000 virt 2c20 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section /4 at 0x7bba6000 off 36000 size f000 virt e21c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section .bss at 0x7bbb5000 off 0 size 0 virt 160 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section .edata at 0x7bbb6000 off 45000 size c000 virt bc1c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section .idata at 0x7bbc2000 off 51000 size 8000 virt 7bb8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section .rsrc at 0x7bbca000 off 59000 size 9000 virt 8194 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section .reloc at 0x7bbd3000 off 62000 size 3000 virt 240c flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section /14 at 0x7bbd6000 off 65000 size 2000 virt 1218 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section /29 at 0x7bbd8000 off 67000 size 9f000 virt 9e340 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section /41 at 0x7bc77000 off 106000 size a000 virt 9ed4 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section /55 at 0x7bc81000 off 110000 size 22000 virt 21a3a flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section /67 at 0x7bca3000 off 132000 size 2000 virt 1ef9 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section /78 at 0x7bca5000 off 134000 size 31000 virt 30066 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernel32.dll" section /89 at 0x7bcd6000 off 165000 size 9000 virt 8110 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\kernel32.dll" dynamic base 7b800000 -> 7bb70000 mapped at 0x7bb70000
+0024:trace:module:load_dll looking for L"kernelbase.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\kernelbase.dll"
+0024:trace:module:get_load_order got hardcoded default for L"kernelbase.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\kernelbase.dll" at 0x7b600000-0x7bb51000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section .text at 0x7b601000 off 1000 size 86000 virt 85460 flags 60000020
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section .data at 0x7b687000 off 87000 size 2000 virt 1d24 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section .rodata at 0x7b689000 off 89000 size 2000 virt 1ee0 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section .rdata at 0x7b68b000 off 8b000 size 18000 virt 17dd0 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section /4 at 0x7b6a3000 off a3000 size 1a000 virt 19b7c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section .bss at 0x7b6bd000 off 0 size 0 virt 1da0 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section .edata at 0x7b6bf000 off bd000 size b000 virt aa88 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section .idata at 0x7b6ca000 off c8000 size 4000 virt 3a18 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section .rsrc at 0x7b6ce000 off cc000 size 1cd000 virt 1cc7bc flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section .reloc at 0x7b89b000 off 299000 size 6000 virt 5db4 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section /14 at 0x7b8a1000 off 29f000 size 3000 virt 2ed0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section /29 at 0x7b8a4000 off 2a2000 size 150000 virt 14f134 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section /41 at 0x7b9f4000 off 3f2000 size a000 virt 9537 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section /55 at 0x7b9fe000 off 3fc000 size 7b000 virt 7a3bf flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section /67 at 0x7ba79000 off 477000 size 4000 virt 3963 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section /78 at 0x7ba7d000 off 47b000 size b5000 virt b4558 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\kernelbase.dll" section /89 at 0x7bb32000 off 530000 size 1f000 virt 1eb60 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\kernelbase.dll" dynamic base 7b000000 -> 7b600000 mapped at 0x7b600000
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=2
+0024:trace:module:build_module loaded L"\\??\\C:\\windows\\system32\\kernelbase.dll" 00281FB8 7B600000
+0024:trace:module:load_dll Loaded module L"\\??\\C:\\windows\\system32\\kernelbase.dll" at 7B600000
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=3
+0024:trace:module:build_module loaded L"\\??\\C:\\windows\\system32\\kernel32.dll" 00281DE0 7BB70000
+0024:trace:module:load_dll Loaded module L"\\??\\C:\\windows\\system32\\kernel32.dll" at 7BB70000
+0024:trace:module:needs_elevation image requested run level 0
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=2
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=4
+0024:trace:module:load_dll looking for L"shell32.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\shell32.dll"
+0024:trace:module:get_load_order got hardcoded default for L"shell32.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\shell32.dll" at 0x7a930000-0x7b5e3000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section .text at 0x7a931000 off 1000 size 90000 virt 8f818 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section .data at 0x7a9c1000 off 91000 size 1000 virt e00 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section .rodata at 0x7a9c2000 off 92000 size 2000 virt 19b0 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section .rdata at 0x7a9c4000 off 94000 size 2c000 virt 2b07c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section /4 at 0x7a9f0000 off c0000 size 19000 virt 18c48 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section .bss at 0x7aa09000 off 0 size 0 virt 3c4 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section .edata at 0x7aa0a000 off d9000 size 4000 virt 38f8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section .idata at 0x7aa0e000 off dd000 size 4000 virt 363c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section .rsrc at 0x7aa12000 off e1000 size 840000 virt 83f2ac flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section .reloc at 0x7b252000 off 921000 size a000 virt 9bf8 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section /14 at 0x7b25c000 off 92b000 size 5000 virt 41c0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section /29 at 0x7b261000 off 930000 size 212000 virt 211901 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section /41 at 0x7b473000 off b42000 size 16000 virt 15e0f flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section /55 at 0x7b489000 off b58000 size 76000 virt 75583 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section /67 at 0x7b4ff000 off bce000 size b000 virt a591 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section /78 at 0x7b50a000 off bd9000 size bd000 virt bce5b flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shell32.dll" section /89 at 0x7b5c7000 off c96000 size 1c000 virt 1b660 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\shell32.dll" dynamic base 10000000 -> 7a930000 mapped at 0x7a930000
+0024:trace:module:load_dll looking for L"advapi32.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\advapi32.dll"
+0024:trace:module:get_load_order got hardcoded default for L"advapi32.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\advapi32.dll" at 0x7a830000-0x7a91f000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section .text at 0x7a831000 off 1000 size 23000 virt 2280c flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section .data at 0x7a854000 off 24000 size 1000 virt 19c flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section .rodata at 0x7a855000 off 25000 size 1000 virt f24 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section .rdata at 0x7a856000 off 26000 size 6000 virt 55a0 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section /4 at 0x7a85c000 off 2c000 size 9000 virt 8534 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section .bss at 0x7a865000 off 0 size 0 virt 1900 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section .edata at 0x7a867000 off 35000 size 5000 virt 46f4 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section .idata at 0x7a86c000 off 3a000 size 3000 virt 27a4 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section .rsrc at 0x7a86f000 off 3d000 size 1000 virt 3c8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section .reloc at 0x7a870000 off 3e000 size 2000 virt 1cd0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section /14 at 0x7a872000 off 40000 size 1000 virt e38 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section /29 at 0x7a873000 off 41000 size 5b000 virt 5a413 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section /41 at 0x7a8ce000 off 9c000 size 6000 virt 53a8 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section /55 at 0x7a8d4000 off a2000 size 1b000 virt 1a5ee flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section /67 at 0x7a8ef000 off bd000 size 2000 virt 165c flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section /78 at 0x7a8f1000 off bf000 size 29000 virt 28a99 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\advapi32.dll" section /89 at 0x7a91a000 off e8000 size 5000 virt 45c0 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\advapi32.dll" dynamic base 10000000 -> 7a830000 mapped at 0x7a830000
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=3
+0024:trace:module:load_dll looking for L"kernelbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernelbase.dll" for L"kernelbase.dll" at 7B600000, count=2
+0024:trace:module:load_dll looking for L"msvcrt.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\msvcrt.dll"
+0024:trace:module:get_load_order got hardcoded default for L"msvcrt.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\msvcrt.dll" at 0x7a550000-0x7a815000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section .text at 0x7a551000 off 1000 size 7b000 virt 7aa60 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section .data at 0x7a5cc000 off 7c000 size 2000 virt 1224 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section .rodata at 0x7a5ce000 off 7e000 size 2000 virt 16f4 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section .rdata at 0x7a5d0000 off 80000 size c000 virt b0a4 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section /4 at 0x7a5dc000 off 8c000 size 1a000 virt 19d0c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section .bss at 0x7a5f6000 off 0 size 0 virt 14a0 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section .edata at 0x7a5f8000 off a6000 size 7000 virt 6afc flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section .idata at 0x7a5ff000 off ad000 size 2000 virt 11f8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section .rsrc at 0x7a601000 off af000 size 1000 virt 398 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section .reloc at 0x7a602000 off b0000 size 5000 virt 49e8 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section /14 at 0x7a607000 off b5000 size 4000 virt 37c0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section /29 at 0x7a60b000 off b9000 size ca000 virt c9d7b flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section /41 at 0x7a6d5000 off 183000 size f000 virt e260 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section /55 at 0x7a6e4000 off 192000 size 6d000 virt 6c704 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section /67 at 0x7a751000 off 1ff000 size 2000 virt 17df flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section /78 at 0x7a753000 off 201000 size ac000 virt ab5ce flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\msvcrt.dll" section /89 at 0x7a7ff000 off 2ad000 size 16000 virt 153c8 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\msvcrt.dll" dynamic base 10000000 -> 7a550000 mapped at 0x7a550000
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=4
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=5
+0024:trace:module:build_module loaded L"\\??\\C:\\windows\\system32\\msvcrt.dll" 00282418 7A550000
+0024:trace:module:load_dll Loaded module L"\\??\\C:\\windows\\system32\\msvcrt.dll" at 7A550000
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=6
+0024:trace:module:load_dll looking for L"sechost.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\sechost.dll"
+0024:trace:module:get_load_order got hardcoded default for L"sechost.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\sechost.dll" at 0x7a4d0000-0x7a540000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section .text at 0x7a4d1000 off 1000 size e000 virt d010 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section .data at 0x7a4df000 off f000 size 1000 virt 150 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section .rodata at 0x7a4e0000 off 10000 size 1000 virt fcc flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section .rdata at 0x7a4e1000 off 11000 size 5000 virt 41d4 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section /4 at 0x7a4e6000 off 16000 size 4000 virt 302c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section .bss at 0x7a4ea000 off 0 size 0 virt c0 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section .edata at 0x7a4eb000 off 1a000 size 2000 virt 1e58 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section .idata at 0x7a4ed000 off 1c000 size 1000 virt a74 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section .reloc at 0x7a4ee000 off 1d000 size 1000 virt d64 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section /14 at 0x7a4ef000 off 1e000 size 1000 virt 708 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section /29 at 0x7a4f0000 off 1f000 size 2b000 virt 2aebc flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section /41 at 0x7a51b000 off 4a000 size 3000 virt 28ca flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section /55 at 0x7a51e000 off 4d000 size c000 virt bd63 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section /67 at 0x7a52a000 off 59000 size 1000 virt e21 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section /78 at 0x7a52b000 off 5a000 size 12000 virt 11933 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\sechost.dll" section /89 at 0x7a53d000 off 6c000 size 3000 virt 2610 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\sechost.dll" dynamic base 10000000 -> 7a4d0000 mapped at 0x7a4d0000
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=5
+0024:trace:module:load_dll looking for L"kernelbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernelbase.dll" for L"kernelbase.dll" at 7B600000, count=3
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=7
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\ucrtbase.dll"
+0024:trace:module:get_load_order got hardcoded default for L"ucrtbase.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\ucrtbase.dll" at 0x7a180000-0x7a4b7000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section .text at 0x7a181000 off 1000 size 92000 virt 91de0 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section .data at 0x7a213000 off 93000 size 2000 virt 13e8 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section .rodata at 0x7a215000 off 95000 size 4000 virt 36dc flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section .rdata at 0x7a219000 off 99000 size e000 virt da7c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section /4 at 0x7a227000 off a7000 size 26000 virt 2574c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section .bss at 0x7a24d000 off 0 size 0 virt 18c4 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section .edata at 0x7a24f000 off cd000 size e000 virt dd90 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section .idata at 0x7a25d000 off db000 size 2000 virt 1334 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section .rsrc at 0x7a25f000 off dd000 size 1000 virt 3c8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section .reloc at 0x7a260000 off de000 size 6000 virt 5e5c flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section /14 at 0x7a266000 off e4000 size 5000 virt 4540 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section /29 at 0x7a26b000 off e9000 size eb000 virt eaa3f flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section /41 at 0x7a356000 off 1d4000 size 13000 virt 12f30 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section /55 at 0x7a369000 off 1e7000 size 79000 virt 78b6a flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section /67 at 0x7a3e2000 off 260000 size 2000 virt 1a58 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section /78 at 0x7a3e4000 off 262000 size bc000 virt bbfbf flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\ucrtbase.dll" section /89 at 0x7a4a0000 off 31e000 size 17000 virt 16538 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\ucrtbase.dll" dynamic base 10000000 -> 7a180000 mapped at 0x7a180000
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=6
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=8
+0024:trace:module:build_module loaded L"\\??\\C:\\windows\\system32\\ucrtbase.dll" 002808A8 7A180000
+0024:trace:module:load_dll Loaded module L"\\??\\C:\\windows\\system32\\ucrtbase.dll" at 7A180000
+0024:trace:module:build_module loaded L"\\??\\C:\\windows\\system32\\sechost.dll" 002824D8 7A4D0000
+0024:trace:module:load_dll Loaded module L"\\??\\C:\\windows\\system32\\sechost.dll" at 7A4D0000
+0024:trace:module:build_module loaded L"\\??\\C:\\windows\\system32\\advapi32.dll" 00282250 7A830000
+0024:trace:module:load_dll Loaded module L"\\??\\C:\\windows\\system32\\advapi32.dll" at 7A830000
+0024:trace:module:load_dll looking for L"gdi32.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\gdi32.dll"
+0024:trace:module:get_load_order got hardcoded default for L"gdi32.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\gdi32.dll" at 0x79f20000-0x7a168000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .text at 0x79f21000 off 1000 size 50000 virt 4ff68 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .data at 0x79f71000 off 51000 size 1000 virt 744 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .rodata at 0x79f72000 off 52000 size 1000 virt f1c flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .rdata at 0x79f73000 off 53000 size 17000 virt 16768 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /4 at 0x79f8a000 off 6a000 size d000 virt cb98 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .bss at 0x79f97000 off 0 size 0 virt e0 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .edata at 0x79f98000 off 77000 size 4000 virt 3d3c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .idata at 0x79f9c000 off 7b000 size 3000 virt 2044 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .rsrc at 0x79f9f000 off 7e000 size 5000 virt 4424 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .reloc at 0x79fa4000 off 83000 size 4000 virt 35d0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /14 at 0x79fa8000 off 87000 size 2000 virt 1a18 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /29 at 0x79faa000 off 89000 size d8000 virt d7c57 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /41 at 0x7a082000 off 161000 size 8000 virt 7780 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /55 at 0x7a08a000 off 169000 size 4c000 virt 4bad7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /67 at 0x7a0d6000 off 1b5000 size 4000 virt 33f0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /78 at 0x7a0da000 off 1b9000 size 7a000 virt 792a7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /89 at 0x7a154000 off 233000 size 14000 virt 131d8 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\gdi32.dll" dynamic base 10000000 -> 79f20000 mapped at 0x79f20000
+0024:trace:module:load_dll looking for L"advapi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\advapi32.dll" for L"advapi32.dll" at 7A830000, count=2
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=7
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=9
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=2
+0024:trace:module:load_dll looking for L"user32.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\user32.dll"
+0024:trace:module:get_load_order got hardcoded default for L"user32.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\user32.dll" at 0x79a30000-0x79f04000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .text at 0x79a31000 off 1000 size 8f000 virt 8e480 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .data at 0x79ac0000 off 90000 size 1000 virt 668 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rodata at 0x79ac1000 off 91000 size 2000 virt 1664 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rdata at 0x79ac3000 off 93000 size 1c000 virt 1bbec flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /4 at 0x79adf000 off af000 size 19000 virt 184c8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .bss at 0x79af8000 off 0 size 0 virt 180 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .edata at 0x79af9000 off c8000 size 6000 virt 5b18 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .idata at 0x79aff000 off ce000 size 5000 virt 4704 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rsrc at 0x79b04000 off d3000 size e7000 virt e6e58 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .reloc at 0x79beb000 off 1ba000 size 7000 virt 62e0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /14 at 0x79bf2000 off 1c1000 size 4000 virt 35d8 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /29 at 0x79bf6000 off 1c5000 size 1ae000 virt 1ad752 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /41 at 0x79da4000 off 373000 size 16000 virt 15412 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /55 at 0x79dba000 off 389000 size 73000 virt 72e98 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /67 at 0x79e2d000 off 3fc000 size 7000 virt 6a03 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /78 at 0x79e34000 off 403000 size b8000 virt b7af7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /89 at 0x79eec000 off 4bb000 size 18000 virt 17300 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\user32.dll" dynamic base 10000000 -> 79a30000 mapped at 0x79a30000
+0024:trace:module:load_dll looking for L"zlib1.dll" in (null)
+0024:warn:module:load_dll Failed to load module L"zlib1.dll"; status=c0000135
+0024:err:module:import_dll Library zlib1.dll (which is needed by L"C:\\windows\\system32\\user32.dll") not found
+0024:trace:module:load_dll looking for L"advapi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\advapi32.dll" for L"advapi32.dll" at 7A830000, count=3
+0024:trace:module:load_dll looking for L"gdi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\gdi32.dll" for L"gdi32.dll" at 79F20000, count=2
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=8
+0024:trace:module:load_dll looking for L"kernelbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernelbase.dll" for L"kernelbase.dll" at 7B600000, count=4
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=10
+0024:trace:module:load_dll looking for L"sechost.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\sechost.dll" for L"sechost.dll" at 7A4D0000, count=2
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=3
+0024:trace:module:load_dll looking for L"win32u.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\win32u.dll"
+0024:trace:module:get_load_order got hardcoded default for L"win32u.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\win32u.dll" at 0x799e0000-0x79a20000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section .text at 0x799e1000 off 1000 size e000 virt ddf0 flags 60000020
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section .data at 0x799ef000 off f000 size 1000 virt 20 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section .rodata at 0x799f0000 off 10000 size a000 virt 95b4 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section .rdata at 0x799fa000 off 1a000 size 1000 virt ac flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section /4 at 0x799fb000 off 1b000 size b000 virt a8e4 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section .bss at 0x79a06000 off 0 size 0 virt 10 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section .edata at 0x79a07000 off 26000 size e000 virt de88 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section .idata at 0x79a15000 off 34000 size 1000 virt fc flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section .reloc at 0x79a16000 off 35000 size 2000 virt 18d0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section /14 at 0x79a18000 off 37000 size 1000 virt 78 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section /29 at 0x79a19000 off 38000 size 3000 virt 222d flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section /41 at 0x79a1c000 off 3b000 size 1000 virt 63f flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section /55 at 0x79a1d000 off 3c000 size 1000 virt 397 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section /67 at 0x79a1e000 off 3d000 size 1000 virt 140 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\win32u.dll" section /78 at 0x79a1f000 off 3e000 size 1000 virt 78 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\win32u.dll" dynamic base 10000000 -> 799e0000 mapped at 0x799e0000
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=11
+0024:trace:module:build_module loaded L"\\??\\C:\\windows\\system32\\win32u.dll" 00280D10 799E0000
+0024:trace:module:load_dll Loaded module L"\\??\\C:\\windows\\system32\\win32u.dll" at 799E0000
+0024:warn:module:load_dll Failed to load module L"user32.dll"; status=c0000135
+0024:err:module:import_dll Library user32.dll (which is needed by L"C:\\windows\\system32\\gdi32.dll") not found
+0024:trace:module:load_dll looking for L"win32u.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\win32u.dll" for L"win32u.dll" at 799E0000, count=2
+0024:warn:module:load_dll Failed to load module L"gdi32.dll"; status=c0000135
+0024:err:module:import_dll Library gdi32.dll (which is needed by L"C:\\windows\\system32\\shell32.dll") not found
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=9
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=12
+0024:trace:module:load_dll looking for L"shlwapi.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\shlwapi.dll"
+0024:trace:module:get_load_order got hardcoded default for L"shlwapi.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\shlwapi.dll" at 0x798e0000-0x799ca000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section .text at 0x798e1000 off 1000 size 1d000 virt 1c7e0 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section .data at 0x798fe000 off 1e000 size 1000 virt 32c flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section .rodata at 0x798ff000 off 1f000 size 2000 virt 19d8 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section .rdata at 0x79901000 off 21000 size 10000 virt f640 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section /4 at 0x79911000 off 31000 size 9000 virt 8ae4 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section .bss at 0x7991a000 off 0 size 0 virt 100 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section .edata at 0x7991b000 off 3a000 size 5000 virt 4058 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section .idata at 0x79920000 off 3f000 size 4000 virt 331c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section .rsrc at 0x79924000 off 43000 size 6000 virt 5064 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section .reloc at 0x7992a000 off 49000 size 2000 virt 1a84 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section /14 at 0x7992c000 off 4b000 size 1000 virt d68 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section /29 at 0x7992d000 off 4c000 size 61000 virt 60b5a flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section /41 at 0x7998e000 off ad000 size 6000 virt 527e flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section /55 at 0x79994000 off b3000 size 13000 virt 12fea flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section /67 at 0x799a7000 off c6000 size 2000 virt 1228 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section /78 at 0x799a9000 off c8000 size 1d000 virt 1cd4e flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shlwapi.dll" section /89 at 0x799c6000 off e5000 size 4000 virt 3410 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\shlwapi.dll" dynamic base 10000000 -> 798e0000 mapped at 0x798e0000
+0024:trace:module:load_dll looking for L"advapi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\advapi32.dll" for L"advapi32.dll" at 7A830000, count=4
+0024:trace:module:load_dll looking for L"gdi32.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\gdi32.dll"
+0024:trace:module:get_load_order got hardcoded default for L"gdi32.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\gdi32.dll" at 0x3f8b0000-0x3faf8000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .text at 0x3f8b1000 off 1000 size 50000 virt 4ff68 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .data at 0x3f901000 off 51000 size 1000 virt 744 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .rodata at 0x3f902000 off 52000 size 1000 virt f1c flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .rdata at 0x3f903000 off 53000 size 17000 virt 16768 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /4 at 0x3f91a000 off 6a000 size d000 virt cb98 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .bss at 0x3f927000 off 0 size 0 virt e0 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .edata at 0x3f928000 off 77000 size 4000 virt 3d3c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .idata at 0x3f92c000 off 7b000 size 3000 virt 2044 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .rsrc at 0x3f92f000 off 7e000 size 5000 virt 4424 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .reloc at 0x3f934000 off 83000 size 4000 virt 35d0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /14 at 0x3f938000 off 87000 size 2000 virt 1a18 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /29 at 0x3f93a000 off 89000 size d8000 virt d7c57 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /41 at 0x3fa12000 off 161000 size 8000 virt 7780 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /55 at 0x3fa1a000 off 169000 size 4c000 virt 4bad7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /67 at 0x3fa66000 off 1b5000 size 4000 virt 33f0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /78 at 0x3fa6a000 off 1b9000 size 7a000 virt 792a7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /89 at 0x3fae4000 off 233000 size 14000 virt 131d8 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\gdi32.dll" dynamic base 10000000 -> 79f20000 mapped at 0x3f8b0000
+0024:trace:module:perform_relocations relocating from 79F20000-7A168000 to 3F8B0000-3FAF8000
+0024:trace:module:load_dll looking for L"advapi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\advapi32.dll" for L"advapi32.dll" at 7A830000, count=5
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=10
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=13
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=4
+0024:trace:module:load_dll looking for L"user32.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\user32.dll"
+0024:trace:module:get_load_order got hardcoded default for L"user32.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\user32.dll" at 0x3f3d0000-0x3f8a4000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .text at 0x3f3d1000 off 1000 size 8f000 virt 8e480 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .data at 0x3f460000 off 90000 size 1000 virt 668 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rodata at 0x3f461000 off 91000 size 2000 virt 1664 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rdata at 0x3f463000 off 93000 size 1c000 virt 1bbec flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /4 at 0x3f47f000 off af000 size 19000 virt 184c8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .bss at 0x3f498000 off 0 size 0 virt 180 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .edata at 0x3f499000 off c8000 size 6000 virt 5b18 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .idata at 0x3f49f000 off ce000 size 5000 virt 4704 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rsrc at 0x3f4a4000 off d3000 size e7000 virt e6e58 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .reloc at 0x3f58b000 off 1ba000 size 7000 virt 62e0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /14 at 0x3f592000 off 1c1000 size 4000 virt 35d8 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /29 at 0x3f596000 off 1c5000 size 1ae000 virt 1ad752 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /41 at 0x3f744000 off 373000 size 16000 virt 15412 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /55 at 0x3f75a000 off 389000 size 73000 virt 72e98 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /67 at 0x3f7cd000 off 3fc000 size 7000 virt 6a03 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /78 at 0x3f7d4000 off 403000 size b8000 virt b7af7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /89 at 0x3f88c000 off 4bb000 size 18000 virt 17300 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\user32.dll" dynamic base 10000000 -> 79a30000 mapped at 0x3f3d0000
+0024:trace:module:perform_relocations relocating from 79A30000-79F04000 to 3F3D0000-3F8A4000
+0024:trace:module:load_dll looking for L"zlib1.dll" in (null)
+0024:warn:module:load_dll Failed to load module L"zlib1.dll"; status=c0000135
+0024:err:module:import_dll Library zlib1.dll (which is needed by L"C:\\windows\\system32\\user32.dll") not found
+0024:trace:module:load_dll looking for L"advapi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\advapi32.dll" for L"advapi32.dll" at 7A830000, count=6
+0024:trace:module:load_dll looking for L"gdi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\gdi32.dll" for L"gdi32.dll" at 3F8B0000, count=2
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=11
+0024:trace:module:load_dll looking for L"kernelbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernelbase.dll" for L"kernelbase.dll" at 7B600000, count=5
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=14
+0024:trace:module:load_dll looking for L"sechost.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\sechost.dll" for L"sechost.dll" at 7A4D0000, count=3
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=5
+0024:trace:module:load_dll looking for L"win32u.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\win32u.dll" for L"win32u.dll" at 799E0000, count=3
+0024:warn:module:load_dll Failed to load module L"user32.dll"; status=c0000135
+0024:err:module:import_dll Library user32.dll (which is needed by L"C:\\windows\\system32\\gdi32.dll") not found
+0024:trace:module:load_dll looking for L"win32u.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\win32u.dll" for L"win32u.dll" at 799E0000, count=4
+0024:warn:module:load_dll Failed to load module L"gdi32.dll"; status=c0000135
+0024:err:module:import_dll Library gdi32.dll (which is needed by L"C:\\windows\\system32\\shlwapi.dll") not found
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=12
+0024:trace:module:load_dll looking for L"kernelbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernelbase.dll" for L"kernelbase.dll" at 7B600000, count=6
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=15
+0024:trace:module:load_dll looking for L"shcore.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\shcore.dll"
+0024:trace:module:get_load_order got hardcoded default for L"shcore.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\shcore.dll" at 0x79880000-0x798c5000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section .text at 0x79881000 off 1000 size a000 virt 92f0 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section .data at 0x7988b000 off b000 size 1000 virt e0 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section .rodata at 0x7988c000 off c000 size 2000 virt 1018 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section .rdata at 0x7988e000 off e000 size 3000 virt 2230 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section /4 at 0x79891000 off 11000 size 3000 virt 28b0 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section .bss at 0x79894000 off 0 size 0 virt c0 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section .edata at 0x79895000 off 14000 size 1000 virt d24 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section .idata at 0x79896000 off 15000 size 1000 virt 924 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section .reloc at 0x79897000 off 16000 size 1000 virt 9e4 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section /14 at 0x79898000 off 17000 size 1000 virt 458 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section /29 at 0x79899000 off 18000 size 16000 virt 1513e flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section /41 at 0x798af000 off 2e000 size 2000 virt 1110 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section /55 at 0x798b1000 off 30000 size 7000 virt 647e flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section /67 at 0x798b8000 off 37000 size 1000 virt 350 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section /78 at 0x798b9000 off 38000 size a000 virt 9eda flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\shcore.dll" section /89 at 0x798c3000 off 42000 size 2000 virt 1090 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\shcore.dll" dynamic base 10000000 -> 79880000 mapped at 0x79880000
+0024:trace:module:load_dll looking for L"advapi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\advapi32.dll" for L"advapi32.dll" at 7A830000, count=7
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=13
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=16
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=6
+0024:trace:module:build_module loaded L"\\??\\C:\\windows\\system32\\shcore.dll" 00281220 79880000
+0024:trace:module:load_dll Loaded module L"\\??\\C:\\windows\\system32\\shcore.dll" at 79880000
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=7
+0024:trace:module:load_dll looking for L"user32.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\user32.dll"
+0024:trace:module:get_load_order got hardcoded default for L"user32.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\user32.dll" at 0x3eef0000-0x3f3c4000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .text at 0x3eef1000 off 1000 size 8f000 virt 8e480 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .data at 0x3ef80000 off 90000 size 1000 virt 668 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rodata at 0x3ef81000 off 91000 size 2000 virt 1664 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rdata at 0x3ef83000 off 93000 size 1c000 virt 1bbec flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /4 at 0x3ef9f000 off af000 size 19000 virt 184c8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .bss at 0x3efb8000 off 0 size 0 virt 180 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .edata at 0x3efb9000 off c8000 size 6000 virt 5b18 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .idata at 0x3efbf000 off ce000 size 5000 virt 4704 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rsrc at 0x3efc4000 off d3000 size e7000 virt e6e58 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .reloc at 0x3f0ab000 off 1ba000 size 7000 virt 62e0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /14 at 0x3f0b2000 off 1c1000 size 4000 virt 35d8 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /29 at 0x3f0b6000 off 1c5000 size 1ae000 virt 1ad752 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /41 at 0x3f264000 off 373000 size 16000 virt 15412 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /55 at 0x3f27a000 off 389000 size 73000 virt 72e98 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /67 at 0x3f2ed000 off 3fc000 size 7000 virt 6a03 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /78 at 0x3f2f4000 off 403000 size b8000 virt b7af7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /89 at 0x3f3ac000 off 4bb000 size 18000 virt 17300 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\user32.dll" dynamic base 10000000 -> 79a30000 mapped at 0x3eef0000
+0024:trace:module:perform_relocations relocating from 79A30000-79F04000 to 3EEF0000-3F3C4000
+0024:trace:module:load_dll looking for L"zlib1.dll" in (null)
+0024:warn:module:load_dll Failed to load module L"zlib1.dll"; status=c0000135
+0024:err:module:import_dll Library zlib1.dll (which is needed by L"C:\\windows\\system32\\user32.dll") not found
+0024:trace:module:load_dll looking for L"advapi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\advapi32.dll" for L"advapi32.dll" at 7A830000, count=8
+0024:trace:module:load_dll looking for L"gdi32.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\gdi32.dll"
+0024:trace:module:get_load_order got hardcoded default for L"gdi32.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\gdi32.dll" at 0x3eca0000-0x3eee8000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .text at 0x3eca1000 off 1000 size 50000 virt 4ff68 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .data at 0x3ecf1000 off 51000 size 1000 virt 744 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .rodata at 0x3ecf2000 off 52000 size 1000 virt f1c flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .rdata at 0x3ecf3000 off 53000 size 17000 virt 16768 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /4 at 0x3ed0a000 off 6a000 size d000 virt cb98 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .bss at 0x3ed17000 off 0 size 0 virt e0 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .edata at 0x3ed18000 off 77000 size 4000 virt 3d3c flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .idata at 0x3ed1c000 off 7b000 size 3000 virt 2044 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .rsrc at 0x3ed1f000 off 7e000 size 5000 virt 4424 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section .reloc at 0x3ed24000 off 83000 size 4000 virt 35d0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /14 at 0x3ed28000 off 87000 size 2000 virt 1a18 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /29 at 0x3ed2a000 off 89000 size d8000 virt d7c57 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /41 at 0x3ee02000 off 161000 size 8000 virt 7780 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /55 at 0x3ee0a000 off 169000 size 4c000 virt 4bad7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /67 at 0x3ee56000 off 1b5000 size 4000 virt 33f0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /78 at 0x3ee5a000 off 1b9000 size 7a000 virt 792a7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\gdi32.dll" section /89 at 0x3eed4000 off 233000 size 14000 virt 131d8 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\gdi32.dll" dynamic base 10000000 -> 79f20000 mapped at 0x3eca0000
+0024:trace:module:perform_relocations relocating from 79F20000-7A168000 to 3ECA0000-3EEE8000
+0024:trace:module:load_dll looking for L"advapi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\advapi32.dll" for L"advapi32.dll" at 7A830000, count=9
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=14
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=17
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=8
+0024:trace:module:load_dll looking for L"user32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\user32.dll" for L"user32.dll" at 3EEF0000, count=2
+0024:trace:module:load_dll looking for L"win32u.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\win32u.dll" for L"win32u.dll" at 799E0000, count=5
+0024:trace:module:build_module loaded L"\\??\\C:\\windows\\system32\\gdi32.dll" 00284238 3ECA0000
+0024:trace:module:load_dll Loaded module L"\\??\\C:\\windows\\system32\\gdi32.dll" at 3ECA0000
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=15
+0024:trace:module:load_dll looking for L"kernelbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernelbase.dll" for L"kernelbase.dll" at 7B600000, count=7
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=18
+0024:trace:module:load_dll looking for L"sechost.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\sechost.dll" for L"sechost.dll" at 7A4D0000, count=4
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=9
+0024:trace:module:load_dll looking for L"win32u.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\win32u.dll" for L"win32u.dll" at 799E0000, count=6
+0024:warn:module:load_dll Failed to load module L"user32.dll"; status=c0000135
+0024:err:module:import_dll Library user32.dll (which is needed by L"C:\\windows\\system32\\shlwapi.dll") not found
+0024:warn:module:load_dll Failed to load module L"shlwapi.dll"; status=c0000135
+0024:err:module:import_dll Library shlwapi.dll (which is needed by L"C:\\windows\\system32\\shell32.dll") not found
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=10
+0024:trace:module:load_dll looking for L"user32.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\user32.dll"
+0024:trace:module:get_load_order got hardcoded default for L"user32.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\user32.dll" at 0x3e7c0000-0x3ec94000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .text at 0x3e7c1000 off 1000 size 8f000 virt 8e480 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .data at 0x3e850000 off 90000 size 1000 virt 668 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rodata at 0x3e851000 off 91000 size 2000 virt 1664 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rdata at 0x3e853000 off 93000 size 1c000 virt 1bbec flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /4 at 0x3e86f000 off af000 size 19000 virt 184c8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .bss at 0x3e888000 off 0 size 0 virt 180 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .edata at 0x3e889000 off c8000 size 6000 virt 5b18 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .idata at 0x3e88f000 off ce000 size 5000 virt 4704 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rsrc at 0x3e894000 off d3000 size e7000 virt e6e58 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .reloc at 0x3e97b000 off 1ba000 size 7000 virt 62e0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /14 at 0x3e982000 off 1c1000 size 4000 virt 35d8 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /29 at 0x3e986000 off 1c5000 size 1ae000 virt 1ad752 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /41 at 0x3eb34000 off 373000 size 16000 virt 15412 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /55 at 0x3eb4a000 off 389000 size 73000 virt 72e98 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /67 at 0x3ebbd000 off 3fc000 size 7000 virt 6a03 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /78 at 0x3ebc4000 off 403000 size b8000 virt b7af7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /89 at 0x3ec7c000 off 4bb000 size 18000 virt 17300 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\user32.dll" dynamic base 10000000 -> 79a30000 mapped at 0x3e7c0000
+0024:trace:module:perform_relocations relocating from 79A30000-79F04000 to 3E7C0000-3EC94000
+0024:trace:module:load_dll looking for L"zlib1.dll" in (null)
+0024:warn:module:load_dll Failed to load module L"zlib1.dll"; status=c0000135
+0024:err:module:import_dll Library zlib1.dll (which is needed by L"C:\\windows\\system32\\user32.dll") not found
+0024:trace:module:load_dll looking for L"advapi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\advapi32.dll" for L"advapi32.dll" at 7A830000, count=10
+0024:trace:module:load_dll looking for L"gdi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\gdi32.dll" for L"gdi32.dll" at 3ECA0000, count=2
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=16
+0024:trace:module:load_dll looking for L"kernelbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernelbase.dll" for L"kernelbase.dll" at 7B600000, count=8
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=19
+0024:trace:module:load_dll looking for L"sechost.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\sechost.dll" for L"sechost.dll" at 7A4D0000, count=5
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=11
+0024:trace:module:load_dll looking for L"win32u.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\win32u.dll" for L"win32u.dll" at 799E0000, count=7
+0024:warn:module:load_dll Failed to load module L"user32.dll"; status=c0000135
+0024:err:module:import_dll Library user32.dll (which is needed by L"C:\\windows\\system32\\shell32.dll") not found
+0024:warn:module:load_dll Failed to load module L"shell32.dll"; status=c0000135
+0024:err:module:import_dll Library shell32.dll (which is needed by L"C:\\windows\\system32\\start.exe") not found
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=12
+0024:trace:module:load_dll looking for L"user32.dll" in (null)
+0024:trace:module:get_load_order looking for L"C:\\windows\\system32\\user32.dll"
+0024:trace:module:get_load_order got hardcoded default for L"user32.dll"
+0024:trace:module:map_image_into_view mapping PE file L"\\??\\C:\\windows\\system32\\user32.dll" at 0x3e2e0000-0x3e7b4000
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .text at 0x3e2e1000 off 1000 size 8f000 virt 8e480 flags 60000060
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .data at 0x3e370000 off 90000 size 1000 virt 668 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rodata at 0x3e371000 off 91000 size 2000 virt 1664 flags c0000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rdata at 0x3e373000 off 93000 size 1c000 virt 1bbec flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /4 at 0x3e38f000 off af000 size 19000 virt 184c8 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .bss at 0x3e3a8000 off 0 size 0 virt 180 flags c0000080
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .edata at 0x3e3a9000 off c8000 size 6000 virt 5b18 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .idata at 0x3e3af000 off ce000 size 5000 virt 4704 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .rsrc at 0x3e3b4000 off d3000 size e7000 virt e6e58 flags 40000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section .reloc at 0x3e49b000 off 1ba000 size 7000 virt 62e0 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /14 at 0x3e4a2000 off 1c1000 size 4000 virt 35d8 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /29 at 0x3e4a6000 off 1c5000 size 1ae000 virt 1ad752 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /41 at 0x3e654000 off 373000 size 16000 virt 15412 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /55 at 0x3e66a000 off 389000 size 73000 virt 72e98 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /67 at 0x3e6dd000 off 3fc000 size 7000 virt 6a03 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /78 at 0x3e6e4000 off 403000 size b8000 virt b7af7 flags 42000040
+0024:trace:module:map_image_into_view mapping L"\\??\\C:\\windows\\system32\\user32.dll" section /89 at 0x3e79c000 off 4bb000 size 18000 virt 17300 flags 42000040
+0024:trace:module:map_image_into_view relocating L"\\??\\C:\\windows\\system32\\user32.dll" dynamic base 10000000 -> 79a30000 mapped at 0x3e2e0000
+0024:trace:module:perform_relocations relocating from 79A30000-79F04000 to 3E2E0000-3E7B4000
+0024:trace:module:load_dll looking for L"zlib1.dll" in (null)
+0024:warn:module:load_dll Failed to load module L"zlib1.dll"; status=c0000135
+0024:err:module:import_dll Library zlib1.dll (which is needed by L"C:\\windows\\system32\\user32.dll") not found
+0024:trace:module:load_dll looking for L"advapi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\advapi32.dll" for L"advapi32.dll" at 7A830000, count=11
+0024:trace:module:load_dll looking for L"gdi32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\gdi32.dll" for L"gdi32.dll" at 3ECA0000, count=3
+0024:trace:module:load_dll looking for L"kernel32.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernel32.dll" for L"kernel32.dll" at 7BB70000, count=17
+0024:trace:module:load_dll looking for L"kernelbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\kernelbase.dll" for L"kernelbase.dll" at 7B600000, count=9
+0024:trace:module:load_dll looking for L"ntdll.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ntdll.dll" for L"ntdll.dll" at 7BCF0000, count=20
+0024:trace:module:load_dll looking for L"sechost.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\sechost.dll" for L"sechost.dll" at 7A4D0000, count=6
+0024:trace:module:load_dll looking for L"ucrtbase.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\ucrtbase.dll" for L"ucrtbase.dll" at 7A180000, count=13
+0024:trace:module:load_dll looking for L"win32u.dll" in (null)
+0024:trace:module:load_dll Found L"C:\\windows\\system32\\win32u.dll" for L"win32u.dll" at 799E0000, count=8
+0024:warn:module:load_dll Failed to load module L"user32.dll"; status=c0000135
+0024:err:module:import_dll Library user32.dll (which is needed by L"C:\\windows\\system32\\start.exe") not found
+0024:err:module:loader_init Importing dlls for L"C:\\windows\\system32\\start.exe" failed, status c0000135

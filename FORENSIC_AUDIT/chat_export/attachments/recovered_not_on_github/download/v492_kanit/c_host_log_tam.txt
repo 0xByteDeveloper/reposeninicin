@@ -1,0 +1,94 @@
+[HOST] =================================================
+[HOST]   MobWare D3D9 Host v1.0.1
+[HOST]   ImGui Menu Viewer / Render Capture Tool
+[HOST] =================================================
+[HOST] Config yuklendi. Pencere: 'Metin2' 1280x720
+[HOST] Bitis: 32-bit (x86) - Metin2/MobWare ile uyumlu
+[HOST] Pencere olusturuldu: 'Metin2' (class: 'Metin2Window') boyut: 1280x720
+[HOST] D3D9 cihaz olusturuldu. Device ptr: 0x00DAF2E0
+[HOST] Vtable kaydedildi. Adres: 0x00DB226C
+[HOST]   - Present  (index 17): 0x747D63E0
+[HOST]   - EndScene (index 42): 0x747546A0
+[HOST]   - BeginScene (index 41): 0x747545A0
+[HOST]   - Reset (index 16): 0x747D67C0
+[HOST] Baz moduller kaydedildi (42 modul).
+[HOST] BEKLEME MODU: Dosya dialogu acilmayacak.
+[HOST] MobWare loader'i calistir - DLL enjeksiyonu otomatik tespit edilecek.
+[HOST] (F10 ile istersen manuel DLL secabilirsin)
+[HOST] Render dongusu basladi. [F2=HookTara] [F10=DLL Yukle] [F11=Analiz] [F12=SS] [ESC=Cikis]
+[HOST] DLL enjeksiyon izleyici aktif - loader EXE kullanilirsa otomatik tespit edilir.
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 32.0  (160 frame / 5000 ms)
+[HOST] !!! YENI MODUL ENJEKTE EDILDI: kalkan_v491.dll
+[HOST] Enjekte DLL'in hook kurmasi bekleniyor...
+[HOST] =========== HOOK TARAMASI (VTable) ===========
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] FPS: 13.0  (65 frame / 5016 ms)
+[HOST] FPS: 32.1  (161 frame / 5016 ms)
+[HOST] !!! YENI MODUL ENJEKTE EDILDI: metin2-mobware-v3.dll
+[HOST] Enjekte DLL'in hook kurmasi bekleniyor...
+[HOST] =========== HOOK TARAMASI (VTable) ===========
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] !!! YENI MODUL ENJEKTE EDILDI: d3dx11_43.dll
+[HOST] Enjekte DLL'in hook kurmasi bekleniyor...
+[HOST] =========== HOOK TARAMASI (VTable) ===========
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] !!! YENI MODUL ENJEKTE EDILDI: d3d11.dll
+[HOST] Enjekte DLL'in hook kurmasi bekleniyor...
+[HOST] =========== HOOK TARAMASI (VTable) ===========
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] !!! YENI MODUL ENJEKTE EDILDI: ole32.dll
+[HOST] Enjekte DLL'in hook kurmasi bekleniyor...
+[HOST] =========== HOOK TARAMASI (VTable) ===========
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] !!! YENI MODUL ENJEKTE EDILDI: D3DCOMPILER_43.dll
+[HOST] Enjekte DLL'in hook kurmasi bekleniyor...
+[HOST] =========== HOOK TARAMASI (VTable) ===========
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] !!! YENI MODUL ENJEKTE EDILDI: dxgi.dll
+[HOST] Enjekte DLL'in hook kurmasi bekleniyor...
+[HOST] =========== HOOK TARAMASI (VTable) ===========
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] !!! YENI MODUL ENJEKTE EDILDI: WTSAPI32.dll
+[HOST] Enjekte DLL'in hook kurmasi bekleniyor...
+[HOST] =========== HOOK TARAMASI (VTable) ===========
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] FPS: 1.3  (35 frame / 26687 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 32.0  (160 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.5  (158 frame / 5016 ms)
+[HOST] FPS: 31.9  (160 frame / 5015 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.5  (158 frame / 5016 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.5  (158 frame / 5016 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.7  (159 frame / 5015 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.7  (159 frame / 5016 ms)
+[HOST] FPS: 31.4  (157 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.5  (158 frame / 5015 ms)
+[HOST] FPS: 31.5  (158 frame / 5016 ms)
+[HOST] FPS: 31.4  (157 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.4  (157 frame / 5000 ms)
+[HOST] FPS: 31.9  (160 frame / 5016 ms)
+[HOST] FPS: 31.4  (157 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)

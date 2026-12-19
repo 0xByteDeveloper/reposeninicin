@@ -1,0 +1,38 @@
+{
+ "tur": "V442 tamamlanma analizi (Katman 2 — Y375 etiketi) — kurtarma + b179/b180 turu",
+ "altyapi_kurtarmasi": {
+  "sorun": "sandbox geri-dönüşümü (8 Ara 23:22): work/binaries/ (4 DLL), scripts/v373_diff.py + 5 bağımlılık, .gh_token, SING kampanya süreçleri kayboldu",
+  "cozum": "V442-0: GitHub arşivinden (reposeninicin) 118 dosya kurtarıldı — DLLler (PARTIAL_REVERSED), emülatör (DEEPSCAN/emulator V429 kopyası — son arşivlenen), v43x betikleri, kampanya zinciri (v418_2c→v417_2a→v416_2b); v433_0_gerikurulum deterministik yeniden üretimle v414s3 dosyalarını kurdu (sha c7b759c8 V433 kaydıyla birebir); duman testi EP 0x1078777d birebir; SING kampanyası ckpt 301den + indirme turu 26 yeniden başlatıldı",
+  "kanit": "kurtarılan emülatörün doğruluğu ON ALTINCI tam-band çapası tarafından kanıtlandı: v442u1 [101.0M,117.219.784) = v441u1in TAMAMI 16.219.784 satır birebir"
+ },
+ "katman_2": {
+  "MOB": {
+   "V441": 100.0,
+   "V442": 100.0,
+   "kazanim": "b179-b192 ON DÖRT üç-eksen (yasa 192/192 · denklem 112/112 · zincir 85/85) + b193 zinciri · b179 komit ÖNCÜL BİREBİR (konum 117.628.586 + crc 0x9279017b — YEDİNCİ tur üst üste) · b180 TABAN ÖNCÜL BİREBİR (0x10b9262a — YEDİNCİ koşu-öncesi taban: b148,b152,b156,b160,b163,b173,b180) · ON ALTINCI tam-band çapa 16.219.784/16.219.784 (on birinci kez) · A-çizelge 61/61 (b133-b193) · RVA 14/14 (seri 52/52) · B-formül 30/30 (seri 200/200)"
+  },
+  "SING": {
+   "V441": 92.5,
+   "V442": 93.5,
+   "kazanim": "Q KAPALI FORMÜLÜ ÇÖZÜLDÜ: Q = gövde & ~in1 · bölge 0x10be9651-69un girdileri kanıtlandı: in2 = ~gövde (13/13 birebir) · in1 = P|δ · P⊆in1 (13/13) · δ⊆gövde (13/13) · P∩gövde=0 (13/13) · Q≤gövde yasası (V440, olasılık ~10⁻⁴¹) ARTIK TEOREM (bit-VE alt-kümesi) · bölge evrensel De Morgan ailesi (296/296: ~(in1|in2))"
+  },
+  "GENEL": {
+   "V441": 97.0,
+   "V442": 97.4,
+   "formul": "MOB×0.6 + SING×0.4",
+   "duzeltme": "olay-çapası karşılaştırma çifti v439dan beri stale (v438↔v437) idi — V442de düzeltildi; v441↔v440 geriye dönük 4/4 önek-birebir DOĞRULANDI (gizli sorun yoktu)"
+  }
+ },
+ "kalan_basliklar": [
+  "payload (post-OEP, host EXE) — indirme 26. tur sürüyor (429 deseni)",
+  "δnin kökeni: in1 = P|δde δ ⊆ gövde alt-maski — üretim noktası V443 hedefi (girdi yazarları: 0x106ba3c1/0x10bf9421/0x10718327 ailesi)",
+  "Q=0 kısa-yolu: b180/b185 (gövde 1/4 B) bölge eşleşmesi yok — trivial üretim yolu ayrı (V443 küçük not)",
+  "kampanya SING shard-0 sürüyor (301+/1303 birim · hit 0)"
+ ],
+ "v443_onerisi": [
+  "b193 komit testi (denklem 119.807.236 · gövde 29.110 · crc öngörüsü 0x4478552e — SEKİZİNCİ tur üst üste hedefi)",
+  "b194 TABAN ÖNCÜL testi (A=0x1737f034 ⊕ B=0x1757ae0c — v442u1 izinden @119.340.364 → 0x10605e38 — SEKİZİNCİ koşu-öncesi taban)",
+  "δ kökeni: in1 üretim zinciri (yazar EIPlerin girdi izi)",
+  "ON YEDİNCİ tam-band çapası (v443u1 ⊇ v442u1 — 18.780.000 satır)"
+ ]
+}

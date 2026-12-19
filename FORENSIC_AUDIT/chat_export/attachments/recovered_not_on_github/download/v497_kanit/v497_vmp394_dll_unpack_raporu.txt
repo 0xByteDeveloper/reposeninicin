@@ -1,0 +1,29 @@
+vmp394 v0.8.0 — UNPACK RAPORU
+============================================================
+girdi      : /home/z/my-project/work/mob497/mobware-external/metin2-mobware-v3.dll
+sha256     : 468d51a2f1c949198e96ad135844a8c1cdf58e467c72afaeb24f2e52b66d67bc
+boyut      : 3,571,712 bayt
+
+[TEŞHİS]   : PACKED — VMProtect 3.9.4 AİLESİ  (güven 4/5)
+  imzalar  : rsz0_deseni=✓ · lzma_props=✓ · ep_vm_akisinda=✓ · ad_ailesi=✗ · 32bit_dll=✓
+
+[LZMA]     : 5 akış · tablo 0x2e998a (rva yorumu) · props 0x26ffcc
+  akış     : src_rva 0x500b44 → dst 0x1000 · 445,952 bayt
+  akış     : src_rva 0x54c5e4 → dst 0x6e000 · 92,160 bayt
+  akış     : src_rva 0x4b88e1 → dst 0x85000 · 6,656 bayt
+  akış     : src_rva 0x4b8e13 → dst 0x88000 · 512 bayt
+  akış     : src_rva 0x27641a → dst 0x89000 · 1,624,576 bayt
+
+[BÖLÜM]    : 5 bölüm malzeleşti
+  .text     : rsz=0x6ce00 ham=0x368000
+  .rdata    : rsz=0x16800 ham=0x3d4e00
+  .data     : rsz=0x1a00 ham=0x3eb600
+  .fptable  : rsz=0x200 ham=0x3ed000
+  .kys0     : rsz=0x18ca00 ham=0x3ed200
+
+[IMPORT]   : mod A — akış-içi düzmetin
+  akış 0x85000: imagehlp.dll
+  IAT      : MOB tipi — kalıcı IAT yok, çağrı-başına çözümleme (tam inşa devirt hattı ister — V469+)
+
+[OEP]      : 1 aday — aile-bilinen değerle eşleşme YOK; EP yazımı için insan onayı gerekir (B6 adım 4)
+  adaylar  : ['0x3fb30']

@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Metin2 penceresine baktığımda şu an **hiçbir şey görünmüyor** — ekran tamamen düz, koyu lacivert/siyah renkte.\n\nDetaylı durum:\n\n**Metin2 penceresi:**\n- İçerik tamamen boş — siyah/lacivert düz ekran\n- **Cheat menü / ImGui panel yok** (Insert menüsü, sekme, checkbox, slider vb. hiçbir şey çizilmemiş)\n- **Menü düğmesi veya metin yok** (başlık, logo, \"Login\", sunucu listesi gibi hiçbir yazı görünmüyor)\n- Sadece Windows başlık çubuğu görünüyor: \"Metin2\" yazısı, sağ üstte simge durumuna küçült / ekranı kapla / kapat düğmeleri\n\n**Sahnenin geri kalanı:**\n- Sağda \"mobware_mt2\" adlı bir klasör penceresi açık (dosya listesi görünüyorsa da Metin2 penceresinin arkasında)\n- Sağ üst köşede başka bir pencere kenarı belli belirsiz görünüyor (büyük ihtimalle Visual Studio \"PowerS...\" dosyalarının bulunduğu Solution Explorer)\n- Masaüstünde ImGui ile ilgili bir klasör (\"ImguiDe...\") ve zb4x/mobware/deploy gibi klasörler var — cheat geliştirme ortamı olduğu belli\n\n**Yorum:**\nOyun ya hâlâ **yükleniyor/açılış aşamasında**, ya da ImGui paneliniz henüz **hook edilmemiş / render çağrısı yapılmamış**. Panel genelde Insert/Delete gibi bir tuşla açılıyorsa önce o tuşa basmak gerekebilir. Oyun tamamen açıldığında (login ekranı geldiğinde) ImGui panelin çizilip çizilmediğini tekrar kontrol etmek gerekir — şu anki karede hiçbir ImGui çizimi yok.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797358044,
+  "id": "202612160207147260f7ab9fea4aff",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202612160207147260f7ab9fea4aff",
+  "usage": {
+    "completion_tokens": 457,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2104,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2561
+  }
+}

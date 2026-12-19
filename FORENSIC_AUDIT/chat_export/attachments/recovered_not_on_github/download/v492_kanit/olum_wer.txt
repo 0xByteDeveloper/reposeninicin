@@ -1,0 +1,33 @@
+Faulting application name: MobWareHost_console.exe, version: 0.0.0.0, time stamp: 0x6b1ea293
+Faulting module name: unknown, version: 0.0.0.0, time stamp: 0x00000000
+Exception code: 0xc0000005
+Fault offset: 0x00000000
+Faulting process id: 0xbac
+Faulting application start time: 0x01dd8b2659c32039
+Faulting application path: C:\Users\Admib\Desktop\mwh492\MobWareHost_console.exe
+Faulting module path: unknown
+Report Id: 1cd6caa9-d73a-4aae-b021-cf3d2476995d
+Faulting package full name: 
+Faulting package-relative application ID: 
+Faulting application name: MobWareHost.exe, version: 0.0.0.0, time stamp: 0x6b1ea292
+Faulting module name: unknown, version: 0.0.0.0, time stamp: 0x00000000
+Exception code: 0xc0000005
+Fault offset: 0x00000000
+Faulting process id: 0xe70
+Faulting application start time: 0x01dd8b23a0f7b68e
+Faulting application path: C:\Users\Admib\Desktop\MobWareHost_v1.0.0\MobWareHost_v1.0.1\MobWareHost.exe
+Faulting module path: unknown
+Report Id: ffb3cee4-49fb-48de-bb88-59326b76916e
+Faulting package full name: 
+Faulting package-relative application ID: 
+Faulting application name: MobWareHost.exe, version: 0.0.0.0, time stamp: 0x6b1ea292
+Faulting module name: unknown, version: 0.0.0.0, time stamp: 0x00000000
+Exception code: 0xc0000005
+Fault offset: 0x00000000
+Faulting process id: 0x9e0
+Faulting application start time: 0x01dd8b2396df9262
+Faulting application path: C:\Users\Admib\Desktop\MobWareHost_v1.0.0\MobWareHost_v1.0.1\MobWareHost.exe
+Faulting module path: unknown
+Report Id: cac2f27e-8dff-486e-8fce-60c77a167d7f
+Faulting package full name: 
+Faulting package-relative application ID: 

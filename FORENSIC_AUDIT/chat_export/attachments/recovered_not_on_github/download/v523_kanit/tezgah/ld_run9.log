@@ -1,0 +1,6 @@
+ZINCIR-SKIP(pre): C:\windows\system32\wineboot.exe --init
+0024:err:environ:run_wineboot failed to start wineboot 1
+ZINCIR-SKIP(pre): C:\windows\system32\explorer.exe /desktop
+0024:err:win:get_desktop_window failed to start explorer 1
+0024:err:winediag:nodrv_CreateWindow Application tried to create a window, but no driver could be loaded.
+0024:err:winediag:nodrv_CreateWindow L"The explorer process failed to start."

@@ -1,0 +1,798 @@
+[
+ {
+  "key": "download/bd_test.c",
+  "size": 1071,
+  "listed_size": 1071,
+  "last_modified": "2026-12-16 11:53:21"
+ },
+ {
+  "key": "download/bd_test.exe",
+  "size": 231443,
+  "listed_size": 231443,
+  "last_modified": "2026-12-16 11:53:21"
+ },
+ {
+  "key": "download/kalkan_inject.c",
+  "size": 3405,
+  "listed_size": 3405,
+  "last_modified": "2026-12-16 11:53:21"
+ },
+ {
+  "key": "download/kalkan_inject.exe",
+  "size": 110452,
+  "listed_size": 110452,
+  "last_modified": "2026-12-16 11:53:21"
+ },
+ {
+  "key": "download/kalkan_test.c",
+  "size": 903,
+  "listed_size": 903,
+  "last_modified": "2026-12-16 11:53:21"
+ },
+ {
+  "key": "download/kalkan_test.exe",
+  "size": 230309,
+  "listed_size": 230309,
+  "last_modified": "2026-12-16 11:53:21"
+ },
+ {
+  "key": "download/kalkan_v529.c",
+  "size": 1902,
+  "listed_size": 1902,
+  "last_modified": "2026-12-16 11:53:21"
+ },
+ {
+  "key": "download/kalkan_v529b.c",
+  "size": 2736,
+  "listed_size": 2736,
+  "last_modified": "2026-12-16 11:53:21"
+ },
+ {
+  "key": "download/kalkan_v529c.c",
+  "size": 4904,
+  "listed_size": 4904,
+  "last_modified": "2026-12-16 11:53:21"
+ },
+ {
+  "key": "download/kalkan_v529c.dll",
+  "size": 82471,
+  "listed_size": 82471,
+  "last_modified": "2026-12-16 11:53:21"
+ },
+ {
+  "key": "download/DURUM_RAPORU_V529.md",
+  "size": 5257,
+  "listed_size": 5257,
+  "last_modified": "2026-12-16 11:53:08"
+ },
+ {
+  "key": "download/v529_kanit/v529h_insert.png",
+  "size": 551778,
+  "listed_size": 551778,
+  "last_modified": "2026-12-16 11:50:12"
+ },
+ {
+  "key": "download/v529_kanit/v529h_t150.png",
+  "size": 551776,
+  "listed_size": 551776,
+  "last_modified": "2026-12-16 11:49:51"
+ },
+ {
+  "key": "download/v529_kanit/v529h_t120.png",
+  "size": 551776,
+  "listed_size": 551776,
+  "last_modified": "2026-12-16 11:49:10"
+ },
+ {
+  "key": "download/v529_kanit/v529h_t90.png",
+  "size": 551791,
+  "listed_size": 551791,
+  "last_modified": "2026-12-16 11:48:30"
+ },
+ {
+  "key": "download/v529_kanit/v529h_t60.png",
+  "size": 551794,
+  "listed_size": 551794,
+  "last_modified": "2026-12-16 11:47:49"
+ },
+ {
+  "key": "download/v529_kanit/v529h_t30.png",
+  "size": 551794,
+  "listed_size": 551794,
+  "last_modified": "2026-12-16 11:47:07"
+ },
+ {
+  "key": "download/v529_kanit/v529g_insert2.png",
+  "size": 563628,
+  "listed_size": 563628,
+  "last_modified": "2026-12-16 11:42:29"
+ },
+ {
+  "key": "download/v529_kanit/v529g_insert1.png",
+  "size": 563628,
+  "listed_size": 563628,
+  "last_modified": "2026-12-16 11:42:07"
+ },
+ {
+  "key": "download/v529_kanit/v529g_t120.png",
+  "size": 563614,
+  "listed_size": 563614,
+  "last_modified": "2026-12-16 11:41:46"
+ },
+ {
+  "key": "download/v529_kanit/v529g_t90.png",
+  "size": 563608,
+  "listed_size": 563608,
+  "last_modified": "2026-12-16 11:41:03"
+ },
+ {
+  "key": "download/v529_kanit/v529g_t60.png",
+  "size": 563608,
+  "listed_size": 563608,
+  "last_modified": "2026-12-16 11:40:17"
+ },
+ {
+  "key": "download/v529_kanit/v529g_t30.png",
+  "size": 563621,
+  "listed_size": 563621,
+  "last_modified": "2026-12-16 11:39:30"
+ },
+ {
+  "key": "download/v529_kanit/v529f_insert2.png",
+  "size": 479809,
+  "listed_size": 479809,
+  "last_modified": "2026-12-16 11:37:59"
+ },
+ {
+  "key": "download/v529_kanit/v529f_insert.png",
+  "size": 479809,
+  "listed_size": 479809,
+  "last_modified": "2026-12-16 11:37:39"
+ },
+ {
+  "key": "download/v529_kanit/v529f_t75.png",
+  "size": 479809,
+  "listed_size": 479809,
+  "last_modified": "2026-12-16 11:37:20"
+ },
+ {
+  "key": "download/v529_kanit/v529f_t45.png",
+  "size": 479796,
+  "listed_size": 479796,
+  "last_modified": "2026-12-16 11:36:41"
+ },
+ {
+  "key": "download/v529_kanit/v529e_insert.png",
+  "size": 484236,
+  "listed_size": 484236,
+  "last_modified": "2026-12-16 11:33:43"
+ },
+ {
+  "key": "download/v529_kanit/v529e_ok_2.png",
+  "size": 484236,
+  "listed_size": 484236,
+  "last_modified": "2026-12-16 11:33:24"
+ },
+ {
+  "key": "download/v529_kanit/v529e_ok_1.png",
+  "size": 484236,
+  "listed_size": 484236,
+  "last_modified": "2026-12-16 11:33:05"
+ },
+ {
+  "key": "download/v529_kanit/v529d_insert_2.png",
+  "size": 488636,
+  "listed_size": 488636,
+  "last_modified": "2026-12-16 11:31:26"
+ },
+ {
+  "key": "download/v529_kanit/v529d_insert_1.png",
+  "size": 488636,
+  "listed_size": 488636,
+  "last_modified": "2026-12-16 11:31:06"
+ },
+ {
+  "key": "download/v529_kanit/v529d_t120.png",
+  "size": 487665,
+  "listed_size": 487665,
+  "last_modified": "2026-12-16 11:30:47"
+ },
+ {
+  "key": "download/v529_kanit/v529d_t75.png",
+  "size": 487665,
+  "listed_size": 487665,
+  "last_modified": "2026-12-16 11:29:52"
+ },
+ {
+  "key": "download/v529_kanit/v529d_t45.png",
+  "size": 487665,
+  "listed_size": 487665,
+  "last_modified": "2026-12-16 11:29:12"
+ },
+ {
+  "key": "download/v529_kanit/v529c_insert_2.png",
+  "size": 484917,
+  "listed_size": 484917,
+  "last_modified": "2026-12-16 11:27:31"
+ },
+ {
+  "key": "download/v529_kanit/v529c_insert_1.png",
+  "size": 484917,
+  "listed_size": 484917,
+  "last_modified": "2026-12-16 11:27:11"
+ },
+ {
+  "key": "download/v529_kanit/win_list_v529c.json",
+  "size": 2,
+  "listed_size": 2,
+  "last_modified": "2026-12-16 11:26:54"
+ },
+ {
+  "key": "download/v529_kanit/v529c_t75.png",
+  "size": 484917,
+  "listed_size": 484917,
+  "last_modified": "2026-12-16 11:26:53"
+ },
+ {
+  "key": "download/v529_kanit/v529c_t45.png",
+  "size": 484917,
+  "listed_size": 484917,
+  "last_modified": "2026-12-16 11:26:12"
+ },
+ {
+  "key": "download/v529_kanit/v529b_insert_2.png",
+  "size": 504287,
+  "listed_size": 504287,
+  "last_modified": "2026-12-16 11:23:04"
+ },
+ {
+  "key": "download/v529_kanit/v529b_insert_1.png",
+  "size": 504287,
+  "listed_size": 504287,
+  "last_modified": "2026-12-16 11:22:34"
+ },
+ {
+  "key": "download/v529_kanit/win_list_v529b.json",
+  "size": 2,
+  "listed_size": 2,
+  "last_modified": "2026-12-16 11:22:14"
+ },
+ {
+  "key": "download/v529_kanit/v529b_t75.png",
+  "size": 504287,
+  "listed_size": 504287,
+  "last_modified": "2026-12-16 11:22:13"
+ },
+ {
+  "key": "download/v529_kanit/v529b_t45.png",
+  "size": 504287,
+  "listed_size": 504287,
+  "last_modified": "2026-12-16 11:21:25"
+ },
+ {
+  "key": "download/v529_kanit/v529_insert_3.png",
+  "size": 511343,
+  "listed_size": 511343,
+  "last_modified": "2026-12-16 11:20:18"
+ },
+ {
+  "key": "download/v529_kanit/v529_insert_2.png",
+  "size": 511343,
+  "listed_size": 511343,
+  "last_modified": "2026-12-16 11:19:48"
+ },
+ {
+  "key": "download/v529_kanit/v529_insert_1.png",
+  "size": 511343,
+  "listed_size": 511343,
+  "last_modified": "2026-12-16 11:19:25"
+ },
+ {
+  "key": "download/v529_kanit/win_list.json",
+  "size": 2,
+  "listed_size": 2,
+  "last_modified": "2026-12-16 11:19:04"
+ },
+ {
+  "key": "download/v529_kanit/v529_t75.png",
+  "size": 511343,
+  "listed_size": 511343,
+  "last_modified": "2026-12-16 11:19:03"
+ },
+ {
+  "key": "download/v529_kanit/v529_t45.png",
+  "size": 511343,
+  "listed_size": 511343,
+  "last_modified": "2026-12-16 11:17:49"
+ },
+ {
+  "key": "upload/erl6a0d.png",
+  "size": 217565,
+  "listed_size": 217565,
+  "last_modified": "2026-12-16 09:08:32"
+ },
+ {
+  "key": "upload/MobWareHost_console.exe",
+  "size": 1109401,
+  "listed_size": 1109401,
+  "last_modified": "2026-12-15 15:58:52"
+ },
+ {
+  "key": "upload/MobWareHost.exe",
+  "size": 1109778,
+  "listed_size": 1109778,
+  "last_modified": "2026-12-15 15:58:49"
+ },
+ {
+  "key": "upload/MOBBYPASS_TOOLKIT_V2.zip",
+  "size": 147610,
+  "listed_size": 147610,
+  "last_modified": "2026-12-15 15:58:27"
+ },
+ {
+  "key": "upload/desktop_keeper.exe",
+  "size": 112556,
+  "listed_size": 112556,
+  "last_modified": "2026-12-15 15:58:23"
+ },
+ {
+  "key": "upload/DURUM_RAPORU_V499.md",
+  "size": 9411,
+  "listed_size": 9411,
+  "last_modified": "2026-12-15 15:58:20"
+ },
+ {
+  "key": "upload/Mobware.rar",
+  "size": 12536985,
+  "listed_size": 12536985,
+  "last_modified": "2026-12-13 23:17:05"
+ },
+ {
+  "key": "upload/DURUM_RAPORU_V493.md",
+  "size": 4704,
+  "listed_size": 4704,
+  "last_modified": "2026-12-13 23:13:02"
+ },
+ {
+  "key": "upload/MobWareHost_v1.0.1.zip",
+  "size": 774151,
+  "listed_size": 774151,
+  "last_modified": "2026-12-13 17:11:10"
+ },
+ {
+  "key": "upload/IMGUI_GOD_SSSTIER_v8.6.zip",
+  "size": 14995498,
+  "listed_size": 14995498,
+  "last_modified": "2026-12-12 15:27:54"
+ },
+ {
+  "key": "upload/imgui_sdk.rar",
+  "size": 959424,
+  "listed_size": 959424,
+  "last_modified": "2026-12-12 15:24:50"
+ },
+ {
+  "key": "upload/zbx4_yeni_kopru.zip",
+  "size": 887845,
+  "listed_size": 887845,
+  "last_modified": "2026-12-12 09:29:10"
+ },
+ {
+  "key": "upload/Singularity.vmp.dll",
+  "size": 9659904,
+  "listed_size": 9659904,
+  "last_modified": "2026-12-10 09:32:51"
+ },
+ {
+  "key": "upload/vmpliproje.rar",
+  "size": 17837444,
+  "listed_size": 17837444,
+  "last_modified": "2026-12-10 01:01:11"
+ },
+ {
+  "key": "upload/DEV_PROJECT_GUIDE.md",
+  "size": 26688,
+  "listed_size": 26688,
+  "last_modified": "2026-12-10 00:15:21"
+ },
+ {
+  "key": "upload/DURUM_RAPORU_V376.md",
+  "size": 8259,
+  "listed_size": 8259,
+  "last_modified": "2026-12-01 19:40:07"
+ },
+ {
+  "key": "upload/forumda_tartisma.txt",
+  "size": 17221,
+  "listed_size": 17221,
+  "last_modified": "2026-11-30 21:40:14"
+ },
+ {
+  "key": "doc/BL_03_Import_IAT.md",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/doc'"
+ },
+ {
+  "key": "doc/BL_07_Mutasyon.md",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/doc'"
+ },
+ {
+  "key": "doc/BL_08_ULTRA.md",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/doc'"
+ },
+ {
+  "key": "doc/BL_12_Kapali_Dongu.md",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/doc'"
+ },
+ {
+  "key": "doc/BL_06_Devirt_Tohum.md",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/doc'"
+ },
+ {
+  "key": "doc/BL_04_OEP.md",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/doc'"
+ },
+ {
+  "key": "doc/BL_05_Tespit.md",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/doc'"
+ },
+ {
+  "key": "doc/BL_02_Bolumler.md",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/doc'"
+ },
+ {
+  "key": "doc/BL_01_LZMA.md",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/doc'"
+ },
+ {
+  "key": "out/468d51a2f1c949198e96ad135844a8c1cdf58e467c72afaeb24f2e52b66d67bc/manifest.json",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "out/468d51a2f1c949198e96ad135844a8c1cdf58e467c72afaeb24f2e52b66d67bc/rapor.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "out/468d51a2f1c949198e96ad135844a8c1cdf58e467c72afaeb24f2e52b66d67bc/FULLUNPACK.exe",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "out/468d51a2f1c949198e96ad135844a8c1cdf58e467c72afaeb24f2e52b66d67bc/referanssiz_import.json",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "out/468d51a2f1c949198e96ad135844a8c1cdf58e467c72afaeb24f2e52b66d67bc/tohum_siteleri.json",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "out/468d51a2f1c949198e96ad135844a8c1cdf58e467c72afaeb24f2e52b66d67bc/unpacked.exe",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "out/9177cf61e20d5b4476dd7139ce14c32312a13331b6df37673eb913c91e18f475/manifest.json",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "out/9177cf61e20d5b4476dd7139ce14c32312a13331b6df37673eb913c91e18f475/rapor.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "out/9177cf61e20d5b4476dd7139ce14c32312a13331b6df37673eb913c91e18f475/FULLUNPACK.exe",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "out/9177cf61e20d5b4476dd7139ce14c32312a13331b6df37673eb913c91e18f475/referanssiz_import.json",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "out/9177cf61e20d5b4476dd7139ce14c32312a13331b6df37673eb913c91e18f475/tohum_siteleri.json",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "out/9177cf61e20d5b4476dd7139ce14c32312a13331b6df37673eb913c91e18f475/unpacked.exe",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/out'"
+ },
+ {
+  "key": "tests/test_string_sifre.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_idata.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_okv.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_devirt.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_yontem.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_emulatu.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_surum.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_kb.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_karsi_uretim.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_tohum.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_fikstur.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/ortak.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_tespit.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "tests/test_altin.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tests'"
+ },
+ {
+  "key": "knowledge/yontem_endeksi.yaml",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/knowledge'"
+ },
+ {
+  "key": "knowledge/okv.yaml",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/knowledge'"
+ },
+ {
+  "key": "knowledge/imzalar.yaml",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/knowledge'"
+ },
+ {
+  "key": "knowledge/imzalar_v2.yaml",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/knowledge'"
+ },
+ {
+  "key": "knowledge/altin.yaml",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/knowledge'"
+ },
+ {
+  "key": "knowledge/oep.yaml",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/knowledge'"
+ },
+ {
+  "key": "knowledge/karsi_uretim.yaml",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/knowledge'"
+ },
+ {
+  "key": "knowledge/tohum.yaml",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/knowledge'"
+ },
+ {
+  "key": "knowledge/bolumler.yaml",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/knowledge'"
+ },
+ {
+  "key": "knowledge/import.yaml",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/knowledge'"
+ },
+ {
+  "key": "knowledge/lzma.yaml",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/knowledge'"
+ },
+ {
+  "key": "tool-results/read_1797402098418_16a632d2b661.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797370943971_4496e453620f.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797370940781_4b25fd17f1c9.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797370631695_e6f36b9bf02f.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797363984699_1f4091ede8b2.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797198876583_edbff78dea6e.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797167993833_3c4f83ff53c7.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797167991626_d13df6015edc.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797157757497_2e59b5ac93d5.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797157615940_373de60123e0.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/bash_1797131364160_f625bc70ceaa.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797131333561_df6de0a31c7a.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/bash_1797131331258_602e7f6587e4.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/grep_1797115962683_7cdf5ac6d5e2.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797115947623_02f622f596af.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797090279577_108a65348f1a.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1797090277466_941c758d35ce.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/bash_1797068126399_8b613e1b800f.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1796931778775_332cbae36866.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1796931776575_de08e16c9b70.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/bash_1796912337396_572c7a8bbcb2.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1796902927145_985be39cbcdd.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1796902924939_3edf4cdde15a.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1796896535470_2127c0371fb3.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1796864796376_fcd05cbc974e.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/read_1796864793976_3dc371b50bbc.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "tool-results/bash_1796827365026_2cf7b073cae2.txt",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/tool-results'"
+ },
+ {
+  "key": "vmp394/__init__.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/string_sifre.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/cli.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/pe32.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/asama_idata.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/asama_okv.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/izleme.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/asama_devirt.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/emulatu.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/asama_oep.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/asama_surum.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/uretici.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/x86mini.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/asama_import.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/asama_tohum.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/kb.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/__main__.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/manifest.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/asama_bolum.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/asama_lzma.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": "vmp394/asama_tespit.py",
+  "error": "[Errno 28] No space left on device: '/home/z/my-project/work/taskfiles_latest/vmp394'"
+ },
+ {
+  "key": ".initial_snapshot.json",
+  "size": 112976
+ },
+ {
+  "key": ".env",
+  "size": 50
+ },
+ {
+  "key": ".gitignore",
+  "size": 37
+ }
+]

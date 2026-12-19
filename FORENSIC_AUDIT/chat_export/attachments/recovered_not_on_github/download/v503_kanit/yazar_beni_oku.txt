@@ -1,0 +1,6 @@
+- maps ve points dosyasını kopyalayın ve "maps" ve "points"i "C:\mobware_mt2" klasörüne yapıştırın (eğer yoksa oluşturun).
+
+- "mobware-external" klasörünü açın ve "mobware-v3-loader.exe" dosyasını YÖNETİCİ OLARAK başlatın, DLL'nin adını değiştirmeyin, DLL'nin HER ZAMAN yükleyiciyle aynı klasörde olduğundan emin olun.
+
+
+https://forum.turkmmo.com/uye/721956-replicant/

@@ -1,0 +1,27 @@
+host_2672.log — ÇIPLAK (kalkansız) orijinal Mobware + D3D11 CIHAZ AÇIK — KAYITTAN ÜRETİLMİŞTİR
+[Not: kosu_v485.bat log temizliği sildi; canlı oturum çıktısından aktarılmıştır.]
+========================================================================================
+19:22:04.145 VEH-ZIRHI init patlamasi kod=E06D7363 eip=75353572 (C++ istisna swapchain adimi) — longjmp ile guvenli noktaya donuluyor
+19:22:04.147 ASAMA-2c d3d11 bitti hata11=0 — d3dx isinmaya geciliyor        << D3D11 CIHAZ AÇIK (32-bit WOW64)
+19:22:04.165 ASAMA-3b VEH zirhi KALDIRILDI — bundan sonra dogal davranis (inject deneyleri icin)
+19:22:04.165 ASAMA-4 dongu basliyor
+19:22:06.160 KALP kare=124 fps~62 d3d9_kare=124(OK) d3d11_kare=0(OK)
+19:22:08.158 KALP kare=248 fps~62 d3d9_kare=248(OK) d3d11_kare=0(OK)
+19:22:10.160 KALP kare=373 fps~62 d3d9_kare=373(OK) d3d11_kare=0(OK)
+19:22:12.158 KALP kare=498 fps~62 d3d9_kare=498(OK) d3d11_kare=0(OK)
+--- [Enjeksiyon 19:22:12.104-12.407'de tamamlandı (S1-S7 TAM, LoadLibrary=0x72E90000,
+ DllMain 1232.9ms TAMAM). Son KALP 19:22:12.158. Süreç ~1 saniye içinde SESSİZCE öldü —
+ crash-guard YOK (çıplak), Event1000 YENİ kayıt YOK.]
+========================================================================================
+host_4196.log — ÇIPLAK orijinal Mobware + ZBX_D3D11=0 (cihaz YOK) — KAYITTAN ÜRETİLMİŞTİR
+========================================================================================
+19:23:53.337 ASAMA-2 ATLANDI (ZBX_D3D11=0) — d3d11 cihazi acilmayacak (kontrol deneyi)
+19:23:55.347 KALP kare=123 fps~61 d3d9_kare=123(OK) d3d11_kare=0(HATA)
+19:23:57.348 KALP kare=248 fps~62 d3d9_kare=248(OK) d3d11_kare=0(HATA)
+19:23:59.348 KALP kare=373 fps~62 d3d9_kare=373(OK) d3d11_kare=0(HATA)
+19:24:01.347 KALP kare=498 fps~62 d3d9_kare=498(OK) d3d11_kare=0(HATA)
+--- [Enjeksiyon 19:24:01.19-02.10'da tamamlandı (S1-S7 TAM, taban=0x731D0000, 908.6ms).
+ Son KALP 19:24:01.347. Süreç yine ~1 saniye içinde öldü.
+ SONUÇ: crash fırtınasını D3D11 cihazi DEĞİL, YENİ SÜRÜCÜ (9.17.11.5) tetikliyor —
+ Mobware'in D3D9-iç-yapı varsayımları yeni sürücüyle kayıyor. Eski sürücüde (9.17.9.6)
+ aynı çıplak enjeksiyon 36 dakika stabildi (V483 kanıtı).]

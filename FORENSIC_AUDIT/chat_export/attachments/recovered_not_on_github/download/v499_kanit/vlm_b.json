@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# Ekran Tarifi\n\nBu aslında bir loader/launcher UI'i değil; tam ekran siyah bir zeminin ortasında çıkan **küçük bir hata mesajı (MessageBox) penceresi**. Loader başlatılamamış, API hooking sırasında hata vermiş.\n\n## Genel Düzen\n- Arka plan: Tamamen siyah (1280×800 civarı), başka hiçbir UI öğesi yok.\n- Tek pencere ekranın yatay merkezine yakın, dikeyde hafif ortanın üstünde duruyor.\n\n## Pencere (MessageBox)\n- **Konum:** yaklaşık **x: 456 – 824**, **y: 362 – 465** (yaklaşık 368 × 103 piksel, ekranın merkezinde)\n- **Başlık çubuğu:** Görünmüyor (başlık metni yok ya da çok ince/kırpılmış). Bu, başlıksız bir MessageBox gibi duruyor.\n- **Renk:** Klasik gri (#D4D0C0 tarzı, Windows 2000/XP stili), ince kenarlıklı.\n\n## Sol Taraf – İkon\n- **Kırmızı mavi daire içinde beyaz \"X\"** (Error ikonu):\n  - Konum: ~**x: 470–500**, **y: 382–410** (yaklaşık 32×32 px)\n  - Mavi/koyu mavi daire, içinde beyaz çarpı işareti.\n\n## Metin Alanı (ikonun sağında, ~x: 515'ten başlıyor)\nSatır satır (küçük point, sans-serif):\n1. **y ≈ 372–380:** `Error at hooking API \"NtQueryAttributesFile\"`\n2. **y ≈ 384–392:** `Dumping first 32 bytes:`\n3. **y ≈ 396–404:** `B8 7D 00 00 00 BA 50 CD CF 7B FF D2 C2 08 00 90`\n4. **y ≈ 408–416:** `B8 7E 00 00 00 BA 50 CD CF 7B FF D2 C2 08 00 90`\n\n## Buton\n- **\"OK\" butonu:**\n  - Konum: ~**x: 617–668**, **y: 433–453** (yaklaşık 51×20 px)\n  - Pencerenin yatay ortasında, alt kısımda.\n  - Gri klasik stil, **odaklı (focus) durumda** — etrafında kesikli noktalı dikdörtgen odak halkası var; yani Enter tuşuyla kapatılabilir durumda.\n\n## Özet\nCombo/dropdown, liste veya başka hiçbir kontrol yok. Tek pencere, tek ikon, 4 satır hata metni, tek \"OK\" butonu. İçerik, loader'ın `NtQueryAttributesFile` API'sini hook etmeye çalışırken başarısız olduğunu ve hooked bölgenin ilk 32 baytını (hook edilecek fonksiyonun orijinal prolog'u: `mov eax, 0x7D; mov edx, 0x7BCD50; call edx; retn 8; nop` pattern'i) döktüğünü gösteriyor — tipik bir anti-cheat/anticheat hook tespiti ya da başarısız inline hook denemesi mesajı.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797358187,
+  "id": "20261216020933eccfb93608f942e8",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261216020933eccfb93608f942e8",
+  "usage": {
+    "completion_tokens": 812,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 1418,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2230
+  }
+}

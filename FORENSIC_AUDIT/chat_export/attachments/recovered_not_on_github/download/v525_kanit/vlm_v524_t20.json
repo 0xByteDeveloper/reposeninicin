@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Analiz sonuçları:\n\n**1) Hata diyalogu: EVET**\nBaşlık: `metin2-mobware-v3-loader.V524.exe`\nMetin (aynen): \"Sorry, this application cannot run under a Virtual Machine.\"\nTek düğme: OK\n\n**2) Başlık çubuğu metinleri:**\n- İlk konsol penceresi (başlık kısmen \"Recy...\" ile örtülü, tam okunamıyor)\n- `zbagent.exe` (konsol penceresi)\n- `metin2-mobware-v3-loader.V524.exe` (hata diyaloğu)\n\n**3) ImGui tarzı hile menüsü: HAYIR**\nSiyah yarı saydam panel, checkbox veya slider içeren bir hile/oyun menüsü görünmüyor. Görünen siyah alanlar yalnızca düz konsol (terminal) pencereleri; sağdaki pencerede `[agent] cmd: sh (id=...)` biçiminde log satırları var.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797402783,
+  "id": "202612161432586c29cf1e0be144ad",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202612161432586c29cf1e0be144ad",
+  "usage": {
+    "completion_tokens": 238,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2149,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2387
+  }
+}

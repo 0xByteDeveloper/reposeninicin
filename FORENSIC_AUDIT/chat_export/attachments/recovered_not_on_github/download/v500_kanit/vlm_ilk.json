@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Bu ekran görüntüsünde:\n\n**Açık pencereler:**\n- **Komut istemi (CMD)** penceresi: \"zbx4_yeni_kopru\" klasöründen çalışan **zbxagent.exe** aracı. ZBX v4 konfigürasyonu yüklenmiş; broker.emqx.io:1883 MQTT broker'ına bağlanıyor, \"role=pc\" ile hazır durumda. Ardından birçok `cmd: sh` komut kaydı (uzaktan komut çalıştırma izleri) görünüyor.\n- **\"Manage\" / \"mobware_mt2\"** başlıklı bir uygulama penceresi (Application Tools sekmesi görünür).\n- İki **Dosya Gezgini** penceresi; biri zbx4_yeni_kopru klasöründe, v484_surucu, vmtools1310.iso, VT, **zbxagent.exe**, zbx_config.json dosyaları seçili/görünür durumda.\n\n**Hata diyalogları:** Görünür hata penceresi yok, ancak sağ altta **\"Activate Windows\"** filigranı var.\n\n**Cheat/loader/game arayüzü:** Doğrudan oyun hilesi arayüzü yok, ancak zbxagent uzaktan erişim/agent ( RAT benzeri ) aracı izlenimi veriyor; \"mobware_mt2\" muhtemelen MMORPG (Metin2) özel sunucu aracı.\n\n**Masaüstü/taskbar:** Geri Dönüşüm Kutusu, deploy491, setups, ImguimDe..., disable defender (1), ungooğled..., zbx4_yeni, MobWareF..., deploy490, denemeler gibi kısayollar; görev çubuğunda Başlat, Dosya Gezgini, Store, Mail ve CMD simgeleri. Saat 7:09 PM, tarih 12/15/2026.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797350934,
+  "id": "202612160008445cfb6cb34d9145f8",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202612160008445cfb6cb34d9145f8",
+  "usage": {
+    "completion_tokens": 427,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2095,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2522
+  }
+}

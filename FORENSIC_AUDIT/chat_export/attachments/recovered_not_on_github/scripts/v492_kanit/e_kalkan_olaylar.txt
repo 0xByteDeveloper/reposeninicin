@@ -1,0 +1,38 @@
+21:08:21.345 [T1274] BANNER ZBX kalkan V491 (V490'dan fark: park=acik — temiz modda A10/A18 de kurulur) (A9 temiz-PEB · A10 tam ölüm-parkı · A11 EIP-izleyici · A12 ImGui-form-tarayıcı · A13 havuz-dökümcü · A14 cfg-bahçe · A6 VEH · refcount + watchdog; inline kancalar stealth=1 kancalar=0 park=1) — pid=4416 kalkan=00580000..00000000 host=00580000..00628000
+21:08:21.347 [T1274] BANNER modul haritasi: 45 kayit — yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+21:08:21.351 [T1274] A2-cfg mod=canli (crash-guard: canli — crash veren fonksiyon IPTAL)
+21:08:21.353 [T1274] A2-cfg imgui_tara=acik
+21:08:21.353 [T1274] A2-cfg imgui_ms=3000
+21:08:21.353 [T1274] A2-cfg havuz_ms=3000 (0=kapali)
+21:08:21.357 [T1274] A14 İMZA-BAHÇE TÜM ARALIĞA DİKİLDİ: 8 blok (283 dolu adrese girilemedi) aralık 00400000..01630000 64K adım, blok=4096 B, ilki=01090000 — tarayıcı bir sonraki turunda bulacak (menü inşası + havuz çözümü bekle)
+21:08:21.358 [T1274] A6 crash-guard VEH kuruldu handle=03CEF108 mod=canli kara_esik=3 — hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+21:08:21.359 [T1274] KANCA kernel32.dll!ExitProcess kuruldu fonk=762B58F0 tramp=04130000 guard=74106130
+21:08:21.359 [T1274] KANCA kernel32.dll!TerminateProcess kuruldu fonk=762AF420 tramp=04140000 guard=741061D0
+21:08:21.360 [T1274] KANCA ntdll.dll!NtTerminateProcess kuruldu fonk=771C2030 tramp=04150000 guard=74106280
+21:08:21.360 [T1274] KANCA kernel32.dll!RaiseFailFastException kuruldu fonk=74AEA330 tramp=04160000 guard=74107D80
+21:08:21.361 [T1274] KANCA ntdll.dll!RtlExitUserProcess kuruldu fonk=771A1340 tramp=04170000 guard=74107E30
+21:08:21.361 [T1274] KANCA ntdll.dll!RtlReportSilentProcessExit kuruldu fonk=771A1410 tramp=04180000 guard=74107EE0
+21:08:21.362 [T1274] KANCA kernel32.dll!FatalAppExitA kuruldu fonk=74AE6340 tramp=04190000 guard=74107FA0
+21:08:21.362 [T1274] KANCA ntdll.dll!NtRaiseHardError kuruldu fonk=771C3380 tramp=041A0000 guard=74108060
+21:08:21.362 [T1274] KANCA ucrtbase.dll!abort kuruldu fonk=74E0E6A0 tramp=041B0000 guard=74108110
+21:08:21.362 [T1274] KANCA msvcrt.dll!abort kuruldu fonk=76F4B750 tramp=041C0000 guard=74108110
+21:08:21.363 [T1274] KANCA ntdll.dll!NtSetInformationThread kuruldu fonk=771C1E20 tramp=041D0000 guard=741081C0
+21:08:21.363 [T1274] KANCA ntdll.dll!NtQueryInformationProcess kuruldu fonk=771C1EE0 tramp=041E0000 guard=74108200
+21:08:21.363 [T1274] KANCA kancalar=kapali + park=acik (V491 DUZELTMESI) — olum-parki (A10+A18) KURULDU; log/izleme kancalari YOK → Themida'ya gorunen TEK kanca blogu: olum-parki. VEH + bahce + A12 tarayici + A13 havuz aktif
+21:08:24.381 [T0DAC] A16 tur 1: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+21:08:26.390 [T1274] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+21:08:27.382 [T0DAC] A16 tur 2: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+21:08:30.383 [T0DAC] A16 tur 3: toplam syscall=0 (pencere 0) | en-çok:  — SİSTEM DURDU MU? (ölüm anı ipucu)
+21:08:31.459 [T1274] DURUM  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+21:08:31.565 [T0834] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+21:08:31.571 [T0834] CRASH kayitlar: EAX=05C2EC20 EBX=05C2F834 ECX=00000000 EDX=00960000 ESI=736131D0 EDI=05C2F7D0 EBP=05C2F820 ESP=05C2EBF0
+21:08:31.578 [T0834] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+21:08:31.621 [T0834] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+21:08:32.056 [T0834] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+0A2963 hedefAdres=00000002 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+21:08:32.062 [T0834] CRASH kayitlar: EAX=00000000 EBX=05C2F830 ECX=00000000 EDX=00000000 ESI=00000000 EDI=00000000 EBP=05C2F820 ESP=05C2D958
+21:08:32.065 [T0834] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+21:08:32.118 [T0834] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+21:08:32.128 [T0834] IPTAL metin2-mobware-v3.dll!+0A2963 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)
+21:08:32.134 [T0834] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [2. kez]
+21:08:32.139 [T0834] CRASH kayitlar: EAX=05C2CA00 EBX=05C2D614 ECX=00000000 EDX=00960000 ESI=736131D0 EDI=05C2D5B0 EBP=05C2D600 ESP=05C2C9D0
+21:08:32.145 [T0834] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):

@@ -1,0 +1,34 @@
+{
+ "tur": "V450",
+ "katman1_durum": "MOB 100,0 · SING 97,5 · GENEL %98,8 (V449)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu)",
+  "SING": "97,5 → 98,0 (+0,5 — kapalı form kanıtı 83/83 + t-enjeksiyon noktası + runtime program çözümü + döküm-stabilite kanıtı)",
+  "GENEL": "98,8 → %98,9"
+ },
+ "seriler": {
+  "yasa": "197/197 (korundu)",
+  "denklem": "117/117 (korundu)",
+  "zincir": "90/90 (korundu)",
+  "a_cizelge": "65/65 (korundu)",
+  "kapali_form": "char[t]=EDX@+23.516 → 83/83 birebir (tur-0 özel yol: EAX@+18.932)",
+  "imgdump": "3 döküm × 11.194.368 bayt · 0 bayt fark (kod tur-değişmez)",
+  "turetme_penceresi": "125 talimat runtime çözümlendi (hesaplanmış dispatch dahil)"
+ },
+ "canli": {
+  "sing_shard0": "ckpt 387 (birim 388 uzun sürüyor) · hit 0",
+  "indirme": "28. tur sürüyor"
+ },
+ "kalan_basliklar": [
+  "TAM SİMGESİK YENİDEN-OYNATMA: türetme hattının tur-başı girdi durumundan char[t] üreten tam sembolik yürütme (iz + döküm + çözümlü talimatlar eldesi tamam) — kapalı formun FORMÜLLEŞTİRİLMESİ (V451 ana hedefi)",
+  "tur-0'nın 'F' özel yolu: neden ilk karakter ayrı talimat zincirinden geçiyor (0x105e8a73 vs 0x1056cd87)",
+  "EDX ön-durumunun turlar-arası izlediği yol: sbb-imleç girdiği andaki EDX_pre[t] dizisi — t bağımlılığın tam fonksiyonu",
+  "SING shard-0: ~916 birim kaldı"
+ ],
+ "v451_onerisi": [
+  "sembolik yeniden-oynatma: v450_4 program listesini talimat-yorumlayıcıya çevir (iz yazmaç girişleri + döküm baytları) → 84 turda char[t] üret; sapma 0 olmalı;",
+  "EDX_pre[t] çıkarımı: sbb anındaki EDX durumu tur dizisi → t↦char bağıntısının cebirsel formu;",
+  "tur-0 özel yolu analizi + ilk karakter yolu karşılaştırması;",
+  "SING kampanya izleme + shard-1 hazırlığı."
+ ]
+}

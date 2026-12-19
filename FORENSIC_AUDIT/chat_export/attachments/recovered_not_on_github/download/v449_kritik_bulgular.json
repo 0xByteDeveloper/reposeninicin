@@ -1,0 +1,39 @@
+{
+ "tur": "V449",
+ "zaman": "2026-12-09 12:55:00",
+ "mesaj_fabrikasi_cozuldu": {
+  "olay": "126 TUR = 126 KARAKTER — tur döngüsünün işlevi: verdikt mesajını tur başına BİR karakter üretmek",
+  "kanit": "0x2f7102 hücresinin tur-sonu son-yazım değerleri dizisi = 'File corrupted! This program has been manipulated and maybe' + 0x0A + 'it's infected by a Virus or cracked. This file won't work anymore.' (126 karakter) · her turda tam 1.423 yazım (tek sapma yok) · 38 sabit yığın adresi · EMULATOR KANCASI BAĞIMSIZ TEYİT: v449s1 koşusu MessageBoxW olayını yakaladı, olay_metin birebir aynı (doğal bitiş 128.178.817 = V445 determinizmi)",
+  "onem": "V447 '126 tam tur' + V448 'iki-düzlem' bulgularının işlevsel kimliği: anahtar düzlemi karakter-türetme çekirdeği, veri düzlemi sayaç-bağımlı karakter seçimi"
+ },
+ "karakter_uretim_mekanigi": {
+  "olay": "karakter yazıcı talimat 0x10593048 — tur başına TAM 1 kez, sabit tur-içi konum +22.033",
+  "kanit": "iz analizi: karakter EDX low-word'ünde (0x002f0046='F', 0x002f0069='i', 0x002f006c='l', 0x002f0065='e') · talimat saf u16 store (yazmaçlar Δ=0) · 0x10593044'te ESP-=2 push-sahneleme · karakter hesabı son ~45 talimatta yoğun (EDX: 6f2cf4af→7ffacca2→3ffd6651→c00299af→0014cd7e→ffeb3282→002f70bc→002f5e1c→002f005e→002f8f5a→002f3e5a→002f74ea→002f0046)",
+  "onem": "statik çözümleme anlamsız (runtime-kod bölgesi) — talimat kimliği izden; son hesap penceresi V450 ters-çözüm girdisi"
+ },
+ "utf16_tamponu_haritalandi": {
+  "olay": "tampon [0x2f711c, 0x2f7218) = tam 126 kelime · yazıcı tek talimat 0x10789d5a · imleç 0x2f711c+2t",
+  "kanit": "u16 filtresi: 127 ASCII-değerli yazım · 126'sı 0x10789d5a (tur başına 1) · imleç modeli 127/127 birebir · 'F' ilk karakter 0x2f711c'ye #123,254,018'de (sahnelemeden 668 talimat sonra) · adreseş tampon içeriği = tam mesaj",
+  "onem": "MessageBoxW lpText kaynağı uçtan uca çözüldü: yürüyüş → geçişler → stack-VM → 126-tur karakter fabrikası → u16 tampon → epilog → çağrı"
+ },
+ "tur_girdi_haritasi_tam": {
+  "olay": "turun girdisi = 417 SABİT hücre (385 taban + 32 orta-bölge) — turdan tura özdeş",
+  "kanit": "v449s1 (bütçe 127,6M tam-tur): TUR İÇİ 48.510 okuma = 385×126 (her turda aynı) · taban bölgesi 0x10702ec6→0x10703341 doğrusal tarama (254 dword + 127 bayt + 4 kelime) · tur-0↔tur-1 adres VE değer dizisi %100 özdeş · v449s2: TUR İÇİ 4.032 = 32×126 · üç küme: 0x106cf796-0x106cf7e8 (21) + 0x106d3634-38 (2) + 0x106d1ec2-0x106d1ee6 (9) · hepsi özdeş",
+  "onem": "karakter farkı girdiden değil YALNIZ sayactan (veri düzlemi) — V448'in 'tur sabit hücre kümesi okuyor' bulgusunun sayısal kapanışı"
+ },
+ "erken_evre_ve_yuruyus_sonu": {
+  "olay": "erken evre ÇOK GEÇİŞLİ tam tarama + yürüyüş-sonu zinciri tüm bölgeyi tarıyor",
+  "kanit": "v449s2 erken: 93.297 okuma · 0x106c0000→0x106f8e73 (256KB'nin tamamı) · insn 1.088-18,2M · kapsam/doluluk 2,50 (çok-geçişli!) · v449s1 erken: 3.708 okuma · 0x10702e00→0x10703cd6 (pencerenin tamamı, doluluk 1,02) · yürüyüş-sonu: v449s1 92 okuma (0x10702e02→0x10702f02) · v449s2 2.020 okuma (0x106c01bb→0x106f14cd — V448'in 26'lık zinciri aslında bölge-geniş!) · 396 tekil okuyucu eip",
+  "onem": "bölge-sonu geçişinin veri kaynağı: yürüyüş-sonu taraması sayaç+taban bölgelerinin tamamını yeniden okuyor — checksum/bütünlük yeniden doğrulaması"
+ },
+ "mesaj_ikili_depolama_yok": {
+  "olay": "mesaj 4 binary'de düz metin YOK · sabit-XOR da YOK · tablo baytlarıyla basit ilişki YOK",
+  "kanit": "ASCII+UTF-16 arama 4 isabet/0 · 0x106c0000 ve 0x10702ec6 bloklarıyla XOR 88/87 tekil · hizalama taraması en iyi 79 tekil · tur-0'ın 127 1B taban-okuması ↔ mesaj XOR'u 105 tekil (≈rastgele)",
+  "onem": "karakterler tablo girdisinden 238-handler'lık kripto dönüşümüyle türetiliyor — kapalı form V450 hedefi"
+ },
+ "sayaç_ve_imleç_hücreleri": {
+  "olay": "yığın durum hücrelerinin tam kimliği",
+  "kanit": "0x2f705c + 0x2f70ec = paralel sayaçlar (t+1, 126 tekil) · 0x2f7104/08/24 = imleçler (0x2f7f00+t bayt / 0x2f711e+2t geniş) · 0x2f7058 = 624 yazım/tur VM ana hücresi (%2,7 sayaç-bağımlı) · 5 hücre sabit-değerli / 33 hücre veri düzlemi · 0x2f7f00 bölgesi genel VM yığını (669 yazım/613 okuma — mesaj tamponu değil)",
+  "onem": "yazmaç-düzlemi iki-düzlem modelinin (V448) bellek-düzlemi teyidi"
+ }
+}

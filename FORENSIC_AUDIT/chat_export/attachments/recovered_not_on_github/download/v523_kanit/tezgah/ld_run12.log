@@ -1,0 +1,71 @@
+ZINCIR-SKIP(pre): C:\windows\system32\wineboot.exe --init
+0024:err:environ:run_wineboot failed to start wineboot 1
+0024:trace:loaddll:build_module Loaded L"C:\\mobware\\metin2-mobware-v3-loader.V524.exe" at 00400000: native
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\kernel32.dll" not found (c0000034)
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\kernelbase.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\kernelbase.dll" at 7B600000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\kernel32.dll" at 7BB70000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\d3d11.dll" not found (c0000034)
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\dxgi.dll" not found (c0000034)
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\ucrtbase.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ucrtbase.dll" at 7AE70000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\user32.dll" not found (c0000034)
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\zlib1.dll" not found (c0000034)
+0024:warn:module:find_builtin_dll cannot find builtin library for L"\\??\\C:\\windows\\system32\\zlib1.dll"
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\msvcrt.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\msvcrt.dll" at 7A660000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\zlib1.dll" at 7A940000: native
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\advapi32.dll" not found (c0000034)
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\sechost.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\sechost.dll" at 7A4E0000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\advapi32.dll" at 7A560000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\gdi32.dll" not found (c0000034)
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\win32u.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\win32u.dll" at 7A230000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\gdi32.dll" at 7A280000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\user32.dll" at 7A980000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\wined3d.dll" not found (c0000034)
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\opengl32.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\opengl32.dll" at 788F0000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\wined3d.dll" at 78E10000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\dxgi.dll" at 7B1C0000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\d3d11.dll" at 7B300000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\D3DCOMPILER_43.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\D3DCOMPILER_43.dll" at 78810000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\MSVCP140.dll" not found (c0000034)
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\vcruntime140.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\vcruntime140.dll" at 784D0000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\MSVCP140.dll" at 78500000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\WS2_32.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WS2_32.dll" at 78430000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\IMM32.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\IMM32.dll" at 783B0000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\dwmapi.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\dwmapi.dll" at 78380000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\ole32.dll" not found (c0000034)
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\combase.dll" not found (c0000034)
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\rpcrt4.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\rpcrt4.dll" at 77C60000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\combase.dll" at 77EA0000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\coml2.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\coml2.dll" at 77C00000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\ole32.dll" at 78000000: builtin
+0024:trace:loaddll:build_module Loaded L"C:\\mobware\\d3dx11_43.dll" at 78330000: native
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\WTSAPI32.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\WTSAPI32.dll" at 77BC0000: builtin
+0024:warn:globalmem:KernelBaseGetGlobalData semi-stub!
+0024:warn:font:load_system_links could not find FontSubstitute for MS Shell Dlg
+ZINCIR-SKIP(pre): C:\windows\system32\explorer.exe /desktop
+0024:err:win:get_desktop_window failed to start explorer 1
+0024:warn:vulkan:d3dkmt_init_vulkan Failed to create a Vulkan instance, vr -9.
+0024:warn:system:lock_display_devices Failed to find any vulkan GPU
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\uxtheme.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\uxtheme.dll" at 77B00000: builtin
+0024:warn:file:NtCreateFile L"\\??\\C:\\mobware\\concrt140.dll" not found (c0000034)
+0024:trace:loaddll:build_module Loaded L"C:\\windows\\system32\\concrt140.dll" at 77A70000: builtin
+0024:warn:seh:dispatch_exception EXCEPTION_BREAKPOINT exception (code=80000003) raised
+0024:warn:seh:dispatch_exception EXCEPTION_BREAKPOINT exception (code=80000003) raised
+0024:warn:seh:dispatch_exception EXCEPTION_BREAKPOINT exception (code=80000003) raised
+0024:fixme:ntdll:enum_firmware_info info_class SYSTEM_FIRMWARE_TABLE_INFORMATION provider 4649524d
+0024:err:winediag:nodrv_CreateWindow Application tried to create a window, but no driver could be loaded.
+0024:err:winediag:nodrv_CreateWindow L"The explorer process failed to start."

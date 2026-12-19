@@ -1,0 +1,41 @@
+[1] ps1 yukleme
+ps1 yuklendi (23,527 bayt), PC boyut: 23527
+[2] temizlik
+[3] v527 kousu (detach, 600sn)
+  [t+20s] 22 satir | son: [  18.16] [izle t+18s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 
+  [t+40s] 25 satir | son: [  38.12] [izle t+38s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 
+  [t+60s] 28 satir | son: [  56.20] [izle t+56s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 
+  [t+80s] 32 satir | son: [  80.34] [izle t+80s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 
+  [t+100s] 35 satir | son: [  98.08] [izle t+98s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 
+  [t+120s] 39 satir | son: [ 122.18] [izle t+122s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+140s] 42 satir | son: [ 140.25] [izle t+140s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+160s] 45 satir | son: [ 158.29] [izle t+158s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+180s] 49 satir | son: [ 182.38] [izle t+182s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+200s] 52 satir | son: [ 200.49] [izle t+200s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+220s] 56 satir | son: [ 225.19] [izle t+225s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+240s] 59 satir | son: [ 243.28] [izle t+243s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+260s] 62 satir | son: [ 261.38] [izle t+261s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+280s] 66 satir | son: [ 285.53] [izle t+285s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+300s] 69 satir | son: [ 304.10] [izle t+304s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+320s] 73 satir | son: [ 328.22] [izle t+328s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+340s] 76 satir | son: [ 346.31] [izle t+346s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+360s] 80 satir | son: [ 370.45] [izle t+370s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+380s] 83 satir | son: [ 388.54] [izle t+388s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+400s] 87 satir | son: [ 412.08] [izle t+412s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+420s] 90 satir | son: [ 430.22] [izle t+430s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+440s] 94 satir | son: [ 454.36] [izle t+454s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+460s] 97 satir | son: [ 472.42] [izle t+472s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+480s] 100 satir | son: [ 490.50] [izle t+490s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+500s] 104 satir | son: [ 514.61] [izle t+514s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+520s] 107 satir | son: [ 532.70] [izle t+532s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+540s] 111 satir | son: [ 556.80] [izle t+556s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+560s] 114 satir | son: [ 574.88] [izle t+574s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+580s] 118 satir | son: [ 599.72] [izle t+599s] .text=00000000 unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0
+  [t+600s] 122 satir | son: [ 602.08] OZET: unpack=False fw=0 qip7=0 qip1E=0 qip1F=0 cookie=0 sit11=0 qsi23=0 let=0 exc=0
+[4] log kaydedildi (14647 karakter)
+[5] ekran + INSERT zinciri
+[kanit] /home/z/my-project/download/v527_kanit/v527_calisma.png (434,642 B)
+[kanit] /home/z/my-project/download/v527_kanit/v527_insert_1.png (434,834 B)
+[kanit] /home/z/my-project/download/v527_kanit/v527_insert_2.png (434,931 B)
+[kanit] /home/z/my-project/download/v527_kanit/v527_insert_3.png (434,966 B)
+TAMAM

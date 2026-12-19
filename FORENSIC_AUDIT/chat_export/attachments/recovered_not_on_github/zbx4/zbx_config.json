@@ -1,0 +1,7 @@
+{
+  "session_id": "589fc72a5ab7",
+  "encryption_key": "e64365e651fd4ea837b0a9eb913219810a6f1652695675a43b76cac3a9cc34a9",
+  "auth_token": "50651b2196c143223a126d99691e6c84",
+  "broker": "broker.emqx.io",
+  "port": 1883
+}

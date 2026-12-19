@@ -1,0 +1,7 @@
+{
+ "sha_eslesti": true,
+ "dx11_alive": "DX11_RENDERED_3_FRAMES fov=90.0 chk=1",
+ "autologon": "HKEY_LOCAL_MACHINE\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\r\n    AutoAdminLogon    REG_SZ    1",
+ "pencereler": [],
+ "shot": "/home/z/my-project/scripts/v484_shot_dx11probe.png"
+}

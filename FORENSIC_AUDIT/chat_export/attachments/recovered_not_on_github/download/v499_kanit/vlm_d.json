@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Here is the text from the dialog box:\n\n**Message:**\n```\nError at hooking API \"NtQueryAttributesFile\"\nDumping first 32 bytes:\nB8 7D 00 00 00 BA 50 CD CF 7B FF D2 C2 08 00 90\nB8 7E 00 00 00 BA 50 CD CF 7B FF D2 C2 08 00 90\n```\n\n**Button label:** `OK`\n\n(This is the famous error dialog often associated with DMA-style cheats/anti-cheat detections — the dumped bytes show the classic hook stub pattern `mov eax, syscall number; mov edx, 0x7BCDCF50; call edx; ret 8; nop`.)",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797285443,
+  "id": "20261215055720bde3f27083f54d42",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261215055720bde3f27083f54d42",
+  "usage": {
+    "completion_tokens": 162,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 628,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 790
+  }
+}

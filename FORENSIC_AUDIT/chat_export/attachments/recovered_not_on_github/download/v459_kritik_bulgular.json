@@ -1,0 +1,41 @@
+{
+ "tur": "V459",
+ "zaman": "2026-12-09 17:25:00",
+ "oturum_ozeti": {
+  "V456": "kurtarma (regen sha TAM + determinizm #7) + pozitif kontrol + s0/s1 paralel restart + egress haritası + Y450",
+  "V457": "DFG L1 75/75 Jaccard-1,0 + karakter kanalı 0x2f705c#9 126/126 birebir + 126 kökeni kapandı + aile aynası + Y451",
+  "V458": "çıktı tamponu 0x2f711c (LPCWSTR) 126/126 + takas +1/−1 + L2 DFG 40/41 + Y452",
+  "V459": "izleme-3 (anlık CPU %73/%76) + oturum kapanışı"
+ },
+ "izleme3": {
+  "olay": "sabitleme sonrası anlık ölçüm: s0 %73 · s1 %76 (jiffies) — süreçler canlı; s0 ilk restart-birimi 100+ dk (ağır-j1 bölgesi, yeni rekor adayı)",
+  "kanit": "kapsam %16,6 (432/2606) · λ=0,50 · P(0)=%61 · hit 0 · s1 6 birim/3.117 sn (2 doğal ağır: 1.000 + 1.718 sn)",
+  "onem": "projeksiyon: tam uzay ~3-4 gün (%75 verimlilik düzeltmeli üst sınır)"
+ },
+ "seriler": {
+  "yasa": "197/197",
+  "denklem": "117/117",
+  "zincir": "90/90",
+  "a_cizelge": "65/65",
+  "oracle": "5.901/5.901",
+  "bagimsiz_uretim": "126/126",
+  "dfg_l1": "75/75",
+  "dfg_l2": "40/41",
+  "karakter_kanali": "126/126",
+  "cikti_izgarasi": "126/126",
+  "takas": "126/126",
+  "tur_sayaci": "6/6",
+  "tur_tabani": "126/126",
+  "determinizm": "7 kanıt"
+ },
+ "kalan_basliklar": [
+  "KAMPANYA: tam uzay ~3-4 gün; λ=3,0 sınaması bitişte; hit anında analiz",
+  "AÇIK KANALLAR: 0x2f705c #1 (2/6) + #11 (4-değer) + L2 sözlük tam dökümü",
+  "ORİJİNAL DOSYA: 429 watcher + insan-oturumu yolları (Görev 4)"
+ ],
+ "v460_onerisi": [
+  "izleme-4: temiz hız profili + s0 ağır-birim dökümü;",
+  "açık kanal kimlikleri (#1, #11);",
+  "L2-sözlük tam döküm (bud ≠ tam)."
+ ]
+}

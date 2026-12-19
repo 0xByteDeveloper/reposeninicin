@@ -1,0 +1,155 @@
+{
+  "generated_at": "2026-12-18T12:12:18.783072+00:00",
+  "chat": {
+    "id": "568fa9c9-1d3f-41ca-bbea-a1448e7a84b0",
+    "title": "DeepScan Active: GitHub & Chat.z.ai Tasks",
+    "model": "glm-5.3",
+    "first_message": "2026-11-29T13:03:09",
+    "last_message": "2026-12-16T09:11:24",
+    "messages_total": 270,
+    "user_messages": 132,
+    "assistant_messages": 138,
+    "batch_packs": 9,
+    "batch_missing": 0,
+    "tool_calls_total": 17285,
+    "thought_process_messages": 11400,
+    "download_method": "GLM_Manager (AI_TOOLS) — GET /api/v1/chats/{id} agaci + POST messages/batch 30'luk paketler + kronolojik duzeltme"
+  },
+  "files": {
+    "raw_messages": [
+      {
+        "path": "raw_messages/chat_full_raw.json",
+        "size": 72787503,
+        "sha256": "3b725ca85652373fcfbaec67b8981f5fad76ffc8d3d83bacae8aff2537821d22"
+      },
+      {
+        "path": "raw_messages/raw_chat_tree.json",
+        "size": 85907,
+        "sha256": "79d9257c2652aeef77d39efa0e32f4040cd06d006e96e1a6ce35f5903669796e"
+      },
+      {
+        "path": "raw_messages/raw_batch_packs/pack_01.json",
+        "size": 11387230,
+        "sha256": "4e405ebf29b51676401c8880e4859db2d80ed9de28c148f6990e6f9a3d9d08a3"
+      },
+      {
+        "path": "raw_messages/raw_batch_packs/pack_02.json",
+        "size": 11967182,
+        "sha256": "402bfea6448a60a2d6007f9c3aa0716cfd331cb564034e54b7ca8aafd668103f"
+      },
+      {
+        "path": "raw_messages/raw_batch_packs/pack_03.json",
+        "size": 10668633,
+        "sha256": "2cb796c1cd46ec3ffc64f306d43a3f6c5acaeea0db679ba5ecc510b4245c5343"
+      },
+      {
+        "path": "raw_messages/raw_batch_packs/pack_04.json",
+        "size": 5264641,
+        "sha256": "ae0cc4a038c737b75d558464f6512c229c73330d6d01fb9495f4b4627b76c913"
+      },
+      {
+        "path": "raw_messages/raw_batch_packs/pack_05.json",
+        "size": 11656029,
+        "sha256": "b60aa4e8d02218fb87506e8cbe3f26b62a1cb3f22f3775e66e10c594efb728d6"
+      },
+      {
+        "path": "raw_messages/raw_batch_packs/pack_06.json",
+        "size": 15720962,
+        "sha256": "5ee10ea0d6e9c79eebcda9dda4ef43d50877f34f5afc9b0b648bb4ead0d7a8e6"
+      },
+      {
+        "path": "raw_messages/raw_batch_packs/pack_07.json",
+        "size": 15288843,
+        "sha256": "9bb2a8c89e94022ea93b66b93c4f3065ee6df0184729c09559914d14a6678cb8"
+      },
+      {
+        "path": "raw_messages/raw_batch_packs/pack_08.json",
+        "size": 14913251,
+        "sha256": "037b271d28459f38c2fff08c254b9074d8bef4f7d0ffcf2bc2389430a84eddb0"
+      },
+      {
+        "path": "raw_messages/raw_batch_packs/pack_09.json",
+        "size": 9140276,
+        "sha256": "a53618dbd31da4418913926bc23b69d4aa7aa366e119e1f0397e20c916d0b360"
+      }
+    ],
+    "normalized_messages": [
+      {
+        "path": "normalized_messages/chat_full.md",
+        "size": 47632174,
+        "sha256": "03aa399f3a08415110d8585efc2db8c35a296fd4a937dc813767b1f3f9c960b2"
+      },
+      {
+        "path": "normalized_messages/chat_full.txt",
+        "size": 48902731,
+        "sha256": "5774604e494a16c1ef52760f5ffb018702b653c0c5597c8630ebf0883f7afe06"
+      },
+      {
+        "path": "normalized_messages/chat_stats.json",
+        "size": 852,
+        "sha256": "d5502321da8c9df0a238058ac9ab0e9049e8dbf2124b5025e0a97e77eddc70b6"
+      },
+      {
+        "path": "normalized_messages/daily_tool_calls.txt",
+        "size": 1605,
+        "sha256": "533b5f4dbc9592c68662458f2a95681f711eae4e91a7592511e50bc107a6fa03"
+      },
+      {
+        "path": "normalized_messages/error_string_evidence.txt",
+        "size": 7264,
+        "sha256": "895aa78764aa709be44945d12a1fc58c4f84978ab00cd789e11e3bcb29163422"
+      },
+      {
+        "path": "normalized_messages/event_stats.txt",
+        "size": 513,
+        "sha256": "0ea4b4e4296cabf06b011831e91a7c1dc2cafd446184ab453ef96f8a68f1f759"
+      },
+      {
+        "path": "normalized_messages/pct100_claims.txt",
+        "size": 62224,
+        "sha256": "bc36f7bf5cd8f69ca2d7daa238da17f7014d093663868674a6538fc1d4a95542"
+      },
+      {
+        "path": "normalized_messages/taskfiles_full_meta.json",
+        "size": 1083353,
+        "sha256": "e3b3878e4af1a24486ae80d7a481eca09b298c87ab8802f20dc361ba05178f3f"
+      },
+      {
+        "path": "normalized_messages/taskfiles_listing.txt",
+        "size": 2003416,
+        "sha256": "81307ce44436335e9a5b97f331f4b4363f77a111819c91b0620554825fcfbde9"
+      },
+      {
+        "path": "normalized_messages/user_messages_full.txt",
+        "size": 909599,
+        "sha256": "ef4fe8a96a7619b3c1bff29a5a212cd5b2f22a88c7611053e5e73a1c4ad2ed35"
+      },
+      {
+        "path": "normalized_messages/write_files_timeline.txt",
+        "size": 124064,
+        "sha256": "799d8963dd17041d3815e1362df0ee8be4dd041bff5259f67c92dad4fbc52203"
+      },
+      {
+        "path": "normalized_messages/ws_tree.json",
+        "size": 72641,
+        "sha256": "1992284eece6bf00590c7abce9cebdb8ffa1bb1c76a1976763749ba425586530"
+      }
+    ],
+    "tool_calls": [
+      {
+        "path": "tool_calls/tool_calls_all.jsonl",
+        "size": 25549961,
+        "sha256": "b3c8b8f0780a806db63a0ac1175138e9dd086c0990fa31f5394a4b59d051e3b7"
+      }
+    ]
+  },
+  "attachments_summary": {
+    "recovered_not_on_github_count": 1621,
+    "recovery_manifest_full": "recovery_manifest_full.json (1968 kayit: kaynak, yol, boyut, sha256, GitHub'da olup olmadigi)",
+    "not_downloaded": [
+      "work/imgui_god/, work/imgui_sdk/, work/mwroot/ (MinGW/ImGui SDK kaynaklari ~419MB, ucuncu tarafi; liste recovery_manifest_full.json + taskfiles_full_meta.json icinde)",
+      ".zig/ Zig SDK (2449 dosya, 26.8MB; ayni sekilde listelendi)",
+      "scripts/v492_kanit/ icinde 13 dosya + v439/v440/v441_5a_indirme_dongusu.sh — kaynakta 0 bayt (HTTP 200, 0 byte; bos kayit)"
+    ]
+  }
+}

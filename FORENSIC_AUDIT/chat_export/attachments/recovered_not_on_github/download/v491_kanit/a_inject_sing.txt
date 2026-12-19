@@ -1,0 +1,9 @@
+17:05:44.108 [T0A98] ZBX zbx_inject V482-a — asama-loglu enjektor
+17:05:44.124 [T0A98] S1 OK pid=1404
+17:05:44.124 [T0A98] S2 OK OpenProcess handle=000000F4 hedef pid=1404
+17:05:44.124 [T0A98] S3 OK [1/1] C:\Users\Admib\Desktop\deploy491\dlls\Singularity.vmp.dll boyut=9659904 bayt
+17:05:44.124 [T0A98] S4 OK uzakTampon=07CB0000 yaz=58 oku=58 dogrulama=TAM
+17:05:44.124 [T0A98] S5 OK kernel32=76290000 LoadLibraryA=762B2990
+17:05:50.093 [T0A98] S6 OK bekleme=0 LoadLibrary donusu=0x71BF0000 (modul tabani) sure=5968.4ms
+17:05:50.093 [T0A98] S7 OK modul listesinde: Singularity.vmp.dll taban=0x71BF0000 eslesme=TAM
+17:05:50.093 [T0A98] OZET dll=1 hepsi=1 — enjektor bitiriyor

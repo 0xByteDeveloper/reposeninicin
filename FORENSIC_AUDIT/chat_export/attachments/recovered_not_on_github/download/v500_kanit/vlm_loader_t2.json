@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Ekranda **hata diyalogu** var (loader UI değil).\n\n**Diyalog detayları:**\n- **Başlık (title bar):** `metin2-mobware-v3-loader.exe`\n- **İkon:** Kırmızı X'li hata (error) ikonu\n- **Mesaj metni:** `Initialization error 2`\n- **Buton:** Tek bir **OK** butonu (varsayılan/odaklı durumda, klavyeyle onaylanabilir)\n- Pencerede kapatma (X) butonu da mevcut; minimize/maksimize butonları yok (standart MessageBox diyalogu).\n\nYani loader açılmadan başlatma sırasında hata vermiş: \"Initialization error 2\".",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797359703,
+  "id": "20261216023459416896bd7a9b4d09",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261216023459416896bd7a9b4d09",
+  "usage": {
+    "completion_tokens": 172,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2099,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2271
+  }
+}

@@ -1,0 +1,57 @@
+19:27:06.210 [T0E38] BANNER ZBX kalkan V484-stealth (A6 VEH crash-guard + refcount + watchdog; inline kancalar stealth=1 ile yonetilir) — pid=4816 kalkan=73A20000..73A97000 host=006D0000..0071B000
+19:27:06.211 [T0E38] BANNER modul haritasi: 52 kayit — yukleme penceresinde kalkan/host disi her crash IPTAL (kullanici emri)
+19:27:06.211 [T0E38] STACK A1: INJECT STACK (DllMain cagrisi buradan geliyor) (15 kare):
+19:27:06.211 [T0E38] STACK   #00 73A24D63  kalkan.dll!+004D63
+19:27:06.211 [T0E38] STACK   #01 77531D36  ntdll.dll!+071D36
+19:27:06.211 [T0E38] STACK   #02 774F5558  ntdll.dll!+035558
+19:27:06.211 [T0E38] STACK   #03 77503EDF  ntdll.dll!+043EDF
+19:27:06.211 [T0E38] STACK   #04 77504786  ntdll.dll!+044786
+19:27:06.211 [T0E38] STACK   #05 775140C4  ntdll.dll!+0540C4
+19:27:06.212 [T0E38] STACK   #06 774F4FDC  ntdll.dll!+034FDC
+19:27:06.212 [T0E38] STACK   #07 77504DEC  ntdll.dll!+044DEC
+19:27:06.212 [T0E38] STACK   #08 77504D13  ntdll.dll!+044D13
+19:27:06.212 [T0E38] STACK   #09 75330A8F  KERNELBASE.dll!+0F0A8F
+19:27:06.212 [T0E38] STACK   #10 7532F7A6  KERNELBASE.dll!+0EF7A6
+19:27:06.212 [T0E38] STACK   #11 7532F652  KERNELBASE.dll!+0EF652
+19:27:06.212 [T0E38] STACK   #12 75E86359  KERNEL32.DLL!+016359
+19:27:06.212 [T0E38] STACK   #13 77527B74  ntdll.dll!+067B74
+19:27:06.212 [T0E38] STACK   #14 77527B44  ntdll.dll!+067B44
+19:27:06.212 [T0E38] A2-cfg mod=canli (crash-guard: canli — crash veren fonksiyon IPTAL)
+19:27:06.212 [T0E38] A2-cfg stealth=acik (inline kancalar YOK — VEH-only koruma (Themida tespitine gorunmezlik))
+19:27:06.213 [T0E38] A2-cfg kara_esik=3
+19:27:06.213 [T0E38] A2 hedef listesi: C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\dlls\metin2-mobware-v3.dll
+19:27:06.213 [T0E38] A2 gecerli hedef sayisi: 1
+19:27:06.213 [T0E38] A6 crash-guard VEH kuruldu handle=07A78F80 mod=canli kara_esik=3 — hedef DLL icinde crash veren (pointer'li) fonksiyonlar calismadan iptal edilecek
+19:27:06.213 [T0E38] STEALTH inline kancalar (A3a log + A3c izleme + A4 guard) TOPLUCA ATLANDI — surecte TEK yamali bayt yok; kalan koruma = VEH crash-guard + refcount + watchdog
+19:27:06.213 [T0E38] A3 [1/1] yukleniyor (zaman asimi 25 sn): C:\Users\Admib\Desktop\zbx4_yeni_kopru\tools\dlls\metin2-mobware-v3.dll
+19:27:07.852 [T12E8] A3   ref0 ILK YUKLEME OK handle=72E10000 — DllMain TAMAMLANDI
+19:27:07.855 [T123C] CRASH kod=C0000005 CALISTIRMA eip=?bellek!+000000 hedefAdres=00000000 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+19:27:07.856 [T12E8] A3   ref5 kilit tamam (refcount +6)
+19:27:07.857 [T123C] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+19:27:07.858 [T123C] STACK   #00 73A247FB  kalkan.dll!+0047FB
+19:27:07.859 [T0E38] A3   KILIT: metin2-mobware-v3.dll base=72E10000 son=73A13000 refcount+=6 — tek FreeLibrary artik dusuremez
+19:27:07.861 [T123C] STACK   #01 73A22804  kalkan.dll!+002804
+19:27:07.861 [T0E38] A5 watchdog basladi (500ms dongu)
+19:27:07.862 [T123C] STACK   #02 7752BBA6  ntdll.dll!+06BBA6
+19:27:07.863 [T123C] STACK   #03 7752808B  ntdll.dll!+06808B
+19:27:07.866 [T123C] STACK   #04 77534216  ntdll.dll!+074216
+19:27:07.868 [T123C] STACK   #05 72E1C553  ?bellek!+72E1C553
+19:27:07.870 [T123C] STACK   #06 72E19E90  ?bellek!+72E19E90
+19:27:07.873 [T123C] STACK   #07 75E86359  KERNEL32.DLL!+016359
+19:27:07.874 [T123C] STACK   #08 77527B74  ntdll.dll!+067B74
+19:27:07.876 [T123C] STACK   #09 77527B44  ntdll.dll!+067B44
+19:27:07.892 [T123C] IPTAL ?bellek!+000000 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+00C18C'e 0 dondu (crash veren fonksiyon calismaz)
+19:27:08.040 [T123C] CRASH kod=C0000005 OKUMA eip=metin2-mobware-v3.dll!+0A2963 hedefAdres=00000002 (NULL/bozuk POINTER — oyun baglami yok) [1. kez]
+19:27:08.042 [T123C] STACK crash aninda stack (fonksiyon nereden cagrildi) (10 kare):
+19:27:08.044 [T123C] STACK   #00 73A247FB  kalkan.dll!+0047FB
+19:27:08.050 [T123C] STACK   #01 73A22804  kalkan.dll!+002804
+19:27:08.053 [T123C] STACK   #02 7752BBA6  ntdll.dll!+06BBA6
+19:27:08.055 [T123C] STACK   #03 7752808B  ntdll.dll!+06808B
+19:27:08.056 [T123C] STACK   #04 77534216  ntdll.dll!+074216
+19:27:08.057 [T123C] STACK   #05 72E1C563  metin2-mobware-v3.dll!+00C563
+19:27:08.058 [T123C] STACK   #06 72E19E90  metin2-mobware-v3.dll!+009E90
+19:27:08.061 [T123C] STACK   #07 75E86359  KERNEL32.DLL!+016359
+19:27:08.066 [T123C] STACK   #08 77527B74  ntdll.dll!+067B74
+19:27:08.069 [T123C] STACK   #09 77527B44  ntdll.dll!+067B44
+19:27:08.072 [T123C] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+19:27:08.073 [T123C] IPTAL metin2-mobware-v3.dll!+0A2963 calismadan sonlandirildi — cagiran metin2-mobware-v3.dll!+009CB0'e 0 dondu (crash veren fonksiyon calismaz)

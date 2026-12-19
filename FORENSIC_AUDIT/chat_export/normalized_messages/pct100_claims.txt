@@ -1,0 +1,342 @@
+[3] 2026-11-29T13:20:17 | , değer-değer birebir! Şimdi statik unpack'e geçiyorum (Y22 5-adım yöntemi — packtheoutputfile + fileALLTRUE): **PACKTHEOUTPUTFILE TAM ÇÖZÜLDÜ: .text %100 (5766/5766) + OEP 32/32 birebir!** fileALLTRUE sonuçlarını görüp import anahtarı kısmını kontrol ediyorum: **fileALLTRUE DA TAM ÇÖZÜLDÜ:** .text %96,
+---
+[3] 2026-11-29T13:20:17 | gular: **improtprotection'da .text %96,8** (thunk'lar RSZ'li dosyada GÖRÜNÜR — pack'siz!) + **ikinci anahtar 0xE3AEAD25 kırıldı**; diğerlerinde .text %100 (fonksiyon seçilmemiş, sadece dosya-seviyesi seçenekler + 3'er yeni VM bölümü). Son olarak 40MB'lık test641.vmp.exe girdisini analiz edip raporu yazı
+---
+[3] 2026-11-29T13:20:17 | 4 olay birebir** (oracle, tam oyun semantiği: hareket+yem+skor+maze). Yeni: E8-CALL stub girişi + VIP=r11 ileri-yön çözdüm | | ORJ **PACK** | **.text %100,0 + OEP 32/32** | | ORJ **ALL** | .text %96,5 + OEP 32/32 + **import key 0x8083A827 kırıldı** + 36.753 string (anti-debug sürücü seti, sbiedll, Zw AP
+---
+[3] 2026-11-29T13:20:17 | 3AEAD25 | | **40MB V341 ALL** (20dk/39MB şikâyeti) | .text %93,8 + OEP 32/32 + 24MB VM decode | | Kalan 6 varyant | Tam envanter (bölüm yapısı, .text %100, VM bölüm boyutları) |  **8 analiz aracı kodlandı** (tc_analiz, v364b-h...) — hepsi repoda.  ## Teslimatlar - [Rapor.md](/home/z/my-project/download/
+---
+[5] 2026-11-29T14:10:11 | rçek güç sırasına koyayım:  ## Yeni DLL güç matrisi (transfer edilebilirlik)  | Koruma katmanı | Güç | Neden | |---|---|---| | Teşhis + PE iskelet | ~%100 | İlk-bayt (E9/CC/00) + RSZ=0 kalıbı + PACKER_INFO imzası motordan biliniyor; `teshis` komutu otomatik | | PACK / LZMA / OEP | Yüksek | PACKER_INFO f
+---
+[9] 2026-11-29T21:50:02 | ı 32-bit DLL'lere uyarlıyorum. Yeni script: Singularity_final.dll'de **4 LZMA akışı TAM ÇÖZÜLDÜ** (.text + .rdata + .data + .UzA0 VM bölümü — doluluk %100)! 5. girişten sonrası tablo-dışı çöp (geçersiz RVA filtresi ekleyeceğim). Metin2 sonucuna bakalım: Script pipe ile kesildi, rapor yazılmamış. Doğruda
+---
+[9] 2026-11-29T21:50:02 | * - **OEP 0x13F0: 32/32 birebir** ✓ - .text %98.77 — 65 fark bloğunun TAMAMI `ff15→e8` import-thunk dönüşümü (bilinçli, V334 kategorisi) - .data/.tls %100  Şimdi tüm sonuçları MVP_ANALIZ raporuna yazıp push ediyorum: Rapor hazır. Hatalar.md'ye bugünkü turun küçük hatalarını ekleyip (3 hata-ve-düzeltme k
+---
+[9] 2026-11-29T21:50:02 | ını) EK'e yazmamıştım. Ekleyip son push'u yapıyorum: Yarıda kalan tüm iş tamamlandı. Özet:  ## Yapılanlar (V365 turu)  **1. İki hedef DLL de ÇÖZÜLDÜ (%100 pack katmanı):** - **Singularity_final.dll** (32-bit): 4/4 LZMA akışı → D3D9 ImGui hook framework + Python enjektörü (EndScene_hook, combo_hack, HEAD
+---
+[11] 2026-11-29T23:34:15 | ını da görelim: IAT tamamen **çözülmemiş** durumda — değerler .UzA2 paket bölümüne işaret ediyor (runtime'da loader dolduracak). Yani import koruması %100 aktif. Şimdi son parça: Singularity'nin .rdata'sındaki **642 KB'lik şifreli blob'un kimliği** ve .text'teki mutation junk oranı: Tam tablo netleşti. 
+---
+[11] 2026-11-29T23:34:15 | *kutuyu çözdüm, kilitli çekmeceleri çözmedim.** Ghidra'da anlamsız görmenin sebebi net çıktı:  ## Ne şifreliydi, ne çözüldü  **Çözülen (PACK katmanı, %100):** 4 bölümün tamamı diskte sıfırdı (RSZ=0), hepsi .UzA2/.retard1 içinde LZMA'ydı → bayt-bayt geri kurdum. UNPACKED.dll'deki .text gerçek kod.  **Çöz
+---
+[11] 2026-11-29T23:34:15 | in "şifreli" bölgesi (0x124000) aslında **float64 koordinat dizisi** — entropi yanılgısı.  **Gerçek statik çözülme:** Singularity ~%48, mobware ~%78. %100 için runtime dump (Windows VM'de) veya .FYP'den statik VM lift gerekli (V367 planı raporda).  Deliverables: [MVP_DERIN_ANALIZ.md](/home/z/my-project/
+---
+[13] 2026-11-29T23:51:25 | anahtar=0x48f25d8f**. 34 dal flip'i + tam-snapshot restore ile kapıyı aşamadım — muhtemelen gerçek Windows DLL adreslerini içeriyor.  **Sonuç:** PACK %100 + import iskeleti + VM protokolü + loader haritası elimizde; son adım için gerçek kernel32/ntdll görüntüleri gerekli (Windows VM'de veya KozDbg+x32db
+---
+[19] 2026-11-30T18:35:20 | faz bazlı — [DURUM_RAPORU_V372.md](download/DURUM_RAPORU_V372.md))  | Faz | Singularity | Mobware | |---|---|---| | Ortam kontrolleri + 6 HG kapısı | %100 | %100 | | VMP dosya-bütünlük checksum | **⏳ %75** — karşılaştırma noktası avlandı, yama stratejisi hazır | **⏳ %60** | | İstisna-tabanlı VM akışı | 
+---
+[19] 2026-11-30T18:35:20 | lı — [DURUM_RAPORU_V372.md](download/DURUM_RAPORU_V372.md))  | Faz | Singularity | Mobware | |---|---|---| | Ortam kontrolleri + 6 HG kapısı | %100 | %100 | | VMP dosya-bütünlük checksum | **⏳ %75** — karşılaştırma noktası avlandı, yama stratejisi hazır | **⏳ %60** | | İstisna-tabanlı VM akışı | **%70**
+---
+[21] 2026-11-30T21:40:36 | saplı-dağıtımında sapıyor → tek gerçek karar cmp'sini ayırmak kaldı.  ## Yeni faz tablosu  | Faz | Sing | Mobware | |---|---|---| | Ortam + kapılar | %100 | %100 | | Bütünlük **bulgu** | **%100** | **%100** | | Bütünlük **geçiş** | %85 (1 cmp kaldı) | %85 | | **Toplam** | ~%20 | ~%19 |  Kritik nokta: te
+---
+[21] 2026-11-30T21:40:36 | ağıtımında sapıyor → tek gerçek karar cmp'sini ayırmak kaldı.  ## Yeni faz tablosu  | Faz | Sing | Mobware | |---|---|---| | Ortam + kapılar | %100 | %100 | | Bütünlük **bulgu** | **%100** | **%100** | | Bütünlük **geçiş** | %85 (1 cmp kaldı) | %85 | | **Toplam** | ~%20 | ~%19 |  Kritik nokta: tek cmp a
+---
+[21] 2026-11-30T21:40:36 | karar cmp'sini ayırmak kaldı.  ## Yeni faz tablosu  | Faz | Sing | Mobware | |---|---|---| | Ortam + kapılar | %100 | %100 | | Bütünlük **bulgu** | **%100** | **%100** | | Bütünlük **geçiş** | %85 (1 cmp kaldı) | %85 | | **Toplam** | ~%20 | ~%19 |  Kritik nokta: tek cmp ayrımı → deşifre fazı açılır → %5
+---
+[21] 2026-11-30T21:40:36 | ini ayırmak kaldı.  ## Yeni faz tablosu  | Faz | Sing | Mobware | |---|---|---| | Ortam + kapılar | %100 | %100 | | Bütünlük **bulgu** | **%100** | **%100** | | Bütünlük **geçiş** | %85 (1 cmp kaldı) | %85 | | **Toplam** | ~%20 | ~%19 |  Kritik nokta: tek cmp ayrımı → deşifre fazı açılır → %5→%60 sıçram
+---
+[23] 2026-12-01T00:29:16 | *Kesin koşu:** döngü EPILOGU'nda (0x106141e0) gerçek CRC'leri yakala — emülatörün kendi hesapladığı değerlerle eşleşmeyi birebul: **PYTHON CRC MODELİ %100 DOĞRULANDI** (epilog rawCRC'leri birebir eşleşiyor!) — ama X değerleri 197 segmentin HİÇBİRİNDE yok → **X'ler başka bir hash ailesinden!** Başka SBOX
+---
+[23] 2026-12-01T00:29:16 | 74 durum raporunu yazayım: Push repo hazır. V374 dosyalarını ekleyip commit+push yapayım: Push tamam (36911a9). Çalışmaya devam — SINGULARITY'yi aynı %100 anlayış seviyesine taşıyayım. Önce SING'in hash döngüsünü izlerden bulayım (offline): SING'in hash döngüsü bulundu (EAX=CRC, ECX=işaretçi, SBOX @0x10
+---
+[23] 2026-12-01T00:29:16 | RIM SABİTLERİ! SING segment CRC'lerini offline doğrulayayım: SING: 203 segment, CRC'ler yakalandı (başlangıçlar prolog kancası olmadan yok — mob'daki %100 doğrulama aynı döngü yapısıyla geçerli). Şimdi SING handler kataloğu (offline) + TSC ×2 karar koşusu: SING kataloğu bitti — **17 rdtsc sitesi, 1.604 
+---
+[23] 2026-12-01T00:29:16 | 48K+67K benzersiz EIP taksonomisi), bold97 derlendi+test edildi (3.7+ hesaplı-dispatch sınırı belgelendi), forum düzeltmeleri uygulandı (**LZMA zaten %100 statik açıktı** — "0%" yanlıştı).  ## Neden OEP/IAT hâlâ kapıda?  Kapı artık net biliniyor: **TSC ince-modeli (×4 civarı doğru aday) + final agregasy
+---
+[26] 2026-12-01T12:34:16 | atik akış sözcüğü, rolling key). Tek çevre-bağımlı bileşen = **anahtar (EBX)**. Şimdi modeli doğrulayıp gereken anahtarı hesaplayayım: **İKİ MODEL DE %100 DOĞRULANDI:** 1. Verdict = transform(statik akış sözcüğü w=0xe4af1223, anahtar) — model birebir  2. Hash2 = düz CRC-32(init=0) statik dosya baytları 
+---
+[26] 2026-12-01T12:34:16 | — hangi çeklerde sapma var: Tüm 5 çek tasarım değerlerinde (+2604, +4, +8, -2070, -2070 — check4/5 eşitliği tasarım işareti) → **anahtar #123.218M'de %100 doğru!** Sapma kesinlikle pencere içinde. Test edilmemiş tek boyut: **TSC çarpanı** (deltalar!). ×4.5 ile akış-aynı-anahtar-farklı testi: Araç zaman 
+---
+[26] 2026-12-01T12:34:16 | 72d4b8 vs 0x1f4d7f25 → FAIL; anahtar fetch'te 0x6ee15662, akış sözcüğü @0x1070ebfb. Gereken anahtarı hesaplayıp SING VFORCE-A koşusunu yapayım: Model %100 doğrulandı, gereken anahtar 0x1031f8e7. Harness'e genel (DLL-bağımsız) VFORCE parametreleri ekleyip SING koşusunu yapayım: **SING DE AYNI KADER:** Ce
+---
+[26] 2026-12-01T12:34:16 |  + [Yontemler.md](/home/z/my-project/download/Yontemler.md) (Y55–Y65, toplam 36 yöntem) içinde.  ## Bu turun tarihî bulguları  1. **Verdict anatomisi %100 çözüldü (iki DLL):** `cmp` bir ALDATMACA çıktı — bayrakları hiçbir dal tüketmiyor! Gerçek karar: `add ebp, ecx` — **değer, akış konumunu (OK/corrupte
+---
+[28] 2026-12-01T15:47:38 | rı açma planı.** Harita: (1) SING import mekânizması "—" → thunk tablosu statik avı ile açılacak; (2) MOB slot→API → isim tablosu statik devirt'u ile %100'e; (3) IAT rebuild → statik devirt yoluyla (OK-yoluna ihtiyaç duymadan); (4) "imkânsız-crack" → check-toplamından orijinal bayt geri-alma denemesiyle
+---
+[32] 2026-12-01T19:42:44 | an süreci kapanmış). `setsid` ile tam ayırarak yeniden başlatıyorum: Sandbox geri dönüştürülmüş — unicorn silinmiş. Yeniden kuruyorum: v377a koşuyor (%100 CPU). Bu sırada **Görev 4** (MOB ana-init savrulma noktası) için mpiv2 verisini analiz edeyim: mpiv2'nin son EIP'si **.rdata içinde** (0x1010dbec) — 
+---
+[34] 2026-12-01T21:05:07 | .792 talimat!) EBX'e dokunan SADECE 2 talimat: `cmp bx,0x13b4` (sonucu çöp — mov ecx,[esi] üzerine yazıyor) ve verdict'in kendi `xor ecx,ebx`'i! Yama %100 güvenli. REGPATCH mekanizmasını ekleyip v378b'yi başlatıyorum — **doğal anahtar-düzeltme deneyi**: **TARİHİ SONUÇ — v378b:** REGPATCH @#128,066,700 (
+---
+[36] 2026-12-01T23:49:41 | rine götürüyor** — dispatch sonrası koşullu dallanmalar (ja) akışı duruma göre değiştiriyor (V378'in H-A bulgusuyla tutarlı). Kripto çekirdek yine de %100 statik. Şimdi aynı motoru **bytecode fazına** (ESI=0x10b88xxx) uygulayayım: Bayt adımlarında sistematik sapma (0x28 vs hesaplanan) — bytecode fazında
+---
+[40] 2026-12-02T01:03:58 | .json)  **V381 için en değerli adım:** motoru sabit faza uygulayıp karakter-şifresi f()'yi çıkarmak (25 gözlenmiş enc→char çifti hazır) → kör pencere %100; ardından hash döngüsü içi. DEVAM dersen oradan sürerim.
+---
+[42] 2026-12-02T01:58:38 | Mİ ÇÖZÜLDÜ: `char = rol1([edi] ^ bl)` — EDI byte akışı + bl key akışı (akış şifresi). 8 mutasyon kopyası aynı karakteri yeniden üretiyor. Motor zaten %100 üretiyor. Şimdi motoru kör pencerenin TAMAMINA (geçiş fazı + sonuna, #128.058M) kadar uzatayım: Motor sabit fazı geçti, geçiş fazı başında (kayıt 22,
+---
+[44] 2026-12-02T09:44:10 | ez, python-seviyesi yazma). Ayrıca GWOI hücresi de bulundu: [0x105cd0a0] → 0x77a02a60. Üç IAT tohumu (GMFNW zaten vardı) ekleyip yeniden koşuyorum: **%100'E bir kayıt kala!** 42,738/42,739 — 3 API çağrısı da birebir (GWOI argümanları gerçek kayıtlarla aynı!). Tek fark SON kayıtta (#128,058,017): gerçek 
+---
+[44] 2026-12-02T09:44:10 |  ## SONUÇ TABLOSU (ilk deneme → redo)  | Ölçüm | İlk deneme | REDO | |---|---|---| | Kör pencere kl kaydı | 41,706/42,739 (%97.6) | **42,739/42,739 — %100 (v378a yolu)** | | Kuyruk (v378b) | — | **299/299** (TSC-junk ESI kaydı: EBX/EBP birebir) | | El-sıkışma kontratı | 4/5 (EDX yanlış) | **5/5 — EDX=0x
+---
+[46] 2026-12-02T11:21:52 | t hedef): Küçük hata — sıfır baytlar dict'te yok (CPU.mem yalnız nonzero tutar, okumada 0'a düşer — sorun değil). `geri.get(a,0)` ile düzeltiyorum: **%100 — 157,819/157,819 kayıt birebir!** Motor mesajın 125 karakterini üretti: **"ile corrupted! This program has been manipulated and maybe\x0ait's..."** 
+---
+[46] 2026-12-02T11:21:52 | zenlemeler karıştı — dosyanın güncel durumunu okuyup düzeltiyorum: Döngü bloğunu temizce düzeltiyorum: **GÖREV 1c TAM BAŞARI — KÖR PENCERE İLK BÖLÜMÜ %100 ÜRETİLDİ:** - **157,819/157,819 kayıt birebir** (C(-105)'ten karakter 1'den başlayıp tüm sabit faz + geçiş + API + kuyruk) - **Ölüm üretildi: 0x50bc3
+---
+[46] 2026-12-02T11:21:52 | :  ## SONUÇ TABLOSU (V381 redo → V382)  | Ölçüm | V381 redo | V382 | |---|---|---| | Kör pencere erken bölümü | üretilemedi | **157,819/157,819 kayıt %100 + ölüm birebir + 60,000/60,000 yazma** | | Mesaj üretimi | son 20 karakter | **125 karakter motor üretimi + gerçek 'F' = TAM 126 karakter** | | Kesin
+---
+[46] 2026-12-02T11:21:52 | festi.json](/home/z/my-project/download/mob_import_manifesti.json)  **V383 için en değerli adımlar:** (1) kurulum+C(-106) iz-iterasyonu → kör pencere %100'ün tamamlanması, (2) canlı koşu + rdtsc-değer kancası → MessageBoxW üretimi (devirt çıktısının son kullanıcı görünümü), (3) SING taraması (düşük önce
+---
+[48] 2026-12-02T13:39:00 | 54]'e) → **ESP0=0x2f705c** olmalı (V382'nin 0x2f7058 türetimi de yanlış — [0x2f7058] değeri push edi'nin kendi yazdığı!). Düzeltip koşayım: **C(-106) %100 ÇÖZÜLDÜ — 1,095/1,095 kayıt birebir, hata YOK!** Ve 0 okuma-tohumuyla — EDI0=0x10724d56 + ESP0=0x2f705c düzeltmeleri akışı tamamen kendi kendine üret
+---
+[48] 2026-12-02T13:39:00 | Library sonrası ~33k insn (motor junk'a düşüyor). İlk sapma noktasını bulayım: **GÖREV 2 TAMAMLANDI — MUHTEŞEM SONUÇ:** - EIP zinciri **19,664/19,664 %100 birebir** (tamiz kapsamı boyunca, sıfır fark!) - Motor koşuyu **gerçekle AYNI talimatta bitirdi**: #128,178,817'de 0xf000010 (MAGIC_RET — gerçek koşu
+---
+[48] 2026-12-02T13:39:00 | yim: ESP0 tek başına yetmedi — kurulum kalan sapmaları derin iz-iterasyon gerektiriyor (V384 malzemesi). Bu oturumun kazanımları zaten büyük: C(-106) %100 + post-handshake tam üretim + 2 motor düzeltmesi. Şimdi rapor + yöntemler + push aşamasına geçiyorum. Önce Yontemler formatına bakayım: Şimdi kritik 
+---
+[48] 2026-12-02T13:39:00 | alimatına) kesintisiz** üretti ve **gerçek koşuyla AYNI talimatta, aynı dönüş adresiyle (MAGIC_RET 0xf000010) bitirdi** - **EIP zinciri 19,664/19,664 %100** (v378h gerçek tam izle, sıfır fark) - **Yazma 60,000/60,000 birebir** — v378c + v378d çift kanıt - **MessageBoxW (0, 0x2f711c, 0x2f792c, MB_ICONERR
+---
+[48] 2026-12-02T13:39:00 | ayt→bit sarması — bellek-operand cmp'ler 4-bit aritmetikte çalışıyordu!), **#11** string/rep talimatları, FreeLibrary IAT tohumu  **Görev 1 — C(-106) %100 (1,095/1,095, hata yok):** V382'nin EDI0/ESP0 türetimlerinin ikisi de yanlışmış — gerçek-iz tersine çözümle EDI0=0x10724d56, ESP0=0x2f705c bulundu; o
+---
+[50] 2026-12-02T16:12:56 | KESİN çözüldü:** 1,492 = motorun ring-sınırı (#128,141,564) sonrası ürettiği yazmalar — log kaynağı yok, hata değil! Yazma birebirliği log kapsamında %100. Şimdi Görev 3 (SING taraması) için eski tanımı bulayım: SING taraması tanımı netleşti: Y103 tek-baytı dışladı (32,136 bit-flip + 1M tam-değer, senti
+---
+[50] 2026-12-02T16:12:56 | riptini hazırlayayım: Push başarılı: `44ee6d3..ae3c2bc`. Görev listesini kapatayım: **V384 tamamlandı — push `ae3c2bc`.** Özet:  ## GÖREV 1 — KURULUM %100 + TEK-KOŞUDA v378a KANALI SONUNA KADAR  V383'ün "çok-yollu junk ayrımı kaldı" teşhisi **çürütüldü** — gerçek neden üç koşucu-katman hatasıydı: - **Y1
+---
+[50] 2026-12-02T16:12:56 | n 2 insn önce (#128.141.564) doldu — 1.492 = motorun ring-sonu sonrası ürettiği yazmalar (tam eşleşme). Log kapsamında **0 gerçek fark**; yazma zaten %100 birebir.  ## GÖREV 3 — SING İKİ-BAYT Lokal iki-bit çatlak **dışlandı** (369.500 deneme, tüm ara durumlar, 0 hit). Kalan uzak-çift uzayı ~5×10¹¹ işlem
+---
+[52] 2026-12-02T17:58:20 | motorla yeniden koşuyorum (a ve atohumsuz önce — bsr düzeltmesinin önceki sonuçları bozmadığını doğrulamak için): a ve atohumsuz bsr düzeltmesiyle de %100. Şimdi b ve c: DÖRT KANALIN TAMAMI %100. Özet:  | Kanal | kl | Yazma | Ring EIP | Çöküş/Bitiş | |---|---|---|---|---| | **a** (MEMPATCH'li) | **159.9
+---
+[52] 2026-12-02T17:58:20 | z önce — bsr düzeltmesinin önceki sonuçları bozmadığını doğrulamak için): a ve atohumsuz bsr düzeltmesiyle de %100. Şimdi b ve c: DÖRT KANALIN TAMAMI %100. Özet:  | Kanal | kl | Yazma | Ring EIP | Çöküş/Bitiş | |---|---|---|---|---| | **a** (MEMPATCH'li) | **159.938/159.938** | 60.000/60.000 | 120.000/1
+---
+[52] 2026-12-02T17:58:20 | oşu betiği ve arka planda başlatma: v378k arka planda. Bu sırada motorun yazma izini dökümleyecek düzenlemeyi yapıp c'yi yeniden koşuyorum: c yeniden %100 + 176.272 kayıtlık yazma izi döküldü. Şimdi SING uzak-çift MITM taramasını yazıyorum: SING sonucu çarpıcı: anahtar iptali kanıtlandı, üstüste-binme 6
+---
+[52] 2026-12-02T17:58:20 | 272 — 0 fark** ve **MBW/FL/MAGIC_RET bölgesi 1.492/1.492** (V384'ün "1.492 sınıfı" insn-düzeyinde kapandı — tahmin sayısıyla birebir!). Dört kanal da %100 kaldı. Şimdi düzeltilmiş SING tam-değer taramasını arka planda başlatıp deliverable'ları yazayım: Bu sırada çıktıları yazayım. Önce Yontemler.md form
+---
+[56] 2026-12-02T22:41:28 | f1e] bit-0, 0xfc→yaşam / 0xfd→ölüm).  **Çözüldü:** statik unpack + OEP; "cmp aldatmacası" (bayraklar hiç tüketilmiyor — V375); transform(w,k) formülü %100; isim-KDF kırıldı → 521 isimlik manifest; zehir kaynağı lokalize (~1.2KB walk akışı, Δk=0x8a231d78); **tek-yazmaç yamasıyla verdict doğal geçiyor** (
+---
+[58] 2026-12-03T02:05:18 | imlik KDF import gizleme + tembel çözümleme · 6 ortam kapısı + anti-dump · host el-sıkışması · üç-kanal dal mimarisi. Çözüldü: unpack+OEP · transform %100 · isim-KDF → manifest · zehir lokalize · tek-yazmaç yaması → doğal verdict · saf-Python motor 9 kanalda birebir.  **x3) V388-1 MİNİ-HOST (v388a, 526 
+---
+[60] 2026-12-03T03:17:11 | ring window： 找到了——我的操作字母表中去掉了 `lea Rg,[Rg±imm]`（v388_1a 曾有此功能；静态和环形提取器都去掉了它，因此它们保持了一致但不完整）。正在修复： 现在修复 1b 中的 img 查找（+1 归因，更宽的窗口）： **v378m: 1096/1096 — %100 静态 δ 重现。** 让我检查一下为什么 v379a 显示为零（keylog 窗口问题？）： v379a 的 keylog 只有一条记录（握手）。但 v388a（微型主机 b-channel 运行）两者都有 —— 正在检查： v388a 的 keylog 也太窄了（6 条记录）。但 handsha
+---
+[60] 2026-12-03T03:17:11 | yor ve gerçek host ikilisi elimizde değil.  **S3 — %99.9 ne kaldı:** Şifreli stringler **çözüldü** (521 isim + IAT rebuild). Sanallaştırma: mekanizma %100, dispatch katmanı artık **statik**. Kalan %0.1 anlayış değil **veri** eksiği: host bölgesi (0x042bb869), SING ≥4-bayt sınıfı, payload akış sırası. Ya
+---
+[64] 2026-12-03T06:24:18 | RC-tipi yuvarlanan hash** — V379'da çözdüğümüz el-sıkışma sözleşme değerlerini ÜRETEN mekanizma! Eips-log'un 1.653 kaydıyla adım-adım doğrulayayım: **%100 DOĞRULAMA — 1652/1652!** El-sıkışma hash'i tamamen çözüldü ve runtime'la birebir: 1653 baytlık akış @0x10719ff1, final hash `0xca37cee1`. Şimdi (1) s
+---
+[66] 2026-12-03T07:57:23 |  yürüyüşü, çapa süpürmesi ve 16-bit idiom sayımı + MOB↔SING fark tablosu: Muhteşem sonuçlar — 316/316 uzak-zincir TAM ÇÖZÜLDÜ ve TEK ortak tramplene (%100 yoğunlaşma) yakınsıyor! Yalnızca son fark-tablosu bölümünde MOB istatistik anahtarı hatalı. Düzeltiyorum: Betik tamamlandı — sadece son iki özet satı
+---
+[66] 2026-12-03T07:57:23 |  2.106 dispatch site + 1.283 mutasyon-site    - Uzak-zincir **316/316 çözüldü** → hepsi **TEK tramplene** yakınsıyor: `(push ebp; ret, 0x1045dd13)` — %100 yoğunlaşma (MOB'da 2 tramplen vardı)    - Boru alfabesi: **SING ⊂ MOB** (10 ortak op; yalnız `and`×2 MOB'da)    - V391-1'de keşfettiğimiz **16-bit D1
+---
+[66] 2026-12-03T07:57:23 | gerçek uzun + 2 gerçek kısa (Sleep×2) + 165 gürültü. **İkinci şifre katmanı yok** — beğendiğiniz MoveWindow…CreateEventW listesi tamamdır.  ## Sistem %100 mü? — Dürüst Cevap  | | Durum | |---|---| | **Anlayış** | **~%99.95** — MOB'da bu kopyada *gözlemlenebilir her şey* mekanik olarak çözüldü | | **Tam 
+---
+[70] 2026-12-03T16:29:10 | ry. Now let me review the V388 report (mini-host studies) and the current state of the handshake issue — this is the biggest obstacle to MOB reaching 100%. Let me examine the earlier reports and binaries to fully understand the status of the ~516 deferred names and the name-KDF. Let me dig into the orig
+---
+[72] 2026-12-03T17:03:07 | -numaralandırması netleşti (katalog Y175'e ulaştı; "145→148" ifadesem yanlış). Rapordaki sayıyı düzeltip yeniden push ediyorum: V393 tamamlandı — MOB %100 kapanış turu bitti, GitHub'a push edildi (commit `17f615e`). Sorularının yanıtları:  **x1 — Üç GÜRÜLTÜ kaydı (`KkW65`, `Y1I.`, `BYi9`):** - **x1.1** 
+---
+[72] 2026-12-03T17:03:07 | OK** — sorun izleme değil, kanıtlanmış giriş-verisi yokluğu (43 canlı senaryo zaten koşuldu; host EXE arşivlerde yok). **MOB elde-edilebilir bilginin %100'üne ulaştı — SING bölümüne geçiş onaylı.**  Teslimatlar: [DURUM_RAPORU_V393.md](/home/z/my-project/download/DURUM_RAPORU_V393.md) · [v393_kritik_bulg
+---
+[74] 2026-12-03T17:48:17 | MOB %100 kapanışını doğrulayıp iki rehber dokümanı yazacağım, ardından V394 SING bölümüne geçeceğim. Planımı oluşturayım. **Adım 1 — Geriye dönük MOB sağlamas
+---
+[74] 2026-12-03T17:48:17 | + `xor ebx,ecx` anahtar evrimi). Şimdi dört V394 betiğini yazıyorum. Önce **V394-1: mutasyon tablosu**: **V394-1 tamam**: 1.283/1.283 site atandı (D1 %100), alfabe dispatch ile ÖZDEŞ (D2), uzunluk dağılımı uyumlu (D3), xor tekliği 1.221/1.249 + dispatch-çakışma 0 (D4). Şimdi **V394-2: 0x10aa tablosu**: 
+---
+[74] 2026-12-03T17:48:17 | atırlık sabit envanteri (SEED'ler, Δk, el-sıkışma, SBOX-K...), tool haritası  **SING bölümü (V394) — dört görev:** 1. **Mutasyon tablosu 1.283/1.283 (%100)** — SING'in ilk TAM δ-boru atama tablosu; alfabe dispatch ile özdeş, xor tekliği kanıtlı 2. **0x10aa çözüldü** — δ-boru'dan ayrı çekirdek-yorumlayıc
+---
+[76] 2026-12-03T22:25:15 | a yapayım: EDI adım kümesi küçük ({0,±4,±8,+5,+6,±12}). Ring-dışı EDI olayları için zincir-oturtma deneyeyim: 2.216/2.216 ring-dışı olay zincirlendi (%100)! V395-1 tamam. Şimdi V395-2 için img-ring yeniden koşusuna hazırlanayım: Unicorn kuruldu. Şimdi img_rd kanalını bellek-verimli hale getirmek için ko
+---
+[76] 2026-12-03T22:25:15 | (1-bayt vs 4-bayt karşılaştırması). Düzeltilmiş test + mesaj baytlarının yazma kanalında izini süreyim: V2 düzeltildi: **0/888 bayt değişiyor — tablo %100 statik**. Mesajın bellek izini hızlıca süreyim: Mesaj imaj dışında çözülmüş (heap) — yapısal sınır değer-düzeyinde doğrulandı. V395-2 çıktısını düzel
+---
+[76] 2026-12-03T22:25:15 |  (her iki bölümde aynı mutasyon sayısı! imza örtüşmesi %98,5 — aynı handler çiftliğinin iki kopyası) - **Ring emülasyonu** (Y180): v392b **747/747** (%100, EDI-kaynaklı), v392c **595/596** (ESI-kaynaklı) — statik tablo borularıyla 747/747 + 588/588 uyum - **Keylog uzantısı:** 586 olay ring metni OLMADAN
+---
+[76] 2026-12-03T22:25:15 | gücü uzunluktan)  **Görev 2 — 0x10aa değer kanalı:** deterministik yeniden koşu (562 sn, v392c ile birebir), **12.253.598 okuma** kaydedildi. Tablo **%100 statik** (0/888 bayt değişimi — ilk testteki "316 değişim" okuma-boyutu artefaktıydı, düzeltildi); "File corrupted" metni imajda hiç yok → heap'te çö
+---
+[82] 2026-12-04T12:08:23 | t önce savruldu. .UzA0'a 0 okuma — başarı-yolu ancak orijinal .UzA0 baytlarıyla girilebilir.  ## YÜZDE DURUMU  | Kanal | Durum | |---|---| | MOB | **~%100** (bu kopyada elde-edilebilir bilginin tamamı; rezerv envanteri çıkarıldı, tüketim-fazları V399) | | SING | **~%95** (şifre aile-formülüyle kapandı; 
+---
+[86] 2026-12-04T14:33:45 | r. Bayt-bayt sapmayı bulayım — hangi bayt farklı? Off-by-one hatası: c2 kaydı güncelleme ÖNCESİ durumu verir. Düzeltilmiş birebir doğrulama: **Makine %100 doğrulandı** (49/49 geçiş + final saklama birebir). Şimdi tam **segment tablosunu** sayfa-haritadan çıkarayım (süpürmenin iş listesi — Y70'un E-tablo
+---
+[86] 2026-12-04T14:33:45 |  **% durumu:** MOB anlayış **~%99,97** · SING **~%95** (süpürme+makine+ikiz-uyku kapandı; SING'in kendi değer-akışı henüz ölçülmedi). Görev bazlı: G1 %100 · G2 %90 (kalan: segment→EBX karışım cebiri) · G3 %85 (seçici koşulları sanallaştırılmış — doğal koşuda tetiklenemez) · G4 %100.  **MOB'da eksik/hata
+---
+[86] 2026-12-04T14:33:45 | edi). Görev bazlı: G1 %100 · G2 %90 (kalan: segment→EBX karışım cebiri) · G3 %85 (seçici koşulları sanallaştırılmış — doğal koşuda tetiklenemez) · G4 %100.  **MOB'da eksik/hata buldum mu? EVET —** bu turda üç eski hüküm düzeltildi: (a) V397-2'nin "0x10aa = ayrı ilk denetim" (aslında ana süpürme), (b) Y7
+---
+[96] 2026-12-04T23:30:15 | nvanterle görünüyor-uyumlu! Koşu tamamlandı. v405b'yi (fn2 izleri) hemen başlatıp analiz betiğini yazıyorum: **Görev 4 MÜKEMMEL: 521/521 TAM EŞLEŞME (%100)!** Statik KDF çözümü = canlı fn1 davranışı, tüm envanterde birebir. Şimdi Görev 1'in analiz betiğini (fn2 yürüyüş algoritması) yazıyorum: v405b doğa
+---
+[96] 2026-12-04T23:30:15 |  yığın baytları, tablo verisi değil! NUL-şifrelemesini dosyadan doğrulayayım: `uz` alanı NUL dahilmiş — kontrolü `+uz-1` ile yenileyeyim: **Mekanizma %100 kapandı:** her yuva `enc(isim)+enc(NUL)` biçiminde — 521/521 statik + 521/521 canlı. V404'ün fn1 modeli **NUL-sonlandırmalı** olarak rafine edildi. Ş
+---
+[96] 2026-12-04T23:30:15 | 'suz VM-thunk. **V404 düzeltmesi:** "0x10b7fe35 kopya" yanlıştı — GMHA çözücüsü (kardeş, kopya değil).  **(3) fn1 × 521 SÜPÜRME — 521/521 TAM EŞLEŞME %100 (Görev 4):** Her envanter adresi canlı çağrıldı (push_ret — null-gezinti YOK, 128-828 insn/senaryo) → LoadLibraryA arg0 = statik isim + NUL, **521/52
+---
+[98] 2026-12-05T00:17:26 | 6a yeniden başladı (~13 dk). Bu sırada tamamlanmış v406s'in (SING) analizini çalıştırıyorum: **GÖREV 2 MÜKEMMEL: SING fn1-eş süpürmesi 1172/1172 TAM (%100)!** Tüm modül adları (KERNEL32.dll, USER32.dll, api-ms-win-crt-*.dll...) canlı çözüldü — yapısal erişilmezlik sınırı senaryo yöntemiyle aşıldı. v406a
+---
+[98] 2026-12-05T00:17:26 | nk + mov ebp,esp + sub esp,0x104); yanlış giriş yuvayı hiç okumadan "temiz dönüyordu" — isim-oku 0 kanıtla ifşa etti.  **(2) SING FN1-EŞ 1.172/1.172 (%100) — YAPISAL ERİŞİLMEZLİK AŞILDI (Görev 2):** SING isim envanteri sıfırdan üretildi (tarayıcı MOB 521/521 sağlamasıyla doğrulandı) → 1.172 yuva. 0x10b4
+---
+[100] 2026-12-05T06:23:39 | 修复： 已分类 17+12 个，但 V406 通过更简单的扫描发现了 101 个。让我检查一下未分类站点的实际形状 —— 数据驱动的优化： 这些结构存在差异：单块循环（消费者内联）对比双块（查找后的 jmp）。需要一个具备容错（容忍垃圾指令）能力的分类器： S[0]-law：**160/160 = 100%** 验证。现在进行交叉分析 —— V406 的 101 计数验证、表关系、跨块提取情况： **HEADLINE DISCOVERY**: 780/780 pairs — all tables are **one master S-box XOR-masked per site** (mask = 
+---
+[100] 2026-12-05T06:23:39 |  在 #141,307,707 处握手 (δ_sing ✓) —— 所有 1,313 个场景已返回。正在等待最终转储并运行分析： **Görev 2 MÜKEMMEL: GMHA-eş 1.172/1.172 + GPA-eş 118/118 + fn1-eş 20/20 — hepsi TAM (%100)!** Ayrıca: SING'de üç çözücünün null-kaynak keystream'i özdeş (c2850a14…) — tablo paylaşımı SING'de de kanıtlandı. Şimdi tüm teslimatları yazıyorum:
+---
+[100] 2026-12-05T06:23:39 | ster = STANDART CRC-32 TABLOSU** (poli 0xEDB88320, 256/256). Tüketicideki inline sabit = tablo[0] (maske) → runtime'da iptal: **S[0]-kanunu 160/160 = %100**; MOB master == SING master. V406'nın "101 dispatch × 101 anahtar tablosu" okuması revize edildi: bunlar anahtar-mutasyon S-kutuları değil, **bütünl
+---
+[102] 2026-12-05T08:26:31 | adece `0x`'li src kabul ediyor, `rol eax,3` kaçtı! Zincir çözücüyü düzeltiyorum: %81'e çıktı. Kalan hatalara bakayım: **TEST 3 MÜKEMMEL: bayt 102/102 %100 4'ün katı** (0-60, 16 tekil değer = 4-bit opcode seti)! Kalan ESI "hataları" iki sınıf: **değer-dword'leri** (vm_yazin'lı aileler — ESI Δ=0, [ebp]'ye
+---
+[102] 2026-12-05T08:26:31 | sırada Görev 1'in aile sınıflandırmasını netleştireyim — geçiş-aileleri (esi_ilerlet) vs değer-aileleri (vm_yazin): Net tablo: **DEĞER-aileleri 12/12 %100**, bayt slotları 16 (0-15), GECİŞ %87.7 (19 kayıt IZP ile çözülecek). Koşular sürerken Görev 4'ü deneyeyim — orijinal dosya kaynakları: YENİ KAYNAK B
+---
+[102] 2026-12-05T08:26:31 | e eşlemesi: V377/V408 eşlemesi net. Koşu ilerlemesini kontrol edeyim: Koşular aktif. Bu sırada Görev 2'nin kalan 38 CRC'sini analiz edeyim: **Görev 2 %100 kapandı:** pencere içi 119/119 CRC geri okundu; eşleşmeyen 38'in hepsi rolling-düşüş (erken yazım). Şimdi V377-aile eşleme tablosunu üreteyim: 17 ail
+---
+[102] 2026-12-05T08:26:31 | tamamen kanıtlandı:** eax=28 @#406,117 = offline dec 0x1c=28 ✓; slot 0-15, taşınan değerler 0x0X0080XX ailesi. Sistemik doğrulama yapayım: **vm_yazin %100** — bayt formülleri tam doğru; izler zaten kesin değerleri veriyor. Şimdi SVM programının tam rekonstrüksiyonunu yapayım (Görev 1 final çıktısı): SVM
+---
+[102] 2026-12-05T08:26:31 | lemleri ayıklayınca 7 bozuk aile kendiliğinden kapandı). Her VM adımı = **(bayt,dword) çifti**: bayt/4 = [esp+…] hedef slot (0-15, **iz↔offline 58/58 %100**); dword geçiş-tipiyse ESI'ye işaretli ekleme (bağlı-liste dispatch, **ESI zinciri 154/155**), değer-tipiyse [ebp]'ye yazım. Anahtar EBX kalıcı (`mo
+---
+[102] 2026-12-05T08:26:31 | mlık SVM programı rekonstrükte edildi.** V377 VIP-decoder'ının (Y73, 1.346 mutasyon) iki-kanallı genişletmesi — sema birebir.  **(2) 161 CRC TÜKETİMİ %100 (Görev 2 — KAPANDI):** pencere-içi **119/119** CRC yazımı **+24 insn** sonra [ebp]'den geri okunuyor (`mov edx,[ebp]; lea ebp,[ebp+4]` @0x105f1b25); 
+---
+[104] 2026-12-05T12:47:23 | 8016, 0x1db0, 0x2f7fa4/0x2f7fc4 — aynı yığın adresleri bile!). Şimdi determinizm çapraz-kontrolleri ve sözlük karşılaştırmasını yapayım. Tüm kanıtlar %100: determinizm (MOB 7.597/7.597, SING 322.444/322.444, CRC 32/32×3 koşu) ve **23 ortak slot-değeri** (protokol ailesi dahil) — iki DLL aynı VM yazılımı
+---
+[104] 2026-12-05T12:47:23 |  yasası tüm VM geneline genişledi). Yazmaç-etkisi çapraz doğrulaması: **%98,9 statik=canlı** (85 "uyuşmaz" değer-bağımlı değişmezlik). Determinizm: **%100 her yerde** (MOB 7.597/7.597 · SING 322.444/322.444 · CRC 32/32 × 3 koşu).  **(5) ORİJİNAL DOSYA (Görev 3):** metin2resources thread 762 **tamamen ok
+---
+[110] 2026-12-05T16:35:30 | andı! (MOB'un MessageBoxW aynası). S3 verisinden final faz sayısını çıkarayım: FINAL SAYILAR: SING = **32 + DEV(~3.4M) + 92 faz = ~125 bölge, imajın ~%100'ü** (MOB %55.8 idi!). Süpürme #141.1M'de bitti → kapı #141,307,785. Teslimatları final sayılarla güncelleyeyim: Şimdi GitHub'a push betiğini yazıp ça
+---
+[110] 2026-12-05T16:35:30 | *. 5. **SING DOĞAL YAŞAM DÖNGÜSÜ İLK KEZ** (s3): 32 bayt-kesin bölge + DEV ~3.405.811 B (#9.2M-#63.7M) + **92 faz = ~125 bölge / ~7.3M bayt = imajın ~%100'ü** (MOB %55.8!) → **NtRaiseHardError(0x50000018) "File corrupted!" @#141,307,785** (MOB'un MessageBoxW aynası). 6. **Tanımlayıcı akışı düzeltmesi**:
+---
+[110] 2026-12-05T16:35:30 | payload dahil, ağırlıklı):**  | Bileşen (MOB) | Ağırlık | Tam | Bileşen (SING) | Ağırlık | Tam | |---|---|---|---|---|---| | Paket/loader çözme | 6 | %100 | Paket çözme | 6 | %100 | | Yaşam döngüsü uçtan uca | 4 | %100 | SVM 6.509 adım | 8 | %90 | | SVM gramer | 8 | %95 | İsim-KDF 444 | 5 | %100 | | İsi
+---
+[110] 2026-12-05T16:35:30 | :**  | Bileşen (MOB) | Ağırlık | Tam | Bileşen (SING) | Ağırlık | Tam | |---|---|---|---|---|---| | Paket/loader çözme | 6 | %100 | Paket çözme | 6 | %100 | | Yaşam döngüsü uçtan uca | 4 | %100 | SVM 6.509 adım | 8 | %90 | | SVM gramer | 8 | %95 | İsim-KDF 444 | 5 | %100 | | İsim-KDF 521 | 5 | %100 | **
+---
+[110] 2026-12-05T16:35:30 | Bileşen (SING) | Ağırlık | Tam | |---|---|---|---|---|---| | Paket/loader çözme | 6 | %100 | Paket çözme | 6 | %100 | | Yaşam döngüsü uçtan uca | 4 | %100 | SVM 6.509 adım | 8 | %90 | | SVM gramer | 8 | %95 | İsim-KDF 444 | 5 | %100 | | İsim-KDF 521 | 5 | %100 | **Bölge listesi** | 8 | **%90** ↑ | | 197
+---
+[110] 2026-12-05T16:35:30 | e | 6 | %100 | Paket çözme | 6 | %100 | | Yaşam döngüsü uçtan uca | 4 | %100 | SVM 6.509 adım | 8 | %90 | | SVM gramer | 8 | %95 | İsim-KDF 444 | 5 | %100 | | İsim-KDF 521 | 5 | %100 | **Bölge listesi** | 8 | **%90** ↑ | | 197-bölge süpürme | 8 | %100 | Motor | 5 | %100 | | Motor formülleri | 5 | %100 |
+---
+[110] 2026-12-05T16:35:30 |  6 | %100 | | Yaşam döngüsü uçtan uca | 4 | %100 | SVM 6.509 adım | 8 | %90 | | SVM gramer | 8 | %95 | İsim-KDF 444 | 5 | %100 | | İsim-KDF 521 | 5 | %100 | **Bölge listesi** | 8 | **%90** ↑ | | 197-bölge süpürme | 8 | %100 | Motor | 5 | %100 | | Motor formülleri | 5 | %100 | Tanımlayıcı akışları | 5 | 
+---
+[110] 2026-12-05T16:35:30 |  | %90 | | SVM gramer | 8 | %95 | İsim-KDF 444 | 5 | %100 | | İsim-KDF 521 | 5 | %100 | **Bölge listesi** | 8 | **%90** ↑ | | 197-bölge süpürme | 8 | %100 | Motor | 5 | %100 | | Motor formülleri | 5 | %100 | Tanımlayıcı akışları | 5 | %45 | | Beklenen-CRC envanteri | 5 | %100 | Kapı (NtRaiseHardError) |
+---
+[110] 2026-12-05T16:35:30 | er | 8 | %95 | İsim-KDF 444 | 5 | %100 | | İsim-KDF 521 | 5 | %100 | **Bölge listesi** | 8 | **%90** ↑ | | 197-bölge süpürme | 8 | %100 | Motor | 5 | %100 | | Motor formülleri | 5 | %100 | Tanımlayıcı akışları | 5 | %45 | | Beklenen-CRC envanteri | 5 | %100 | Kapı (NtRaiseHardError) | 4 | %35 | | Kaskad
+---
+[110] 2026-12-05T16:35:30 | | %100 | | İsim-KDF 521 | 5 | %100 | **Bölge listesi** | 8 | **%90** ↑ | | 197-bölge süpürme | 8 | %100 | Motor | 5 | %100 | | Motor formülleri | 5 | %100 | Tanımlayıcı akışları | 5 | %45 | | Beklenen-CRC envanteri | 5 | %100 | Kapı (NtRaiseHardError) | 4 | %35 | | Kaskad haritası | 5 | %95 | **Post-OEP
+---
+[110] 2026-12-05T16:35:30 | | | 197-bölge süpürme | 8 | %100 | Motor | 5 | %100 | | Motor formülleri | 5 | %100 | Tanımlayıcı akışları | 5 | %45 | | Beklenen-CRC envanteri | 5 | %100 | Kapı (NtRaiseHardError) | 4 | %35 | | Kaskad haritası | 5 | %95 | **Post-OEP payload** | 25 | **%0** | | Tetikleyici | 4 | **%65** ↑ | Protokol | 8
+---
+[110] 2026-12-05T16:35:30 | 8 | %85 | String/config | 5 | %90 | | String/config | 5 | %95 | Anti-analiz | 5 | %85 | | Keylog | 4 | %90 | Atıf | 5 | %85 | | İAT/anti-analiz | 3 | %100 | Arşiv/katalog | 5 | %100 | | Statik üretim (akış) | 4 | %35 | | | | | Atıf | 5 | %85 | | | | | Katalog/arşiv | 5 | %100 | | | |  **SONUÇ: MOB %73,8
+---
+[110] 2026-12-05T16:35:30 |  | %90 | | String/config | 5 | %95 | Anti-analiz | 5 | %85 | | Keylog | 4 | %90 | Atıf | 5 | %85 | | İAT/anti-analiz | 3 | %100 | Arşiv/katalog | 5 | %100 | | Statik üretim (akış) | 4 | %35 | | | | | Atıf | 5 | %85 | | | | | Katalog/arşiv | 5 | %100 | | | |  **SONUÇ: MOB %73,8 · SING %63,6 · GENEL ~%69,
+---
+[110] 2026-12-05T16:35:30 | 5 | | İAT/anti-analiz | 3 | %100 | Arşiv/katalog | 5 | %100 | | Statik üretim (akış) | 4 | %35 | | | | | Atıf | 5 | %85 | | | | | Katalog/arşiv | 5 | %100 | | | |  **SONUÇ: MOB %73,8 · SING %63,6 · GENEL ~%69,7 — KALAN İŞ ~%30**  Kalanların dağılımı: **payload %23** (iki DLL, %0 — kapı arkası) · hüküm V
+---
+[114] 2026-12-05T20:53:51 |  Zincir: w=0xe4af1223 **statik dosya sabiti** → sahte-cmp 0x5c454bb9 (bayraklar ölü) → GERÇEK tüketim `add ebp,ecx` → **FAIL iniş 0x106da258**. Sapma %100 anahtarda: **Δk=0x8a231d78 = çatlak imzası** (anahtar-akışı bölge-136 içinde, CRC yeniden-imzalı — yalnız derleme-zamanı takvim yakalar). - **BYPASS 
+---
+[116] 2026-12-05T22:06:14 | tleşti (OKP/OKPREG/IZP; yürüyüşler adres-geri-dönüşle ayrılıyor). Şimdi yürüyüş anatomisi betiğini yazayım. Geçiş yürüyüşleri: 199 adet, okuma dizisi %100 özdeş. Kritik soru: TÜRETİLEN değerler (EBX/ESI zinciri) da özdeş mi? Yürüyüş sonuçlarını karşılaştırayım. **199/199 yürüyüş aynı sonucu veriyor: EBX
+---
+[120] 2026-12-06T07:33:03 | kez koşup sayıyorum: "29/29 iz-geçişli adım" KANITLANDI (36 talimat / 29 adım, k birebir). Taramanın CPU ilerlemesini kontrol ediyorum: Tarama aktif (%100 CPU). Beklerken 3a param zinciri artefaktını tamamen okuyorum (rapordaki T3 satırları için): NOR ayrışmaları el ile doğrulandı (crc=~(0x45ad0808)&~(0
+---
+[124] 2026-12-06T12:45:19 | ası — 2 baytlık yazımlarda tek bayt okuyorum (0xffbc=bc,ff). Bunlar üstelik BÖLGE KAYIT siteleri (840,868/880,383/933,674)! Düzeltip yeniden koşayım: %100 — **5.657/5.657 yazım doğrulandı**! Görev 4 tamamlandı. Boyut (size) üretim sitelerini de hızlıca teyit edeyim (bölge 3'ün boyutu 0x35e ayırt edici):
+---
+[124] 2026-12-06T12:45:19 | ** (#546.9k→#973k, 41× genişleme); bölge 2/3/4 crc+bas üretim anında ✓; boyut yazımları **aynı 4 yazıcı EIP** ile (döngü kanıtı); **5.657/5.657 yazım %100**.  **MOTOR #8-#9 (Y310/Y311):** inc/dec CF koruması (yorum-kod uyumsuzluğu) + BSF/BSR CF temizleme (unicorn tanımsız-bölge ölçümü) + **çalışma-zaman
+---
+[127] 2026-12-06T14:52:29 | oni analizörünü yazıyorum — bu, kardeş-paylaşımı optimizasyonunun kazanç üst sınırını ölçecek (ses-sizlik: sadece veri-akış yolu yoksa "ölü" kararı): %100 canlı koni — çarpıcı negatif sonuç. Ama bunu sağlamlaştırmak için örneklem yerine **tüm 2606 cebin** ampirik 256-değer testini çalıştırayım (analizör
+---
+[127] 2026-12-06T14:52:29 |  ampirik 256-değer testini çalıştırayım (analizör aşırı-muhafazakârsa gerçek-ölü cepheler ortaya çıkar): **Kesin negatif sonuç (Y315):** Tüm 2606 cep %100 canlı — fetch akışı tamamen anahtar-malzemesi; kardeş-paylaşımının kapsamı sıfır. Riskli bir yeniden yazımı ölçüm engelledi. Şimdi V419-2'ye (MOB 4-b
+---
+[128] 2026-12-06T15:36:17 | /0x01/0x41/0x81)×(cf 0/1)×计数 进行验证，全部精确匹配，且严格概括了 count=1 的情况（其中 result_b7=CF_in 使得其与 Intel 的公式完全相同）。正在检查 RCL/ROL/ROR 的类似项，然后修复 motor： 在所有宽度下，RCR/RCL 均 100% 符合 α (orig_MSB ^ result_MSB)。在修改 motor 之前，也请测量 ROL/ROR（motor 在那里也有一个基于结果的公式），然后用 426k 的 MOB 零偏差模拟对整个修复进行回归测试： **ROL 已验证：OF = result_MSB ^ CF_out (42/
+---
+[130] 2026-12-06T18:38:15 | *: 0x10623e4a statik `D2 D0` (rcl al,cl) — iz al=0x0f→0x00 ancak {E0=shl, E8=shr, F8=sar} al,cl sınıfıyla mümkün (sayı 24 ≥ 8 → 0). Kuyruk ise fiilen 100% (son satır karşılaştırılamıyor). Şimdi kalan sınıfları düzeltip kod-fark aramasını otomatikleştiriyorum: Şimdi kod-fark adayı aramasını (tek-bayt yam
+---
+[130] 2026-12-06T18:38:15 | UHTEŞEM SONUÇ:** - **baş: 546.898/546.899 gerçek** (1 sapma: #164.760 — 0x1062bd84 VERİ-overlay'i, koşu-arası fark sınıfı) - **orta: 426.142/426.142 (%100 — V418 sonucu korundu)** - **kuyruk: 26.958/26.958 gerçek (%100)** - **KOD-FARK ENVANTERİ TAMAM: 0x10be804f TEK kod-fark** (0x10623e4a adayları #12b 
+---
+[130] 2026-12-06T18:38:15 | 4.760 — 0x1062bd84 VERİ-overlay'i, koşu-arası fark sınıfı) - **orta: 426.142/426.142 (%100 — V418 sonucu korundu)** - **kuyruk: 26.958/26.958 gerçek (%100)** - **KOD-FARK ENVANTERİ TAMAM: 0x10be804f TEK kod-fark** (0x10623e4a adayları #12b hatasının yanlış-pozitifleriydi) + 1 veri-fark - Motor #11/#12/#
+---
+[130] 2026-12-06T18:38:15 | üm sayılarda doğru çıktı, SAR OF=0 doğru. Son yamayı uygulayıp final koşuyu yapıyorum: **GÖREV 4 MÜKEMMEL KAPANDI:** - **baş: 546.899/546.899 GERÇEK (%100)** — #12c son sapmayı da çözdü! - **orta: 426.142/426.142 · kuyruk: 26.958/26.958** - **ÇÖZÜMSÜZ SAPMA: 0** — MOB 1M izi ARTIK UÇTAN UCA KAPALI! - Re
+---
+[132] 2026-12-06T20:59:44 | vaşlayacak ama devam edecek): Muhteşem gidiyor: 2M talimat emüle edildi — **2.000.000/2.000.000 birebir, 0 sapma**. Bitişini bekliyorum: 3M talimat **%100 birebir, 0 sapma** — ama commit insn eşleşmesi başarısız görünüyor (crc değerleri AYNI, insn numaraları farklı). JSON'u inceleyip nedenini buluyorum:
+---
+[132] 2026-12-06T20:59:44 | ayıtta aynı +1). Yani **13/13 crc + 13/13 ffbc değer VE talimat düzeyinde doğrulandı**. Karşılaştırmayı düzeltiyorum: **V421-3 KAPANDI: 3M/3M talimat %100 birebir, bölge commitleri 13/13 değer+talimat düzeyinde doğrulandı.** 83 boşluk-doldurma PE başlık baytları — motor imaj eşlemesinin başlık bölgesini
+---
+[141] 2026-12-07T09:00:41 |  çalışma çıktıları): The clone failed — likely ENOSPC from duplicating the repo clone in /tmp. Let me check and reuse the 8a workdir instead: Disk at 100% (92MB). Recovery sequence: delete the 8a workdir (already pushed, verified 28b164c), split the trace to pieces, verify, THEN delete the 5.2GB trace, 
+---
+[143] 2026-12-07T10:06:09 | di tur raporlarını yazayım (kritik bulgular + tamamlanma + durum raporu): Şimdi arşiv aşaması — izin sıkıştırılıp bölünmesi (5.14GB → parçalar): Disk %100 doldu! Acil temizlik — /tmp'deki açılmış doğrulama dosyaları (~2.1GB) artık gereksiz (çapraz doğrulama kayda geçti): Gzip arka planda yeniden başladı
+---
+[147] 2026-12-07T16:03:03 | di. Şimdi düzeltilmiş handler-blok analizi: Net ampirik yasa: **her prolog handler açıklığı tam 5 bytecode baytı tüketiyor (EBPΔ=5, 278/278 açıklıkta %100 tutarlı)** — Y366'nın "+2 bayt/tur" tahmini dış-gövde için düzeltildi. poz5 nadir (13×) ama açıklığı 248 bayt + ESI +44 dword — veri akışı okuyucusu.
+---
+[147] 2026-12-07T16:03:03 | rleme kapanışta pushlanır). Tanımları hizalayıp yeniden çalıştırıyorum. **28/28 OK · 0 HATA** — bağımsız doğrulama temiz geçti (EBPΔ=5 yasası 278/278 %100, kampanya yerel 204 birim). Kapanış push'unu (8d) yapıyorum. Kapanış tamam (0309d01). Son teslimat doğrulamasını yapıyorum. **V427 tamamlandı — tüm g
+---
+[147] 2026-12-07T16:03:03 | 141.307.785, crash, keylog 7.657, olay-yazma son-ek 60K): prolog = 5×(fetch+EBP+++xor dl,bl), poz2 deşifresiz istisna · **açıklık TAM 5 bayt (278/278 %100)** — Y366'nın "+2 bayt/tur"ı iç-çevrim ölçüsüymüş · BL anahtar kümesi {70,181,57,18,76} segment-başı · **poz5 [esi] = .UzA2 işaretçi akışı** (0x105d7
+---
+[149] 2026-12-07T17:53:06 | (`add edi,1/4` — akış göstergesi), kuyruk fazında **dispatch hedefi** (`add edi,ecx; push edi; ret`). Yüksek-uyum sitelerini süzüyorum: **KANIT TAM — %100**: `add edi, ecx` sitelerinde ΔEDI==ECX her yürütmede (82/82, 77/77, 76/76...) — kuyruk fazının dispatch'i tamamen hesaplanmış. V428-4'ü konsolide ed
+---
+[149] 2026-12-07T17:53:06 | tim!** EDI akış dizilerinin TAMAMINI karşılaştırıyorum (kararlı program kanıtı): **MÜKEMMEL KANIT — üretici program tamamen kararlı:** - EIP dizisi **%100 özdeş** (kontrol akışı) · EDI akışı **%100 özdeş** (1.418 sabit konum) · EBX anahtar zinciri **%100 özdeş** - Tek fark: **adım 0'da ECX = commit edil
+---
+[149] 2026-12-07T17:53:06 | aştırıyorum (kararlı program kanıtı): **MÜKEMMEL KANIT — üretici program tamamen kararlı:** - EIP dizisi **%100 özdeş** (kontrol akışı) · EDI akışı **%100 özdeş** (1.418 sabit konum) · EBX anahtar zinciri **%100 özdeş** - Tek fark: **adım 0'da ECX = commit edilen crc** (0xc47251fc ↔ 0x66daaff7) — üretic
+---
+[149] 2026-12-07T17:53:06 | üretici program tamamen kararlı:** - EIP dizisi **%100 özdeş** (kontrol akışı) · EDI akışı **%100 özdeş** (1.418 sabit konum) · EBX anahtar zinciri **%100 özdeş** - Tek fark: **adım 0'da ECX = commit edilen crc** (0xc47251fc ↔ 0x66daaff7) — üreticinin TEK dinamik girdisi önceki bölgenin commit crc'si!  
+---
+[149] 2026-12-07T17:53:06 | / Y373)**: iz iki tam üretici boşluğu içeriyordu; satır-satır karşılaştırma: talimat sayısı **39.494 = 39.494** · EIP/EDI dizisi ve EBX/ESI/ESP/EBP **%100 özdeş** (program tamamen sabit) · **tek dinamik girdi: adım 0 ECX = önceki commit crc'si** · veri yolu yalnız EAX/ECX/EDX (126 pencere) · VM-yığını m
+---
+[149] 2026-12-07T17:53:06 | etiğinde görünür.  **SING HESAPLANMIŞ DISPATCH (V428-4 / Y374)**: dispatch = `add edi,ecx → push edi; ret` — **statik tablo yok**; talimat-seviyesi **%100 kanıt** (82/82, 83/83, 77/77, 76/76...). Kuyruk semantiği tam: fetch → xor al,bl → baharatlama → **BL^=AL** → **[ESP+AL]=ECX malzemeleştirici** → dwo
+---
+[151] 2026-12-07T19:01:25 | munu göreyim: Bağımlılık zinciri tamam. Şimdi ana V429-1 koşu betiğini hazırlayım — v428 desenini b119 parametrelerine uyarlıyorum: V429-1 çalışıyor (%100 CPU). Şimdi arka plan süreçlerini kaldırayım — indirme 15. tur + kampanya: İndirme döngüsü düzeltmesi + kampanya checkpoint karşılaştırması: İki kamp
+---
+[151] 2026-12-07T19:01:25 | r. AŞAMA-4: bellek-yuvası düzeyinde soyağacı — crc'nin yuvalardan çıktılara akışı: Tam izomorfizm kanıtlandı: 1.736 yazma/1.671 okuma, adres dizileri 100% özdeş, yalnız **323 yazmanın değeri** farklı. Şimdi 323 ayrışma noktasının cebirsel yapısını test ediyorum (yuva-başına XOR/ADD sabiti hipotezi): 22 
+---
+[151] 2026-12-07T19:01:25 | fi bu. Önce çekirdek değişmezleri izden test edeyim: **EBX-yuvarlama ↔ EDI-dispatch çapraz bağı** (EBX_next = EBX ^ ΔEDI): **ÇAPRAZ DEĞİŞMEZ 680/680 (%100)** — Y374'ün merkez iddiası tek denklemle iz-genel kanıtlandı: dispatch eden ECX aynı zamanda EBX anahtarını yuvarlıyor. Şimdi dword borusunun cebiri
+---
+[151] 2026-12-07T19:01:25 | (gi) ^ 0x271E77E2**! İstisna varyantının tam borusu: `fetched → neg → ror17 → dec → xor 0x271E77E2`. Ölçekli doğrulama: **V429-3 TAM ÇÖZÜM — 680/680 (%100)**: A1 varyantı (7 site, 552) `K−fetched` · X2 varyantı (2 site, 128) `(ror17(−fetched)−1)^0x271E77E2` — site-eşlemesi mükemmel ikili. F-batch durumu
+---
+[151] 2026-12-07T19:01:25 | e dahil). Ve f2/f3'te taban malzumeleşmiyor (ilk yazma 0xffffffff kalıyor). f2 ile f3'ün yazma dizileri tamamen özdeş mi bakayım: f2↔f3: adres dizisi 100% özdeş, 38 değer farkı — aritmetik farklı crc'leri işliyor ama taban geçersiz çıkıyor (malzemeleşme kapılı). Bu yapıyı raporlayıp arşiv altyapısını ku
+---
+[151] 2026-12-07T19:01:25 | iç malzemeleşmiyor** (geçerlilik kapısı) · bellek izomorfizmi 1.736/1.736.  **SING DIŞ-GÖVDE KAPALI FORM (V429-3 / Y378)**: **Çapraz değişmez 680/680 %100** (EBX^ΔEDI) · **A1 varyantı**: `0x4fea55aa − fetched` (7 site/552) · **X2**: `(ror17(−f)−1)^0x271E77E2` (2 site/128) — **680/680 çözüldü** · bayt bo
+---
+[153] 2026-12-07T20:51:44 | . İddia doğruydu, kanıt hatalıydı — gerçek kanıtla **680/680** yeniden kuruldu. Ders kataloğa sabit: sütun eşlemesi engine kaynağından doğrulanmalı + %100 uyumda totoloji testi.  ## Tamamlanma MOB 94,0→**95,0** · SING 82,0→**83,5** · GENEL 89,2→**%90,4** · çatlak yok.  ## Arşiv Ham `60953f6` → kapanış `
+---
+[155] 2026-12-08T09:04:24 | 746/746** · BL-rulo 720/721 · terminal dispatch **634/634** · EBX kapanışı **634/634** · ESI+4 ≈ 746 · 132 imza → **120 kanuni aile** (74'ü uçtan-uca %100).  ## Tamamlanma MOB 95,0→**96,0** · SING 83,5→**85,0** · GENEL 90,4→**%91,6** · çatlak yok.  ## Arşiv Ham 0d5c161 → tamamlayıcı 531ed7b (head-SIGPIP
+---
+[159] 2026-12-08T14:08:22 | LO BULUNDU:** kaçak aileler sabitlerini YIĞIN'daki çalışma-zamanı tablosundan okuyor (0x2f6e8a-0x2f6e98 bölgesi — imge değil!) ve baytlar imza-başına %100 kararlı (6/6). Şimdi tabloyu YAZAN kim — olay dökümünden kökeni izliyorum: Tablo bölgesi VM yığın-çizik alanıymış (96 bin yazma — okuma anlarında det
+---
+[159] 2026-12-08T14:08:22 | kesin formül V435).  **İŞÇİ SABİT KÖKENİ (V434-2a/2b)**: sabitler bellek-yüklemelerinden (lodsb [ESI]) — yığın çizik bölgesi 0x2f6e8a-98, imza-başına %100 kararlı; kod-imm ve BL-türevi sırayla çürütüldü.  ## Tamamlanma MOB 98,0→**98,5** · SING 88,5 → **88,5** (88,0→88,5) · GENEL 94,0→**%94,5** · çatlak 
+---
+[162] 2026-12-08T17:33:25 |  doğruladım: P=0xeed9fffb, Q=0x177effee → ~(P&Q) = 0xf9a70015 = B ✓. Şimdi tüm bantlarda P/Q çiftlerini çıkarıp kökenlerini izliyorum: **B = ~(P & Q) %100 doğrulandı** — tüm üretim olayları uyumlu (gerçek bant B'leri + aradaki gürültü üretimleri). Şimdi olay dosyası formatını düzeltip P/Q kökenini buluy
+---
+[169] 2026-12-09T12:22:49 | bir birimde (normal — birim süreleri değişken). IMGDUMP bitince anında analiz için betiği hazırlıyorum: **Runtime kod çözüldü — dökümler turlar arası %100 özdeş (kendi-kendini-değiştiren kod kesin elendi)!** Zincir: `0x10593038: mov dx,[esp+eax]` karakteri yüklüyor, `0x10593048: mov [ebp],dx` sahneliyor
+---
+[171] 2026-12-09T14:20:33 | n Engine** (v373_diff.py `from unicorn import *`) — iz semantiği = Unicorn semantiği!Bu durumda yeniden-oynatım için Unicorn'ı doğrudan kullanmak hem %100 sadık hem hızlı.Önce Unicorn'ın shld/bsf uç-davranışlarını doğrulayayım. Test kodunu elle yazdım — gerçek imgdump baytlarıyla denemeliyim. Bekle — iz
+---
+[175] 2026-12-09T18:47:33 | panya kontrol noktalarını, canlı süreci (sandbox geri döndürüldü — süreçler sonlandırıldı, kontrol noktaları yerinde olmalı) ve tamamlanma metriğinin %100'e ulaşması için neyin eksik olduğunu kontrol edeyim. Sistem yeniden başlatıldı — kampanya süreçleri durdu. Kontrol noktalarını ve kurtarma altyapısın
+---
+[175] 2026-12-09T18:47:33 | lem 117/117, DFG L1 75/75 + **L2 41/41 tam sözlük**, karakter 126/126, ızgara 126/126, **kanal 17/17**, **determinizm 8 kanıt**, Y450-Y454.  ## GENEL %100 Hakkında (sorusunun net cevabı) GENEL %99,3'ün kalan **0,7'si tamamen analitik DEĞİL — operasyonel**: (1) kampanya tam-uzay taraması (2.606 birim, s0
+---
+[175] 2026-12-09T18:47:33 | rg kıstımının kalıcı olduğu bu oturumda KANITLANDI — tek yol insan-oturumu indirme kaynakları). Analitik + derin-karakterlendirme bloğu bu oturumla **%100 kapandı**; hit geldiğinde anında λ analizi yapılacak.  Teslimatlar: [DURUM_RAPORU_V460.md](/home/z/my-project/download/DURUM_RAPORU_V460.md) · [V461]
+---
+[189] 2026-12-10T01:06:10 | 73 · Y15/Y31/Y32) + Aşama H planı + kabul kriterleri.  **4) Rehber %:** yol haritası **%87** (13/15; İ6 akışta, λ tetik-bekler) · çekirdek araç işi **%100** · 72/72 test · araç **v0.4.0**.  **5) İ6 (karar benim):** kampanya restart edildi — s1 birim 46'ta akıyor (hit 0, λ=0,50), s0 ckpt 426'dan sürüyor.
+---
+[191] 2026-12-10T09:54:49 | anı (8b/a1 sınıfı) + 1 bölge EP-thunk VM-yönlendirmesi (Ö39). Bunları da geri yazıp **tam kapanışı** ölçüyorum: **TAM KAPANIŞ: 752.128/752.128 bayt — %100 özdeşlik!** Aşama H referans-modu zinciri kapandı. Şimdi bunu araç modülüne taşıyorum (`asama_devirt.py` + CLI): Şimdi CLI'ya `devirt` aşamasını bağl
+---
+[191] 2026-12-10T09:54:49 | nci tur 13 bölge (12 `mov reg,[IAT]` + EP-thunk) → **.text 752128/752128 BAYT-ÖZDEŞ**. IMGUIM koruma sınıfı kesinleşti: **kod sanallaştırması YOK** — %100 import-koçanı. Yeni araç yüzeyi: `--stage devirt --referans <özgün>` (asama_devirt.py).  **4)** Rehber v1.3 (Ö44-Ö55, H satırı) · BL_07 §4b · CHANGEL
+---
+[193] 2026-12-10T11:41:23 | yım: **V474 tamamlandı, push edildi** — zincir: d6f09d3 → 5c3bdad (12 dosya, 13,3 sn). Sorularınızın yanıtları:  **x1) Rehbere ne kadar kaldı?** Yapı %100 yazıldı; içerik karnesi (artık rehber §1b'de ölçülebilir tablo): L0-L3+L5 **%100**, L4-referanslı %100, **L4-referanssız ~%35** (bu tur +10 puan), sü
+---
+[193] 2026-12-10T11:41:23 |  sn). Sorularınızın yanıtları:  **x1) Rehbere ne kadar kaldı?** Yapı %100 yazıldı; içerik karnesi (artık rehber §1b'de ölçülebilir tablo): L0-L3+L5 **%100**, L4-referanslı %100, **L4-referanssız ~%35** (bu tur +10 puan), sürüm ekseni kanıtı 2/12. **Ağırlıklı genel ~%90** — kalan ana kütle: emülatör halk
+---
+[193] 2026-12-10T11:41:23 | nıtları:  **x1) Rehbere ne kadar kaldı?** Yapı %100 yazıldı; içerik karnesi (artık rehber §1b'de ölçülebilir tablo): L0-L3+L5 **%100**, L4-referanslı %100, **L4-referanssız ~%35** (bu tur +10 puan), sürüm ekseni kanıtı 2/12. **Ağırlıklı genel ~%90** — kalan ana kütle: emülatör halkası (H4) + 10 dış örne
+---
+[195] 2026-12-10T13:09:11 | cks to FOLLOW, not terminals. Only unmapped/runtime-slot targets are true terminals. Adding continuation on in-section indirect jumps: 14/14 确定性终端，实现 100% 分离——但这些值是针对每个 trampoline 的（尚无 API 命名）。接下来让我测试**收敛分析（convergence analysis）**：在所有 stub 中，哪些 VM-section 块是众多 stub 的路径所共享的，以及是否有任何块是特定于 API 的（仅由一个 API 的 
+---
+[195] 2026-12-10T13:09:11 | — kimlikler koçan-başına tekil çıkıyor; ad için çalışma-zamanı tablosunun (16-bayt şifreli kümeler) çözümü gerekiyor = **H4-adım-2**.  ## Metrikler — %100 tanımı ve şimdiki değer  | | Metrik | Şimdi | |---|---|---| | M1 | Yöntem kataloğu 445/445 | ✅ %100 (bu tur) | | M2-M7 | tespit 7/7 · profil 5/5 · un
+---
+[195] 2026-12-10T13:09:11 | çözümü gerekiyor = **H4-adım-2**.  ## Metrikler — %100 tanımı ve şimdiki değer  | | Metrik | Şimdi | |---|---|---| | M1 | Yöntem kataloğu 445/445 | ✅ %100 (bu tur) | | M2-M7 | tespit 7/7 · profil 5/5 · unpack altın · çift-doğrulama · tohum 4/4 · L4-referanslı bayt-özdeş | ✅ hepsi | | M8 | L4-referanssız
+---
+[195] 2026-12-10T13:09:11 | **18**, SING2 **13** joker imza (`E8 ? ? ? ? 8B 4D EC 89 48 30`, `A1 ? ? ? ? 68 …`). Bonus: SING `cheat engine / scylla` tespiti var.  **NSA-seviyesi %100** tanımı ve hedef bazlı durum (MOB/SING ~%80, SING2 ~%75, IMGUIM referansla %99+) raporda — [DURUM_RAPORU_V475.md](/home/z/my-project/download/DURUM_
+---
+[199] 2026-12-10T17:04:11 | r.md)  Sırada H4-2c: FULLUNPACK çalıştırılabilirliği (.rdata meta-veri yeniden-kurulumu + .idata yeniden yazımı — isimler artık elimizde) + K-kuyruğu %100 + düz-e8 devirt (kalan 53 bayt). Devam edeyim mi?
+---
+[201] 2026-12-10T19:41:03 | r  [Hepsi listeli](/home/z/my-project/download/KALAN_ISLER.md): H4-2c çalıştırılabilirlik (.idata yeniden-yazımı — isimler artık elimizde), K-kuyruğu %100, düz-e8 53 bayt, MOB/SING/SING2 bağlama ölçümü (Ö79 devamı), SING2 string tablosu (açık), universalAllver (dış örnek bekler), İ6 kampanya. Paket dışı
+---
+[203] 2026-12-10T20:48:29 | raması: **İki dev bulgu:** H4 — isim kapsamı %95,2 (160/168; eksik 8 = tam olarak K-kuyruk sınırı ailesi). H7 — kayıt sırası özgün import sırasıyla **%100 monotonik (159/159)**! H6 taramam hizalama hatası verdi (ff25 thunk operandları hizasız olabilir). Düzeltip yeniden tarayayım: .text IAT'ye hiç gitmi
+---
+[203] 2026-12-10T20:48:29 | 8..42] uzatması tek-oyla reddedilmiş (sözlük-çapalı bilinen-düzmetin, güvenli); (2) çerez taraması `8b 0d`'yi kaçırmış (pencere dar). Düzeltiyorum: **%100 KABUL — 168/168 yuva-isim doğru!** Referanssız çekirdek 163/168, K 43 bayta uzadı, çerez + TLS düzeltildi. Şimdi v3'ü bağımsız yapısal doğrulayayım (
+---
+[203] 2026-12-10T20:48:29 |  yerleştirme (Y470 — VMP'in sanallaştırmadığı API'nın yuvası şifresiz kalırmış!), TLS + çerez düzeltmesi. Sonuç: **163/168 referanssız isim · 168/168 %100 kabul** · test 146→**163** · katalog 457→**464** · v2 bayt-özdeşliği korundu.  **İş-3 — Metrik cevapları:** DEV_PROJECT_GUIDE: **~%94** (mimari %100 
+---
+[203] 2026-12-10T20:48:29 |  %100 kabul** · test 146→**163** · katalog 457→**464** · v2 bayt-özdeşliği korundu.  **İş-3 — Metrik cevapları:** DEV_PROJECT_GUIDE: **~%94** (mimari %100 uyumlu, plan 10/12 TAM, M1-M11 TAM · M10 dışsal) · GOD_SSS_TIER: **~%95** (V477 %94 → +1 puan; dört-a: a-b-c TAM, d ◐ — MVP eşiği sağlanıyor). Kalan 
+---
+[205] 2026-12-10T21:45:30 | e fflush+fclose ikilisi gösteriyor. _wassert stringleri geniş-karaktli (UTF-16) olmalı — yeniden okuyayım ve mesaj döngüsünü çözümleyeyim: **_wassert %100 referanssız doğrulandı** — ImGui assert stringleri! ('DrawList == &DrawListInst', 'C:\Users\Admin\...\imgui.cpp'). TranslateMessage/__std_terminate t
+---
+[205] 2026-12-10T21:45:30 | *). V-Raporu örneklemesi (25 rapor, 48 Y-kod): **eksik yöntem YOK**. Katmanlı ilerleme algılama **VAR**: 9 aşamalı boru hattı + aşama-aşama manifest. %100'e kalan dürüst liste hazır (~3,7 puan teknik + dışsallar).  **İş-4 — Senkron:** 163 test yeşil → **c19b333 + 37e74b0 GitHub main'de canlı** (API ile 
+---
+[205] 2026-12-10T21:45:30 | n (tek onaylık insan işi), (2) string şifresinin VM anahtar türetmesine saldırırız (yol haritası analiz MD'sinde), (3) fonksiyon-devirt derinleşmesi (%100'e en büyük teknik kalem).
+---
+[207] 2026-12-11T05:10:03 | apı değişikliğinin mevcut testleri bozup bozmadığını kontrol edeyim, ardından CHANGELOG + raporlar + zip: Şimdi durum raporu ve metrik denetimi (İş-3 %100 çalışması): Şimdi TEK_PROJE ağacını eşitleyip zip'i yeniden oluşturayım: Son bir S-extension denemesi — yüksek güvenilirlikteki sayfalar üzerinde kıs
+---
+[207] 2026-12-11T05:10:03 | m semantiğiyle (_wassert/_purecall/fclose kanıtlı). Bu başlıkta çözülecek yeni şey YOK; frontier .data S-tamamlaması + devirt derinleşmesi.  **İş-3 — %100 + proje güncellemesi:** **v0.7.0 → v0.8.0** — `--stage strings` entegre (string_sifre.py; UNPACKED girdide de koşar), 15 yeni test → **178/178 yeşil*
+---
+[207] 2026-12-11T05:10:03 | ), 15 yeni test → **178/178 yeşil**, CHANGELOG, iki metrik MD (**~%95 → ~%96**, MVP sağlam), KALAN_ISLER (yeni §0), zip yeniden paket: **202 dosya**. %100'e dürüst kalan: S-tamam (~0,5 puan) + **devirt derinleşmesi (en büyük kalem)** + dışsallar.  **İş-4 — Windows + DLL:** Wine'ı **kendim denedim**: bu 
+---
+[207] 2026-12-11T05:10:03 | zip)  **Sıradaki önerim (V482):** (1) S-tamamlama turu — 20→~74 karakter → senin 15'inin tam düzmetini + MD'lerin nihai hali; (2) devirt 'd' dilimi — %100'e en büyük teknik kalem; (3) Windows tek-onay (benden değil, senden — bir çift tık).
+---
+[227] 2026-12-13T10:24:10 | şmiş — ya relocation (taban 0x724B0000 ≠ 0x10000000) ya da havuz hâlâ şifreli. CYCLE desen sayımıyla teşhis: **MODEL NETLEŞTİ**: çalışma-zamanı havuz %100 sıfır — şifreli havuz SADECE unpacked dosyada var (orijinal derleme); çalışma-zamanında decryptor menü inşasında YAZACAKTI. Yani x1'in tam çözümü men
+---
+[227] 2026-12-13T10:24:10 | unpacked dll'de tam çözümleme; V487'nin "imza tarayıcısı" yorumu düzeltildi) → NULL girdi = oyun verisi yok → init ölümü 2. **Havuz çalışma-zamanında %100 sıfır** (295KB döküm kanıtı) — şifreli stringler unpacked dosyada; decryptor menü inşasında yazacak → x1'in tam çözümü menüye kilitli 3. **Ölüm teşhi
+---
+[243] 2026-12-14T09:31:34 | k, 0x48f148=_Mtx_unlock!** Kalan tek slot (0x48f454 → ucrtbase RVA 0x2b2c0) — bellekten tabloları verimli okuyayım: **0x48f454 = _errno! IAT haritası %100 tamam.** Şimdi asıl kritik soru: .text'in geri kalan import çağrıları MSVC `jmp [IAT]` thunk modeliyle 0x88d0xx bölgesine mi gidiyor — FF25 taraması 
+---
+[245] 2026-12-14T11:19:56 | yerleşimle (OFT 0x2C0, isimler 0x320) yeniden üret: Mükemmel — 10 isim + 24 çapa + sonlandırıcı kusursuz. Tam doğrulama sonra PC'ye yükle + koş: Yapı %100. PC'ye yükle + koş: Hash birebir. PID 880 koşuyor — izle: **Büyük ilerleme!** Süreç 30+ sn canlı, 0x400000'da, tam modül yığını (d3d11, D3DCOMPILER_4
+---
+[269] 2026-12-16T09:11:24 |  kurulmadı! Statik derleme + yeniden tur: DLL bağımlılığı temiz çıktı — o halde yükleme başarısını DOĞRULAYAN test EXE'si ile kontrol: Kancalar PC'de %100 ÇALIŞIYOR (test: GSFT=0, NQSI=0) — kalan bacak **Kayıt Defteri** (VMware anahtarları — klasik vmdebug/vmtools kontrolü). Shotgun v3: Kayıt Defteri bl
+---

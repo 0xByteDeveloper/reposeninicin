@@ -1,0 +1,76 @@
+call NtTerminateProcess art?k PARK EDILIR + A16 syscall-histogram aktif (?l?m an? izi)
+16:55:57.766 [T0478] A5 watchdog basladi (500ms dongu)
+16:55:58.065 [T04D0] EIP thread 1208 ?urada: ntdll.dll!+0720BC
+16:55:58.065 [T04D0] EIP thread 1292 ?urada: ntdll.dll!+073A4C
+16:55:58.065 [T04D0] EIP thread 4924 ?urada: ntdll.dll!+073A4C
+16:55:58.065 [T04D0] EIP thread 2564 ?urada: ntdll.dll!+073A4C
+16:55:58.065 [T04D0] EIP thread 1144 ?urada: ntdll.dll!+0720BC
+16:55:58.065 [T04D0] EIP thread 952 ?urada: ntdll.dll!+0720BC
+16:55:58.065 [T04D0] EIP thread 2120 ?urada: ntdll.dll!+0720BC
+16:55:58.065 [T04D0] EIP thread 4428 ?urada: ntdll.dll!+0720BC
+16:55:58.065 [T04D0] EIP thread 5080 ?urada: ntdll.dll!+0720BC
+16:55:59.765 [T04D0] EIP thread 1208 ?urada: ntdll.dll!+0720BC
+16:56:00.781 [T0848] A16 tur 1: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+16:56:02.329 [T04D0] EIP thread 1208 ?urada: win32u.dll!+004D0C
+16:56:02.890 [T0478] DURUM Singularity.vmp.dll:YOK  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:56:03.797 [T0848] A16 tur 2: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+16:56:04.079 [T04D0] EIP thread 1208 ?urada: ntdll.dll!+071D9C
+16:56:06.234 [T13D8] A13 havuz S0 al?nd?: Singularity.vmp.dll!0017A000..00766000 (6209536 B tampon OK) ? men? in?as? sonras? farklar havuz_delta'ya akacak
+16:56:06.390 [T13D8] A13 S0 TAM D?K?M ANINDA yaz?ld?: C:\Users\Admib\Desktop\deploy491\havuz_tam_3400.bin ? y?klenme-zaman? ??z?lm?? havuz kan?t?
+16:56:06.453 [T04D0] EIP thread 1564 ?urada: ?bellek!+72F9FBC4
+16:56:06.781 [T04D0] EIP thread 1208 ?urada: ntdll.dll!+0720BC
+16:56:06.797 [T114C] A18 NtQueryInformationProcess(sinif=7) cikisi SIFIRLANDI ? VMP loader.cc:1810-1830 debug-kontrolu temiz gecer
+16:56:06.797 [T114C] A18 NtQueryInformationProcess(sinif=7) cikisi SIFIRLANDI ? VMP loader.cc:1810-1830 debug-kontrolu temiz gecer
+16:56:06.813 [T0848] A16 tur 3: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+16:56:07.531 [T114C] GUARD NtTerminateProcess(ENGELLENDI (kendi) kod=0x80000001) cagiran=kalkan_v491.dll!+0062D7 (SISTEM) ? surec park ediliyor, DLL kalir
+16:56:07.531 [T114C] STACK NtTerminateProcess cagri stack'i (kim olduruyor?) (4 kare):
+16:56:07.531 [T114C] STACK   #00 73007C1B  kalkan_v491.dll!+007C1B
+16:56:07.531 [T114C] STACK   #01 730062FF  kalkan_v491.dll!+0062FF
+16:56:07.531 [T114C] STACK   #02 771F2911  ntdll.dll!+0A2911
+16:56:07.531 [T114C] STACK   #03 771B7B44  ntdll.dll!+067B44
+16:56:08.000 [T0478] DURUM Singularity.vmp.dll:VAR  | llA=0/0 gpa=0/0 free=0(engel 0) flet=0 ldr=0(engel 0) exit=0 term=0 | CRASH: toplam=0 iptal=0 gecilen=0 karaRva=0
+16:56:08.218 [T04D0] EIP thread 1564 ?urada: ?bellek!+72E0C9B3
+16:56:08.532 [T04D0] EIP thread 1208 ?urada: ntdll.dll!+0720BC
+16:56:09.517 [T13D8] A13 tur 1: 1512 sayfa DE?I?TI (toplam 1512) ? DECRYPTOR ?ALI?IYOR, havuz_delta'ya yaz?ld?
+16:56:09.814 [T0848] A16 tur 4: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+16:56:09.906 [T04D0] EIP thread 1564 ?urada: ?bellek!+72D83523
+16:56:10.218 [T04D0] EIP thread 1208 ?urada: win32u.dll!+004D0C
+16:56:11.546 [T04D0] EIP thread 1564 ?urada: ?bellek!+72E2C805
+16:56:11.890 [T04D0] EIP thread 1208 ?urada: ntdll.dll!+0720BC
+16:56:12.578 [T04D0] EIP thread 5080 ?urada: ntdll.dll!+071FAC
+16:56:12.640 [T13D8] A13 tur 2: 3 sayfa DE?I?TI (toplam 1515) ? DECRYPTOR ?ALI?IYOR, havuz_delta'ya yaz?ld?
+16:56:12.844 [T0848] A16 tur 5: toplam syscall=0 (pencere 0) | en-?ok:  ? SISTEM DURDU MU? (?l?m an? ipucu)
+16:56:13.078 [T0ED0] CRASH kod=C0000005 OKUMA eip=Singularity.vmp.dll!+075364 hedefAdres=00000000 (NULL/bozuk POINTER ? oyun baglami yok) [1. kez]
+16:56:13.078 [T0ED0] CRASH kayitlar: EAX=00000000 EBX=71BF0000 ECX=084A07F0 EDX=02060000 ESI=00BD0000 EDI=762AF2F0 EBP=10A9F848 ESP=10A9F7EC
+16:56:13.078 [T0ED0] CRASH   [ECX]=084A07F0 bellek: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+16:56:13.078 [T0ED0] CRASH   [EBX]=71BF0000 bellek: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+16:56:13.078 [T0ED0] CRASH   [ESI]=00BD0000 bellek: 00785A4D 00000001 00000004 00000000 00000000 00000000 00000040 00000000
+16:56:13.078 [T0ED0] STACK crash aninda stack (fonksiyon nereden cagrildi) (8 kare):
+16:56:13.078 [T0ED0] STACK   #00 73007C1B  kalkan_v491.dll!+007C1B
+16:56:13.078 [T0ED0] STACK   #01 73003FE1  kalkan_v491.dll!+003FE1
+16:56:13.078 [T0ED0] STACK   #02 771BBBA6  ntdll.dll!+06BBA6
+16:56:13.078 [T0ED0] STACK   #03 771B808B  ntdll.dll!+06808B
+16:56:13.078 [T0ED0] STACK   #04 771C4216  ntdll.dll!+074216
+16:56:13.078 [T0ED0] STACK   #05 71C59DAB  Singularity.vmp.dll!+069DAB
+16:56:13.078 [T0ED0] STACK   #06 771B7B74  ntdll.dll!+067B74
+16:56:13.078 [T0ED0] STACK   #07 771B7B44  ntdll.dll!+067B44
+16:56:13.078 [T0ED0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+16:56:13.078 [T0ED0] IPTAL Singularity.vmp.dll!+075364 calismadan sonlandirildi ? cagiran Singularity.vmp.dll!+069DA0'e 0 dondu (crash veren fonksiyon calismaz)
+16:56:13.078 [T0ED0] CRASH kod=C0000005 OKUMA eip=Singularity.vmp.dll!+075364 hedefAdres=00000000 (NULL/bozuk POINTER ? oyun baglami yok) [2. kez]
+16:56:13.078 [T0ED0] CRASH kayitlar: EAX=00000000 EBX=71BF0000 ECX=084A07F0 EDX=02060000 ESI=00BD0000 EDI=762AF2F0 EBP=10A9F7F0 ESP=10A9F794
+16:56:13.078 [T0ED0] CRASH   [ECX]=084A07F0 bellek: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+16:56:13.078 [T0ED0] CRASH   [EBX]=71BF0000 bellek: 00000000 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+16:56:13.078 [T0ED0] CRASH   [ESI]=00BD0000 bellek: 00785A4D 00000001 00000004 00000000 00000000 00000000 00000040 00000000
+16:56:13.078 [T0ED0] STACK crash aninda stack (fonksiyon nereden cagrildi) (9 kare):
+16:56:13.078 [T0ED0] STACK   #00 73007C1B  kalkan_v491.dll!+007C1B
+16:56:13.078 [T0ED0] STACK   #01 73003FE1  kalkan_v491.dll!+003FE1
+16:56:13.078 [T0ED0] STACK   #02 771BBBA6  ntdll.dll!+06BBA6
+16:56:13.078 [T0ED0] STACK   #03 771B808B  ntdll.dll!+06808B
+16:56:13.078 [T0ED0] STACK   #04 771C4216  ntdll.dll!+074216
+16:56:13.078 [T0ED0] STACK   #05 71C59DAB  Singularity.vmp.dll!+069DAB
+16:56:13.078 [T0ED0] STACK   #06 71C59DAB  Singularity.vmp.dll!+069DAB
+16:56:13.078 [T0ED0] STACK   #07 771B7B74  ntdll.dll!+067B74
+16:56:13.078 [T0ED0] STACK   #08 771B7B44  ntdll.dll!+067B44
+16:56:13.078 [T0ED0] IPTAL ozel-yigin tespiti (VMP/Themida): donus adresi yigin taramasiyla bulundu
+16:56:13.078 [T0ED0] IPTAL Singularity.vmp.dll!+075364 calismadan sonlandirildi ? cagiran Singularity.vmp.dll!+0CCFBD'e 0 dondu (crash veren fonksiyon calismaz)
+

@@ -1,0 +1,34 @@
+ImportDir RVA: 0x7328f8 (dosya 0x378cf8)
+  d3d11.dll                              FirstThunk RVA 0x88d000  1 giriş
+  D3DCOMPILER_43.dll                     FirstThunk RVA 0x88d008  1 giriş
+  KERNEL32.dll                           FirstThunk RVA 0x88d010  1 giriş
+  USER32.dll                             FirstThunk RVA 0x88d018  1 giriş
+  MSVCP140.dll                           FirstThunk RVA 0x88d020  1 giriş
+  WS2_32.dll                             FirstThunk RVA 0x88d028  1 giriş
+  IMM32.dll                              FirstThunk RVA 0x88d030  1 giriş
+  dwmapi.dll                             FirstThunk RVA 0x88d038  1 giriş
+  d3dx11_43.dll                          FirstThunk RVA 0x88d040  1 giriş
+  VCRUNTIME140.dll                       FirstThunk RVA 0x88d048  1 giriş
+  api-ms-win-crt-heap-l1-1-0.dll         FirstThunk RVA 0x88d050  1 giriş
+  api-ms-win-crt-runtime-l1-1-0.dll      FirstThunk RVA 0x88d058  1 giriş
+  api-ms-win-crt-stdio-l1-1-0.dll        FirstThunk RVA 0x88d060  1 giriş
+  api-ms-win-crt-math-l1-1-0.dll         FirstThunk RVA 0x88d068  1 giriş
+  api-ms-win-crt-convert-l1-1-0.dll      FirstThunk RVA 0x88d070  1 giriş
+  api-ms-win-crt-filesystem-l1-1-0.dll   FirstThunk RVA 0x88d078  1 giriş
+  api-ms-win-crt-locale-l1-1-0.dll       FirstThunk RVA 0x88d080  1 giriş
+  api-ms-win-crt-utility-l1-1-0.dll      FirstThunk RVA 0x88d088  1 giriş
+  api-ms-win-crt-string-l1-1-0.dll       FirstThunk RVA 0x88d090  1 giriş
+  WTSAPI32.dll                           FirstThunk RVA 0x88d098  1 giriş
+  KERNEL32.dll                           FirstThunk RVA 0x88d0a0  1 giriş
+  USER32.dll                             FirstThunk RVA 0x88d0a8  1 giriş
+  KERNEL32.dll                           FirstThunk RVA 0x88d0b0  12 giriş
+  USER32.dll                             FirstThunk RVA 0x88d0e4  2 giriş
+toplam import: 36  IAT bölgesi: ~0x88d0ec RVA sonuna kadar
+
+.rdata içindeki FF15 hedef slot sayısı (0x48f000..0x490000): 107 → üstteki FirstThunk dizileriyle örtüşme:
+   d3d11.dll: FT 0x88d000+1*4 → 0x88d004
+   D3DCOMPILER_43.dll: FT 0x88d008+1*4 → 0x88d00c
+   KERNEL32.dll: FT 0x88d010+1*4 → 0x88d014
+   USER32.dll: FT 0x88d018+1*4 → 0x88d01c
+   MSVCP140.dll: FT 0x88d020+1*4 → 0x88d024
+   WS2_32.dll: FT 0x88d028+1*4 → 0x88d02c

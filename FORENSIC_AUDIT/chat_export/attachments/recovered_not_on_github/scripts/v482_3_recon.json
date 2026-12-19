@@ -1,0 +1,681 @@
+{
+ "admin_duzey": {
+  "cmd": "sh",
+  "args": {
+   "cmd": "whoami /groups | findstr /i \"S-1-16\" & echo --- & ver"
+  },
+  "sure_sn": 0.6,
+  "ret": {
+   "exit": 0,
+   "out": "Mandatory Label\\High Mandatory Level                          Label            S-1-16-12288                                                                \r\n--- \r\n\r\nMicrosoft Windows [Version 10.0.18363.418]\r\n",
+   "timeout": false,
+   "truncated": false
+  }
+ },
+ "agent_yolu": {
+  "cmd": "sh",
+  "args": {
+   "cmd": "wmic process where \"name='zbagent.exe''\" get ProcessId,ExecutablePath /format:list 2>&1 | findstr /i \"=\""
+  },
+  "sure_sn": 0.75,
+  "ret": {
+   "exit": 0,
+   "out": "Description = Invalid query\r\r\n",
+   "timeout": false,
+   "truncated": false
+  }
+ },
+ "masaustu": {
+  "cmd": "sh",
+  "args": {
+   "cmd": "dir /b \"C:\\Users\\Admib\\Desktop\" & echo ===KOPRU=== & dir /b \"C:\\Users\\Admib\\Desktop\\zbx4_yeni_kopru\" 2>&1 & echo ===TOOLS=== & dir /b \"C:\\Users\\Admib\\Desktop\\zbx4_yeni_kopru\\tools\" 2>&1"
+  },
+  "sure_sn": 0.9,
+  "ret": {
+   "exit": 1,
+   "out": "disable defender (1)\r\ndisable defender (1).rar\r\ndx\r\nMicorosft Edge Kaldir\r\nMicorosft Edge Kaldir.rar\r\nMicrosoft Edge.lnk\r\nOOSU10.cfg\r\nOOSU10.exe\r\nOptimizer-16.5.exe\r\nremoveedge.bat\r\nsetups\r\nungoogled-chromium-102.0.5005.63-6_Win64\r\nungoogledchromium\r\nwinutil.ps1\r\nzbx4_yeni_kopru\r\nzbx4_yeni_kopru.zip\r\n===KOPRU=== \r\nACIKLAMA.txt\r\nREADME_TR.md\r\nzbagent.exe\r\nzbx4_yeni_kopru.rar\r\nzbx_config.json\r\n===TOOLS=== \r\nFile Not Found\r\n",
+   "timeout": false,
+   "truncated": false
+  }
+ },
+ "d3dx_kutuphane": {
+  "cmd": "sh",
+  "args": {
+   "cmd": "dir /b C:\\Windows\\SysWOW64\\d3dx9_*.dll C:\\Windows\\SysWOW64\\d3dx11_*.dll C:\\Windows\\SysWOW64\\D3DCOMPILER_*.dll C:\\Windows\\SysWOW64\\d3d9.dll C:\\Windows\\SysWOW64\\d3d11.dll 2>&1 & echo ===64bit=== & dir /b C:\\Windows\\System32\\d3dx9_43.dll C:\\Windows\\System32\\d3dx11_43.dll 2>&1"
+  },
+  "sure_sn": 0.6,
+  "ret": {
+   "exit": 0,
+   "out": "d3dx9_24.dll\r\nd3dx9_25.dll\r\nd3dx9_26.dll\r\nd3dx9_27.dll\r\nd3dx9_28.dll\r\nd3dx9_29.dll\r\nd3dx9_30.dll\r\nd3dx9_31.dll\r\nd3dx9_32.dll\r\nd3dx9_33.dll\r\nd3dx9_34.dll\r\nd3dx9_35.dll\r\nd3dx9_36.dll\r\nD3DX9_37.dll\r\nD3DX9_38.dll\r\nD3DX9_39.dll\r\nD3DX9_40.dll\r\nD3DX9_41.dll\r\nD3DX9_42.dll\r\nD3DX9_43.dll\r\nd3dx11_42.dll\r\nd3dx11_43.dll\r\nD3DCompiler_33.dll\r\nD3DCompiler_34.dll\r\nD3DCompiler_35.dll\r\nD3DCompiler_36.dll\r\nD3DCompiler_37.dll\r\nD3DCompiler_38.dll\r\nD3DCompiler_39.dll\r\nD3DCompiler_40.dll\r\nD3DCompiler_41.dll\r\nD3DCompiler_42.dll\r\nD3DCompiler_43.dll\r\nD3DCompiler_47.dll\r\nd3d9.dll\r\nd3d11.dll\r\n===64bit=== \r\nD3DX9_43.dll\r\nd3dx11_43.dll\r\n",
+   "timeout": false,
+   "truncated": false
+  }
+ },
+ "metin2_iz": {
+  "cmd": "sh",
+  "args": {
+   "cmd": "dir /b /s \"C:\\Users\\Admib\\Desktop\\*.dll\" 2>&1 & echo === & dir /b \"C:\\Program Files (x86)\" 2>&1 | findstr /i \"metin\" & dir /b \"C:\\Program Files\" 2>&1 | findstr /i \"metin\" & echo OK"
+  },
+  "sure_sn": 0.6,
+  "ret": {
+   "exit": 0,
+   "out": "C:\\Users\\Admib\\Desktop\\dx\\DSETUP.dll\r\nC:\\Users\\Admib\\Desktop\\dx\\dsetup32.dll\r\nC:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.dll\r\nC:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome_elf.dll\r\nC:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\d3dcompiler_47.dll\r\nC:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\eventlog_provider.dll\r\nC:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\libEGL.dll\r\nC:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\libGLESv2.dll\r\nC:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\mojo_core.dll\r\nC:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\vk_swiftshader.dll\r\nC:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\vulkan-1.dll\r\nC:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\WidevineCdm\\_platform_specific\\win_x64\\widevinecdm.dll\r\n=== \r\nOK\r\n",
+   "timeout": false,
+   "truncated": false
+  }
+ },
+ "fs_ls_deneme": {
+  "cmd": "fs.ls",
+  "args": {
+   "path": "C:\\Users\\Admib\\Desktop"
+  },
+  "sure_sn": 0.75,
+  "ret": {
+   "path": "C:\\Users\\Admib\\Desktop",
+   "count": 17,
+   "entries": [
+    {
+     "name": "desktop.ini",
+     "dir": false,
+     "size": 282,
+     "mtime": 1772423478
+    },
+    {
+     "name": "disable defender (1)",
+     "dir": true,
+     "mtime": 1772452626
+    },
+    {
+     "name": "disable defender (1).rar",
+     "dir": false,
+     "size": 473617,
+     "mtime": 1772452196
+    },
+    {
+     "name": "dx",
+     "dir": true,
+     "mtime": 1772452380
+    },
+    {
+     "name": "Micorosft Edge Kaldır",
+     "dir": true,
+     "mtime": 1691444636
+    },
+    {
+     "name": "Micorosft Edge Kaldır.rar",
+     "dir": false,
+     "size": 22004,
+     "mtime": 1750141018.999999
+    },
+    {
+     "name": "Microsoft Edge.lnk",
+     "dir": false,
+     "size": 1450,
+     "mtime": 1772423553
+    },
+    {
+     "name": "OOSU10.cfg",
+     "dir": false,
+     "size": 18307,
+     "mtime": 1772429209
+    },
+    {
+     "name": "OOSU10.exe",
+     "dir": false,
+     "size": 2025744,
+     "mtime": 1750141028
+    },
+    {
+     "name": "Optimizer-16.5.exe",
+     "dir": false,
+     "size": 2505728,
+     "mtime": 1750141028
+    },
+    {
+     "name": "removeedge.bat",
+     "dir": false,
+     "size": 3280,
+     "mtime": 1750141028
+    },
+    {
+     "name": "setups",
+     "dir": true,
+     "mtime": 1772452445
+    },
+    {
+     "name": "ungoogled-chromium-102.0.5005.63-6_Win64",
+     "dir": true,
+     "mtime": 1797067560
+    },
+    {
+     "name": "ungoogledchromium",
+     "dir": true,
+     "mtime": 1772429442
+    },
+    {
+     "name": "winutil.ps1",
+     "dir": false,
+     "size": 702424,
+     "mtime": 1750141029
+    },
+    {
+     "name": "zbx4_yeni_kopru",
+     "dir": true,
+     "mtime": 1797070104
+    },
+    {
+     "name": "zbx4_yeni_kopru.zip",
+     "dir": false,
+     "size": 887845,
+     "mtime": 1796938563
+    }
+   ]
+  }
+ },
+ "fs_ls_deneme2": {
+  "cmd": "fs.ls",
+  "args": {
+   "yol": "C:\\Users\\Admib\\Desktop"
+  },
+  "sure_sn": 0.6,
+  "ret": {
+   "path": ".",
+   "count": 5,
+   "entries": [
+    {
+     "name": "ACIKLAMA.txt",
+     "dir": false,
+     "size": 1389,
+     "mtime": 1796936932
+    },
+    {
+     "name": "README_TR.md",
+     "dir": false,
+     "size": 9124,
+     "mtime": 1796936931.999999
+    },
+    {
+     "name": "zbagent.exe",
+     "dir": false,
+     "size": 3162642,
+     "mtime": 1796936932
+    },
+    {
+     "name": "zbx4_yeni_kopru.rar",
+     "dir": false,
+     "size": 712714,
+     "mtime": 1797070104
+    },
+    {
+     "name": "zbx_config.json",
+     "dir": false,
+     "size": 221,
+     "mtime": 1796936932
+    }
+   ]
+  }
+ },
+ "ps_list": {
+  "cmd": "ps.list",
+  "args": {},
+  "sure_sn": 0.6,
+  "ret": {
+   "count": 74,
+   "procs": [
+    {
+     "pid": 0,
+     "ppid": 0,
+     "name": "[System Process]",
+     "path": ""
+    },
+    {
+     "pid": 4,
+     "ppid": 0,
+     "name": "System",
+     "path": ""
+    },
+    {
+     "pid": 96,
+     "ppid": 4,
+     "name": "Registry",
+     "path": ""
+    },
+    {
+     "pid": 336,
+     "ppid": 4,
+     "name": "smss.exe",
+     "path": "C:\\Windows\\System32\\smss.exe"
+    },
+    {
+     "pid": 416,
+     "ppid": 404,
+     "name": "csrss.exe",
+     "path": "C:\\Windows\\System32\\csrss.exe"
+    },
+    {
+     "pid": 500,
+     "ppid": 404,
+     "name": "wininit.exe",
+     "path": "C:\\Windows\\System32\\wininit.exe"
+    },
+    {
+     "pid": 508,
+     "ppid": 492,
+     "name": "csrss.exe",
+     "path": "C:\\Windows\\System32\\csrss.exe"
+    },
+    {
+     "pid": 600,
+     "ppid": 492,
+     "name": "winlogon.exe",
+     "path": "C:\\Windows\\System32\\winlogon.exe"
+    },
+    {
+     "pid": 652,
+     "ppid": 500,
+     "name": "services.exe",
+     "path": "C:\\Windows\\System32\\services.exe"
+    },
+    {
+     "pid": 672,
+     "ppid": 500,
+     "name": "lsass.exe",
+     "path": "C:\\Windows\\System32\\lsass.exe"
+    },
+    {
+     "pid": 780,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 808,
+     "ppid": 600,
+     "name": "fontdrvhost.exe",
+     "path": "C:\\Windows\\System32\\fontdrvhost.exe"
+    },
+    {
+     "pid": 816,
+     "ppid": 500,
+     "name": "fontdrvhost.exe",
+     "path": "C:\\Windows\\System32\\fontdrvhost.exe"
+    },
+    {
+     "pid": 896,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 976,
+     "ppid": 600,
+     "name": "dwm.exe",
+     "path": "C:\\Windows\\System32\\dwm.exe"
+    },
+    {
+     "pid": 68,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 380,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 688,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 796,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 1132,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 1340,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 1528,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 1636,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 1644,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 1716,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 1776,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 1220,
+     "ppid": 652,
+     "name": "MpDefenderCoreService.exe",
+     "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26010.5-0\\MpDefenderCoreService.exe"
+    },
+    {
+     "pid": 1676,
+     "ppid": 652,
+     "name": "VGAuthService.exe",
+     "path": "C:\\Program Files\\VMware\\VMware Tools\\VMware VGAuth\\VGAuthService.exe"
+    },
+    {
+     "pid": 1544,
+     "ppid": 652,
+     "name": "vmtoolsd.exe",
+     "path": "C:\\Program Files\\VMware\\VMware Tools\\vmtoolsd.exe"
+    },
+    {
+     "pid": 2008,
+     "ppid": 652,
+     "name": "vm3dservice.exe",
+     "path": "C:\\Program Files\\VMware\\VMware Tools\\vm3dservice.exe"
+    },
+    {
+     "pid": 2184,
+     "ppid": 2008,
+     "name": "vm3dservice.exe",
+     "path": "C:\\Program Files\\VMware\\VMware Tools\\vm3dservice.exe"
+    },
+    {
+     "pid": 2608,
+     "ppid": 652,
+     "name": "dllhost.exe",
+     "path": "C:\\Windows\\System32\\dllhost.exe"
+    },
+    {
+     "pid": 2712,
+     "ppid": 780,
+     "name": "WmiPrvSE.exe",
+     "path": "C:\\Windows\\System32\\wbem\\WmiPrvSE.exe"
+    },
+    {
+     "pid": 2864,
+     "ppid": 780,
+     "name": "dllhost.exe",
+     "path": "C:\\Windows\\System32\\dllhost.exe"
+    },
+    {
+     "pid": 3028,
+     "ppid": 652,
+     "name": "msdtc.exe",
+     "path": "C:\\Windows\\System32\\msdtc.exe"
+    },
+    {
+     "pid": 2536,
+     "ppid": 68,
+     "name": "sihost.exe",
+     "path": "C:\\Windows\\System32\\sihost.exe"
+    },
+    {
+     "pid": 404,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 3196,
+     "ppid": 380,
+     "name": "ctfmon.exe",
+     "path": "C:\\Windows\\System32\\ctfmon.exe"
+    },
+    {
+     "pid": 3208,
+     "ppid": 68,
+     "name": "taskhostw.exe",
+     "path": "C:\\Windows\\System32\\taskhostw.exe"
+    },
+    {
+     "pid": 3428,
+     "ppid": 3404,
+     "name": "explorer.exe",
+     "path": "C:\\Windows\\explorer.exe"
+    },
+    {
+     "pid": 3860,
+     "ppid": 780,
+     "name": "StartMenuExperienceHost.exe",
+     "path": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe"
+    },
+    {
+     "pid": 4024,
+     "ppid": 780,
+     "name": "RuntimeBroker.exe",
+     "path": "C:\\Windows\\System32\\RuntimeBroker.exe"
+    },
+    {
+     "pid": 3332,
+     "ppid": 780,
+     "name": "SearchUI.exe",
+     "path": "C:\\Windows\\SystemApps\\Microsoft.Windows.Cortana_cw5n1h2txyewy\\SearchUI.exe"
+    },
+    {
+     "pid": 3848,
+     "ppid": 780,
+     "name": "RuntimeBroker.exe",
+     "path": "C:\\Windows\\System32\\RuntimeBroker.exe"
+    },
+    {
+     "pid": 4952,
+     "ppid": 780,
+     "name": "ShellExperienceHost.exe",
+     "path": "C:\\Windows\\SystemApps\\ShellExperienceHost_cw5n1h2txyewy\\ShellExperienceHost.exe"
+    },
+    {
+     "pid": 5096,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 2988,
+     "ppid": 780,
+     "name": "RuntimeBroker.exe",
+     "path": "C:\\Windows\\System32\\RuntimeBroker.exe"
+    },
+    {
+     "pid": 3952,
+     "ppid": 3428,
+     "name": "vmtoolsd.exe",
+     "path": "C:\\Program Files\\VMware\\VMware Tools\\vmtoolsd.exe"
+    },
+    {
+     "pid": 4864,
+     "ppid": 652,
+     "name": "SgrmBroker.exe",
+     "path": "C:\\Windows\\System32\\SgrmBroker.exe"
+    },
+    {
+     "pid": 1764,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 1600,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 992,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 2412,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+     "pid": 3356,
+     "ppid": 780,
+     "name": "dllhost.exe",
+     "path": "C:\\Windows\\System32\\dllhost.exe"
+    },
+    {
+     "pid": 2760,
+     "ppid": 780,
+     "name": "WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe",
+     "path": "C:\\Windows\\SystemApps\\InputApp_cw5n1h2txyewy\\WindowsInternal.ComposableShell.Experiences.TextInput.InputApp.exe"
+    },
+    {
+     "pid": 3572,
+     "ppid": 3428,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 4756,
+     "ppid": 3572,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 2772,
+     "ppid": 4756,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 4888,
+     "ppid": 3572,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 3608,
+     "ppid": 3572,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 4044,
+     "ppid": 3572,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 3468,
+     "ppid": 780,
+     "name": "RuntimeBroker.exe",
+     "path": "C:\\Windows\\System32\\RuntimeBroker.exe"
+    },
+    {
+     "pid": 536,
+     "ppid": 3572,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 1744,
+     "ppid": 780,
+     "name": "dllhost.exe",
+     "path": "C:\\Windows\\System32\\dllhost.exe"
+    },
+    {
+     "pid": 4632,
+     "ppid": 3572,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 5040,
+     "ppid": 3572,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 4740,
+     "ppid": 3572,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 2808,
+     "ppid": 3572,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 1256,
+     "ppid": 3572,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 4072,
+     "ppid": 3572,
+     "name": "chrome.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\ungoogled-chromium-102.0.5005.63-6_Win64\\chrome.exe"
+    },
+    {
+     "pid": 1564,
+     "ppid": 3428,
+     "name": "zbagent.exe",
+     "path": "C:\\Users\\Admib\\Desktop\\zbx4_yeni_kopru\\zbagent.exe"
+    },
+    {
+     "pid": 2092,
+     "ppid": 1564,
+     "name": "conhost.exe",
+     "path": "C:\\Windows\\System32\\conhost.exe"
+    },
+    {
+     "pid": 1500,
+     "ppid": 2232,
+     "name": "notepad.exe",
+     "path": "C:\\Windows\\System32\\notepad.exe"
+    },
+    {
+     "pid": 5020,
+     "ppid": 652,
+     "name": "svchost.exe",
+     "path": "C:\\Windows\\System32\\svchost.exe"
+    }
+   ]
+  }
+ },
+ "fs_write_deneme": {
+  "cmd": "fs.write",
+  "args": {
+   "path": "C:\\Users\\Admib\\Desktop\\zbx4_yeni_kopru\\__deneme.txt",
+   "data_b64": "WkJYIFY0ODIgZmlzX3dyaXRlIGRlbmVtZQ=="
+  },
+  "sure_sn": 0.75,
+  "ret": {}
+ }
+}

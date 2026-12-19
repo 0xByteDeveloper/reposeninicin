@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Ekranda klasik anlamda bir loader/launcher UI (combo, butonlar, listeler içeren arayüz) **yok**. Gördüklerim şunlar:\n\n## 1. Loader hata mesajı (modal diyalog)\n- **Pencere başlığı:** `metin2-mobware-v3-loader.exe` — sol üstte, X (kapat) butonu sağ üstte (~x:958, y:435 civarı)\n- **İkon:** Kırmızı X hata ikonu (~x:796, y:491)\n- **Durum/hata metni:** `Initialization error 2` (~x:822, y:491)\n- **Buton:** `OK` — diyalogun alt orta-sağ kısmında (~x:885–955, y:540–556), odaklı (focus) durumda, varsayılan buton\n\n## 2. Metin2 penceresi\n- **Var**, arka planda görünüyor: başlık çubuğu `Metin2` (~y:118), minimize/maximize/close butonları sağ üstte (~x:1300–1370)\n- Pencere içeriği tamamen siyah (client render etmemiş; başlık çubuğunun hemen altında bir kesik \"M\" harfi görünüyor, gerisi boş/siyah)\n\n## 3. Diğer pencereler (arka plan)\n- Explorer penceresi: `C:\\Users\\Admib\\Desktop\\mobware_mt2\\metin2client.exe`\n- İki adet `Administrator:` başlıklı siyah konsol (cmd/terminal) penceresi — içerik görünmüyor\n- Sağda bir Dosya Gezgini penceresi (PowerShell/extension dosyaları listesi görünüyor: \"...ows PowerS...\", \"...uration sett...\", \"...ation exten...\" gibi kesik satırlar) — detay görünümü, \"Size\" kolon başlığı\n\n## Özet\n- Dropdown/combo: **yok**\n- Loader butonları: sadece diyalogdaki **OK**\n- Liste: yok (loader tarafında); sağdaki Explorer dosya listesi loader'a ait değil\n- Durum metni: `Initialization error 2` — loader başlatılamamış, hata verip çıkmış; Metin2 penceresi de siyah kalmış",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797359436,
+  "id": "20261216023026c317ffe9028943ba",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261216023026c317ffe9028943ba",
+  "usage": {
+    "completion_tokens": 543,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2125,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2668
+  }
+}

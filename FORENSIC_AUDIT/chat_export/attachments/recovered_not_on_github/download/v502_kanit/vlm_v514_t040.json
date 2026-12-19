@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# Windows Masaüstü Ekran Görüntüsü Analizi\n\n## 1) Açık Pencerelerin Başlıkları\n\nÖnden arkaya (üstten alta):\n\n1. **\"Administrator: C:\\Windows\\system32\\cmd.exe - C:\\Users\\Admib\\Desktop\\mobware_mt2\\v314_tetik.cmd\"** — öndeki büyük komut istemi penceresi\n2. **\"Administrator: C:\\Windows\\system32\\cmd.exe\"** — arkadaki cmd penceresi (kısmen görünür, başlıkta \"C:\\Users\\...Desktop\\...v3...\" gibi bir yol da seçili durumda görünüyor)\n3. İki adet daha **kısmen görünen cmd.exe penceresi** (başlıkları diğer pencereler tarafından kapatılmış, yalnızca başlık çubukları ve kapatma/minimize düğmeleri görünüyor)\n\nToplam 4 adet konsol (cmd) penceresi açık; hepsi yönetici (Administrator) olarak çalışıyor görünüyor.\n\n## 2) Koyu Temalı Grafiksel Menü/Panel\n\n**Hayır.** Ekranda sekmeli/düğmeli/acılır listeli grafiksel bir menü paneli YOK. Görünen koyu alanlar yalnızca **boş komut istemi (cmd.exe) pencereleri**. İçlerinde okunacak hiçbir menü metni, buton veya seçenek yok — öndeki pencere neredeyse tamamen boş (sadece imleç `●` sol üstte). Bu yüzden okunacak metin listesi yok denecek kadar az.\n\n## 3) Bu Panel Neyin Menüsü Olabilir?\n\nGrafiksel panel olmadığı için kesin hüküm verilemez, ancak ipuçları şunlardır:\n\n- Çalıştırılan dosya: **`mobware_mt2\\v314_tetik.cmd`** (\"tetik\" = trigger, v314 sürümü)\n- Masaüstünde kısayollar: **\"zb4x_yeni...\" (2 adet)**, **\"MobWareFl...\"**, **\"mobware_...\"**, **\"deploy480\"**, **\"denemeler\"**, **\"disable defender (...)\"**, **\"ungoogle...\" (2 adet)**, **\"Microsoft Edge Kald...\"**\n- \"mt2\" ve \"tetik\" ifadeleri + \"disable defender\" kısayolu bağlamında bu, **MMORPG oyun hile/otomasyon (macro/aimbot/trigger) aracı** (muhtemelen \"MobWare\" adlı bir loader/cheat aracı) için konsol tabanlı bir **cheat/loader** çalıştırılmacına işaret ediyor. Menü henüz yüklenmemiş (pencere boş) veya araç sessiz çalışıyor.\n\n## 4) Hata Diyalogu\n\n**Hayır**, ekranda hata mesajı/diyalog kutusu yok. Diğer notlar:\n- Sağ altta **\"Activate Windows – Go to Settings to activate Windows\"** filigranı var (etkinleştirme uyarısı, hata değil).\n- Saat: 11:53 PM, tarih 12/15/2026.\n\n**Özet:** Masaüstünde 4 yönetici cmd penceresi açık, öndeki `mobware_mt2\\v314_tetik.cmd` betiğini çalıştırıyor; grafiksel cheat menüsü henüz görünmüyor ve hata diyalogu yok.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797367954,
+  "id": "20261216045220df434ddd31944ede",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261216045220df434ddd31944ede",
+  "usage": {
+    "completion_tokens": 802,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2185,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2987
+  }
+}

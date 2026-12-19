@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "1) **Evet, dialog var:**\n- Başlık: `metin2-mobware-v3-loader.exe`\n- Mesaj: **\"Sorry, this application cannot run under a Virtual Machine.\"** (hata ikonu ile, OK butonlu)\n- \"Initialization error N\" mesajı yok.\n\n2) **Diğer açık pencereler:**\n- **PowerShell (Administrator)** — `C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe`, konsol içeriği çok sayıda `[agent] cmd:` satırıyla dolu (arka planda, kısmen dialog tarafından kapatılmış).\n- Arkadaki bir partial başlık: `C:\\Users\\Adm...` (muhtemelen bir CMD/konsol penceresi, PowerShell tarafından örtülü).\n\nGörev çubuğunda birden çok uygulama ikonu görünüyor (Explorer, Mail, Store, konsol pencereleri vb.), ancak görünür açık pencere yukarıdakilerle sınırlı.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797365953,
+  "id": "202612160419085526cfe3aeab487b",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "202612160419085526cfe3aeab487b",
+  "usage": {
+    "completion_tokens": 230,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2124,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2354
+  }
+}

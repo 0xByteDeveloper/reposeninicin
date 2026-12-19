@@ -1,0 +1,39 @@
+{
+ "tur": "V446",
+ "katman1_durum": "MOB 100,0 · SING 95,0 · GENEL %98,0 (V445 kapanışı)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu — kurtarma + üç tam analiz; zirve sabit)",
+  "SING": "95,0 → 95,5 (+0,5 — hesaplanmış dispatch + handler gövde semantiği + verdikt formülü + ikinci-bölge yokluk kanıtı)",
+  "GENEL": "98,0 → %98,2",
+  "gerekce": [
+   "stack-VM mimarisi tam çözümlü: şablon + zincir + bellek modeli",
+   "verdikt formülü uçtan uca talimat düzeyinde kapalı",
+   "b197 bölge-sonu tasarımsal — ikinci bölge koşulu elendi",
+   "üçüncü sandbox geri-dönüşümü sha-kanıtlı şekilde aşıldı"
+  ]
+ },
+ "seriler": {
+  "yasa": "197/197 (değişiklik yok — yeni faz bölgesi yasasız)",
+  "denklem": "117/117",
+  "zincir": "90/90",
+  "a_cizelge": "65/65 (b133-b197 bölge tamamı — V446-3b iz-kanıtıyla)",
+  "y_tablo_kapasite": "b120-b520+ (401 giriş doğrulandı — 65 tüketildi)",
+  "handler_envanteri": "105 L1 + 113 L2 (V445-2) → 563 yol · 88 dallanan"
+ },
+ "canli": {
+  "sing_shard0": "ckpt 363ten devam — 371+/1303 birim · hit 0 · lane 5,7e11 (1,1e9/sn)",
+  "indirme": "27. tur yeniden başladı (disk 6,6 GB boşa çıktıktan sonra; 26 tur 429 deseni)"
+ },
+ "kalan_basliklar": [
+  "SING hedef k isabeti (kampanya sürüyor)",
+  "orijinal dosya indirmesi (crack lokalizasyonu) — 429 sürüyor",
+  "payload (post-OEP, host EXE)",
+  "handler gövdelerindeki sabit setinin şifre-sözlüğü çıkarımı (V447 adayı)"
+ ],
+ "v447_onerisi": [
+  "handler sabit-sözlüğü: 218 gövdedeki tüm xor/add/sub/lea sabitleri + rol/ror miktarları — kod çözücü parametre uzayı (delta tablosu)",
+  "1096×127 döngüsünün blok-eşlemesi: döngü içi anahtar durumları blok tabanlı mı (b71-b197 = 127 blok?) — döngü sayısı ile blok sayısı eşleşmesi testi",
+  "0x44c220fe sabit-kontrolün kimliği (cmp ebp,sabit — 3.846×): beklenen özet mi, faz-geçiş sentineli mi?",
+  "L1/L2 dönem haritası: 257 geçişin imleç-buluşma noktalarıyla ilişkisi (bölge-sonu koşulunun mekaniği)"
+ ]
+}

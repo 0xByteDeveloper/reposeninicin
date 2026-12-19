@@ -1,0 +1,302 @@
+== BIREBIR KOPYALAR (ayni sha256) ==
+
+[3 kopya]
+  TEK_PROJE/download/vmp394_tespitci.py
+  teslimatlar/vmp394_tespitci.py
+  vmp394_tespitci.py
+
+[3 kopya]
+  betikler/v439_5a_indirme_dongusu.sh
+  betikler/v440_5a_indirme_dongusu.sh
+  betikler/v441_5a_indirme_dongusu.sh
+
+[2 kopya]
+  TEK_PROJE/vmp394/asama_devirt.py
+  vmp394/asama_devirt.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/uretici.py
+  vmp394/uretici.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/asama_import.py
+  vmp394/asama_import.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/asama_surum.py
+  vmp394/asama_surum.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/asama_tohum.py
+  vmp394/asama_tohum.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/asama_lzma.py
+  vmp394/asama_lzma.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/emulatu.py
+  vmp394/emulatu.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/__main__.py
+  vmp394/__main__.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/pe32.py
+  vmp394/pe32.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/asama_tespit.py
+  vmp394/asama_tespit.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/x86mini.py
+  vmp394/x86mini.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/kb.py
+  vmp394/kb.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/asama_oep.py
+  vmp394/asama_oep.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/asama_bolum.py
+  vmp394/asama_bolum.py
+
+[2 kopya]
+  TEK_PROJE/vmp394/manifest.py
+  vmp394/manifest.py
+
+[2 kopya]
+  TEK_PROJE/tests/test_yontem.py
+  tests/test_yontem.py
+
+[2 kopya]
+  TEK_PROJE/tests/test_altin.py
+  tests/test_altin.py
+
+[2 kopya]
+  TEK_PROJE/tests/test_surum.py
+  tests/test_surum.py
+
+[2 kopya]
+  TEK_PROJE/tests/test_tespit.py
+  tests/test_tespit.py
+
+[2 kopya]
+  TEK_PROJE/tests/test_devirt.py
+  tests/test_devirt.py
+
+[2 kopya]
+  TEK_PROJE/tests/test_fikstur.py
+  tests/test_fikstur.py
+
+[2 kopya]
+  TEK_PROJE/tests/test_tohum.py
+  tests/test_tohum.py
+
+[2 kopya]
+  TEK_PROJE/tests/test_emulatu.py
+  tests/test_emulatu.py
+
+[2 kopya]
+  TEK_PROJE/tests/ortak.py
+  tests/ortak.py
+
+[2 kopya]
+  TEK_PROJE/tests/test_kb.py
+  tests/test_kb.py
+
+[2 kopya]
+  TEK_PROJE/tests/test_karsi_uretim.py
+  tests/test_karsi_uretim.py
+
+[2 kopya]
+  download/TEK_PROJE/work/tools_src/kalkan.c
+  work/tools_src/kalkan.c
+
+[2 kopya]
+  download/TEK_PROJE/work/tools_src/dump_host2.c
+  work/tools_src/dump_host2.c
+
+[2 kopya]
+  download/TEK_PROJE/work/tools_src/imza_bahce.h
+  work/tools_src/imza_bahce.h
+
+[2 kopya]
+  download/TEK_PROJE/work/tools_src/d3dx_host.c
+  work/tools_src/d3dx_host.c
+
+[2 kopya]
+  download/TEK_PROJE/work/tools_src/kalkan_v489.c
+  work/tools_src/kalkan_v489.c
+
+[2 kopya]
+  download/v495_kanit/imza_bahce_mob.h
+  work/tools_src/imza_bahce_mob.h
+
+[2 kopya]
+  v407/v407_3c_crc_analiz.py
+  v407/v407_3e_crc_analiz_k2.py
+
+
+== AYNI ISIM / FARKLI Icerik (surum parcalanmasi) ==
+
+v373_diff.py (7 kopya):
+  DEEPSCAN/emulator/v373_diff.py
+  araclar/v373_diff.py
+  emulator/v373_diff.py
+  v404/emulator/v373_diff.py
+  v405/emulator/v373_diff.py
+  v406/emulator/v373_diff.py
+  v407/emulator/v373_diff.py
+
+vmp394_tespitci.py (3 kopya):
+  TEK_PROJE/download/vmp394_tespitci.py
+  teslimatlar/vmp394_tespitci.py
+  vmp394_tespitci.py
+
+__init__.py (3 kopya):
+  TEK_PROJE/vmp394/__init__.py
+  download/TEK_PROJE/vmp394/__init__.py
+  vmp394/__init__.py
+
+cli.py (3 kopya):
+  TEK_PROJE/vmp394/cli.py
+  download/TEK_PROJE/vmp394/cli.py
+  vmp394/cli.py
+
+asama_devirt.py (2 kopya):
+  TEK_PROJE/vmp394/asama_devirt.py
+  vmp394/asama_devirt.py
+
+uretici.py (2 kopya):
+  TEK_PROJE/vmp394/uretici.py
+  vmp394/uretici.py
+
+asama_import.py (2 kopya):
+  TEK_PROJE/vmp394/asama_import.py
+  vmp394/asama_import.py
+
+asama_surum.py (2 kopya):
+  TEK_PROJE/vmp394/asama_surum.py
+  vmp394/asama_surum.py
+
+asama_tohum.py (2 kopya):
+  TEK_PROJE/vmp394/asama_tohum.py
+  vmp394/asama_tohum.py
+
+asama_lzma.py (2 kopya):
+  TEK_PROJE/vmp394/asama_lzma.py
+  vmp394/asama_lzma.py
+
+emulatu.py (2 kopya):
+  TEK_PROJE/vmp394/emulatu.py
+  vmp394/emulatu.py
+
+__main__.py (2 kopya):
+  TEK_PROJE/vmp394/__main__.py
+  vmp394/__main__.py
+
+pe32.py (2 kopya):
+  TEK_PROJE/vmp394/pe32.py
+  vmp394/pe32.py
+
+asama_tespit.py (2 kopya):
+  TEK_PROJE/vmp394/asama_tespit.py
+  vmp394/asama_tespit.py
+
+x86mini.py (2 kopya):
+  TEK_PROJE/vmp394/x86mini.py
+  vmp394/x86mini.py
+
+kb.py (2 kopya):
+  TEK_PROJE/vmp394/kb.py
+  vmp394/kb.py
+
+asama_oep.py (2 kopya):
+  TEK_PROJE/vmp394/asama_oep.py
+  vmp394/asama_oep.py
+
+asama_bolum.py (2 kopya):
+  TEK_PROJE/vmp394/asama_bolum.py
+  vmp394/asama_bolum.py
+
+manifest.py (2 kopya):
+  TEK_PROJE/vmp394/manifest.py
+  vmp394/manifest.py
+
+v380_motor.py (2 kopya):
+  DEEPSCAN/emulator/v380_motor.py
+  betikler/v380_motor.py
+
+test_yontem.py (2 kopya):
+  TEK_PROJE/tests/test_yontem.py
+  tests/test_yontem.py
+
+test_altin.py (2 kopya):
+  TEK_PROJE/tests/test_altin.py
+  tests/test_altin.py
+
+test_surum.py (2 kopya):
+  TEK_PROJE/tests/test_surum.py
+  tests/test_surum.py
+
+test_tespit.py (2 kopya):
+  TEK_PROJE/tests/test_tespit.py
+  tests/test_tespit.py
+
+test_devirt.py (2 kopya):
+  TEK_PROJE/tests/test_devirt.py
+  tests/test_devirt.py
+
+test_fikstur.py (2 kopya):
+  TEK_PROJE/tests/test_fikstur.py
+  tests/test_fikstur.py
+
+test_tohum.py (2 kopya):
+  TEK_PROJE/tests/test_tohum.py
+  tests/test_tohum.py
+
+test_emulatu.py (2 kopya):
+  TEK_PROJE/tests/test_emulatu.py
+  tests/test_emulatu.py
+
+ortak.py (2 kopya):
+  TEK_PROJE/tests/ortak.py
+  tests/ortak.py
+
+test_kb.py (2 kopya):
+  TEK_PROJE/tests/test_kb.py
+  tests/test_kb.py
+
+test_karsi_uretim.py (2 kopya):
+  TEK_PROJE/tests/test_karsi_uretim.py
+  tests/test_karsi_uretim.py
+
+kalkan.c (2 kopya):
+  download/TEK_PROJE/work/tools_src/kalkan.c
+  work/tools_src/kalkan.c
+
+dump_host2.c (2 kopya):
+  download/TEK_PROJE/work/tools_src/dump_host2.c
+  work/tools_src/dump_host2.c
+
+imza_bahce.h (2 kopya):
+  download/TEK_PROJE/work/tools_src/imza_bahce.h
+  work/tools_src/imza_bahce.h
+
+d3dx_host.c (2 kopya):
+  download/TEK_PROJE/work/tools_src/d3dx_host.c
+  work/tools_src/d3dx_host.c
+
+kalkan_v489.c (2 kopya):
+  download/TEK_PROJE/work/tools_src/kalkan_v489.c
+  work/tools_src/kalkan_v489.c
+
+imza_bahce_mob.h (2 kopya):
+  download/v495_kanit/imza_bahce_mob.h
+  work/tools_src/imza_bahce_mob.h

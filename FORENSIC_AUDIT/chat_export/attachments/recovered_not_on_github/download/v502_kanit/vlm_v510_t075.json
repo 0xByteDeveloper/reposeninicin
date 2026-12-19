@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Ekranı inceledim, işte cevaplar:\n\n## 1) 'metin2-mobware-v3-loader.exe' diyalog penceresi\n\n**Evet, var.** Ekranın ortasında bir hata diyalogu açık. İçeriği:\n\n- **Başlık:** metin2-mobware-v3-loader.exe\n- **Hata ikonu:** Kırmızı X (kritik hata)\n- **Mesaj:** \"Sorry, this application cannot run under a Virtual Machine.\"\n- **Buton:** OK\n\nYani program sanal makinede çalıştığını algılamış ve çalışmayı reddediyor.\n\n## 2) Koyu temalı grafik menü\n\n**Hayır, yok.** Sekmeli/kombolu/düğmeli bir grafik arayüz görünmüyor. Muhtemelen loader arayüzü, VM tespiti nedeniyle daha açılamadan bu hatayı verip kapanıyor.\n\n## 3) Ekranda başka ne var?\n\n- **Masaüstü ikonları (solda):**\n  - Recycle Bin, deploy491, setups, ImgurImDe...\n  - Microsoft Edge, \"disable defender (1)\" klasörü, \"ungoogled...\" klasörleri (2 adet)\n  - Microsoft Edge Kaldır, zbx4_yeni... (2 adet), MobW... / mobw... klasörleri\n  - deploy490, WinRAR benzeri bir arşiv ikonu\n- **Açık pencereler:**\n  - Yönetici olarak çalıştırılmış **PowerShell** penceresi (C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe) — sol kenarında tekrar eden \"[ag...\" satırlarıyla bir konsol çıktısı görünüyor (kaydırılmış/görünür kısmı az)\n  - Arka planda ikinci bir konsol benzeri pencere daha var\n- **Sistem tepsisi:** Saat 11:33 PM, tarih 12/15/2026, ses ağı simgeleri\n- **Sağ altta:** \"Activate Windows — Go to Settings to activate Windows\" filigranı (Windows etkinleştirilmemiş)\n\n**Özet:** Loader VM (sanal makine) algılaması nedeniyle çalışmıyor; koyu temalı arayüz henüz yüklenmemiş. Programı fiziksel makinede denemek veya VM tespitini atlamak gerekebilir — ancak bu tür \"loader\" dosyaları genellikle hile/warez kategorisindedir ve riskli (kötü amaçlı yazılım ihtimali) olduğundan dikkatli olunması önerilir.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797366733,
+  "id": "20261216043202691eb0cc0b484824",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261216043202691eb0cc0b484824",
+  "usage": {
+    "completion_tokens": 615,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2137,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2752
+  }
+}

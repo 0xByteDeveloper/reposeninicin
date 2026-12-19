@@ -1,0 +1,22 @@
+Test-Path : A positional parameter cannot be found that accepts argument ''.
+At line:1 char:5
++ if (Test-Path 'C:\Users\Admib\Desktop\mwh492\run_log.txt' {} ) {} ; i ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidArgument: (:) [Test-Path], ParameterBindingException
+    + FullyQualifiedErrorId : PositionalParameterNotFound,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[HOST] Bitis: 32-bit (x86) - Metin2/MobWare ile uyumlu
+[HOST] Pencere olusturuldu: 'Metin2' (class: 'Metin2Window') boyut: 1280x720
+[HOST] D3D9 cihaz olusturuldu. Device ptr: 0x009FDC20
+[HOST] Vtable kaydedildi. Adres: 0x00A00BAC
+[HOST]   - Present  (index 17): 0x747D63E0
+[HOST]   - EndScene (index 42): 0x747546A0
+[HOST]   - BeginScene (index 41): 0x747545A0
+[HOST]   - Reset (index 16): 0x747D67C0
+[HOST] Baz moduller kaydedildi (42 modul).
+[HOST] BEKLEME MODU: Dosya dialogu acilmayacak.
+[HOST] MobWare loader'i calistir - DLL enjeksiyonu otomatik tespit edilecek.
+[HOST] (F10 ile istersen manuel DLL secabilirsin)
+[HOST] Render dongusu basladi. [F2=HookTara] [F10=DLL Yukle] [F11=Analiz] [F12=SS] [ESC=Cikis]
+[HOST] DLL enjeksiyon izleyici aktif - loader EXE kullanilirsa otomatik tespit edilir.
+[HOST] FPS: 31.6  (158 frame / 5000 ms)

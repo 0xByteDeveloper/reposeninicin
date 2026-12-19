@@ -1,0 +1,24 @@
+{
+ "tur": "V447",
+ "zaman": "2026-12-09 10:29:23",
+ "vm_programi_tam_periyodik": {
+  "olay": "stack-VM programı SABİT 238-handler döngü — 126 tur",
+  "kanit": "otokorelasyon lag 238 = %100,0000 (komşu lag %0,0000 — keskin) · 29.989 dispatch = 126 tam tur × 238 · tur = 168 L1 + 70 L2 (tur başına 2 dönem geçişi: L1→L2 iç, L2→L1 tur sınırı) · tur talimat süresi 32.730 SABİT (Δ=0 — veri-bağımsız program) · tur başı: EBX := EBP = 0x10702ec6 (İMAJ ADRESİ = tur veri tabanı = başlangıç anahtarı — V446-2nin 127× tekrarlı anahtar değerinin kökeni çözüldü)",
+  "onem": "yorumlayıcı programı tamamen çözülmüş durumda: tur yapısı + süre + anahtar başlangıcı + katman karışımı (V447-2/2b/2c, Y429)"
+ },
+ "sabit_sozlugu": {
+  "olay": "218 handlerın kod çözücü parametre uzayı çıkarıldı",
+  "kanit": "1.029 tekil sabit (32.419 geçiş) · çift yapılar: 0xa6+0x785364ea (2.062şer) · 0x4b635650+0x5bc2232e (1.267şer) — (xor,sub) ikilisi · L1∩L2 ortak %39 · anahtar-güncelleme: L2 xor ebx,eax 40.159 + xor ebx,ecx 39.382; L1 xor ebx,edx 34.926 (çalışma-ağırlıklı) · bellek genişliği: dword 11.548 · word 946 · byte 31",
+  "onem": "her handlerın çözücü formülü artık parametreleriyle kayıtlı — sahte-kopya üretimi ve özet doğrulaması için girdi (V447-1)"
+ },
+ "decoy_sabit_44c220fe": {
+  "olay": "0x44c220fe = ŞAŞIRTMACI — gerçek test imleç buluşması",
+  "kanit": "dosyada 2 konum (0x106cc441 · 0x102c8e4c), İKİSİ de aynı desen: cmp ebp,sabit → cmp ebp,eax (bayrak ezme) → koşulsuz jmp · izden: 11.248 çalışma, ebp==sabit 0/11.248 · gerçek karşılaştırma: ebp (L2 çıkış imleci, −4 adım) ↔ eax=0x2f7ac4 (buluşma adresi)",
+  "onem": "V443ün açık sabiti kimliksizleşti: decoy; asıl bölge-sonu mekaniği imleç-buluşması (V447-3, Y430)"
+ },
+ "dispatch_makinesi_tum_izde": {
+  "olay": "push/ret makinesi YÜRÜYÜŞ fazında da çalışıyor",
+  "kanit": "cmp-site sayısı 11.248 = L2 dispatch sayısı (birebir; Y431) → yürüyüş-fazı L2 dispatchi = 11.248 − 9.376 = 1.872; makine iki fazın da çekirdek yürütme mekanizması",
+  "onem": "yürüyüş ve stack-VM aynı makinenin iki programı — mimari bütünlüğü anlama çerçevesi değişti"
+ }
+}

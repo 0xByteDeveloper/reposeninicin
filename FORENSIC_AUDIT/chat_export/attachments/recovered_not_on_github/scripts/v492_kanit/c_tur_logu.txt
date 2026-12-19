@@ -1,0 +1,40 @@
+[HOST] Enjekte DLL'in hook kurmasi bekleniyor...
+[HOST] =========== HOOK TARAMASI (VTable) ===========
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] !!! YENI MODUL ENJEKTE EDILDI: WTSAPI32.dll
+[HOST] Enjekte DLL'in hook kurmasi bekleniyor...
+[HOST] =========== HOOK TARAMASI (VTable) ===========
+[HOST] Hicbir vtable hook'u tespit edilmemis. DLL yuklu mu?
+[HOST] ===============================================
+[HOST] FPS: 1.3  (35 frame / 26687 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 32.0  (160 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.5  (158 frame / 5016 ms)
+[HOST] FPS: 31.9  (160 frame / 5015 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.5  (158 frame / 5016 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.5  (158 frame / 5016 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.7  (159 frame / 5015 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.7  (159 frame / 5016 ms)
+[HOST] FPS: 31.4  (157 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.5  (158 frame / 5015 ms)
+[HOST] FPS: 31.5  (158 frame / 5016 ms)
+[HOST] FPS: 31.4  (157 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.8  (159 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)
+[HOST] FPS: 31.4  (157 frame / 5000 ms)
+[HOST] FPS: 31.9  (160 frame / 5016 ms)
+[HOST] FPS: 31.4  (157 frame / 5000 ms)
+[HOST] FPS: 31.6  (158 frame / 5000 ms)

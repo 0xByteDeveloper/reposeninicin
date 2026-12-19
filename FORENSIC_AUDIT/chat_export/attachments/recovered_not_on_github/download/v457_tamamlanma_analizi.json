@@ -1,0 +1,34 @@
+{
+ "tur": "V457",
+ "katman1_durum": "MOB 100,0 · SING 100,0 · GENEL %99,3 (V456)",
+ "katman2_degisim": {
+  "MOB": "100,0 → 100,0 (korundu — derin karakterizasyon: V447 önerisinin kapanışı, açık soruların çözümü; puan katkısı içeride çözülen yapıya işlenmiştir)",
+  "SING": "100,0 → 100,0 (korundu — aile aynası bulgusu: 0x2f705c ortak hücre)",
+  "GENEL": "99,3 → %99,3 (korundu)"
+ },
+ "seriler": {
+  "yasa": "197/197",
+  "denklem": "117/117",
+  "zincir": "90/90",
+  "a_cizelge": "65/65",
+  "dfg_l1": "75/75 Jaccard-1,0 (YENİ)",
+  "karakter_kanali": "126/126 birebir (YENİ)",
+  "tur_sayaci": "6/6 ardışıl-t (YENİ)",
+  "tur_tabani": "126/126 sabit (YENİ)"
+ },
+ "canli": {
+  "sing_shard0": "426/1303 birim · hit 0",
+  "sing_shard1": "5/1303 birim · hit 0",
+  "indirme": "29. tur · watcher açık"
+ },
+ "kalan_basliklar": [
+  "KAMPANYA: s0+s1 — tam uzay ~2,5 gün; λ=3,0 sınaması bitişte",
+  "ORİJİNAL DOSYA: 429 (sandbox egress) — watcher açık",
+  "UZATMA: L2 DFG (113 handler) · 0x2f705c kanalındaki #1-#8/#10-#17 yazmalarının anlamı"
+ ],
+ "v458_onerisi": [
+  "kampanya izleme-2 (s1 ilk 50 birim + hız profili + λ tazeleme);",
+  "L2 DFG — V457 yönteminin L2 kümesine uyarlanması;",
+  "0x2f705c tur-yerleşim şablonunun (#1-#17) tam çözümü."
+ ]
+}

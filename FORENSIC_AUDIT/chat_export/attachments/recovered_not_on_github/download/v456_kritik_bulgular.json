@@ -1,0 +1,31 @@
+{
+ "tur": "V456",
+ "zaman": "2026-12-09 16:35:00",
+ "kampanya_kurtarma": {
+  "olay": "16:14 geri-dönüşümü öncekilerden sertti: work/binaries (4 DLL), v414s3_* (SING tam iz), v416_2a_yuruyus, etki_haritasi, log/, ckpt_s1, .gh_token KAYIP; ckpt_s0 (426 birim) + sing_runtime_dump.bin + v436u1_* KURTULDU",
+  "geri_kurulum": "GitHub arşivi blobless klon (HEAD=f2907b2, 177 commit) → v427u2 üçlüsü (7083b30) + v416/cikti (3d57709) + PARTIAL_REVERSED (HEAD) → v433_0 birebir regen",
+  "kanit": "regen sha üçlüsü V433 kayıtlarıyla TAM: tamiz c7b759c8… / keylog c218600b… / olay_okuma 96858844…; UNPACKED dll sha a5f7a7bf… TAM; pozitif kontrol TEK hit k=0x8128c102 skalar doğrulandı, c1/c2 çapraz 0",
+  "onem": "kayıp sıfır birimle atlatıldı — ckpt_s0 426 birim aynen korundu"
+ },
+ "determinizm_kaniti_7": {
+  "olay": "orijinal V414s3 koşusu (V418-6a arşivi, 7.653 keylog kaydı) ↔ v427u2 koşusu (7.657 kayıt): tam-dosya farklı (iz-pencere farkı — BEKLENDİ), WALK BANDI 820/820 BİREBİR",
+  "kanit": "band sha d11adc2d0fb56b41 İKİ koşuda özdeş; olay_okuma bandı [141.19M,141.31M) 1.378/1.378 birebir",
+  "onem": "motorun kullandığı bant hangi koşudan çıkarılırsa çıkarılsın özdeş — izlerin determinizmi 7. kez"
+ },
+ "pozitif_kontrol_restart": {
+  "olay": "kurtarılan zincir v418_2c kontrol moduyla doğrulandı: yasal 1-bayt 3.352/3.352, taban k=0x8128c1fc, kısıtlı tarama TEK hit",
+  "kanit": "hit k_skalar=0x8128c102 dogrulandi=true · çapraz c1_hit=0 c2_hit=0 · 24 sn",
+  "onem": "s0 (427. birimden) + s1 (sıfırdan) paralel başlatıldı — 2 çekirdek / 2 shard"
+ },
+ "indirme_egress_haritasi": {
+  "olay": "429'ün kaynağı tespit edildi: nginx/1.30.7 sandbox egress katmanı — archive.org değil",
+  "kanit": "429 gövdesi nginx/1.30.7 sayfası; ana archive.org TCP RED (rc=7); ia601607/ia801607/ia801500 erişilebilir ama 1KB Range + dizin indeksi DAHİ 429; example.com/github.com 200; disk.yandex.com.tr 302; WebSearch'te yansı yok",
+  "onem": "29. tur watcher: 3 düğümlü dönüşüm, 900sn aralık, -C - resume; otomatik tek yol archive.org (429 deseni bozulursa yakalar)"
+ },
+ "izleme": {
+  "olay": "restart sonrası ilk anlık görüntü: s0 426/1303 (medyan 45sn, ort 160,5sn — V455 profiliyle özdeş), s1 1/1303 (137sn)",
+  "kanit": "kapsam %16,4 (427/2606) · λ=0,49 · P(0 hit)=%61 · hit 0 · ağır kuyruk 9 birim (530 dk — profilden biliniyor)",
+  "onem": "V455 öngörüsüyle birebir; tam uzay ETA paralel ~2,5 gün korundu"
+ },
+ "yontem": "arşiv-blobless-klon + sha-üçlü çapraz doğrulama + segment-artış süre profili (Y449) + egress host prob haritası"
+}

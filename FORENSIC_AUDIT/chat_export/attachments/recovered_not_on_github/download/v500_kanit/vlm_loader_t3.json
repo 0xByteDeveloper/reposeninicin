@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Bu bir **hata diyalogu**dur.\n\n**Diyalog metni:**\n\n> **metin2-mobware-v3-loader.exe**\n>\n> ❌ **Initialization error 2**\n>\n> **[ OK ]**\n\nYani ekranda bir loader/launcher arayüzü değil; `metin2-mobware-v3-loader.exe` programının açılış başlatması başarısız olmuş ve \"Initialization error 2\" (Başlatma hatası 2) mesajı veren klasik bir Windows hata penceresi açılmış. Arka plandaki siyah \"Administrator\" konsol pencereleri de programın çalıştırıldığını ama başlatmanın hata ile durduğunu gösteriyor.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1797360156,
+  "id": "20261216024231a06e7f9e85c44132",
+  "model": "glm-5.3-flash",
+  "object": "chat.completion",
+  "request_id": "20261216024231a06e7f9e85c44132",
+  "usage": {
+    "completion_tokens": 164,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1
+    },
+    "prompt_tokens": 2110,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 2274
+  }
+}
